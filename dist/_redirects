@@ -1,0 +1,2 @@
+# Cloudflare Pages redirects. App được build với base "/anh/" nên trang chủ nằm ở /anh/.
+/ /anh/ 301
