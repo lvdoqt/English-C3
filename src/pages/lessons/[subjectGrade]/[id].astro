@@ -1,6 +1,7 @@
 ---
 import Layout from '@/layouts/Layout.astro';
 import ProgressTracker from '@/components/ProgressTracker.astro';
+import Adsense from '@/components/Adsense.astro';
 import { getAllLessons, getLessonById, getAdjacentLessons, getLessonsByChapter, getLessonsBySubjectAndGrade, parseSubjectGrade, getSubjectGradeCombinations } from '@/lib/lessons';
 
 const base = import.meta.env.BASE_URL;
@@ -79,6 +80,9 @@ const chapters = Object.values(lessonsByChapter);
         </svg>
         <span class="text-gray-900 dark:text-gray-100 font-medium">{lesson.name}</span>
       </nav>
+
+      <!-- AdSense: Top banner -->
+      <Adsense slot="" format="horizontal" />
 
       <div class="flex flex-col lg:flex-row-reverse gap-8">
         <!-- Main Content -->
@@ -335,6 +339,9 @@ const chapters = Object.values(lessonsByChapter);
               </div>
             </section>
           )}
+
+          <!-- AdSense: Bottom banner -->
+          <Adsense slot="" format="horizontal" />
         </main>
 
         <!-- Sidebar - Lesson List -->
@@ -408,6 +415,9 @@ const chapters = Object.values(lessonsByChapter);
                 ))}
               </div>
             </div>
+
+            <!-- AdSense: Sidebar -->
+            <Adsense slot="" format="rectangle" />
           </div>
         </aside>
       </div>

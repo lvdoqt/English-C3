@@ -1,6 +1,7 @@
 ---
 import Layout from "@/layouts/Layout.astro";
 import NewInfoSection from "@/components/NewInfoSection.tsx";
+import Adsense from "@/components/Adsense.astro";
 import { getLatestLessons } from "@/lib/lessons";
 
 const latestLessons = getLatestLessons(5);
@@ -330,6 +331,9 @@ const base = import.meta.env.BASE_URL;
       </div>
     </div>
   </section>
+
+  <!-- ========== ADSENSE ========== -->
+  <Adsense slot="" format="horizontal" />
 
   <!-- ========== FEATURES SECTION ========== -->
   <section class="py-20 bg-white dark:bg-gray-900" id="features">

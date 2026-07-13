@@ -1,0 +1,30 @@
+---
+interface Props {
+  slot?: string;
+  format?: 'auto' | 'rectangle' | 'horizontal' | 'vertical';
+  class?: string;
+}
+
+const { slot = '', format = 'auto', class: className = '' } = Astro.props;
+
+const formatAttrs = {
+  auto: { 'data-ad-format': 'auto' },
+  rectangle: { 'data-ad-format': 'rectangle' },
+  horizontal: { 'data-ad-format': 'horizontal' },
+  vertical: { 'data-ad-format': 'vertical' },
+}[format];
+---
+
+<div class={`adsense-wrapper my-8 flex justify-center ${className}`}>
+  <ins
+    class="adsbygoogle"
+    style="display:block"
+    data-ad-client="ca-pub-4789233598401236"
+    data-ad-slot={slot}
+    data-full-width-responsive="true"
+    {...formatAttrs}
+  ></ins>
+  <script is:inline>
+    (adsbygoogle = window.adsbygoogle || []).push({});
+  </script>
+</div>
