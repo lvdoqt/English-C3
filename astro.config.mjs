@@ -7,7 +7,7 @@ import react from '@astrojs/react';
 export default defineConfig({
   output: 'static',
   site: 'https://lop12.com',
-  base: '/anh/',
+  base: '/anh',
   devToolbar: {
     enabled: false,
   },
