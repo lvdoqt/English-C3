@@ -1,0 +1,26 @@
+{
+  "content": {
+    "theory": {
+      "title": "Project: Interview about Lifestyle Changes",
+      "sections": [
+        {
+          "heading": "Project Instructions",
+          "content": "<p><strong>Work in groups. Interview someone from an older generation about lifestyle changes and present your findings.</strong></p><p><strong>Step 1: Prepare interview questions</strong></p><ul class='list-disc pl-5 space-y-2'><li>Where did you live when you were young?</li><li>How did you travel to school or work?</li><li>What did you do for fun?</li><li>How did people communicate with each other?</li><li>What traditional customs did people follow?</li><li>What do you think about modern life?</li><li>What traditions should we preserve?</li></ul><p><strong>Step 2: Interview</strong></p><ul class='list-disc pl-5 space-y-2'><li>Interview a grandparent, older neighbour, or relative</li><li>Take notes of their answers</li><li>Record if possible (with permission)</li></ul><p><strong>Step 3: Prepare your presentation</strong></p><table class='w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-gray-100 dark:bg-gray-800'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Part</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Content</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Introduction</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Who you interviewed, their age, relationship</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Then</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Describe their life in the past (where, how, what)</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Now</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Compare with modern life</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Opinion</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>What they think about the changes</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Conclusion</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>What you learned from the interview</td></tr></tbody></table>"
+        },
+        {
+          "heading": "Sample Project: Interview with my grandmother",
+          "content": "<div class='bg-gray-50 dark:bg-gray-800 p-4 rounded-xl border border-gray-200 dark:border-gray-700 my-3'><p><strong>Interview with Grandma about Lifestyle Changes</strong></p><p>I interviewed my grandmother, Mrs. Mai, who is 70 years old. She grew up in a small village in Thai Binh province.</p><p><strong>Then:</strong> When she was young, there were no cars or motorbikes. She walked or rode a bicycle everywhere. Her family grew rice and raised chickens. There was no electricity, so they used oil lamps. For fun, children played folk games like nhay day (jump rope) and bi (marbles). People wrote letters to communicate.</p><p><strong>Now:</strong> Grandma now lives with us in Ha Noi. She enjoys watching TV and using her smartphone to call relatives. She is amazed that we can order food online and buy things without cash.</p><p><strong>Her opinion:</strong> Grandma thinks life is more convenient now, but she misses the peaceful and simple life in the countryside. She believes we should keep our traditions like making banh chung at Tet and visiting ancestors' graves.</p><p><strong>What I learned:</strong> I learned that while modern life has many benefits, we should not forget our traditions. I want to learn more about our customs from my grandmother.</p></div>"
+        }
+      ]
+    },
+    "exercises": [
+      {
+        "id": "proj-essay1",
+        "type": "essay",
+        "question": "Write a report (100-120 words) about an interview you conducted with an older person about lifestyle changes. Include: who you interviewed, their life in the past, how it is different now, their opinion, and what you learned.",
+        "sample_answer": "I interviewed my grandfather, Mr. Hung, who is 72 years old. He grew up in a rural village in Nghe An. In the past, there were no motorbikes or electricity. He walked to school and used oil lamps to study. People grew their own food and made their own clothes. Entertainment meant folk games and village festivals. Now he lives with us in the city. He enjoys modern facilities but misses the peaceful countryside. He believes we should preserve traditions like Tet customs and respect for elders. I learned that change is necessary but we must keep our cultural identity. I will ask him to teach me more about our traditions.",
+        "explanation": "Học sinh viết báo cáo về cuộc phỏng vấn với người lớn tuổi về sự thay đổi lối sống."
+      }
+    ]
+  }
+}

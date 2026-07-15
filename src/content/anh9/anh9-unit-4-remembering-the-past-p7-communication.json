@@ -1,0 +1,79 @@
+{
+  "content": {
+    "theory": {
+      "title": "Communication - Everyday English",
+      "sections": [
+        {
+          "heading": "1. Everyday English: Expressing feelings about the past",
+          "content": "<p><strong>Expressing nostalgia (Thể hiện nỗi nhớ):</strong></p><ul class='list-disc pl-5 space-y-2'><li><strong>I miss + N/V-ing</strong> — Tôi nhớ... (Ex: I miss my childhood.)</li><li><strong>Those were the days!</strong> — Thời đó thật tuyệt!</li><li><strong>I feel nostalgic when...</strong> — Tôi cảm thấy hoài niệm khi...</li><li><strong>It brings back memories.</strong> — Nó gợi lại ký ức.</li><li><strong>I wish I could go back to...</strong> — Tôi ước tôi có thể quay lại...</li></ul><p><strong>Describing past events (Mô tả sự kiện trong quá khứ):</strong></p><ul class='list-disc pl-5 space-y-2'><li><strong>I remember + V-ing</strong> — Tôi nhớ đã... (Ex: I remember visiting Ha Long Bay.)</li><li><strong>Back then, ...</strong> — Hồi đó, ...</li><li><strong>In those days, ...</strong> — Trong những ngày đó, ...</li><li><strong>When I was young, ...</strong> — Khi tôi còn nhỏ, ...</li></ul>"
+        },
+        {
+          "heading": "2. Practice: Pair work",
+          "content": "<p><strong>Situation 1:</strong> Talk about a happy memory from your childhood.</p><p><em>You: I remember spending summers at my grandparents' house. Those were the days!</em></p><p><em>Friend: I feel nostalgic when I think about my childhood too. Back then, everything seemed so simple.</em></p><p class='mt-2'><strong>Situation 2:</strong> Talk about a historical event you learned about.</p><p><em>You: When I was young, my grandfather told me stories about the war.</em></p><p><em>Friend: That must have been interesting. It's important to remember history.</em></p><p class='mt-2'><strong>Situation 3:</strong> Talk about something you miss from the past.</p><p><em>You: I miss writing letters by hand. Now everyone just sends emails.</em></p><p><em>Friend: I know what you mean. I wish we could go back to those simple times.</em></p>"
+        },
+        {
+          "heading": "3. Listening: Memories of the past",
+          "content": "<p>Listen to three people talking about their memories. Fill in each blank with no more than TWO words.</p><table class='w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-gray-100 dark:bg-gray-800'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Speaker</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Memory</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Feeling</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>1. Lan</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>First day at (1) _____ school</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>nervous</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>2. Minh</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Fishing with his (2) _____</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>happy</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>3. Hoa</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Visiting (3) _____ Temple</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>proud</td></tr></tbody></table><p><strong>Answers:</strong> (1) primary, (2) grandfather, (3) Literature</p>"
+        },
+        {
+          "heading": "4. Speaking: My favourite memory",
+          "content": "<p>Work in pairs. Ask and answer about your favourite memories.</p><ul class='list-disc pl-5 space-y-2'><li>What is your favourite memory from the past?</li><li>When and where did it happen?</li><li>Who was with you?</li><li>Why is it special to you?</li></ul><p><strong>Example:</strong></p><p><em>My favourite memory is my family trip to Da Lat when I was ten. We were walking around Xuan Huong Lake and taking photos. My dad was telling us stories about the city. I felt so happy and close to my family. I miss those days.</em></p>"
+        }
+      ]
+    },
+    "exercises": [
+      {
+        "id": "comm-mcq1",
+        "type": "mcq",
+        "question": "Which expression is used to show you miss the past?",
+        "options": [
+          "I'm happy now.",
+          "Those were the days!",
+          "I don't care.",
+          "Let's move on."
+        ],
+        "correct": 1,
+        "explanation": "'Those were the days!' thể hiện hoài niệm về quá khứ."
+      },
+      {
+        "id": "comm-mcq2",
+        "type": "mcq",
+        "question": "The phrase 'I remember + V-ing' is used to _____.",
+        "options": [
+          "talk about a plan",
+          "describe a past memory",
+          "give an order",
+          "make a suggestion"
+        ],
+        "correct": 1,
+        "explanation": "'I remember + V-ing' dùng để mô tả ký ức trong quá khứ."
+      },
+      {
+        "id": "comm-mcq3",
+        "type": "mcq",
+        "question": "When you say 'It brings back memories', you mean _____.",
+        "options": [
+          "you feel sad",
+          "it makes you remember the past",
+          "you forget everything",
+          "you want to sleep"
+        ],
+        "correct": 1,
+        "explanation": "'It brings back memories' = nó gợi lại ký ức."
+      },
+      {
+        "id": "comm-mcq4",
+        "type": "mcq",
+        "question": "Which phrase means 'in the past, when I was younger'?",
+        "options": [
+          "in the future",
+          "when I grow up",
+          "when I was young",
+          "next year"
+        ],
+        "correct": 2,
+        "explanation": "'when I was young' = khi tôi còn nhỏ, chỉ quá khứ."
+      }
+    ]
+  }
+}

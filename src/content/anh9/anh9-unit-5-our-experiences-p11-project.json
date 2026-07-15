@@ -1,0 +1,88 @@
+{
+  "content": {
+    "theory": {
+      "title": "Project: Share a Memorable Experience",
+      "sections": [
+        {
+          "heading": "Project Instructions",
+          "content": "<div class='bg-purple-50 dark:bg-purple-900/20 p-6 rounded-xl'><p class='font-bold text-lg mb-4'>Project: Share a Memorable Experience</p><p><strong>Objective:</strong> Create a short presentation (3-5 minutes) about a memorable experience you have had. Use the present perfect tense to talk about your experiences.</p><p class='font-semibold mt-4'>Steps:</p><ol class='list-decimal pl-6 space-y-2'><li><strong>Choose</strong> a memorable experience (travel, adventure, special event, etc.)</li><li><strong>Plan</strong> your presentation with these points:<ul class='list-disc pl-6 mt-1'><li>What was the experience? (I have never... / I have just...)</li><li>Where and when did it happen?</li><li>Who were you with?</li><li>What did you do? (Use present perfect: I have visited, I have tried...)</li><li>How did you feel? (amazing, unforgettable, memorable...)</li><li>Why is it memorable? (I have never... / I will never forget...)</li></ul></li><li><strong>Prepare</strong> visual aids (photos, drawings, or a slideshow)</li><li><strong>Present</strong> to the class (3-5 minutes)</li></ol></div>"
+        },
+        {
+          "heading": "Sample Presentation",
+          "content": "<div class='bg-gray-50 dark:bg-gray-800 p-6 rounded-xl'><p class='font-bold text-lg mb-4'>Sample: My Trip to Phong Nha Cave</p><p>Good morning everyone. Today I want to share a memorable experience I have had. I have just come back from an amazing trip to Phong Nha Cave in Quang Binh province. I have never seen such a beautiful cave before! We took a boat to enter the cave. The stalactites were incredible. I have visited many caves in Vietnam, but Phong Nha is the most spectacular. We also went swimming in the underground river. It was a bit cold but very refreshing. I have tried many adventurous activities, but exploring Phong Nha Cave was the most memorable experience. I will never forget it! Thank you for listening.</p></div>"
+        },
+        {
+          "heading": "Evaluation Criteria",
+          "content": "<table class='w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-green-100 dark:bg-green-900/30'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Criteria</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Points</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Content (clear description of experience)</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>4</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Grammar (correct use of present perfect)</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>3</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Vocabulary (use of unit vocabulary)</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>2</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Presentation skills (eye contact, voice, confidence)</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>1</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-bold'>Total</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-bold'>10</td></tr></tbody></table>"
+        }
+      ]
+    },
+    "exercises": [
+      {
+        "id": "proj-mcq1",
+        "type": "mcq",
+        "question": "What tense should you use to talk about your experiences in this project?",
+        "options": [
+          "Past simple",
+          "Present perfect",
+          "Future simple",
+          "Present continuous"
+        ],
+        "correct": 1,
+        "explanation": "Present perfect được dùng để nói về trải nghiệm."
+      },
+      {
+        "id": "proj-mcq2",
+        "type": "mcq",
+        "question": "Which sentence uses present perfect correctly?",
+        "options": [
+          "I go to Ha Long Bay.",
+          "I have gone to Ha Long Bay last year.",
+          "I have been to Ha Long Bay.",
+          "I am going to Ha Long Bay."
+        ],
+        "correct": 2,
+        "explanation": "'I have been to Ha Long Bay.' là câu đúng thì hiện tại hoàn thành."
+      },
+      {
+        "id": "proj-mcq3",
+        "type": "mcq",
+        "question": "What should you include in your presentation?",
+        "options": [
+          "Only the place name",
+          "Where, when, who, what, and how you felt",
+          "Only what you ate",
+          "Only the date"
+        ],
+        "correct": 1,
+        "explanation": "Bài trình bày nên bao gồm: địa điểm, thời gian, người đi cùng, hoạt động, cảm xúc."
+      },
+      {
+        "id": "proj-mcq4",
+        "type": "mcq",
+        "question": "Which expression is good for starting a presentation about an experience?",
+        "options": [
+          "The end.",
+          "Today I want to share a memorable experience.",
+          "I don't know.",
+          "Maybe later."
+        ],
+        "correct": 1,
+        "explanation": "'Today I want to share a memorable experience' là cách mở đầu phù hợp."
+      },
+      {
+        "id": "proj-mcq5",
+        "type": "mcq",
+        "question": "How long should your presentation be?",
+        "options": [
+          "1 minute",
+          "3-5 minutes",
+          "10 minutes",
+          "30 seconds"
+        ],
+        "correct": 1,
+        "explanation": "Bài trình bày nên dài 3-5 phút."
+      }
+    ]
+  }
+}

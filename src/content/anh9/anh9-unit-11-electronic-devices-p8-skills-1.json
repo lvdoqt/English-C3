@@ -1,0 +1,101 @@
+{
+  "content": {
+    "theory": {
+      "title": "Skills 1 - Reading & Speaking",
+      "sections": [
+        {
+          "heading": "1. Reading: How Technology Has Changed Our Lives",
+          "content": "<p><strong>Pre-reading questions:</strong> How many electronic devices do you use every day? How have they changed your life?</p><p>Read the passage about the impact of technology on our daily lives.</p><div class='bg-gray-50 dark:bg-gray-800 p-4 rounded-xl border border-gray-200 dark:border-gray-700 my-3'><p><strong>HOW TECHNOLOGY HAS CHANGED OUR LIVES</strong></p><p>Technology has dramatically changed the way we live, work, and communicate. Fifty years ago, people had to write letters and wait days or weeks for a reply. Today, we can send an email or a text message and get an answer in seconds. Smartphones allow us to connect with anyone, anywhere, at any time.</p><p>Education has also been transformed. Students no longer need to carry heavy books. With a tablet or an e-reader, they can access thousands of books and online resources. Online classes and video conferencing tools like Zoom make it possible to learn from anywhere in the world.</p><p>In the workplace, computers and the internet have increased productivity. People can work from home using laptops and video calls. Cloud storage services allow teams to share documents and collaborate in real time.</p><p>However, technology also has some disadvantages. Many people spend too much time on their devices, which can lead to health issues like eye strain and lack of sleep. Experts advise limiting screen time and taking regular breaks. They also recommend turning off devices at least one hour before bedtime.</p></div>"
+        },
+        {
+          "heading": "2. Comprehension Questions",
+          "content": "<ol class='list-decimal pl-5 space-y-2'><li>How did people communicate fifty years ago? → <strong>They wrote letters and waited days or weeks for a reply.</strong></li><li>How have smartphones changed communication? → <strong>They allow us to connect with anyone, anywhere, at any time.</strong></li><li>What devices do students use to access online resources? → <strong>Tablets or e-readers.</strong></li><li>What health issues can too much screen time cause? → <strong>Eye strain and lack of sleep.</strong></li><li>What do experts recommend doing before bedtime? → <strong>Turning off devices at least one hour before bedtime.</strong></li></ol>"
+        },
+        {
+          "heading": "3. Speaking: Give a short presentation",
+          "content": "<p>Work in pairs. Give a short presentation (1-2 minutes) about an electronic device you recommend.</p><p><strong>Structure:</strong></p><ul class='list-disc pl-5 space-y-2'><li><strong>Introduction:</strong> Name of the device and what it is</li><li><strong>Features:</strong> Key features and specifications</li><li><strong>Benefits:</strong> Why you recommend it</li><li><strong>Conclusion:</strong> Who should buy it and why</li></ul><p><strong>Sample presentation:</strong></p><p><em>Today I'd like to recommend the <strong>iPad Air</strong>. It's a tablet with a 10.9-inch Liquid Retina display. It has a powerful M1 chip, which makes it fast and efficient. The battery lasts up to 10 hours. I recommend it because it's perfect for students. You can take notes, read textbooks, and watch lectures. It's also lightweight and portable. If you're a student looking for a versatile device, I suggest buying the iPad Air.</em></p>"
+        }
+      ]
+    },
+    "exercises": [
+      {
+        "id": "sk1-mcq1",
+        "type": "mcq",
+        "question": "How did people communicate fifty years ago according to the passage?",
+        "options": [
+          "By email",
+          "By text messages",
+          "By writing letters",
+          "By video calls"
+        ],
+        "correct": 2,
+        "explanation": "People had to write letters and wait days or weeks for a reply."
+      },
+      {
+        "id": "sk1-mcq2",
+        "type": "mcq",
+        "question": "What device do students use to access thousands of books?",
+        "options": [
+          "Desktop computer",
+          "Tablet or e-reader",
+          "Smartwatch",
+          "Speaker"
+        ],
+        "correct": 1,
+        "explanation": "With a tablet or an e-reader, they can access thousands of books."
+      },
+      {
+        "id": "sk1-mcq3",
+        "type": "mcq",
+        "question": "What health issues can too much screen time cause?",
+        "options": [
+          "Headache and fever",
+          "Eye strain and lack of sleep",
+          "Back pain",
+          "Allergies"
+        ],
+        "correct": 1,
+        "explanation": "Too much screen time can lead to eye strain and lack of sleep."
+      },
+      {
+        "id": "sk1-mcq4",
+        "type": "mcq",
+        "question": "What do experts recommend doing before bedtime?",
+        "options": [
+          "Reading on a tablet",
+          "Turning off devices",
+          "Watching TV",
+          "Playing video games"
+        ],
+        "correct": 1,
+        "explanation": "Experts recommend turning off devices at least one hour before bedtime."
+      },
+      {
+        "id": "sk1-mcq5",
+        "type": "mcq",
+        "question": "What does 'collaborate' mean in the passage?",
+        "options": [
+          "To work together",
+          "To compete",
+          "To communicate",
+          "To celebrate"
+        ],
+        "correct": 0,
+        "explanation": "Collaborate = cộng tác, làm việc cùng nhau."
+      },
+      {
+        "id": "sk1-mcq6",
+        "type": "mcq",
+        "question": "According to the passage, what allows people to work from home?",
+        "options": [
+          "Desktop computers",
+          "Laptops and video calls",
+          "Printed documents",
+          "Landline phones"
+        ],
+        "correct": 1,
+        "explanation": "People can work from home using laptops and video calls."
+      }
+    ]
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "content": {
+    "theory": {
+      "title": "Communication: Discussing Environmental Issues",
+      "sections": [
+        {
+          "heading": "Everyday English: Expressing Opinions about the Environment",
+          "content": "<div class='bg-blue-50 dark:bg-blue-900/20 p-4 rounded-lg'><p class='font-semibold'>Useful Expressions:</p><table class='w-full border-collapse border border-gray-300 dark:border-gray-600 mt-3'><thead class='bg-blue-100 dark:bg-blue-900/30'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-bold'>Purpose</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-bold'>Expressions</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Stating a problem</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>I'm worried about... / The biggest issue is... / We're facing...</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Suggesting solutions</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>We should... / One solution is to... / It would be better to...</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Agreeing</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>I agree. / That's true. / Absolutely. / You're right.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Disagreeing politely</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>I see your point, but... / That's one way to look at it, but...</td></tr></tbody></table></div>"
+        },
+        {
+          "heading": "Sample Dialogue",
+          "content": "<div class='bg-gray-50 dark:bg-gray-800 p-6 rounded-xl'><div class='space-y-3'><p><strong class='text-blue-600'>Mai:</strong> I'm really worried about plastic pollution in our oceans.</p><p><strong class='text-green-600'>Nam:</strong> I agree. It's harming marine life. One solution is to use fewer plastic products.</p><p><strong class='text-blue-600'>Mai:</strong> Absolutely. We should also recycle more. My family, which recycles everything, produces very little waste.</p><p><strong class='text-green-600'>Nam:</strong> That's great! My school, where we have a recycling program, encourages students to bring reusable bottles.</p></div></div>"
+        }
+      ]
+    },
+    "exercises": [
+      {
+        "id": "p7-mcq1",
+        "type": "mcq",
+        "question": "Which expression is used to state a problem?",
+        "options": [
+          "I agree",
+          "I'm worried about",
+          "Absolutely",
+          "You're right"
+        ],
+        "correct": 1,
+        "explanation": "'I'm worried about' được dùng để nêu vấn đề."
+      },
+      {
+        "id": "p7-mcq2",
+        "type": "mcq",
+        "question": "Which expression is used to suggest a solution?",
+        "options": [
+          "That's true",
+          "One solution is to",
+          "I see your point",
+          "Absolutely"
+        ],
+        "correct": 1,
+        "explanation": "'One solution is to' được dùng để đề xuất giải pháp."
+      },
+      {
+        "id": "p7-mcq3",
+        "type": "mcq",
+        "question": "What does Mai's family do according to the dialogue?",
+        "options": [
+          "They waste a lot",
+          "They recycle everything",
+          "They buy plastic",
+          "They ignore pollution"
+        ],
+        "correct": 1,
+        "explanation": "Mai's family recycles everything and produces very little waste."
+      },
+      {
+        "id": "p7-mcq4",
+        "type": "mcq",
+        "question": "What does Nam's school encourage?",
+        "options": [
+          "using plastic bags",
+          "bringing reusable bottles",
+          "buying bottled water",
+          "throwing away paper"
+        ],
+        "correct": 1,
+        "explanation": "Nam's school encourages students to bring reusable bottles."
+      },
+      {
+        "id": "p7-mcq5",
+        "type": "mcq",
+        "question": "Which expression is used to disagree politely?",
+        "options": [
+          "Absolutely",
+          "You're right",
+          "I see your point, but",
+          "That's true"
+        ],
+        "correct": 2,
+        "explanation": "'I see your point, but' được dùng để phản đối một cách lịch sự."
+      }
+    ]
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "content": {
+    "theory": {
+      "title": "Skills 1: Reading & Speaking",
+      "sections": [
+        {
+          "heading": "Reading: Protecting Our Planet",
+          "content": "<div class='bg-gray-50 dark:bg-gray-800 p-6 rounded-xl'><p>The Earth, which is the third planet from the sun, is facing serious environmental challenges. Climate change, which is caused by greenhouse gas emissions, is leading to rising temperatures and extreme weather events. Deforestation, which destroys natural habitats, is threatening biodiversity worldwide.</p><p>However, there is hope. Many countries, which have recognized the urgency, are taking action. They are investing in renewable energy sources such as solar and wind power. Individuals, who can make a difference through small actions, are also playing an important role. Recycling, reducing plastic use, and planting trees are simple but effective ways to protect our planet. The future of the Earth, which depends on our actions today, is in our hands.</p></div>"
+        },
+        {
+          "heading": "Speaking: Discuss Solutions",
+          "content": "<p><strong>Work in pairs. Discuss solutions to environmental problems:</strong></p><ul class='list-disc pl-5 space-y-2'><li>What can we do to reduce pollution?</li><li>How can we save energy at home?</li><li>What should the government do to protect the environment?</li><li>How can we encourage others to go green?</li></ul>"
+        }
+      ]
+    },
+    "exercises": [
+      {
+        "id": "p8-mcq1",
+        "type": "mcq",
+        "question": "What is causing climate change according to the passage?",
+        "options": [
+          "volcanic eruptions",
+          "greenhouse gas emissions",
+          "ocean waves",
+          "solar flares"
+        ],
+        "correct": 1,
+        "explanation": "Climate change is caused by greenhouse gas emissions."
+      },
+      {
+        "id": "p8-mcq2",
+        "type": "mcq",
+        "question": "What is threatening biodiversity worldwide?",
+        "options": [
+          "tourism",
+          "deforestation",
+          "agriculture",
+          "urbanization"
+        ],
+        "correct": 1,
+        "explanation": "Deforestation is threatening biodiversity worldwide."
+      },
+      {
+        "id": "p8-mcq3",
+        "type": "mcq",
+        "question": "Which energy sources are mentioned as renewable?",
+        "options": [
+          "coal and oil",
+          "solar and wind power",
+          "nuclear and gas",
+          "hydro and biomass"
+        ],
+        "correct": 1,
+        "explanation": "Solar and wind power are mentioned as renewable energy sources."
+      },
+      {
+        "id": "p8-mcq4",
+        "type": "mcq",
+        "question": "According to the passage, who can make a difference?",
+        "options": [
+          "only governments",
+          "only scientists",
+          "individuals",
+          "only companies"
+        ],
+        "correct": 2,
+        "explanation": "Individuals can make a difference through small actions."
+      },
+      {
+        "id": "p8-mcq5",
+        "type": "mcq",
+        "question": "Which is NOT mentioned as a way to protect the planet?",
+        "options": [
+          "recycling",
+          "reducing plastic use",
+          "planting trees",
+          "driving more"
+        ],
+        "correct": 3,
+        "explanation": "Driving more is not mentioned; it would increase pollution."
+      }
+    ]
+  }
+}

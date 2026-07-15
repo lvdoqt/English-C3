@@ -31,13 +31,15 @@ export async function getStaticPaths() {
 
 const { lesson, subLesson } = Astro.props as { lesson: any; subLesson: SubLesson };
 const exercises = subLesson.content?.exercises || [];
+const base = import.meta.env.BASE_URL;
+const lessonHref = `${base}lessons/${lesson.subject_slug}-${lesson.conf_grade}/${lesson.id}/${subLesson.slug}`;
 ---
 
 <Layout title={`Bài tập: ${subLesson.name}`}>
   <div class="bg-gradient-to-r from-green-500 to-teal-600 text-white py-12">
     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex items-center mb-4">
-        <a href={`/lessons/${lesson.subject_slug}-${lesson.conf_grade || '12'}/${lesson.id}/${subLesson.slug}`} class="text-white hover:underline flex items-center">
+        <a href={lessonHref} class="text-white hover:underline flex items-center">
           ← Quay lại bài học
         </a>
       </div>
@@ -84,12 +86,12 @@ const exercises = subLesson.content?.exercises || [];
             >
               🔄 Làm lại
             </button>
-            <a
-              href={`/lessons/${lesson.subject_slug}-${lesson.conf_grade || '12'}/${lesson.id}/${subLesson.slug}`}
-              class="bg-gray-600 hover:bg-gray-700 text-white font-bold py-3 px-8 rounded-lg shadow-lg transition-all transform hover:scale-105 inline-block"
-            >
-              📚 Học lại
-            </a>
+              <a
+                href={lessonHref}
+                class="bg-gray-600 hover:bg-gray-700 text-white font-bold py-3 px-8 rounded-lg shadow-lg transition-all transform hover:scale-105 inline-block"
+              >
+                📚 Học lại
+              </a>
           </div>
         </div>
       </div>

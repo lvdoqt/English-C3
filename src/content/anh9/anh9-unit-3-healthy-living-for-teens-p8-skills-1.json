@@ -1,0 +1,88 @@
+{
+  "content": {
+    "theory": {
+      "title": "Skills 1 - Reading & Speaking",
+      "sections": [
+        {
+          "heading": "1. Reading: Healthy Lifestyles for Teens",
+          "content": "<p><strong>Pre-reading questions:</strong> What does a healthy lifestyle mean to you? What healthy habits do you have?</p><p>Read the passage about healthy lifestyles for teenagers.</p><div class='bg-gray-50 dark:bg-gray-800 p-4 rounded-xl border border-gray-200 dark:border-gray-700 my-3'><p><strong>HEALTHY LIFESTYLES FOR TEENS</strong></p><p>Being a teenager can be challenging. You have to deal with school pressure, exams, and social relationships. However, maintaining a healthy lifestyle is essential for both your physical and mental well-being.</p><p>First, nutrition plays a key role in your health. A balanced diet with enough fruits, vegetables, protein, and whole grains gives you the energy you need. If you eat well, you can concentrate better in class and feel more energetic throughout the day. On the other hand, if you eat too much junk food, you may gain weight and feel tired.</p><p>Second, regular exercise is important. You should do at least 60 minutes of physical activity every day. This can include playing sports, jogging, cycling, or even dancing. If you exercise regularly, you can strengthen your muscles and improve your mood. Exercise also helps reduce stress and anxiety.</p><p>Third, sleep is crucial for teenagers. You need about 8 to 10 hours of sleep each night. If you don't get enough sleep, you may have trouble concentrating and remembering things. Lack of sleep can also affect your immune system and make you sick more often.</p><p>Finally, mental health matters too. If you feel stressed or anxious, you should talk to someone you trust, such as your parents, teachers, or friends. Meditation and deep breathing can also help you relax. Remember, a healthy mind leads to a healthy body.</p></div>"
+        },
+        {
+          "heading": "2. Comprehension Questions",
+          "content": "<ol class='list-decimal pl-5 space-y-2'><li>What does a balanced diet provide? → <strong>Energy for the body and mind.</strong></li><li>How much physical activity should teens do daily? → <strong>At least 60 minutes.</strong></li><li>How many hours of sleep do teenagers need? → <strong>8 to 10 hours.</strong></li><li>What can happen if you don't get enough sleep? → <strong>Trouble concentrating, remembering things, weaker immune system.</strong></li><li>What should you do if you feel stressed or anxious? → <strong>Talk to someone you trust, try meditation or deep breathing.</strong></li></ol>"
+        },
+        {
+          "heading": "3. Speaking: Talk about your healthy habits",
+          "content": "<p>Work in pairs. Take turns asking and answering about healthy habits.</p><p><strong>Structure for your talk:</strong></p><ul class='list-disc pl-5 space-y-2'><li><strong>Introduction:</strong> What healthy habits do you have?</li><li><strong>Diet:</strong> What do you eat? Do you have a balanced diet?</li><li><strong>Exercise:</strong> How often do you exercise? What sports do you play?</li><li><strong>Sleep:</strong> How many hours do you sleep? Do you have a regular sleep schedule?</li><li><strong>Mental health:</strong> How do you deal with stress? What do you do to relax?</li><li><strong>Conclusion:</strong> Why are these habits important to you?</li></ul><p><strong>Sample talk:</strong></p><p><em>I try to maintain a healthy lifestyle. For breakfast, I usually eat oatmeal with fruits and drink milk. I avoid junk food and soft drinks. I play football twice a week and go jogging on other days. I sleep about 8 hours every night. When I feel stressed, I listen to music or meditate. These habits help me stay healthy and focused at school.</em></p>"
+        }
+      ]
+    },
+    "exercises": [
+      {
+        "id": "sk1-mcq1",
+        "type": "mcq",
+        "question": "What does a balanced diet provide?",
+        "options": [
+          "Tiredness",
+          "Energy for the body",
+          "More stress",
+          "Weight gain"
+        ],
+        "correct": 1,
+        "explanation": "A balanced diet gives you energy."
+      },
+      {
+        "id": "sk1-mcq2",
+        "type": "mcq",
+        "question": "How much daily physical activity is recommended for teens?",
+        "options": [
+          "30 minutes",
+          "45 minutes",
+          "60 minutes",
+          "90 minutes"
+        ],
+        "correct": 2,
+        "explanation": "Teens should do at least 60 minutes of physical activity daily."
+      },
+      {
+        "id": "sk1-mcq3",
+        "type": "mcq",
+        "question": "How many hours of sleep do teenagers need per night?",
+        "options": [
+          "5-6 hours",
+          "6-7 hours",
+          "8-10 hours",
+          "10-12 hours"
+        ],
+        "correct": 2,
+        "explanation": "Teenagers need about 8 to 10 hours of sleep each night."
+      },
+      {
+        "id": "sk1-mcq4",
+        "type": "mcq",
+        "question": "Which of the following can help reduce stress according to the passage?",
+        "options": [
+          "Eating junk food",
+          "Meditation and deep breathing",
+          "Sleeping less",
+          "Drinking soft drinks"
+        ],
+        "correct": 1,
+        "explanation": "Meditation and deep breathing can help you relax."
+      },
+      {
+        "id": "sk1-mcq5",
+        "type": "mcq",
+        "question": "What can lack of sleep affect?",
+        "options": [
+          "Your appetite",
+          "Your immune system",
+          "Your eyesight",
+          "Your height"
+        ],
+        "correct": 1,
+        "explanation": "Lack of sleep can affect your immune system."
+      }
+    ]
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "content": {
+    "theory": {
+      "title": "A Closer Look 1 - Vocabulary & Pronunciation",
+      "sections": [
+        {
+          "heading": "1. Electronic devices and their parts",
+          "content": "<table class='w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-gray-100 dark:bg-gray-800'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Word</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Meaning</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Description</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>smartphone</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>điện thoại thông minh</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>a mobile phone with internet access</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>laptop</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>máy tính xách tay</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>a portable computer</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>tablet</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>máy tính bảng</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>a device with a touchscreen, larger than a phone</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>smartwatch</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>đồng hồ thông minh</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>a wearable device with smart features</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>e-reader</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>máy đọc sách</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>a device for reading e-books</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>headphones</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>tai nghe</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>a device worn over ears for listening</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>speaker</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>loa</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>a device that produces sound</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>drone</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>máy bay không người lái</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>an unmanned aircraft controlled remotely</td></tr></tbody></table>"
+        },
+        {
+          "heading": "2. Pronunciation: Word Stress",
+          "content": "<p><strong>Quy tắc:</strong> Các từ 2 âm tiết thường có trọng âm rơi vào âm tiết thứ nhất đối với danh từ.</p><table class='w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-gray-100 dark:bg-gray-800'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Word</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Stress</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>LAP</strong>top</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˈlæptɒp/</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>TAB</strong>let</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˈtæblət/</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>SMART</strong>phone</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˈsmɑːtfəʊn/</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>down<strong>LOAD</strong></td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˌdaʊnˈləʊd/</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>up<strong>DATE</strong></td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ʌpˈdeɪt/</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>in<strong>STALL</strong></td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ɪnˈstɔːl/</td></tr></tbody></table>"
+        }
+      ]
+    },
+    "exercises": [
+      {
+        "id": "acl1-mcq1",
+        "type": "mcq",
+        "question": "Which device is a portable computer?",
+        "options": [
+          "smartphone",
+          "laptop",
+          "speaker",
+          "drone"
+        ],
+        "correct": 1,
+        "explanation": "Laptop = máy tính xách tay."
+      },
+      {
+        "id": "acl1-mcq2",
+        "type": "mcq",
+        "question": "Which device is wearable?",
+        "options": [
+          "tablet",
+          "e-reader",
+          "smartwatch",
+          "speaker"
+        ],
+        "correct": 2,
+        "explanation": "Smartwatch = đồng hồ thông minh, đeo được."
+      },
+      {
+        "id": "acl1-mcq3",
+        "type": "mcq",
+        "question": "Which device is used for listening to audio privately?",
+        "options": [
+          "speaker",
+          "headphones",
+          "camera",
+          "drone"
+        ],
+        "correct": 1,
+        "explanation": "Headphones = tai nghe."
+      },
+      {
+        "id": "acl1-mcq4",
+        "type": "mcq",
+        "question": "Which word has stress on the first syllable?",
+        "options": [
+          "download",
+          "update",
+          "install",
+          "tablet"
+        ],
+        "correct": 3,
+        "explanation": "TABlet (trọng âm rơi vào âm tiết thứ nhất)."
+      },
+      {
+        "id": "acl1-mcq5",
+        "type": "mcq",
+        "question": "Which word has stress on the second syllable?",
+        "options": [
+          "laptop",
+          "smartphone",
+          "download",
+          "tablet"
+        ],
+        "correct": 2,
+        "explanation": "downLOAD (trọng âm rơi vào âm tiết thứ hai)."
+      },
+      {
+        "id": "acl1-mcq6",
+        "type": "mcq",
+        "question": "A _____ is an unmanned aircraft.",
+        "options": [
+          "drone",
+          "camera",
+          "speaker",
+          "smartwatch"
+        ],
+        "correct": 0,
+        "explanation": "Drone = máy bay không người lái."
+      },
+      {
+        "id": "acl1-mcq7",
+        "type": "mcq",
+        "question": "Which device is specifically designed for reading digital books?",
+        "options": [
+          "smartphone",
+          "e-reader",
+          "tablet",
+          "laptop"
+        ],
+        "correct": 1,
+        "explanation": "E-reader = máy đọc sách điện tử."
+      },
+      {
+        "id": "acl1-mcq8",
+        "type": "mcq",
+        "question": "The word 'install' is stressed on which syllable?",
+        "options": [
+          "First",
+          "Second",
+          "Third",
+          "Fourth"
+        ],
+        "correct": 1,
+        "explanation": "inSTALL - trọng âm rơi vào âm tiết thứ hai."
+      }
+    ]
+  }
+}

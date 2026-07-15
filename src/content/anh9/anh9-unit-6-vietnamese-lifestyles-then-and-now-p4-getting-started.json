@@ -1,0 +1,88 @@
+{
+  "content": {
+    "theory": {
+      "title": "Getting Started - Vietnamese Lifestyles",
+      "sections": [
+        {
+          "heading": "1. Listen and Read",
+          "content": "<p><strong>Dialogue:</strong></p><p><em>Nam: Hi, Lan. You look thoughtful. What's on your mind?</em></p><p><em>Lan: I'm reading about Vietnamese lifestyles in the past and now. It's fascinating!</em></p><p><em>Nam: Really? What's the biggest difference?</em></p><p><em>Lan: I think it's the pace of life. In the past, people lived a slow-paced life in the countryside. They spent time on farming, weaving, and going to traditional markets. Life was simple and peaceful.</em></p><p><em>Nam: That sounds nice. What about modern life?</em></p><p><em>Lan: Now everything is fast-paced. People live in cities, use smartphones, shop online, and spend a lot of time on social media.</em></p><p><em>Nam: So which lifestyle do you prefer?</em></p><p><em>Lan: I enjoy living in a modern city because it's convenient. But I also love visiting my grandparents in the countryside. It helps me relax.</em></p><p><em>Nam: I agree. My grandparents still live in a rural area. They keep many traditional customs. I enjoy learning about them.</em></p><p><em>Lan: That's great! We should preserve our traditions while enjoying modern life.</em></p>"
+        },
+        {
+          "heading": "2. Vocabulary from the dialogue",
+          "content": "<div class='overflow-x-auto'><table class='min-w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-blue-100 dark:bg-blue-900/30'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Word / Phrase</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Phiên âm</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Nghĩa</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Ví dụ</th></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>pace of life</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/peɪs əv laɪf/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>nhịp sống</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>The <strong>pace of life</strong> in the city is fast.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>countryside</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˈkʌntrisaɪd/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>vùng nông thôn</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>I love visiting the <strong>countryside</strong>.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>traditional market</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/trəˈdɪʃənl ˈmɑːkɪt/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>chợ truyền thống</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>People went to <strong>traditional markets</strong> in the past.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>custom</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˈkʌstəm/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>phong tục</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>They keep many traditional <strong>customs</strong>.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>preserve</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/prɪˈzɜːv/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>bảo tồn</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>We should <strong>preserve</strong> our traditions.</td></tr></tbody></table></div>"
+        },
+        {
+          "heading": "3. THIS UNIT INCLUDES",
+          "content": "<ul class='list-disc pl-5 space-y-2'><li><strong>Vocabulary:</strong> Vietnamese lifestyle words (traditions, modern life, changes)</li><li><strong>Grammar:</strong> Verb + to-infinitive, Verb + V-ing</li><li><strong>Skills:</strong> Reading about Vietnamese lifestyles, Speaking about past vs present, Listening about lifestyle changes, Writing about lifestyle changes</li></ul>"
+        }
+      ]
+    },
+    "exercises": [
+      {
+        "id": "gs-mcq1",
+        "type": "mcq",
+        "question": "What is the main topic of Lan and Nam's conversation?",
+        "options": [
+          "Vietnamese food",
+          "Vietnamese lifestyles past and now",
+          "Vietnamese festivals",
+          "Vietnamese schools"
+        ],
+        "correct": 1,
+        "explanation": "They are discussing Vietnamese lifestyles in the past and now."
+      },
+      {
+        "id": "gs-mcq2",
+        "type": "mcq",
+        "question": "In the past, people's lives were _____.",
+        "options": [
+          "fast-paced and stressful",
+          "slow-paced and peaceful",
+          "modern and busy",
+          "urban and crowded"
+        ],
+        "correct": 1,
+        "explanation": "Lan said: 'Life was simple and peaceful' in the past."
+      },
+      {
+        "id": "gs-mcq3",
+        "type": "mcq",
+        "question": "What does Lan enjoy doing in the countryside?",
+        "options": [
+          "online shopping",
+          "using social media",
+          "relaxing and visiting grandparents",
+          "playing video games"
+        ],
+        "correct": 2,
+        "explanation": "Lan said she loves visiting grandparents in the countryside to relax."
+      },
+      {
+        "id": "gs-mcq4",
+        "type": "mcq",
+        "question": "The phrase 'pace of life' means _____.",
+        "options": [
+          "tốc độ đi bộ",
+          "nhịp sống",
+          "chất lượng cuộc sống",
+          "lối sống"
+        ],
+        "correct": 1,
+        "explanation": "pace of life = nhịp sống."
+      },
+      {
+        "id": "gs-mcq5",
+        "type": "mcq",
+        "question": "Which word means 'bảo tồn'?",
+        "options": [
+          "preserve",
+          "change",
+          "develop",
+          "modernize"
+        ],
+        "correct": 0,
+        "explanation": "preserve = bảo tồn."
+      }
+    ]
+  }
+}

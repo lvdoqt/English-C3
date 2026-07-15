@@ -1,0 +1,71 @@
+{
+  "content": {
+    "theory": {
+      "title": "Project: Design a Travel Brochure",
+      "sections": [
+        {
+          "heading": "Project Instructions",
+          "content": "<p><strong>Work in groups. Design a travel brochure about a natural wonder.</strong></p><p><strong>Step 1: Choose a natural wonder</strong></p><ul class='list-disc pl-5 space-y-2'><li>Ha Long Bay (Vietnam)</li><li>The Grand Canyon (USA)</li><li>The Great Barrier Reef (Australia)</li><li>Son Doong Cave (Vietnam)</li><li>Mount Everest (Nepal)</li><li>Or any other natural wonder you like</li></ul><p><strong>Step 2: Research</strong></p><ul class='list-disc pl-5 space-y-2'><li>Where is it located?</li><li>What is it famous for?</li><li>What can visitors do there?</li><li>Why should people visit it?</li></ul><p><strong>Step 3: Design your brochure</strong></p><table class='w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-gray-100 dark:bg-gray-800'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Section</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Content</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Front cover</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Name of the natural wonder + a picture</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Introduction</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Location, size, why it's special</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Activities</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>What tourists can do there</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Travel tips</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Best time to visit, how to get there</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Conclusion</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Why people should visit</td></tr></tbody></table>"
+        },
+        {
+          "heading": "Sample Brochure: Ha Long Bay",
+          "content": "<div class='bg-gray-50 dark:bg-gray-800 p-4 rounded-xl border border-gray-200 dark:border-gray-700 my-3'><p><strong>HA LONG BAY - A NATURAL WONDER</strong></p><p><strong>Location:</strong> Quang Ninh province, Vietnam (170 km from Ha Noi)</p><p><strong>Why visit?</strong> Ha Long Bay is a UNESCO World Heritage Site with over 1,600 limestone islands and caves. The scenery is absolutely breathtaking!</p><p><strong>Activities:</strong></p><ul class='list-disc pl-5'><li>Boat cruise around the bay</li><li>Kayaking and swimming</li><li>Exploring magnificent caves</li><li>Visiting floating villages</li><li>Enjoying fresh seafood</li></ul><p><strong>Best time to visit:</strong> Spring (March-May) and Autumn (September-November)</p><p><strong>How to get there:</strong> Take a bus or car from Ha Noi (3-4 hours)</p><p><strong>Don't miss:</strong> The sunset over the bay - it's truly magical!</p><p>Come and experience the beauty of Ha Long Bay - one of the most spectacular natural wonders in the world!</p></div>"
+        }
+      ]
+    },
+    "exercises": [
+      {
+        "id": "proj-mcq1",
+        "type": "mcq",
+        "question": "What should be included on the front cover of a travel brochure?",
+        "options": [
+          "A long paragraph",
+          "The name of the wonder and a picture",
+          "A list of hotels",
+          "A map of the world"
+        ],
+        "correct": 1,
+        "explanation": "Front cover should have the name and a picture to attract attention."
+      },
+      {
+        "id": "proj-mcq2",
+        "type": "mcq",
+        "question": "When is the best time to visit Ha Long Bay?",
+        "options": [
+          "Summer and winter",
+          "Spring and autumn",
+          "Only summer",
+          "Only winter"
+        ],
+        "correct": 1,
+        "explanation": "Spring (March-May) and Autumn (September-November) are the best times."
+      },
+      {
+        "id": "proj-mcq3",
+        "type": "mcq",
+        "question": "Which of these is NOT an activity mentioned for Ha Long Bay?",
+        "options": [
+          "Boat cruise",
+          "Skiing",
+          "Kayaking",
+          "Exploring caves"
+        ],
+        "correct": 1,
+        "explanation": "Skiing is not possible in Ha Long Bay."
+      },
+      {
+        "id": "proj-mcq4",
+        "type": "mcq",
+        "question": "A travel brochure should include all of the following EXCEPT _____.",
+        "options": [
+          "location information",
+          "activities for visitors",
+          "the writer's personal diary",
+          "travel tips"
+        ],
+        "correct": 2,
+        "explanation": "A travel brochure should not include personal diary entries."
+      }
+    ]
+  }
+}

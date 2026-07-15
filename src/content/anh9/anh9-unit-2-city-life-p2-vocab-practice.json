@@ -1,0 +1,87 @@
+{
+  "content": {
+    "theory": {
+      "title": "Luyện tập từ vựng Unit 2",
+      "sections": [
+        {
+          "heading": "Practice 1: Match the words with their meanings",
+          "content": "<p>Nối từ vựng với nghĩa tiếng Việt tương ứng.</p><div class='bg-yellow-50 dark:bg-yellow-900/20 border-l-4 border-yellow-400 p-4 rounded'><p class='text-sm'><strong>skyscraper</strong> - nhà chọc trời<br><strong>shopping mall</strong> - trung tâm thương mại<br><strong>traffic jam</strong> - kẹt xe<br><strong>air pollution</strong> - ô nhiễm không khí<br><strong>overcrowding</strong> - quá đông đúc<br><strong>convenient</strong> - thuận tiện<br><strong>job opportunities</strong> - cơ hội việc làm<br><strong>get around</strong> - đi lại, di chuyển<br><strong>deal with</strong> - giải quyết<br><strong>keep up with</strong> - theo kịp</p></div>"
+        },
+        {
+          "heading": "Practice 2: Complete the sentences",
+          "content": "<p>Điền từ thích hợp vào chỗ trống.</p><ol class='list-decimal pl-5 space-y-2'><li>A __________ is a very tall building in a city.</li><li>__________ is the system of buses, trains, etc. for people to travel.</li><li>__________ from traffic and factories affects our health.</li><li>The __________ of living in big cities is very high.</li><li>It's easy to __________ in the city by metro or bus.</li><li>We must __________ traffic jams before they get worse.</li></ol><p><strong>Đáp án:</strong> (1) skyscraper, (2) Public transport, (3) Air pollution, (4) cost, (5) get around, (6) deal with</p>"
+        },
+        {
+          "heading": "Practice 3: Word stress",
+          "content": "<p><strong>Quy tắc:</strong> Các từ kết thúc bằng <strong>-ity, -ion, -ic, -ial, -ian</strong> thường có trọng âm rơi vào âm tiết liền trước hậu tố.</p><table class='w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-gray-100 dark:bg-gray-800'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Word</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Stress</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>facility</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>fa<strong>CIL</strong>ity</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>opportunity</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>op<strong>por</strong>TUNity</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>entertainment</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>en<strong>ter</strong>TAINment</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>infrastructure</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>IN</strong>frastructure</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>pollution</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>pol<strong>LU</strong>tion</td></tr></tbody></table>"
+        }
+      ]
+    },
+    "exercises": [
+      {
+        "id": "vp-mcq1",
+        "type": "mcq",
+        "question": "A _____ is a very tall building in a city.",
+        "options": [
+          "skyscraper",
+          "shopping mall",
+          "metro",
+          "suburb"
+        ],
+        "correct": 0,
+        "explanation": "skyscraper = nhà chọc trời"
+      },
+      {
+        "id": "vp-mcq2",
+        "type": "mcq",
+        "question": "_____ is the system of buses, trains, etc. that people use to travel.",
+        "options": [
+          "Traffic jam",
+          "Public transport",
+          "Overcrowding",
+          "Infrastructure"
+        ],
+        "correct": 1,
+        "explanation": "public transport = phương tiện công cộng"
+      },
+      {
+        "id": "vp-mcq3",
+        "type": "mcq",
+        "question": "What is a major problem in big cities?",
+        "options": [
+          "Clean air",
+          "Traffic jams",
+          "Good schools",
+          "Parks"
+        ],
+        "correct": 1,
+        "explanation": "Traffic jam (kẹt xe) is a major problem in big cities."
+      },
+      {
+        "id": "vp-mcq4",
+        "type": "mcq",
+        "question": "The word 'pollution' has stress on which syllable?",
+        "options": [
+          "First",
+          "Second",
+          "Third"
+        ],
+        "correct": 1,
+        "explanation": "pollution → pol<strong>LU</strong>tion, trọng âm rơi vào âm tiết thứ hai."
+      },
+      {
+        "id": "vp-mcq5",
+        "type": "mcq",
+        "question": "Which is an ADVANTAGE of living in a city?",
+        "options": [
+          "Traffic jams",
+          "High cost of living",
+          "Job opportunities",
+          "Noise pollution"
+        ],
+        "correct": 2,
+        "explanation": "Job opportunities (cơ hội việc làm) is an advantage of city life."
+      }
+    ]
+  }
+}

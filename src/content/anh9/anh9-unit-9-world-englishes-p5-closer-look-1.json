@@ -1,0 +1,84 @@
+{
+  "content": {
+    "theory": {
+      "title": "A Closer Look 1 - Vocabulary & Pronunciation",
+      "sections": [
+        {
+          "heading": "1. British vs American English Vocabulary",
+          "content": "<table class='w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-gray-100 dark:bg-gray-800'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>British English</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>American English</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Vietnamese</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>flat</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>apartment</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>căn hộ</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>lift</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>elevator</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>thang máy</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>lorry</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>truck</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>xe tải</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>football</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>soccer</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>bóng đá</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>petrol</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>gas / gasoline</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>xăng</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>autumn</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>fall</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>mùa thu</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>rubbish</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>trash / garbage</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>rác</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>biscuit</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>cookie</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>bánh quy</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>holiday</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>vacation</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>kỳ nghỉ</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>cinema</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>movie theater</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>rạp chiếu phim</td></tr></tbody></table>"
+        },
+        {
+          "heading": "2. Pronunciation: Stress in words ending in -tion, -ic, -ity",
+          "content": "<p><strong>Quy tắc:</strong> Các từ kết thúc bằng <strong>-tion, -ic, -ity, -ial</strong> thường có trọng âm rơi vào âm tiết liền trước hậu tố.</p><table class='w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-gray-100 dark:bg-gray-800'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Word</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Stress</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>international</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>in·ter·<strong>NA</strong>·tion·al</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>pronunciation</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>pro·<strong>NUN</strong>·ci·a·tion</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>communication</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>com·<strong>MU</strong>·ni·ca·tion</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>multilingual</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>mul·ti·<strong>LIN</strong>·gual</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>variety</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>va·<strong>RI</strong>·e·ty</td></tr></tbody></table>"
+        }
+      ]
+    },
+    "exercises": [
+      {
+        "id": "acl1-mcq1",
+        "type": "mcq",
+        "question": "In British English, the word for 'apartment' is _____.",
+        "options": [
+          "flat",
+          "lift",
+          "lorry",
+          "biscuit"
+        ],
+        "correct": 0,
+        "explanation": "BrE: flat = AmE: apartment."
+      },
+      {
+        "id": "acl1-mcq2",
+        "type": "mcq",
+        "question": "In American English, the word for 'petrol' is _____.",
+        "options": [
+          "gas",
+          "oil",
+          "fuel",
+          "diesel"
+        ],
+        "correct": 0,
+        "explanation": "AmE: gas/gasoline = BrE: petrol."
+      },
+      {
+        "id": "acl1-mcq3",
+        "type": "mcq",
+        "question": "The word 'pronunciation' has stress on which syllable?",
+        "options": [
+          "First",
+          "Second",
+          "Third",
+          "Fourth"
+        ],
+        "correct": 1,
+        "explanation": "pro·<strong>NUN</strong>·ci·a·tion, trọng âm rơi vào âm tiết thứ hai."
+      },
+      {
+        "id": "acl1-mcq4",
+        "type": "mcq",
+        "question": "The British say 'rubbish' while Americans say _____.",
+        "options": [
+          "trash",
+          "refuse",
+          "waste",
+          "litter"
+        ],
+        "correct": 0,
+        "explanation": "BrE: rubbish = AmE: trash/garbage."
+      },
+      {
+        "id": "acl1-mcq5",
+        "type": "mcq",
+        "question": "Which word has the stress on the second syllable?",
+        "options": [
+          "variety",
+          "international",
+          "global",
+          "bilingual"
+        ],
+        "correct": 0,
+        "explanation": "va·<strong>RI</strong>·e·ty (trọng âm rơi vào âm tiết thứ hai)."
+      }
+    ]
+  }
+}

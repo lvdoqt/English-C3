@@ -1,0 +1,123 @@
+{
+  "content": {
+    "theory": {
+      "title": "Looking Back - Review",
+      "sections": [
+        {
+          "heading": "1. Vocabulary Review",
+          "content": "<p><strong>Natural wonders:</strong> mountain, volcano, waterfall, canyon, cave, desert, forest, rainforest, glacier, iceberg, coral reef, hot spring</p><p><strong>Geographical features:</strong> peak, summit, cliff, valley, river, lake, ocean, sea, island, peninsula, bay, coast</p><p><strong>Adjectives:</strong> magnificent, spectacular, breathtaking, stunning, impressive, majestic, beautiful, amazing, incredible, enormous, vast, deep</p><p><strong>Actions:</strong> explore, discover, climb, hike, trek, visit, admire, protect, preserve, conserve</p>"
+        },
+        {
+          "heading": "2. Grammar Review",
+          "content": "<p><strong>Reported Yes/No Questions:</strong></p><ul class='list-disc pl-5 space-y-2'><li>S + asked (+ O) + if/whether + S + V (lùi thì)</li><li>Present Simple → Past Simple</li><li>Present Continuous → Past Continuous</li><li>Past Simple → Past Perfect</li><li>will → would</li><li>can → could</li><li>may → might</li><li>Không đảo trợ động từ</li></ul>"
+        }
+      ]
+    },
+    "exercises": [
+      {
+        "id": "lb-mcq1",
+        "type": "mcq",
+        "question": "The Amazon is the largest _____ in the world.",
+        "options": [
+          "desert",
+          "rainforest",
+          "glacier",
+          "mountain"
+        ],
+        "correct": 1,
+        "explanation": "Amazon rainforest = rừng mưa Amazon."
+      },
+      {
+        "id": "lb-mcq2",
+        "type": "mcq",
+        "question": "A _____ is an opening in the Earth's crust that releases lava.",
+        "options": [
+          "volcano",
+          "cave",
+          "canyon",
+          "waterfall"
+        ],
+        "correct": 0,
+        "explanation": "Volcano = núi lửa."
+      },
+      {
+        "id": "lb-mcq3",
+        "type": "mcq",
+        "question": "\"Do you like natural wonders?\" → She asked me _____ I liked natural wonders.",
+        "options": [
+          "that",
+          "if",
+          "what",
+          "where"
+        ],
+        "correct": 1,
+        "explanation": "Yes/No questions dùng 'if' hoặc 'whether'."
+      },
+      {
+        "id": "lb-mcq4",
+        "type": "mcq",
+        "question": "\"Can you climb the mountain?\" → He asked me if I _____ climb the mountain.",
+        "options": [
+          "can",
+          "could",
+          "will",
+          "would"
+        ],
+        "correct": 1,
+        "explanation": "Can → Could trong câu tường thuật."
+      },
+      {
+        "id": "lb-mcq5",
+        "type": "mcq",
+        "question": "Which is NOT a natural wonder?",
+        "options": [
+          "Ha Long Bay",
+          "The Grand Canyon",
+          "A skyscraper",
+          "The Great Barrier Reef"
+        ],
+        "correct": 2,
+        "explanation": "A skyscraper (nhà chọc trời) không phải kỳ quan thiên nhiên."
+      },
+      {
+        "id": "lb-mcq6",
+        "type": "mcq",
+        "question": "\"Did you see the volcano?\" → She asked if I _____ the volcano.",
+        "options": [
+          "see",
+          "saw",
+          "had seen",
+          "have seen"
+        ],
+        "correct": 2,
+        "explanation": "Past Simple → Past Perfect: did see → had seen."
+      },
+      {
+        "id": "lb-mcq7",
+        "type": "mcq",
+        "question": "The word 'magnificent' is closest in meaning to _____.",
+        "options": [
+          "ordinary",
+          "splendid",
+          "terrible",
+          "small"
+        ],
+        "correct": 1,
+        "explanation": "Magnificent = splendid = tráng lệ."
+      },
+      {
+        "id": "lb-mcq8",
+        "type": "mcq",
+        "question": "We should _____ natural wonders for future generations.",
+        "options": [
+          "destroy",
+          "preserve",
+          "ignore",
+          "forget"
+        ],
+        "correct": 1,
+        "explanation": "Preserve = bảo tồn."
+      }
+    ]
+  }
+}

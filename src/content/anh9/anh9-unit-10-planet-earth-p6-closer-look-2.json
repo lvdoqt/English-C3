@@ -1,0 +1,97 @@
+{
+  "content": {
+    "theory": {
+      "title": "A Closer Look 2: Non-defining Relative Clauses",
+      "sections": [
+        {
+          "heading": "Grammar Focus: Non-defining Relative Clauses",
+          "content": "<div class='bg-indigo-50 dark:bg-indigo-900/20 p-4 rounded-lg'><p><strong>Cấu trúc:</strong> Noun/Name, <strong>who/which/whose/where/when</strong> + clause, verb...</p><p><strong>Lưu ý:</strong></p><ul class='list-disc pl-5 space-y-2'><li>Luôn có dấu phẩy</li><li>Không dùng 'that'</li><li>Không bỏ đại từ quan hệ</li><li>Dùng để bổ sung thông tin về danh từ đã được xác định rõ</li></ul></div>"
+        },
+        {
+          "heading": "Examples with Planet Earth theme",
+          "content": "<div class='bg-green-50 dark:bg-green-900/20 p-4 rounded-lg'><ul class='list-disc pl-5 space-y-2'><li>The Earth, <strong>which</strong> is our home, needs our protection.</li><li>Vietnam, <strong>where</strong> I live, is affected by climate change.</li><li>Rainforests, <strong>which</strong> are home to many species, are being destroyed.</li><li>Solar energy, <strong>which</strong> is clean and renewable, is the future.</li><li>My friend, <strong>whose</strong> family runs an eco-farm, teaches me about sustainability.</li></ul></div>"
+        }
+      ]
+    },
+    "exercises": [
+      {
+        "id": "p6-mcq1",
+        "type": "mcq",
+        "question": "The Earth, ______ is our home, needs our protection.",
+        "options": [
+          "who",
+          "which",
+          "that",
+          "where"
+        ],
+        "correct": 1,
+        "explanation": "Non-defining: which cho vật (The Earth)."
+      },
+      {
+        "id": "p6-mcq2",
+        "type": "mcq",
+        "question": "Rainforests, ______ are home to many species, are being destroyed.",
+        "options": [
+          "who",
+          "which",
+          "whose",
+          "where"
+        ],
+        "correct": 1,
+        "explanation": "Non-defining: which cho rainforests."
+      },
+      {
+        "id": "p6-mcq3",
+        "type": "mcq",
+        "question": "Solar energy, ______ is clean, is becoming popular.",
+        "options": [
+          "which",
+          "that",
+          "who",
+          "where"
+        ],
+        "correct": 0,
+        "explanation": "Non-defining: which cho solar energy."
+      },
+      {
+        "id": "p6-mcq4",
+        "type": "mcq",
+        "question": "My uncle, ______ farm uses organic methods, grows healthy food.",
+        "options": [
+          "who",
+          "which",
+          "whose",
+          "where"
+        ],
+        "correct": 2,
+        "explanation": "Non-defining: whose = sở hữu (the farm of my uncle)."
+      },
+      {
+        "id": "p6-mcq5",
+        "type": "mcq",
+        "question": "Can we use 'that' in a non-defining relative clause?",
+        "options": [
+          "Yes, always",
+          "No, never",
+          "Sometimes",
+          "Only for people"
+        ],
+        "correct": 1,
+        "explanation": "Không bao giờ dùng 'that' trong mệnh đề quan hệ không xác định."
+      },
+      {
+        "id": "p6-mcq6",
+        "type": "mcq",
+        "question": "Does a non-defining relative clause need commas?",
+        "options": [
+          "Yes, always",
+          "No, never",
+          "Only at the end",
+          "Only at the start"
+        ],
+        "correct": 0,
+        "explanation": "Non-defining relative clause luôn có dấu phẩy."
+      }
+    ]
+  }
+}

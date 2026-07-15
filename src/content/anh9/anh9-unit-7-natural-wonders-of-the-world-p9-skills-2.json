@@ -1,0 +1,88 @@
+{
+  "content": {
+    "theory": {
+      "title": "Skills 2 - Listening & Writing",
+      "sections": [
+        {
+          "heading": "1. Listening: A natural wonder",
+          "content": "<p><strong>Pre-listening:</strong> What do you know about Son Doong cave in Vietnam?</p><p>Listen to a passage about Son Doong cave and answer the questions.</p><div class='bg-gray-50 dark:bg-gray-800 p-4 rounded-xl border border-gray-200 dark:border-gray-700 my-3'><p><strong>Listening passage:</strong></p><p>Son Doong cave is located in Phong Nha-Ke Bang National Park in Quang Binh province, Vietnam. It was discovered by a local man named Ho Khanh in 1990, but it wasn't explored until 2009. Son Doong is the largest cave in the world. It is over 5 kilometres long, 200 metres high, and 150 metres wide. The cave has its own jungle, river, and climate. Inside, there are giant stalactites and stalagmites that are millions of years old. Also, a huge skylight allows sunlight to enter, creating stunning green scenery. Visitors can take a guided tour, but only a limited number of people are allowed each year. The tour costs about $3,000 per person and lasts for four days. Son Doong is truly one of the most amazing natural wonders in the world.</p></div>"
+        },
+        {
+          "heading": "2. Comprehension Questions",
+          "content": "<ol class='list-decimal pl-5 space-y-2'><li>Where is Son Doong cave located? → <strong>In Phong Nha-Ke Bang National Park, Quang Binh province</strong></li><li>Who discovered Son Doong cave? → <strong>A local man named Ho Khanh</strong></li><li>When was it explored? → <strong>2009</strong></li><li>How long is the cave? → <strong>Over 5 kilometres</strong></li><li>What is special about the cave's interior? → <strong>It has its own jungle, river, and climate</strong></li><li>How much does the tour cost? → <strong>About $3,000 per person</strong></li></ol>"
+        },
+        {
+          "heading": "3. Writing: A paragraph about a natural wonder",
+          "content": "<p><strong>Structure for writing:</strong></p><table class='w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-gray-100 dark:bg-gray-800'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Part</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Content</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>Topic sentence</strong></td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Introduce the natural wonder (name, location)</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>Body</strong></td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Describe its size, features, and what it's famous for</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>Body</strong></td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>What visitors can do there</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>Concluding sentence</strong></td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Why it is important or your opinion about it</td></tr></tbody></table><p class='mt-3'><strong>Sample paragraph:</strong></p><div class='bg-gray-50 dark:bg-gray-800 p-4 rounded-xl border border-gray-200 dark:border-gray-700'><p><em>Ha Long Bay is one of the most beautiful natural wonders in Vietnam. It is located in Quang Ninh province, about 170 kilometres from Ha Noi. The bay features thousands of limestone islands and caves that have been shaped by nature for millions of years. Visitors can take boat cruises, kayak around the islands, and explore magnificent caves. The sunset over the bay is truly breathtaking. Ha Long Bay was recognised as a UNESCO World Heritage Site in 1994. I think everyone should visit this amazing place at least once in their lifetime.</em></p></div>"
+        }
+      ]
+    },
+    "exercises": [
+      {
+        "id": "sk2-mcq1",
+        "type": "mcq",
+        "question": "Where is Son Doong cave located?",
+        "options": [
+          "Quang Ninh province",
+          "Quang Binh province",
+          "Ha Noi",
+          "Da Nang"
+        ],
+        "correct": 1,
+        "explanation": "Son Doong cave is in Phong Nha-Ke Bang National Park, Quang Binh province."
+      },
+      {
+        "id": "sk2-mcq2",
+        "type": "mcq",
+        "question": "Who discovered Son Doong cave?",
+        "options": [
+          "A scientist",
+          "A local man named Ho Khanh",
+          "A group of tourists",
+          "A photographer"
+        ],
+        "correct": 1,
+        "explanation": "A local man named Ho Khanh discovered Son Doong cave in 1990."
+      },
+      {
+        "id": "sk2-mcq3",
+        "type": "mcq",
+        "question": "What is unique about Son Doong cave's interior?",
+        "options": [
+          "It has its own jungle, river, and climate",
+          "It is completely dark",
+          "It is filled with water",
+          "It is very narrow"
+        ],
+        "correct": 0,
+        "explanation": "Son Doong cave has its own jungle, river, and climate inside."
+      },
+      {
+        "id": "sk2-mcq4",
+        "type": "mcq",
+        "question": "How much does a Son Doong cave tour cost?",
+        "options": [
+          "About $1,000",
+          "About $3,000",
+          "About $5,000",
+          "About $10,000"
+        ],
+        "correct": 1,
+        "explanation": "The tour costs about $3,000 per person."
+      },
+      {
+        "id": "sk2-mcq5",
+        "type": "mcq",
+        "question": "In which year was Son Doong cave first explored?",
+        "options": [
+          "1990",
+          "2000",
+          "2009",
+          "2015"
+        ],
+        "correct": 2,
+        "explanation": "Son Doong cave was explored in 2009."
+      }
+    ]
+  }
+}

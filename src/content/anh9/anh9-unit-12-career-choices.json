@@ -14,6 +14,7 @@
       "difficulty_level": "medium",
       "is_published": true,
       "thumbnail_url": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?q=80&w=2670&auto=format&fit=crop",
+      "has_sub_lessons": true,
       "question_types": [
         {
           "id": "vocab-12",
@@ -36,7 +37,7 @@
             },
             {
               "heading": "3. Ngữ pháp (Grammar)",
-              "content": "<h3>Adverb Clauses of Concession, Result, and Reason (Mệnh đề trạng từ chỉ sự nhượng bộ, kết quả và lý do)</h3><p><strong>A. Mệnh đề chỉ sự nhượng bộ (Concession):</strong></p><ul class='list-disc pl-5 space-y-2'><li><strong>although / though / even though:</strong> mặc dù</li><li>Ex: <strong>Although</strong> he is young, he is very talented.</li><li>Ex: She passed the exam <strong>even though</strong> she didn't study much.</li><li><strong>despite / in spite of + N/V-ing:</strong> mặc dù</li><li>Ex: <strong>Despite</strong> the rain, we went out.</li><li>Ex: <strong>In spite of</strong> being tired, she continued working.</li></ul><p><strong>B. Mệnh đề chỉ kết quả (Result):</strong></p><ul class='list-disc pl-5 space-y-2'><li><strong>so...that:</strong> quá...đến nỗi</li><li>Ex: He is <strong>so</strong> smart <strong>that</strong> he can solve any problem.</li><li><strong>such...that:</strong> quá...đến nỗi</li><li>Ex: It was <strong>such</strong> a difficult test <strong>that</strong> no one passed.</li><li><strong>so + adj/adv + that</strong></li><li><strong>such + (a/an) + adj + N + that</strong></li></ul><p><strong>C. Mệnh đề chỉ lý do (Reason):</strong></p><ul class='list-disc pl-5 space-y-2'><li><strong>because / since / as:</strong> bởi vì</li><li>Ex: I chose this career <strong>because</strong> I love helping people.</li><li>Ex: <strong>Since</strong> he is talented, he got the job.</li><li>Ex: <strong>As</strong> she studied hard, she passed the exam.</li><li><strong>because of / due to + N/V-ing:</strong> bởi vì</li><li>Ex: I was late <strong>because of</strong> the traffic.</li><li>Ex: <strong>Due to</strong> his hard work, he succeeded.</li></ul><p><strong>D. So sánh:</strong></p><ul class='list-disc pl-5 space-y-2'><li><strong>although + clause</strong> vs <strong>despite + N/V-ing</strong></li><li>Ex: <strong>Although</strong> it rained, we went out.</li><li>Ex: <strong>Despite</strong> the rain, we went out.</li><li><strong>because + clause</strong> vs <strong>because of + N/V-ing</strong></li><li>Ex: I was late <strong>because</strong> the traffic was heavy.</li><li>Ex: I was late <strong>because of</strong> the heavy traffic.</li></ul>"
+              "content": "<h3>Adverb Clauses of Concession, Result, and Reason (Mệnh đề trạng từ chỉ sự nhượng bộ, kết quả và lý do)</h3><p><strong>A. Mệnh đề chỉ sự nhượng bộ (Concession):</strong></p><ul class='list-disc pl-5 space-y-2'><li><strong>although / though / even though:</strong> mặc dù</li><li>Ex: <strong>Although</strong> he is young, he is very talented.</li><li>Ex: She passed the exam <strong>even though</strong> she didn't study much.</li><li><strong>despite / in spite of + N/V-ing:</strong> mặc dù</li><li>Ex: <strong>Despite</strong> the rain, we went out.</li><li>Ex: <strong>In spite of</strong> being tired, she continued working.</li></ul><p><strong>B. Mệnh đề chỉ kết quả (Result):</strong></p><ul class='list-disc pl-5 space-y-2'><li><strong>so...that:</strong> quá...đến nỗi</li><li>Ex: He is <strong>so</strong> smart <strong>that</strong> he can solve any problem.</li><li><strong>such...that:</strong> quá...đến nỗi</li><li>Ex: It was <strong>such</strong> a difficult test <strong>that</strong> no one passed.</li><li><strong>so + adj/adv + that</strong></li><li><strong>such + (a/an) + adj + N + that</strong></li></ul><p><strong>C. Mệnh đề chỉ lý do (Reason):</strong></p><ul class='list-disc pl-5 space-y-2'><li><strong>because / since / as:</strong> bởi vì</li><li>Ex: I chose this career <strong>because</strong> I love helping people.</li><li>Ex: <strong>Since</strong> he is talented, he got the job.</li><li>Ex: <strong>As</strong> she studied hard, she passed the exam.</li><li><strong>because of / due to + N/V-ing:</strong> bởi vì</li><li>Ex: I was late <strong>because of</strong> the traffic.</li><li>Ex: <strong>Due to</strong> his hard work, he succeeded.</li></ul><p><strong>D. So sánh:</strong></p><ul class='list-disc pl-5 space-y-2'><li><strong>although + clause</strong> vs <strong>despite + N/V-ing</strong></li><li>Ex: <strong>Although</strong> it rained, we went out.</li><li>Ex: <strong>Despite</strong> the rain, we went out.</li></ul>"
             },
             {
               "heading": "4-11. Các phần còn lại",
@@ -139,7 +140,12 @@
             "id": "mcq1",
             "type": "mcq",
             "question": "______ he is young, he is very talented.",
-            "options": ["Although", "Despite", "Because", "So"],
+            "options": [
+              "Although",
+              "Despite",
+              "Because",
+              "So"
+            ],
             "correct": 0,
             "explanation": "although + clause"
           },
@@ -147,7 +153,12 @@
             "id": "mcq2",
             "type": "mcq",
             "question": "______ the rain, we went out.",
-            "options": ["Although", "Despite", "Because", "So"],
+            "options": [
+              "Although",
+              "Despite",
+              "Because",
+              "So"
+            ],
             "correct": 1,
             "explanation": "despite + N"
           },
@@ -155,7 +166,12 @@
             "id": "mcq3",
             "type": "mcq",
             "question": "He is ______ smart that he can solve any problem.",
-            "options": ["so", "such", "very", "too"],
+            "options": [
+              "so",
+              "such",
+              "very",
+              "too"
+            ],
             "correct": 0,
             "explanation": "so + adj + that"
           },
@@ -163,7 +179,12 @@
             "id": "mcq4",
             "type": "mcq",
             "question": "It was ______ a difficult test that no one passed.",
-            "options": ["so", "such", "very", "too"],
+            "options": [
+              "so",
+              "such",
+              "very",
+              "too"
+            ],
             "correct": 1,
             "explanation": "such + a + adj + N + that"
           },
@@ -171,7 +192,12 @@
             "id": "mcq5",
             "type": "mcq",
             "question": "I chose this career ______ I love helping people.",
-            "options": ["although", "despite", "because", "so"],
+            "options": [
+              "although",
+              "despite",
+              "because",
+              "so"
+            ],
             "correct": 2,
             "explanation": "because + clause"
           },
@@ -179,7 +205,12 @@
             "id": "mcq6",
             "type": "mcq",
             "question": "I was late ______ the traffic.",
-            "options": ["although", "despite", "because", "because of"],
+            "options": [
+              "although",
+              "despite",
+              "because",
+              "because of"
+            ],
             "correct": 3,
             "explanation": "because of + N"
           },
@@ -187,7 +218,12 @@
             "id": "mcq7",
             "type": "mcq",
             "question": "______ being tired, she continued working.",
-            "options": ["Although", "Despite", "Because", "So"],
+            "options": [
+              "Although",
+              "Despite",
+              "Because",
+              "So"
+            ],
             "correct": 1,
             "explanation": "despite + V-ing"
           },
@@ -195,7 +231,12 @@
             "id": "mcq8",
             "type": "mcq",
             "question": "______ he studied hard, he passed the exam.",
-            "options": ["Although", "Despite", "Because", "Such"],
+            "options": [
+              "Although",
+              "Despite",
+              "Because",
+              "Such"
+            ],
             "correct": 2,
             "explanation": "because + clause (lý do)"
           },
@@ -203,7 +244,12 @@
             "id": "mcq9",
             "type": "mcq",
             "question": "She works ______ hard that she always succeeds.",
-            "options": ["so", "such", "very", "too"],
+            "options": [
+              "so",
+              "such",
+              "very",
+              "too"
+            ],
             "correct": 0,
             "explanation": "so + adv + that"
           },
@@ -211,99 +257,259 @@
             "id": "mcq10",
             "type": "mcq",
             "question": "______ his hard work, he succeeded.",
-            "options": ["Although", "Despite", "Because", "Because of"],
+            "options": [
+              "Although",
+              "Despite",
+              "Because",
+              "Because of"
+            ],
             "correct": 3,
             "explanation": "because of + N"
           },
           {
-            "id": "msq1",
-            "type": "msq",
-            "question": "Which show concession (nhượng bộ)? (Select all that apply)",
-            "options": ["although", "despite", "because", "so"],
-            "correct": [0, 1],
-            "explanation": "Nhượng bộ: although, despite. because (lý do), so (kết quả)"
+            "id": "mcq11",
+            "type": "mcq",
+            "question": "What does a 'degree' represent?",
+            "options": [
+              "A type of job",
+              "An academic qualification from a university",
+              "A work schedule",
+              "A job interview"
+            ],
+            "correct": 1,
+            "explanation": "A degree is an academic qualification awarded by a university."
           },
           {
-            "id": "msq2",
-            "type": "msq",
-            "question": "Which are followed by a clause? (Select all that apply)",
-            "options": ["although", "despite", "because", "because of"],
-            "correct": [0, 2],
-            "explanation": "Theo sau bởi clause: although, because. despite, because of + N/V-ing"
+            "id": "mcq12",
+            "type": "mcq",
+            "question": "Which skill is most important for teamwork?",
+            "options": [
+              "Communication",
+              "Cooking",
+              "Driving",
+              "Singing"
+            ],
+            "correct": 0,
+            "explanation": "Communication is essential for effective teamwork."
           },
           {
-            "id": "msq3",
-            "type": "msq",
-            "question": "Which sentences are correct? (Select all that apply)",
-            "options": ["Although it rained, we went out.", "Despite the rain, we went out.", "Because of it rained, we stayed home.", "He is so smart that he can solve problems."],
-            "correct": [0, 1, 3],
-            "explanation": "Đúng: although + clause, despite + N, so...that. Sai: because of + clause (phải là 'because')"
+            "id": "mcq13",
+            "type": "mcq",
+            "question": "Choose the correct word: 'She got a ______ in Computer Science.'",
+            "options": [
+              "degree",
+              "salary",
+              "promotion",
+              "internship"
+            ],
+            "correct": 0,
+            "explanation": "A degree in Computer Science is an academic qualification."
           },
           {
-            "id": "sa1",
-            "type": "sa",
-            "question": "Fill in: ______ he is young, he is very talented.",
-            "correct": "Although / Though / Even though",
-            "explanation": "although + clause"
+            "id": "mcq14",
+            "type": "mcq",
+            "question": "What does 'promotion' mean?",
+            "options": [
+              "A salary reduction",
+              "Moving to a higher position",
+              "Losing a job",
+              "Starting a new course"
+            ],
+            "correct": 1,
+            "explanation": "A promotion means moving to a higher position in a company."
           },
           {
-            "id": "sa2",
-            "type": "sa",
-            "question": "Fill in: He is ______ smart ______ he can solve any problem.",
-            "correct": "so, that",
+            "id": "mcq15",
+            "type": "mcq",
+            "question": "______ he worked hard, he didn't get the promotion.",
+            "options": [
+              "Although",
+              "Despite",
+              "Because",
+              "So"
+            ],
+            "correct": 0,
+            "explanation": "Although + clause indicates concession."
+          },
+          {
+            "id": "mcq16",
+            "type": "mcq",
+            "question": "She was ______ a talented candidate ______ everyone was impressed.",
+            "options": [
+              "so / that",
+              "such / that",
+              "very / that",
+              "too / that"
+            ],
+            "correct": 1,
+            "explanation": "such + a + adj + N + that"
+          },
+          {
+            "id": "mcq17",
+            "type": "mcq",
+            "question": "______ he has excellent qualifications, he got the job easily.",
+            "options": [
+              "Although",
+              "Despite",
+              "Since",
+              "So"
+            ],
+            "correct": 2,
+            "explanation": "Since + clause indicates reason."
+          },
+          {
+            "id": "mcq18",
+            "type": "mcq",
+            "question": "He took the job ______ the low salary because he needed experience.",
+            "options": [
+              "although",
+              "despite",
+              "because of",
+              "so"
+            ],
+            "correct": 1,
+            "explanation": "Despite + N (the low salary) indicates concession."
+          },
+          {
+            "id": "mcq19",
+            "type": "mcq",
+            "question": "She was ______ nervous ______ she couldn't speak during the interview.",
+            "options": [
+              "so / that",
+              "such / that",
+              "very / that",
+              "too / that"
+            ],
+            "correct": 0,
             "explanation": "so + adj + that"
           },
           {
-            "id": "sa3",
-            "type": "sa",
-            "question": "Fill in: I was late ______ the traffic.",
-            "correct": "because of / due to",
-            "explanation": "because of/due to + N"
-          },
-          {
-            "id": "sa4",
-            "type": "sa",
-            "question": "Transform: Although it rained, we went out. → ______ the rain, we went out.",
-            "correct": "Despite / In spite of",
-            "explanation": "although + clause → despite + N"
-          },
-          {
-            "id": "essay1",
-            "type": "essay",
-            "question": "Rearrange: Although / he / is / young / , / he / is / talented / very / . / Despite / rain / the / , / went / we / out / .",
-            "sample_answer": "Although he is young, he is very talented. Despite the rain, we went out.",
-            "explanation": "Sắp xếp: although + clause; despite + N"
-          },
-          {
-            "id": "essay2",
-            "type": "essay",
-            "question": "Transform: Although it rained, we went out. → Despite ______.",
-            "sample_answer": "Despite the rain, we went out.",
-            "explanation": "Biến đổi: although + clause → despite + N"
-          },
-          {
-            "id": "essay3",
-            "type": "essay",
-            "question": "Transform: Because the traffic was heavy, I was late. → Because of ______.",
-            "sample_answer": "Because of the heavy traffic, I was late.",
-            "explanation": "Biến đổi: because + clause → because of + N"
-          },
-          {
-            "id": "essay4",
-            "type": "essay",
-            "question": "Rearrange: so / He / is / smart / that / can / he / solve / problem / any / . / such / It / was / difficult / a / test / that / one / no / passed / .",
-            "sample_answer": "He is so smart that he can solve any problem. It was such a difficult test that no one passed.",
-            "explanation": "Sắp xếp: so + adj + that; such + a + adj + N + that"
-          },
-          {
-            "id": "essay5",
-            "type": "essay",
-            "question": "Combine all: Although he is young, he is talented. He works so hard that he succeeds. He chose this career because he loves it. (Keep all three sentences)",
-            "sample_answer": "Although he is young, he is talented. He works so hard that he succeeds. He chose this career because he loves it.",
-            "explanation": "Kết hợp: concession (although), result (so...that), reason (because)"
+            "id": "mcq20",
+            "type": "mcq",
+            "question": "______ his qualifications, he didn't get the job.",
+            "options": [
+              "Although",
+              "Because",
+              "Despite",
+              "So"
+            ],
+            "correct": 2,
+            "explanation": "Despite + N (his qualifications) shows concession."
           }
         ]
-      }
+      },
+      "sub_lessons": [
+        {
+          "id": "p1-vocabulary",
+          "name": "Từ vựng",
+          "slug": "p1-vocabulary",
+          "description": "Danh sách từ vựng Unit 12 về nghề nghiệp, kỹ năng, giáo dục và công việc.",
+          "duration_minutes": 30,
+          "difficulty_level": "easy",
+          "order": 1,
+          "file": "anh9-unit-12-career-choices-p1-vocabulary.json"
+        },
+        {
+          "id": "p2-vocab-practice",
+          "name": "Luyện tập từ vựng",
+          "slug": "p2-vocab-practice",
+          "description": "Bài tập luyện từ vựng về chủ đề nghề nghiệp và kỹ năng.",
+          "duration_minutes": 30,
+          "difficulty_level": "medium",
+          "order": 2,
+          "file": "anh9-unit-12-career-choices-p2-vocab-practice.json"
+        },
+        {
+          "id": "p3-grammar",
+          "name": "Ngữ pháp",
+          "slug": "p3-grammar",
+          "description": "Tổng hợp ngữ pháp Unit 12: Adverb clauses of concession, result, and reason.",
+          "duration_minutes": 30,
+          "difficulty_level": "medium",
+          "order": 3,
+          "file": "anh9-unit-12-career-choices-p3-grammar.json"
+        },
+        {
+          "id": "p4-getting-started",
+          "name": "Getting Started",
+          "slug": "p4-getting-started",
+          "description": "Khởi động - Làm quen với chủ đề Career Choices qua hội thoại và từ vựng.",
+          "duration_minutes": 45,
+          "difficulty_level": "easy",
+          "order": 4,
+          "file": "anh9-unit-12-career-choices-p4-getting-started.json"
+        },
+        {
+          "id": "p5-closer-look-1",
+          "name": "A Closer Look 1",
+          "slug": "p5-closer-look-1",
+          "description": "Nhìn sâu 1 - Từ vựng về nghề nghiệp, kỹ năng và phát âm.",
+          "duration_minutes": 45,
+          "difficulty_level": "medium",
+          "order": 5,
+          "file": "anh9-unit-12-career-choices-p5-closer-look-1.json"
+        },
+        {
+          "id": "p6-closer-look-2",
+          "name": "A Closer Look 2",
+          "slug": "p6-closer-look-2",
+          "description": "Nhìn sâu 2 - Ngữ pháp: Adverb clauses of concession, result, and reason.",
+          "duration_minutes": 45,
+          "difficulty_level": "medium",
+          "order": 6,
+          "file": "anh9-unit-12-career-choices-p6-closer-look-2.json"
+        },
+        {
+          "id": "p7-communication",
+          "name": "Communication",
+          "slug": "p7-communication",
+          "description": "Giao tiếp - Everyday English: Talking about career aspirations and expressing opinions.",
+          "duration_minutes": 45,
+          "difficulty_level": "medium",
+          "order": 7,
+          "file": "anh9-unit-12-career-choices-p7-communication.json"
+        },
+        {
+          "id": "p8-skills-1",
+          "name": "Skills 1",
+          "slug": "p8-skills-1",
+          "description": "Kỹ năng 1 - Đọc về chủ đề career choices và luyện nói về nghề nghiệp tương lai.",
+          "duration_minutes": 45,
+          "difficulty_level": "medium",
+          "order": 8,
+          "file": "anh9-unit-12-career-choices-p8-skills-1.json"
+        },
+        {
+          "id": "p9-skills-2",
+          "name": "Skills 2",
+          "slug": "p9-skills-2",
+          "description": "Kỹ năng 2 - Nghe và viết về nghề nghiệp tương lai.",
+          "duration_minutes": 45,
+          "difficulty_level": "medium",
+          "order": 9,
+          "file": "anh9-unit-12-career-choices-p9-skills-2.json"
+        },
+        {
+          "id": "p10-looking-back",
+          "name": "Looking Back",
+          "slug": "p10-looking-back",
+          "description": "Ôn tập từ vựng và ngữ pháp Unit 12.",
+          "duration_minutes": 45,
+          "difficulty_level": "medium",
+          "order": 10,
+          "file": "anh9-unit-12-career-choices-p10-looking-back.json"
+        },
+        {
+          "id": "p11-project",
+          "name": "Project",
+          "slug": "p11-project",
+          "description": "Dự án - Career Fair Presentation: Thuyết trình về nghề nghiệp mơ ước.",
+          "duration_minutes": 60,
+          "difficulty_level": "hard",
+          "order": 11,
+          "file": "anh9-unit-12-career-choices-p11-project.json"
+        }
+      ]
     }
   ]
 }

@@ -1,0 +1,26 @@
+{
+  "content": {
+    "theory": {
+      "title": "Project: What is good about your community?",
+      "sections": [
+        {
+          "heading": "Project Instructions",
+          "content": "<p><strong>Work in groups. Interview some people about your community and present your findings.</strong></p><p><strong>Step 1: Prepare interview questions</strong></p><ul class='list-disc pl-5 space-y-2'><li>What do you like about our community?</li><li>What facilities are there in our community?</li><li>Who are the community helpers? What do they do?</li><li>What traditional products or specialities does our area have?</li><li>What can we do to improve our community?</li></ul><p><strong>Step 2: Interview</strong></p><ul class='list-disc pl-5 space-y-2'><li>Interview 2-3 people (neighbours, family members, local shopkeepers)</li><li>Take notes of their answers</li></ul><p><strong>Step 3: Prepare your presentation</strong></p><table class='w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-gray-100 dark:bg-gray-800'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Part</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Content</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Introduction</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Name of your community, where it is</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Facilities</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Parks, schools, markets, hospitals, etc.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>People</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Community helpers, neighbours, their roles</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Specialities</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Local food, handicrafts, traditional products</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Conclusion</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Why your community is a great place to live</td></tr></tbody></table>"
+        },
+        {
+          "heading": "Sample Project: My Community",
+          "content": "<div class='bg-gray-50 dark:bg-gray-800 p-4 rounded-xl border border-gray-200 dark:border-gray-700 my-3'><p><strong>What is good about my community?</strong></p><p>I live in a small town in Ha Noi's suburb. Our community has many good things. First, there are good facilities including a park, a swimming pool, and a library. Children can play sports and read books there.</p><p>Second, the people in my community are very friendly. The police officer keeps our streets safe, and the garbage collectors keep the town clean. Our neighbours help each other and get on well with each other.</p><p>Third, my town is famous for traditional pottery. Many tourists visit our craft village to buy beautiful vases and bowls. The skills have been handed down for many generations.</p><p>I love my community because it is peaceful, clean, and friendly. Everyone knows each other and is willing to help. I am proud to live here.</p></div>"
+        }
+      ]
+    },
+    "exercises": [
+      {
+        "id": "proj-essay1",
+        "type": "essay",
+        "question": "Write a paragraph (80-100 words) about what is good about your community. Include: facilities, people (community helpers), traditional products/specialities, and your feelings.",
+        "sample_answer": "I live in a suburb of Ha Noi. Our community has a big park and a modern sports centre. The police officer keeps our neighbourhood safe. The garbage collectors come every morning to keep the streets clean. My town is famous for making beautiful wooden furniture. The artisans are very skilled. They have handed down their craft for many years. I love my community because it is peaceful and the people are friendly and helpful.",
+        "explanation": "Học sinh viết đoạn văn giới thiệu về cộng đồng của mình, bao gồm cơ sở vật chất, con người và đặc sản địa phương."
+      }
+    ]
+  }
+}

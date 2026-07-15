@@ -1,0 +1,84 @@
+{
+  "content": {
+    "theory": {
+      "title": "Luyện tập từ vựng Unit 9",
+      "sections": [
+        {
+          "heading": "Practice 1: Match the words with their meanings",
+          "content": "<p>Nối từ vựng với nghĩa tiếng Việt tương ứng.</p><div class='bg-yellow-50 dark:bg-yellow-900/20 border-l-4 border-yellow-400 p-4 rounded'><p class='text-sm'><strong>British English</strong> - tiếng Anh-Anh<br><strong>American English</strong> - tiếng Anh-Mỹ<br><strong>accent</strong> - giọng điệu<br><strong>dialect</strong> - phương ngữ<br><strong>fluent</strong> - thông thạo<br><strong>native speaker</strong> - người bản ngữ<br><strong>bilingual</strong> - song ngữ<br><strong>lingua franca</strong> - ngôn ngữ chung</p></div>"
+        },
+        {
+          "heading": "Practice 2: Complete the sentences",
+          "content": "<p>Điền từ thích hợp vào chỗ trống.</p><ol class='list-decimal pl-5 space-y-2'><li>British English and __________ have different spellings for some words.</li><li>She speaks with a strong Scottish __________.</li><li>English is used as a __________ in international business.</li><li>She is __________ in three languages: English, French and Spanish.</li><li>Most people in Singapore are __________, speaking English and their mother tongue.</li></ol><p><strong>Đáp án:</strong> (1) American English, (2) accent, (3) lingua franca, (4) fluent, (5) bilingual</p>"
+        }
+      ]
+    },
+    "exercises": [
+      {
+        "id": "vp-mcq1",
+        "type": "mcq",
+        "question": "A person's _____ shows which region they come from when speaking.",
+        "options": [
+          "vocabulary",
+          "accent",
+          "spelling",
+          "grammar"
+        ],
+        "correct": 1,
+        "explanation": "accent = giọng điệu, thể hiện vùng miền của người nói."
+      },
+      {
+        "id": "vp-mcq2",
+        "type": "mcq",
+        "question": "_____ is a regional variety of a language with distinct words and grammar.",
+        "options": [
+          "Dialect",
+          "Accent",
+          "Spelling",
+          "Pronunciation"
+        ],
+        "correct": 0,
+        "explanation": "dialect = phương ngữ, có từ vựng và ngữ pháp riêng."
+      },
+      {
+        "id": "vp-mcq3",
+        "type": "mcq",
+        "question": "A person who speaks two languages fluently is called _____.",
+        "options": [
+          "multilingual",
+          "bilingual",
+          "fluent",
+          "native"
+        ],
+        "correct": 1,
+        "explanation": "bilingual = song ngữ (nói được hai thứ tiếng)."
+      },
+      {
+        "id": "vp-mcq4",
+        "type": "mcq",
+        "question": "English is used as a _____ — a common language among speakers of different languages.",
+        "options": [
+          "dialect",
+          "accent",
+          "lingua franca",
+          "second language"
+        ],
+        "correct": 2,
+        "explanation": "lingua franca = ngôn ngữ chung giữa những người nói các ngôn ngữ khác nhau."
+      },
+      {
+        "id": "vp-mcq5",
+        "type": "mcq",
+        "question": "British English spells 'colour' while American English spells _____.",
+        "options": [
+          "colur",
+          "color",
+          "culor",
+          "coler"
+        ],
+        "correct": 1,
+        "explanation": "colour (BrE) vs color (AmE) – sự khác biệt về chính tả."
+      }
+    ]
+  }
+}

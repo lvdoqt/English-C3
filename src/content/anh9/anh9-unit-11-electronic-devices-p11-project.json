@@ -1,0 +1,18 @@
+{
+  "content": {
+    "theory": {
+      "title": "Project: Review a Gadget",
+      "sections": [
+        {
+          "heading": "Project Instructions",
+          "content": "<p><strong>Work in groups. Choose an electronic device and write a review.</strong></p><p><strong>Step 1: Choose a device</strong></p><ul class='list-disc pl-5 space-y-2'><li>Smartphone, tablet, laptop, smartwatch, e-reader, headphones, speaker, camera</li><li>Choose a device you own or know well</li></ul><p><strong>Step 2: Research the features</strong></p><ul class='list-disc pl-5 space-y-2'><li>Screen size, resolution, battery life, processor, storage, camera quality</li><li>Special features (water resistance, wireless charging, etc.)</li></ul><p><strong>Step 3: Write your review</strong></p><table class='w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-gray-100 dark:bg-gray-800'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Part</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Content</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Introduction</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Name of the device, what it is</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Design</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Appearance, colour, weight, materials</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Features</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Key features and performance</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Pros and Cons</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>What you like and dislike</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Recommendation</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Who should buy it, use suggest/advise/recommend</td></tr></tbody></table>"
+        },
+        {
+          "heading": "Sample Project: My Gadget Review",
+          "content": "<div class='bg-gray-50 dark:bg-gray-800 p-4 rounded-xl border border-gray-200 dark:border-gray-700 my-3'><p><strong>My Review of the iPhone 15</strong></p><p>I want to review my iPhone 15. It is a smartphone with a 6.1-inch Super Retina XDR display. The design is sleek with an aluminium frame and a colour-infused glass back.</p><p>The camera is amazing - it has a 48MP main camera that takes stunning photos. The A16 Bionic chip makes everything fast and smooth. The battery lasts all day with moderate use.</p><p><strong>Pros:</strong> Great camera, fast performance, long battery life, bright display.</p><p><strong>Cons:</strong> Expensive, charger not included in the box.</p><p>I recommend this phone for people who love photography and want a reliable smartphone. If you're looking for a high-quality phone, I suggest buying the iPhone 15.</p></div>"
+        }
+      ]
+    },
+    "exercises": []
+  }
+}

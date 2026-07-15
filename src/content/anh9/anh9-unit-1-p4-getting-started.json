@@ -1,0 +1,88 @@
+{
+  "content": {
+    "theory": {
+      "title": "Getting Started - Local Community",
+      "sections": [
+        {
+          "heading": "1. Listen and Read",
+          "content": "<p><strong>Dialogue:</strong></p><p><em>Ann: Hi, Mi. Long time no see. How're you doing?</em></p><p><em>Mi: I'm fine, thanks. By the way, we moved to a new house in a suburb last month.</em></p><p><em>Ann: Oh, that's why I haven't seen you in the Reading Club very often.</em></p><p><em>Mi: Yes. We're still busy moving in, you know.</em></p><p><em>Ann: How's your new neighbourhood?</em></p><p><em>Mi: It's much bigger than our old one. The streets are wider, and there are fewer people.</em></p><p><em>Ann: What about the facilities?</em></p><p><em>Mi: It has all the things we need: shopping malls, parks, and hospitals. And there's a craft village near our house.</em></p><p><em>Ann: Great! How're your new neighbours?</em></p><p><em>Mi: They're nice. Last Sunday when I was looking for the way to the bus station, a lady came and showed me the way. I think we will get on with them.</em></p><p><em>Ann: That reminds me of the time our family moved to Viet Nam. We didn't know where to buy stuff for our house, and the new neighbours in the community gave us useful advice. I guess you like your new place.</em></p><p><em>Mi: Sure. I really love where I live now.</em></p>"
+        },
+        {
+          "heading": "2. Vocabulary from the dialogue",
+          "content": "<div class='overflow-x-auto'><table class='min-w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-blue-100 dark:bg-blue-900/30'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Word / Phrase</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Phiên âm</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Nghĩa</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Ví dụ</th></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>suburb</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˈsʌbɜːb/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>vùng ngoại ô</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>They moved to a <strong>suburb</strong> of Ha Noi.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>facilities</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/fəˈsɪləti/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>cơ sở vật chất, tiện ích</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>The park has good sports <strong>facilities</strong>.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>craft village</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/krɑːft ˈvɪlɪdʒ/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>làng nghề thủ công</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>There's a <strong>craft village</strong> near my house.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>get on with</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ɡet ɒn wɪð/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>hòa thuận với</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>I <strong>get on with</strong> my neighbours.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>remind of</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/rɪˈmaɪnd ɒv/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>gợi nhớ</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>That <strong>reminds</strong> me <strong>of</strong> my childhood.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>community</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/kəˈmjuːnəti/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>cộng đồng</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>The <strong>community</strong> is very friendly.</td></tr></tbody></table></div>"
+        },
+        {
+          "heading": "3. THIS UNIT INCLUDES",
+          "content": "<ul class='list-disc pl-5 space-y-2'><li><strong>Vocabulary:</strong> Community helpers, Traditional handicrafts</li><li><strong>Grammar:</strong> Question words before to-infinitives, Phrasal verbs</li><li><strong>Skills:</strong> Reading about special products in some areas, Giving a short presentation about a speciality, Listening about a community helper, Writing a paragraph about a community helper</li></ul>"
+        }
+      ]
+    },
+    "exercises": [
+      {
+        "id": "gs-mcq1",
+        "type": "mcq",
+        "question": "Mi's family moved to a new house in a ____ last month.",
+        "options": [
+          "city centre",
+          "suburb",
+          "village",
+          "town"
+        ],
+        "correct": 1,
+        "explanation": "Mi said: 'we moved to a new house in a suburb last month.'"
+      },
+      {
+        "id": "gs-mcq2",
+        "type": "mcq",
+        "question": "What does Mi say about her new neighbourhood?",
+        "options": [
+          "It's smaller than the old one.",
+          "The streets are wider.",
+          "There are more people.",
+          "It has fewer facilities."
+        ],
+        "correct": 1,
+        "explanation": "Mi said: 'The streets are wider, and there are fewer people.'"
+      },
+      {
+        "id": "gs-mcq3",
+        "type": "mcq",
+        "question": "What is near Mi's new house?",
+        "options": [
+          "A shopping mall",
+          "A park",
+          "A craft village",
+          "A hospital"
+        ],
+        "correct": 2,
+        "explanation": "Mi said: 'And there's a craft village near our house.'"
+      },
+      {
+        "id": "gs-mcq4",
+        "type": "mcq",
+        "question": "A _____ is an area outside the centre of a city.",
+        "options": [
+          "suburb",
+          "community",
+          "facility",
+          "craft village"
+        ],
+        "correct": 0,
+        "explanation": "suburb = vùng ngoại ô"
+      },
+      {
+        "id": "gs-mcq5",
+        "type": "mcq",
+        "question": "The phrase 'get on with' means _____.",
+        "options": [
+          "to continue doing something",
+          "to have a good relationship with someone",
+          "to leave a place",
+          "to start something"
+        ],
+        "correct": 1,
+        "explanation": "get on with = hòa thuận với ai"
+      }
+    ]
+  }
+}

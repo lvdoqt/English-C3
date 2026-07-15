@@ -175,16 +175,18 @@ export function getAllLessons(): Lesson[] {
       const lessonFile: LessonFile = JSON.parse(fileContent);
 
       if (lessonFile.lessons && Array.isArray(lessonFile.lessons)) {
-        // Extract subject id from path (e.g. .../content/ly/10/...)
-        // Assumes structure src/content/{subject_id}/{grade}/file.json
+        // Directory format: {subject_id}{grade} (e.g. "anh9", "toan10")
         const relativePath = path.relative(CONTENT_DIR, filePath);
         const pathParts = relativePath.split(path.sep);
 
         let subjectSlug = '';
         let subjectName = '';
 
+        let gradeId = '';
         if (pathParts.length >= 2) {
-          const subjectId = pathParts[0];
+          const dirName = pathParts[0];
+          const subjectId = dirName.replace(/\d+$/, '');
+          gradeId = (dirName.match(/\d+$/) || [''])[0];
           const subject = subjects.find(s => s.id === subjectId);
           if (subject) {
             subjectSlug = subject.slug;
@@ -219,6 +221,7 @@ export function getAllLessons(): Lesson[] {
               ...l,
               // Inject context
               conf_subject: subjectName || lessonFile.subject, // Fallback to file's subject string
+              conf_grade: gradeId,
               slug: subjectSlug,
               subject_slug: subjectSlug,
               lastModified: fs.statSync(filePath).mtime.toISOString()

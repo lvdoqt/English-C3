@@ -1,0 +1,149 @@
+{
+  "content": {
+    "theory": {
+      "title": "Looking Back - Review",
+      "sections": [
+        {
+          "heading": "1. Vocabulary Review",
+          "content": "<p><strong>Past lifestyle words:</strong> traditional, rural, agricultural, handmade, peaceful, slow-paced, farming, weaving, pottery, folk games, traditional market</p><p><strong>Modern lifestyle words:</strong> modern, urban, industrial, technological, convenient, fast-paced, stressful, shopping mall, cinema, internet, smartphone, social media, online shopping</p><p><strong>Verbs for changes:</strong> change, develop, improve, modernize, transform, evolve, progress, advance</p>"
+        },
+        {
+          "heading": "2. Grammar Review",
+          "content": "<p><strong>Verb + to-infinitive:</strong></p><ul class='list-disc pl-5 space-y-2'><li>want, need, would like, plan, decide, hope, expect, promise, agree, refuse, offer, manage, fail, learn, try</li><li><em>Ex:</em> I want <strong>to learn</strong> English.</li></ul><p><strong>Verb + V-ing:</strong></p><ul class='list-disc pl-5 space-y-2'><li>enjoy, love, like, prefer, hate, dislike, mind, avoid, finish, stop, keep, practice, suggest, consider, miss</li><li><em>Ex:</em> I enjoy <strong>reading</strong> books.</li></ul><p><strong>Special verbs (different meanings):</strong></p><ul class='list-disc pl-5 space-y-2'><li>remember + to V (nhớ phải làm) vs remember + V-ing (nhớ đã làm)</li><li>forget + to V (quên làm) vs forget + V-ing (quên đã làm)</li><li>stop + to V (dừng lại để làm) vs stop + V-ing (bỏ hẳn việc gì)</li><li>try + to V (cố gắng làm) vs try + V-ing (thử làm)</li></ul>"
+        }
+      ]
+    },
+    "exercises": [
+      {
+        "id": "lb-mcq1",
+        "type": "mcq",
+        "question": "My grandfather wants ______ me about traditional farming.",
+        "options": [
+          "teach",
+          "to teach",
+          "teaching",
+          "taught"
+        ],
+        "correct": 1,
+        "explanation": "want + to V"
+      },
+      {
+        "id": "lb-mcq2",
+        "type": "mcq",
+        "question": "I enjoy ______ folk songs with my grandmother.",
+        "options": [
+          "sing",
+          "to sing",
+          "singing",
+          "sang"
+        ],
+        "correct": 2,
+        "explanation": "enjoy + V-ing"
+      },
+      {
+        "id": "lb-mcq3",
+        "type": "mcq",
+        "question": "We should avoid ______ too much time on social media.",
+        "options": [
+          "spend",
+          "to spend",
+          "spending",
+          "spent"
+        ],
+        "correct": 2,
+        "explanation": "avoid + V-ing"
+      },
+      {
+        "id": "lb-mcq4",
+        "type": "mcq",
+        "question": "Remember ______ the lights before leaving.",
+        "options": [
+          "turn off",
+          "to turn off",
+          "turning off",
+          "turned off"
+        ],
+        "correct": 1,
+        "explanation": "remember + to V = nhớ phải làm (chưa làm)"
+      },
+      {
+        "id": "lb-mcq5",
+        "type": "mcq",
+        "question": "My parents decided ______ to the countryside at weekends.",
+        "options": [
+          "go",
+          "to go",
+          "going",
+          "went"
+        ],
+        "correct": 1,
+        "explanation": "decide + to V"
+      },
+      {
+        "id": "lb-mcq6",
+        "type": "mcq",
+        "question": "Which word describes life in the countryside?",
+        "options": [
+          "urban",
+          "industrial",
+          "rural",
+          "technological"
+        ],
+        "correct": 2,
+        "explanation": "rural = thuộc nông thôn."
+      },
+      {
+        "id": "lb-mcq7",
+        "type": "mcq",
+        "question": "In the past, children played _____.",
+        "options": [
+          "video games",
+          "folk games",
+          "online games",
+          "mobile games"
+        ],
+        "correct": 1,
+        "explanation": "Folk games were popular in the past."
+      },
+      {
+        "id": "lb-mcq8",
+        "type": "mcq",
+        "question": "She suggested ______ to the traditional market.",
+        "options": [
+          "go",
+          "to go",
+          "going",
+          "went"
+        ],
+        "correct": 2,
+        "explanation": "suggest + V-ing"
+      },
+      {
+        "id": "lb-mcq9",
+        "type": "mcq",
+        "question": "My brother tried ______ the computer but it didn't work.",
+        "options": [
+          "fix",
+          "to fix",
+          "fixing",
+          "fixed"
+        ],
+        "correct": 1,
+        "explanation": "try + to V = cố gắng làm"
+      },
+      {
+        "id": "lb-mcq10",
+        "type": "mcq",
+        "question": "He stopped ______ fast food because he wanted to be healthier.",
+        "options": [
+          "eat",
+          "to eat",
+          "eating",
+          "eats"
+        ],
+        "correct": 2,
+        "explanation": "stop + V-ing = bỏ hẳn việc gì"
+      }
+    ]
+  }
+}

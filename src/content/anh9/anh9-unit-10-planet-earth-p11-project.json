@@ -1,0 +1,84 @@
+{
+  "content": {
+    "theory": {
+      "title": "Project: Environmental Campaign",
+      "sections": [
+        {
+          "heading": "Project Task: Create an Environmental Campaign",
+          "content": "<div class='bg-green-50 dark:bg-green-900/20 p-6 rounded-xl'><p class='font-semibold text-lg mb-3'>🌍 Project: Design a campaign to protect Planet Earth</p><p><strong>Instructions:</strong> Work in groups to create a campaign that raises awareness about an environmental issue. Your campaign should include:</p><ol class='list-decimal pl-5 space-y-3 mt-3'><li><strong>Choose an issue:</strong> Pick one environmental problem (plastic pollution, global warming, deforestation, etc.)</li><li><strong>Campaign name:</strong> Create a catchy name and slogan for your campaign</li><li><strong>Actions:</strong> List 3-5 specific actions people can take</li><li><strong>Poster:</strong> Design a poster with images and key messages</li><li><strong>Presentation:</strong> Present your campaign to the class using non-defining relative clauses</li></ol></div>"
+        },
+        {
+          "heading": "Useful Language for Presentations",
+          "content": "<div class='bg-blue-50 dark:bg-blue-900/20 p-4 rounded-lg'><p><strong>Example presentation using non-defining clauses:</strong></p><p>'Our campaign, which is called <strong>Clean Ocean</strong>, focuses on reducing plastic waste. Plastic pollution, which harms marine life, is a serious problem. Our school, where we spend most of our time, is the perfect place to start. We encourage everyone, who can make a difference, to join us.'</p></div>"
+        }
+      ]
+    },
+    "exercises": [
+      {
+        "id": "p11-mcq1",
+        "type": "mcq",
+        "question": "What is the first step in creating an environmental campaign?",
+        "options": [
+          "design a poster",
+          "choose an issue",
+          "make a slogan",
+          "present to class"
+        ],
+        "correct": 1,
+        "explanation": "Bước đầu tiên là chọn một vấn đề môi trường."
+      },
+      {
+        "id": "p11-mcq2",
+        "type": "mcq",
+        "question": "Complete: 'Our campaign, ______ is called Clean Ocean, focuses on plastic waste.'",
+        "options": [
+          "who",
+          "which",
+          "whose",
+          "where"
+        ],
+        "correct": 1,
+        "explanation": "Non-defining: which cho vật (our campaign)."
+      },
+      {
+        "id": "p11-mcq3",
+        "type": "mcq",
+        "question": "What should your campaign include according to the instructions?",
+        "options": [
+          "a song",
+          "a poster",
+          "a video",
+          "a website"
+        ],
+        "correct": 1,
+        "explanation": "The campaign should include a poster with images and key messages."
+      },
+      {
+        "id": "p11-mcq4",
+        "type": "mcq",
+        "question": "How many specific actions should your campaign list?",
+        "options": [
+          "1-2",
+          "3-5",
+          "6-10",
+          "as many as possible"
+        ],
+        "correct": 1,
+        "explanation": "The instruction says to list 3-5 specific actions."
+      },
+      {
+        "id": "p11-mcq5",
+        "type": "mcq",
+        "question": "What grammar structure should you use in your presentation?",
+        "options": [
+          "defining relative clauses",
+          "non-defining relative clauses",
+          "passive voice",
+          "conditional sentences"
+        ],
+        "correct": 1,
+        "explanation": "The project requires using non-defining relative clauses in the presentation."
+      }
+    ]
+  }
+}

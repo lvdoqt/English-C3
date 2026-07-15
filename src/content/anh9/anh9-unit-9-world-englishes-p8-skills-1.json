@@ -1,0 +1,84 @@
+{
+  "content": {
+    "theory": {
+      "title": "Skills 1 - Reading & Speaking",
+      "sections": [
+        {
+          "heading": "1. Reading: English Around the World",
+          "content": "<p><strong>Read the passage and answer the questions:</strong></p><div class='bg-gray-50 dark:bg-gray-800 p-4 rounded-lg'><p>English is spoken by approximately 1.5 billion people worldwide, making it the most widely used language in the world. However, only about 375 million people speak English as their first language (native speakers). The rest speak it as a second or foreign language.</p><p>English has many varieties around the world. British English, American English, and Australian English are well-known varieties. In addition, many countries in Asia and Africa have developed their own varieties, such as Indian English, Singapore English, and Nigerian English. Each variety has its own unique accent, vocabulary, and sometimes grammar.</p><p>Today, English serves as a global lingua franca in business, science, aviation, and the internet. It connects people from different cultures and helps them communicate with each other.</p></div><p><strong>Comprehension questions:</strong></p><ol class='list-decimal pl-5 space-y-2'><li>How many people speak English worldwide?</li><li>How many people speak English as their first language?</li><li>Name three well-known varieties of English.</li><li>What is the role of English in business and science?</li></ol>"
+        },
+        {
+          "heading": "2. Speaking: Discuss Language Learning",
+          "content": "<p><strong>Work in pairs. Discuss the following questions:</strong></p><ul class='list-disc pl-5 space-y-2'><li>Why is English important for you?</li><li>Which variety of English would you like to learn more about? Why?</li><li>What do you find easy/difficult about learning English?</li><li>How do you practice your English skills?</li></ul>"
+        }
+      ]
+    },
+    "exercises": [
+      {
+        "id": "sk1-mcq1",
+        "type": "mcq",
+        "question": "Approximately how many people speak English worldwide?",
+        "options": [
+          "375 million",
+          "1 billion",
+          "1.5 billion",
+          "2 billion"
+        ],
+        "correct": 2,
+        "explanation": "According to the passage, English is spoken by about 1.5 billion people worldwide."
+      },
+      {
+        "id": "sk1-mcq2",
+        "type": "mcq",
+        "question": "English serves as a global _____ in business and science.",
+        "options": [
+          "dialect",
+          "accent",
+          "lingua franca",
+          "first language"
+        ],
+        "correct": 2,
+        "explanation": "English serves as a global lingua franca in business, science, aviation, and the internet."
+      },
+      {
+        "id": "sk1-mcq3",
+        "type": "mcq",
+        "question": "Which of the following is mentioned as an Asian variety of English?",
+        "options": [
+          "Scottish English",
+          "Nigerian English",
+          "Singapore English",
+          "Canadian English"
+        ],
+        "correct": 2,
+        "explanation": "Singapore English is mentioned as a variety developed in Asia."
+      },
+      {
+        "id": "sk1-mcq4",
+        "type": "mcq",
+        "question": "How many native English speakers are there approximately?",
+        "options": [
+          "375 million",
+          "1.5 billion",
+          "500 million",
+          "750 million"
+        ],
+        "correct": 0,
+        "explanation": "About 375 million people speak English as their first language."
+      },
+      {
+        "id": "sk1-mcq5",
+        "type": "mcq",
+        "question": "The passage suggests that English _____.",
+        "options": [
+          "is only spoken in the UK and US",
+          "connects people from different cultures",
+          "is becoming less popular",
+          "has only one standard form"
+        ],
+        "correct": 1,
+        "explanation": "The passage says English 'connects people from different cultures and helps them communicate.'"
+      }
+    ]
+  }
+}

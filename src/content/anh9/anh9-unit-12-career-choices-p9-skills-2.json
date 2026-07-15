@@ -1,0 +1,84 @@
+{
+  "content": {
+    "theory": {
+      "title": "Skills 2 - Listening & Writing",
+      "sections": [
+        {
+          "heading": "1. Listening: A talk about future career",
+          "content": "<p>Listen to a talk about career choices. Fill in each blank with no more than TWO words.</p><table class='w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-gray-100 dark:bg-gray-800'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Speaker</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Career Choice</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Reason</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Skill Needed</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Minh</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Software (1) _____</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Loves (2) _____</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Problem-(3) _____</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Lan</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>(4) _____</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Loves helping (5) _____</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Communication</td></tr></tbody></table><p><strong>Answers:</strong> (1) Engineer/Developer, (2) computers/technology, (3) solving, (4) Doctor/Nurse, (5) people</p>"
+        },
+        {
+          "heading": "2. Writing: Write about your future career",
+          "content": "<p><strong>Write a short paragraph (80-100 words) about your future career. Include:</strong></p><ul class='list-disc pl-5 space-y-2'><li>What career you want to pursue</li><li>Why you chose this career (using because/since/as)</li><li>What skills/qualifications you need</li><li>What challenges you might face (using although/despite)</li></ul><p><strong>Sample:</strong></p><p><em>I want to become a graphic designer because I love art and creativity. Since I was a child, I have enjoyed drawing and designing. I need to develop my creativity and learn design software. Although the field is competitive, I believe I can succeed with hard work.</em></p>"
+        }
+      ]
+    },
+    "exercises": [
+      {
+        "id": "sk2-mcq1",
+        "type": "mcq",
+        "question": "What career does Minh want to pursue according to the listening?",
+        "options": [
+          "Software developer",
+          "Doctor",
+          "Teacher",
+          "Pilot"
+        ],
+        "correct": 0,
+        "explanation": "Minh wants to become a software engineer/developer."
+      },
+      {
+        "id": "sk2-mcq2",
+        "type": "mcq",
+        "question": "What skill does Minh need for his career?",
+        "options": [
+          "Cooking",
+          "Problem-solving",
+          "Driving",
+          "Singing"
+        ],
+        "correct": 1,
+        "explanation": "Minh needs problem-solving skills."
+      },
+      {
+        "id": "sk2-mcq3",
+        "type": "mcq",
+        "question": "Why does Lan choose a career in medicine?",
+        "options": [
+          "Because of high salary",
+          "Because she loves helping people",
+          "Because it's easy",
+          "Because her parents forced her"
+        ],
+        "correct": 1,
+        "explanation": "Lan chose medicine because she loves helping people."
+      },
+      {
+        "id": "sk2-mcq4",
+        "type": "mcq",
+        "question": "Complete: 'I want to become a designer _____ I love creativity.'",
+        "options": [
+          "although",
+          "despite",
+          "because",
+          "so"
+        ],
+        "correct": 2,
+        "explanation": "because + clause gives the reason."
+      },
+      {
+        "id": "sk2-mcq5",
+        "type": "mcq",
+        "question": "Complete: '_____ the field is competitive, I believe I can succeed.'",
+        "options": [
+          "Although",
+          "Despite",
+          "Because",
+          "So"
+        ],
+        "correct": 0,
+        "explanation": "Although + clause indicates concession."
+      }
+    ]
+  }
+}

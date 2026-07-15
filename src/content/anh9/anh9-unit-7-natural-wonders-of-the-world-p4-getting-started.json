@@ -1,0 +1,88 @@
+{
+  "content": {
+    "theory": {
+      "title": "Getting Started - Natural Wonders of the World",
+      "sections": [
+        {
+          "heading": "1. Listen and Read",
+          "content": "<p><strong>Dialogue:</strong></p><p><em>Tom: Hi, Linh. I heard you went to Ha Long Bay last weekend. How was it?</em></p><p><em>Linh: It was amazing! Ha Long Bay is one of the most beautiful natural wonders I've ever seen.</em></p><p><em>Tom: Really? What did you do there?</em></p><p><em>Linh: We took a boat cruise around the bay, visited some caves, and kayaked near the limestone islands. The scenery was breathtaking!</em></p><p><em>Tom: Sounds fantastic! Did you take any photos?</em></p><p><em>Linh: Yes, I took hundreds! The sunset over the bay was magnificent.</em></p><p><em>Tom: I'd love to visit Ha Long Bay someday. Is it far from Ha Noi?</em></p><p><em>Linh: It's about 170 kilometres east of Ha Noi. You can take a bus or a car. It takes around 3-4 hours.</em></p><p><em>Tom: Thanks for the information. I'll ask my parents if I can go there next summer.</em></p>"
+        },
+        {
+          "heading": "2. Vocabulary from the dialogue",
+          "content": "<div class='overflow-x-auto'><table class='min-w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-blue-100 dark:bg-blue-900/30'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Word / Phrase</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Phiên âm</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Nghĩa</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Ví dụ</th></tr></thead><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>natural wonder</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˈnætʃrəl ˈwʌndə(r)/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>kỳ quan thiên nhiên</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Ha Long Bay is a <strong>natural wonder</strong>.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>boat cruise</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/bəʊt kruːz/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>du thuyền</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>We took a <strong>boat cruise</strong>.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>kayak</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˈkaɪæk/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>chèo thuyền kayak</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>We <strong>kayaked</strong> around the islands.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>limestone</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˈlaɪmstəʊn/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>đá vôi</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>The <strong>limestone</strong> islands are beautiful.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>scenery</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˈsiːnəri/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>phong cảnh</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>The <strong>scenery</strong> was breathtaking.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>magnificent</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/mæɡˈnɪfɪsənt/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>tráng lệ</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>The sunset was <strong>magnificent</strong>.</td></tr></tbody></table>"
+        },
+        {
+          "heading": "3. THIS UNIT INCLUDES",
+          "content": "<ul class='list-disc pl-5 space-y-2'><li><strong>Vocabulary:</strong> Natural wonders, geographical features</li><li><strong>Grammar:</strong> Reported Yes/No questions</li><li><strong>Skills:</strong> Reading about natural wonders, Talking about natural wonders, Listening about a natural wonder, Writing a paragraph about a natural wonder</li></ul>"
+        }
+      ]
+    },
+    "exercises": [
+      {
+        "id": "gs-mcq1",
+        "type": "mcq",
+        "question": "Where did Linh go last weekend?",
+        "options": [
+          "Sa Pa",
+          "Ha Long Bay",
+          "Da Lat",
+          "Nha Trang"
+        ],
+        "correct": 1,
+        "explanation": "Linh said she went to Ha Long Bay."
+      },
+      {
+        "id": "gs-mcq2",
+        "type": "mcq",
+        "question": "What did Linh think about Ha Long Bay?",
+        "options": [
+          "It was boring.",
+          "It was amazing.",
+          "It was crowded.",
+          "It was expensive."
+        ],
+        "correct": 1,
+        "explanation": "Linh said: 'Ha Long Bay is one of the most beautiful natural wonders I've ever seen.'"
+      },
+      {
+        "id": "gs-mcq3",
+        "type": "mcq",
+        "question": "How far is Ha Long Bay from Ha Noi?",
+        "options": [
+          "About 100 km",
+          "About 170 km",
+          "About 200 km",
+          "About 250 km"
+        ],
+        "correct": 1,
+        "explanation": "It's about 170 kilometres east of Ha Noi."
+      },
+      {
+        "id": "gs-mcq4",
+        "type": "mcq",
+        "question": "Which activity did Linh NOT mention doing at Ha Long Bay?",
+        "options": [
+          "Boat cruise",
+          "Kayaking",
+          "Swimming",
+          "Visiting caves"
+        ],
+        "correct": 2,
+        "explanation": "Linh mentioned boat cruise, kayaking, and visiting caves, but not swimming."
+      },
+      {
+        "id": "gs-mcq5",
+        "type": "mcq",
+        "question": "The word 'breathtaking' in the dialogue means _____.",
+        "options": [
+          "very boring",
+          "extremely beautiful",
+          "quite scary",
+          "very tiring"
+        ],
+        "correct": 1,
+        "explanation": "Breathtaking = ngoạn mục, đẹp đến nghẹt thở."
+      }
+    ]
+  }
+}

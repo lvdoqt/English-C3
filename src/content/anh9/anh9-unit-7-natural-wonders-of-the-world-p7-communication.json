@@ -1,0 +1,75 @@
+{
+  "content": {
+    "theory": {
+      "title": "Communication - Everyday English",
+      "sections": [
+        {
+          "heading": "1. Everyday English: Asking about places",
+          "content": "<p><strong>Asking for information (Hỏi thông tin):</strong></p><ul class='list-disc pl-5 space-y-2'><li><strong>Could you tell me about...?</strong> — Bạn có thể cho tôi biết về...? (Ex: Could you tell me about Ha Long Bay?)</li><li><strong>What is it famous for?</strong> — Nó nổi tiếng về gì? (Ex: What is Son Doong cave famous for?)</li><li><strong>How can I get there?</strong> — Làm thế nào để đến đó? (Ex: How can I get to Ha Long Bay?)</li><li><strong>Is it far from here?</strong> — Nó có xa đây không? (Ex: Is it far from Ha Noi?)</li></ul><p><strong>Describing places (Miêu tả địa điểm):</strong></p><ul class='list-disc pl-5 space-y-2'><li><strong>It's located in...</strong> — Nó nằm ở... (Ex: It's located in Quang Binh province.)</li><li><strong>It's famous for...</strong> — Nó nổi tiếng về... (Ex: It's famous for its enormous cave system.)</li><li><strong>It's about... km from...</strong> — Nó cách... khoảng... km (Ex: It's about 170 km from Ha Noi.)</li><li><strong>You'll be amazed by...</strong> — Bạn sẽ ngạc nhiên bởi... (Ex: You'll be amazed by the stunning scenery.)</li></ul>"
+        },
+        {
+          "heading": "2. Practice: Pair work",
+          "content": "<p><strong>Situation 1:</strong> You want to know about Ha Long Bay from a friend who visited it.</p><p><em>You: Could you tell me about Ha Long Bay? What is it famous for?</em></p><p><em>Friend: It's famous for its beautiful limestone islands and caves. It's a UNESCO World Heritage Site.</em></p><p><em>You: How can I get there from Ha Noi?</em></p><p><em>Friend: You can take a bus or a car. It takes about 3-4 hours.</em></p><p class='mt-2'><strong>Situation 2:</strong> You want to know about Son Doong cave.</p><p><em>You: I've heard about Son Doong cave. Is it open to tourists?</em></p><p><em>Friend: Yes, but only a limited number of visitors are allowed each year. You need to book a tour in advance.</em></p>"
+        },
+        {
+          "heading": "3. Speaking: My favourite natural wonder",
+          "content": "<p>Work in pairs. Ask and answer about your favourite natural wonder.</p><ul class='list-disc pl-5 space-y-2'><li>What is your favourite natural wonder?</li><li>Where is it located?</li><li>What is it famous for?</li><li>How can you get there?</li><li>Why do you like it?</li></ul><p><strong>Example:</strong></p><p><em>My favourite natural wonder is the Grand Canyon in the USA. It's located in Arizona. It's famous for its enormous size and colourful rock formations. You can fly to Arizona or drive from nearby cities. I like it because the view is absolutely breathtaking.</em></p>"
+        }
+      ]
+    },
+    "exercises": [
+      {
+        "id": "comm-mcq1",
+        "type": "mcq",
+        "question": "Which is the correct way to ask for information about a place?",
+        "options": [
+          "Tell me about it now!",
+          "Could you tell me about Ha Long Bay?",
+          "I want information!",
+          "You must tell me."
+        ],
+        "correct": 1,
+        "explanation": "Could you tell me about...? là cách hỏi lịch sự."
+      },
+      {
+        "id": "comm-mcq2",
+        "type": "mcq",
+        "question": "How far is Ha Long Bay from Ha Noi?",
+        "options": [
+          "About 100 km",
+          "About 170 km",
+          "About 300 km",
+          "About 500 km"
+        ],
+        "correct": 1,
+        "explanation": "Ha Long Bay is about 170 km east of Ha Noi."
+      },
+      {
+        "id": "comm-mcq3",
+        "type": "mcq",
+        "question": "Son Doong cave is located in _____ province.",
+        "options": [
+          "Quang Ninh",
+          "Quang Binh",
+          "Quang Nam",
+          "Quang Ngai"
+        ],
+        "correct": 1,
+        "explanation": "Son Doong cave is in Quang Binh province."
+      },
+      {
+        "id": "comm-mcq4",
+        "type": "mcq",
+        "question": "What does 'UNESCO World Heritage Site' mean?",
+        "options": [
+          "A site that is privately owned",
+          "A site recognized for its cultural or natural importance",
+          "A site that is under construction",
+          "A site that is only for tourists"
+        ],
+        "correct": 1,
+        "explanation": "UNESCO World Heritage Site = di sản thế giới được UNESCO công nhận."
+      }
+    ]
+  }
+}

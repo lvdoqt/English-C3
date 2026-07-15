@@ -1,0 +1,149 @@
+{
+  "content": {
+    "theory": {
+      "title": "Looking Back - Review",
+      "sections": [
+        {
+          "heading": "1. Vocabulary Review",
+          "content": "<p><strong>Electronic devices:</strong> smartphone, tablet, laptop, computer, desktop, smartwatch, e-reader, headphones, earphones, speaker, camera, drone</p><p><strong>Features & parts:</strong> screen, battery, charger, keyboard, mouse, touchscreen, wireless, Bluetooth, Wi-Fi, USB, memory, storage, processor</p><p><strong>Actions:</strong> charge, download, upload, install, delete, update, connect, disconnect, turn on, turn off, restart, reset</p><p><strong>Problems:</strong> broken, damaged, crashed, frozen, slow, virus, malware, bug, error, glitch</p>"
+        },
+        {
+          "heading": "2. Grammar Review",
+          "content": "<p><strong>Suggest / Advise / Recommend + V-ing:</strong></p><ul class='list-disc pl-5 space-y-2'><li>I <strong>suggest buying</strong> a new phone.</li><li>She <strong>advises studying</strong> hard.</li><li>They <strong>recommend visiting</strong> the museum.</li></ul><p><strong>Suggest / Advise / Recommend + (that) + S + should + V:</strong></p><ul class='list-disc pl-5 space-y-2'><li>I suggest (that) you <strong>should buy</strong> a new phone.</li><li>She advises (that) we <strong>should study</strong> hard.</li><li>They recommend (that) he <strong>should visit</strong> the museum.</li></ul><p><strong>Lưu ý:</strong> Không dùng suggest/advise/recommend + to V.</p>"
+        }
+      ]
+    },
+    "exercises": [
+      {
+        "id": "lb-mcq1",
+        "type": "mcq",
+        "question": "Which sentence is correct?",
+        "options": [
+          "I suggest to buy a laptop.",
+          "I suggest buying a laptop.",
+          "I suggest buy a laptop.",
+          "I suggest bought a laptop."
+        ],
+        "correct": 1,
+        "explanation": "suggest + V-ing"
+      },
+      {
+        "id": "lb-mcq2",
+        "type": "mcq",
+        "question": "A _____ is a device used for listening to music without disturbing others.",
+        "options": [
+          "speaker",
+          "headphones",
+          "microphone",
+          "camera"
+        ],
+        "correct": 1,
+        "explanation": "Headphones = tai nghe."
+      },
+      {
+        "id": "lb-mcq3",
+        "type": "mcq",
+        "question": "She recommends (that) you ______ update the operating system.",
+        "options": [
+          "can",
+          "will",
+          "should",
+          "must"
+        ],
+        "correct": 2,
+        "explanation": "recommend + (that) + S + should + V"
+      },
+      {
+        "id": "lb-mcq4",
+        "type": "mcq",
+        "question": "What do you call the part of a phone that stores data?",
+        "options": [
+          "battery",
+          "screen",
+          "memory",
+          "charger"
+        ],
+        "correct": 2,
+        "explanation": "Memory = bộ nhớ."
+      },
+      {
+        "id": "lb-mcq5",
+        "type": "mcq",
+        "question": "Which verb means 'to set up software on a device'?",
+        "options": [
+          "delete",
+          "install",
+          "charge",
+          "disconnect"
+        ],
+        "correct": 1,
+        "explanation": "Install = cài đặt."
+      },
+      {
+        "id": "lb-mcq6",
+        "type": "mcq",
+        "question": "The technician advises ______ the battery regularly.",
+        "options": [
+          "charge",
+          "to charge",
+          "charging",
+          "charged"
+        ],
+        "correct": 2,
+        "explanation": "advise + V-ing"
+      },
+      {
+        "id": "lb-mcq7",
+        "type": "mcq",
+        "question": "My phone's screen is _____. I dropped it this morning.",
+        "options": [
+          "updated",
+          "broken",
+          "connected",
+          "wireless"
+        ],
+        "correct": 1,
+        "explanation": "Broken = bị vỡ."
+      },
+      {
+        "id": "lb-mcq8",
+        "type": "mcq",
+        "question": "I suggest (that) we ______ buy a new printer.",
+        "options": [
+          "should",
+          "can",
+          "will",
+          "may"
+        ],
+        "correct": 0,
+        "explanation": "suggest + (that) + S + should + V"
+      },
+      {
+        "id": "lb-mcq9",
+        "type": "mcq",
+        "question": "Which word means 'to send files from the internet to your device'?",
+        "options": [
+          "upload",
+          "download",
+          "update",
+          "delete"
+        ],
+        "correct": 1,
+        "explanation": "Download = tải xuống."
+      },
+      {
+        "id": "lb-mcq10",
+        "type": "mcq",
+        "question": "Choose the correct sentence:",
+        "options": [
+          "They recommend to visit the museum.",
+          "They recommend visiting the museum.",
+          "They recommend visit the museum.",
+          "They recommend visited the museum."
+        ],
+        "correct": 1,
+        "explanation": "recommend + V-ing"
+      }
+    ]
+  }
+}

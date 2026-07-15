@@ -1,0 +1,58 @@
+{
+  "content": {
+    "theory": {
+      "title": "Getting Started: Planet Earth",
+      "sections": [
+        {
+          "heading": "1. Listen and Read",
+          "content": "<div class='bg-gray-50 dark:bg-gray-800 p-6 rounded-xl'><p class='font-bold text-lg mb-4'>Dialogue: Talking About Environmental Issues</p><div class='space-y-3'><p><strong class='text-blue-600'>Mai:</strong> Have you seen the news about climate change? It's alarming!</p><p><strong class='text-green-600'>Nam:</strong> Yes, I have. The Earth, which is our home, is in danger. Temperatures are rising every year.</p><p><strong class='text-blue-600'>Mai:</strong> That's because of pollution and deforestation. We need to do something!</p><p><strong class='text-green-600'>Nam:</strong> I agree. My school, which is part of the Green Club, is organizing a tree-planting event this weekend.</p><p><strong class='text-blue-600'>Mai:</strong> That sounds great! I'll join. Planting trees, which helps reduce CO2, is one of the best ways to protect the environment.</p><p><strong class='text-green-600'>Nam:</strong> Absolutely. Let's work together to save our planet, which is facing serious challenges.</p></div></div>"
+        },
+        {
+          "heading": "2. Key Vocabulary from the Dialogue",
+          "content": "<table class='w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-blue-100 dark:bg-blue-900/30'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-bold'>Word/Phrase</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-bold'>Meaning</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>alarming</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>đáng báo động</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>in danger</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>đang gặp nguy hiểm</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Green Club</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Câu lạc bộ Xanh</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>tree-planting</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>trồng cây</td></tr></tbody></table>"
+        }
+      ]
+    },
+    "exercises": [
+      {
+        "id": "p4-mcq1",
+        "type": "mcq",
+        "question": "What is Mai and Nam's conversation about?",
+        "options": [
+          "sports",
+          "environmental issues",
+          "music",
+          "school subjects"
+        ],
+        "correct": 1,
+        "explanation": "They are talking about climate change and protecting the environment."
+      },
+      {
+        "id": "p4-mcq2",
+        "type": "mcq",
+        "question": "What event is Nam's Green Club organizing?",
+        "options": [
+          "a concert",
+          "a tree-planting event",
+          "a sports competition",
+          "a food fair"
+        ],
+        "correct": 1,
+        "explanation": "The Green Club is organizing a tree-planting event."
+      },
+      {
+        "id": "p4-mcq3",
+        "type": "mcq",
+        "question": "The word 'alarming' means _____.",
+        "options": [
+          "đáng báo động",
+          "thú vị",
+          "nhàm chán",
+          "bình thường"
+        ],
+        "correct": 0,
+        "explanation": "Alarming = đáng báo động."
+      }
+    ]
+  }
+}

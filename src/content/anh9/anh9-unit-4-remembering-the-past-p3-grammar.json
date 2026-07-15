@@ -1,0 +1,149 @@
+{
+  "content": {
+    "theory": {
+      "title": "Ngữ pháp Unit 4: Remembering the Past",
+      "sections": [
+        {
+          "heading": "A. Past Continuous (Quá khứ tiếp diễn)",
+          "content": "<div class='bg-blue-50 dark:bg-blue-900/20 p-4 rounded-lg'><p><strong>1. Cấu trúc:</strong></p><ul class='list-disc pl-5 space-y-2'><li><strong>Khẳng định:</strong> S + was/were + V-ing</li><li>Ex: I <strong>was studying</strong> at 8 p.m. yesterday.</li><li><strong>Phủ định:</strong> S + was/were + not + V-ing</li><li>Ex: She <strong>wasn't watching</strong> TV.</li><li><strong>Nghi vấn:</strong> Was/Were + S + V-ing?</li><li>Ex: <strong>Were you sleeping</strong> at that time?</li></ul></div><div class='bg-blue-50 dark:bg-blue-900/20 p-4 rounded-lg mt-3'><p><strong>2. Cách dùng:</strong></p><ul class='list-disc pl-5 space-y-2'><li><strong>Hành động đang xảy ra tại thời điểm cụ thể trong quá khứ</strong></li><li>Ex: At 9 p.m. last night, I <strong>was doing</strong> homework.</li><li><strong>Hai hành động đang xảy ra song song</strong></li><li>Ex: While I <strong>was cooking</strong>, she <strong>was cleaning</strong>.</li><li><strong>Hành động đang xảy ra thì bị hành động khác xen vào</strong></li><li>Ex: I <strong>was watching</strong> TV when he <strong>called</strong>.</li></ul></div><div class='bg-green-50 dark:bg-green-900/20 p-4 rounded-lg mt-3'><p><strong>3. Dấu hiệu nhận biết:</strong></p><ul class='list-disc pl-5 space-y-2'><li>at + giờ + thời gian quá khứ (at 8 p.m. yesterday)</li><li>at this time last + thời gian</li><li>when, while, as</li></ul></div>"
+        },
+        {
+          "heading": "B. Wish + Past Simple (Ước trong hiện tại)",
+          "content": "<div class='bg-purple-50 dark:bg-purple-900/20 p-4 rounded-lg'><p><strong>1. Cấu trúc:</strong></p><ul class='list-disc pl-5 space-y-2'><li>S + wish(es) + S + V (past simple)</li><li>S + wish(es) + S + were (not) + ...</li></ul><p><strong>2. Cách dùng:</strong></p><ul class='list-disc pl-5 space-y-2'><li><strong>Ước điều không có thật ở hiện tại</strong></li><li>Ex: I <strong>wish</strong> I <strong>had</strong> a car. (Thực tế: I don't have a car.)</li><li>Ex: She <strong>wishes</strong> she <strong>were</strong> taller. (Thực tế: She isn't tall.)</li><li>Ex: I <strong>wish</strong> I <strong>could</strong> fly. (Thực tế: I can't fly.)</li></ul></div>"
+        }
+      ]
+    },
+    "exercises": [
+      {
+        "id": "gr-mcq1",
+        "type": "mcq",
+        "question": "I ______ at 8 p.m. yesterday.",
+        "options": [
+          "study",
+          "studied",
+          "was studying",
+          "am studying"
+        ],
+        "correct": 2,
+        "explanation": "Thời điểm cụ thể trong quá khứ → past continuous."
+      },
+      {
+        "id": "gr-mcq2",
+        "type": "mcq",
+        "question": "While I ______, she was cleaning.",
+        "options": [
+          "cook",
+          "cooked",
+          "was cooking",
+          "am cooking"
+        ],
+        "correct": 2,
+        "explanation": "While + past continuous (song song)."
+      },
+      {
+        "id": "gr-mcq3",
+        "type": "mcq",
+        "question": "I ______ TV when he called.",
+        "options": [
+          "watch",
+          "watched",
+          "was watching",
+          "am watching"
+        ],
+        "correct": 2,
+        "explanation": "Past continuous + when + past simple."
+      },
+      {
+        "id": "gr-mcq4",
+        "type": "mcq",
+        "question": "I wish I ______ a car.",
+        "options": [
+          "have",
+          "has",
+          "had",
+          "having"
+        ],
+        "correct": 2,
+        "explanation": "wish + past simple (had)."
+      },
+      {
+        "id": "gr-mcq5",
+        "type": "mcq",
+        "question": "She wishes she ______ taller.",
+        "options": [
+          "is",
+          "was",
+          "were",
+          "be"
+        ],
+        "correct": 2,
+        "explanation": "wish + were (tất cả các ngôi)."
+      },
+      {
+        "id": "gr-mcq6",
+        "type": "mcq",
+        "question": "I wish I ______ fly.",
+        "options": [
+          "can",
+          "could",
+          "will",
+          "would"
+        ],
+        "correct": 1,
+        "explanation": "wish + could (can → could)."
+      },
+      {
+        "id": "gr-mcq7",
+        "type": "mcq",
+        "question": "They ______ football at this time last week.",
+        "options": [
+          "play",
+          "played",
+          "were playing",
+          "are playing"
+        ],
+        "correct": 2,
+        "explanation": "at this time last week → past continuous."
+      },
+      {
+        "id": "gr-mcq8",
+        "type": "mcq",
+        "question": "When I arrived, they ______ dinner.",
+        "options": [
+          "have",
+          "had",
+          "were having",
+          "are having"
+        ],
+        "correct": 2,
+        "explanation": "When + past simple, past continuous."
+      },
+      {
+        "id": "gr-mcq9",
+        "type": "mcq",
+        "question": "He wishes he ______ speak English well.",
+        "options": [
+          "can",
+          "could",
+          "will",
+          "would"
+        ],
+        "correct": 1,
+        "explanation": "wish + could."
+      },
+      {
+        "id": "gr-mcq10",
+        "type": "mcq",
+        "question": "I wish I ______ more free time.",
+        "options": [
+          "have",
+          "has",
+          "had",
+          "having"
+        ],
+        "correct": 2,
+        "explanation": "wish + had."
+      }
+    ]
+  }
+}

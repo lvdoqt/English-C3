@@ -37,6 +37,7 @@ export async function getStaticPaths() {
 const { lesson, subLesson } = Astro.props as { lesson: any; subLesson: SubLesson };
 const subjectGradeSlug = Astro.params.subjectGrade;
 const base = import.meta.env.BASE_URL;
+const practice = subLesson.content?.practice || [];
 
 // Find current sub-lesson index for navigation
 const currentIndex = lesson.sub_lessons.findIndex((sl: SubLesson) => sl.slug === subLesson.slug);
@@ -100,7 +101,7 @@ const nextSubLesson = currentIndex < lesson.sub_lessons.length - 1 ? lesson.sub_
             <nav class="space-y-1">
               {lesson.sub_lessons.sort((a: SubLesson, b: SubLesson) => a.order - b.order).map((sl: SubLesson) => (
                 <a
-                  href={`/lessons/${subjectGradeSlug}/${lesson.id}/${sl.slug}`}
+                  href={`${base}lessons/${subjectGradeSlug}/${lesson.id}/${sl.slug}`}
                   class={`block text-sm px-3 py-2.5 rounded-lg transition-colors ${
                     sl.slug === subLesson.slug
                       ? 'bg-blue-100 dark:bg-blue-900/30 text-blue-700 dark:text-blue-400 font-semibold'
@@ -173,6 +174,17 @@ const nextSubLesson = currentIndex < lesson.sub_lessons.length - 1 ? lesson.sub_
           </section>
         )}
 
+        <!-- Interactive Practice (inline, one-at-a-time) -->
+        {practice.length > 0 && (
+          <section class="mb-12">
+            <div class="flex items-center mb-6">
+              <div class="w-1 h-8 bg-gradient-to-b from-emerald-500 to-teal-500 rounded-full mr-4"></div>
+              <h2 class="text-3xl font-display font-bold text-gray-900 dark:text-gray-100">Thực hành ngay</h2>
+            </div>
+            <div id="practice-root" class="bg-white dark:bg-gray-800 rounded-2xl shadow-soft border border-gray-100 dark:border-gray-700 p-8 min-h-[200px]"></div>
+          </section>
+        )}
+
         <!-- Exercises -->
         {subLesson.content.exercises && subLesson.content.exercises.length > 0 && (
           <section class="mb-12">
@@ -208,7 +220,7 @@ const nextSubLesson = currentIndex < lesson.sub_lessons.length - 1 ? lesson.sub_
           <div class="flex justify-between items-center gap-4">
             {previousSubLesson ? (
               <a
-                href={`/lessons/${subjectGradeSlug}/${lesson.id}/${previousSubLesson.slug}`}
+                href={`${base}lessons/${subjectGradeSlug}/${lesson.id}/${previousSubLesson.slug}`}
                 class="flex-1 group bg-white dark:bg-gray-800 rounded-xl shadow-soft hover:shadow-soft-lg transition-all p-6 border-2 border-gray-100 dark:border-gray-700 hover:border-blue-300 dark:hover:border-blue-500"
               >
                 <div class="flex items-center text-sm text-gray-500 dark:text-gray-400 mb-2">
@@ -227,7 +239,7 @@ const nextSubLesson = currentIndex < lesson.sub_lessons.length - 1 ? lesson.sub_
 
             {nextSubLesson ? (
               <a
-                href={`/lessons/${subjectGradeSlug}/${lesson.id}/${nextSubLesson.slug}`}
+                href={`${base}lessons/${subjectGradeSlug}/${lesson.id}/${nextSubLesson.slug}`}
                 class="flex-1 group bg-white dark:bg-gray-800 rounded-xl shadow-soft hover:shadow-soft-lg transition-all p-6 border-2 border-gray-100 dark:border-gray-700 hover:border-blue-300 dark:hover:border-blue-500 text-right"
               >
                 <div class="flex items-center justify-end text-sm text-gray-500 dark:text-gray-400 mb-2">
@@ -248,7 +260,204 @@ const nextSubLesson = currentIndex < lesson.sub_lessons.length - 1 ? lesson.sub_
       </main>
     </div>
   </div>
-</Layout>
+  </Layout>
+
+  <script define:vars={{ practice }}>
+    (function () {
+      const root = document.getElementById('practice-root');
+      if (!root || !practice || !practice.length) return;
+      const labels = ['A', 'B', 'C', 'D', 'E', 'F'];
+      let idx = 0, correctCount = 0, answered = false;
+      const total = practice.length;
+
+      const progress = () => {
+        const pct = Math.round((idx / total) * 100);
+        return `<div class="mb-5 flex items-center gap-3">
+          <span class="text-sm font-semibold text-emerald-700 dark:text-emerald-300 whitespace-nowrap">${idx + 1} / ${total}</span>
+          <div class="flex-1 h-2 bg-gray-200 dark:bg-gray-700 rounded-full overflow-hidden">
+            <div class="h-full bg-gradient-to-r from-emerald-500 to-teal-500 transition-all duration-300" style="width:${pct}%"></div>
+          </div>
+          <span class="text-xs text-gray-400 whitespace-nowrap">${pct}%</span>
+        </div>`;
+      };
+
+      const feedbackBlock = (ok, ex) => {
+        const last = idx === total - 1;
+        return `<div class="p-4 rounded-xl ${ok ? 'bg-green-50 dark:bg-green-900/20 border-l-4 border-green-500' : 'bg-red-50 dark:bg-red-900/20 border-l-4 border-red-500'}">
+            <p class="font-bold ${ok ? 'text-green-700 dark:text-green-300' : 'text-red-700 dark:text-red-300'} mb-1">${ok ? '✅ Chính xác!' : '❌ Chưa chính xác'}</p>
+            <p class="text-sm text-gray-700 dark:text-gray-300">${ex.explanation || ''}</p>
+          </div>
+          <div class="mt-4 flex justify-end">
+            <button id="next-btn" class="bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-2.5 px-6 rounded-lg shadow transition-all">${last ? '📊 Xem kết quả' : 'Làm tiếp →'}</button>
+          </div>`;
+      };
+
+      const goNext = () => { if (idx === total - 1) showResult(); else { idx++; render(); } };
+
+      function render() {
+        const ex = practice[idx];
+        if (ex.type === 'flashcard') return renderFlashcard(ex);
+        if (ex.type === 'audio') return renderAudio(ex);
+        if (ex.type === 'fib') return renderFib(ex);
+        return renderMcq(ex);
+      }
+
+      // ---- MCQ ----
+      function renderMcq(ex) {
+        answered = false;
+        root.innerHTML = progress() + `
+          <p class="text-lg font-bold text-gray-900 dark:text-gray-100 mb-5 leading-relaxed">${ex.question}</p>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3" id="opts">
+            ${ex.options.map((opt, oi) => `
+              <button class="practice-opt text-left flex items-center gap-3 p-4 border-2 border-gray-200 dark:border-gray-600 rounded-xl hover:border-emerald-400 hover:bg-emerald-50 dark:hover:bg-emerald-900/30 transition-all" data-i="${oi}">
+                <span class="flex-shrink-0 w-8 h-8 bg-gray-100 dark:bg-gray-700 rounded-lg flex items-center justify-center font-bold text-sm">${labels[oi]}</span>
+                <span class="flex-1 text-sm font-medium text-gray-800 dark:text-gray-200">${opt}</span>
+              </button>`).join('')}
+          </div>
+          <div id="feedback" class="mt-4"></div>`;
+        root.querySelectorAll('.practice-opt').forEach((btn) => {
+          btn.addEventListener('click', () => chooseMcq(parseInt(btn.dataset.i, 10), ex));
+        });
+      }
+
+      function chooseMcq(i, ex) {
+        if (answered) return; answered = true;
+        const ok = i === ex.correct; if (ok) correctCount++;
+        root.querySelectorAll('.practice-opt').forEach((btn) => {
+          const bi = parseInt(btn.dataset.i, 10);
+          btn.disabled = true; btn.style.cursor = 'default';
+          btn.classList.remove('hover:border-emerald-400', 'hover:bg-emerald-50', 'dark:hover:bg-emerald-900/30');
+          if (bi === ex.correct) btn.classList.add('border-green-500', 'bg-green-50', 'dark:bg-green-900/20');
+          else if (bi === i) btn.classList.add('border-red-500', 'bg-red-50', 'dark:bg-red-900/20');
+          else btn.classList.add('opacity-50');
+        });
+        root.querySelector('#feedback').innerHTML = feedbackBlock(ok, ex);
+        root.querySelector('#next-btn').addEventListener('click', goNext);
+      }
+
+      // ---- AUDIO (listen & choose) ----
+      function renderAudio(ex) {
+        answered = false;
+        root.innerHTML = progress() + `
+          <p class="text-lg font-bold text-gray-900 dark:text-gray-100 mb-4 leading-relaxed">${ex.question}</p>
+          <div class="flex items-center gap-4 mb-5">
+            <button id="play-btn" class="w-16 h-16 rounded-full bg-emerald-600 hover:bg-emerald-700 text-white text-3xl flex items-center justify-center shadow-lg transition-all">🔊</button>
+            <audio id="au" src="${ex.audio}" preload="none"></audio>
+            <span class="text-sm text-gray-500 dark:text-gray-400">Nhấn để nghe phát âm, sau đó chọn nghĩa.</span>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3" id="opts">
+            ${ex.options.map((opt, oi) => `
+              <button class="practice-opt text-left flex items-center gap-3 p-4 border-2 border-gray-200 dark:border-gray-600 rounded-xl hover:border-emerald-400 hover:bg-emerald-50 dark:hover:bg-emerald-900/30 transition-all" data-i="${oi}">
+                <span class="flex-shrink-0 w-8 h-8 bg-gray-100 dark:bg-gray-700 rounded-lg flex items-center justify-center font-bold text-sm">${labels[oi]}</span>
+                <span class="flex-1 text-sm font-medium text-gray-800 dark:text-gray-200">${opt}</span>
+              </button>`).join('')}
+          </div>
+          <div id="feedback" class="mt-4"></div>`;
+        root.querySelector('#play-btn').addEventListener('click', () => root.querySelector('#au').play());
+        root.querySelectorAll('.practice-opt').forEach((btn) => {
+          btn.addEventListener('click', () => chooseMcq(parseInt(btn.dataset.i, 10), ex));
+        });
+      }
+
+      // ---- FIB (cloze) ----
+      function renderFib(ex) {
+        answered = false;
+        const sentencesHTML = ex.sentences.map((s, si) => {
+          const parts = s.split(/\{(\d+)\}/);
+          let h = `<div class="p-3 bg-gray-50 dark:bg-gray-700 rounded-lg mb-2 text-sm"><span class="font-bold mr-1">${si + 1}.</span>`;
+          parts.forEach((p, i) => {
+            if (i % 2 === 0) h += `<span>${p}</span>`;
+            else h += `<input class="fib-in w-28 px-2 py-1 border-2 border-gray-300 dark:border-gray-600 rounded text-center mx-1 font-medium text-gray-800 dark:text-gray-200 dark:bg-gray-800" data-bi="${p}" placeholder="..." autocomplete="off">`;
+          });
+          h += `</div>`;
+          return h;
+        }).join('');
+        root.innerHTML = progress() + `
+          <p class="font-bold text-gray-900 dark:text-gray-100 mb-3">${ex.question_text || 'Điền từ thích hợp:'}</p>
+          ${sentencesHTML}
+          <div class="mt-3 flex justify-end">
+            <button id="check-btn" class="bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-2.5 px-6 rounded-lg shadow transition-all">Kiểm tra</button>
+          </div>
+          <div id="feedback" class="mt-4"></div>`;
+        root.querySelector('#check-btn').addEventListener('click', () => {
+          if (answered) return; answered = true;
+          let okCount = 0;
+          ex.blanks.forEach((ans, bi) => {
+            const inp = root.querySelector(`.fib-in[data-bi="${bi}"]`);
+            const ua = (inp.value || '').trim().toLowerCase();
+            const ca = ans.toLowerCase();
+            inp.disabled = true;
+            if (ua === ca) { okCount++; inp.classList.add('border-green-500', 'bg-green-50', 'dark:bg-green-900/20'); }
+            else {
+              inp.classList.add('border-red-500', 'bg-red-50', 'dark:bg-red-900/20');
+              const sp = document.createElement('span');
+              sp.className = 'text-xs font-bold text-green-600 dark:text-green-400 ml-1';
+              sp.textContent = `(${ans})`;
+              inp.parentNode.insertBefore(sp, inp.nextSibling);
+            }
+          });
+          const ok = okCount === ex.blanks.length; if (ok) correctCount++;
+          root.querySelector('#feedback').innerHTML = feedbackBlock(ok, ex);
+          root.querySelector('#next-btn').addEventListener('click', goNext);
+        });
+      }
+
+      // ---- FLASHCRD (active recall) ----
+      function renderFlashcard(ex) {
+        root.innerHTML = progress() + `
+          <div class="flex flex-col items-center">
+            <div id="fc-card" class="w-full max-w-md cursor-pointer select-none rounded-2xl border-2 border-emerald-200 dark:border-emerald-700 bg-gradient-to-br from-emerald-50 to-teal-50 dark:from-emerald-900/20 dark:to-teal-900/20 p-8 text-center min-h-[230px] flex flex-col justify-center transition-all">
+              <div id="fc-front">
+                ${ex.image ? `<img src="${ex.image}" class="w-24 h-24 object-cover rounded-xl mx-auto mb-3" onerror="this.style.display='none'">` : ''}
+                <p class="text-2xl font-bold text-emerald-800 dark:text-emerald-200">${ex.term}</p>
+                <p class="text-sm text-gray-500 mt-1 font-mono">${ex.ipa || ''}</p>
+                ${ex.audio ? `<button id="fc-play" class="mt-3 text-2xl" title="Nghe phát âm">🔊</button>` : ''}
+              </div>
+              <div id="fc-back" class="hidden">
+                <p class="text-xl font-bold text-gray-900 dark:text-gray-100">${ex.meaning}</p>
+                ${ex.example ? `<p class="text-sm text-gray-600 dark:text-gray-400 mt-2 italic">${ex.example}</p>` : ''}
+                ${ex.example_vi ? `<p class="text-xs text-gray-400 mt-1">${ex.example_vi}</p>` : ''}
+              </div>
+            </div>
+            <p class="text-xs text-gray-400 mt-2">Nhấn thẻ để lật</p>
+            <div id="fc-actions" class="hidden mt-4 flex gap-3">
+              <button id="remembered" class="bg-green-600 hover:bg-green-700 text-white font-bold py-2.5 px-6 rounded-lg shadow transition-all">✅ Đã nhớ</button>
+              <button id="forgot" class="bg-gray-400 hover:bg-gray-500 text-white font-bold py-2.5 px-6 rounded-lg shadow transition-all">🔁 Chưa nhớ</button>
+            </div>
+          </div>`;
+        const card = root.querySelector('#fc-card');
+        let flipped = false;
+        const flip = () => {
+          flipped = !flipped;
+          root.querySelector('#fc-front').classList.toggle('hidden', flipped);
+          root.querySelector('#fc-back').classList.toggle('hidden', !flipped);
+          if (flipped) root.querySelector('#fc-actions').classList.remove('hidden');
+        };
+        card.addEventListener('click', flip);
+        const fp = root.querySelector('#fc-play');
+        if (fp) fp.addEventListener('click', (e) => { e.stopPropagation(); new Audio(ex.audio).play(); });
+        root.querySelector('#remembered').addEventListener('click', () => { correctCount++; goNext(); });
+        root.querySelector('#forgot').addEventListener('click', () => { goNext(); });
+      }
+
+      function showResult() {
+        const pct = Math.round((correctCount / total) * 100);
+        const icon = pct === 100 ? '🏆' : pct >= 60 ? '🎉' : '💪';
+        const msg = pct === 100 ? 'Xuất sắc! Bạn đã nhớ chắc bộ từ vựng Unit 1.' : pct >= 60 ? 'Khá tốt! Ôn thêm một chút là hoàn hảo.' : 'Hãy xem lại lý thuyết và thử lại nhé.';
+        root.innerHTML = `
+          <div class="text-center py-4">
+            <div class="text-6xl mb-3">${icon}</div>
+            <h3 class="text-2xl font-bold text-gray-900 dark:text-gray-100 mb-2">Kết quả: ${correctCount}/${total}</h3>
+            <div class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-3 mb-4"><div class="h-full bg-gradient-to-r from-emerald-500 to-teal-500 rounded-full" style="width:${pct}%"></div></div>
+            <p class="text-gray-600 dark:text-gray-400 mb-6">${msg}</p>
+            <button id="restart-btn" class="bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-3 px-8 rounded-lg shadow transition-all">🔄 Làm lại</button>
+          </div>`;
+        root.querySelector('#restart-btn').addEventListener('click', () => { idx = 0; correctCount = 0; render(); });
+      }
+
+      render();
+    })();
+  </script>
 
 <style>
   @reference "tailwindcss";

@@ -1,0 +1,88 @@
+{
+  "content": {
+    "theory": {
+      "title": "Getting Started - City Life",
+      "sections": [
+        {
+          "heading": "1. Listen and Read",
+          "content": "<p><strong>Dialogue:</strong></p><p><em>Tom: Hi, Phong. You look happy today.</em></p><p><em>Phong: Yes, my family moved to a new flat in the city centre last week.</em></p><p><em>Tom: Oh, really? How do you like city life?</em></p><p><em>Phong: I love it! It's much more exciting than living in the suburb. Everything is convenient. There are shopping malls, cinemas, and restaurants nearby.</em></p><p><em>Tom: What about the transport?</em></p><p><em>Phong: It's easy to get around. There are many buses and the metro is fast. The more the city develops, the better the public transport becomes.</em></p><p><em>Tom: Sounds great! But isn't it noisy and crowded?</em></p><p><em>Phong: Well, the bigger the city is, the more crowded it gets. But I don't mind. I enjoy the busy atmosphere.</em></p><p><em>Tom: I think I should visit your new place sometime.</em></p><p><em>Phong: Sure! I can show you around.</em></p>"
+        },
+        {
+          "heading": "2. Vocabulary from the dialogue",
+          "content": "<table class='w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-blue-100 dark:bg-blue-900/30'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Word / Phrase</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Meaning</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>city centre</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>trung tâm thành phố</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>convenient</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>thuận tiện</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>get around</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>đi lại, di chuyển</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>metro</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>tàu điện ngầm</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>public transport</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>phương tiện công cộng</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>atmosphere</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>bầu không khí</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>show around</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>dẫn đi tham quan</td></tr></tbody></table>"
+        },
+        {
+          "heading": "3. THIS UNIT INCLUDES",
+          "content": "<ul class='list-disc pl-5 space-y-2'><li><strong>Vocabulary:</strong> City features, city problems, city advantages</li><li><strong>Grammar:</strong> Double comparatives (So sánh kép), Phrasal verbs</li><li><strong>Skills:</strong> Reading for specific information about city problems, Talking about city problems and their solutions, Listening about city life, Writing a paragraph about city life</li></ul>"
+        }
+      ]
+    },
+    "exercises": [
+      {
+        "id": "gs-mcq1",
+        "type": "mcq",
+        "question": "Where did Phong's family move to?",
+        "options": [
+          "A suburb",
+          "The city centre",
+          "A village",
+          "Another country"
+        ],
+        "correct": 1,
+        "explanation": "Phong said: 'my family moved to a new flat in the city centre last week.'"
+      },
+      {
+        "id": "gs-mcq2",
+        "type": "mcq",
+        "question": "How does Phong feel about city life?",
+        "options": [
+          "Bored",
+          "Excited",
+          "Worried",
+          "Disappointed"
+        ],
+        "correct": 1,
+        "explanation": "Phong said: 'I love it! It's much more exciting than living in the suburb.'"
+      },
+      {
+        "id": "gs-mcq3",
+        "type": "mcq",
+        "question": "What does Phong say about public transport?",
+        "options": [
+          "It's expensive.",
+          "It's easy to get around.",
+          "There are no buses.",
+          "The metro is slow."
+        ],
+        "correct": 1,
+        "explanation": "Phong said: 'It's easy to get around. There are many buses and the metro is fast.'"
+      },
+      {
+        "id": "gs-mcq4",
+        "type": "mcq",
+        "question": "The phrase 'get around' means _____.",
+        "options": [
+          "move from place to place",
+          "leave a place",
+          "return somewhere",
+          "enter a place"
+        ],
+        "correct": 0,
+        "explanation": "get around = đi lại, di chuyển"
+      },
+      {
+        "id": "gs-mcq5",
+        "type": "mcq",
+        "question": "What does Phong NOT mind about city life?",
+        "options": [
+          "The expensive cost",
+          "The noise and crowd",
+          "The traffic",
+          "The pollution"
+        ],
+        "correct": 1,
+        "explanation": "Phong said: 'the bigger the city is, the more crowded it gets. But I don't mind. I enjoy the busy atmosphere.'"
+      }
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "content": {
+    "theory": {
+      "title": "Skills 2 - Listening & Writing",
+      "sections": [
+        {
+          "heading": "1. Listening: A community helper",
+          "content": "<p><strong>Pre-listening:</strong> Who can you see in the pictures? What do they do?</p><p>Listen to a passage about a community helper and answer the questions.</p><div class='bg-gray-50 dark:bg-gray-800 p-4 rounded-xl border border-gray-200 dark:border-gray-700 my-3'><p><strong>Listening passage:</strong></p><p>Mr. Nam is a garbage collector in our community. He has worked for the local environment service for 15 years. Every morning at 5 o'clock, he starts his work. He collects rubbish from different streets and takes it to the recycling centre. He always does his job carefully and happily.</p><p>People in the neighbourhood love Mr. Nam because he is very friendly and helpful. Sometimes, he helps elderly people carry heavy bins to the street. He also reminds children to sort rubbish correctly.</p><p>Mr. Nam says he is proud of his job because he helps keep the community clean and beautiful.</p></div>"
+        },
+        {
+          "heading": "2. Comprehension Questions",
+          "content": "<ol class='list-decimal pl-5 space-y-2'><li>What does Mr. Nam do? → <strong>He is a garbage collector.</strong></li><li>How long has he worked for the local environment service? → <strong>For 15 years.</strong></li><li>What time does he start his work? → <strong>At 5 o'clock every morning.</strong></li><li>Why do people love Mr. Nam? → <strong>Because he is very friendly and helpful.</strong></li><li>Why is Mr. Nam proud of his job? → <strong>Because he helps keep the community clean and beautiful.</strong></li></ol>"
+        },
+        {
+          "heading": "3. Writing: A paragraph about a community helper",
+          "content": "<p><strong>Structure for writing:</strong></p><table class='w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-gray-100 dark:bg-gray-800'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Part</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Content</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>Topic sentence</strong></td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Introduce the community helper (who, job)</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>Body</strong></td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Describe what he/she does, where, when, how</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>Body</strong></td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Say why he/she is important to the community</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>Concluding sentence</strong></td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Your feeling or opinion about this helper</td></tr></tbody></table><p class='mt-3'><strong>Sample paragraph:</strong></p><div class='bg-gray-50 dark:bg-gray-800 p-4 rounded-xl border border-gray-200 dark:border-gray-700'><p><em>My aunt Lan is a nurse at the local health centre. She has worked there for ten years. Every day, she takes care of patients, checks their temperature, and gives them medicine. She is very kind and patient with everyone. My aunt Lan is important to our community because she helps sick people get better and stay healthy. I am very proud of her.</em></p></div>"
+        }
+      ]
+    },
+    "exercises": [
+      {
+        "id": "sk2-mcq1",
+        "type": "mcq",
+        "question": "What is Mr. Nam's job?",
+        "options": [
+          "Police officer",
+          "Garbage collector",
+          "Firefighter",
+          "Postman"
+        ],
+        "correct": 1,
+        "explanation": "Mr. Nam is a garbage collector."
+      },
+      {
+        "id": "sk2-mcq2",
+        "type": "mcq",
+        "question": "How long has Mr. Nam worked for the environment service?",
+        "options": [
+          "5 years",
+          "10 years",
+          "15 years",
+          "20 years"
+        ],
+        "correct": 2,
+        "explanation": "He has worked for the local environment service for 15 years."
+      },
+      {
+        "id": "sk2-mcq3",
+        "type": "mcq",
+        "question": "What time does Mr. Nam start his work?",
+        "options": [
+          "4:00",
+          "5:00",
+          "6:00",
+          "7:00"
+        ],
+        "correct": 1,
+        "explanation": "Every morning at 5 o'clock, he starts his work."
+      },
+      {
+        "id": "sk2-mcq4",
+        "type": "mcq",
+        "question": "Why is Mr. Nam proud of his job?",
+        "options": [
+          "Because he earns a lot of money.",
+          "Because he helps keep the community clean and beautiful.",
+          "Because he works alone.",
+          "Because he has a fancy uniform."
+        ],
+        "correct": 1,
+        "explanation": "Mr. Nam is proud because he helps keep the community clean and beautiful."
+      }
+    ]
+  }
+}

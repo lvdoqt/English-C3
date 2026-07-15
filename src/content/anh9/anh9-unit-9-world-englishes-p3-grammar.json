@@ -1,0 +1,145 @@
+{
+  "content": {
+    "theory": {
+      "title": "Ngữ pháp Unit 9: World Englishes",
+      "sections": [
+        {
+          "heading": "Defining Relative Clauses (Mệnh đề quan hệ xác định)",
+          "content": "<h3>1. Khái niệm</h3><p><strong>Mệnh đề quan hệ xác định</strong> cung cấp thông tin cần thiết để xác định danh từ đứng trước nó.</p><ul class='list-disc pl-5 space-y-2'><li>Không có dấu phẩy</li><li>Không thể bỏ mệnh đề này</li><li>Ex: The book <strong>that I bought</strong> is interesting.</li></ul><h3>2. Các đại từ quan hệ</h3><table class='w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-blue-100 dark:bg-blue-900/30'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-bold'>Đại từ</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-bold'>Cách dùng</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-bold'>Ví dụ</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>who / that</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>người (chủ ngữ)</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>The man <strong>who/that</strong> speaks English well is a teacher.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>whom / that</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>người (tân ngữ)</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>The woman <strong>(whom/that)</strong> I met speaks three languages.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>which / that</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>vật (chủ ngữ/tân ngữ)</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>The book <strong>which/that</strong> teaches English is useful.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>whose</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>sở hữu</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>The student <strong>whose</strong> English is good will win.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>where</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>nơi chốn</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>The country <strong>where</strong> English is spoken is the UK.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>when</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>thời gian</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>The time <strong>when</strong> we learn English is important.</td></tr></tbody></table><h3>3. Khi nào có thể bỏ đại từ quan hệ</h3><ul class='list-disc pl-5 space-y-2'><li><strong>Có thể bỏ</strong> khi đại từ làm tân ngữ</li><li>Ex: The book (which/that) I read was good.</li><li>Ex: The woman (whom/that) I met speaks English.</li><li><strong>Không thể bỏ</strong> khi đại từ làm chủ ngữ</li><li>Ex: The man who speaks English is a teacher. (who là chủ ngữ)</li></ul><h3>4. Rút gọn mệnh đề quan hệ</h3><ul class='list-disc pl-5 space-y-2'><li><strong>V-ing:</strong> chủ động (Ex: The man <strong>speaking</strong> English.)</li><li><strong>V3/ed:</strong> bị động (Ex: The book <strong>written</strong> by him.)</li><li><strong>to-infinitive:</strong> sau the first/only/last (Ex: The first person <strong>to come</strong>.)</li></ul>"
+        }
+      ]
+    },
+    "exercises": [
+      {
+        "id": "gr-mcq1",
+        "type": "mcq",
+        "question": "The man ______ speaks English well is a teacher.",
+        "options": [
+          "who",
+          "which",
+          "whose",
+          "where"
+        ],
+        "correct": 0,
+        "explanation": "who thay thế cho người (chủ ngữ)."
+      },
+      {
+        "id": "gr-mcq2",
+        "type": "mcq",
+        "question": "The book ______ teaches English is useful.",
+        "options": [
+          "who",
+          "which",
+          "whose",
+          "when"
+        ],
+        "correct": 1,
+        "explanation": "which thay thế cho vật (chủ ngữ)."
+      },
+      {
+        "id": "gr-mcq3",
+        "type": "mcq",
+        "question": "The student ______ studies hard will pass.",
+        "options": [
+          "who",
+          "which",
+          "whose",
+          "where"
+        ],
+        "correct": 0,
+        "explanation": "who thay thế cho người (chủ ngữ)."
+      },
+      {
+        "id": "gr-mcq4",
+        "type": "mcq",
+        "question": "The book ______ I read was interesting.",
+        "options": [
+          "who",
+          "which",
+          "whose",
+          "when"
+        ],
+        "correct": 1,
+        "explanation": "which thay thế cho vật (tân ngữ, có thể bỏ)."
+      },
+      {
+        "id": "gr-mcq5",
+        "type": "mcq",
+        "question": "The woman ______ I met speaks three languages.",
+        "options": [
+          "who",
+          "whom",
+          "which",
+          "where"
+        ],
+        "correct": 1,
+        "explanation": "whom thay thế cho người (tân ngữ)."
+      },
+      {
+        "id": "gr-mcq6",
+        "type": "mcq",
+        "question": "The country ______ English is spoken is the UK.",
+        "options": [
+          "who",
+          "which",
+          "whose",
+          "where"
+        ],
+        "correct": 3,
+        "explanation": "where = nơi chốn."
+      },
+      {
+        "id": "gr-mcq7",
+        "type": "mcq",
+        "question": "The student ______ English is good will win.",
+        "options": [
+          "who",
+          "which",
+          "whose",
+          "where"
+        ],
+        "correct": 2,
+        "explanation": "whose = sở hữu."
+      },
+      {
+        "id": "gr-mcq8",
+        "type": "mcq",
+        "question": "The man who speaks English → The man ______ English.",
+        "options": [
+          "speak",
+          "speaks",
+          "speaking",
+          "spoken"
+        ],
+        "correct": 2,
+        "explanation": "Rút gọn: who speaks → speaking (chủ động)."
+      },
+      {
+        "id": "gr-mcq9",
+        "type": "mcq",
+        "question": "The book which was written by him → The book ______ by him.",
+        "options": [
+          "write",
+          "writes",
+          "writing",
+          "written"
+        ],
+        "correct": 3,
+        "explanation": "Rút gọn: which was written → written (bị động)."
+      },
+      {
+        "id": "gr-mcq10",
+        "type": "mcq",
+        "question": "The first person who came → The first person ______.",
+        "options": [
+          "come",
+          "comes",
+          "coming",
+          "to come"
+        ],
+        "correct": 3,
+        "explanation": "Rút gọn: who came → to come (sau the first)."
+      }
+    ]
+  }
+}

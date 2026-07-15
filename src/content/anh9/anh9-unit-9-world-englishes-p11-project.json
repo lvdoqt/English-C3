@@ -1,0 +1,84 @@
+{
+  "content": {
+    "theory": {
+      "title": "Project: Research a Variety of English",
+      "sections": [
+        {
+          "heading": "Project Task",
+          "content": "<p><strong>Work in groups of 4-5.</strong> Choose a variety of English to research. Prepare a presentation about it.</p><div class='bg-purple-50 dark:bg-purple-900/20 p-4 rounded-lg'><p><strong>Your presentation should include:</strong></p><ul class='list-disc pl-5 space-y-2'><li><strong>Introduction:</strong> What is this variety? Where is it spoken?</li><li><strong>History:</strong> How did English develop in that region?</li><li><strong>Features:</strong> Unique accent, vocabulary, and grammar features</li><li><strong>Examples:</strong> Common words/phrases used in this variety</li><li><strong>Comparison:</strong> How is it different from British/American English?</li><li><strong>Conclusion:</strong> Why is this variety interesting?</li></ul></div>"
+        },
+        {
+          "heading": "Suggested Varieties",
+          "content": "<p>Choose one of these varieties to research:</p><ul class='list-disc pl-5 space-y-2'><li><strong>Indian English</strong> - spoken by over 125 million people</li><li><strong>Singapore English (Singlish)</strong> - mixes English with Chinese, Malay, Tamil</li><li><strong>Nigerian English</strong> - West African variety with unique expressions</li><li><strong>Hong Kong English</strong> - influenced by Chinese (Cantonese)</li><li><strong>Philippine English</strong> - influenced by Spanish and Filipino languages</li></ul>"
+        }
+      ]
+    },
+    "exercises": [
+      {
+        "id": "pj-mcq1",
+        "type": "mcq",
+        "question": "What should your project introduction include?",
+        "options": [
+          "Only the history",
+          "What the variety is and where it's spoken",
+          "Only vocabulary",
+          "Only grammar rules"
+        ],
+        "correct": 1,
+        "explanation": "The introduction should explain what the variety is and where it is spoken."
+      },
+      {
+        "id": "pj-mcq2",
+        "type": "mcq",
+        "question": "Which variety mixes English with Chinese, Malay, and Tamil?",
+        "options": [
+          "Indian English",
+          "Singapore English",
+          "Nigerian English",
+          "Australian English"
+        ],
+        "correct": 1,
+        "explanation": "Singapore English (Singlish) mixes English with Chinese, Malay, and Tamil."
+      },
+      {
+        "id": "pj-mcq3",
+        "type": "mcq",
+        "question": "The project requires you to present a _____ of English.",
+        "options": [
+          "dialect",
+          "variety",
+          "language",
+          "country"
+        ],
+        "correct": 1,
+        "explanation": "The project asks you to research a variety of English."
+      },
+      {
+        "id": "pj-mcq4",
+        "type": "mcq",
+        "question": "How many sections should your presentation include according to the guide?",
+        "options": [
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "correct": 5,
+        "explanation": "The guide lists 6 sections: Introduction, History, Features, Examples, Comparison, Conclusion."
+      },
+      {
+        "id": "pj-mcq5",
+        "type": "mcq",
+        "question": "The 'Features' section should cover unique _____, vocabulary, and grammar.",
+        "options": [
+          "spelling",
+          "accent",
+          "writing",
+          "reading"
+        ],
+        "correct": 1,
+        "explanation": "The Features section should include unique accent, vocabulary, and grammar features."
+      }
+    ]
+  }
+}

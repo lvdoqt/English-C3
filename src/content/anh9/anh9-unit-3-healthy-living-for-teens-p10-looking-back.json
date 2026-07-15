@@ -1,0 +1,149 @@
+{
+  "content": {
+    "theory": {
+      "title": "Looking Back - Review",
+      "sections": [
+        {
+          "heading": "1. Vocabulary Review",
+          "content": "<p><strong>Health & Fitness:</strong> healthy, fit, strong, energetic, active, exercise, workout, gym, yoga, meditation, sleep, rest, relax</p><p><strong>Food & Nutrition:</strong> balanced diet, nutrition, vitamin, protein, carbohydrate, fat, vegetable, fruit, junk food, fast food, soft drink, water</p><p><strong>Problems:</strong> stress, pressure, anxiety, depression, tired, exhausted, overweight, obesity, disease, illness</p><p><strong>Activities:</strong> play sports, go jogging, do exercise, eat healthy, drink water, get enough sleep, avoid stress, stay positive</p>"
+        },
+        {
+          "heading": "2. Grammar Review",
+          "content": "<p><strong>Modal Verbs in Conditional Type 1:</strong></p><ul class='list-disc pl-5 space-y-2'><li><strong>Can</strong> (khả năng): If you exercise, you <strong>can</strong> stay fit.</li><li><strong>May/Might</strong> (không chắc chắn): If you skip meals, you <strong>may</strong> feel weak.</li><li><strong>Should</strong> (lời khuyên): If you feel stressed, you <strong>should</strong> relax.</li><li><strong>Must/Have to</strong> (bắt buộc): If you are sick, you <strong>must</strong> see a doctor.</li><li><strong>Unless</strong> (If not): Unless you eat well, you <strong>won't</strong> be healthy.</li></ul>"
+        }
+      ]
+    },
+    "exercises": [
+      {
+        "id": "lb-mcq1",
+        "type": "mcq",
+        "question": "A _____ is a person who doesn't eat meat.",
+        "options": [
+          "vegetarian",
+          "athlete",
+          "doctor",
+          "chef"
+        ],
+        "correct": 0,
+        "explanation": "vegetarian = người ăn chay."
+      },
+      {
+        "id": "lb-mcq2",
+        "type": "mcq",
+        "question": "If you want to lose weight, you _____ eat less sugar.",
+        "options": [
+          "can",
+          "may",
+          "should",
+          "might"
+        ],
+        "correct": 2,
+        "explanation": "should = nên (lời khuyên)"
+      },
+      {
+        "id": "lb-mcq3",
+        "type": "mcq",
+        "question": "_____ you eat healthy, you may still get sick if you don't rest enough.",
+        "options": [
+          "If",
+          "Unless",
+          "Although",
+          "Because"
+        ],
+        "correct": 0,
+        "explanation": "If = nếu (điều kiện)"
+      },
+      {
+        "id": "lb-mcq4",
+        "type": "mcq",
+        "question": "Doing _____ helps you relax and focus your mind.",
+        "options": [
+          "meditation",
+          "junk food",
+          "video games",
+          "skipping breakfast"
+        ],
+        "correct": 0,
+        "explanation": "Meditation = thiền."
+      },
+      {
+        "id": "lb-mcq5",
+        "type": "mcq",
+        "question": "If you don't drink enough water, you _____ get dehydrated.",
+        "options": [
+          "can",
+          "may",
+          "should",
+          "must"
+        ],
+        "correct": 1,
+        "explanation": "may = có thể (không chắc chắn)"
+      },
+      {
+        "id": "lb-mcq6",
+        "type": "mcq",
+        "question": "A feeling of worry or nervousness is called _____.",
+        "options": [
+          "happiness",
+          "anxiety",
+          "excitement",
+          "calmness"
+        ],
+        "correct": 1,
+        "explanation": "anxiety = sự lo lắng."
+      },
+      {
+        "id": "lb-mcq7",
+        "type": "mcq",
+        "question": "Unless you exercise, you _____ stay healthy.",
+        "options": [
+          "can",
+          "may",
+          "won't",
+          "should"
+        ],
+        "correct": 2,
+        "explanation": "won't = will not (sẽ không), Unless = If not."
+      },
+      {
+        "id": "lb-mcq8",
+        "type": "mcq",
+        "question": "Which one is a healthy habit?",
+        "options": [
+          "Eating chips every day",
+          "Drinking 2 litres of water",
+          "Sleeping 4 hours",
+          "Skipping meals"
+        ],
+        "correct": 1,
+        "explanation": "Drinking enough water is a healthy habit."
+      },
+      {
+        "id": "lb-mcq9",
+        "type": "mcq",
+        "question": "If you feel depressed, you _____ talk to a counselor.",
+        "options": [
+          "can",
+          "may",
+          "should",
+          "might"
+        ],
+        "correct": 2,
+        "explanation": "should = nên (lời khuyên)"
+      },
+      {
+        "id": "lb-mcq10",
+        "type": "mcq",
+        "question": "_____ is a condition of being very overweight.",
+        "options": [
+          "Stress",
+          "Obesity",
+          "Depression",
+          "Fatigue"
+        ],
+        "correct": 1,
+        "explanation": "Obesity = béo phì."
+      }
+    ]
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "content": {
+    "theory": {
+      "title": "Skills 2: Listening & Writing",
+      "sections": [
+        {
+          "heading": "Listening: A Talk About Environmental Protection",
+          "content": "<div class='bg-purple-50 dark:bg-purple-900/20 p-4 rounded-lg'><p><strong>Pre-listening vocabulary:</strong></p><ul class='list-disc pl-5 space-y-2'><li><strong>carbon footprint</strong> (n): dấu chân carbon - lượng khí thải CO2</li><li><strong>sustainable</strong> (adj): bền vững</li><li><strong>eco-friendly</strong> (adj): thân thiện với môi trường</li><li><strong>initiative</strong> (n): sáng kiến</li></ul></div>"
+        },
+        {
+          "heading": "Writing: A Paragraph About Protecting the Planet",
+          "content": "<div class='bg-green-50 dark:bg-green-900/20 p-4 rounded-lg'><p><strong>Writing task:</strong> Write a paragraph (80-100 words) about what you can do to protect the environment.</p><p><strong>Outline:</strong></p><ol class='list-decimal pl-5 space-y-2'><li>Introduction: State the importance of protecting the environment</li><li>Body: Describe 2-3 actions you take (recycling, saving energy, planting trees)</li><li>Conclusion: Encourage others to join</li></ol><p><strong>Sample paragraph:</strong></p><p>Protecting the environment is essential for our future. There are several things I do to help. First, I always recycle plastic, paper, and glass at home. My family, which has a separate bin for each type, makes recycling easy. Second, I save energy by turning off lights when not in use. I also walk or cycle to school instead of using a car. These small actions, which reduce my carbon footprint, help protect our planet. I believe if everyone does their part, we can make a big difference.</p></div>"
+        }
+      ]
+    },
+    "exercises": [
+      {
+        "id": "p9-mcq1",
+        "type": "mcq",
+        "question": "What does 'carbon footprint' mean?",
+        "options": [
+          "dấu chân carbon",
+          "năng lượng mặt trời",
+          "ô nhiễm nước",
+          "tái chế rác thải"
+        ],
+        "correct": 0,
+        "explanation": "Carbon footprint = dấu chân carbon."
+      },
+      {
+        "id": "p9-mcq2",
+        "type": "mcq",
+        "question": "What does 'sustainable' mean?",
+        "options": [
+          "có hại",
+          "bền vững",
+          "tạm thời",
+          "nguy hiểm"
+        ],
+        "correct": 1,
+        "explanation": "Sustainable = bền vững."
+      },
+      {
+        "id": "p9-mcq3",
+        "type": "mcq",
+        "question": "In the sample paragraph, how does the family make recycling easy?",
+        "options": [
+          "They throw everything away",
+          "They have separate bins",
+          "They burn waste",
+          "They bury trash"
+        ],
+        "correct": 1,
+        "explanation": "The family has separate bins for each type of recyclable."
+      },
+      {
+        "id": "p9-mcq4",
+        "type": "mcq",
+        "question": "What does the writer do to save energy?",
+        "options": [
+          "leave lights on",
+          "turn off lights when not in use",
+          "use more electricity",
+          "keep windows open"
+        ],
+        "correct": 1,
+        "explanation": "The writer turns off lights when not in use to save energy."
+      },
+      {
+        "id": "p9-mcq5",
+        "type": "mcq",
+        "question": "What does 'eco-friendly' mean?",
+        "options": [
+          "thân thiện với môi trường",
+          "gây hại cho môi trường",
+          "đắt tiền",
+          "phổ biến"
+        ],
+        "correct": 0,
+        "explanation": "Eco-friendly = thân thiện với môi trường."
+      }
+    ]
+  }
+}

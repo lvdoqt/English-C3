@@ -1,0 +1,84 @@
+{
+  "content": {
+    "theory": {
+      "title": "Skills 2 - Listening & Writing",
+      "sections": [
+        {
+          "heading": "1. Listening: Different English Accents",
+          "content": "<p><strong>Listen to three people from different countries speaking English. Fill in the table:</strong></p><table class='w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-gray-100 dark:bg-gray-800'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Speaker</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Country</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Accent features</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Speaker 1</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Australia</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Rising intonation, shortened words</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Speaker 2</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>India</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Rhythmic, different stress patterns</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Speaker 3</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>USA</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Rhotic 'r', flat 'a'</td></tr></tbody></table>"
+        },
+        {
+          "heading": "2. Writing: About learning English",
+          "content": "<p><strong>Write a short paragraph (80-100 words) about learning English. Include:</strong></p><ul class='list-disc pl-5 space-y-2'><li>How long you have been learning English</li><li>Which skills you find easy/difficult</li><li>Which variety of English you prefer and why</li><li>How you plan to improve your English</li></ul>"
+        }
+      ]
+    },
+    "exercises": [
+      {
+        "id": "sk2-mcq1",
+        "type": "mcq",
+        "question": "Australian English often uses _____ intonation.",
+        "options": [
+          "falling",
+          "rising",
+          "flat",
+          "musical"
+        ],
+        "correct": 1,
+        "explanation": "Australian English is known for its rising intonation."
+      },
+      {
+        "id": "sk2-mcq2",
+        "type": "mcq",
+        "question": "Indian English is known for its _____ speech patterns.",
+        "options": [
+          "slow",
+          "rhythmic",
+          "flat",
+          "nasal"
+        ],
+        "correct": 1,
+        "explanation": "Indian English has rhythmic speech with different stress patterns."
+      },
+      {
+        "id": "sk2-mcq3",
+        "type": "mcq",
+        "question": "American English is described as having a _____ sound.",
+        "options": [
+          "rhotic 'r'",
+          "silent 'r'",
+          "trilled 'r'",
+          "rolled 'r'"
+        ],
+        "correct": 0,
+        "explanation": "American English is rhotic, meaning the 'r' sound is pronounced."
+      },
+      {
+        "id": "sk2-mcq4",
+        "type": "mcq",
+        "question": "Which English variety uses shortened words like 'arvo' for afternoon?",
+        "options": [
+          "British English",
+          "American English",
+          "Australian English",
+          "Singapore English"
+        ],
+        "correct": 2,
+        "explanation": "Australian English often uses shortened words (e.g., arvo = afternoon)."
+      },
+      {
+        "id": "sk2-mcq5",
+        "type": "mcq",
+        "question": "What is a good way to improve your English listening skills?",
+        "options": [
+          "Only reading books",
+          "Listening to different English accents",
+          "Avoiding conversations",
+          "Translating every word"
+        ],
+        "correct": 1,
+        "explanation": "Listening to different English accents helps improve comprehension skills."
+      }
+    ]
+  }
+}

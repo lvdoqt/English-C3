@@ -1,0 +1,84 @@
+{
+  "content": {
+    "theory": {
+      "title": "A Closer Look 1: Vocabulary & Pronunciation",
+      "sections": [
+        {
+          "heading": "Vocabulary: Tourism Activities",
+          "content": "<table class='w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-blue-100 dark:bg-blue-900/30'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Word</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>IPA</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Nghĩa</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>go backpacking</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ɡəʊ ˈbækpækɪŋ/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>du lịch ba lô</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>go on a cruise</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ɡəʊ ɒn ə kruːz/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>đi du thuyền</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>stay at a resort</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/steɪ æt ə rɪˈzɔːt/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>ở khu nghỉ dưỡng</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>take a guided tour</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/teɪk ə ˈɡaɪdɪd tʊə(r)/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>tham quan có hướng dẫn</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>travel abroad</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˈtrævl əˈbrɔːd/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>du lịch nước ngoài</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>try local cuisine</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/traɪ ˈləʊkl kwɪˈziːn/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>thử ẩm thực địa phương</td></tr></tbody></table>"
+        },
+        {
+          "heading": "Pronunciation: Word Stress with -tion and -ic",
+          "content": "<p><strong>Quy tắc:</strong></p><ul class='list-disc pl-5 space-y-2'><li>Từ kết thúc bằng <strong>-tion, -sion</strong>: trọng âm rơi vào âm tiết liền trước hậu tố.</li><li>Từ kết thúc bằng <strong>-ic, -ical</strong>: trọng âm rơi vào âm tiết liền trước hậu tố.</li></ul><table class='w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-gray-100 dark:bg-gray-800'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Word</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Stress</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>destination</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˌdestɪˈneɪʃn/</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>attraction</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/əˈtrækʃn/</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>reservation</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˌrezəˈveɪʃn/</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>economic</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˌiːkəˈnɒmɪk/</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>scenic</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˈsiːnɪk/</td></tr></tbody></table>"
+        }
+      ]
+    },
+    "exercises": [
+      {
+        "id": "cl1-mcq1",
+        "type": "mcq",
+        "question": "Which word means 'du lịch ba lô'?",
+        "options": [
+          "go sightseeing",
+          "go backpacking",
+          "go cruising",
+          "go camping"
+        ],
+        "correct": 1,
+        "explanation": "go backpacking = du lịch ba lô."
+      },
+      {
+        "id": "cl1-mcq2",
+        "type": "mcq",
+        "question": "Which word means 'thử ẩm thực địa phương'?",
+        "options": [
+          "travel abroad",
+          "stay at a resort",
+          "try local cuisine",
+          "take a guided tour"
+        ],
+        "correct": 2,
+        "explanation": "try local cuisine = thử ẩm thực địa phương."
+      },
+      {
+        "id": "cl1-mcq3",
+        "type": "mcq",
+        "question": "The word 'destination' has stress on which syllable?",
+        "options": [
+          "First",
+          "Second",
+          "Third",
+          "Fourth"
+        ],
+        "correct": 2,
+        "explanation": "destination → des.ti.<strong>NA</strong>tion, trọng âm rơi vào âm tiết thứ ba (gần cuối)."
+      },
+      {
+        "id": "cl1-mcq4",
+        "type": "mcq",
+        "question": "We decided to _____ abroad for our summer holiday.",
+        "options": [
+          "go on a cruise",
+          "stay at a resort",
+          "travel",
+          "take a guided tour"
+        ],
+        "correct": 2,
+        "explanation": "travel abroad = du lịch nước ngoài."
+      },
+      {
+        "id": "cl1-mcq5",
+        "type": "mcq",
+        "question": "The word 'attraction' has stress on which syllable?",
+        "options": [
+          "First",
+          "Second",
+          "Third",
+          "Fourth"
+        ],
+        "correct": 1,
+        "explanation": "attraction → at.<strong>TRAC</strong>tion, trọng âm rơi vào âm tiết thứ hai."
+      }
+    ]
+  }
+}

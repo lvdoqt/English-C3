@@ -1,0 +1,153 @@
+{
+  "content": {
+    "theory": {
+      "title": "Ngữ pháp Unit 8: Tourism",
+      "sections": [
+        {
+          "heading": "Relative Pronouns (Đại từ quan hệ)",
+          "content": "<h3>A. Các đại từ quan hệ:</h3><ul class='list-disc pl-5 space-y-2'><li><strong>who:</strong> thay thế cho người (làm chủ ngữ hoặc tân ngữ)</li><li>Ex: The man <strong>who</strong> is standing there is a tourist.</li><li><strong>whom:</strong> thay thế cho người (làm tân ngữ - formal)</li><li>Ex: The woman <strong>whom</strong> I met was a guide.</li><li><strong>which:</strong> thay thế cho vật, động vật</li><li>Ex: The hotel <strong>which</strong> we stayed at was nice.</li><li><strong>that:</strong> thay thế cho người hoặc vật (có thể thay who, whom, which)</li><li>Ex: The tourist <strong>that</strong> visited us was friendly.</li><li>Ex: The place <strong>that</strong> I visited was beautiful.</li><li><strong>whose:</strong> thay thế cho sở hữu (của người hoặc vật)</li><li>Ex: The tourist <strong>whose</strong> bag was lost is upset.</li><li><strong>where:</strong> thay thế cho nơi chốn</li><li>Ex: The city <strong>where</strong> I was born is beautiful.</li><li><strong>when:</strong> thay thế cho thời gian</li><li>Ex: The day <strong>when</strong> we arrived was sunny.</li></ul>"
+        },
+        {
+          "heading": "B. Cách dùng",
+          "content": "<ul class='list-disc pl-5 space-y-2'><li><strong>1. Làm chủ ngữ:</strong></li><li>Ex: The tourist <strong>who/that</strong> visited us was friendly.</li><li>(who/that = chủ ngữ, không thể bỏ)</li><li><strong>2. Làm tân ngữ:</strong></li><li>Ex: The woman (whom/that) I met was a guide.</li><li>(whom/that = tân ngữ, có thể bỏ)</li><li><strong>3. Sau giới từ:</strong></li><li>Ex: The hotel <strong>which/that</strong> we stayed <strong>at</strong> was nice.</li><li>Ex: The hotel <strong>at which</strong> we stayed was nice. (formal)</li></ul>"
+        },
+        {
+          "heading": "C. Khi nào dùng THAT",
+          "content": "<ul class='list-disc pl-5 space-y-2'><li>Sau so sánh nhất: the best, the most beautiful</li><li>Ex: It's the best hotel <strong>that</strong> I've ever stayed at.</li><li>Sau: all, everything, nothing, something, anything</li><li>Ex: Everything <strong>that</strong> he said was true.</li><li>Sau: the only, the first, the last</li><li>Ex: She's the only person <strong>that</strong> can help.</li><li>Có cả người và vật</li><li>Ex: The tourists and their luggage <strong>that</strong> were on the bus...</li><li><strong>Không dùng that:</strong> sau dấu phẩy, sau giới từ</li><li>Ex: The hotel, <strong>which</strong> was built in 1920, is famous. (không dùng that)</li><li>Ex: The hotel at <strong>which</strong> we stayed... (không dùng that)</li></ul>"
+        }
+      ]
+    },
+    "exercises": [
+      {
+        "id": "gr-mcq1",
+        "type": "mcq",
+        "question": "The tourist ______ visited us was friendly.",
+        "options": [
+          "who",
+          "which",
+          "where",
+          "when"
+        ],
+        "correct": 0,
+        "explanation": "who thay thế cho người (chủ ngữ)"
+      },
+      {
+        "id": "gr-mcq2",
+        "type": "mcq",
+        "question": "The hotel ______ we stayed at was nice.",
+        "options": [
+          "who",
+          "which",
+          "where",
+          "whose"
+        ],
+        "correct": 1,
+        "explanation": "which thay thế cho vật"
+      },
+      {
+        "id": "gr-mcq3",
+        "type": "mcq",
+        "question": "The woman ______ I met was a guide.",
+        "options": [
+          "who",
+          "whom",
+          "which",
+          "where"
+        ],
+        "correct": 1,
+        "explanation": "whom thay thế cho người (tân ngữ)"
+      },
+      {
+        "id": "gr-mcq4",
+        "type": "mcq",
+        "question": "The tourist ______ bag was lost is upset.",
+        "options": [
+          "who",
+          "which",
+          "whose",
+          "where"
+        ],
+        "correct": 2,
+        "explanation": "whose = sở hữu"
+      },
+      {
+        "id": "gr-mcq5",
+        "type": "mcq",
+        "question": "The city ______ I was born is beautiful.",
+        "options": [
+          "who",
+          "which",
+          "whose",
+          "where"
+        ],
+        "correct": 3,
+        "explanation": "where = nơi chốn"
+      },
+      {
+        "id": "gr-mcq6",
+        "type": "mcq",
+        "question": "The day ______ we arrived was sunny.",
+        "options": [
+          "who",
+          "which",
+          "where",
+          "when"
+        ],
+        "correct": 3,
+        "explanation": "when = thời gian"
+      },
+      {
+        "id": "gr-mcq7",
+        "type": "mcq",
+        "question": "It's the best hotel ______ I've ever stayed at.",
+        "options": [
+          "who",
+          "which",
+          "that",
+          "where"
+        ],
+        "correct": 2,
+        "explanation": "Sau so sánh nhất dùng that"
+      },
+      {
+        "id": "gr-mcq8",
+        "type": "mcq",
+        "question": "Everything ______ he said was true.",
+        "options": [
+          "who",
+          "which",
+          "that",
+          "where"
+        ],
+        "correct": 2,
+        "explanation": "Sau everything dùng that"
+      },
+      {
+        "id": "gr-mcq9",
+        "type": "mcq",
+        "question": "The place ______ I visited was beautiful.",
+        "options": [
+          "who",
+          "which",
+          "whose",
+          "when"
+        ],
+        "correct": 1,
+        "explanation": "which thay thế cho vật"
+      },
+      {
+        "id": "gr-mcq10",
+        "type": "mcq",
+        "question": "She's the only person ______ can help.",
+        "options": [
+          "who",
+          "which",
+          "that",
+          "where"
+        ],
+        "correct": 2,
+        "explanation": "Sau the only dùng that"
+      }
+    ]
+  }
+}

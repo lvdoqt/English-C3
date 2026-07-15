@@ -1,0 +1,84 @@
+{
+  "content": {
+    "theory": {
+      "title": "Luyện tập từ vựng Unit 12",
+      "sections": [
+        {
+          "heading": "Practice 1: Match the words with their meanings",
+          "content": "<p>Nối từ vựng với nghĩa tiếng Việt tương ứng.</p><div class='bg-yellow-50 dark:bg-yellow-900/20 border-l-4 border-yellow-400 p-4 rounded'><p class='text-sm'><strong>doctor</strong> - bác sĩ<br><strong>engineer</strong> - kỹ sư<br><strong>lawyer</strong> - luật sư<br><strong>degree</strong> - bằng cấp<br><strong>salary</strong> - lương<br><strong>promotion</strong> - thăng chức<br><strong>internship</strong> - thực tập<br><strong>teamwork</strong> - làm việc nhóm</p></div>"
+        },
+        {
+          "heading": "Practice 2: Complete the sentences",
+          "content": "<p>Điền từ thích hợp vào chỗ trống.</p><ol class='list-decimal pl-5 space-y-2'><li>A __________ takes care of patients in a hospital.</li><li>She has a __________ in Computer Science from a top university.</li><li>Good __________ helps people work well together.</li><li>He got a __________ after working for three years.</li><li>She did an __________ at a famous company.</li></ol><p><strong>Đáp án:</strong> (1) nurse, (2) degree, (3) teamwork, (4) promotion, (5) internship</p>"
+        }
+      ]
+    },
+    "exercises": [
+      {
+        "id": "vp-mcq1",
+        "type": "mcq",
+        "question": "A _____ takes care of patients in a hospital.",
+        "options": [
+          "doctor",
+          "pilot",
+          "chef",
+          "programmer"
+        ],
+        "correct": 0,
+        "explanation": "doctor = bác sĩ, takes care of patients."
+      },
+      {
+        "id": "vp-mcq2",
+        "type": "mcq",
+        "question": "A _____ defends clients in court.",
+        "options": [
+          "nurse",
+          "lawyer",
+          "accountant",
+          "designer"
+        ],
+        "correct": 1,
+        "explanation": "lawyer = luật sư."
+      },
+      {
+        "id": "vp-mcq3",
+        "type": "mcq",
+        "question": "She earned a _____ in Economics from university.",
+        "options": [
+          "salary",
+          "promotion",
+          "degree",
+          "internship"
+        ],
+        "correct": 2,
+        "explanation": "degree = bằng cấp đại học."
+      },
+      {
+        "id": "vp-mcq4",
+        "type": "mcq",
+        "question": "_____ is the ability to work well with others.",
+        "options": [
+          "Leadership",
+          "Teamwork",
+          "Creativity",
+          "Communication"
+        ],
+        "correct": 1,
+        "explanation": "Teamwork = làm việc nhóm."
+      },
+      {
+        "id": "vp-mcq5",
+        "type": "mcq",
+        "question": "A moving to a higher position in a company is called a _____.",
+        "options": [
+          "salary",
+          "diploma",
+          "promotion",
+          "certificate"
+        ],
+        "correct": 2,
+        "explanation": "promotion = thăng chức."
+      }
+    ]
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "content": {
+    "theory": {
+      "title": "Luyện tập từ vựng Unit 11",
+      "sections": [
+        {
+          "heading": "Practice 1: Match devices with descriptions",
+          "content": "<p>Nối thiết bị điện tử với mô tả phù hợp.</p><div class='bg-yellow-50 dark:bg-yellow-900/20 border-l-4 border-yellow-400 p-4 rounded'><p class='text-sm'><strong>smartphone</strong> - a mobile phone with advanced features<br><strong>tablet</strong> - a portable device with a touchscreen<br><strong>laptop</strong> - a portable computer<br><strong>smartwatch</strong> - a wearable device<br><strong>e-reader</strong> - a device for reading digital books<br><strong>headphones</strong> - a device for listening to audio privately<br><strong>speaker</strong> - a device that produces sound<br><strong>drone</strong> - an unmanned flying device</p></div>"
+        },
+        {
+          "heading": "Practice 2: Complete the sentences",
+          "content": "<p>Điền từ thích hợp vào chỗ trống.</p><ol class='list-decimal pl-5 space-y-2'><li>You need a __________ to charge your phone.</li><li>I use __________ to listen to music without disturbing others.</li><li>Please __________ the app from the Play Store.</li><li>My computer is __________ because of a virus.</li><li>You should __________ your software regularly.</li></ol><p><strong>Đáp án:</strong> (1) charger, (2) headphones, (3) download, (4) slow, (5) update</p>"
+        }
+      ]
+    },
+    "exercises": [
+      {
+        "id": "vp-mcq1",
+        "type": "mcq",
+        "question": "A _____ is a portable computer with a touchscreen.",
+        "options": [
+          "smartphone",
+          "tablet",
+          "desktop",
+          "speaker"
+        ],
+        "correct": 1,
+        "explanation": "Tablet = máy tính bảng, có màn hình cảm ứng."
+      },
+      {
+        "id": "vp-mcq2",
+        "type": "mcq",
+        "question": "You need a _____ to charge your phone battery.",
+        "options": [
+          "cable",
+          "charger",
+          "keyboard",
+          "mouse"
+        ],
+        "correct": 1,
+        "explanation": "Charger = sạc pin."
+      },
+      {
+        "id": "vp-mcq3",
+        "type": "mcq",
+        "question": "_____ is a wireless technology for exchanging data over short distances.",
+        "options": [
+          "Wi-Fi",
+          "Bluetooth",
+          "USB",
+          "HDMI"
+        ],
+        "correct": 1,
+        "explanation": "Bluetooth là công nghệ không dây tầm ngắn."
+      },
+      {
+        "id": "vp-mcq4",
+        "type": "mcq",
+        "question": "What do you do when you 'install' software?",
+        "options": [
+          "delete it",
+          "set it up on your device",
+          "turn it off",
+          "break it"
+        ],
+        "correct": 1,
+        "explanation": "Install = cài đặt phần mềm."
+      },
+      {
+        "id": "vp-mcq5",
+        "type": "mcq",
+        "question": "A _____ is an unmanned flying device controlled remotely.",
+        "options": [
+          "drone",
+          "speaker",
+          "camera",
+          "smartwatch"
+        ],
+        "correct": 0,
+        "explanation": "Drone = thiết bị bay không người lái."
+      },
+      {
+        "id": "vp-mcq6",
+        "type": "mcq",
+        "question": "The screen of my phone is _____. I need to replace it.",
+        "options": [
+          "updated",
+          "broken",
+          "charged",
+          "connected"
+        ],
+        "correct": 1,
+        "explanation": "Broken = bị vỡ/hỏng."
+      },
+      {
+        "id": "vp-mcq7",
+        "type": "mcq",
+        "question": "A _____ is a wearable device that can track your health.",
+        "options": [
+          "smartwatch",
+          "laptop",
+          "tablet",
+          "e-reader"
+        ],
+        "correct": 0,
+        "explanation": "Smartwatch = đồng hồ thông minh, đeo trên tay."
+      },
+      {
+        "id": "vp-mcq8",
+        "type": "mcq",
+        "question": "What does 'upload' mean?",
+        "options": [
+          "to send files from your device to the internet",
+          "to receive files from the internet",
+          "to delete files",
+          "to edit files"
+        ],
+        "correct": 0,
+        "explanation": "Upload = tải lên (gửi file từ thiết bị lên internet)."
+      },
+      {
+        "id": "vp-mcq9",
+        "type": "mcq",
+        "question": "My computer has a _____. It's not working properly.",
+        "options": [
+          "virus",
+          "charger",
+          "touchscreen",
+          "speaker"
+        ],
+        "correct": 0,
+        "explanation": "Virus = vi-rút máy tính."
+      },
+      {
+        "id": "vp-mcq10",
+        "type": "mcq",
+        "question": "You use a _____ to type text on a computer.",
+        "options": [
+          "mouse",
+          "keyboard",
+          "screen",
+          "speaker"
+        ],
+        "correct": 1,
+        "explanation": "Keyboard = bàn phím."
+      }
+    ]
+  }
+}

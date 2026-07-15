@@ -1,0 +1,88 @@
+{
+  "content": {
+    "theory": {
+      "title": "Luyện tập từ vựng Unit 3",
+      "sections": [
+        {
+          "heading": "Practice 1: Match the words with their meanings",
+          "content": "<p>Nối từ vựng với nghĩa tiếng Việt tương ứng.</p><div class='bg-yellow-50 dark:bg-yellow-900/20 border-l-4 border-yellow-400 p-4 rounded'><p class='text-sm'><strong>balanced diet</strong> - chế độ ăn cân bằng<br><strong>nutrition</strong> - dinh dưỡng<br><strong>meditation</strong> - thiền<br><strong>obesity</strong> - béo phì<br><strong>energetic</strong> - tràn đầy năng lượng<br><strong>anxiety</strong> - lo lắng<br><strong>yoga</strong> - yoga<br><strong>junk food</strong> - đồ ăn vặt</p></div>"
+        },
+        {
+          "heading": "Practice 2: Complete the sentences",
+          "content": "<p>Điền từ thích hợp vào chỗ trống.</p><ol class='list-decimal pl-5 space-y-2'><li>A __________ provides all the nutrients your body needs.</li><li>__________ is a practice that helps you relax and focus your mind.</li><li>Eating too much __________ can make you gain weight.</li><li>If you feel __________, you should take a break and rest.</li><li>__________ like swimming and jogging keep you active.</li></ol><p><strong>Đáp án:</strong> (1) balanced diet, (2) Meditation, (3) junk food, (4) stressed, (5) Exercises</p>"
+        },
+        {
+          "heading": "Practice 3: Word stress",
+          "content": "<p><strong>Quy tắc:</strong> Các từ kết thúc bằng <strong>-tion, -ic, -ity, -ial</strong> thường có trọng âm rơi vào âm tiết liền trước hậu tố.</p><table class='w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-gray-100 dark:bg-gray-800'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Word</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Stress</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>nutrition</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>nu<strong>TRI</strong>tion</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>meditation</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>me<strong>DI</strong>tation</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>activity</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>ac<strong>TIV</strong>ity</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>energetic</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>e<strong>ner</strong>GETic</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>obesity</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>o<strong>BE</strong>sity</td></tr></tbody></table>"
+        }
+      ]
+    },
+    "exercises": [
+      {
+        "id": "vp-mcq1",
+        "type": "mcq",
+        "question": "A _____ diet includes all the essential nutrients your body needs.",
+        "options": [
+          "balanced",
+          "junk",
+          "fast",
+          "strict"
+        ],
+        "correct": 0,
+        "explanation": "balanced diet = chế độ ăn cân bằng."
+      },
+      {
+        "id": "vp-mcq2",
+        "type": "mcq",
+        "question": "_____ is a practice that involves focusing your mind to relax.",
+        "options": [
+          "Yoga",
+          "Meditation",
+          "Exercise",
+          "Workout"
+        ],
+        "correct": 1,
+        "explanation": "Meditation = thiền."
+      },
+      {
+        "id": "vp-mcq3",
+        "type": "mcq",
+        "question": "The word 'nutrition' has stress on which syllable?",
+        "options": [
+          "First",
+          "Second",
+          "Third",
+          "Fourth"
+        ],
+        "correct": 1,
+        "explanation": "nutrition → nu<strong>TRI</strong>tion, trọng âm rơi vào âm tiết thứ hai."
+      },
+      {
+        "id": "vp-mcq4",
+        "type": "mcq",
+        "question": "A condition of being very overweight is called _____.",
+        "options": [
+          "stress",
+          "anxiety",
+          "obesity",
+          "depression"
+        ],
+        "correct": 2,
+        "explanation": "Obesity = béo phì."
+      },
+      {
+        "id": "vp-mcq5",
+        "type": "mcq",
+        "question": "Feeling full of energy means you are _____.",
+        "options": [
+          "tired",
+          "energetic",
+          "stressed",
+          "depressed"
+        ],
+        "correct": 1,
+        "explanation": "Energetic = tràn đầy năng lượng."
+      }
+    ]
+  }
+}

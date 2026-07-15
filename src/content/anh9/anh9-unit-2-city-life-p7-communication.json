@@ -1,0 +1,79 @@
+{
+  "content": {
+    "theory": {
+      "title": "Communication - Everyday English",
+      "sections": [
+        {
+          "heading": "1. Everyday English: Asking for and giving directions",
+          "content": "<p><strong>Asking for directions (Hỏi đường):</strong></p><ul class='list-disc pl-5 space-y-2'><li><strong>Excuse me, could you tell me how to get to...?</strong> — Xin lỗi, bạn có thể chỉ tôi đường đến...?</li><li><strong>Excuse me, where is the...?</strong> — Xin lỗi, ... ở đâu?</li><li><strong>Is there a... near here?</strong> — Có ... gần đây không?</li><li><strong>How far is it from here?</strong> — Cách đây bao xa?</li></ul><p><strong>Giving directions (Chỉ đường):</strong></p><ul class='list-disc pl-5 space-y-2'><li><strong>Go straight ahead.</strong> — Đi thẳng.</li><li><strong>Turn left / right.</strong> — Rẽ trái / phải.</li><li><strong>Take the first / second street on the left / right.</strong> — Rẽ ở đường thứ nhất / hai bên trái / phải.</li><li><strong>It's opposite / next to / between...</strong> — Nó đối diện / bên cạnh / giữa...</li><li><strong>You can take bus number...</strong> — Bạn có thể đi xe buýt số...</li></ul>"
+        },
+        {
+          "heading": "2. Practice: Pair work",
+          "content": "<p><strong>Situation 1:</strong> You want to find a supermarket.</p><p><em>You: Excuse me, could you tell me how to get to the nearest supermarket?</em></p><p><em>Passerby: Sure. Go straight ahead, then turn left. It's opposite the park.</em></p><p class='mt-2'><strong>Situation 2:</strong> You want to know how far the bus station is.</p><p><em>You: How far is it from here to the bus station?</em></p><p><em>Passerby: It's about one kilometre. You can walk there in ten minutes.</em></p><p class='mt-2'><strong>Situation 3:</strong> You want to ask about the metro.</p><p><em>You: Is there a metro station near here?</em></p><p><em>Passerby: Yes, the nearest one is on Nguyen Hue Street, about 500 metres from here.</em></p>"
+        },
+        {
+          "heading": "3. Listening: City life",
+          "content": "<p>Listen to a conversation about city life and complete the notes.</p><div class='bg-gray-50 dark:bg-gray-800 p-4 rounded-xl border border-gray-200 dark:border-gray-700 my-3'><p><strong>Listening passage:</strong></p><p>Mai moved to Ha Noi two years ago. At first, she found city life very different from her hometown. The streets were always busy and crowded. However, she soon discovered the advantages of city life. The public transport system is excellent. She can easily get around by bus or metro. There are also many parks where she can relax. Mai says the more she lives in Ha Noi, the more she loves it.</p></div><p><strong>Comprehension questions:</strong></p><ol class='list-decimal pl-5 space-y-2'><li>How long has Mai lived in Ha Noi? → <strong>Two years.</strong></li><li>What did she find about the streets? → <strong>They were always busy and crowded.</strong></li><li>What is excellent in Ha Noi? → <strong>The public transport system.</strong></li><li>How can Mai get around? → <strong>By bus or metro.</strong></li><li>What does Mai say about living in Ha Noi? → <strong>The more she lives in Ha Noi, the more she loves it.</strong></li></ol>"
+        },
+        {
+          "heading": "4. Speaking: City problems and solutions",
+          "content": "<p>Work in pairs. Talk about city problems and suggest solutions.</p><table class='w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-gray-100 dark:bg-gray-800'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Problem</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Solution</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Traffic jams</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Use public transport, ride bicycles</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Air pollution</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Plant more trees, reduce factory emissions</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Noise pollution</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Limit construction at night, use soundproof glass</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Overcrowding</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Develop suburbs, improve infrastructure</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>High cost of living</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Control prices, provide affordable housing</td></tr></tbody></table><p><strong>Sample:</strong></p><p><em>A: What do you think is the biggest problem in our city?</em></p><p><em>B: I think traffic jams are the biggest problem. The more vehicles there are, the worse the traffic becomes.</em></p><p><em>A: What should we do?</em></p><p><em>B: We should use public transport more. The more people use buses and metros, the fewer traffic jams there will be.</em></p>"
+        }
+      ]
+    },
+    "exercises": [
+      {
+        "id": "comm-mcq1",
+        "type": "mcq",
+        "question": "Which is the correct way to ask for directions politely?",
+        "options": [
+          "Tell me where the station is!",
+          "Excuse me, could you tell me how to get to the station?",
+          "Where station?",
+          "Go find the station yourself."
+        ],
+        "correct": 1,
+        "explanation": "Excuse me, could you tell me how to get to...? là cách hỏi đường lịch sự."
+      },
+      {
+        "id": "comm-mcq2",
+        "type": "mcq",
+        "question": "How long has Mai lived in Ha Noi?",
+        "options": [
+          "One year",
+          "Two years",
+          "Three years",
+          "Five years"
+        ],
+        "correct": 1,
+        "explanation": "Mai moved to Ha Noi two years ago."
+      },
+      {
+        "id": "comm-mcq3",
+        "type": "mcq",
+        "question": "What does Mai say about living in Ha Noi?",
+        "options": [
+          "She wants to move back.",
+          "The more she lives there, the more she loves it.",
+          "She finds it too expensive.",
+          "She doesn't like the food."
+        ],
+        "correct": 1,
+        "explanation": "Mai says 'The more she lives in Ha Noi, the more she loves it.'"
+      },
+      {
+        "id": "comm-mcq4",
+        "type": "mcq",
+        "question": "Which is a good solution for traffic jams?",
+        "options": [
+          "Drive more cars",
+          "Use public transport",
+          "Build fewer roads",
+          "Move to the suburbs"
+        ],
+        "correct": 1,
+        "explanation": "Using public transport helps reduce traffic jams."
+      }
+    ]
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "content": {
+    "theory": {
+      "title": "A Closer Look 2 - Grammar",
+      "sections": [
+        {
+          "heading": "1. Reported Yes/No Questions",
+          "content": "<p><strong>Cấu trúc:</strong> S + asked (+ O) + if/whether + S + V (lùi thì)</p><table class='w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-blue-100 dark:bg-blue-900/30'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Direct Question</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Reported Question</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>\"Do you like mountains?\"</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>He asked if I liked mountains.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>\"Is it a volcano?\"</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>She asked if it was a volcano.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>\"Can you swim?\"</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>He asked if I could swim.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>\"Will you go there?\"</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>She asked if I would go there.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>\"Did you visit the cave?\"</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>He asked if I had visited the cave.</td></tr></tbody></table>"
+        },
+        {
+          "heading": "2. Important Notes",
+          "content": "<ul class='list-disc pl-5 space-y-2'><li><strong>Không đảo ngữ:</strong> Direct: \"Do you like it?\" → Reported: He asked if I liked it. (KHÔNG: if did I like)</li><li><strong>If và Whether:</strong> có thể dùng thay thế cho nhau</li><li><strong>Lùi thì:</strong> Hiện tại → Quá khứ, Quá khứ → Quá khứ hoàn thành</li><li><strong>Thay đổi đại từ & trạng từ:</strong> you → I/he/she, here → there, now → then</li></ul>"
+        }
+      ]
+    },
+    "exercises": [
+      {
+        "id": "acl2-mcq1",
+        "type": "mcq",
+        "question": "\"Is it a volcano?\" → She asked _____ it was a volcano.",
+        "options": [
+          "that",
+          "if",
+          "what",
+          "where"
+        ],
+        "correct": 1,
+        "explanation": "Yes/No question → if/whether."
+      },
+      {
+        "id": "acl2-mcq2",
+        "type": "mcq",
+        "question": "\"Can you swim?\" → He asked me _____ I could swim.",
+        "options": [
+          "that",
+          "if",
+          "what",
+          "why"
+        ],
+        "correct": 1,
+        "explanation": "Yes/No questions dùng 'if' hoặc 'whether'."
+      },
+      {
+        "id": "acl2-mcq3",
+        "type": "mcq",
+        "question": "\"Did you visit Son Doong cave?\" → He asked if I _____ Son Doong cave.",
+        "options": [
+          "visit",
+          "visited",
+          "had visited",
+          "have visited"
+        ],
+        "correct": 2,
+        "explanation": "Past Simple → Past Perfect: did visit → had visited."
+      },
+      {
+        "id": "acl2-mcq4",
+        "type": "mcq",
+        "question": "\"Will you go to Ha Long Bay?\" → She asked if I _____ go to Ha Long Bay.",
+        "options": [
+          "will",
+          "would",
+          "can",
+          "could"
+        ],
+        "correct": 1,
+        "explanation": "Will → Would trong câu tường thuật."
+      },
+      {
+        "id": "acl2-mcq5",
+        "type": "mcq",
+        "question": "Which sentence is grammatically CORRECT?",
+        "options": [
+          "He asked if did I like mountains.",
+          "He asked if I liked mountains.",
+          "He asked that I liked mountains.",
+          "He asked what I liked mountains."
+        ],
+        "correct": 1,
+        "explanation": "Câu tường thuật Yes/No không đảo ngữ: if + S + V."
+      }
+    ]
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "content": {
+    "theory": {
+      "title": "Communication - Everyday English",
+      "sections": [
+        {
+          "heading": "1. Everyday English: Seeking help and responding",
+          "content": "<p><strong>Seeking help (Nhờ giúp đỡ):</strong></p><ul class='list-disc pl-5 space-y-2'><li><strong>Do you mind + V-ing?</strong> — Bạn có phiền...? (Ex: Do you mind carrying this suitcase for me?)</li><li><strong>Could you + V...?</strong> — Bạn có thể...? (Ex: Could you show me how to open this gate, please?)</li><li><strong>Can you + V...?</strong> — Bạn có thể...?</li><li><strong>Would you mind + V-ing?</strong> — Bạn có phiền...?</li></ul><p><strong>Responding (Đáp lại):</strong></p><ul class='list-disc pl-5 space-y-2'><li><strong>Not at all.</strong> — Không có gì.</li><li><strong>Sure.</strong> — Chắc chắn rồi.</li><li><strong>Of course.</strong> — Tất nhiên.</li><li><strong>No problem.</strong> — Không vấn đề gì.</li><li><strong>I'm afraid I can't.</strong> — Tôi e là tôi không thể. (từ chối lịch sự)</li></ul>"
+        },
+        {
+          "heading": "2. Practice: Pair work",
+          "content": "<p><strong>Situation 1:</strong> You want your friend to lend you her pen.</p><p><em>You: Do you mind lending me your pen?</em></p><p><em>Friend: Not at all. Here you are.</em></p><p class='mt-2'><strong>Situation 2:</strong> You want your neighbour to tell you the name of the new garbage collector.</p><p><em>You: Could you tell me the name of the new garbage collector, please?</em></p><p><em>Neighbour: Sure. His name is Mr. Nam.</em></p><p class='mt-2'><strong>Situation 3:</strong> You want to ask your neighbour where to buy the best fruits and vegetables.</p><p><em>You: Do you know where to buy the best fruits and vegetables?</em></p><p><em>Neighbour: The local market has the freshest ones.</em></p>"
+        },
+        {
+          "heading": "3. Listening: A place of interest",
+          "content": "<p>Listen to Binh and Mira talking about a place of interest in their community. Fill in each blank with no more than TWO words and/or a number.</p><table class='w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-gray-100 dark:bg-gray-800'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Place</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Place of Interest</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Distance</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Frequency</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Activities</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Binh (HCMC)</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Nguyen Hue Pedestrian Street</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>(1) _____ km</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Every (2) _____</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Children: enjoying music, looking for (3) _____<br>Parents: looking around</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Mira (Sydney)</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Sydney Opera House</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>(4) _____ km</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Twice a month</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Children: running up and down the stairs, (5) _____ seagulls<br>Parents: having (6) _____, talking</td></tr></tbody></table><p><strong>Answers:</strong> (1) 2, (2) Sunday, (3) souvenirs, (4) 5, (5) feeding, (6) coffee</p>"
+        },
+        {
+          "heading": "4. Speaking: My favourite place of interest",
+          "content": "<p>Work in pairs. Ask and answer about your favourite places of interest.</p><ul class='list-disc pl-5 space-y-2'><li>What is your favourite place of interest?</li><li>How far is it from your house?</li><li>How often do you go to that place?</li><li>What do you do there?</li></ul><p><strong>Example:</strong></p><p><em>Lan's favourite place of interest is Tao Dan Park. It's only one kilometre from her house. She goes there every weekend. She enjoys jogging and reading books under the trees.</em></p>"
+        }
+      ]
+    },
+    "exercises": [
+      {
+        "id": "comm-mcq1",
+        "type": "mcq",
+        "question": "Which is the correct way to ask for help politely?",
+        "options": [
+          "Do you mind carrying this suitcase for me?",
+          "Carry this suitcase for me!",
+          "You must carry this suitcase.",
+          "I want you to carry this suitcase."
+        ],
+        "correct": 0,
+        "explanation": "Do you mind + V-ing? là cách nhờ giúp đỡ lịch sự."
+      },
+      {
+        "id": "comm-mcq2",
+        "type": "mcq",
+        "question": "Which is a polite response when agreeing to help?",
+        "options": [
+          "No!",
+          "Not at all.",
+          "I can't.",
+          "Go away."
+        ],
+        "correct": 1,
+        "explanation": "Not at all. là cách đáp lại lịch sự khi đồng ý giúp đỡ."
+      },
+      {
+        "id": "comm-mcq3",
+        "type": "mcq",
+        "question": "How far is Nguyen Hue Pedestrian Street from Binh's house?",
+        "options": [
+          "1 km",
+          "2 km",
+          "5 km",
+          "10 km"
+        ],
+        "correct": 1,
+        "explanation": "Binh's place of interest is 2 km from his house."
+      },
+      {
+        "id": "comm-mcq4",
+        "type": "mcq",
+        "question": "How often does Mira go to Sydney Opera House?",
+        "options": [
+          "Every Sunday",
+          "Once a month",
+          "Twice a month",
+          "Every day"
+        ],
+        "correct": 2,
+        "explanation": "Mira goes to Sydney Opera House twice a month."
+      }
+    ]
+  }
+}

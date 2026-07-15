@@ -1,0 +1,88 @@
+{
+  "content": {
+    "theory": {
+      "title": "Skills 1 - Reading & Speaking",
+      "sections": [
+        {
+          "heading": "1. Reading: Natural Wonders of the World",
+          "content": "<p><strong>Pre-reading questions:</strong> What natural wonders do you know? Have you ever visited one?</p><p>Read the passage about famous natural wonders around the world.</p><div class='bg-gray-50 dark:bg-gray-800 p-4 rounded-xl border border-gray-200 dark:border-gray-700 my-3'><p><strong>NATURAL WONDERS OF THE WORLD</strong></p><p>There are many spectacular natural wonders on our planet. One of the most famous is the <strong>Grand Canyon</strong> in the United States. It is a huge canyon carved by the Colorado River over millions of years. The canyon is about 446 km long, up to 29 km wide, and over 1,800 metres deep. Visitors can hike along the rim, take a helicopter tour, or raft down the river. The views are absolutely breathtaking, especially at sunrise and sunset.</p><p>Another incredible wonder is the <strong>Great Barrier Reef</strong> in Australia. It is the largest coral reef system in the world, stretching over 2,300 km. It is home to thousands of species of fish, corals, and other marine life. Tourists can go snorkelling or scuba diving to explore the colourful underwater world. Unfortunately, climate change is threatening this natural wonder.</p><p>In Vietnam, <strong>Ha Long Bay</strong> is a UNESCO World Heritage Site known for its thousands of limestone islands and caves. The bay covers an area of over 1,500 square kilometres. Visitors can take boat cruises, explore floating villages, and enjoy fresh seafood. The scenery is so beautiful that it has inspired many poets and artists.</p><p>These natural wonders remind us of the beauty and power of nature. It is important to protect and preserve them for future generations.</p></div>"
+        },
+        {
+          "heading": "2. Comprehension Questions",
+          "content": "<ol class='list-decimal pl-5 space-y-2'><li>What carved the Grand Canyon over millions of years? → <strong>The Colorado River</strong></li><li>How long is the Great Barrier Reef? → <strong>Over 2,300 km</strong></li><li>What can tourists do at the Great Barrier Reef? → <strong>Snorkelling or scuba diving</strong></li><li>What is Ha Long Bay known for? → <strong>Thousands of limestone islands and caves</strong></li><li>Why is it important to protect natural wonders? → <strong>To preserve them for future generations</strong></li></ol>"
+        },
+        {
+          "heading": "3. Speaking: Talk about a natural wonder",
+          "content": "<p>Work in groups. Prepare a short presentation about a natural wonder you know.</p><p><strong>Structure:</strong></p><ul class='list-disc pl-5 space-y-2'><li><strong>Introduction:</strong> Name of the natural wonder and where it is</li><li><strong>Description:</strong> What it looks like, how big it is</li><li><strong>Activities:</strong> What visitors can do there</li><li><strong>Conclusion:</strong> Why you like it / why people should visit</li></ul><p><strong>Sample presentation:</strong></p><p><em>Today I'd like to talk about <strong>Ha Long Bay</strong> in Quang Ninh province, Vietnam. It is a UNESCO World Heritage Site with thousands of limestone islands and caves. The bay covers over 1,500 square kilometres. Visitors can take boat cruises, explore caves, and enjoy fresh seafood. The scenery is magnificent and has inspired many artists. I love Ha Long Bay because it is one of the most beautiful places in Vietnam. You should visit it at least once in your life!</em></p>"
+        }
+      ]
+    },
+    "exercises": [
+      {
+        "id": "sk1-mcq1",
+        "type": "mcq",
+        "question": "What carved the Grand Canyon over millions of years?",
+        "options": [
+          "The Mississippi River",
+          "The Colorado River",
+          "The Amazon River",
+          "The Nile River"
+        ],
+        "correct": 1,
+        "explanation": "The Grand Canyon was carved by the Colorado River."
+      },
+      {
+        "id": "sk1-mcq2",
+        "type": "mcq",
+        "question": "The Great Barrier Reef is the largest _____ system in the world.",
+        "options": [
+          "cave",
+          "coral reef",
+          "desert",
+          "glacier"
+        ],
+        "correct": 1,
+        "explanation": "The Great Barrier Reef is the largest coral reef system."
+      },
+      {
+        "id": "sk1-mcq3",
+        "type": "mcq",
+        "question": "What threatens the Great Barrier Reef?",
+        "options": [
+          "Tourism",
+          "Climate change",
+          "Overfishing",
+          "Pollution"
+        ],
+        "correct": 1,
+        "explanation": "Climate change is threatening the Great Barrier Reef."
+      },
+      {
+        "id": "sk1-mcq4",
+        "type": "mcq",
+        "question": "How long is the Grand Canyon?",
+        "options": [
+          "About 200 km",
+          "About 446 km",
+          "About 600 km",
+          "About 1,000 km"
+        ],
+        "correct": 1,
+        "explanation": "The Grand Canyon is about 446 km long."
+      },
+      {
+        "id": "sk1-mcq5",
+        "type": "mcq",
+        "question": "Ha Long Bay is a UNESCO _____.",
+        "options": [
+          "World Heritage Site",
+          "National Park",
+          "Biosphere Reserve",
+          "Geopark"
+        ],
+        "correct": 0,
+        "explanation": "Ha Long Bay is a UNESCO World Heritage Site."
+      }
+    ]
+  }
+}

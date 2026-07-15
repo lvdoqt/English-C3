@@ -1,0 +1,88 @@
+{
+  "content": {
+    "theory": {
+      "title": "Getting Started - Career Choices",
+      "sections": [
+        {
+          "heading": "1. Listen and Read",
+          "content": "<p><strong>Dialogue:</strong></p><p><em>Mai: What do you want to be when you grow up, Nam?</em></p><p><em>Nam: I want to become a software engineer. I love computers and programming.</em></p><p><em>Mai: That sounds great! Although it's a challenging field, it offers many opportunities.</em></p><p><em>Nam: Yes. So I'm studying hard that I can get into a good university.</em></p><p><em>Mai: I'm still thinking about my career. I enjoy helping people, so I'm considering becoming a doctor or a nurse.</em></p><p><em>Nam: Those are noble professions. Since you're good at Science, you should consider medicine.</em></p><p><em>Mai: That's true. But I also love art and design. I'm so confused that I can't decide yet.</em></p><p><em>Nam: You should do some career tests. Despite being unsure now, you'll find your path!</em></p>"
+        },
+        {
+          "heading": "2. Vocabulary from the dialogue",
+          "content": "<div class='overflow-x-auto'><table class='min-w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-blue-100 dark:bg-blue-900/30'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Word / Phrase</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Phiên âm</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Nghĩa</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Ví dụ</th></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>software engineer</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˈsɒftweər ˌendʒɪˈnɪə(r)/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>kỹ sư phần mềm</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>I want to be a <strong>software engineer</strong>.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>challenging</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˈtʃælɪndʒɪŋ/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>đầy thử thách</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>It's a <strong>challenging</strong> but rewarding career.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>opportunity</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˌɒpəˈtjuːnəti/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>cơ hội</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>This job offers many <strong>opportunities</strong>.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>profession</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/prəˈfeʃn/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>nghề nghiệp</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Teaching is a noble <strong>profession</strong>.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>career test</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/kəˈrɪə test/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>bài trắc nghiệm nghề nghiệp</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Take a <strong>career test</strong> to find your path.</td></tr></tbody></table>"
+        },
+        {
+          "heading": "3. THIS UNIT INCLUDES",
+          "content": "<ul class='list-disc pl-5 space-y-2'><li><strong>Vocabulary:</strong> Careers, skills, education, work</li><li><strong>Grammar:</strong> Adverb clauses of concession (although/despite), result (so...that/such...that), reason (because/since/as)</li><li><strong>Skills:</strong> Reading about career choices, Talking about career aspirations, Listening about future career, Writing about future career</li></ul>"
+        }
+      ]
+    },
+    "exercises": [
+      {
+        "id": "gs-mcq1",
+        "type": "mcq",
+        "question": "What does Nam want to become?",
+        "options": [
+          "A doctor",
+          "A software engineer",
+          "A teacher",
+          "A nurse"
+        ],
+        "correct": 1,
+        "explanation": "Nam said: 'I want to become a software engineer.'"
+      },
+      {
+        "id": "gs-mcq2",
+        "type": "mcq",
+        "question": "What is Mai considering becoming?",
+        "options": [
+          "A pilot or a chef",
+          "A doctor or a nurse",
+          "A lawyer or a teacher",
+          "An artist or a musician"
+        ],
+        "correct": 1,
+        "explanation": "Mai is considering becoming a doctor or a nurse."
+      },
+      {
+        "id": "gs-mcq3",
+        "type": "mcq",
+        "question": "Which grammar structure does Nam use when he says 'Although it's a challenging field, it offers many opportunities'?",
+        "options": [
+          "Concession",
+          "Result",
+          "Reason",
+          "Comparison"
+        ],
+        "correct": 0,
+        "explanation": "'Although' is used for concession (nhượng bộ)."
+      },
+      {
+        "id": "gs-mcq4",
+        "type": "mcq",
+        "question": "Mai says 'I'm so confused that I can't decide yet.' This is an example of _____.",
+        "options": [
+          "concession",
+          "result",
+          "reason",
+          "condition"
+        ],
+        "correct": 1,
+        "explanation": "'so...that' is used to express result (kết quả)."
+      },
+      {
+        "id": "gs-mcq5",
+        "type": "mcq",
+        "question": "A _____ is a test that helps you find suitable jobs.",
+        "options": [
+          "school test",
+          "career test",
+          "driving test",
+          "fitness test"
+        ],
+        "correct": 1,
+        "explanation": "A career test helps you find suitable career paths."
+      }
+    ]
+  }
+}

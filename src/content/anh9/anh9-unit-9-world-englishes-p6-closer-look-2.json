@@ -1,0 +1,110 @@
+{
+  "content": {
+    "theory": {
+      "title": "A Closer Look 2 - Grammar: Defining Relative Clauses",
+      "sections": [
+        {
+          "heading": "Defining Relative Clauses with Who, Which, That",
+          "content": "<div class='bg-blue-50 dark:bg-blue-900/20 p-4 rounded-lg'><p><strong>Cấu trúc:</strong></p><p><strong>Danh từ (người) + who/that + V + O</strong></p><p><strong>Danh từ (vật) + which/that + V + O</strong></p></div><p><strong>1. Who/That cho người (chủ ngữ):</strong></p><ul class='list-disc pl-5 space-y-2'><li>Ex: The student <strong>who/that</strong> speaks English fluently will win the contest.</li></ul><p><strong>2. Which/That cho vật (chủ ngữ):</strong></p><ul class='list-disc pl-5 space-y-2'><li>Ex: The language <strong>which/that</strong> is spoken worldwide is English.</li></ul><p><strong>3. Whom/That cho người (tân ngữ) - có thể bỏ:</strong></p><ul class='list-disc pl-5 space-y-2'><li>Ex: The woman (whom/that) I met yesterday is a teacher.</li></ul><p><strong>4. Which/That cho vật (tân ngữ) - có thể bỏ:</strong></p><ul class='list-disc pl-5 space-y-2'><li>Ex: The book (which/that) I borrowed is about World Englishes.</li></ul><p><strong>5. Whose chỉ sở hữu:</strong></p><ul class='list-disc pl-5 space-y-2'><li>Ex: The student <strong>whose</strong> essay won the prize is very talented.</li></ul><p><strong>6. Where chỉ nơi chốn:</strong></p><ul class='list-disc pl-5 space-y-2'><li>Ex: The country <strong>where</strong> English is an official language is India.</li></ul>"
+        },
+        {
+          "heading": "Reduced Relative Clauses",
+          "content": "<p><strong>Rút gọn mệnh đề quan hệ:</strong></p><ul class='list-disc pl-5 space-y-2'><li><strong>Chủ động (V-ing):</strong> The man <strong>speaking</strong> English is from Australia.</li><li><strong>Bị động (V3/ed):</strong> The book <strong>written</strong> in English is a bestseller.</li><li><strong>To-infinitive:</strong> The first person <strong>to arrive</strong> was Mark.</li></ul>"
+        }
+      ]
+    },
+    "exercises": [
+      {
+        "id": "acl2-mcq1",
+        "type": "mcq",
+        "question": "The teacher ______ teaches English is from Australia.",
+        "options": [
+          "who",
+          "which",
+          "whose",
+          "where"
+        ],
+        "correct": 0,
+        "explanation": "who thay thế cho 'the teacher' (người, chủ ngữ)."
+      },
+      {
+        "id": "acl2-mcq2",
+        "type": "mcq",
+        "question": "English is a language ______ is spoken all over the world.",
+        "options": [
+          "who",
+          "which",
+          "whom",
+          "where"
+        ],
+        "correct": 1,
+        "explanation": "which thay thế cho 'a language' (vật, chủ ngữ)."
+      },
+      {
+        "id": "acl2-mcq3",
+        "type": "mcq",
+        "question": "The girl ______ I met at the English club is from Singapore.",
+        "options": [
+          "who",
+          "whom",
+          "which",
+          "whose"
+        ],
+        "correct": 1,
+        "explanation": "whom thay thế cho người (tân ngữ)."
+      },
+      {
+        "id": "acl2-mcq4",
+        "type": "mcq",
+        "question": "The country ______ English is the official language is Australia.",
+        "options": [
+          "who",
+          "which",
+          "whose",
+          "where"
+        ],
+        "correct": 3,
+        "explanation": "where = nơi chốn (in which)."
+      },
+      {
+        "id": "acl2-mcq5",
+        "type": "mcq",
+        "question": "The student ______ father is a teacher speaks English very well.",
+        "options": [
+          "who",
+          "whom",
+          "whose",
+          "which"
+        ],
+        "correct": 2,
+        "explanation": "whose = sở hữu (father của the student)."
+      },
+      {
+        "id": "acl2-mcq6",
+        "type": "mcq",
+        "question": "The woman who is speaking English → The woman ______ English.",
+        "options": [
+          "speak",
+          "speaks",
+          "speaking",
+          "spoken"
+        ],
+        "correct": 2,
+        "explanation": "Rút gọn: who is speaking → speaking."
+      },
+      {
+        "id": "acl2-mcq7",
+        "type": "mcq",
+        "question": "The book which was published last year → The book ______ last year.",
+        "options": [
+          "publish",
+          "publishes",
+          "publishing",
+          "published"
+        ],
+        "correct": 3,
+        "explanation": "Rút gọn: which was published → published."
+      }
+    ]
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "content": {
+    "theory": {
+      "title": "Communication: Everyday English",
+      "sections": [
+        {
+          "heading": "Booking a Hotel Room (Đặt phòng khách sạn)",
+          "content": "<div class='bg-gray-50 dark:bg-gray-800 p-4 rounded-xl border border-gray-200 dark:border-gray-700 my-3'><p><strong>Receptionist:</strong> Good morning. Golden Hotel. How can I help you?</p><p><strong>Guest:</strong> Hello. I'd like to make a reservation for two nights.</p><p><strong>Receptionist:</strong> Certainly. When would you like to check in?</p><p><strong>Guest:</strong> On August 5th.</p><p><strong>Receptionist:</strong> What kind of room would you like?</p><p><strong>Guest:</strong> A double room with a sea view, please.</p><p><strong>Receptionist:</strong> Let me check... Yes, we have one available. The rate is $120 per night.</p><p><strong>Guest:</strong> That's fine. Does it include breakfast?</p><p><strong>Receptionist:</strong> Yes, breakfast is included.</p><p><strong>Guest:</strong> Great. I'll take it.</p></div>"
+        },
+        {
+          "heading": "Booking a Tour (Đặt tour)",
+          "content": "<div class='bg-gray-50 dark:bg-gray-800 p-4 rounded-xl border border-gray-200 dark:border-gray-700 my-3'><p><strong>Customer:</strong> Good afternoon. I'd like to book a tour to Ha Long Bay.</p><p><strong>Travel Agent:</strong> Sure. We have a 2-day and a 3-day tour. Which one would you prefer?</p><p><strong>Customer:</strong> What's included in the 2-day tour?</p><p><strong>Travel Agent:</strong> It includes transport, accommodation, meals, and a guide who speaks English.</p><p><strong>Customer:</strong> That sounds great. How much does it cost?</p><p><strong>Travel Agent:</strong> It's $150 per person.</p><p><strong>Customer:</strong> Can I get a discount for a group of four?</p><p><strong>Travel Agent:</strong> Yes, we offer a 10% discount for groups of four or more.</p><p><strong>Customer:</strong> Perfect. We'll book that.</p></div>"
+        },
+        {
+          "heading": "Useful Expressions",
+          "content": "<table class='w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-gray-100 dark:bg-gray-800'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Situation</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Expression</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Asking about rooms</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>What kind of room would you like?</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Asking about price</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>How much does it cost per night?</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Asking about inclusion</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Does it include breakfast?</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Asking about discount</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Is there any discount for groups?</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Making a decision</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>I'll take it. / I'd like to book that.</td></tr></tbody></table>"
+        }
+      ]
+    },
+    "exercises": [
+      {
+        "id": "comm-mcq1",
+        "type": "mcq",
+        "question": "What does the guest want to book at the hotel?",
+        "options": [
+          "A single room",
+          "A double room with sea view",
+          "A suite",
+          "A family room"
+        ],
+        "correct": 1,
+        "explanation": "The guest asks for 'A double room with a sea view'."
+      },
+      {
+        "id": "comm-mcq2",
+        "type": "mcq",
+        "question": "How much is the hotel room per night?",
+        "options": [
+          "$100",
+          "$120",
+          "$150",
+          "$200"
+        ],
+        "correct": 1,
+        "explanation": "The receptionist says 'The rate is $120 per night'."
+      },
+      {
+        "id": "comm-mcq3",
+        "type": "mcq",
+        "question": "What is included in the 2-day Ha Long Bay tour?",
+        "options": [
+          "Transport only",
+          "Transport and accommodation",
+          "Transport, accommodation, meals, and guide",
+          "Meals only"
+        ],
+        "correct": 2,
+        "explanation": "The travel agent says it includes transport, accommodation, meals, and a guide."
+      },
+      {
+        "id": "comm-mcq4",
+        "type": "mcq",
+        "question": "What discount does the tour company offer?",
+        "options": [
+          "5% for groups of three",
+          "10% for groups of four or more",
+          "15% for groups of five",
+          "20% for groups of ten"
+        ],
+        "correct": 1,
+        "explanation": "They offer a 10% discount for groups of four or more."
+      },
+      {
+        "id": "comm-mcq5",
+        "type": "mcq",
+        "question": "What question would you ask to know if breakfast is included?",
+        "options": [
+          "What time is breakfast?",
+          "Does it include breakfast?",
+          "Is breakfast delicious?",
+          "Where is breakfast served?"
+        ],
+        "correct": 1,
+        "explanation": "'Does it include breakfast?' is the correct question."
+      }
+    ]
+  }
+}

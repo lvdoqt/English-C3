@@ -1,0 +1,88 @@
+{
+  "content": {
+    "theory": {
+      "title": "Luyện tập từ vựng Unit 10",
+      "sections": [
+        {
+          "heading": "Practice 1: Match the words with their meanings",
+          "content": "<p>Nối từ vựng với nghĩa tiếng Việt tương ứng.</p><div class='bg-yellow-50 dark:bg-yellow-900/20 border-l-4 border-yellow-400 p-4 rounded'><p class='text-sm'><strong>pollution</strong> - ô nhiễm<br><strong>conservation</strong> - bảo tồn<br><strong>global warming</strong> - sự nóng lên toàn cầu<br><strong>ecosystem</strong> - hệ sinh thái<br><strong>renewable energy</strong> - năng lượng tái tạo<br><strong>climate change</strong> - biến đổi khí hậu<br><strong>deforestation</strong> - phá rừng<br><strong>biodiversity</strong> - đa dạng sinh học</p></div>"
+        },
+        {
+          "heading": "Practice 2: Complete the sentences",
+          "content": "<p>Điền từ thích hợp vào chỗ trống.</p><ol class='list-decimal pl-5 space-y-2'><li>Burning __________ causes air pollution and contributes to global warming.</li><li>We should __________ plastic, glass, and paper to reduce waste.</li><li>The __________ of rainforests is destroying many animal habitats.</li><li>__________ energy sources like wind and solar power are clean and sustainable.</li><li>__________ refers to the variety of plant and animal life in a habitat.</li></ol><p><strong>Đáp án:</strong> (1) fossil fuels, (2) recycle, (3) deforestation, (4) Renewable, (5) Biodiversity</p>"
+        },
+        {
+          "heading": "Practice 3: Word stress",
+          "content": "<p><strong>Quy tắc:</strong> Các từ kết thúc bằng <strong>-tion, -ic, -ity, -ial, -ence</strong> thường có trọng âm rơi vào âm tiết liền trước hậu tố.</p><table class='w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-gray-100 dark:bg-gray-800'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Word</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Stress</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>pollution</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>pol<strong>LU</strong>tion</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>conservation</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>conser<strong>VA</strong>tion</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>ecosystem</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>E</strong>cosystem</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>biodiversity</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>biodi<strong>VER</strong>sity</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>atmosphere</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>AT</strong>mosphere</td></tr></tbody></table>"
+        }
+      ]
+    },
+    "exercises": [
+      {
+        "id": "p2-mcq1",
+        "type": "mcq",
+        "question": "Burning fossil fuels contributes to _____.",
+        "options": [
+          "biodiversity",
+          "global warming",
+          "conservation",
+          "ecosystem"
+        ],
+        "correct": 1,
+        "explanation": "Đốt nhiên liệu hóa thạch góp phần vào sự nóng lên toàn cầu (global warming)."
+      },
+      {
+        "id": "p2-mcq2",
+        "type": "mcq",
+        "question": "The word 'conservation' has stress on which syllable?",
+        "options": [
+          "First",
+          "Second",
+          "Third",
+          "Fourth"
+        ],
+        "correct": 2,
+        "explanation": "conservation → conser<strong>VA</strong>tion, trọng âm rơi vào âm tiết thứ ba."
+      },
+      {
+        "id": "p2-mcq3",
+        "type": "mcq",
+        "question": "_____ is the variety of plant and animal life in a habitat.",
+        "options": [
+          "Pollution",
+          "Biodiversity",
+          "Deforestation",
+          "Atmosphere"
+        ],
+        "correct": 1,
+        "explanation": "Biodiversity = đa dạng sinh học."
+      },
+      {
+        "id": "p2-mcq4",
+        "type": "mcq",
+        "question": "Wind and solar power are examples of _____ energy.",
+        "options": [
+          "fossil",
+          "renewable",
+          "nuclear",
+          "chemical"
+        ],
+        "correct": 1,
+        "explanation": "Wind and solar power = năng lượng tái tạo (renewable energy)."
+      },
+      {
+        "id": "p2-mcq5",
+        "type": "mcq",
+        "question": "The word 'ecosystem' has stress on which syllable?",
+        "options": [
+          "First",
+          "Second",
+          "Third",
+          "Fourth"
+        ],
+        "correct": 0,
+        "explanation": "ecosystem → <strong>E</strong>cosystem, trọng âm rơi vào âm tiết thứ nhất."
+      }
+    ]
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "content": {
+    "theory": {
+      "title": "Luyện tập từ vựng Unit 5",
+      "sections": [
+        {
+          "heading": "Practice 1: Match the words with their meanings",
+          "content": "<p>Nối từ vựng với nghĩa tiếng Việt tương ứng.</p><div class='bg-yellow-50 dark:bg-yellow-900/20 border-l-4 border-yellow-400 p-4 rounded'><p class='text-sm'><strong>experience</strong> - trải nghiệm<br><strong>adventure</strong> - cuộc phiêu lưu<br><strong>explore</strong> - khám phá<br><strong>discover</strong> - phát hiện<br><strong>memorable</strong> - đáng nhớ<br><strong>challenging</strong> - đầy thử thách<br><strong>unforgettable</strong> - không thể quên<br><strong>rewarding</strong> - đáng giá</p></div>"
+        },
+        {
+          "heading": "Practice 2: Complete the sentences",
+          "content": "<p>Điền từ thích hợp vào chỗ trống.</p><ol class='list-decimal pl-5 space-y-2'><li>We had an exciting __________ in the jungle.</li><li>I want to __________ new places when I travel.</li><li>The __________ to Ha Long Bay was unforgettable.</li><li>She __________ local food at the night market.</li><li>Climbing the mountain was __________ but rewarding.</li></ol><p><strong>Đáp án:</strong> (1) adventure, (2) explore, (3) trip, (4) tried, (5) challenging</p>"
+        },
+        {
+          "heading": "Practice 3: Word stress",
+          "content": "<p><strong>Quy tắc:</strong> Các từ kết thúc bằng <strong>-tion, -ic, -ity, -ial, -ian</strong> thường có trọng âm rơi vào âm tiết liền trước hậu tố.</p><table class='w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-gray-100 dark:bg-gray-800'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Word</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Stress</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>experience</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>ex<strong>PE</strong>rience</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>adventure</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>ad<strong>VEN</strong>ture</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>unforgettable</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>unfor<strong>GET</strong>table</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>memorable</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>MEM</strong>orable</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>challenging</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>CHAL</strong>lenging</td></tr></tbody></table>"
+        }
+      ]
+    },
+    "exercises": [
+      {
+        "id": "vp-mcq1",
+        "type": "mcq",
+        "question": "We had an exciting _____ in the jungle.",
+        "options": [
+          "experience",
+          "adventure",
+          "trip",
+          "journey"
+        ],
+        "correct": 1,
+        "explanation": "'Adventure' = cuộc phiêu lưu, phù hợp với ngữ cảnh 'trong rừng'."
+      },
+      {
+        "id": "vp-mcq2",
+        "type": "mcq",
+        "question": "I want to _____ new places when I travel.",
+        "options": [
+          "enjoy",
+          "explore",
+          "taste",
+          "climb"
+        ],
+        "correct": 1,
+        "explanation": "'Explore' = khám phá những địa điểm mới."
+      },
+      {
+        "id": "vp-mcq3",
+        "type": "mcq",
+        "question": "The word 'experience' has stress on which syllable?",
+        "options": [
+          "First",
+          "Second",
+          "Third",
+          "Fourth"
+        ],
+        "correct": 1,
+        "explanation": "experience → ex<strong>PE</strong>rience, trọng âm rơi vào âm tiết thứ hai."
+      },
+      {
+        "id": "vp-mcq4",
+        "type": "mcq",
+        "question": "Which word means 'đáng nhớ'?",
+        "options": [
+          "memorable",
+          "unforgettable",
+          "exciting",
+          "rewarding"
+        ],
+        "correct": 0,
+        "explanation": "'Memorable' = đáng nhớ."
+      },
+      {
+        "id": "vp-mcq5",
+        "type": "mcq",
+        "question": "Climbing the mountain was _____ but rewarding.",
+        "options": [
+          "exciting",
+          "challenging",
+          "amazing",
+          "fantastic"
+        ],
+        "correct": 1,
+        "explanation": "'Challenging' = đầy thử thách, phù hợp với ngữ cảnh leo núi."
+      }
+    ]
+  }
+}

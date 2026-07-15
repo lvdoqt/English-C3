@@ -1,0 +1,78 @@
+{
+  "content": {
+    "theory": {
+      "title": "Skills 2 - Listening & Writing",
+      "sections": [
+        {
+          "heading": "1. Listening: City life",
+          "content": "<p><strong>Pre-listening:</strong> What do you know about life in a big city? What are the good and bad things?</p><p>Listen to a passage about a person's experience living in a big city.</p><div class='bg-gray-50 dark:bg-gray-800 p-4 rounded-xl border border-gray-200 dark:border-gray-700 my-3'><p><strong>Listening passage:</strong></p><p>My name is Lan. I moved to Ho Chi Minh City three years ago for university. At first, I was overwhelmed by the fast pace of life. The streets were always crowded and noisy. However, I quickly adapted. Now I really enjoy living here. The city has excellent facilities: modern shopping malls, beautiful parks, and great restaurants. The public transport is convenient, so it's easy to get around. I have made many friends and I love the energy of the city. The more time I spend here, the more I appreciate city life. Living in a big city has taught me to be independent and confident. I believe that the bigger the city is, the more opportunities it offers.</p></div><p><strong>Comprehension questions:</strong></p><ol class='list-decimal pl-5 space-y-2'><li>How long has Lan lived in Ho Chi Minh City? → <strong>Three years.</strong></li><li>Why was Lan overwhelmed at first? → <strong>By the fast pace of life.</strong></li><li>What does Lan enjoy about the city now? → <strong>Excellent facilities, modern shopping malls, parks, restaurants, convenient public transport.</strong></li><li>What has city life taught Lan? → <strong>To be independent and confident.</strong></li><li>What does Lan believe about big cities? → <strong>The bigger the city is, the more opportunities it offers.</strong></li></ol>"
+        },
+        {
+          "heading": "2. Writing: A paragraph about city life",
+          "content": "<p><strong>Structure:</strong></p><table class='w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-gray-100 dark:bg-gray-800'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Part</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Content</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>Topic sentence</strong></td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Introduce city life in general or a specific city</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>Body</strong></td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Describe advantages (facilities, transport, opportunities)</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>Body</strong></td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Describe disadvantages (crowded, noisy, expensive)</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>Concluding sentence</strong></td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Your opinion about city life</td></tr></tbody></table><p class='mt-3'><strong>Useful language:</strong></p><ul class='list-disc pl-5 space-y-2'><li><strong>Advantages:</strong> convenient, modern, exciting, many opportunities, good facilities, excellent public transport</li><li><strong>Disadvantages:</strong> crowded, noisy, polluted, expensive, stressful, traffic jams</li><li><strong>Comparatives:</strong> The more... the more...; bigger than, more expensive than, better than</li></ul><p class='mt-3'><strong>Sample paragraph:</strong></p><div class='bg-gray-50 dark:bg-gray-800 p-4 rounded-xl border border-gray-200 dark:border-gray-700'><p><em>Life in a big city has both advantages and disadvantages. On the one hand, the city offers many opportunities for education and employment. There are modern facilities such as shopping malls, hospitals, and sports centres. The public transport system makes it easy to get around. On the other hand, the city is often crowded and noisy. The more people move to the city, the more crowded it becomes. Traffic jams are a daily problem. In my opinion, despite the challenges, city life is exciting and worth experiencing.</em></p></div>"
+        }
+      ]
+    },
+    "exercises": [
+      {
+        "id": "sk2-mcq1",
+        "type": "mcq",
+        "question": "How long has Lan lived in Ho Chi Minh City?",
+        "options": [
+          "Two years",
+          "Three years",
+          "Four years",
+          "Five years"
+        ],
+        "correct": 1,
+        "explanation": "Lan moved to Ho Chi Minh City three years ago."
+      },
+      {
+        "id": "sk2-mcq2",
+        "type": "mcq",
+        "question": "What was Lan overwhelmed by at first?",
+        "options": [
+          "The expensive cost",
+          "The fast pace of life",
+          "The unfriendly people",
+          "The bad weather"
+        ],
+        "correct": 1,
+        "explanation": "Lan was overwhelmed by the fast pace of life."
+      },
+      {
+        "id": "sk2-mcq3",
+        "type": "mcq",
+        "question": "What has city life taught Lan?",
+        "options": [
+          "To be careful with money",
+          "To be independent and confident",
+          "To drive a car",
+          "To cook"
+        ],
+        "correct": 1,
+        "explanation": "Living in a big city has taught Lan to be independent and confident."
+      },
+      {
+        "id": "sk2-mcq4",
+        "type": "mcq",
+        "question": "What does Lan believe about big cities?",
+        "options": [
+          "The bigger the city, the more dangerous it is.",
+          "The bigger the city, the more opportunities it offers.",
+          "The bigger the city, the more polluted it is.",
+          "The bigger the city, the more lonely people feel."
+        ],
+        "correct": 1,
+        "explanation": "Lan believes the bigger the city is, the more opportunities it offers."
+      },
+      {
+        "id": "sk2-essay1",
+        "type": "essay",
+        "question": "Write a paragraph (80-100 words) about city life. Include both advantages and disadvantages. Use at least one double comparative (the more... the more...).",
+        "sample_answer": "City life has both good and bad sides. The city offers many job opportunities and modern facilities like shopping malls, parks, and hospitals. Public transport is convenient, so it is easy to get around. However, the city is also crowded and noisy. The more people move to the city, the more traffic jams there are. Air pollution is also a serious problem. Despite these disadvantages, I enjoy city life because it is exciting and full of opportunities.",
+        "explanation": "Học sinh viết đoạn văn về city life, nêu ưu và nhược điểm, sử dụng so sánh kép."
+      }
+    ]
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "content": {
+    "theory": {
+      "title": "Skills 1 - Reading & Speaking",
+      "sections": [
+        {
+          "heading": "1. Reading: City problems and solutions",
+          "content": "<p><strong>Pre-reading:</strong> Look at the pictures. What city problems can you see?</p><p>Read the passage about city problems and their solutions.</p><div class='bg-gray-50 dark:bg-gray-800 p-4 rounded-xl border border-gray-200 dark:border-gray-700 my-3'><p><strong>CITY PROBLEMS AND SOLUTIONS</strong></p><p>Big cities around the world face many problems. One of the most serious is traffic congestion. Every day, millions of people travel to work, causing long traffic jams. This wastes time and increases air pollution.</p><p>To solve this, many cities have improved their public transport systems. London has a famous underground train system called the Tube. Tokyo has one of the most efficient train networks in the world. People are encouraged to leave their cars at home and use public transport. The more people use public transport, the less pollution there is.</p><p>Another problem is waste management. Big cities produce thousands of tons of rubbish every day. If waste is not handled properly, it causes pollution and health problems. Many cities have started recycling programmes. In San Francisco, residents sort their rubbish into different bins for recycling, composting, and landfill. The city has successfully reduced waste by 80%.</p><p>Noise pollution is also a concern. Construction, traffic, and industrial activities create constant noise. Cities like Vienna have built noise barriers along highways and planted trees to absorb sound.</p></div>"
+        },
+        {
+          "heading": "2. Comprehension Questions",
+          "content": "<ol class='list-decimal pl-5 space-y-2'><li>What is one of the most serious problems in big cities? → <strong>Traffic congestion / traffic jams.</strong></li><li>What public transport system does London have? → <strong>The Tube (underground train system).</strong></li><li>What has San Francisco done to reduce waste? → <strong>Started recycling programmes where residents sort rubbish into different bins.</strong></li><li>How much waste has San Francisco reduced? → <strong>80%.</strong></li><li>How have cities like Vienna reduced noise pollution? → <strong>Built noise barriers along highways and planted trees to absorb sound.</strong></li><li>What is the benefit of using public transport? → <strong>The more people use public transport, the less pollution there is.</strong></li></ol>"
+        },
+        {
+          "heading": "3. Speaking: Discuss city problems and solutions",
+          "content": "<p>Work in groups. Choose a city problem and discuss solutions.</p><p><strong>Structure:</strong></p><ul class='list-disc pl-5 space-y-2'><li><strong>Problem:</strong> Identify the problem and explain why it's serious</li><li><strong>Cause:</strong> What causes this problem</li><li><strong>Solution:</strong> Suggest 2-3 solutions</li><li><strong>Result:</strong> What will happen if we apply these solutions</li></ul><p><strong>Useful language:</strong></p><ul class='list-disc pl-5 space-y-2'><li>The more... the more...</li><li>One solution is to...</li><li>We should / could / need to...</li><li>This will help to...</li><li>If we..., then...</li></ul><p><strong>Sample:</strong></p><p><em>Our group chose traffic congestion. The more people own cars, the worse traffic becomes. One solution is to improve public transport. We should build more metro lines and bus routes. The more convenient public transport is, the fewer people will drive cars. Another solution is to encourage cycling by building more bike lanes. If we do these things, our city will have less pollution and fewer traffic jams.</em></p>"
+        }
+      ]
+    },
+    "exercises": [
+      {
+        "id": "sk1-mcq1",
+        "type": "mcq",
+        "question": "What is one of the most serious problems in big cities according to the passage?",
+        "options": [
+          "Lack of schools",
+          "Traffic congestion",
+          "Too many parks",
+          "Not enough food"
+        ],
+        "correct": 1,
+        "explanation": "One of the most serious problems in big cities is traffic congestion."
+      },
+      {
+        "id": "sk1-mcq2",
+        "type": "mcq",
+        "question": "What is London's underground train system called?",
+        "options": [
+          "The Metro",
+          "The Tube",
+          "The Subway",
+          "The Rail"
+        ],
+        "correct": 1,
+        "explanation": "London has a famous underground train system called the Tube."
+      },
+      {
+        "id": "sk1-mcq3",
+        "type": "mcq",
+        "question": "How much waste has San Francisco reduced through recycling?",
+        "options": [
+          "50%",
+          "60%",
+          "80%",
+          "90%"
+        ],
+        "correct": 2,
+        "explanation": "San Francisco has successfully reduced waste by 80%."
+      },
+      {
+        "id": "sk1-mcq4",
+        "type": "mcq",
+        "question": "What has Vienna done to reduce noise pollution?",
+        "options": [
+          "Closed all factories",
+          "Built noise barriers and planted trees",
+          "Banned all cars",
+          "Moved people to suburbs"
+        ],
+        "correct": 1,
+        "explanation": "Vienna built noise barriers along highways and planted trees to absorb sound."
+      },
+      {
+        "id": "sk1-mcq5",
+        "type": "mcq",
+        "question": "According to the passage, what happens if more people use public transport?",
+        "options": [
+          "Traffic gets worse",
+          "There is less pollution",
+          "Cities become noisier",
+          "More cars are sold"
+        ],
+        "correct": 1,
+        "explanation": "The more people use public transport, the less pollution there is."
+      }
+    ]
+  }
+}

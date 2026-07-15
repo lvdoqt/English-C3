@@ -1,0 +1,88 @@
+{
+  "content": {
+    "theory": {
+      "title": "Skills 1 - Reading & Speaking",
+      "sections": [
+        {
+          "heading": "1. Reading: Special products in some areas",
+          "content": "<p><strong>Pre-reading questions:</strong> What can you see in each picture?</p><p>Read the passage about traditional products from different regions of Viet Nam.</p><div class='bg-gray-50 dark:bg-gray-800 p-4 rounded-xl border border-gray-200 dark:border-gray-700 my-3'><p><strong>SPECIAL PRODUCTS IN SOME AREAS</strong></p><p>Viet Nam has many traditional craft villages. Each village produces special products. For example, Bat Trang village in Ha Noi is famous for pottery. Artisans there make beautiful vases, bowls, and teacups from clay. The skills are handed down from generation to generation.</p><p>In the south, Ben Tre is known for coconut candy and handicrafts made from coconut leaves. Visitors can watch how to make coconut candy and enjoy its sweet flavour.</p><p>Ha Tay (now part of Ha Noi) is famous for silk weaving. Van Phuc silk village produces high-quality silk products. Many tourists come here to buy scarves, dresses, and ties.</p><p>In the central region, Hoi An is well-known for its tailor shops and lanterns. The lanterns are made with colourful silk and bamboo frames. They light up the ancient town every night.</p></div>"
+        },
+        {
+          "heading": "2. Comprehension Questions",
+          "content": "<ol class='list-decimal pl-5 space-y-2'><li>What is Bat Trang village famous for? → <strong>Pottery</strong></li><li>What is Ben Tre known for? → <strong>Coconut candy and handicrafts made from coconut leaves</strong></li><li>Which village is famous for silk weaving? → <strong>Van Phuc silk village</strong></li><li>What are Hoi An lanterns made with? → <strong>Colourful silk and bamboo frames</strong></li><li>How are the skills in Bat Trang passed on? → <strong>They are handed down from generation to generation</strong></li></ol>"
+        },
+        {
+          "heading": "3. Speaking: Give a short presentation",
+          "content": "<p>Work in groups. Prepare a short presentation about a speciality from your region or a region you know.</p><p><strong>Structure:</strong></p><ul class='list-disc pl-5 space-y-2'><li><strong>Introduction:</strong> Name of the speciality and where it's from</li><li><strong>Description:</strong> What it looks like, how it's made</li><li><strong>Significance:</strong> Why it's special, its cultural value</li><li><strong>Conclusion:</strong> Why visitors should try/buy it</li></ul><p><strong>Sample presentation:</strong></p><p><em>Today I'd like to talk about <strong>Phở</strong>, a famous Vietnamese speciality from Ha Noi. It's a noodle soup made with beef or chicken broth, rice noodles, and fresh herbs. The broth is simmered for hours with bones and spices like cinnamon and star anise. Phở is special because it represents Vietnamese cuisine and culture. If you visit Ha Noi, you should try a bowl of Phở at a local shop.</em></p>"
+        }
+      ]
+    },
+    "exercises": [
+      {
+        "id": "sk1-mcq1",
+        "type": "mcq",
+        "question": "What is Bat Trang village famous for?",
+        "options": [
+          "Silk weaving",
+          "Pottery",
+          "Coconut candy",
+          "Lanterns"
+        ],
+        "correct": 1,
+        "explanation": "Bat Trang village is famous for pottery."
+      },
+      {
+        "id": "sk1-mcq2",
+        "type": "mcq",
+        "question": "Ben Tre is known for _____.",
+        "options": [
+          "silk products",
+          "pottery",
+          "coconut candy and handicrafts",
+          "lanterns"
+        ],
+        "correct": 2,
+        "explanation": "Ben Tre is known for coconut candy."
+      },
+      {
+        "id": "sk1-mcq3",
+        "type": "mcq",
+        "question": "Van Phuc silk village is in _____.",
+        "options": [
+          "Ben Tre",
+          "Hoi An",
+          "Ha Noi (formerly Ha Tay)",
+          "Da Nang"
+        ],
+        "correct": 2,
+        "explanation": "Van Phuc silk village is in Ha Tay, now part of Ha Noi."
+      },
+      {
+        "id": "sk1-mcq4",
+        "type": "mcq",
+        "question": "Hoi An lanterns are made with colourful silk and _____.",
+        "options": [
+          "paper",
+          "bamboo frames",
+          "plastic",
+          "metal"
+        ],
+        "correct": 1,
+        "explanation": "Hoi An lanterns are made with colourful silk and bamboo frames."
+      },
+      {
+        "id": "sk1-mcq5",
+        "type": "mcq",
+        "question": "The phrase 'handed down' means _____.",
+        "options": [
+          "passed from generation to generation",
+          "given away for free",
+          "sold in shops",
+          "displayed in museums"
+        ],
+        "correct": 0,
+        "explanation": "hand down = truyền lại từ thế hệ này sang thế hệ khác."
+      }
+    ]
+  }
+}

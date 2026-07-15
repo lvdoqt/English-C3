@@ -1,0 +1,127 @@
+{
+  "content": {
+    "theory": {
+      "title": "A Closer Look 2: Present Perfect Focus",
+      "sections": [
+        {
+          "heading": "1. Present Perfect with Ever and Never",
+          "content": "<p><strong>Ever</strong> (đã từng) - dùng trong câu hỏi:</p><ul class='list-disc pl-5 space-y-2'><li>Have you <strong>ever</strong> been to Japan?</li><li>Has she <strong>ever</strong> tried Vietnamese food?</li></ul><p><strong>Never</strong> (chưa bao giờ) - dùng trong câu phủ định:</p><ul class='list-disc pl-5 space-y-2'><li>I have <strong>never</strong> been to the US.</li><li>She has <strong>never</strong> eaten snake meat.</li></ul>"
+        },
+        {
+          "heading": "2. Present Perfect with Just, Already, Yet",
+          "content": "<p><strong>Just</strong> (vừa mới) - đứng giữa have/has và V3:</p><ul class='list-disc pl-5 space-y-2'><li>I have <strong>just</strong> arrived home.</li><li>She has <strong>just</strong> finished her project.</li></ul><p><strong>Already</strong> (đã...rồi) - đứng giữa have/has và V3:</p><ul class='list-disc pl-5 space-y-2'><li>I have <strong>already</strong> eaten lunch.</li><li>They have <strong>already</strong> left.</li></ul><p><strong>Yet</strong> (chưa) - đứng cuối câu phủ định hoặc nghi vấn:</p><ul class='list-disc pl-5 space-y-2'><li>I haven't finished <strong>yet</strong>.</li><li>Have you done your homework <strong>yet</strong>?</li></ul>"
+        },
+        {
+          "heading": "3. Present Perfect with For and Since",
+          "content": "<p><strong>For</strong> + khoảng thời gian (for 3 years, for 2 months):</p><ul class='list-disc pl-5 space-y-2'><li>I have lived here <strong>for</strong> 5 years.</li><li>She has studied English <strong>for</strong> 2 years.</li></ul><p><strong>Since</strong> + mốc thời gian (since 2020, since Monday):</p><ul class='list-disc pl-5 space-y-2'><li>He has worked here <strong>since</strong> 2020.</li><li>They have been friends <strong>since</strong> childhood.</li></ul>"
+        }
+      ]
+    },
+    "exercises": [
+      {
+        "id": "cl2-mcq1",
+        "type": "mcq",
+        "question": "Have you ______ been to Japan?",
+        "options": [
+          "ever",
+          "never",
+          "just",
+          "yet"
+        ],
+        "correct": 0,
+        "explanation": "'Ever' dùng trong câu hỏi: Have you ever been to Japan?"
+      },
+      {
+        "id": "cl2-mcq2",
+        "type": "mcq",
+        "question": "I have ______ eaten snake meat. It was delicious!",
+        "options": [
+          "ever",
+          "never",
+          "just",
+          "already"
+        ],
+        "correct": 2,
+        "explanation": "'Just' = vừa mới ăn."
+      },
+      {
+        "id": "cl2-mcq3",
+        "type": "mcq",
+        "question": "She has ______ finished her homework, so she can go out now.",
+        "options": [
+          "yet",
+          "never",
+          "already",
+          "ever"
+        ],
+        "correct": 2,
+        "explanation": "'Already' = đã hoàn thành rồi."
+      },
+      {
+        "id": "cl2-mcq4",
+        "type": "mcq",
+        "question": "I haven't visited the museum ______.",
+        "options": [
+          "just",
+          "already",
+          "yet",
+          "ever"
+        ],
+        "correct": 2,
+        "explanation": "'Yet' đứng cuối câu phủ định: chưa."
+      },
+      {
+        "id": "cl2-mcq5",
+        "type": "mcq",
+        "question": "They have lived in this town ______ 10 years.",
+        "options": [
+          "since",
+          "for",
+          "yet",
+          "ago"
+        ],
+        "correct": 1,
+        "explanation": "'For' + khoảng thời gian (10 years)."
+      },
+      {
+        "id": "cl2-mcq6",
+        "type": "mcq",
+        "question": "She has worked at this company ______ 2018.",
+        "options": [
+          "for",
+          "since",
+          "yet",
+          "ago"
+        ],
+        "correct": 1,
+        "explanation": "'Since' + mốc thời gian (2018)."
+      },
+      {
+        "id": "cl2-mcq7",
+        "type": "mcq",
+        "question": "Have you ______ tried Vietnamese pho?",
+        "options": [
+          "ever",
+          "never",
+          "just",
+          "already"
+        ],
+        "correct": 0,
+        "explanation": "'Ever' dùng trong câu hỏi về kinh nghiệm."
+      },
+      {
+        "id": "cl2-mcq8",
+        "type": "mcq",
+        "question": "I have ______ been to the US, but I want to go someday.",
+        "options": [
+          "ever",
+          "never",
+          "just",
+          "already"
+        ],
+        "correct": 1,
+        "explanation": "'Never' = chưa bao giờ."
+      }
+    ]
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "content": {
+    "theory": {
+      "title": "Looking Back - Review",
+      "sections": [
+        {
+          "heading": "1. Vocabulary Review",
+          "content": "<p><strong>Careers:</strong> doctor, engineer, lawyer, nurse, pilot, chef, programmer, accountant, designer, manager</p><p><strong>Skills:</strong> communication, teamwork, leadership, problem-solving, creativity</p><p><strong>Education & Work:</strong> degree, diploma, certificate, salary, promotion, internship, work experience</p>"
+        },
+        {
+          "heading": "2. Grammar Review",
+          "content": "<table class='w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-blue-100 dark:bg-blue-900/30'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Type</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Structure</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Example</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Concession</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>although + clause</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Although he is young, he is talented.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Concession</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>despite + N/V-ing</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Despite being young, he is talented.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Result</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>so + adj/adv + that</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>He is so smart that he can solve problems.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Result</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>such + (a/an) + adj + N + that</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>It was such a good opportunity that I took it.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Reason</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>because/since/as + clause</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>I chose this career because I love it.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Reason</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>because of/due to + N/V-ing</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>He succeeded because of hard work.</td></tr></tbody></table>"
+        }
+      ]
+    },
+    "exercises": [
+      {
+        "id": "lb-mcq1",
+        "type": "mcq",
+        "question": "A person who writes computer programs is a _____.",
+        "options": [
+          "designer",
+          "programmer",
+          "manager",
+          "accountant"
+        ],
+        "correct": 1,
+        "explanation": "programmer = lập trình viên."
+      },
+      {
+        "id": "lb-mcq2",
+        "type": "mcq",
+        "question": "_____ he was tired, he finished his work.",
+        "options": [
+          "Although",
+          "Despite",
+          "Because",
+          "So"
+        ],
+        "correct": 0,
+        "explanation": "although + clause (concession)"
+      },
+      {
+        "id": "lb-mcq3",
+        "type": "mcq",
+        "question": "The exam was _____ difficult that many students failed.",
+        "options": [
+          "so",
+          "such",
+          "very",
+          "too"
+        ],
+        "correct": 0,
+        "explanation": "so + adj + that"
+      },
+      {
+        "id": "lb-mcq4",
+        "type": "mcq",
+        "question": "He got the job _____ his impressive interview.",
+        "options": [
+          "because",
+          "because of",
+          "although",
+          "despite"
+        ],
+        "correct": 1,
+        "explanation": "because of + N"
+      },
+      {
+        "id": "lb-mcq5",
+        "type": "mcq",
+        "question": "A moving to a higher position with more pay is a _____.",
+        "options": [
+          "salary",
+          "promotion",
+          "degree",
+          "certificate"
+        ],
+        "correct": 1,
+        "explanation": "promotion = thăng chức."
+      }
+    ]
+  }
+}

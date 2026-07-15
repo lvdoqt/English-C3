@@ -1,0 +1,157 @@
+{
+  "content": {
+    "theory": {
+      "title": "A Closer Look 2 - Grammar Focus",
+      "sections": [
+        {
+          "heading": "1. Suggest + V-ing",
+          "content": "<p><strong>Cấu trúc:</strong> S + suggest + V-ing</p><p><strong>Dùng để:</strong> đề xuất một hành động (không chỉ rõ ai thực hiện).</p><div class='bg-blue-50 dark:bg-blue-900/20 p-4 rounded-lg'><p><strong>Ví dụ:</strong></p><p>I suggest <strong>buying</strong> a new laptop. (Tôi đề xuất mua một máy tính mới.)</p><p>She suggests <strong>updating</strong> the software. (Cô ấy đề xuất cập nhật phần mềm.)</p></div>"
+        },
+        {
+          "heading": "2. Suggest + (that) + S + should + V",
+          "content": "<p><strong>Cấu trúc:</strong> S + suggest + (that) + S + should + V</p><p><strong>Dùng để:</strong> đề xuất ai đó nên làm gì.</p><div class='bg-green-50 dark:bg-green-900/20 p-4 rounded-lg'><p><strong>Ví dụ:</strong></p><p>I suggest (that) you <strong>should buy</strong> a new laptop. (Tôi đề xuất bạn nên mua máy tính mới.)</p><p>She suggests (that) we <strong>should update</strong> the software. (Cô ấy đề xuất chúng ta nên cập nhật phần mềm.)</p></div>"
+        },
+        {
+          "heading": "3. Advise + V-ing / Advise + (that) + S + should + V",
+          "content": "<p><strong>Cấu trúc:</strong></p><ul class='list-disc pl-5 space-y-2'><li>S + advise + V-ing (khuyên làm gì nói chung)</li><li>S + advise + (that) + S + should + V (khuyên ai đó nên làm gì)</li><li>S + advise + O + to V (khuyên ai nên làm gì - cấu trúc riêng)</li></ul><div class='bg-yellow-50 dark:bg-yellow-900/20 p-4 rounded-lg mt-2'><p><strong>Ví dụ:</strong></p><p>The doctor advises <strong>taking</strong> medicine. (Bác sĩ khuyên nên uống thuốc.)</p><p>She advises (that) you <strong>should charge</strong> the battery fully. (Cô ấy khuyên bạn nên sạc đầy pin.)</p><p>The technician advised me <strong>to restart</strong> the computer. (Kỹ thuật viên khuyên tôi khởi động lại máy tính.)</p></div>"
+        },
+        {
+          "heading": "4. Recommend + V-ing / Recommend + (that) + S + should + V",
+          "content": "<p><strong>Cấu trúc:</strong></p><ul class='list-disc pl-5 space-y-2'><li>S + recommend + V-ing (khuyến nghị làm gì)</li><li>S + recommend + (that) + S + should + V (khuyến nghị ai đó nên làm gì)</li></ul><div class='bg-purple-50 dark:bg-purple-900/20 p-4 rounded-lg mt-2'><p><strong>Ví dụ:</strong></p><p>I recommend <strong>buying</strong> this model. (Tôi khuyến nghị mua mẫu này.)</p><p>They recommend (that) you <strong>should check</strong> the warranty. (Họ khuyến nghị bạn nên kiểm tra bảo hành.)</p></div>"
+        }
+      ]
+    },
+    "exercises": [
+      {
+        "id": "acl2-mcq1",
+        "type": "mcq",
+        "question": "I suggest ______ a new smartphone.",
+        "options": [
+          "buy",
+          "to buy",
+          "buying",
+          "bought"
+        ],
+        "correct": 2,
+        "explanation": "suggest + V-ing: buying"
+      },
+      {
+        "id": "acl2-mcq2",
+        "type": "mcq",
+        "question": "The technician advises ______ the computer regularly.",
+        "options": [
+          "restart",
+          "to restart",
+          "restarting",
+          "restarted"
+        ],
+        "correct": 2,
+        "explanation": "advise + V-ing: restarting"
+      },
+      {
+        "id": "acl2-mcq3",
+        "type": "mcq",
+        "question": "I recommend (that) you ______ update the software.",
+        "options": [
+          "can",
+          "will",
+          "should",
+          "must"
+        ],
+        "correct": 2,
+        "explanation": "recommend + (that) + S + should + V"
+      },
+      {
+        "id": "acl2-mcq4",
+        "type": "mcq",
+        "question": "She suggests (that) we ______ charge the battery before use.",
+        "options": [
+          "should",
+          "can",
+          "will",
+          "may"
+        ],
+        "correct": 0,
+        "explanation": "suggest + (that) + S + should + V"
+      },
+      {
+        "id": "acl2-mcq5",
+        "type": "mcq",
+        "question": "The doctor advises ______ more water.",
+        "options": [
+          "drink",
+          "to drink",
+          "drinking",
+          "drank"
+        ],
+        "correct": 2,
+        "explanation": "advise + V-ing: drinking"
+      },
+      {
+        "id": "acl2-mcq6",
+        "type": "mcq",
+        "question": "I recommend ______ a backup of your files.",
+        "options": [
+          "make",
+          "to make",
+          "making",
+          "made"
+        ],
+        "correct": 2,
+        "explanation": "recommend + V-ing: making"
+      },
+      {
+        "id": "acl2-mcq7",
+        "type": "mcq",
+        "question": "He advises (that) she ______ buy a new charger.",
+        "options": [
+          "should",
+          "can",
+          "will",
+          "may"
+        ],
+        "correct": 0,
+        "explanation": "advise + (that) + S + should + V"
+      },
+      {
+        "id": "acl2-mcq8",
+        "type": "mcq",
+        "question": "Choose the correct sentence:",
+        "options": [
+          "I suggest to buy a tablet.",
+          "I suggest buying a tablet.",
+          "I suggest buy a tablet.",
+          "I suggest bought a tablet."
+        ],
+        "correct": 1,
+        "explanation": "suggest + V-ing là đúng."
+      },
+      {
+        "id": "acl2-mcq9",
+        "type": "mcq",
+        "question": "Choose the correct sentence:",
+        "options": [
+          "She advises to study hard.",
+          "She advises studying hard.",
+          "She advises study hard.",
+          "She advises studied hard."
+        ],
+        "correct": 1,
+        "explanation": "advise + V-ing là đúng."
+      },
+      {
+        "id": "acl2-mcq10",
+        "type": "mcq",
+        "question": "Choose the correct sentence:",
+        "options": [
+          "They recommend to visit the museum.",
+          "They recommend visiting the museum.",
+          "They recommend visit the museum.",
+          "They recommend visited the museum."
+        ],
+        "correct": 1,
+        "explanation": "recommend + V-ing là đúng."
+      }
+    ]
+  }
+}

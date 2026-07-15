@@ -1,0 +1,88 @@
+{
+  "content": {
+    "theory": {
+      "title": "Communication - Everyday English",
+      "sections": [
+        {
+          "heading": "1. Everyday English: Talking about career aspirations",
+          "content": "<p><strong>Asking about career plans:</strong></p><ul class='list-disc pl-5 space-y-2'><li><strong>What do you want to be when you grow up?</strong> — Lớn lên em muốn làm nghề gì?</li><li><strong>What career are you interested in?</strong> — Em quan tâm đến nghề nghiệp nào?</li><li><strong>Have you thought about your future career?</strong> — Em đã nghĩ về nghề nghiệp tương lai chưa?</li><li><strong>What are your career aspirations?</strong> — Nguyện vọng nghề nghiệp của em là gì?</li></ul><p><strong>Expressing aspirations:</strong></p><ul class='list-disc pl-5 space-y-2'><li><strong>I want to become a/an...</strong> — Em muốn trở thành...</li><li><strong>I'm interested in...</strong> — Em quan tâm đến...</li><li><strong>I'm considering...</strong> — Em đang cân nhắc...</li><li><strong>My dream job is...</strong> — Công việc mơ ước của em là...</li><li><strong>I hope to work as a...</strong> — Em hy vọng sẽ làm việc như một...</li></ul><p><strong>Giving opinions:</strong></p><ul class='list-disc pl-5 space-y-2'><li><strong>In my opinion,...</strong> — Theo ý kiến của tôi,...</li><li><strong>I think/believe that...</strong> — Tôi nghĩ/tin rằng...</li><li><strong>From my point of view,...</strong> — Theo quan điểm của tôi,...</li></ul>"
+        },
+        {
+          "heading": "2. Practice: Pair work",
+          "content": "<p><strong>Situation 1:</strong> Ask your friend about their career plans.</p><p><em>You: What do you want to be when you grow up?</em></p><p><em>Friend: I want to become a teacher because I love working with children.</em></p><p class='mt-2'><strong>Situation 2:</strong> Discuss the skills needed for different careers.</p><p><em>You: What skills do you need to be a good engineer?</em></p><p><em>Friend: You need problem-solving skills and creativity.</em></p>"
+        },
+        {
+          "heading": "3. Discussion: Factors affecting career choices",
+          "content": "<p>Which factors are important when choosing a career? Discuss with your partner.</p><ul class='list-disc pl-5 space-y-2'><li><strong>Salary</strong> (mức lương)</li><li><strong>Interest</strong> (sở thích)</li><li><strong>Job opportunities</strong> (cơ hội việc làm)</li><li><strong>Work-life balance</strong> (cân bằng công việc-cuộc sống)</li><li><strong>Family influence</strong> (ảnh hưởng gia đình)</li></ul>"
+        }
+      ]
+    },
+    "exercises": [
+      {
+        "id": "comm-mcq1",
+        "type": "mcq",
+        "question": "What is a polite way to ask about someone's career plans?",
+        "options": [
+          "What do you want to be?",
+          "You must be a doctor.",
+          "Go get a job!",
+          "Stop thinking about it."
+        ],
+        "correct": 0,
+        "explanation": "What do you want to be? is a polite way to ask about career plans."
+      },
+      {
+        "id": "comm-mcq2",
+        "type": "mcq",
+        "question": "Which phrase expresses a career aspiration?",
+        "options": [
+          "I hate working.",
+          "My dream job is to be a designer.",
+          "Jobs are boring.",
+          "I don't care."
+        ],
+        "correct": 1,
+        "explanation": "'My dream job is...' expresses a career aspiration."
+      },
+      {
+        "id": "comm-mcq3",
+        "type": "mcq",
+        "question": "What does 'work-life balance' mean?",
+        "options": [
+          "Working all day",
+          "Balancing job and personal life",
+          "Life without work",
+          "Working at home"
+        ],
+        "correct": 1,
+        "explanation": "Work-life balance means balancing job and personal life."
+      },
+      {
+        "id": "comm-mcq4",
+        "type": "mcq",
+        "question": "Which is NOT a factor in career choice from the discussion?",
+        "options": [
+          "Salary",
+          "Interest",
+          "Weather",
+          "Job opportunities"
+        ],
+        "correct": 2,
+        "explanation": "Weather is not discussed as a factor in career choice."
+      },
+      {
+        "id": "comm-mcq5",
+        "type": "mcq",
+        "question": "Complete: 'I hope to _____ as a software engineer.'",
+        "options": [
+          "work",
+          "working",
+          "worked",
+          "works"
+        ],
+        "correct": 0,
+        "explanation": "hope to + V (infinitive): I hope to work as a software engineer."
+      }
+    ]
+  }
+}

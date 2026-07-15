@@ -1,0 +1,157 @@
+{
+  "content": {
+    "theory": {
+      "title": "Ngữ pháp Unit 11: Electronic Devices",
+      "sections": [
+        {
+          "heading": "1. Suggest / Advise / Recommend + V-ing",
+          "content": "<p><strong>Cấu trúc:</strong> S + suggest/advise/recommend + V-ing</p><ul class='list-disc pl-5 space-y-2'><li>Ex: I <strong>suggest buying</strong> a new phone.</li><li>Ex: She <strong>advises studying</strong> hard.</li><li>Ex: They <strong>recommend visiting</strong> the museum.</li></ul>"
+        },
+        {
+          "heading": "2. Suggest / Advise / Recommend + (that) + S + should + V",
+          "content": "<p><strong>Cấu trúc:</strong> S + suggest/advise/recommend + (that) + S + should + V</p><ul class='list-disc pl-5 space-y-2'><li>Ex: I <strong>suggest (that) you should buy</strong> a new phone.</li><li>Ex: She <strong>advises (that) we should study</strong> hard.</li><li>Ex: They <strong>recommend (that) he should visit</strong> the museum.</li></ul><p><strong>Lưu ý:</strong> 'that' có thể được lược bỏ trong văn nói.</p>"
+        },
+        {
+          "heading": "3. So sánh Suggest vs Advise vs Recommend",
+          "content": "<table class='w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-gray-100 dark:bg-gray-800'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Verb</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Mức độ</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Ví dụ</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>Suggest</strong></td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>đề xuất, gợi ý (nhẹ nhất)</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>I suggest going to the cinema.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>Advise</strong></td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>khuyên (mạnh hơn)</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>The doctor advises taking medicine.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>Recommend</strong></td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>khuyến nghị (chuyên nghiệp)</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>I recommend buying this laptop.</td></tr></tbody></table>"
+        },
+        {
+          "heading": "4. Các lỗi thường gặp",
+          "content": "<p><strong>KHÔNG dùng:</strong></p><ul class='list-disc pl-5 space-y-2'><li>S + suggest/advise/recommend <strong>+ to V</strong> (SAI)</li><li>S + suggest/advise/recommend <strong>+ O + to V</strong> (SAI - ngoại trừ advise)</li></ul><p><strong>ĐÚNG:</strong></p><ul class='list-disc pl-5 space-y-2'><li>I suggest <strong>buying</strong> a new phone. (V-ing)</li><li>I suggest (that) you <strong>should buy</strong> a new phone. (that + S + should + V)</li></ul>"
+        }
+      ]
+    },
+    "exercises": [
+      {
+        "id": "gr-mcq1",
+        "type": "mcq",
+        "question": "I suggest ______ a new phone.",
+        "options": [
+          "buy",
+          "to buy",
+          "buying",
+          "bought"
+        ],
+        "correct": 2,
+        "explanation": "suggest + V-ing"
+      },
+      {
+        "id": "gr-mcq2",
+        "type": "mcq",
+        "question": "She advises ______ hard.",
+        "options": [
+          "study",
+          "to study",
+          "studying",
+          "studied"
+        ],
+        "correct": 2,
+        "explanation": "advise + V-ing"
+      },
+      {
+        "id": "gr-mcq3",
+        "type": "mcq",
+        "question": "They recommend ______ the museum.",
+        "options": [
+          "visit",
+          "to visit",
+          "visiting",
+          "visited"
+        ],
+        "correct": 2,
+        "explanation": "recommend + V-ing"
+      },
+      {
+        "id": "gr-mcq4",
+        "type": "mcq",
+        "question": "I suggest (that) you ______ buy a new phone.",
+        "options": [
+          "can",
+          "will",
+          "should",
+          "must"
+        ],
+        "correct": 2,
+        "explanation": "suggest + (that) + S + should + V"
+      },
+      {
+        "id": "gr-mcq5",
+        "type": "mcq",
+        "question": "She advises (that) we ______ study hard.",
+        "options": [
+          "can",
+          "will",
+          "should",
+          "must"
+        ],
+        "correct": 2,
+        "explanation": "advise + (that) + S + should + V"
+      },
+      {
+        "id": "gr-mcq6",
+        "type": "mcq",
+        "question": "They recommend (that) he ______ visit the museum.",
+        "options": [
+          "can",
+          "will",
+          "should",
+          "must"
+        ],
+        "correct": 2,
+        "explanation": "recommend + (that) + S + should + V"
+      },
+      {
+        "id": "gr-mcq7",
+        "type": "mcq",
+        "question": "I suggest ______ the software.",
+        "options": [
+          "update",
+          "to update",
+          "updating",
+          "updated"
+        ],
+        "correct": 2,
+        "explanation": "suggest + V-ing"
+      },
+      {
+        "id": "gr-mcq8",
+        "type": "mcq",
+        "question": "The doctor advises ______ medicine.",
+        "options": [
+          "take",
+          "to take",
+          "taking",
+          "took"
+        ],
+        "correct": 2,
+        "explanation": "advise + V-ing"
+      },
+      {
+        "id": "gr-mcq9",
+        "type": "mcq",
+        "question": "I recommend ______ this laptop.",
+        "options": [
+          "buy",
+          "to buy",
+          "buying",
+          "bought"
+        ],
+        "correct": 2,
+        "explanation": "recommend + V-ing"
+      },
+      {
+        "id": "gr-mcq10",
+        "type": "mcq",
+        "question": "She suggests (that) you ______ charge the battery.",
+        "options": [
+          "can",
+          "will",
+          "should",
+          "must"
+        ],
+        "correct": 2,
+        "explanation": "suggest + (that) + S + should + V"
+      }
+    ]
+  }
+}

@@ -1,0 +1,294 @@
+{
+  "content": {
+    "theory": {
+      "title": "Luyện tập từ vựng Unit 1",
+      "sections": [
+        {
+          "heading": "💡 Cách luyện tập hiệu quả",
+          "content": "<p class='mb-2'>Phần này giúp bạn <strong class='text-emerald-700 dark:text-emerald-300'>tự kiểm tra</strong> 59 từ vựng ở Phần 1 theo xu hướng học hiện đại:</p><ul class='list-disc pl-5 space-y-1 text-sm text-gray-600 dark:text-gray-400'><li><strong>Active recall:</strong> tự nhớ trước khi xem đáp án (flashcard lật).</li><li><strong>Đa phương thức:</strong> kết hợp hình ảnh + âm phát âm.</li><li><strong>Trộn đều:</strong> nghe – chọn – điền từ xen kẽ, xáo trộn thứ tự.</li><li><strong>Phản hồi tức thì:</strong> biết ngay đúng/sai và lời giải.</li></ul><p class='mt-2 text-sm text-gray-500'>Cuộn xuống để bắt đầu phần <strong>Thực hành ngay</strong> bên dưới.</p>"
+        },
+        {
+          "heading": "Practice 1: Match the words with their meanings",
+          "content": "<p>Nối từ vựng với nghĩa tiếng Việt tương ứng (tham khảo).</p><div class='bg-yellow-50 dark:bg-yellow-900/20 border-l-4 border-yellow-400 p-4 rounded'><p class='text-sm'><strong>garbage collector</strong> - người thu gom rác<br><strong>firefighter</strong> - lính cứu hỏa<br><strong>artisan</strong> - nghệ nhân<br><strong>pottery</strong> - đồ gốm<br><strong>weaving</strong> - dệt vải<br><strong>community</strong> - cộng đồng<br><strong>speciality</strong> - đặc sản<br><strong>craft village</strong> - làng nghề</p></div>"
+        },
+        {
+          "heading": "Practice 2: Word stress",
+          "content": "<p><strong>Quy tắc:</strong> Các từ kết thúc bằng <strong>-tion, -ic, -ity, -ial, -ian</strong> thường có trọng âm rơi vào âm tiết liền trước hậu tố.</p><table class='w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-gray-100 dark:bg-gray-800'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Word</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Stress</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>community</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>com<strong>MU</strong>nity</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>artisan</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>AR</strong>tisan</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>handicraft</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>HAN</strong>dicraft</td></tr></tbody></table>"
+        }
+      ]
+    },
+    "practice": [
+      {
+        "type": "flashcard",
+        "term": "community",
+        "ipa": "/kəˈmjuːnəti/",
+        "meaning": "(n) cộng đồng",
+        "image": "https://img.loigiaihay.com/picture/2024/0701/2-community.jpg",
+        "example": "Our <b>community</b> organizes a festival every year.",
+        "example_vi": "Cộng đồng của họ tổ chức lễ hội hàng năm, tạo cơ hội cho mọi người gặp gỡ và giao lưu."
+      },
+      {
+        "type": "audio",
+        "question": "Nghe và chọn nghĩa đúng của từ vừa nghe:",
+        "options": [
+          "(n) đồ gốm",
+          "(n) ngoại ô",
+          "(n)  nhân viên cảnh sát",
+          "(n) thợ thủ công"
+        ],
+        "correct": 2,
+        "explanation": "police officer = (n)  nhân viên cảnh sát"
+      },
+      {
+        "type": "mcq",
+        "question": "Từ 'suburb' có nghĩa là gì?",
+        "options": [
+          "ngoại ô",
+          "trung tâm thành phố",
+          "cộng đồng",
+          "cơ sở vật chất"
+        ],
+        "correct": 0,
+        "explanation": "suburb = ngoại ô (khu vực bên ngoài trung tâm)."
+      },
+      {
+        "type": "fib",
+        "question_text": "Điền từ thích hợp vào chỗ trống (dựa vào ví dụ Unit 1):",
+        "sentences": [
+          "They live in a quiet {0} outside the city centre.",
+          "A {1} collects rubbish every morning.",
+          "We should {2} {3} our traditional crafts."
+        ],
+        "blanks": [
+          "suburb",
+          "garbage collector",
+          "preserve",
+          "down"
+        ],
+        "explanation": "suburb = ngoại ô, garbage collector = người thu gom rác, preserve = bảo tồn, (pass) down = truyền lại."
+      },
+      {
+        "type": "flashcard",
+        "term": "suburb",
+        "ipa": "/ˈsʌbɜːb/",
+        "meaning": "(n) ngoại ô",
+        "image": "https://img.loigiaihay.com/picture/2024/0701/4-suburb.jpg",
+        "example": "They live in a quiet <b>suburb</b> outside the city.",
+        "example_vi": "Họ sống ở một vùng ngoại ô yên tĩnh bên ngoài thành phố."
+      },
+      {
+        "type": "audio",
+        "question": "Nghe và chọn nghĩa đúng của từ vừa nghe:",
+        "options": [
+          "(n) nhân viên cứu hỏa",
+          "(n) thợ thủ công",
+          "(n) đồ gốm",
+          "(n) ngoại ô"
+        ],
+        "correct": 0,
+        "explanation": "firefighter = (n) nhân viên cứu hỏa"
+      },
+      {
+        "type": "mcq",
+        "question": "‘artisan’ là người như thế nào?",
+        "options": [
+          "nghệ nhân / thợ thủ công",
+          "thợ điện",
+          "cảnh sát",
+          "người giao hàng"
+        ],
+        "correct": 0,
+        "explanation": "artisan = thợ thủ công, nghệ nhân."
+      },
+      {
+        "type": "fib",
+        "question_text": "Điền cụm động từ thích hợp:",
+        "sentences": [
+          "I {0} {1} my new neighbours - they are very friendly.",
+          "Traditional skills are {2} {3} from generation to generation."
+        ],
+        "blanks": [
+          "get",
+          "on with",
+          "passed",
+          "down"
+        ],
+        "explanation": "get on with = hòa thuận với; pass down = truyền lại (quá khứ: passed down)."
+      },
+      {
+        "type": "flashcard",
+        "term": "garbage collector",
+        "ipa": "/ˈɡɑːbɪdʒ kəˈlektər/",
+        "meaning": "(n) người thu gom rác",
+        "image": "https://img.loigiaihay.com/picture/2024/0701/14-garbage-collector.jpg",
+        "example": "The <b>garbage collector</b> comes every Tuesday morning.",
+        "example_vi": "Người thu gom rác đến vào mỗi sáng thứ Ba."
+      },
+      {
+        "type": "audio",
+        "question": "Nghe và chọn nghĩa đúng của từ vừa nghe:",
+        "options": [
+          "(n) đồ gốm",
+          "(n) đặc sản địa phương",
+          "(n) thợ thủ công",
+          "(n) ngoại ô"
+        ],
+        "correct": 1,
+        "explanation": "speciality food = (n) đặc sản địa phương"
+      },
+      {
+        "type": "mcq",
+        "question": "‘pottery’ nghĩa là?",
+        "options": [
+          "đồ gốm",
+          "dệt vải",
+          "thêu",
+          "chạm khắc gỗ"
+        ],
+        "correct": 0,
+        "explanation": "pottery = đồ gốm (làm từ đất sét)."
+      },
+      {
+        "type": "flashcard",
+        "term": "artisan",
+        "ipa": "/ˌɑːtɪˈzæn/",
+        "meaning": "(n) thợ thủ công",
+        "image": "https://img.loigiaihay.com/picture/2024/0701/18-artisan.jpg",
+        "example": "The <b>artisan</b> crafts beautiful handmade jewelry.",
+        "example_vi": "Người thợ thủ công chế tác những món trang sức thủ công đẹp."
+      },
+      {
+        "type": "audio",
+        "question": "Nghe và chọn nghĩa đúng của từ vừa nghe:",
+        "options": [
+          "(n) đèn lồng",
+          "(n) đồ gốm",
+          "(n) ngoại ô",
+          "(n) thợ thủ công"
+        ],
+        "correct": 0,
+        "explanation": "lantern = (n) đèn lồng"
+      },
+      {
+        "type": "mcq",
+        "question": "Cụm ‘get on with’ có nghĩa là?",
+        "options": [
+          "hòa thuận với",
+          "tìm kiếm",
+          "chăm sóc",
+          "gợi nhớ về"
+        ],
+        "correct": 0,
+        "explanation": "get on with = có mối quan hệ tốt / hòa thuận với ai."
+      },
+      {
+        "type": "flashcard",
+        "term": "pottery",
+        "ipa": "/ˈpɒtəri/",
+        "meaning": "(n) đồ gốm",
+        "image": "https://img.loigiaihay.com/picture/2024/0701/24-pottery.jpg",
+        "example": "She collects antique <b>pottery</b> from different cultures.",
+        "example_vi": "Cô ấy sưu tầm đồ gốm cổ từ các nền văn hóa khác nhau."
+      },
+      {
+        "type": "flashcard",
+        "term": "get on (well) with someone",
+        "ipa": "/ɡet ɒn (wel) wɪðˈsʌmwn/",
+        "meaning": "(phr.v) có mối quan hệ tốt với ai",
+        "image": "",
+        "example": "I <b>get on well with</b> my new colleagues.",
+        "example_vi": "Tôi hòa thuận tốt với các đồng nghiệp mới."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "vp-mcq1",
+        "type": "mcq",
+        "question": "A _____ puts out fires and helps people in emergencies.",
+        "options": [
+          "police officer",
+          "firefighter",
+          "garbage collector",
+          "postman"
+        ],
+        "correct": 1,
+        "explanation": "firefighter = lính cứu hỏa."
+      },
+      {
+        "id": "vp-mcq2",
+        "type": "mcq",
+        "question": "A _____ keeps law and order in the community.",
+        "options": [
+          "nurse",
+          "tradesperson",
+          "police officer",
+          "artist"
+        ],
+        "correct": 2,
+        "explanation": "police officer = cảnh sát."
+      },
+      {
+        "id": "vp-mcq3",
+        "type": "mcq",
+        "question": "The word 'community' has stress on which syllable?",
+        "options": [
+          "First",
+          "Second",
+          "Third",
+          "Fourth"
+        ],
+        "correct": 1,
+        "explanation": "community → com<strong>MU</strong>nity."
+      },
+      {
+        "id": "vp-mcq4",
+        "type": "mcq",
+        "question": "_____ are objects made out of clay and baked in a kiln.",
+        "options": [
+          "Embroidery",
+          "Pottery",
+          "Weaving",
+          "Wood carving"
+        ],
+        "correct": 1,
+        "explanation": "Pottery = đồ gốm."
+      },
+      {
+        "id": "vp-mcq5",
+        "type": "mcq",
+        "question": "Making fabric by crossing threads is called _____.",
+        "options": [
+          "embroidery",
+          "pottery",
+          "weaving",
+          "silk-making"
+        ],
+        "correct": 2,
+        "explanation": "Weaving = dệt vải."
+      },
+      {
+        "id": "vp-fib1",
+        "type": "fib",
+        "question_text": "Điền từ thích hợp vào chỗ trống:",
+        "sentences": [
+          "They don't live in the city centre but in a {0} of Ha Noi.",
+          "The local park has enough sports {1} for everyone.",
+          "I {2} {3} my new neighbours - they are very nice.",
+          "Souvenirs {4} people {5} a place they visited.",
+          "The skills of making pottery are {6} {7} from generation to generation."
+        ],
+        "blanks": [
+          "suburb",
+          "facilities",
+          "get",
+          "on with",
+          "remind",
+          "of",
+          "handed",
+          "down"
+        ],
+        "explanation": "suburb = ngoại ô, facilities = tiện ích, get on with = hòa thuận, remind...of = gợi nhớ, hand down = truyền lại."
+      }
+    ]
+  }
+}

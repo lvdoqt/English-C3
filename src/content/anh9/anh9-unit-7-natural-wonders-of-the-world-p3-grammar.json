@@ -1,0 +1,88 @@
+{
+  "content": {
+    "theory": {
+      "title": "Ngữ pháp Unit 7: Natural Wonders of the World",
+      "sections": [
+        {
+          "heading": "1. Reported Yes/No Questions (Câu hỏi Yes/No tường thuật)",
+          "content": "<div class='bg-blue-50 dark:bg-blue-900/20 p-4 rounded-lg'><p><strong>Cấu trúc:</strong> <code>S + asked (+ O) + if/whether + S + V (lùi thì)</code></p><p><strong>Lưu ý:</strong> Không đảo ngữ trong câu tường thuật.</p></div><p><strong>Direct:</strong> \"Do you like mountains?\" → <strong>Reported:</strong> He asked me <strong>if/whether I liked</strong> mountains.</p><p><strong>Direct:</strong> \"Are you visiting Ha Long Bay?\" → <strong>Reported:</strong> She asked me <strong>if/whether I was visiting</strong> Ha Long Bay.</p>"
+        },
+        {
+          "heading": "2. Tense Changes (Bảng lùi thì)",
+          "content": "<table class='w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-blue-100 dark:bg-blue-900/30'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Direct Speech</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Reported Speech</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Present Simple</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Past Simple</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Present Continuous</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Past Continuous</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Past Simple</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Past Perfect</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>will</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>would</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>can</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>could</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>may</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>might</td></tr></tbody></table>"
+        },
+        {
+          "heading": "3. Changes in Pronouns and Time/Place Words",
+          "content": "<table class='w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-green-100 dark:bg-green-900/30'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Direct</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Reported</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>I / we</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>he/she / they</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>you</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>I / he / she</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>here</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>there</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>now</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>then</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>today</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>that day</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>tomorrow</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>the next day</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>yesterday</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>the day before</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>this / these</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>that / those</td></tr></tbody></table>"
+        }
+      ]
+    },
+    "exercises": [
+      {
+        "id": "gr-mcq1",
+        "type": "mcq",
+        "question": "\"Do you like mountains?\" → He asked me _____ I liked mountains.",
+        "options": [
+          "that",
+          "if",
+          "what",
+          "where"
+        ],
+        "correct": 1,
+        "explanation": "Yes/No questions dùng 'if' hoặc 'whether' trong câu tường thuật."
+      },
+      {
+        "id": "gr-mcq2",
+        "type": "mcq",
+        "question": "\"Are you visiting Ha Long Bay?\" → She asked me if I _____ Ha Long Bay.",
+        "options": [
+          "am visiting",
+          "was visiting",
+          "visit",
+          "visited"
+        ],
+        "correct": 1,
+        "explanation": "Present Continuous → Past Continuous: are visiting → was visiting."
+      },
+      {
+        "id": "gr-mcq3",
+        "type": "mcq",
+        "question": "\"Will you climb the mountain?\" → He asked me if I _____ climb the mountain.",
+        "options": [
+          "will",
+          "would",
+          "can",
+          "could"
+        ],
+        "correct": 1,
+        "explanation": "Will → Would trong câu tường thuật."
+      },
+      {
+        "id": "gr-mcq4",
+        "type": "mcq",
+        "question": "\"Did you see the waterfall?\" → She asked me if I _____ the waterfall.",
+        "options": [
+          "see",
+          "saw",
+          "had seen",
+          "have seen"
+        ],
+        "correct": 2,
+        "explanation": "Past Simple → Past Perfect: did see → had seen."
+      },
+      {
+        "id": "gr-mcq5",
+        "type": "mcq",
+        "question": "\"Are you here now?\" → He asked me if I was _____ _____.",
+        "options": [
+          "here now",
+          "there then",
+          "here then",
+          "there now"
+        ],
+        "correct": 1,
+        "explanation": "here → there; now → then."
+      }
+    ]
+  }
+}

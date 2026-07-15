@@ -1,0 +1,101 @@
+{
+  "content": {
+    "theory": {
+      "title": "Skills 2 - Listening & Writing",
+      "sections": [
+        {
+          "heading": "1. Listening: A product review",
+          "content": "<p><strong>Pre-listening:</strong> Look at the picture of a smartwatch. What features do you think it has?</p><p>Listen to a review of a smartwatch and answer the questions.</p><div class='bg-gray-50 dark:bg-gray-800 p-4 rounded-xl border border-gray-200 dark:border-gray-700 my-3'><p><strong>Listening passage:</strong></p><p>Today I'm reviewing the <strong>Galaxy Watch 6</strong>. This smartwatch has a beautiful AMOLED display and a comfortable silicone band. The battery lasts up to 40 hours on a single charge. It tracks your heart rate, steps, and sleep quality. You can also receive calls and messages directly on your wrist. One feature I really like is the built-in GPS, which is great for runners. The watch is water-resistant up to 50 metres, so you can wear it while swimming. It's compatible with both Android and iOS devices. I recommend this smartwatch for anyone who wants to track their fitness and stay connected. The price is reasonable at around $300. I suggest buying it if you're looking for a reliable fitness tracker.</p></div>"
+        },
+        {
+          "heading": "2. Comprehension Questions",
+          "content": "<ol class='list-decimal pl-5 space-y-2'><li>What product is being reviewed? → <strong>Galaxy Watch 6 (a smartwatch)</strong></li><li>How long does the battery last? → <strong>Up to 40 hours</strong></li><li>What health features does it track? → <strong>Heart rate, steps, sleep quality</strong></li><li>What is special about the GPS feature? → <strong>It's built-in, great for runners</strong></li><li>How much does it cost? → <strong>Around $300</strong></li></ol>"
+        },
+        {
+          "heading": "3. Writing: A device review",
+          "content": "<p><strong>Structure for writing:</strong></p><table class='w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-gray-100 dark:bg-gray-800'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Part</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Content</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>Introduction</strong></td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Name the device and what it is</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>Features</strong></td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Describe key features (screen, battery, functions)</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>Pros and Cons</strong></td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>What you like and dislike about it</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>Recommendation</strong></td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Who should buy it and why</td></tr></tbody></table><p class='mt-3'><strong>Sample paragraph:</strong></p><div class='bg-gray-50 dark:bg-gray-800 p-4 rounded-xl border border-gray-200 dark:border-gray-700'><p><em>I would like to review my <strong>Samsung Galaxy Tab S9</strong>. It is a tablet with a 11-inch Dynamic AMOLED display. The screen is bright and perfect for watching movies. It comes with an S Pen, which is great for taking notes. The battery lasts about 12 hours, which is enough for a full day of classes. One downside is that the charger is sold separately. I recommend this tablet for students who need a device for both studying and entertainment.</em></p></div>"
+        }
+      ]
+    },
+    "exercises": [
+      {
+        "id": "sk2-mcq1",
+        "type": "mcq",
+        "question": "What product is being reviewed in the listening passage?",
+        "options": [
+          "iPhone 15",
+          "Galaxy Watch 6",
+          "iPad Air",
+          "MacBook Pro"
+        ],
+        "correct": 1,
+        "explanation": "The listening passage reviews the Galaxy Watch 6 smartwatch."
+      },
+      {
+        "id": "sk2-mcq2",
+        "type": "mcq",
+        "question": "How long does the Galaxy Watch 6 battery last?",
+        "options": [
+          "24 hours",
+          "30 hours",
+          "40 hours",
+          "50 hours"
+        ],
+        "correct": 2,
+        "explanation": "The battery lasts up to 40 hours on a single charge."
+      },
+      {
+        "id": "sk2-mcq3",
+        "type": "mcq",
+        "question": "What health tracking feature does the watch have?",
+        "options": [
+          "Blood pressure",
+          "Heart rate tracking",
+          "Blood sugar",
+          "Cholesterol"
+        ],
+        "correct": 1,
+        "explanation": "It tracks your heart rate, steps, and sleep quality."
+      },
+      {
+        "id": "sk2-mcq4",
+        "type": "mcq",
+        "question": "Which feature is great for runners?",
+        "options": [
+          "AMOLED display",
+          "Built-in GPS",
+          "Silicone band",
+          "Water resistance"
+        ],
+        "correct": 1,
+        "explanation": "The built-in GPS is great for runners."
+      },
+      {
+        "id": "sk2-mcq5",
+        "type": "mcq",
+        "question": "How much does the Galaxy Watch 6 cost?",
+        "options": [
+          "$200",
+          "$250",
+          "$300",
+          "$400"
+        ],
+        "correct": 2,
+        "explanation": "The price is around $300."
+      },
+      {
+        "id": "sk2-mcq6",
+        "type": "mcq",
+        "question": "Is the watch suitable for swimming?",
+        "options": [
+          "Yes, it's water-resistant up to 50 metres",
+          "No, it's not water-resistant",
+          "Only in shallow water",
+          "Not mentioned"
+        ],
+        "correct": 0,
+        "explanation": "The watch is water-resistant up to 50 metres."
+      }
+    ]
+  }
+}

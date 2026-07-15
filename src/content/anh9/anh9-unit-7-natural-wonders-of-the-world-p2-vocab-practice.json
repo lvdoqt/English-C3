@@ -1,0 +1,88 @@
+{
+  "content": {
+    "theory": {
+      "title": "Luyện tập từ vựng Unit 7",
+      "sections": [
+        {
+          "heading": "Practice 1: Match the words with their meanings",
+          "content": "<p>Nối từ vựng với nghĩa tiếng Việt tương ứng.</p><div class='bg-yellow-50 dark:bg-yellow-900/20 border-l-4 border-yellow-400 p-4 rounded'><p class='text-sm'><strong>waterfall</strong> - thác nước<br><strong>volcano</strong> - núi lửa<br><strong>canyon</strong> - hẻm núi<br><strong>glacier</strong> - sông băng<br><strong>coral reef</strong> - rạn san hô<br><strong>breathtaking</strong> - ngoạn mục<br><strong>explore</strong> - khám phá<br><strong>preserve</strong> - bảo tồn</p></div>"
+        },
+        {
+          "heading": "Practice 2: Complete the sentences",
+          "content": "<p>Điền từ thích hợp vào chỗ trống.</p><ol class='list-decimal pl-5 space-y-2'><li>The highest _____ in the world is Mount Everest.</li><li>Angel Falls is the tallest _____ in the world.</li><li>The Great Barrier Reef is the largest _____ system.</li><li>We should _____ natural wonders for future generations.</li><li>Son Doong _____ is located in Quang Binh, Vietnam.</li></ol><p><strong>Đáp án:</strong> (1) mountain, (2) waterfall, (3) coral reef, (4) preserve, (5) cave</p>"
+        },
+        {
+          "heading": "Practice 3: Word stress patterns",
+          "content": "<p><strong>Quy tắc:</strong> Các từ kết thúc bằng <strong>-tion, -ic, -ity</strong> thường có trọng âm rơi vào âm tiết liền trước hậu tố.</p><table class='w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-gray-100 dark:bg-gray-800'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Word</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Stress</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>volcano</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>vol<strong>CA</strong>no</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>waterfall</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>WA</strong>terfall</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>magnificent</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>mag<strong>NI</strong>ficent</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>geographical</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>geo<strong>GRA</strong>phical</td></tr></tbody></table>"
+        }
+      ]
+    },
+    "exercises": [
+      {
+        "id": "vp-mcq1",
+        "type": "mcq",
+        "question": "A _____ is a large hole in the side of a mountain or under the ground.",
+        "options": [
+          "cave",
+          "volcano",
+          "waterfall",
+          "cliff"
+        ],
+        "correct": 0,
+        "explanation": "Cave = hang động."
+      },
+      {
+        "id": "vp-mcq2",
+        "type": "mcq",
+        "question": "The word 'breathtaking' means _____.",
+        "options": [
+          "very boring",
+          "extremely beautiful",
+          "very small",
+          "quite ugly"
+        ],
+        "correct": 1,
+        "explanation": "Breathtaking = ngoạn mục, đẹp đến nghẹt thở."
+      },
+      {
+        "id": "vp-mcq3",
+        "type": "mcq",
+        "question": "Which natural wonder is Mount Everest?",
+        "options": [
+          "A volcano",
+          "A mountain",
+          "A canyon",
+          "A desert"
+        ],
+        "correct": 1,
+        "explanation": "Mount Everest is the highest mountain in the world."
+      },
+      {
+        "id": "vp-mcq4",
+        "type": "mcq",
+        "question": "_____ are large masses of ice that move slowly.",
+        "options": [
+          "Icebergs",
+          "Glaciers",
+          "Coral reefs",
+          "Deserts"
+        ],
+        "correct": 1,
+        "explanation": "Glaciers = sông băng, khối băng lớn di chuyển chậm."
+      },
+      {
+        "id": "vp-mcq5",
+        "type": "mcq",
+        "question": "What is the correct word stress for 'volcano'?",
+        "options": [
+          "VOLcano",
+          "volCAno",
+          "volcaNO",
+          "VOLcno"
+        ],
+        "correct": 1,
+        "explanation": "volcano → vol<strong>CA</strong>no, trọng âm rơi vào âm tiết thứ hai."
+      }
+    ]
+  }
+}

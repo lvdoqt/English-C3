@@ -1,0 +1,84 @@
+{
+  "content": {
+    "theory": {
+      "title": "Từ vựng Unit 11: Electronic Devices",
+      "sections": [
+        {
+          "heading": "Electronic Devices (Thiết bị điện tử)",
+          "content": "<p><strong>Electronic devices:</strong> smartphone, tablet, laptop, computer, desktop, smartwatch, e-reader, headphones, earphones, speaker, camera, drone</p><p><strong>Features:</strong> screen, battery, charger, keyboard, mouse, touchscreen, wireless, Bluetooth, Wi-Fi, USB, memory, storage</p><p><strong>Actions:</strong> charge, download, upload, install, delete, update, connect, disconnect, turn on, turn off, restart, reset</p><p><strong>Problems:</strong> broken, damaged, crashed, frozen, slow, virus, malware, bug, error, glitch</p>"
+        },
+        {
+          "heading": "Vocabulary Table",
+          "content": "<table class='w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-blue-100 dark:bg-blue-900/30'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Word</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>IPA</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Nghĩa</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Ví dụ</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>smartphone</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˈsmɑːtfəʊn/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>điện thoại thông minh</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>I use my smartphone to check emails.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>tablet</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˈtæblət/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>máy tính bảng</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>She reads books on her tablet.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>laptop</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˈlæptɒp/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>máy tính xách tay</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>He bought a new laptop for work.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>charger</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˈtʃɑːdʒə(r)/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>sạc pin</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>I forgot my phone charger at home.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>touchscreen</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˈtʌtʃskriːn/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>màn hình cảm ứng</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>The tablet has a touchscreen display.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>wireless</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˈwaɪələs/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>không dây</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>These headphones are wireless.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>download</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˌdaʊnˈləʊd/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>tải xuống</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>I need to download the app.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>install</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ɪnˈstɔːl/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>cài đặt</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>You should install antivirus software.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>update</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ʌpˈdeɪt/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>cập nhật</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Please update your operating system.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>virus</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˈvaɪrəs/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>vi-rút</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>My computer has a virus.</td></tr></tbody></table>"
+        }
+      ]
+    },
+    "exercises": [
+      {
+        "id": "v-mcq1",
+        "type": "mcq",
+        "question": "A _____ is a small computer you can carry in your pocket.",
+        "options": [
+          "smartphone",
+          "desktop",
+          "printer",
+          "speaker"
+        ],
+        "correct": 0,
+        "explanation": "smartphone = dien thoai thong minh."
+      },
+      {
+        "id": "v-mcq2",
+        "type": "mcq",
+        "question": "You need _____ to connect to the internet without wires.",
+        "options": [
+          "Wi-Fi",
+          "USB",
+          "HDMI",
+          "cable"
+        ],
+        "correct": 0,
+        "explanation": "Wi-Fi = ket noi khong day."
+      },
+      {
+        "id": "v-mcq3",
+        "type": "mcq",
+        "question": "When your phone has no power you need to _____ it.",
+        "options": [
+          "charge",
+          "delete",
+          "download",
+          "turn off"
+        ],
+        "correct": 0,
+        "explanation": "charge = sac pin."
+      },
+      {
+        "id": "v-mcq4",
+        "type": "mcq",
+        "question": "A _____ is a harmful program that can damage your computer.",
+        "options": [
+          "virus",
+          "battery",
+          "screen",
+          "keyboard"
+        ],
+        "correct": 0,
+        "explanation": "virus = vi rut may tinh."
+      },
+      {
+        "id": "v-mcq5",
+        "type": "mcq",
+        "question": "To get data from the internet you _____ it.",
+        "options": [
+          "download",
+          "delete",
+          "upload",
+          "turn on"
+        ],
+        "correct": 0,
+        "explanation": "download = tai xuong."
+      }
+    ]
+  }
+}

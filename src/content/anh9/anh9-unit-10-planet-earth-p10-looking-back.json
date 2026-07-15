@@ -1,0 +1,84 @@
+{
+  "content": {
+    "theory": {
+      "title": "Looking Back: Review",
+      "sections": [
+        {
+          "heading": "Vocabulary Review",
+          "content": "<div class='bg-yellow-50 dark:bg-yellow-900/20 p-4 rounded-lg'><p><strong>Key vocabulary from Unit 10:</strong></p><div class='grid grid-cols-2 gap-4 mt-3'><div><p class='font-semibold'>Planet Earth:</p><ul class='list-disc pl-5'><li>planet</li><li>atmosphere</li><li>climate</li><li>ecosystem</li><li>biodiversity</li></ul></div><div><p class='font-semibold'>Environmental Issues:</p><ul class='list-disc pl-5'><li>pollution</li><li>global warming</li><li>deforestation</li><li>climate change</li></ul></div><div><p class='font-semibold'>Natural Resources:</p><ul class='list-disc pl-5'><li>renewable energy</li><li>fossil fuel</li><li>conservation</li></ul></div><div><p class='font-semibold'>Actions:</p><ul class='list-disc pl-5'><li>protect / preserve</li><li>reduce / reuse / recycle</li><li>combat / tackle</li></ul></div></div></div>"
+        },
+        {
+          "heading": "Grammar Review: Non-defining Relative Clauses",
+          "content": "<div class='bg-blue-50 dark:bg-blue-900/20 p-4 rounded-lg'><p><strong>Remember:</strong></p><ul class='list-disc pl-5 space-y-2'><li>Non-defining relative clauses <strong>have commas</strong></li><li>They provide <strong>extra information</strong></li><li><strong>Cannot</strong> use 'that'</li><li><strong>Cannot</strong> omit the relative pronoun</li><li>Use: who (people), which (things), whose (possession), where (places), when (time)</li></ul></div>"
+        }
+      ]
+    },
+    "exercises": [
+      {
+        "id": "p10-mcq1",
+        "type": "mcq",
+        "question": "Which word means 'bảo tồn'?",
+        "options": [
+          "pollution",
+          "conservation",
+          "deforestation",
+          "climate"
+        ],
+        "correct": 1,
+        "explanation": "Conservation = bảo tồn."
+      },
+      {
+        "id": "p10-mcq2",
+        "type": "mcq",
+        "question": "The Amazon rainforest, ______ is in South America, is the largest rainforest.",
+        "options": [
+          "who",
+          "which",
+          "that",
+          "where"
+        ],
+        "correct": 1,
+        "explanation": "Non-defining: which cho vật (Amazon rainforest)."
+      },
+      {
+        "id": "p10-mcq3",
+        "type": "mcq",
+        "question": "Can we omit the relative pronoun in a non-defining clause?",
+        "options": [
+          "Yes, always",
+          "No, never",
+          "Sometimes",
+          "Only with who"
+        ],
+        "correct": 1,
+        "explanation": "Không được bỏ đại từ quan hệ trong mệnh đề không xác định."
+      },
+      {
+        "id": "p10-mcq4",
+        "type": "mcq",
+        "question": "Which is a non-defining relative clause?",
+        "options": [
+          "The book that I read was good.",
+          "My brother, who lives in Hanoi, is a teacher.",
+          "The student who studies hard will pass.",
+          "The car that I bought is red."
+        ],
+        "correct": 1,
+        "explanation": "Chỉ câu 'My brother, who lives in Hanoi, is a teacher.' có dấu phẩy → non-defining."
+      },
+      {
+        "id": "p10-mcq5",
+        "type": "mcq",
+        "question": "What is the 3R rule for protecting the environment?",
+        "options": [
+          "Reduce, Reuse, Recycle",
+          "Read, Write, Repeat",
+          "Run, Rest, Relax",
+          "Research, Record, Report"
+        ],
+        "correct": 0,
+        "explanation": "3R = Reduce (giảm), Reuse (tái sử dụng), Recycle (tái chế)."
+      }
+    ]
+  }
+}

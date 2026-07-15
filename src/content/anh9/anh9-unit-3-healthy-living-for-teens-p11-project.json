@@ -1,0 +1,26 @@
+{
+  "content": {
+    "theory": {
+      "title": "Project: Design a Healthy Living Campaign",
+      "sections": [
+        {
+          "heading": "Project Instructions",
+          "content": "<p><strong>Work in groups. Design a healthy living campaign for your school.</strong></p><p><strong>Step 1: Choose your campaign focus</strong></p><ul class='list-disc pl-5 space-y-2'><li>Healthy eating (say no to junk food)</li><li>Physical activity (get moving!)</li><li>Mental health (stress management)</li><li>Sleep hygiene (sleep well, live well)</li></ul><p><strong>Step 2: Plan your campaign</strong></p><ul class='list-disc pl-5 space-y-2'><li>Campaign name and slogan</li><li>Target audience (who do you want to reach?)</li><li>Key message (what do you want to say?)</li><li>Activities (posters, events, challenges, talks, etc.)</li></ul><p><strong>Step 3: Prepare your presentation</strong></p><table class='w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-gray-100 dark:bg-gray-800'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Part</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Content</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Introduction</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Campaign name, slogan, and focus</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Problem</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Why is this issue important for teens?</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Activities</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>What will you do? When? Where?</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Expected results</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>What changes do you hope to see?</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Conclusion</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Why everyone should join your campaign</td></tr></tbody></table>"
+        },
+        {
+          "heading": "Sample Campaign: 'Eat Smart, Live Strong'",
+          "content": "<div class='bg-gray-50 dark:bg-gray-800 p-4 rounded-xl border border-gray-200 dark:border-gray-700 my-3'><p><strong>Campaign Name:</strong> Eat Smart, Live Strong</p><p><strong>Slogan:</strong> You are what you eat!</p><p><strong>Focus:</strong> Healthy eating habits for teens</p><p><strong>Why it's important:</strong> Many students in our school eat junk food and skip meals. If they continue this habit, they may face health problems like obesity and lack of energy.</p><p><strong>Activities:</strong></p><ul class='list-disc pl-5 space-y-1'><li>Poster competition: Design posters about healthy food</li><li>Healthy lunch day: Bring healthy food to school and share</li><li>Nutrition workshop: Invite a nutritionist to talk to students</li><li>Water challenge: Drink 2 litres of water every day for a week</li></ul><p><strong>Expected results:</strong> If students join our campaign, they can learn about nutrition and develop healthier eating habits. We hope to reduce junk food consumption in our school by 30% in one month.</p><p><strong>Join us!</strong> If you care about your health, you should join 'Eat Smart, Live Strong' today!</p></div>"
+        }
+      ]
+    },
+    "exercises": [
+      {
+        "id": "proj-essay1",
+        "type": "essay",
+        "question": "Write a paragraph (80-100 words) describing your healthy living campaign for school. Include: campaign name, focus, activities, and expected results.",
+        "sample_answer": "Our campaign is called 'Move More, Stress Less'. It focuses on physical activity and mental health. Many students spend too much time on screens and feel stressed about exams. We will organize a morning yoga session every Tuesday and a football tournament on Friday afternoons. We will also set up a 'stress-free zone' in the library where students can meditate and relax. If students join our activities, they can reduce stress and improve their physical health. I believe this campaign will help create a healthier and happier school environment.",
+        "explanation": "Học sinh viết đoạn văn mô tả chiến dịch sống khỏe của mình, bao gồm tên chiến dịch, trọng tâm, hoạt động và kết quả mong đợi."
+      }
+    ]
+  }
+}

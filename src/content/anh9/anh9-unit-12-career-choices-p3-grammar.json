@@ -1,0 +1,153 @@
+{
+  "content": {
+    "theory": {
+      "title": "Ngữ pháp Unit 12: Career Choices",
+      "sections": [
+        {
+          "heading": "1. Mệnh đề chỉ sự nhượng bộ (Concession)",
+          "content": "<div class='bg-blue-50 dark:bg-blue-900/20 p-4 rounded-lg'><p><strong>Cấu trúc:</strong></p><ul class='list-disc pl-5 space-y-2'><li><strong>Although / Though / Even though + clause:</strong> mặc dù</li><li><strong>Despite / In spite of + N / V-ing:</strong> mặc dù</li></ul></div><table class='w-full border-collapse border border-gray-300 dark:border-gray-600 mt-3'><thead class='bg-blue-100 dark:bg-blue-900/30'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Structure</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Example</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>although + clause</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>Although</strong> he is young, he is talented.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>though + clause</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>Though</strong> it rained, we went out.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>even though + clause</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>Even though</strong> she was tired, she worked.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>despite + N/V-ing</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>Despite</strong> the rain, we went out.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>in spite of + N/V-ing</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>In spite of</strong> being tired, she continued.</td></tr></tbody></table>"
+        },
+        {
+          "heading": "2. Mệnh đề chỉ kết quả (Result)",
+          "content": "<div class='bg-green-50 dark:bg-green-900/20 p-4 rounded-lg'><p><strong>Cấu trúc:</strong></p><ul class='list-disc pl-5 space-y-2'><li><strong>so + adj/adv + that:</strong> quá...đến nỗi</li><li><strong>such + (a/an) + adj + N + that:</strong> quá...đến nỗi</li></ul></div><table class='w-full border-collapse border border-gray-300 dark:border-gray-600 mt-3'><thead class='bg-green-100 dark:bg-green-900/30'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Structure</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Example</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>so + adj + that</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>He is <strong>so</strong> smart <strong>that</strong> he can solve any problem.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>so + adv + that</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>She works <strong>so</strong> hard <strong>that</strong> she succeeds.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>such + a/an + adj + N + that</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>It was <strong>such</strong> a difficult test <strong>that</strong> no one passed.</td></tr></tbody></table>"
+        },
+        {
+          "heading": "3. Mệnh đề chỉ lý do (Reason)",
+          "content": "<div class='bg-orange-50 dark:bg-orange-900/20 p-4 rounded-lg'><p><strong>Cấu trúc:</strong></p><ul class='list-disc pl-5 space-y-2'><li><strong>Because / Since / As + clause:</strong> bởi vì</li><li><strong>Because of / Due to + N / V-ing:</strong> bởi vì</li></ul></div><table class='w-full border-collapse border border-gray-300 dark:border-gray-600 mt-3'><thead class='bg-orange-100 dark:bg-orange-900/30'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Structure</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Example</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>because + clause</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>I chose this career <strong>because</strong> I love helping people.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>since + clause</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>Since</strong> he is talented, he got the job.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>as + clause</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>As</strong> she studied hard, she passed.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>because of + N</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>I was late <strong>because of</strong> the traffic.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>due to + N</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>Due to</strong> his hard work, he succeeded.</td></tr></tbody></table>"
+        }
+      ]
+    },
+    "exercises": [
+      {
+        "id": "gr-mcq1",
+        "type": "mcq",
+        "question": "_____ he is young, he is very talented.",
+        "options": [
+          "Although",
+          "Despite",
+          "Because",
+          "So"
+        ],
+        "correct": 0,
+        "explanation": "although + clause"
+      },
+      {
+        "id": "gr-mcq2",
+        "type": "mcq",
+        "question": "He is _____ smart that he can solve any problem.",
+        "options": [
+          "so",
+          "such",
+          "very",
+          "too"
+        ],
+        "correct": 0,
+        "explanation": "so + adj + that"
+      },
+      {
+        "id": "gr-mcq3",
+        "type": "mcq",
+        "question": "I chose this career _____ I love helping people.",
+        "options": [
+          "although",
+          "despite",
+          "because",
+          "so"
+        ],
+        "correct": 2,
+        "explanation": "because + clause"
+      },
+      {
+        "id": "gr-mcq4",
+        "type": "mcq",
+        "question": "_____ the rain, we went out.",
+        "options": [
+          "Although",
+          "Despite",
+          "Because",
+          "So"
+        ],
+        "correct": 1,
+        "explanation": "despite + N"
+      },
+      {
+        "id": "gr-mcq5",
+        "type": "mcq",
+        "question": "It was _____ a difficult test that no one passed.",
+        "options": [
+          "so",
+          "such",
+          "very",
+          "too"
+        ],
+        "correct": 1,
+        "explanation": "such + a + adj + N + that"
+      },
+      {
+        "id": "gr-mcq6",
+        "type": "mcq",
+        "question": "I was late _____ the traffic.",
+        "options": [
+          "although",
+          "despite",
+          "because",
+          "because of"
+        ],
+        "correct": 3,
+        "explanation": "because of + N"
+      },
+      {
+        "id": "gr-mcq7",
+        "type": "mcq",
+        "question": "_____ being tired, she continued working.",
+        "options": [
+          "Although",
+          "Despite",
+          "Because",
+          "So"
+        ],
+        "correct": 1,
+        "explanation": "despite + V-ing"
+      },
+      {
+        "id": "gr-mcq8",
+        "type": "mcq",
+        "question": "_____ he studied hard, he passed the exam.",
+        "options": [
+          "Although",
+          "Despite",
+          "Because",
+          "Such"
+        ],
+        "correct": 2,
+        "explanation": "because + clause (reason)"
+      },
+      {
+        "id": "gr-mcq9",
+        "type": "mcq",
+        "question": "She works _____ hard that she always succeeds.",
+        "options": [
+          "so",
+          "such",
+          "very",
+          "too"
+        ],
+        "correct": 0,
+        "explanation": "so + adv + that"
+      },
+      {
+        "id": "gr-mcq10",
+        "type": "mcq",
+        "question": "_____ his hard work, he succeeded.",
+        "options": [
+          "Although",
+          "Despite",
+          "Because",
+          "Because of"
+        ],
+        "correct": 3,
+        "explanation": "because of + N"
+      }
+    ]
+  }
+}

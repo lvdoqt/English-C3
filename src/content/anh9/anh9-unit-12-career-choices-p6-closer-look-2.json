@@ -1,0 +1,88 @@
+{
+  "content": {
+    "theory": {
+      "title": "A Closer Look 2 - Grammar",
+      "sections": [
+        {
+          "heading": "1. Adverb Clauses of Concession",
+          "content": "<p><strong>Cấu trúc:</strong> although/though/even though + clause, despite/in spite of + N/V-ing</p><p><strong>So sánh:</strong></p><ul class='list-disc pl-5 space-y-2'><li><strong>Although</strong> he is young, he is very talented. (although + clause)</li><li><strong>Despite</strong> being young, he is very talented. (despite + V-ing)</li><li><strong>In spite of</strong> his youth, he is very talented. (in spite of + N)</li></ul><div class='bg-yellow-50 dark:bg-yellow-900/20 p-3 rounded mt-3'><p class='font-semibold'>Lưu ý:</p><ul class='list-disc pl-5'><li>Sau although/though/even though là một mệnh đề (chủ ngữ + động từ)</li><li>Sau despite/in spite of là một danh từ hoặc V-ing</li></ul></div>"
+        },
+        {
+          "heading": "2. Adverb Clauses of Result",
+          "content": "<p><strong>Cấu trúc:</strong></p><ul class='list-disc pl-5 space-y-2'><li><strong>so + adj/adv + that:</strong> He is <strong>so</strong> talented <strong>that</strong> everyone admires him.</li><li><strong>such + (a/an) + adj + N + that:</strong> It was <strong>such</strong> a good opportunity <strong>that</strong> I couldn't refuse.</li></ul><div class='bg-yellow-50 dark:bg-yellow-900/20 p-3 rounded mt-3'><p class='font-semibold'>Phân biệt:</p><ul class='list-disc pl-5'><li>'so' + adj/adv (không có danh từ)</li><li>'such' + (a/an) + adj + N (có danh từ)</li></ul></div>"
+        },
+        {
+          "heading": "3. Adverb Clauses of Reason",
+          "content": "<p><strong>Cấu trúc:</strong></p><ul class='list-disc pl-5 space-y-2'><li><strong>because/since/as + clause:</strong> <strong>Because</strong> I love technology, I chose IT.</li><li><strong>because of/due to + N/V-ing:</strong> He succeeded <strong>because of</strong> his dedication.</li></ul><div class='bg-yellow-50 dark:bg-yellow-900/20 p-3 rounded mt-3'><p class='font-semibold'>Lưu ý:</p><ul class='list-disc pl-5'><li>Sau because/since/as là mệnh đề</li><li>Sau because of/due to là danh từ hoặc V-ing</li></ul></div>"
+        }
+      ]
+    },
+    "exercises": [
+      {
+        "id": "acl2-mcq1",
+        "type": "mcq",
+        "question": "_____ he has no experience, he got the job.",
+        "options": [
+          "Although",
+          "Despite",
+          "Because",
+          "So"
+        ],
+        "correct": 0,
+        "explanation": "although + clause (concession)"
+      },
+      {
+        "id": "acl2-mcq2",
+        "type": "mcq",
+        "question": "The job was _____ well-paid that many people applied.",
+        "options": [
+          "so",
+          "such",
+          "very",
+          "too"
+        ],
+        "correct": 0,
+        "explanation": "so + adj + that"
+      },
+      {
+        "id": "acl2-mcq3",
+        "type": "mcq",
+        "question": "She got the job _____ her excellent qualifications.",
+        "options": [
+          "because",
+          "because of",
+          "although",
+          "despite"
+        ],
+        "correct": 1,
+        "explanation": "because of + N"
+      },
+      {
+        "id": "acl2-mcq4",
+        "type": "mcq",
+        "question": "_____ having a degree, she couldn't find a job.",
+        "options": [
+          "Although",
+          "Despite",
+          "Because",
+          "Since"
+        ],
+        "correct": 1,
+        "explanation": "despite + V-ing"
+      },
+      {
+        "id": "acl2-mcq5",
+        "type": "mcq",
+        "question": "He was _____ a talented candidate that the company hired him immediately.",
+        "options": [
+          "so",
+          "such",
+          "very",
+          "too"
+        ],
+        "correct": 1,
+        "explanation": "such + a + adj + N + that"
+      }
+    ]
+  }
+}

@@ -1,0 +1,145 @@
+{
+  "content": {
+    "theory": {
+      "title": "Looking Back - Review",
+      "sections": [
+        {
+          "heading": "1. Vocabulary Review",
+          "content": "<p><strong>Community helpers:</strong> garbage collector, firefighter, police officer, nurse, postman, tradesperson, artisan</p><p><strong>Traditional handicrafts:</strong> pottery, weaving, embroidery, wood carving, silk-making, conical hat making, incense making</p><p><strong>Phrasal verbs:</strong> look after, look for, look forward to, turn up, turn down, get on with, get over, carry out, find out, set up, hand down, cut down on</p>"
+        },
+        {
+          "heading": "2. Grammar Review",
+          "content": "<p><strong>Question Words + to-infinitive:</strong></p><ul class='list-disc pl-5 space-y-2'><li>what to do, where to go, when to start, how to use, who to ask, which to choose</li><li><em>Không dùng:</em> why to V</li><li>Dùng sau: know, tell, show, learn, decide, wonder, ask, remember, forget, find out</li></ul>"
+        }
+      ]
+    },
+    "exercises": [
+      {
+        "id": "lb-mcq1",
+        "type": "mcq",
+        "question": "Do you know _____ to sort rubbish?",
+        "options": [
+          "who",
+          "which",
+          "how",
+          "what"
+        ],
+        "correct": 2,
+        "explanation": "how to sort = cách phân loại"
+      },
+      {
+        "id": "lb-mcq2",
+        "type": "mcq",
+        "question": "She didn't tell me _____ to meet, in the library or in the lab.",
+        "options": [
+          "how",
+          "when",
+          "what",
+          "where"
+        ],
+        "correct": 3,
+        "explanation": "where to meet = gặp ở đâu"
+      },
+      {
+        "id": "lb-mcq3",
+        "type": "mcq",
+        "question": "Could you tell me _____ to do in this situation?",
+        "options": [
+          "what",
+          "when",
+          "where",
+          "who"
+        ],
+        "correct": 0,
+        "explanation": "what to do = làm gì"
+      },
+      {
+        "id": "lb-mcq4",
+        "type": "mcq",
+        "question": "I wonder _____ to ask for advice: my teacher or my parents.",
+        "options": [
+          "where",
+          "when",
+          "who",
+          "what"
+        ],
+        "correct": 2,
+        "explanation": "who to ask = hỏi ai"
+      },
+      {
+        "id": "lb-mcq5",
+        "type": "mcq",
+        "question": "The villagers _____ their traditional weaving techniques.",
+        "options": [
+          "preserve",
+          "shorten"
+        ],
+        "correct": 0,
+        "explanation": "preserve = bảo tồn"
+      },
+      {
+        "id": "lb-mcq6",
+        "type": "mcq",
+        "question": "Bun cha is the _____ I like best.",
+        "options": [
+          "speciality",
+          "fast food"
+        ],
+        "correct": 0,
+        "explanation": "speciality = đặc sản"
+      },
+      {
+        "id": "lb-mcq7",
+        "type": "mcq",
+        "question": "My grandparents gave the skills to my parents. (hand down)",
+        "options": [
+          "My grandparents hand down the skills to my parents.",
+          "My grandparents handed down the skills to my parents.",
+          "My grandparents handing down the skills to my parents.",
+          "My grandparents will hand down the skills to my parents."
+        ],
+        "correct": 1,
+        "explanation": "handed down (quá khứ) = đã truyền lại"
+      },
+      {
+        "id": "lb-mcq8",
+        "type": "mcq",
+        "question": "People make these objects out of clay. What are they?",
+        "options": [
+          "Pottery",
+          "Weaving",
+          "Embroidery",
+          "Wood carving"
+        ],
+        "correct": 0,
+        "explanation": "Pottery = đồ gốm, làm từ đất sét."
+      },
+      {
+        "id": "lb-mcq9",
+        "type": "mcq",
+        "question": "This person stops fires from burning. Who is this?",
+        "options": [
+          "Police officer",
+          "Firefighter",
+          "Garbage collector",
+          "Postman"
+        ],
+        "correct": 1,
+        "explanation": "Firefighter = lính cứu hỏa"
+      },
+      {
+        "id": "lb-mcq10",
+        "type": "mcq",
+        "question": "You should decide _____ to move to the new house.",
+        "options": [
+          "while",
+          "when",
+          "where",
+          "who"
+        ],
+        "correct": 1,
+        "explanation": "when to move = khi nào chuyển đi"
+      }
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "content": {
+    "theory": {
+      "title": "Skills 2 - Listening & Writing",
+      "sections": [
+        {
+          "heading": "1. Listening: A childhood memory",
+          "content": "<p><strong>Pre-listening:</strong> What childhood memories do you have that involve your family?</p><p>Listen to a passage about a childhood memory and answer the questions.</p><div class='bg-gray-50 dark:bg-gray-800 p-4 rounded-xl border border-gray-200 dark:border-gray-700 my-3'><p><strong>Listening passage:</strong></p><p>When I was about eight years old, my family spent a summer holiday at the beach. It was the first time I had ever seen the sea. I remember that I was standing at the edge of the water while the waves were touching my feet. My father was teaching me how to swim. My mother was sitting on the sand, watching us and smiling.</p><p>Suddenly, a big wave came and I fell into the water. I was scared, but my father was right there. He picked me up and said, 'Don't worry, I'm here.' After that, I was not afraid anymore. We spent the whole afternoon playing in the water.</p><p>That summer was the best of my childhood. I still remember the feeling of the warm sand, the sound of the waves, and my parents' laughter. I wish I could go back to that beautiful day.</p></div>"
+        },
+        {
+          "heading": "2. Comprehension Questions",
+          "content": "<ol class='list-decimal pl-5 space-y-2'><li>How old was the writer when they went to the beach? → <strong>About eight years old.</strong></li><li>What was the father doing? → <strong>He was teaching the writer how to swim.</strong></li><li>What was the mother doing? → <strong>She was sitting on the sand, watching and smiling.</strong></li><li>What happened when a big wave came? → <strong>The writer fell into the water.</strong></li><li>What does the writer wish? → <strong>He/She wishes he/she could go back to that beautiful day.</strong></li></ol>"
+        },
+        {
+          "heading": "3. Writing: A memorable past event",
+          "content": "<p><strong>Structure for writing:</strong></p><table class='w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-gray-100 dark:bg-gray-800'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Part</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Content</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>Topic sentence</strong></td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Introduce the memory (when, where, who)</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>Body 1</strong></td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Describe what was happening (use past continuous)</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>Body 2</strong></td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Describe a special moment or event</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>Concluding sentence</strong></td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Your feelings and wish (use wish + past simple)</td></tr></tbody></table><p class='mt-3'><strong>Sample paragraph:</strong></p><div class='bg-gray-50 dark:bg-gray-800 p-4 rounded-xl border border-gray-200 dark:border-gray-700'><p><em>My most memorable childhood experience was Tet holiday when I was seven. On New Year's Eve, my whole family was gathering in the living room. My mother was making banh chung, and my father was decorating the altar. My sister and I were playing outside with sparklers. When the clock struck midnight, everyone was cheering and wishing each other a happy new year. I felt so warm and happy surrounded by my family. I wish I could experience that Tet again.</em></p></div>"
+        }
+      ]
+    },
+    "exercises": [
+      {
+        "id": "sk2-mcq1",
+        "type": "mcq",
+        "question": "How old was the writer when they first went to the beach?",
+        "options": [
+          "Six",
+          "Seven",
+          "Eight",
+          "Ten"
+        ],
+        "correct": 2,
+        "explanation": "The writer was about eight years old."
+      },
+      {
+        "id": "sk2-mcq2",
+        "type": "mcq",
+        "question": "What was the father teaching the writer?",
+        "options": [
+          "How to fish",
+          "How to swim",
+          "How to surf",
+          "How to build sandcastles"
+        ],
+        "correct": 1,
+        "explanation": "The father was teaching the writer how to swim."
+      },
+      {
+        "id": "sk2-mcq3",
+        "type": "mcq",
+        "question": "What happened when a big wave came?",
+        "options": [
+          "The writer laughed.",
+          "The writer fell into the water.",
+          "The writer swam away.",
+          "The writer caught a fish."
+        ],
+        "correct": 1,
+        "explanation": "The writer fell into the water when a big wave came."
+      },
+      {
+        "id": "sk2-mcq4",
+        "type": "mcq",
+        "question": "The writer wishes _____.",
+        "options": [
+          "to go to the beach again",
+          "to go back to that beautiful day",
+          "to learn swimming",
+          "to forget that day"
+        ],
+        "correct": 1,
+        "explanation": "The writer wishes he/she could go back to that beautiful day."
+      }
+    ]
+  }
+}

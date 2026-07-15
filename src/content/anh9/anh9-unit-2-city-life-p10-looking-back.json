@@ -1,0 +1,149 @@
+{
+  "content": {
+    "theory": {
+      "title": "Looking Back - Review",
+      "sections": [
+        {
+          "heading": "1. Vocabulary Review",
+          "content": "<p><strong>City features:</strong> skyscraper, shopping mall, public transport, metro, infrastructure, entertainment</p><p><strong>City problems:</strong> traffic jam, air pollution, noise pollution, overcrowding, high cost of living, crime</p><p><strong>City advantages:</strong> convenient, modern, job opportunities, good education, healthcare, entertainment</p>"
+        },
+        {
+          "heading": "2. Grammar Review",
+          "content": "<p><strong>Double Comparatives (So sánh kép):</strong></p><ul class='list-disc pl-5 space-y-2'><li>The + adj-er + S + V, the + adj-er + S + V (tính từ ngắn)</li><li>The more + adj + S + V, the more + adj + S + V (tính từ dài)</li><li>The more + N + S + V, the more + N + S + V (danh từ)</li></ul><p><strong>Phrasal verbs:</strong> get around, grow up, come back, go on, take off, deal with, run out of, keep up with, put on, take over</p>"
+        }
+      ]
+    },
+    "exercises": [
+      {
+        "id": "lb-mcq1",
+        "type": "mcq",
+        "question": "The more carefully you drive, the ______ accidents you will cause.",
+        "options": [
+          "fewer",
+          "more",
+          "less",
+          "many"
+        ],
+        "correct": 0,
+        "explanation": "The more carefully + the fewer accidents (cẩn thận hơn → ít tai nạn hơn)."
+      },
+      {
+        "id": "lb-mcq2",
+        "type": "mcq",
+        "question": "The older I get, the ______ I become.",
+        "options": [
+          "more wiser",
+          "wiser",
+          "wisest",
+          "most wise"
+        ],
+        "correct": 1,
+        "explanation": "old → older; wise → wiser (tính từ ngắn: 1 âm tiết)"
+      },
+      {
+        "id": "lb-mcq3",
+        "type": "mcq",
+        "question": "She had to ______ many difficulties when she moved to the city.",
+        "options": [
+          "deal with",
+          "deal in",
+          "deal at",
+          "deal on"
+        ],
+        "correct": 0,
+        "explanation": "deal with = giải quyết, đối phó"
+      },
+      {
+        "id": "lb-mcq4",
+        "type": "mcq",
+        "question": "The train ______ at 6 a.m. from Ha Noi station.",
+        "options": [
+          "takes off",
+          "sets up",
+          "gets around",
+          "goes on"
+        ],
+        "correct": 0,
+        "explanation": "take off = cất cánh, khởi hành (tàu/xe)"
+      },
+      {
+        "id": "lb-mcq5",
+        "type": "mcq",
+        "question": "They decided to ______ a new business in the city centre.",
+        "options": [
+          "set up",
+          "grow up",
+          "get around",
+          "come back"
+        ],
+        "correct": 0,
+        "explanation": "set up = thành lập"
+      },
+      {
+        "id": "lb-mcq6",
+        "type": "mcq",
+        "question": "A ______ is a very tall building in a city.",
+        "options": [
+          "skyscraper",
+          "metro",
+          "suburb",
+          "facility"
+        ],
+        "correct": 0,
+        "explanation": "skyscraper = nhà chọc trời"
+      },
+      {
+        "id": "lb-mcq7",
+        "type": "mcq",
+        "question": "______ means the system of buses, trains, etc. for people to travel.",
+        "options": [
+          "Traffic jam",
+          "Public transport",
+          "Overcrowding",
+          "Infrastructure"
+        ],
+        "correct": 1,
+        "explanation": "Public transport = phương tiện giao thông công cộng"
+      },
+      {
+        "id": "lb-mcq8",
+        "type": "mcq",
+        "question": "The ______ I learn English, the more I enjoy it.",
+        "options": [
+          "more",
+          "much",
+          "many",
+          "most"
+        ],
+        "correct": 0,
+        "explanation": "The more I learn English = càng học tiếng Anh nhiều"
+      },
+      {
+        "id": "lb-mcq9",
+        "type": "mcq",
+        "question": "We must ______ this problem before it gets worse.",
+        "options": [
+          "deal with",
+          "run out of",
+          "keep up with",
+          "take over"
+        ],
+        "correct": 0,
+        "explanation": "deal with = giải quyết"
+      },
+      {
+        "id": "lb-mcq10",
+        "type": "mcq",
+        "question": "It's not easy to ______ the rapid changes in technology.",
+        "options": [
+          "get around",
+          "grow up",
+          "keep up with",
+          "come back"
+        ],
+        "correct": 2,
+        "explanation": "keep up with = theo kịp"
+      }
+    ]
+  }
+}

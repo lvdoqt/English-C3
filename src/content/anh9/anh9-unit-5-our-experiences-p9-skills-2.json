@@ -1,0 +1,88 @@
+{
+  "content": {
+    "theory": {
+      "title": "Skills 2: Listening & Writing",
+      "sections": [
+        {
+          "heading": "1. Listening: A Travel Experience",
+          "content": "<p><strong>You will hear a girl named Linh talking about her trip to Phong Nha Cave. Listen and answer the questions.</strong></p><div class='bg-blue-50 dark:bg-blue-900/20 p-4 rounded-lg'><p class='font-semibold'>Listening script:</p><p class='mt-2'>'Hi, I'm Linh. I have just come back from an amazing trip to Phong Nha Cave in Quang Binh province. I have never seen such a beautiful cave before! We took a boat to enter the cave. The stalactites and stalagmites were incredible. I have visited many caves in Vietnam, but Phong Nha is the most spectacular. We also went swimming in the underground river. It was a bit cold but very refreshing. I have tried many adventurous activities, but exploring Phong Nha Cave was the most memorable experience. I will never forget it!'</p></div>"
+        },
+        {
+          "heading": "2. Listening Comprehension",
+          "content": "<div class='bg-yellow-50 dark:bg-yellow-900/20 p-5 rounded-lg'><p class='font-semibold mb-3'>Answer these questions about the listening:</p><ol class='list-decimal pl-6 space-y-2'><li>Where did Linh go?</li><li>How did she enter the cave?</li><li>What did she think of the stalactites?</li><li>What did she do in the cave?</li><li>What does she think of this experience?</li></ol></div>"
+        },
+        {
+          "heading": "2. Writing: Describe a Memorable Experience",
+          "content": "<p><strong>Write a paragraph (80-100 words) about a memorable experience you have had. Use the present perfect tense.</strong></p><div class='bg-green-50 dark:bg-green-900/20 p-4 rounded-lg'><p class='font-semibold'>Writing guide:</p><ul class='list-disc pl-6 space-y-1'><li><strong>Introduction:</strong> What was the experience? (I have never... / I have just...)</li><li><strong>Details:</strong> Where did you go? What did you do? Who were you with?</li><li><strong>Feelings:</strong> How did you feel? (amazing, unforgettable, memorable...)</li><li><strong>Conclusion:</strong> Why was it special? (I have never... / I will never forget...)</li></ul></div>"
+        }
+      ]
+    },
+    "exercises": [
+      {
+        "id": "sk2-mcq1",
+        "type": "mcq",
+        "question": "Where did Linh go?",
+        "options": [
+          "Ha Long Bay",
+          "Phong Nha Cave",
+          "Sapa",
+          "Da Nang"
+        ],
+        "correct": 1,
+        "explanation": "Linh went to Phong Nha Cave in Quang Binh province."
+      },
+      {
+        "id": "sk2-mcq2",
+        "type": "mcq",
+        "question": "How did Linh enter the cave?",
+        "options": [
+          "By bus",
+          "By boat",
+          "On foot",
+          "By bike"
+        ],
+        "correct": 1,
+        "explanation": "Linh took a boat to enter the cave."
+      },
+      {
+        "id": "sk2-mcq3",
+        "type": "mcq",
+        "question": "What did Linh think of the stalactites?",
+        "options": [
+          "They were boring",
+          "They were incredible",
+          "They were scary",
+          "They were small"
+        ],
+        "correct": 1,
+        "explanation": "Linh said the stalactites and stalagmites were incredible."
+      },
+      {
+        "id": "sk2-mcq4",
+        "type": "mcq",
+        "question": "What did Linh do in the cave?",
+        "options": [
+          "She climbed rocks",
+          "She swam in the underground river",
+          "She took photos only",
+          "She slept there"
+        ],
+        "correct": 1,
+        "explanation": "Linh went swimming in the underground river."
+      },
+      {
+        "id": "sk2-mcq5",
+        "type": "mcq",
+        "question": "What does Linh think of exploring Phong Nha Cave?",
+        "options": [
+          "It was scary",
+          "It was the most memorable experience",
+          "It was boring",
+          "It was too difficult"
+        ],
+        "correct": 1,
+        "explanation": "Linh said exploring Phong Nha Cave was the most memorable experience."
+      }
+    ]
+  }
+}

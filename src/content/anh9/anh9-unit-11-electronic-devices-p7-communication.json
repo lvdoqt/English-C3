@@ -1,0 +1,88 @@
+{
+  "content": {
+    "theory": {
+      "title": "Communication - Everyday English",
+      "sections": [
+        {
+          "heading": "1. Everyday English: Giving recommendations",
+          "content": "<p><strong>Giving recommendations (Đưa ra lời khuyên/đề xuất):</strong></p><ul class='list-disc pl-5 space-y-2'><li><strong>I suggest/recommend + V-ing...</strong> — Tôi đề xuất... (Ex: I suggest buying this model.)</li><li><strong>I advise (you) to + V...</strong> — Tôi khuyên bạn... (Ex: I advise you to check the warranty.)</li><li><strong>You should + V...</strong> — Bạn nên... (Ex: You should update your software.)</li><li><strong>Why don't you + V...?</strong> — Tại sao bạn không...? (Ex: Why don't you buy a tablet?)</li><li><strong>How about + V-ing...?</strong> — Còn... thì sao? (Ex: How about getting a new phone?)</li></ul><p><strong>Responding to recommendations (Đáp lại):</strong></p><ul class='list-disc pl-5 space-y-2'><li><strong>That's a good idea.</strong> — Ý kiến hay đấy.</li><li><strong>Thanks for the suggestion.</strong> — Cảm ơn vì gợi ý.</li><li><strong>I'll think about it.</strong> — Tôi sẽ suy nghĩ.</li><li><strong>I'm not sure about that.</strong> — Tôi không chắc lắm.</li><li><strong>That sounds great!</strong> — Nghe tuyệt đấy!</li></ul>"
+        },
+        {
+          "heading": "2. Practice: Pair work",
+          "content": "<p><strong>Situation 1:</strong> Your friend wants to buy a new phone but doesn't know which one.</p><p><em>You: I suggest looking at the latest model. It has a great camera.</em></p><p><em>Friend: That's a good idea. Thanks!</em></p><p class='mt-2'><strong>Situation 2:</strong> Your classmate wants to improve their English listening skills.</p><p><em>You: I recommend listening to English podcasts every day.</em></p><p><em>Classmate: That sounds great! I'll try it.</em></p><p class='mt-2'><strong>Situation 3:</strong> Your brother's laptop is too slow.</p><p><em>You: I advise you to delete unused programs. You should also update the operating system.</em></p><p><em>Brother: Thanks for the advice!</em></p>"
+        },
+        {
+          "heading": "3. Useful expressions for talking about electronic devices",
+          "content": "<table class='w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-gray-100 dark:bg-gray-800'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Expression</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Meaning</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Example</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>How much is it?</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Bao nhiêu tiền?</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>How much is this laptop?</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>What are the features?</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Có những tính năng gì?</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>What are the features of this phone?</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>It's worth buying.</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Đáng mua đấy.</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>This tablet is worth buying.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>It's good value for money.</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Đáng tiền.</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>This mid-range laptop is good value for money.</td></tr></tbody></table>"
+        }
+      ]
+    },
+    "exercises": [
+      {
+        "id": "comm-mcq1",
+        "type": "mcq",
+        "question": "Which is the correct way to give a recommendation?",
+        "options": [
+          "You must buy this phone.",
+          "I suggest buying this phone.",
+          "Buy this phone now!",
+          "This phone is the best."
+        ],
+        "correct": 1,
+        "explanation": "I suggest + V-ing là cách đề xuất lịch sự."
+      },
+      {
+        "id": "comm-mcq2",
+        "type": "mcq",
+        "question": "What does 'That's a good idea' express?",
+        "options": [
+          "Disagreement",
+          "Agreement with a suggestion",
+          "Anger",
+          "Confusion"
+        ],
+        "correct": 1,
+        "explanation": "'That's a good idea' = đồng ý với một đề xuất."
+      },
+      {
+        "id": "comm-mcq3",
+        "type": "mcq",
+        "question": "Choose the correct response: 'Why don't you buy a tablet?' - '_____'",
+        "options": [
+          "No, I don't.",
+          "That's a good idea!",
+          "Yes, I do.",
+          "I'm not."
+        ],
+        "correct": 1,
+        "explanation": "'That's a good idea' là đáp lại phù hợp khi đồng ý với đề xuất."
+      },
+      {
+        "id": "comm-mcq4",
+        "type": "mcq",
+        "question": "Which question asks about the price of a device?",
+        "options": [
+          "What are the features?",
+          "How much is it?",
+          "What brand is it?",
+          "What colour is it?"
+        ],
+        "correct": 1,
+        "explanation": "'How much is it?' hỏi về giá cả."
+      },
+      {
+        "id": "comm-mcq5",
+        "type": "mcq",
+        "question": "What does 'It's good value for money' mean?",
+        "options": [
+          "It's very expensive.",
+          "It's worth the price.",
+          "It's cheap but low quality.",
+          "It's not available."
+        ],
+        "correct": 1,
+        "explanation": "Good value for money = đáng tiền, giá trị tương xứng với số tiền bỏ ra."
+      }
+    ]
+  }
+}

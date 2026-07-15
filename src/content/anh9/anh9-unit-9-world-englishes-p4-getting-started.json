@@ -1,0 +1,88 @@
+{
+  "content": {
+    "theory": {
+      "title": "Getting Started - World Englishes",
+      "sections": [
+        {
+          "heading": "1. Listen and Read",
+          "content": "<p><strong>Dialogue:</strong></p><p><em>Nam: Hi, Mark. I heard you've just come back from Singapore.</em></p><p><em>Mark: Yes, I had a great time there. People speak Singlish – Singaporean English.</em></p><p><em>Nam: Really? Can you understand them?</em></p><p><em>Mark: At first it was a bit difficult because they mix English with Chinese and Malay words. But after a few days, I got used to it.</em></p><p><em>Nam: That's interesting. I know that English varies across countries. British English, American English, Australian English...</em></p><p><em>Mark: Exactly! There are many varieties, which we call World Englishes. Each has its own accent, vocabulary, and sometimes grammar.</em></p><p><em>Nam: Do you think it matters which variety we learn?</em></p><p><em>Mark: Not really. The most important thing is that we can communicate with other English speakers around the world. English is a global lingua franca now.</em></p>"
+        },
+        {
+          "heading": "2. Vocabulary from the dialogue",
+          "content": "<div class='overflow-x-auto'><table class='min-w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-blue-100 dark:bg-blue-900/30'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Word / Phrase</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Phiên âm</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Nghĩa</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Ví dụ</th></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>Singlish</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˈsɪŋɡlɪʃ/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>tiếng Anh-Singapore</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>People in Singapore speak <strong>Singlish</strong>.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>variety</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/vəˈraɪəti/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>biến thể, loại</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>There are many <strong>varieties</strong> of English.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>get used to</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ɡet juːst tuː/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>quen với</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>I <strong>got used to</strong> the accent quickly.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>communicate</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/kəˈmjuːnɪkeɪt/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>giao tiếp</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>English helps people <strong>communicate</strong>.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>global</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˈɡləʊbl/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>toàn cầu</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>English is a <strong>global</strong> language.</td></tr></tbody></table></div>"
+        },
+        {
+          "heading": "3. THIS UNIT INCLUDES",
+          "content": "<ul class='list-disc pl-5 space-y-2'><li><strong>Vocabulary:</strong> English varieties, language learning, global English</li><li><strong>Grammar:</strong> Defining relative clauses (who, which, that, whose, where, when)</li><li><strong>Skills:</strong> Reading about English around the world, Speaking about language learning, Listening about English varieties, Writing about learning English</li></ul>"
+        }
+      ]
+    },
+    "exercises": [
+      {
+        "id": "gs-mcq1",
+        "type": "mcq",
+        "question": "Mark just came back from which country?",
+        "options": [
+          "Malaysia",
+          "Singapore",
+          "Australia",
+          "India"
+        ],
+        "correct": 1,
+        "explanation": "Mark said: 'I've just come back from Singapore.'"
+      },
+      {
+        "id": "gs-mcq2",
+        "type": "mcq",
+        "question": "What is Singlish?",
+        "options": [
+          "British English",
+          "Singaporean English",
+          "American slang",
+          "A Chinese dialect"
+        ],
+        "correct": 1,
+        "explanation": "Singlish = Singaporean English, which mixes English with Chinese and Malay."
+      },
+      {
+        "id": "gs-mcq3",
+        "type": "mcq",
+        "question": "What does 'get used to' mean in Vietnamese?",
+        "options": [
+          "không thích",
+          "quen với",
+          "bắt đầu",
+          "cố gắng"
+        ],
+        "correct": 1,
+        "explanation": "get used to = quen với."
+      },
+      {
+        "id": "gs-mcq4",
+        "type": "mcq",
+        "question": "According to Mark, what is the most important thing about learning English?",
+        "options": [
+          "Speaking like a native",
+          "Knowing all grammar rules",
+          "Being able to communicate",
+          "Learning British English"
+        ],
+        "correct": 2,
+        "explanation": "Mark said: 'The most important thing is that we can communicate with other English speakers.'"
+      },
+      {
+        "id": "gs-mcq5",
+        "type": "mcq",
+        "question": "What does 'lingua franca' mean?",
+        "options": [
+          "ngôn ngữ mẹ đẻ",
+          "ngôn ngữ chung",
+          "ngôn ngữ địa phương",
+          "ngôn ngữ chính thức"
+        ],
+        "correct": 1,
+        "explanation": "lingua franca = ngôn ngữ chung được sử dụng giữa những người nói các ngôn ngữ khác nhau."
+      }
+    ]
+  }
+}

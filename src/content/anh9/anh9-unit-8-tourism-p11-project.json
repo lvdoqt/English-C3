@@ -1,0 +1,71 @@
+{
+  "content": {
+    "theory": {
+      "title": "Project: Plan a Tour Itinerary",
+      "sections": [
+        {
+          "heading": "Project Instructions",
+          "content": "<p><strong>Work in groups. Plan a tour itinerary for a group of foreign tourists visiting Viet Nam for 5 days.</strong></p><p><strong>Step 1: Choose a region</strong></p><ul class='list-disc pl-5 space-y-2'><li>Northern Viet Nam (Ha Noi, Ha Long, Sapa)</li><li>Central Viet Nam (Da Nang, Hoi An, Hue)</li><li>Southern Viet Nam (HCMC, Mekong Delta, Phu Quoc)</li></ul><p><strong>Step 2: Plan the itinerary</strong></p><table class='w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-gray-100 dark:bg-gray-800'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Day</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Morning</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Afternoon</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Evening</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Day 1</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Arrival</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>City tour</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Welcome dinner</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Day 2</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Visit landmarks</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Museum</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Local cuisine</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Day 3</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Excursion</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Outdoor activity</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Free time</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Day 4</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Cultural visit</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Shopping</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Show/performance</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Day 5</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Last sightseeing</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Departure</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>-</td></tr></tbody></table><p><strong>Step 3: Describe your tour itinerary using relative pronouns</strong></p><ul class='list-disc pl-5 space-y-2'><li>We will visit places <strong>where</strong> tourists can learn about Vietnamese culture.</li><li>We will stay at a hotel <strong>which</strong> is in the city centre.</li><li>The guide <strong>who</strong> will accompany us speaks fluent English.</li><li>The day <strong>when</strong> we visit Ha Long Bay will be the highlight.</li></ul>"
+        },
+        {
+          "heading": "Sample Project: Central Viet Nam Tour",
+          "content": "<div class='bg-gray-50 dark:bg-gray-800 p-4 rounded-xl border border-gray-200 dark:border-gray-700 my-3'><p><strong>5-Day Central Viet Nam Tour</strong></p><p><strong>Day 1:</strong> Arrive at Da Nang airport, <strong>where</strong> our guide will meet us. Check in at a resort <strong>that</strong> has a beautiful beach. Evening: welcome dinner with local seafood.</p><p><strong>Day 2:</strong> Visit Ba Na Hills, <strong>which</strong> has the famous Golden Bridge. Afternoon: visit Marble Mountains, <strong>where</strong> there are many caves and temples.</p><p><strong>Day 3:</strong> Take a trip to Hoi An, an ancient town <strong>whose</strong> architecture is unique. Visit the Japanese Covered Bridge and the Night Market. Evening: enjoy Hoi An's famous lantern festival.</p><p><strong>Day 4:</strong> Visit Hue Imperial City, <strong>which</strong> was the capital of Viet Nam. Take a boat ride on the Perfume River, <strong>where</strong> you can see beautiful pagodas.</p><p><strong>Day 5:</strong> Last shopping at Da Nang's markets. Buy souvenirs <strong>that</strong> remind you of Viet Nam. Depart from Da Nang airport.</p><p>This tour is perfect for tourists <strong>who</strong> love history, culture, and beautiful scenery. The best time <strong>when</strong> to take this tour is from February to August.</p></div>"
+        }
+      ]
+    },
+    "exercises": [
+      {
+        "id": "proj-mcq1",
+        "type": "mcq",
+        "question": "On which day does the sample tour visit Ba Na Hills?",
+        "options": [
+          "Day 1",
+          "Day 2",
+          "Day 3",
+          "Day 4"
+        ],
+        "correct": 1,
+        "explanation": "The itinerary shows Ba Na Hills on Day 2."
+      },
+      {
+        "id": "proj-mcq2",
+        "type": "mcq",
+        "question": "What is the destination on Day 3 of the sample tour?",
+        "options": [
+          "Da Nang",
+          "Hoi An",
+          "Hue",
+          "Sapa"
+        ],
+        "correct": 1,
+        "explanation": "Day 3 is a trip to Hoi An."
+      },
+      {
+        "id": "proj-mcq3",
+        "type": "mcq",
+        "question": "Which relative pronoun completes: 'We will visit places _____ tourists can learn about Vietnamese culture.'",
+        "options": [
+          "who",
+          "which",
+          "where",
+          "when"
+        ],
+        "correct": 2,
+        "explanation": "'where' thay thế cho nơi chốn 'places'."
+      },
+      {
+        "id": "proj-mcq4",
+        "type": "mcq",
+        "question": "What makes Hoi An special according to the sample tour?",
+        "options": [
+          "Modern buildings",
+          "Unique ancient architecture",
+          "Shopping malls",
+          "Amusement parks"
+        ],
+        "correct": 1,
+        "explanation": "Hoi An is described as an ancient town whose architecture is unique."
+      }
+    ]
+  }
+}

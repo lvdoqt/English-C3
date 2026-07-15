@@ -1,0 +1,84 @@
+{
+  "content": {
+    "theory": {
+      "title": "Skills 2: Listening & Writing",
+      "sections": [
+        {
+          "heading": "Listening: A Travel Experience",
+          "content": "<p><strong>Listen to Sarah talking about her trip to Viet Nam. Tick the places she visited.</strong></p><div class='bg-gray-50 dark:bg-gray-800 p-4 rounded-xl border border-gray-200 dark:border-gray-700 my-3'><p><strong>Sarah's Trip to Viet Nam</strong></p><p>Last summer, I went on a trip to Viet Nam with my family. We flew to Ha Noi first. We visited Hoan Kiem Lake and the Temple of Literature, which is the first university in Viet Nam. Then we took a train to Da Nang. The train ride was amazing because we could see beautiful scenery along the way. In Da Nang, we stayed at a resort that had a private beach. We also visited Hoi An, where we walked through the ancient streets and bought souvenirs. Finally, we flew to Ho Chi Minh City, which was very modern and busy. We visited the War Remnants Museum and Ben Thanh Market. The weather was hot but we had a wonderful time. I will never forget this trip!</p></div>"
+        },
+        {
+          "heading": "Writing: Write about a trip",
+          "content": "<p><strong>Write a paragraph (80-100 words) about a trip you have taken.</strong></p><p><strong>Structure:</strong></p><ul class='list-disc pl-5 space-y-2'><li><strong>Introduction:</strong> Where and when did you go? Who did you go with?</li><li><strong>Body:</strong> What did you do? Where did you stay? What did you see?</li><li><strong>Conclusion:</strong> How did you feel? What will you remember?</li></ul><p><strong>Use relative pronouns to connect your ideas:</strong></p><ul class='list-disc pl-5 space-y-2'><li>We stayed at a hotel <strong>which/that</strong> was near the beach.</li><li>The guide <strong>who/that</strong> showed us around was very friendly.</li><li>We visited a place <strong>where</strong> you can see beautiful views.</li><li>The day <strong>when</strong> we left was sad.</li></ul>"
+        }
+      ]
+    },
+    "exercises": [
+      {
+        "id": "sk2-mcq1",
+        "type": "mcq",
+        "question": "How did Sarah travel from Ha Noi to Da Nang?",
+        "options": [
+          "By plane",
+          "By train",
+          "By bus",
+          "By car"
+        ],
+        "correct": 1,
+        "explanation": "Sarah says 'Then we took a train to Da Nang.'"
+      },
+      {
+        "id": "sk2-mcq2",
+        "type": "mcq",
+        "question": "What did the resort in Da Nang have?",
+        "options": [
+          "A swimming pool",
+          "A private beach",
+          "A restaurant",
+          "A spa"
+        ],
+        "correct": 1,
+        "explanation": "The resort had a private beach."
+      },
+      {
+        "id": "sk2-mcq3",
+        "type": "mcq",
+        "question": "Which city did Sarah describe as 'modern and busy'?",
+        "options": [
+          "Ha Noi",
+          "Da Nang",
+          "Hoi An",
+          "Ho Chi Minh City"
+        ],
+        "correct": 3,
+        "explanation": "Sarah describes Ho Chi Minh City as 'very modern and busy'."
+      },
+      {
+        "id": "sk2-mcq4",
+        "type": "mcq",
+        "question": "Which relative pronoun could complete: 'We visited Hoi An, _____ we walked through the ancient streets.'",
+        "options": [
+          "who",
+          "which",
+          "where",
+          "when"
+        ],
+        "correct": 2,
+        "explanation": "'where' thay thế cho nơi chốn 'Hoi An'."
+      },
+      {
+        "id": "sk2-mcq5",
+        "type": "mcq",
+        "question": "What does Sarah say she will never forget?",
+        "options": [
+          "The food",
+          "The trip",
+          "The weather",
+          "The hotel"
+        ],
+        "correct": 1,
+        "explanation": "Sarah says 'I will never forget this trip!'"
+      }
+    ]
+  }
+}

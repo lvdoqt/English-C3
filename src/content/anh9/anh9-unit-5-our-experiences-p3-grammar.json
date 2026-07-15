@@ -1,0 +1,145 @@
+{
+  "content": {
+    "theory": {
+      "title": "Ngữ pháp Unit 5: Our Experiences",
+      "sections": [
+        {
+          "heading": "1. Present Perfect Tense (Thì hiện tại hoàn thành)",
+          "content": "<h3>Present Perfect Tense (Thì hiện tại hoàn thành)</h3><p><strong>A. Cấu trúc:</strong></p><ul class='list-disc pl-5 space-y-2'><li><strong>Khẳng định:</strong> S + have/has + V3/ed</li><li>Ex: I <strong>have visited</strong> Paris.</li><li>Ex: She <strong>has eaten</strong> sushi.</li><li><strong>Phủ định:</strong> S + have/has + not + V3/ed</li><li>Ex: I <strong>haven't been</strong> to Japan.</li><li><strong>Nghi vấn:</strong> Have/Has + S + V3/ed?</li><li>Ex: <strong>Have you ever tried</strong> skydiving?</li></ul><p><strong>B. Cách dùng:</strong></p><ul class='list-disc pl-5 space-y-2'><li><strong>1. Kinh nghiệm, trải nghiệm (đã từng)</strong></li><li>Ex: I <strong>have been</strong> to London. (Tôi đã từng đến London)</li><li>Ex: She <strong>has never eaten</strong> Thai food.</li><li><strong>2. Hành động vừa mới xảy ra</strong></li><li>Ex: I <strong>have just finished</strong> my homework.</li><li><strong>3. Hành động bắt đầu trong quá khứ, kéo dài đến hiện tại</strong></li><li>Ex: I <strong>have lived</strong> here for 5 years.</li><li><strong>4. Hành động đã hoàn thành, nhưng thời gian chưa kết thúc</strong></li><li>Ex: I <strong>have read</strong> 3 books this month.</li></ul><p><strong>C. Dấu hiệu nhận biết:</strong></p><ul class='list-disc pl-5 space-y-2'><li><strong>ever</strong> (đã từng) - dùng trong câu hỏi</li><li>Ex: Have you <strong>ever</strong> been to Paris?</li><li><strong>never</strong> (chưa bao giờ) - dùng trong câu phủ định</li><li>Ex: I have <strong>never</strong> seen a ghost.</li><li><strong>just</strong> (vừa mới)</li><li>Ex: I have <strong>just</strong> arrived.</li><li><strong>already</strong> (đã...rồi)</li><li>Ex: I have <strong>already</strong> done it.</li><li><strong>yet</strong> (chưa) - dùng cuối câu phủ định/nghi vấn</li><li>Ex: I haven't finished <strong>yet</strong>.</li><li><strong>for</strong> + khoảng thời gian (for 3 years)</li><li><strong>since</strong> + mốc thời gian (since 2020)</li></ul>"
+        }
+      ]
+    },
+    "exercises": [
+      {
+        "id": "gram-mcq1",
+        "type": "mcq",
+        "question": "______ you ever been to Paris?",
+        "options": [
+          "Do",
+          "Did",
+          "Have",
+          "Has"
+        ],
+        "correct": 2,
+        "explanation": "Have + ever + V3 (kinh nghiệm)"
+      },
+      {
+        "id": "gram-mcq2",
+        "type": "mcq",
+        "question": "I ______ never eaten sushi.",
+        "options": [
+          "do",
+          "did",
+          "have",
+          "has"
+        ],
+        "correct": 2,
+        "explanation": "have + never + V3"
+      },
+      {
+        "id": "gram-mcq3",
+        "type": "mcq",
+        "question": "She ______ never seen the ocean.",
+        "options": [
+          "do",
+          "did",
+          "have",
+          "has"
+        ],
+        "correct": 3,
+        "explanation": "has + never + V3"
+      },
+      {
+        "id": "gram-mcq4",
+        "type": "mcq",
+        "question": "I have ______ finished my homework.",
+        "options": [
+          "just",
+          "yet",
+          "ago",
+          "yesterday"
+        ],
+        "correct": 0,
+        "explanation": "just = vừa mới (giữa have và V3)"
+      },
+      {
+        "id": "gram-mcq5",
+        "type": "mcq",
+        "question": "She has ______ left.",
+        "options": [
+          "just",
+          "already",
+          "yet",
+          "ago"
+        ],
+        "correct": 1,
+        "explanation": "already = đã...rồi"
+      },
+      {
+        "id": "gram-mcq6",
+        "type": "mcq",
+        "question": "I haven't finished ______.",
+        "options": [
+          "just",
+          "already",
+          "yet",
+          "ago"
+        ],
+        "correct": 2,
+        "explanation": "yet = chưa (cuối câu phủ định)"
+      },
+      {
+        "id": "gram-mcq7",
+        "type": "mcq",
+        "question": "I ______ here for 5 years.",
+        "options": [
+          "live",
+          "lived",
+          "have lived",
+          "has lived"
+        ],
+        "correct": 2,
+        "explanation": "have + V3 + for + khoảng thời gian"
+      },
+      {
+        "id": "gram-mcq8",
+        "type": "mcq",
+        "question": "She ______ here since 2020.",
+        "options": [
+          "work",
+          "worked",
+          "have worked",
+          "has worked"
+        ],
+        "correct": 3,
+        "explanation": "has + V3 + since + mốc thời gian"
+      },
+      {
+        "id": "gram-mcq9",
+        "type": "mcq",
+        "question": "I ______ Paris. (không rõ khi nào)",
+        "options": [
+          "visit",
+          "visited",
+          "have visited",
+          "has visited"
+        ],
+        "correct": 2,
+        "explanation": "Không có thời gian cụ thể → present perfect"
+      },
+      {
+        "id": "gram-mcq10",
+        "type": "mcq",
+        "question": "I ______ Paris last year.",
+        "options": [
+          "visit",
+          "visited",
+          "have visited",
+          "has visited"
+        ],
+        "correct": 1,
+        "explanation": "Có thời gian cụ thể (last year) → past simple"
+      }
+    ]
+  }
+}

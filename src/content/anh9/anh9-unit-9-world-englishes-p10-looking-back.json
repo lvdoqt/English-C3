@@ -1,0 +1,123 @@
+{
+  "content": {
+    "theory": {
+      "title": "Looking Back - Unit 9 Review",
+      "sections": [
+        {
+          "heading": "Vocabulary Review",
+          "content": "<p><strong>Key vocabulary from Unit 9:</strong></p><div class='bg-yellow-50 dark:bg-yellow-900/20 border-l-4 border-yellow-400 p-4 rounded'><p><strong>English varieties:</strong> British English, American English, Australian English, Indian English, Singapore English, Singlish</p><p><strong>Language features:</strong> accent, dialect, pronunciation, vocabulary, spelling, grammar</p><p><strong>Language learning:</strong> fluent, fluency, native speaker, non-native speaker, bilingual, multilingual</p><p><strong>Global English:</strong> international, global, worldwide, lingua franca, official language, second language</p><p><strong>Communication:</strong> communicate, understand, practice, improve, get used to</p></div>"
+        },
+        {
+          "heading": "Grammar Review",
+          "content": "<div class='bg-blue-50 dark:bg-blue-900/20 p-4 rounded-lg'><p><strong>Defining Relative Clauses:</strong></p><ul class='list-disc pl-5 space-y-2'><li><strong>who/that:</strong> người (chủ ngữ)</li><li><strong>whom/that:</strong> người (tân ngữ, có thể bỏ)</li><li><strong>which/that:</strong> vật (chủ ngữ hoặc tân ngữ)</li><li><strong>whose:</strong> sở hữu</li><li><strong>where:</strong> nơi chốn</li><li><strong>when:</strong> thời gian</li></ul><p><strong>Reduced relative clauses:</strong> V-ing (chủ động), V3/ed (bị động), to-infinitive (first/only/last)</p></div>"
+        }
+      ]
+    },
+    "exercises": [
+      {
+        "id": "lb-mcq1",
+        "type": "mcq",
+        "question": "Which is NOT an English variety?",
+        "options": [
+          "Australian English",
+          "British English",
+          "Vietnamese English",
+          "Singapore English"
+        ],
+        "correct": 2,
+        "explanation": "'Vietnamese English' không phải là một biến thể tiếng Anh được công nhận."
+      },
+      {
+        "id": "lb-mcq2",
+        "type": "mcq",
+        "question": "A person who can speak three languages is called _____.",
+        "options": [
+          "bilingual",
+          "trilingual",
+          "multilingual",
+          "fluent"
+        ],
+        "correct": 2,
+        "explanation": "multilingual = đa ngữ (nói nhiều thứ tiếng). Trilingual = ba thứ tiếng, nhưng multilingual là thuật ngữ chung hơn."
+      },
+      {
+        "id": "lb-mcq3",
+        "type": "mcq",
+        "question": "Which relative pronoun is used for places?",
+        "options": [
+          "who",
+          "which",
+          "where",
+          "when"
+        ],
+        "correct": 2,
+        "explanation": "where được dùng cho nơi chốn."
+      },
+      {
+        "id": "lb-mcq4",
+        "type": "mcq",
+        "question": "The man ______ car was stolen called the police.",
+        "options": [
+          "who",
+          "whose",
+          "which",
+          "whom"
+        ],
+        "correct": 1,
+        "explanation": "whose = sở hữu (car của the man)."
+      },
+      {
+        "id": "lb-mcq5",
+        "type": "mcq",
+        "question": "In the sentence 'The book (which) I read was good', the pronoun 'which' can be _____.",
+        "options": [
+          "omitted",
+          "replaced",
+          "moved",
+          "doubled"
+        ],
+        "correct": 0,
+        "explanation": "which làm tân ngữ → có thể bỏ (omitted)."
+      },
+      {
+        "id": "lb-mcq6",
+        "type": "mcq",
+        "question": "Reduce: 'The person who is standing there' → 'The person _____ there'.",
+        "options": [
+          "stand",
+          "stands",
+          "standing",
+          "stood"
+        ],
+        "correct": 2,
+        "explanation": "Rút gọn: who is standing → standing."
+      },
+      {
+        "id": "lb-mcq7",
+        "type": "mcq",
+        "question": "English is used as an _____ language in many countries.",
+        "options": [
+          "official",
+          "informal",
+          "local",
+          "dialect"
+        ],
+        "correct": 0,
+        "explanation": "official language = ngôn ngữ chính thức."
+      },
+      {
+        "id": "lb-mcq8",
+        "type": "mcq",
+        "question": "The time ______ we learn English is very important.",
+        "options": [
+          "who",
+          "which",
+          "where",
+          "when"
+        ],
+        "correct": 3,
+        "explanation": "when = thời gian."
+      }
+    ]
+  }
+}
