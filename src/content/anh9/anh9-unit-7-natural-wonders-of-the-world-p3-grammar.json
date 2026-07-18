@@ -17,6 +17,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Direct: 'Do you like natural wonders?' → He asked me _____ I liked natural wonders.",
+        "options": ["that", "if", "what", "when"],
+        "correct": 1,
+        "explanation": "Yes/No questions use 'if' or 'whether' in reported speech."
+      },
+      {
+        "type": "mcq",
+        "question": "Direct: 'Is Ha Long Bay beautiful?' → She asked _____ Ha Long Bay was beautiful.",
+        "options": ["that", "if", "what", "why"],
+        "correct": 1,
+        "explanation": "Yes/No questions → if/whether. She asked if Ha Long Bay was beautiful."
+      },
+      {
+        "type": "mcq",
+        "question": "Direct: 'Can you swim in the bay?' → He asked me if I _____ swim in the bay.",
+        "options": ["can", "could", "will", "would"],
+        "correct": 1,
+        "explanation": "Can → Could trong câu tường thuật."
+      },
+      {
+        "type": "mcq",
+        "question": "In reported speech, 'now' changes to _____.",
+        "options": ["then", "today", "that now", "immediately"],
+        "correct": 0,
+        "explanation": "now → then trong câu tường thuật."
+      },
+      {
+        "type": "mcq",
+        "question": "In reported speech, 'yesterday' changes to _____.",
+        "options": ["the day before", "the next day", "that day", "today"],
+        "correct": 0,
+        "explanation": "yesterday → the day before / the previous day."
+      },
+      {
+        "type": "mcq",
+        "question": "Which sentence is grammatically CORRECT in reported speech?",
+        "options": ["He asked if did I like mountains.", "He asked if I liked mountains.", "He asked that I liked mountains.", "He asked what I liked mountains."],
+        "correct": 1,
+        "explanation": "Reported Yes/No questions do NOT use inversion: if + S + V."
+      },
+      {
+        "type": "mcq",
+        "question": "Direct: 'Are you going to Ha Long Bay tomorrow?' → He asked me if I _____ to Ha Long Bay _____.",
+        "options": ["am going / tomorrow", "was going / the next day", "went / tomorrow", "will go / the next day"],
+        "correct": 1,
+        "explanation": "Present Continuous → Past Continuous: are going → was going. tomorrow → the next day."
+      },
+      {
+        "type": "mcq",
+        "question": "In reported speech, 'here' changes to _____.",
+        "options": ["there", "where", "that", "this"],
+        "correct": 0,
+        "explanation": "here → there trong câu tường thuật."
+      },
+      {
+        "type": "mcq",
+        "question": "In reported speech, 'today' changes to _____.",
+        "options": ["that day", "this day", "yesterday", "now"],
+        "correct": 0,
+        "explanation": "today → that day trong câu tường thuật."
+      },
+      {
+        "type": "mcq",
+        "question": "Direct: 'May I take photos here?' → He asked if he _____ take photos _____.",
+        "options": ["may / here", "might / there", "can / there", "could / here"],
+        "correct": 1,
+        "explanation": "May → Might; here → there trong câu tường thuật."
+      }
+    ],
     "exercises": [
       {
         "id": "gr-mcq1",

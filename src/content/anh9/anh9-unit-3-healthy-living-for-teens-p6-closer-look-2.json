@@ -17,6 +17,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "If you want to be fit, you _____ exercise every day.",
+        "options": ["can", "may", "should", "might"],
+        "correct": 2,
+        "explanation": "should = nên (lời khuyên)."
+      },
+      {
+        "type": "mcq",
+        "question": "If you don't eat breakfast, you _____ feel hungry before lunch.",
+        "options": ["can", "may", "should", "must"],
+        "correct": 1,
+        "explanation": "may = có thể (không chắc chắn)."
+      },
+      {
+        "type": "mcq",
+        "question": "Unless you exercise, you _____ stay fit.",
+        "options": ["can", "can't", "should", "must"],
+        "correct": 1,
+        "explanation": "can't = không thể; Unless = If not."
+      },
+      {
+        "type": "mcq",
+        "question": "If you are sick, you _____ take medicine.",
+        "options": ["can", "may", "should", "might"],
+        "correct": 2,
+        "explanation": "should = nên."
+      },
+      {
+        "type": "mcq",
+        "question": "If you study too hard without breaks, you _____ get stressed.",
+        "options": ["can", "may", "should", "must"],
+        "correct": 1,
+        "explanation": "may = có thể."
+      },
+      {
+        "type": "mcq",
+        "question": "Unless you drink water, you _____ become dehydrated.",
+        "options": ["can", "may", "should", "will"],
+        "correct": 3,
+        "explanation": "Unless = If not; will become = sẽ trở nên."
+      },
+      {
+        "type": "mcq",
+        "question": "If you have a headache, you _____ take a rest.",
+        "options": ["can", "may", "should", "might"],
+        "correct": 2,
+        "explanation": "should = nên."
+      },
+      {
+        "type": "mcq",
+        "question": "If you eat too much, you _____ gain weight.",
+        "options": ["can", "may", "should", "must"],
+        "correct": 1,
+        "explanation": "may = có thể."
+      },
+      {
+        "type": "mcq",
+        "question": "If you stay up late, you _____ not concentrate in class the next day.",
+        "options": ["can", "may", "should", "must"],
+        "correct": 1,
+        "explanation": "may not = có thể không."
+      },
+      {
+        "type": "mcq",
+        "question": "Unless you try, you _____ never know what you can achieve.",
+        "options": ["can", "will", "should", "must"],
+        "correct": 1,
+        "explanation": "Unless = If not; will never know = sẽ không bao giờ biết."
+      }
+    ],
     "exercises": [
       {
         "id": "acl2-mcq1",

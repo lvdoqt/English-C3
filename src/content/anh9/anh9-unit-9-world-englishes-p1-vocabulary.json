@@ -17,6 +17,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "What is the British English word for 'apartment'?",
+        "options": ["Flat", "Lift", "Lorry", "Biscuit"],
+        "correct": 0,
+        "explanation": "flat (BrE) = apartment (AmE)."
+      },
+      {
+        "type": "mcq",
+        "question": "Which of the following is NOT a recognized variety of English?",
+        "options": ["British English", "American English", "Vietnamese English", "Australian English"],
+        "correct": 2,
+        "explanation": "Vietnamese English is not a recognized variety like British, American, or Australian English."
+      },
+      {
+        "type": "mcq",
+        "question": "A person who speaks two languages fluently is called _____.",
+        "options": ["bilingual", "multilingual", "fluent", "native speaker"],
+        "correct": 0,
+        "explanation": "bilingual = song ngữ (nói được hai thứ tiếng)."
+      },
+      {
+        "type": "mcq",
+        "question": "English as a 'lingua franca' means it is used as a _____.",
+        "options": ["common language", "difficult language", "local dialect", "written language"],
+        "correct": 0,
+        "explanation": "lingua franca = ngôn ngữ chung giữa những người nói các ngôn ngữ khác nhau."
+      },
+      {
+        "type": "mcq",
+        "question": "What is the difference between an accent and a dialect?",
+        "options": ["They are the same", "Accent is pronunciation; dialect includes grammar and vocabulary", "Dialect is only vocabulary", "Accent is only spelling"],
+        "correct": 1,
+        "explanation": "Accent chỉ khác về phát âm, còn dialect khác cả từ vựng và ngữ pháp."
+      },
+      {
+        "type": "mcq",
+        "question": "A person who can speak three languages is _____.",
+        "options": ["bilingual", "trilingual", "multilingual", "monolingual"],
+        "correct": 1,
+        "explanation": "trilingual = nói được ba thứ tiếng."
+      },
+      {
+        "type": "mcq",
+        "question": "A 'native speaker' of English is someone who _____.",
+        "options": ["learned English at school", "speaks English as their first language", "speaks English fluently", "lives in an English-speaking country"],
+        "correct": 1,
+        "explanation": "native speaker = người bản ngữ, nói tiếng Anh như tiếng mẹ đẻ."
+      },
+      {
+        "type": "mcq",
+        "question": "The word 'fluent' means _____.",
+        "options": ["able to read only", "able to speak smoothly and easily", "able to write correctly", "able to understand grammar"],
+        "correct": 1,
+        "explanation": "fluent = thông thạo, nói trôi chảy."
+      },
+      {
+        "type": "mcq",
+        "question": "Which word means 'existing or happening in many countries'?",
+        "options": ["local", "national", "international", "regional"],
+        "correct": 2,
+        "explanation": "international = quốc tế, liên quan đến nhiều quốc gia."
+      },
+      {
+        "type": "mcq",
+        "question": "The phrase 'get used to' means _____.",
+        "options": ["become familiar with", "stop doing", "start learning", "forget about"],
+        "correct": 0,
+        "explanation": "get used to = quen với, trở nên quen thuộc với."
+      }
+    ],
     "exercises": [
       {
         "id": "v-mcq1",

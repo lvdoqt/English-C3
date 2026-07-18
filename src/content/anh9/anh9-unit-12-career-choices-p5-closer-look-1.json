@@ -13,6 +13,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "A _____ treats patients and advises them on health.",
+        "options": ["doctor", "nurse", "pharmacist", "chemist"],
+        "correct": 0,
+        "explanation": "doctor = bác sĩ, treats patients and advises on health."
+      },
+      {
+        "type": "mcq",
+        "question": "A person who writes computer programs is a _____.",
+        "options": ["programmer", "designer", "technician", "engineer"],
+        "correct": 0,
+        "explanation": "programmer = lập trình viên, writes computer code."
+      },
+      {
+        "type": "mcq",
+        "question": "The word 'communication' has stress on which syllable?",
+        "options": ["1st", "2nd", "3rd", "4th"],
+        "correct": 2,
+        "explanation": "communication → com<strong>MU</strong>nication (trọng âm thứ 3)."
+      },
+      {
+        "type": "mcq",
+        "question": "A _____ flies aircraft and transports passengers.",
+        "options": ["pilot", "driver", "captain", "conductor"],
+        "correct": 0,
+        "explanation": "pilot = phi công, flies aircraft."
+      },
+      {
+        "type": "mcq",
+        "question": "The word 'opportunity' has stress on which syllable?",
+        "options": ["1st", "2nd", "3rd", "4th"],
+        "correct": 2,
+        "explanation": "opportunity → op<strong>POR</strong>tunity (trọng âm thứ 3)."
+      },
+      {
+        "type": "mcq",
+        "question": "What does a 'lawyer' do?",
+        "options": ["Defends clients in court", "Treats patients", "Designs buildings", "Teaches students"],
+        "correct": 0,
+        "explanation": "lawyer = luật sư, defends clients in court."
+      },
+      {
+        "type": "mcq",
+        "question": "Which word has stress on the second syllable?",
+        "options": ["Lawyer", "Doctor", "Engineer", "Nurse"],
+        "correct": 2,
+        "explanation": "engi<strong>NEER</strong> — trọng âm rơi vào âm tiết thứ 2."
+      },
+      {
+        "type": "mcq",
+        "question": "A _____ takes care of patients under the supervision of a doctor.",
+        "options": ["nurse", "surgeon", "specialist", "therapist"],
+        "correct": 0,
+        "explanation": "nurse = y tá, takes care of patients."
+      },
+      {
+        "type": "mcq",
+        "question": "The word 'qualification' has stress on which syllable?",
+        "options": ["2nd", "3rd", "4th", "5th"],
+        "correct": 1,
+        "explanation": "qualification → qua<strong>LI</strong>fication (trọng âm thứ 2)."
+      },
+      {
+        "type": "mcq",
+        "question": "A person who teaches at a school or university is a _____.",
+        "options": ["teacher", "doctor", "lawyer", "engineer"],
+        "correct": 0,
+        "explanation": "teacher = giáo viên, teaches at a school."
+      }
+    ],
     "exercises": [
       {
         "id": "acl1-mcq1",

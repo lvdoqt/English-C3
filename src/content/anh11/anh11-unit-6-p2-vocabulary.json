@@ -23,6 +23,128 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "What does 'achievement' mean?",
+        "options": [
+          "Sự thất bại",
+          "Thành tựu",
+          "Sự lười biếng",
+          "Sự trừng phạt"
+        ],
+        "correct": 1,
+        "explanation": "'Achievement' nghĩa là thành tựu, điều đạt được sau nhiều cố gắng."
+      },
+      {
+        "type": "mcq",
+        "question": "Which word means 'người tiên phong'?",
+        "options": [
+          "Follower",
+          "Pioneer",
+          "Observer",
+          "Learner"
+        ],
+        "correct": 1,
+        "explanation": "'Pioneer' nghĩa là người tiên phong, người đầu tiên làm một việc gì đó."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: 'His _____ to science earned him international recognition.'",
+        "options": [
+          "contributing",
+          "contribute",
+          "contribution",
+          "contributed"
+        ],
+        "correct": 2,
+        "explanation": "'Contribution' (danh từ) nghĩa là sự đóng góp, là từ đúng trong câu."
+      },
+      {
+        "type": "mcq",
+        "question": "What is a 'legacy'?",
+        "options": [
+          "Một bộ luật",
+          "Di sản để lại cho thế hệ sau",
+          "Một loại thực phẩm",
+          "Một tòa nhà"
+        ],
+        "correct": 1,
+        "explanation": "'Legacy' nghĩa là di sản, những gì một người để lại cho thế hệ tương lai."
+      },
+      {
+        "type": "mcq",
+        "question": "Choose the synonym of 'determined':",
+        "options": [
+          "Lazy",
+          "Resolute",
+          "Indecisive",
+          "Careless"
+        ],
+        "correct": 1,
+        "explanation": "'Determined' (quyết tâm) đồng nghĩa với 'resolute' (kiên quyết)."
+      },
+      {
+        "type": "mcq",
+        "question": "Which word describes someone who has great influence?",
+        "options": [
+          "influential",
+          "influence",
+          "influencing",
+          "influenced"
+        ],
+        "correct": 0,
+        "explanation": "'Influential' (tính từ) nghĩa là có ảnh hưởng lớn."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'devoted' mean?",
+        "options": [
+          "Không quan tâm",
+          "Tận tụy, hết lòng",
+          "Lười biếng",
+          "Ích kỷ"
+        ],
+        "correct": 1,
+        "explanation": "'Devoted' nghĩa là tận tụy, hết lòng vì ai đó hoặc việc gì đó."
+      },
+      {
+        "type": "mcq",
+        "question": "A 'biography' is a story about:",
+        "options": [
+          "Động vật",
+          "Cuộc đời của ai đó",
+          "Một nhân vật hư cấu",
+          "Các sự kiện lịch sử"
+        ],
+        "correct": 1,
+        "explanation": "'Biography' là tiểu sử, câu chuyện về cuộc đời của một người có thật."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: 'He _____ with many challenges in his life.'",
+        "options": [
+          "struggle",
+          "struggled",
+          "struggling",
+          "struggles"
+        ],
+        "correct": 1,
+        "explanation": "'Struggled' (quá khứ đơn) nghĩa là đã đấu tranh, vật lộn."
+      },
+      {
+        "type": "mcq",
+        "question": "Which word is the opposite of 'courageous'?",
+        "options": [
+          "Brave",
+          "Fearless",
+          "Cowardly",
+          "Bold"
+        ],
+        "correct": 2,
+        "explanation": "'Courageous' (dũng cảm) trái nghĩa với 'cowardly' (nhát gan)."
+      }
+    ],
     "exercises": [
       {
         "id": "p2-ex1",

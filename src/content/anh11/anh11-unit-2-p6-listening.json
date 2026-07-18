@@ -27,6 +27,88 @@
         }
       ]
     },
+    "practice": [
+      {
+        "id": "p6-prac1",
+        "type": "mcq",
+        "question": "What does 'pre-listening' mean?",
+        "options": ["Listening without preparation", "Reading questions before listening", "Listening after the test", "Ignoring the audio"],
+        "correct": 1,
+        "explanation": "Pre-listening là đọc câu hỏi trước khi nghe để dự đoán nội dung."
+      },
+      {
+        "id": "p6-prac2",
+        "type": "mcq",
+        "question": "Where did Steve Jobs grow up?",
+        "options": ["New York", "California", "Texas", "Florida"],
+        "correct": 1,
+        "explanation": "Bài nghe: Jobs grew up in California after being adopted."
+      },
+      {
+        "id": "p6-prac3",
+        "type": "mcq",
+        "question": "How old was Steve Jobs when he co-founded Apple?",
+        "options": ["18", "21", "25", "30"],
+        "correct": 1,
+        "explanation": "Bài nghe: 'In 1976, when he was just 21 years old, he co-founded Apple Computer.'"
+      },
+      {
+        "id": "p6-prac4",
+        "type": "mcq",
+        "question": "Which company did Jobs buy that produced Toy Story?",
+        "options": ["Disney", "Pixar", "NeXT", "Microsoft"],
+        "correct": 1,
+        "explanation": "Bài nghe: 'He bought Pixar Animation Studios, which later produced hit movies like Toy Story.'"
+      },
+      {
+        "id": "p6-prac5",
+        "type": "mcq",
+        "question": "When did Steve Jobs return to Apple?",
+        "options": ["1985", "1990", "1997", "2005"],
+        "correct": 2,
+        "explanation": "Bài nghe: 'In 1997, Apple was struggling and asked Jobs to return.'"
+      },
+      {
+        "id": "p6-prac6",
+        "type": "mcq",
+        "question": "What is Steve Jobs' famous quote?",
+        "options": ["Think different", "Stay hungry, stay foolish", "Just do it", "Be yourself"],
+        "correct": 1,
+        "explanation": "Bài nghe: 'His famous quote, Stay hungry, stay foolish, from his 2005 Stanford commencement speech.'"
+      },
+      {
+        "id": "p6-prac7",
+        "type": "mcq",
+        "question": "What disease did Steve Jobs battle?",
+        "options": ["Heart disease", "Pancreatic cancer", "Lung cancer", "Diabetes"],
+        "correct": 1,
+        "explanation": "Bài nghe: 'Steve Jobs died on October 5, 2011, at the age of 56, after battling pancreatic cancer.'"
+      },
+      {
+        "id": "p6-prac8",
+        "type": "mcq",
+        "question": "'Listening for gist' means _____.",
+        "options": ["listening for specific details", "listening for general meaning", "listening for attitude", "listening for numbers"],
+        "correct": 1,
+        "explanation": "Listen for gist là nghe để nắm ý chính, nội dung tổng quát."
+      },
+      {
+        "id": "p6-prac9",
+        "type": "mcq",
+        "question": "Which product was NOT launched under Jobs' leadership?",
+        "options": ["iPhone", "iPad", "Apple Watch", "iPod"],
+        "correct": 2,
+        "explanation": "Bài nghe đề cập iMac, iPod, iPhone, iPad. Apple Watch ra đời sau khi Jobs qua đời."
+      },
+      {
+        "id": "p6-prac10",
+        "type": "mcq",
+        "question": "What lesson can we learn from Steve Jobs' story?",
+        "options": ["Failure is the end", "Innovation and perseverance can change the world", "Money is everything", "Never take risks"],
+        "correct": 1,
+        "explanation": "Bài nghe kết luận: 'He showed the world that innovation, creativity, and perseverance can change the world.'"
+      }
+    ],
     "exercises": [
       {
         "id": "p6-ex1",

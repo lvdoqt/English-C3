@@ -23,6 +23,128 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Which expression is best for introducing someone you admire in a speech?",
+        "options": [
+          "I hate to say",
+          "The person I admire most is",
+          "I don't care about",
+          "Maybe someone else"
+        ],
+        "correct": 1,
+        "explanation": "'The person I admire most is...' là cách giới thiệu lịch sự và phù hợp nhất."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: 'I really _____ to her because of her dedication and hard work.'",
+        "options": [
+          "look down",
+          "look up",
+          "look after",
+          "look for"
+        ],
+        "correct": 1,
+        "explanation": "'Look up to' nghĩa là ngưỡng mộ, tôn trọng ai đó."
+      },
+      {
+        "type": "mcq",
+        "question": "Which linking word is used to add information in a speech?",
+        "options": [
+          "However",
+          "Moreover",
+          "Therefore",
+          "Because"
+        ],
+        "correct": 1,
+        "explanation": "'Moreover' được dùng để thêm thông tin, nghĩa là 'hơn nữa'."
+      },
+      {
+        "type": "mcq",
+        "question": "What should a speaking conclusion include?",
+        "options": [
+          "A new topic",
+          "A summary of main points and final thoughts",
+          "A long story",
+          "Unrelated facts"
+        ],
+        "correct": 1,
+        "explanation": "Kết luận nên tóm tắt các ý chính và đưa ra suy nghĩ cuối cùng."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: 'He _____ many obstacles to achieve his dreams.'",
+        "options": [
+          "created",
+          "overcame",
+          "avoided",
+          "ignored"
+        ],
+        "correct": 1,
+        "explanation": "'Overcame' (vượt qua) là động từ phù hợp với 'obstacles' (trở ngại)."
+      },
+      {
+        "type": "mcq",
+        "question": "Which expression shows giving a reason?",
+        "options": [
+          "For example",
+          "I admire her because",
+          "In conclusion",
+          "First of all"
+        ],
+        "correct": 1,
+        "explanation": "'I admire her because...' là cấu trúc đưa ra lý do cho sự ngưỡng mộ."
+      },
+      {
+        "type": "mcq",
+        "question": "What is the recommended structure for a speaking task about a person?",
+        "options": [
+          "Introduction - Conclusion only",
+          "Introduction - Background - Achievements - Qualities - Influence - Conclusion",
+          "Achievements list only",
+          "Random order of ideas"
+        ],
+        "correct": 1,
+        "explanation": "Bài nói nên có cấu trúc rõ ràng: giới thiệu, thông tin nền, thành tựu, phẩm chất, ảnh hưởng và kết luận."
+      },
+      {
+        "type": "mcq",
+        "question": "Which phrase describes a person's positive qualities?",
+        "options": [
+          "He is lazy and careless",
+          "She possesses remarkable leadership and compassion",
+          "He avoids all responsibilities",
+          "She never helps others"
+        ],
+        "correct": 1,
+        "explanation": "Câu này mô tả phẩm chất tích cực: khả năng lãnh đạo xuất sắc và lòng trắc ẩn."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: 'What I _____ most about her is her kindness and generosity.'",
+        "options": [
+          "dislike",
+          "admire",
+          "ignore",
+          "forget"
+        ],
+        "correct": 1,
+        "explanation": "'Admire' (ngưỡng mộ) là từ đúng trong ngữ cảnh bày tỏ sự ngưỡng mộ."
+      },
+      {
+        "type": "mcq",
+        "question": "Which word connects contrasting ideas in a speech?",
+        "options": [
+          "Moreover",
+          "Furthermore",
+          "However",
+          "Additionally"
+        ],
+        "correct": 2,
+        "explanation": "'However' (tuy nhiên) được dùng để nối hai ý tương phản nhau."
+      }
+    ],
     "exercises": [
       {
         "id": "p5-ex1",

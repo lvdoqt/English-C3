@@ -17,6 +17,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "What tense should you use to talk about experiences in this project?",
+        "options": ["past simple", "present perfect", "future simple", "present continuous"],
+        "correct": 1,
+        "explanation": "Present perfect dùng để nói về trải nghiệm."
+      },
+      {
+        "type": "mcq",
+        "question": "Which sentence uses present perfect correctly?",
+        "options": ["I go to Ha Long Bay.", "I have gone to Ha Long Bay last year.", "I have been to Ha Long Bay.", "I am going to Ha Long Bay."],
+        "correct": 2,
+        "explanation": "'I have been to Ha Long Bay' đúng thì hiện tại hoàn thành."
+      },
+      {
+        "type": "mcq",
+        "question": "What should your presentation include?",
+        "options": ["only the place name", "where, when, who, what, and feelings", "only food", "only dates"],
+        "correct": 1,
+        "explanation": "Nên bao gồm: địa điểm, thời gian, người đi cùng, hoạt động, cảm xúc."
+      },
+      {
+        "type": "mcq",
+        "question": "Which expression is good for starting a presentation?",
+        "options": ["The end.", "Today I want to share a memorable experience.", "I don't know.", "Maybe later."],
+        "correct": 1,
+        "explanation": "'Today I want to share a memorable experience' là cách mở đầu phù hợp."
+      },
+      {
+        "type": "mcq",
+        "question": "How long should the presentation be?",
+        "options": ["1 minute", "3-5 minutes", "10 minutes", "30 seconds"],
+        "correct": 1,
+        "explanation": "Bài trình bày nên dài 3-5 phút."
+      },
+      {
+        "type": "mcq",
+        "question": "What visual aids should you prepare?",
+        "options": ["only text", "photos, drawings, or slideshow", "only music", "only videos"],
+        "correct": 1,
+        "explanation": "You should prepare visual aids like photos, drawings, or a slideshow."
+      },
+      {
+        "type": "mcq",
+        "question": "The sample presentation is about a trip to _____.",
+        "options": ["Ha Long Bay", "Phong Nha Cave", "Sapa", "Da Nang"],
+        "correct": 1,
+        "explanation": "The sample is about a trip to Phong Nha Cave."
+      },
+      {
+        "type": "mcq",
+        "question": "How many points are given for 'Content' in the evaluation?",
+        "options": ["1", "2", "3", "4"],
+        "correct": 3,
+        "explanation": "Content (clear description) = 4 points."
+      },
+      {
+        "type": "mcq",
+        "question": "What criteria is worth 3 points?",
+        "options": ["vocabulary", "grammar", "presentation skills", "content"],
+        "correct": 1,
+        "explanation": "Grammar (correct use of present perfect) = 3 points."
+      },
+      {
+        "type": "mcq",
+        "question": "Which phrase would you use to end your presentation?",
+        "options": ["Thank you for listening", "I don't know", "The start", "Hello everyone"],
+        "correct": 0,
+        "explanation": "'Thank you for listening' là cách kết thúc phù hợp."
+      }
+    ],
     "exercises": [
       {
         "id": "proj-mcq1",

@@ -22,6 +22,138 @@
         }
       ]
     },
+    "practice": [
+      {
+        "id": "p1-practice-1",
+        "type": "mcq",
+        "question": "What is the best definition of 'mass media'?",
+        "options": [
+          "Communication channels that reach a large audience",
+          "A type of social network",
+          "Print newspapers only",
+          "Television programs"
+        ],
+        "correct": 0,
+        "explanation": "Mass media là các kênh truyền thông tiếp cận số lượng lớn người, bao gồm báo in, TV, radio và kỹ thuật số."
+      },
+      {
+        "id": "p1-practice-2",
+        "type": "mcq",
+        "question": "Which of the following is an example of print media?",
+        "options": [
+          "Facebook",
+          "Magazine",
+          "YouTube",
+          "Spotify"
+        ],
+        "correct": 1,
+        "explanation": "Magazine (tạp chí) là một dạng của print media (báo in)."
+      },
+      {
+        "id": "p1-practice-3",
+        "type": "mcq",
+        "question": "What does 'broadcast media' refer to?",
+        "options": [
+          "Newspapers and magazines",
+          "TV and radio transmissions",
+          "Social media platforms",
+          "Blogs and websites"
+        ],
+        "correct": 1,
+        "explanation": "Broadcast media là truyền thông phát sóng qua TV và radio."
+      },
+      {
+        "id": "p1-practice-4",
+        "type": "mcq",
+        "question": "Which is NOT a function of mass media?",
+        "options": [
+          "Providing information",
+          "Educating the public",
+          "Isolating people",
+          "Entertaining audiences"
+        ],
+        "correct": 2,
+        "explanation": "Cô lập mọi người (isolating people) không phải chức năng của truyền thông đại chúng."
+      },
+      {
+        "id": "p1-practice-5",
+        "type": "mcq",
+        "question": "Social media is best described as:",
+        "options": [
+          "Traditional news channels",
+          "Interactive online platforms for sharing content",
+          "Radio broadcasts",
+          "Print newspapers"
+        ],
+        "correct": 1,
+        "explanation": "Social media là nền tảng trực tuyến tương tác để chia sẻ nội dung."
+      },
+      {
+        "id": "p1-practice-6",
+        "type": "mcq",
+        "question": "What is 'fake news'?",
+        "options": [
+          "News that is entertaining",
+          "False information presented as news",
+          "News about celebrities",
+          "Old news"
+        ],
+        "correct": 1,
+        "explanation": "Fake news là thông tin sai được trình bày dưới dạng tin tức."
+      },
+      {
+        "id": "p1-practice-7",
+        "type": "mcq",
+        "question": "What does 'media literacy' mean?",
+        "options": [
+          "The ability to read newspapers",
+          "The ability to access, analyze, and evaluate media",
+          "Watching TV every day",
+          "Posting on social media"
+        ],
+        "correct": 1,
+        "explanation": "Media literacy là khả năng tiếp cận, phân tích và đánh giá truyền thông."
+      },
+      {
+        "id": "p1-practice-8",
+        "type": "mcq",
+        "question": "How has digital media changed news consumption?",
+        "options": [
+          "It has made news slower",
+          "People can access news anytime, anywhere",
+          "News is less accessible",
+          "Only young people can access news"
+        ],
+        "correct": 1,
+        "explanation": "Truyền thông kỹ thuật số cho phép mọi người tiếp cận tin tức mọi lúc, mọi nơi."
+      },
+      {
+        "id": "p1-practice-9",
+        "type": "mcq",
+        "question": "What is a major risk of rapid information spread on social media?",
+        "options": [
+          "Information is too slow",
+          "Fake news can spread as fast as real news",
+          "Nobody reads news anymore",
+          "News is always accurate"
+        ],
+        "correct": 1,
+        "explanation": "Rủi ro lớn là tin giả có thể lan truyền nhanh như tin thật."
+      },
+      {
+        "id": "p1-practice-10",
+        "type": "mcq",
+        "question": "Why is it important to verify information from multiple sources?",
+        "options": [
+          "To waste time",
+          "To ensure accuracy and avoid misinformation",
+          "Because it is fun",
+          "To share more posts"
+        ],
+        "correct": 1,
+        "explanation": "Xác minh từ nhiều nguồn giúp đảm bảo độ chính xác và tránh thông tin sai lệch."
+      }
+    ],
     "exercises": [
       {
         "id": "p1-ex1",

@@ -22,6 +22,18 @@
         }
       ]
     },
+    "practice": [
+      {"type":"mcq","question":"What is the main topic of a job interview?","options":["Công thức nấu ăn","Đánh giá sự phù hợp của ứng viên","Thể thao","Du lịch"],"correct":1,"explanation":"Mục đích chính của phỏng vấn là đánh giá sự phù hợp của ứng viên với vị trí công việc."},
+      {"type":"mcq","question":"If you hear 'Tell me about yourself', what should you talk about?","options":["Món ăn yêu thích","Học vấn, kinh nghiệm và kỹ năng","Lịch sử gia đình","Chỉ sở thích cá nhân"],"correct":1,"explanation":"Khi được hỏi 'Tell me about yourself', nên tập trung vào học vấn, kinh nghiệm và kỹ năng."},
+      {"type":"mcq","question":"What does 'previous job' mean?","options":["Công việc tương lai","Công việc trước đây","Công việc mơ ước","Không có việc"],"correct":1,"explanation":"'Previous job' nghĩa là công việc trước đây - thông tin quan trọng trong phỏng vấn."},
+      {"type":"mcq","question":"What should you do before listening to an interview?","options":["Ngủ","Đọc câu hỏi trước","Bỏ qua mọi thứ","Nói to"],"correct":1,"explanation":"Nên đọc câu hỏi trước khi nghe để biết cần tập trung vào thông tin nào."},
+      {"type":"mcq","question":"What does 'teamwork' mean?","options":["Làm việc một mình","Làm việc với người khác","Không làm việc","Chơi thể thao"],"correct":1,"explanation":"'Teamwork' là kỹ năng làm việc nhóm, phối hợp với đồng nghiệp để đạt mục tiêu chung."},
+      {"type":"mcq","question":"Which skill is often mentioned in job interviews?","options":["Nấu ăn","Kỹ năng giao tiếp","Khiêu vũ","Hát"],"correct":1,"explanation":"Kỹ năng giao tiếp (communication skills) là một trong những kỹ năng quan trọng nhất."},
+      {"type":"mcq","question":"If someone says 'I have three years of experience', what information is given?","options":["Tuổi tác","Thời gian kinh nghiệm làm việc","Mức lương","Địa chỉ"],"correct":1,"explanation":"Thông tin về số năm kinh nghiệm làm việc - yếu tố quan trọng khi tuyển dụng."},
+      {"type":"mcq","question":"What does 'leadership' mean?","options":["Đi theo người khác","Khả năng lãnh đạo và hướng dẫn","Lười biếng","Tránh việc"],"correct":1,"explanation":"'Leadership' là khả năng lãnh đạo, hướng dẫn và truyền cảm hứng cho người khác."},
+      {"type":"mcq","question":"What should you focus on while listening to an interview?","options":["Tiếng ồn xung quanh","Câu hỏi và câu trả lời","Không gì cả","Điện thoại"],"correct":1,"explanation":"Khi nghe phỏng vấn, cần tập trung vào câu hỏi của người phỏng vấn và câu trả lời của ứng viên."},
+      {"type":"mcq","question":"What does 'problem-solving' mean?","options":["Tạo ra vấn đề","Tìm giải pháp cho vấn đề","Bỏ qua vấn đề","Phàn nàn"],"correct":1,"explanation":"'Problem-solving' là kỹ năng giải quyết vấn đề - tìm ra giải pháp hiệu quả cho các tình huống khó khăn."}
+    ],
     "exercises": [
       {
         "id": "listening-ex1",

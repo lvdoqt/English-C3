@@ -27,6 +27,138 @@
         }
       ]
     },
+    "practice": [
+      {
+        "id": "p7-practice1",
+        "type": "mcq",
+        "question": "What is the correct structure of a biography?",
+        "options": [
+          "Introduction - Conclusion - Body paragraphs",
+          "Introduction - Body paragraphs - Conclusion",
+          "Body paragraphs - Introduction - Conclusion",
+          "Conclusion - Introduction - Body paragraphs"
+        ],
+        "correct": 1,
+        "explanation": "Cấu trúc đúng của bài tiểu sử là: Mở bài → Thân bài → Kết bài."
+      },
+      {
+        "id": "p7-practice2",
+        "type": "mcq",
+        "question": "Which tense is commonly used when writing about a person who has already passed away?",
+        "options": [
+          "Present Simple",
+          "Past Simple",
+          "Future Simple",
+          "Present Continuous"
+        ],
+        "correct": 1,
+        "explanation": "Past Simple (thì quá khứ đơn) dùng để diễn tả các sự kiện đã xảy ra trong quá khứ, đặc biệt khi người được viết đã qua đời."
+      },
+      {
+        "id": "p7-practice3",
+        "type": "mcq",
+        "question": "Which linking word is used to add supporting information to a previous statement?",
+        "options": [
+          "However",
+          "But",
+          "Moreover",
+          "Although"
+        ],
+        "correct": 2,
+        "explanation": "'Moreover' (hơn nữa) được dùng để thêm thông tin hỗ trợ cho ý trước đó."
+      },
+      {
+        "id": "p7-practice4",
+        "type": "mcq",
+        "question": "Which word means 'có ảnh hưởng lớn' in English?",
+        "options": [
+          "Ordinary",
+          "Influential",
+          "Simple",
+          "Unknown"
+        ],
+        "correct": 1,
+        "explanation": "'Influential' có nghĩa là có ảnh hưởng lớn, thường dùng để mô tả người có tác động quan trọng."
+      },
+      {
+        "id": "p7-practice5",
+        "type": "mcq",
+        "question": "What should a biography conclusion focus on?",
+        "options": [
+          "New facts not mentioned before",
+          "The person's legacy and impact",
+          "A list of all important dates",
+          "Personal opinions of the writer"
+        ],
+        "correct": 1,
+        "explanation": "Kết bài nên tập trung vào di sản (legacy) và ảnh hưởng (impact) của người đó, không đưa thông tin mới."
+      },
+      {
+        "id": "p7-practice6",
+        "type": "mcq",
+        "question": "Where was Mother Teresa born?",
+        "options": [
+          "India",
+          "Macedonia",
+          "France",
+          "England"
+        ],
+        "correct": 1,
+        "explanation": "Mother Teresa sinh ra tại Macedonia năm 1910, sau đó đến Ấn Độ năm 1929 để giúp đỡ người nghèo."
+      },
+      {
+        "id": "p7-practice7",
+        "type": "mcq",
+        "question": "What is the main purpose of body paragraphs in a biography?",
+        "options": [
+          "To introduce the person for the first time",
+          "To provide details about the person's life, achievements, and challenges",
+          "To summarize the person's legacy",
+          "To give the writer's personal opinions"
+        ],
+        "correct": 1,
+        "explanation": "Thân bài cung cấp thông tin chi tiết về cuộc đời, thành tựu và thử thách của người được viết."
+      },
+      {
+        "id": "p7-practice8",
+        "type": "mcq",
+        "question": "When should Present Perfect tense be used in a biography?",
+        "options": [
+          "For describing events in early childhood",
+          "For describing ongoing impact that continues to the present",
+          "For describing only past achievements",
+          "It should never be used in biographies"
+        ],
+        "correct": 1,
+        "explanation": "Present Perfect dùng để diễn tả ảnh hưởng hoặc tác động kéo dài từ quá khứ đến hiện tại."
+      },
+      {
+        "id": "p7-practice9",
+        "type": "mcq",
+        "question": "What is the correct grammatical pattern after 'Despite'?",
+        "options": [
+          "Despite + clause (subject + verb)",
+          "Despite + noun / V-ing",
+          "Despite + adjective",
+          "Despite + adverb"
+        ],
+        "correct": 1,
+        "explanation": "'Despite' (mặc dù) được theo sau bởi danh từ hoặc V-ing, không phải mệnh đề hoàn chỉnh."
+      },
+      {
+        "id": "p7-practice10",
+        "type": "mcq",
+        "question": "What is Nelson Mandela best known for?",
+        "options": [
+          "Inventing the telephone",
+          "Fighting against apartheid and becoming South Africa's first Black president",
+          "Discovering penicillin",
+          "Writing Hamlet"
+        ],
+        "correct": 1,
+        "explanation": "Nelson Mandela nổi tiếng với cuộc đấu tranh chống chế độ phân biệt chủng tộc apartheid, trở thành tổng thống da màu đầu tiên của Nam Phi và nhận giải Nobel Hòa bình năm 1993."
+      }
+    ],
     "exercises": [
       {
         "id": "p7-ex1",

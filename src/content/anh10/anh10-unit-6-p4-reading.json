@@ -27,6 +27,128 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Theo bài đọc, Marie Curie sinh năm nào và ở đâu?",
+        "options": [
+          "1867 tại Paris",
+          "1867 tại Warsaw",
+          "1891 tại Warsaw",
+          "1903 tại Paris"
+        ],
+        "correct": 1,
+        "explanation": "Bài viết nêu rõ: 'Marie Curie was born Maria Sklodowska in Warsaw, Poland, on November 7, 1867.'"
+      },
+      {
+        "type": "mcq",
+        "question": "Kỹ năng 'skimming' trong đọc hiểu là gì?",
+        "options": [
+          "Đọc chi tiết từng từ",
+          "Đọc lướt để nắm ý chính",
+          "Tìm thông tin cụ thể",
+          "Tra từ điển"
+        ],
+        "correct": 1,
+        "explanation": "'Skimming' là kỹ năng đọc lướt nhanh để nắm được ý chính của bài viết."
+      },
+      {
+        "type": "mcq",
+        "question": "Marie Curie gặp khó khăn gì khi theo học đại học?",
+        "options": [
+          "Không đủ tiền học phí",
+          "Phụ nữ không được nhận vào đại học ở Ba Lan",
+          "Không có năng khiếu học tập",
+          "Bị gia đình ngăn cấm"
+        ],
+        "correct": 1,
+        "explanation": "Ở Ba Lan thế kỷ 19, phụ nữ không được nhận vào đại học, buộc bà phải sang Paris du học."
+      },
+      {
+        "type": "mcq",
+        "question": "Steve Jobs và Steve Wozniak thành lập Apple vào năm nào?",
+        "options": [
+          "1955",
+          "1976",
+          "1985",
+          "1997"
+        ],
+        "correct": 1,
+        "explanation": "Apple được thành lập năm 1976 trong gara nhà bố mẹ của Jobs."
+      },
+      {
+        "type": "mcq",
+        "question": "Nelson Mandela đã bị tù bao nhiêu năm?",
+        "options": [
+          "17 năm",
+          "20 năm",
+          "27 năm",
+          "30 năm"
+        ],
+        "correct": 2,
+        "explanation": "Mandela bị kết án tù chung thân và đã trải qua 27 năm trong tù."
+      },
+      {
+        "type": "mcq",
+        "question": "Từ 'exceptional' trong câu 'exceptional intelligence' có nghĩa là gì?",
+        "options": [
+          "Bình thường",
+          "Xuất sắc, đặc biệt",
+          "Kém cỏi",
+          "Trung bình"
+        ],
+        "correct": 1,
+        "explanation": "'Exceptional' nghĩa là đặc biệt xuất sắc, vượt trội so với bình thường."
+      },
+      {
+        "type": "mcq",
+        "question": "Nguyên nhân nào dẫn đến cái chết của Marie Curie?",
+        "options": [
+          "Tuổi già",
+          "Tai nạn xe hơi",
+          "Nhiễm phóng xạ kéo dài",
+          "Bệnh tim"
+        ],
+        "correct": 2,
+        "explanation": "Bà mất vì bệnh thiếu máu bất sản, nguyên nhân là do tiếp xúc lâu dài với phóng xạ."
+      },
+      {
+        "type": "mcq",
+        "question": "Kỹ năng 'scanning' được dùng để làm gì?",
+        "options": [
+          "Hiểu từ mới qua ngữ cảnh",
+          "Tìm thông tin cụ thể như ngày tháng, tên riêng",
+          "Xác định ý chính mỗi đoạn",
+          "Suy luận thông tin không nói rõ"
+        ],
+        "correct": 1,
+        "explanation": "'Scanning' là kỹ năng tìm thông tin cụ thể như số liệu, ngày tháng, tên riêng trong bài."
+      },
+      {
+        "type": "mcq",
+        "question": "Sau khi rời Apple năm 1985, Steve Jobs đã làm gì?",
+        "options": [
+          "Nghỉ hưu",
+          "Thành lập NeXT và mua Pixar",
+          "Chuyển sang làm âm nhạc",
+          "Viết sách"
+        ],
+        "correct": 1,
+        "explanation": "Jobs thành lập NeXT Computer và mua lại Pixar Animation Studios sau khi rời Apple."
+      },
+      {
+        "type": "mcq",
+        "question": "Mục đích chính của bài đọc về Marie Curie là gì?",
+        "options": [
+          "Giảng dạy về phóng xạ",
+          "Mô tả cuộc đời và thành tựu của Marie Curie",
+          "Hướng dẫn cách giành giải Nobel",
+          "Thảo luận về Chiến tranh Thế giới thứ nhất"
+        ],
+        "correct": 1,
+        "explanation": "Bài đọc là một tiểu sử, mục đích chính là kể về cuộc đời và những thành tựu của Marie Curie."
+      }
+    ],
     "exercises": [
       {
         "id": "p4-ex1",

@@ -22,6 +22,138 @@
         }
       ]
     },
+    "practice": [
+      {
+        "id": "p6-practice-1",
+        "type": "mcq",
+        "question": "What should you do before listening to a talk?",
+        "options": [
+          "Sleep",
+          "Read the questions carefully",
+          "Close your eyes",
+          "Talk to friends"
+        ],
+        "correct": 1,
+        "explanation": "Nên đọc câu hỏi trước khi nghe để biết thông tin cần tìm."
+      },
+      {
+        "id": "p6-practice-2",
+        "type": "mcq",
+        "question": "What should you focus on while listening?",
+        "options": [
+          "Background noise",
+          "Keywords and main ideas",
+          "Nothing",
+          "Your phone"
+        ],
+        "correct": 1,
+        "explanation": "Nên tập trung vào từ khóa và ý chính khi nghe."
+      },
+      {
+        "id": "p6-practice-3",
+        "type": "mcq",
+        "question": "What does 'breaking news' mean?",
+        "options": [
+          "Old news",
+          "News that is just happening now",
+          "Fake news",
+          "Entertainment"
+        ],
+        "correct": 1,
+        "explanation": "'Breaking news' là tin tức đang xảy ra ngay lúc này."
+      },
+      {
+        "id": "p6-practice-4",
+        "type": "mcq",
+        "question": "Which word is a signal word that shows contrast?",
+        "options": [
+          "Moreover",
+          "However",
+          "Furthermore",
+          "Additionally"
+        ],
+        "correct": 1,
+        "explanation": "'However' (tuy nhiên) thể hiện sự tương phản."
+      },
+      {
+        "id": "p6-practice-5",
+        "type": "mcq",
+        "question": "What does 'coverage' mean in a news context?",
+        "options": [
+          "A blanket",
+          "The reporting of news",
+          "A roof",
+          "A book"
+        ],
+        "correct": 1,
+        "explanation": "'Coverage' trong ngữ cảnh tin tức nghĩa là sự đưa tin."
+      },
+      {
+        "id": "p6-practice-6",
+        "type": "mcq",
+        "question": "If you miss an answer while listening, you should:",
+        "options": [
+          "Stop and give up",
+          "Keep listening for the next answer",
+          "Leave the room",
+          "Panic"
+        ],
+        "correct": 1,
+        "explanation": "Nên tiếp tục nghe để trả lời câu hỏi tiếp theo."
+      },
+      {
+        "id": "p6-practice-7",
+        "type": "mcq",
+        "question": "What is a good note-taking strategy?",
+        "options": [
+          "Write every single word",
+          "Write only key information",
+          "Do not write anything",
+          "Draw pictures only"
+        ],
+        "correct": 1,
+        "explanation": "Nên ghi chú thông tin quan trọng, không cần viết mọi từ."
+      },
+      {
+        "id": "p6-practice-8",
+        "type": "mcq",
+        "question": "What does 'currently' mean?",
+        "options": [
+          "In the past",
+          "At the present time",
+          "Never",
+          "In the future"
+        ],
+        "correct": 1,
+        "explanation": "'Currently' nghĩa là hiện tại, hiện nay."
+      },
+      {
+        "id": "p6-practice-9",
+        "type": "mcq",
+        "question": "Which is an example of broadcast media you might hear about?",
+        "options": [
+          "A newspaper",
+          "A radio news program",
+          "A magazine",
+          "A book"
+        ],
+        "correct": 1,
+        "explanation": "Radio news program là broadcast media (truyền thông phát sóng)."
+      },
+      {
+        "id": "p6-practice-10",
+        "type": "mcq",
+        "question": "How can you identify the speaker's attitude?",
+        "options": [
+          "Ignore the tone of voice",
+          "Listen to the tone, word choice, and signal words",
+          "Only read the transcript",
+          "Ask other people"
+        ],
+        "correct": 1,
+        "explanation": "Cần chú ý giọng điệu, từ ngữ và từ tín hiệu để nhận biết thái độ người nói."
+      }
+    ],
     "exercises": [
       {
         "id": "listening-ex1",

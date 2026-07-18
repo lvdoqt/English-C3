@@ -26,6 +26,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Choose the correct word: 'Tigers are _____ species.'",
+        "options": ["danger", "endangered", "dangerous", "endanger"],
+        "correct": 1,
+        "explanation": "'Endangered' (adj) nghĩa là có nguy cơ tuyệt chủng, phù hợp để miêu tả các loài đang bị đe dọa."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'conservation' mean?",
+        "options": ["Phá hủy", "Bảo tồn, bảo vệ thiên nhiên", "Xây dựng", "Khai thác"],
+        "correct": 1,
+        "explanation": "Conservation là sự bảo tồn, bảo vệ thiên nhiên và tài nguyên môi trường."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: 'We must protect animal _____.'",
+        "options": ["habitat", "habitats", "habitation", "habitable"],
+        "correct": 1,
+        "explanation": "'Habitats' (số nhiều) là môi trường sống của các loài động vật."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'deforestation' mean?",
+        "options": ["Trồng cây", "Phá rừng, chặt phá rừng", "Bảo vệ rừng", "Phát triển rừng"],
+        "correct": 1,
+        "explanation": "Deforestation là phá rừng, một trong những nguyên nhân chính gây mất môi trường sống."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'extinct' mean?",
+        "options": ["Còn sống", "Không còn tồn tại, tuyệt chủng", "Có nguy cơ tuyệt chủng", "Được bảo vệ"],
+        "correct": 1,
+        "explanation": "'Extinct' nghĩa là tuyệt chủng, không còn cá thể nào của loài đó tồn tại."
+      },
+      {
+        "type": "mcq",
+        "question": "Choose the correct form: 'Pollution _____ wildlife.'",
+        "options": ["threat", "threatens", "threatening", "threatened"],
+        "correct": 1,
+        "explanation": "'Threatens' là động từ ngôi thứ 3 số ít, phù hợp với chủ ngữ 'Pollution'."
+      },
+      {
+        "type": "mcq",
+        "question": "What is a 'sanctuary'?",
+        "options": ["Sở thú", "Khu bảo tồn động vật hoang dã", "Trang trại", "Cửa hàng thú cưng"],
+        "correct": 1,
+        "explanation": "Sanctuary là khu bảo tồn, nơi động vật hoang dã được bảo vệ an toàn."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: 'We need _____ development to protect the environment.'",
+        "options": ["sustain", "sustainable", "sustainability", "sustained"],
+        "correct": 1,
+        "explanation": "'Sustainable' (adj) nghĩa là bền vững, có thể duy trì lâu dài."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'preserve' mean?",
+        "options": ["Phá hủy", "Bảo vệ và gìn giữ", "Bỏ qua", "Bán đi"],
+        "correct": 1,
+        "explanation": "'Preserve' nghĩa là bảo vệ và duy trì, gìn giữ cho các thế hệ tương lai."
+      },
+      {
+        "type": "mcq",
+        "question": "What is an 'ecosystem'?",
+        "options": ["Một loài động vật đơn lẻ", "Hệ thống các sinh vật và môi trường của chúng", "Một tòa nhà", "Một cỗ máy"],
+        "correct": 1,
+        "explanation": "Ecosystem là hệ sinh thái, bao gồm các sinh vật sống và môi trường tương tác với nhau."
+      }
+    ],
     "exercises": [
       {
         "id": "vocab-ex1",

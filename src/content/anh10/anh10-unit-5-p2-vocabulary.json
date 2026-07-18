@@ -23,6 +23,18 @@
         }
       ]
     },
+    "practice": [
+      {"type":"mcq","question":"What does 'achievement' mean?","options":["Thất bại","Thành tựu","Khó khăn","Thử thách"],"correct":1,"explanation":"'Achievement' nghĩa là thành tựu, điều đạt được sau quá trình nỗ lực."},
+      {"type":"mcq","question":"Choose the correct word: 'Steve Jobs was a _____ in the technology industry.'","options":["follower","pioneer","observer","critic"],"correct":1,"explanation":"'Pioneer' (người tiên phong) là từ đúng, chỉ người đi đầu trong lĩnh vực nào đó."},
+      {"type":"mcq","question":"What is the meaning of 'contribution'?","options":["Sự đóng góp","Sự phá hoại","Sự im lặng","Sự lười biếng"],"correct":0,"explanation":"'Contribution' nghĩa là sự đóng góp, phần đóng góp vào một việc gì đó."},
+      {"type":"mcq","question":"Complete: 'His _____ continues to inspire future generations.'","options":["leg","legacy","legal","legend"],"correct":1,"explanation":"'Legacy' (di sản) là từ đúng, chỉ những gì để lại cho thế hệ sau."},
+      {"type":"mcq","question":"Which word means 'having a strong desire to succeed'?","options":["Determined","Lazy","Careless","Indifferent"],"correct":0,"explanation":"'Determined' (quyết tâm) là tính từ chỉ người có ý chí mạnh mẽ để đạt được mục tiêu."},
+      {"type":"mcq","question":"Choose the synonym of 'influential':","options":["Weak","Powerful","Ordinary","Unknown"],"correct":1,"explanation":"'Influential' (có ảnh hưởng) đồng nghĩa với 'powerful' (có quyền lực, có sức ảnh hưởng)."},
+      {"type":"mcq","question":"What does 'devoted' mean?","options":["Vô tâm","Tận tụy, hết lòng","Lười biếng","Ích kỷ"],"correct":1,"explanation":"'Devoted' nghĩa là tận tụy, hết lòng, dành nhiều tâm huyết cho ai đó hoặc điều gì đó."},
+      {"type":"mcq","question":"Complete: 'She was _____ to succeed despite many obstacles.'","options":["determine","determined","determination","determining"],"correct":1,"explanation":"'Determined' (tính từ - quyết tâm) là dạng đúng trong câu này."},
+      {"type":"mcq","question":"What does 'visionary' mean?","options":["Người thiển cận","Người có tầm nhìn xa","Người thờ ơ","Người lười biếng"],"correct":1,"explanation":"'Visionary' (có tầm nhìn xa) chỉ người có khả năng nhìn thấy trước tương lai và có ý tưởng đổi mới."},
+      {"type":"mcq","question":"Choose the correct word: 'He made significant _____ to the field of medicine.'","options":["contribute","contribution","contributions","contributing"],"correct":2,"explanation":"'Contributions' (danh từ số nhiều - những đóng góp) là từ đúng trong câu này."}
+    ],
     "exercises": [
       {
         "id": "p2-ex1",

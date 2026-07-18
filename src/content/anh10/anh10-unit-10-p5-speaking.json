@@ -23,6 +23,18 @@
         }
       ]
     },
+    "practice": [
+      {"type":"mcq","question":"Which expression is used to introduce a person you admire in a speech?","options":["I hate to talk about","The person I admire most is","I don't care about","Someone else is"],"correct":1,"explanation":"'The person I admire most is...' là cách giới thiệu phù hợp."},
+      {"type":"mcq","question":"What should come first in a well-structured speech?","options":["Conclusion","Introduction","Body details","Examples"],"correct":1,"explanation":"Phần giới thiệu (introduction) phải đứng đầu bài nói."},
+      {"type":"mcq","question":"Which linking word shows addition?","options":["However","Moreover","Because","Although"],"correct":1,"explanation":"'Moreover' (hơn nữa) dùng để bổ sung thêm thông tin."},
+      {"type":"mcq","question":"Complete: 'I look _____ to my grandmother.'","options":["down","up","forward","out"],"correct":1,"explanation":"'Look up to' nghĩa là ngưỡng mộ, tôn trọng."},
+      {"type":"mcq","question":"Which phrase is used to give a reason?","options":["For example","Because of this","In conclusion","First of all"],"correct":1,"explanation":"'Because of this' (vì điều này) dùng để đưa ra lý do."},
+      {"type":"mcq","question":"How should you describe someone's qualities in a speech?","options":["Say 'He is bad'","Use specific adjectives like 'determined and compassionate'","Say nothing about them","Only mention their name"],"correct":1,"explanation":"Dùng tính từ cụ thể như 'determined and compassionate' để mô tả phẩm chất."},
+      {"type":"mcq","question":"Which is NOT an appropriate expression for ending a speech?","options":["In conclusion","To sum up","And that's all, goodbye","Finally"],"correct":2,"explanation":"'And that's all, goodbye' là cách kết thúc không chuyên nghiệp."},
+      {"type":"mcq","question":"Complete: '_____ she faced many difficulties, she never gave up.'","options":["Because","Although","Moreover","And"],"correct":1,"explanation":"'Although' (mặc dù) dùng để chỉ sự tương phản."},
+      {"type":"mcq","question":"What should you do after stating your main points in a speech?","options":["Stop immediately","Provide examples and details","Change the topic","Remain silent"],"correct":1,"explanation":"Nên đưa ra ví dụ và chi tiết để hỗ trợ các luận điểm chính."},
+      {"type":"mcq","question":"How can you make your speech more engaging?","options":["Speak in a monotone voice","Use appropriate gestures and eye contact","Read from a script without looking up","Speak as fast as possible"],"correct":1,"explanation":"Sử dụng cử chỉ phù hợp và giao tiếp bằng mắt giúp bài nói hấp dẫn hơn."}
+    ],
     "exercises": [
       {
         "id": "p5-ex1",

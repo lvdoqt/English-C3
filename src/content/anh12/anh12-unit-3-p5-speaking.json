@@ -22,6 +22,128 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Which expression is used to make a suggestion?",
+        "options": [
+          "I don't like",
+          "Why don't we",
+          "I'm sorry",
+          "That's interesting"
+        ],
+        "correct": 1,
+        "explanation": "'Why don't we' (tại sao chúng ta không) được dùng để đề xuất một ý kiến."
+      },
+      {
+        "type": "mcq",
+        "question": "How do you respond positively to a suggestion?",
+        "options": [
+          "I disagree",
+          "That's a good idea",
+          "I'm not sure",
+          "No way"
+        ],
+        "correct": 1,
+        "explanation": "'That's a good idea' (đó là ý kiến hay) là phản hồi tích cực cho một đề xuất."
+      },
+      {
+        "type": "mcq",
+        "question": "Which phrase is used to talk about your own habits?",
+        "options": [
+          "I try to",
+          "You should",
+          "We must",
+          "They need"
+        ],
+        "correct": 0,
+        "explanation": "'I try to' (tôi cố gắng) dùng để nói về thói quen hoặc hành động của bản thân."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: 'How about ______ the lights when not in use?'",
+        "options": [
+          "turn",
+          "turning",
+          "to turn",
+          "turned"
+        ],
+        "correct": 1,
+        "explanation": "Sau 'How about' dùng V-ing: 'How about turning off the lights?'"
+      },
+      {
+        "type": "mcq",
+        "question": "Which expression shows agreement?",
+        "options": [
+          "I don't think so",
+          "I agree",
+          "That's not true",
+          "I'm afraid not"
+        ],
+        "correct": 1,
+        "explanation": "'I agree' (tôi đồng ý) thể hiện sự đồng tình với ý kiến của người khác."
+      },
+      {
+        "type": "mcq",
+        "question": "'Let's ______ our carbon footprint.' The correct verb is:",
+        "options": [
+          "increase",
+          "reduce",
+          "ignore",
+          "forget"
+        ],
+        "correct": 1,
+        "explanation": "'Let's reduce our carbon footprint' - hãy giảm dấu chân carbon của chúng ta."
+      },
+      {
+        "type": "mcq",
+        "question": "Which sentence is a polite way to suggest something?",
+        "options": [
+          "I suggest that we recycle more",
+          "I hate recycling",
+          "Recycling is boring",
+          "I never recycle"
+        ],
+        "correct": 0,
+        "explanation": "'I suggest that we...' là cách đề xuất lịch sự và mang tính xây dựng."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'We should cut down on plastic use' mean?",
+        "options": [
+          "Chúng ta nên tăng sử dụng nhựa",
+          "Chúng ta nên cắt giảm sử dụng nhựa",
+          "Chúng ta nên mua nhiều nhựa",
+          "Chúng ta nên xuất khẩu nhựa"
+        ],
+        "correct": 1,
+        "explanation": "'Cut down on' (cắt giảm) - chúng ta nên cắt giảm sử dụng đồ nhựa."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: '______ doing this, we can protect the environment.'",
+        "options": [
+          "By",
+          "In",
+          "On",
+          "At"
+        ],
+        "correct": 0,
+        "explanation": "'By doing this' (bằng cách làm điều này) chỉ phương thức hành động."
+      },
+      {
+        "type": "mcq",
+        "question": "Which of the following is NOT a way to make suggestions?",
+        "options": [
+          "Why don't we",
+          "How about",
+          "Let's",
+          "I think"
+        ],
+        "correct": 3,
+        "explanation": "'I think' diễn tả ý kiến cá nhân, không phải cách đưa ra đề xuất."
+      }
+    ],
     "exercises": []
   }
 }

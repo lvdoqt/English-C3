@@ -15,6 +15,18 @@
         }
       ]
     },
+    "practice": [
+      {"type":"mcq","question":"What did Marie Curie say is the key to achieving success?","options":["Talent and luck","Persistent effort and hard work","Money and connections","Good education only"],"correct":1,"explanation":"Marie Curie khẳng định sự kiên trì và làm việc chăm chỉ là chìa khóa thành công."},
+      {"type":"mcq","question":"The word 'admire' in the dialogue means:","options":["To dislike","To respect and look up to","To ignore","To compete with"],"correct":1,"explanation":"'Admire' nghĩa là ngưỡng mộ, tôn trọng ai đó."},
+      {"type":"mcq","question":"What quality did Marie Curie demonstrate by continuing research despite difficulties?","options":["Laziness","Determination","Carelessness","Arrogance"],"correct":1,"explanation":"Marie Curie thể hiện sự kiên quyết khi tiếp tục nghiên cứu bất chấp khó khăn."},
+      {"type":"mcq","question":"The word 'discrimination' refers to:","options":["Equal treatment","Unfair treatment based on differences","Generous behavior","Friendly attitude"],"correct":1,"explanation":"'Discrimination' nghĩa là sự phân biệt đối xử bất công."},
+      {"type":"mcq","question":"Marie Curie's achievements were considered _____ by the scientific world.","options":["Ordinary","Remarkable","Simple","Common"],"correct":1,"explanation":"Thành tựu của Marie Curie được coi là đáng chú ý (remarkable)."},
+      {"type":"mcq","question":"What does 'inspire' mean?","options":["To discourage","To motivate someone to do something","To force someone","To criticize"],"correct":1,"explanation":"'Inspire' nghĩa là truyền cảm hứng, thúc đẩy ai đó làm gì."},
+      {"type":"mcq","question":"Marie Curie was able to _____ many obstacles in her life and career.","options":["Create","Ignore","Overcome","Forget"],"correct":2,"explanation":"'Overcome' nghĩa là vượt qua (khó khăn, trở ngại)."},
+      {"type":"mcq","question":"According to the dialogue, success requires:","options":["Only natural talent","Hard work and dedication","Good luck","Family wealth"],"correct":1,"explanation":"Thành công đòi hỏi làm việc chăm chỉ và cống hiến."},
+      {"type":"mcq","question":"Which best describes Marie Curie's attitude toward challenges?","options":["She avoided them","She faced them with courage","She complained about them","She gave up easily"],"correct":1,"explanation":"Marie Curie đối mặt với thử thách bằng lòng dũng cảm."},
+      {"type":"mcq","question":"What makes Marie Curie a role model according to the lesson?","options":["Her wealth","Her intelligence and perseverance","Her fame","Her appearance"],"correct":1,"explanation":"Marie Curie là hình mẫu nhờ trí thông minh và sự kiên trì."}
+    ],
     "exercises": [
       {
         "id": "p1-ex1",

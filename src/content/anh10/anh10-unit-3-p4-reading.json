@@ -27,6 +27,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Which reading skill involves reading quickly to get the main idea?",
+        "options": ["Scanning", "Skimming", "Inferring", "Translating"],
+        "correct": 1,
+        "explanation": "Skimming là kỹ năng đọc lướt để nắm ý chính của bài."
+      },
+      {
+        "type": "mcq",
+        "question": "According to the reading, where was Marie Curie born?",
+        "options": ["Paris, Pháp", "Warsaw, Ba Lan", "London, Anh", "Berlin, Đức"],
+        "correct": 1,
+        "explanation": "Bài đọc nói: 'Marie Curie was born Maria Sklodowska in Warsaw, Poland.'"
+      },
+      {
+        "type": "mcq",
+        "question": "What did Marie and Pierre Curie discover in 1898?",
+        "options": ["X-quang", "Polonium và radium", "Uranium", "Điện từ"],
+        "correct": 1,
+        "explanation": "Bài đọc: 'In 1898, the Curies discovered two new radioactive elements: polonium and radium.'"
+      },
+      {
+        "type": "mcq",
+        "question": "What scanning strategy is best for finding specific dates in a text?",
+        "options": ["Đọc toàn bộ bài", "Tìm kiếm số năm trong bài", "Đoán từ ngữ cảnh", "Đọc câu đầu mỗi đoạn"],
+        "correct": 1,
+        "explanation": "Scanning tìm thông tin cụ thể như số năm, tên riêng bằng cách rà mắt nhanh."
+      },
+      {
+        "type": "mcq",
+        "question": "In the Steve Jobs reading, what happened in 1985?",
+        "options": ["Ông thành lập Apple", "Ông bị sa thải khỏi Apple", "Ông qua đời", "Ông trở lại Apple"],
+        "correct": 1,
+        "explanation": "Bài đọc: 'He was fired from Apple in 1985 but returned in 1997.'"
+      },
+      {
+        "type": "mcq",
+        "question": "What can be inferred about Marie Curie's student life in Paris?",
+        "options": ["Cô sống xa hoa", "Cô gặp khó khăn về tài chính", "Cô có nhiều bạn bè", "Cô không học hành chăm chỉ"],
+        "correct": 1,
+        "explanation": "Có thể suy luận từ: 'She lived in a tiny, cold attic room and often went hungry to save money.'"
+      },
+      {
+        "type": "mcq",
+        "question": "How long was Nelson Mandela imprisoned?",
+        "options": ["17 năm", "20 năm", "27 năm", "30 năm"],
+        "correct": 2,
+        "explanation": "Bài đọc về Mandela: 'Mandela spent 27 years in prison.'"
+      },
+      {
+        "type": "mcq",
+        "question": "What does the word 'exceptional' mean in the Marie Curie text?",
+        "options": ["Trung bình", "Bình thường", "Xuất sắc", "Tồi tệ"],
+        "correct": 2,
+        "explanation": "'Exceptional' nghĩa là xuất sắc, vượt trội, như trong 'exceptional intelligence'."
+      },
+      {
+        "type": "mcq",
+        "question": "What is the main idea of the Marie Curie reading passage?",
+        "options": ["Cách phát hiện chất phóng xạ", "Cuộc đời và thành tựu của Marie Curie", "Lịch sử giải Nobel", "Chiến tranh thế giới thứ nhất"],
+        "correct": 1,
+        "explanation": "Ý chính của bài là kể về cuộc đời và những thành tựu khoa học của Marie Curie."
+      },
+      {
+        "type": "mcq",
+        "question": "What subject did Steve Jobs audit in college that influenced Apple?",
+        "options": ["Kỹ thuật", "Kinh doanh", "Thư pháp", "Toán học"],
+        "correct": 2,
+        "explanation": "Bài đọc: 'He audited calligraphy classes which later influenced Apple's typography.'"
+      }
+    ],
     "exercises": [
       {
         "id": "p4-ex1",

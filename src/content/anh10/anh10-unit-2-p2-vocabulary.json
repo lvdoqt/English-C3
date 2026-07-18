@@ -23,6 +23,138 @@
         }
       ]
     },
+    "practice": [
+      {
+        "id": "p2-prac1",
+        "type": "mcq",
+        "question": "Choose the correct word form: 'Her greatest _____ was winning the Nobel Prize.'",
+        "options": [
+          "achievable",
+          "achievement",
+          "achieving",
+          "achieve"
+        ],
+        "correct": 1,
+        "explanation": "'Achievement' (danh từ) nghĩa là thành tựu."
+      },
+      {
+        "id": "p2-prac2",
+        "type": "mcq",
+        "question": "Which word is a synonym of 'determined'?",
+        "options": [
+          "hesitant",
+          "resolute",
+          "indifferent",
+          "uncertain"
+        ],
+        "correct": 1,
+        "explanation": "'Resolute' là từ đồng nghĩa với 'determined' — đều có nghĩa là kiên quyết, quyết tâm."
+      },
+      {
+        "id": "p2-prac3",
+        "type": "mcq",
+        "question": "Choose the correct collocation: 'She _____ a significant contribution to education.'",
+        "options": [
+          "made",
+          "took",
+          "gave",
+          "did"
+        ],
+        "correct": 0,
+        "explanation": "'Make a contribution' (đóng góp) là collocation đúng."
+      },
+      {
+        "id": "p2-prac4",
+        "type": "mcq",
+        "question": "What does 'legacy' mean?",
+        "options": [
+          "Một món quà",
+          "Di sản để lại cho thế hệ sau",
+          "Một cuộc thi",
+          "Một văn bản pháp lý"
+        ],
+        "correct": 1,
+        "explanation": "'Legacy' là di sản — những gì một người để lại cho thế hệ mai sau."
+      },
+      {
+        "id": "p2-prac5",
+        "type": "mcq",
+        "question": "Which word is an antonym of 'courageous'?",
+        "options": [
+          "brave",
+          "fearless",
+          "cowardly",
+          "bold"
+        ],
+        "correct": 2,
+        "explanation": "'Cowardly' (hèn nhát) là trái nghĩa với 'courageous' (dũng cảm)."
+      },
+      {
+        "id": "p2-prac6",
+        "type": "mcq",
+        "question": "Complete the sentence: 'Steve Jobs was a _____ leader who transformed the technology industry.'",
+        "options": [
+          "visible",
+          "visionary",
+          "visual",
+          "visiting"
+        ],
+        "correct": 1,
+        "explanation": "'Visionary' (có tầm nhìn xa) phù hợp nhất khi nói về một nhà lãnh đạo công nghệ."
+      },
+      {
+        "id": "p2-prac7",
+        "type": "mcq",
+        "question": "Choose the correct word: 'Despite many difficulties, he remained _____ to his cause.'",
+        "options": [
+          "devoted",
+          "deviated",
+          "divided",
+          "diverted"
+        ],
+        "correct": 0,
+        "explanation": "'Devoted' (tận tụy, hết lòng) là từ đúng trong ngữ cảnh này."
+      },
+      {
+        "id": "p2-prac8",
+        "type": "mcq",
+        "question": "What is the noun form of 'influential'?",
+        "options": [
+          "influent",
+          "influence",
+          "influencing",
+          "influentially"
+        ],
+        "correct": 1,
+        "explanation": "'Influence' (ảnh hưởng, sự tác động) là danh từ của 'influential'."
+      },
+      {
+        "id": "p2-prac9",
+        "type": "mcq",
+        "question": "Choose the best word: 'Reading a _____ of a famous scientist can be very inspiring.'",
+        "options": [
+          "biology",
+          "biography",
+          "geography",
+          "autograph"
+        ],
+        "correct": 1,
+        "explanation": "'Biography' (tiểu sử) là sách kể về cuộc đời của một người."
+      },
+      {
+        "id": "p2-prac10",
+        "type": "mcq",
+        "question": "Which word best completes the sentence? 'His _____ from poverty to success is truly inspiring.'",
+        "options": [
+          "struggle",
+          "struggling",
+          "struggled",
+          "struggles"
+        ],
+        "correct": 0,
+        "explanation": "'Struggle' (danh từ — cuộc đấu tranh, sự vật lộn) phù hợp làm chủ ngữ của câu."
+      }
+    ],
     "exercises": [
       {
         "id": "p2-ex1",

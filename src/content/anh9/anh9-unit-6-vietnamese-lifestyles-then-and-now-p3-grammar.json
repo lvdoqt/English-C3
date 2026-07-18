@@ -21,6 +21,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "I want ______ English.",
+        "options": ["learn", "to learn", "learning", "learned"],
+        "correct": 1,
+        "explanation": "want + to V."
+      },
+      {
+        "type": "mcq",
+        "question": "She decided ______ to the city.",
+        "options": ["move", "to move", "moving", "moved"],
+        "correct": 1,
+        "explanation": "decide + to V."
+      },
+      {
+        "type": "mcq",
+        "question": "I enjoy ______ books.",
+        "options": ["read", "to read", "reading", "reads"],
+        "correct": 2,
+        "explanation": "enjoy + V-ing."
+      },
+      {
+        "type": "mcq",
+        "question": "He finished ______ his homework.",
+        "options": ["do", "to do", "doing", "did"],
+        "correct": 2,
+        "explanation": "finish + V-ing."
+      },
+      {
+        "type": "mcq",
+        "question": "They hope ______ Viet Nam one day.",
+        "options": ["visit", "to visit", "visiting", "visited"],
+        "correct": 1,
+        "explanation": "hope + to V."
+      },
+      {
+        "type": "mcq",
+        "question": "You should avoid ______ too much sugar.",
+        "options": ["eat", "to eat", "eating", "ate"],
+        "correct": 2,
+        "explanation": "avoid + V-ing."
+      },
+      {
+        "type": "mcq",
+        "question": "Remember ______ the door before leaving.",
+        "options": ["lock", "to lock", "locking", "locked"],
+        "correct": 1,
+        "explanation": "remember + to V = nhớ phải làm."
+      },
+      {
+        "type": "mcq",
+        "question": "I remember ______ the door. I checked it twice.",
+        "options": ["lock", "to lock", "locking", "locked"],
+        "correct": 2,
+        "explanation": "remember + V-ing = nhớ đã làm."
+      },
+      {
+        "type": "mcq",
+        "question": "He stopped ______ because he wanted to rest.",
+        "options": ["work", "to work", "working", "worked"],
+        "correct": 1,
+        "explanation": "stop + to V = dừng lại để làm."
+      },
+      {
+        "type": "mcq",
+        "question": "He stopped ______ because it was bad for his health.",
+        "options": ["smoke", "to smoke", "smoking", "smoked"],
+        "correct": 2,
+        "explanation": "stop + V-ing = bỏ hẳn việc gì."
+      }
+    ],
     "exercises": [
       {
         "id": "gr-mcq1",

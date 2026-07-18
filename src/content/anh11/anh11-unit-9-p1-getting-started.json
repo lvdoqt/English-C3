@@ -23,6 +23,128 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "What does the word 'admire' mean in the dialogue?",
+        "options": [
+          "Không thích ai đó",
+          "Ngưỡng mộ, tôn trọng ai đó",
+          "Quên ai đó",
+          "Ghét ai đó"
+        ],
+        "correct": 1,
+        "explanation": "'Admire' (v) /ədˈmaɪə(r)/ nghĩa là ngưỡng mộ, tôn trọng. Trong đoạn hội thoại, Nam nói 'I really admire her dedication to science.'"
+      },
+      {
+        "type": "mcq",
+        "question": "What challenge did Marie Curie face according to the dialogue?",
+        "options": [
+          "Cô không có tiền học",
+          "Cô bị phân biệt đối xử vì là phụ nữ trong khoa học",
+          "Cô không thông minh",
+          "Cô quá trẻ để nghiên cứu"
+        ],
+        "correct": 1,
+        "explanation": "Mai nói: 'Despite facing discrimination as a woman in science, she never gave up on her dreams.' Đây là thử thách chính mà Marie Curie phải đối mặt."
+      },
+      {
+        "type": "mcq",
+        "question": "How many Nobel Prizes did Marie Curie win?",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correct": 1,
+        "explanation": "Nam nói: 'She won two Nobel Prizes, which is remarkable! She's the only person to win Nobel Prizes in two different sciences.'"
+      },
+      {
+        "type": "mcq",
+        "question": "Choose the correct word form: 'Her _____ to science is truly amazing.'",
+        "options": [
+          "dedicate",
+          "dedicated",
+          "dedication",
+          "dedicating"
+        ],
+        "correct": 2,
+        "explanation": "Cần một danh từ làm chủ ngữ. 'Dedication' (sự cống hiến) là danh từ phù hợp: 'Her dedication to science is truly amazing.'"
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'perseverance' mean?",
+        "options": [
+          "Sự lười biếng",
+          "Sự từ bỏ",
+          "Sự kiên trì vượt qua khó khăn",
+          "Sự thờ ơ"
+        ],
+        "correct": 2,
+        "explanation": "'Perseverance' (n) nghĩa là sự kiên trì, tiếp tục cố gắng bất chấp khó khăn. Nam dùng từ này để miêu tả Marie Curie."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete the sentence: 'Her story really _____ me to work hard and overcome obstacles.'",
+        "options": [
+          "inspires",
+          "inspire",
+          "inspiring",
+          "inspired"
+        ],
+        "correct": 0,
+        "explanation": "Chủ ngữ 'Her story' là ngôi thứ 3 số ít, thì hiện tại đơn → 'inspires' (truyền cảm hứng)."
+      },
+      {
+        "type": "mcq",
+        "question": "Which quality is NOT listed in the warm-up discussion?",
+        "options": [
+          "Determination",
+          "Perseverance",
+          "Selfishness",
+          "Compassion"
+        ],
+        "correct": 2,
+        "explanation": "Phần warm-up liệt kê: Determination (quyết tâm), Perseverance (kiên trì), Dedication (cống hiến), Courage (dũng cảm), Compassion (lòng trắc ẩn). Selfishness (ích kỷ) không được đề cập."
+      },
+      {
+        "type": "mcq",
+        "question": "What is Mai doing in the dialogue?",
+        "options": [
+          "Viết một cuốn tiểu thuyết",
+          "Đang đọc tiểu sử của Marie Curie cho dự án",
+          "Xem phim tài liệu",
+          "Học toán"
+        ],
+        "correct": 1,
+        "explanation": "Mai mở đầu: 'I'm reading her biography for my project.' → Cô ấy đang đọc tiểu sử của Marie Curie."
+      },
+      {
+        "type": "mcq",
+        "question": "Choose the correct past tense: 'She _____ many obstacles to achieve success.'",
+        "options": [
+          "overcome",
+          "overcame",
+          "overcoming",
+          "overcomes"
+        ],
+        "correct": 1,
+        "explanation": "Câu ở thì quá khứ đơn. 'Overcame' là dạng quá khứ của 'overcome' (vượt qua): 'She overcame many obstacles to achieve success.'"
+      },
+      {
+        "type": "mcq",
+        "question": "What lesson can we learn from Marie Curie's story?",
+        "options": [
+          "Thành công đến dễ dàng không cần cố gắng",
+          "Phụ nữ không nên làm khoa học",
+          "Kiên trì và quyết tâm giúp vượt qua mọi rào cản",
+          "Chỉ có đàn ông mới đạt được thành công"
+        ],
+        "correct": 2,
+        "explanation": "Câu chuyện của Marie Curie dạy chúng ta rằng kiên trì và quyết tâm có thể giúp vượt qua mọi rào cản, bất chấp sự phân biệt đối xử."
+      }
+    ],
     "exercises": [
       {
         "id": "p1-ex1",

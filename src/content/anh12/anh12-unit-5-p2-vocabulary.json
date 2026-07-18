@@ -26,6 +26,18 @@
         }
       ]
     },
+    "practice": [
+      {"type":"mcq","question":"What does 'career' mean?","options":["Công việc tạm thời","Sự nghiệp","Thất nghiệp","Nghỉ hưu"],"correct":1,"explanation":"'Career' nghĩa là sự nghiệp - con đường nghề nghiệp dài hạn của một người."},
+      {"type":"mcq","question":"Complete: 'You need to _____ your salary before accepting the job.'","options":["negotiate","negotiation","negotiated","negotiating"],"correct":0,"explanation":"'Negotiate' (động từ) là từ đúng sau 'need to', nghĩa là thương lượng mức lương."},
+      {"type":"mcq","question":"What does 'employer' mean?","options":["Nhân viên","Nhà tuyển dụng","Đồng nghiệp","Khách hàng"],"correct":1,"explanation":"'Employer' là nhà tuyển dụng, người thuê lao động. Phân biệt với 'employee' là nhân viên."},
+      {"type":"mcq","question":"Which is a correct collocation related to work?","options":["Work experience","Nice experience","Good experience","Bad experience"],"correct":0,"explanation":"'Work experience' (kinh nghiệm làm việc) là collocation chuẩn trong tiếng Anh công việc."},
+      {"type":"mcq","question":"What does 'deadline' mean?","options":["Lương cơ bản","Hạn chót","Làm thêm giờ","Nghỉ phép"],"correct":1,"explanation":"'Deadline' nghĩa là hạn chót, thời điểm cuối cùng để hoàn thành công việc."},
+      {"type":"mcq","question":"What are 'hard skills'?","options":["Kỹ năng giao tiếp","Kỹ năng kỹ thuật chuyên môn","Kỹ năng mềm","Kỹ năng sống"],"correct":1,"explanation":"'Hard skills' là kỹ năng cứng (kỹ thuật) như lập trình, thiết kế, kế toán."},
+      {"type":"mcq","question":"Complete: 'She has a good educational _____.'","options":["background","back","grounding","basis"],"correct":0,"explanation":"'Educational background' là nền tảng giáo dục, cụm từ thường dùng trong CV."},
+      {"type":"mcq","question":"What does 'colleague' mean?","options":["Sếp","Đồng nghiệp","Khách hàng","Đối thủ"],"correct":1,"explanation":"'Colleague' nghĩa là đồng nghiệp, người cùng làm việc trong một tổ chức."},
+      {"type":"mcq","question":"What is 'career development'?","options":["Nghỉ việc","Phát triển nghề nghiệp","Tìm việc","Làm thêm giờ"],"correct":1,"explanation":"'Career development' là quá trình phát triển nghề nghiệp, nâng cao kỹ năng và thăng tiến."},
+      {"type":"mcq","question":"In sentence stress, which words are typically stressed in statements?","options":["Mạo từ và giới từ","Từ nội dung (danh từ, động từ, tính từ)","Đại từ","Trợ động từ"],"correct":1,"explanation":"Trong câu trần thuật, nhấn vào content words: danh từ, động từ chính, tính từ, trạng từ."}
+    ],
     "exercises": [
       {
         "id": "vocab-ex1",

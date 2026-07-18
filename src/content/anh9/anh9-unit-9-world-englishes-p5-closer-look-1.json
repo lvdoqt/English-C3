@@ -13,6 +13,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "What is the British English word for 'elevator'?",
+        "options": ["lift", "truck", "flat", "biscuit"],
+        "correct": 0,
+        "explanation": "BrE: lift = AmE: elevator (thang máy)."
+      },
+      {
+        "type": "mcq",
+        "question": "In American English, 'fall' means the same as British English _____.",
+        "options": ["spring", "summer", "autumn", "winter"],
+        "correct": 2,
+        "explanation": "BrE: autumn = AmE: fall (mùa thu)."
+      },
+      {
+        "type": "mcq",
+        "question": "British English says 'lorry' while American English says _____.",
+        "options": ["car", "truck", "bus", "van"],
+        "correct": 1,
+        "explanation": "BrE: lorry = AmE: truck (xe tải)."
+      },
+      {
+        "type": "mcq",
+        "question": "Which word has stress on the third syllable?",
+        "options": ["international", "pronunciation", "variety", "bilingual"],
+        "correct": 1,
+        "explanation": "pro·<strong>NUN</strong>·ci·a·tion — trọng âm rơi vào âm tiết thứ hai (tính từ cuối)."
+      },
+      {
+        "type": "mcq",
+        "question": "Words ending in '-tion' usually have stress on the syllable _____ the suffix.",
+        "options": ["before", "after", "first", "last"],
+        "correct": 0,
+        "explanation": "Từ kết thúc bằng -tion có trọng âm rơi vào âm tiết liền trước hậu tố."
+      },
+      {
+        "type": "mcq",
+        "question": "British English calls it 'biscuit' while Americans call it _____.",
+        "options": ["cookie", "cake", "cracker", "bread"],
+        "correct": 0,
+        "explanation": "BrE: biscuit = AmE: cookie (bánh quy)."
+      },
+      {
+        "type": "mcq",
+        "question": "The word 'communication' has stress on which syllable?",
+        "options": ["First", "Second", "Third", "Fourth"],
+        "correct": 2,
+        "explanation": "com·<strong>MU</strong>·ni·ca·tion — trọng âm rơi vào âm tiết thứ ba."
+      },
+      {
+        "type": "mcq",
+        "question": "Which of these is a British English word for 'sidewalk'?",
+        "options": ["pavement", "footpath", "roadway", "walkway"],
+        "correct": 0,
+        "explanation": "BrE: pavement = AmE: sidewalk (vỉa hè)."
+      },
+      {
+        "type": "mcq",
+        "question": "Words ending in '-ic' usually have stress on the syllable _____ the suffix.",
+        "options": ["before", "after", "first", "last"],
+        "correct": 0,
+        "explanation": "Từ kết thúc bằng -ic có trọng âm rơi vào âm tiết liền trước -ic."
+      },
+      {
+        "type": "mcq",
+        "question": "In Britain, 'football' is called _____ in America.",
+        "options": ["soccer", "rugby", "handball", "basketball"],
+        "correct": 0,
+        "explanation": "BrE: football = AmE: soccer (bóng đá)."
+      }
+    ],
     "exercises": [
       {
         "id": "acl1-mcq1",

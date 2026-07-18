@@ -15,6 +15,18 @@
         }
       ]
     },
+    "practice": [
+      {"type":"mcq","question":"Which expression is used to introduce a personal opinion?","options":["For example","In my opinion","First of all","As a result"],"correct":1,"explanation":"'In my opinion' được dùng để bày tỏ ý kiến cá nhân."},
+      {"type":"mcq","question":"What structure should a speaking response have?","options":["Random ideas","Introduction, body, and conclusion","Only a body","Only a conclusion"],"correct":1,"explanation":"Bài nói cần có cấu trúc: mở bài, thân bài và kết luận."},
+      {"type":"mcq","question":"Which linking word is used to add information?","options":["However","Therefore","Moreover","Because"],"correct":2,"explanation":"'Moreover' (hơn nữa) được dùng để thêm thông tin."},
+      {"type":"mcq","question":"'_____, I believe that cultural diversity benefits society.'","options":["For instance","Personally","Meanwhile","Although"],"correct":1,"explanation":"'Personally' (cá nhân tôi) phù hợp để bắt đầu ý kiến cá nhân."},
+      {"type":"mcq","question":"The linking word 'however' is used to show:","options":["Addition","Contrast","Examples","Cause"],"correct":1,"explanation":"'However' (tuy nhiên) dùng để chỉ sự tương phản."},
+      {"type":"mcq","question":"Which expression is suitable for giving examples?","options":["In conclusion","For example","On the other hand","As a result"],"correct":1,"explanation":"'For example' (ví dụ) được dùng để đưa ra ví dụ cụ thể."},
+      {"type":"mcq","question":"A good speaking response should begin with:","options":["A conclusion","An introduction","Examples","Supporting details"],"correct":1,"explanation":"Bài nói nên bắt đầu bằng phần giới thiệu chủ đề."},
+      {"type":"mcq","question":"Using _____ words makes your speech more coherent and logical.","options":["Linking","Difficult","Foreign","Rare"],"correct":0,"explanation":"Từ nối (linking words) giúp bài nói mạch lạc và logic hơn."},
+      {"type":"mcq","question":"'_____, the cultural festival was a wonderful experience.'","options":["However","Overall","Although","Unless"],"correct":1,"explanation":"'Overall' (nhìn chung) phù hợp để kết luận về trải nghiệm."},
+      {"type":"mcq","question":"Which quality is important when discussing cultural topics?","options":["Arrogance","Respect and open-mindedness","Disinterest","Impatience"],"correct":1,"explanation":"Cần tôn trọng và cởi mở khi thảo luận về các chủ đề văn hóa."}
+    ],
     "exercises": [
       {
         "id": "p5-ex1",

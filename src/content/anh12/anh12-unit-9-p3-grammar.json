@@ -26,6 +26,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Which sentence uses the Past Simple correctly?",
+        "options": ["She was working yesterday", "She worked yesterday", "She is working yesterday", "She works yesterday"],
+        "correct": 1,
+        "explanation": "Past Simple (worked) diễn tả hành động đã hoàn thành trong quá khứ."
+      },
+      {
+        "type": "mcq",
+        "question": "Which signal word is commonly used with Past Continuous?",
+        "options": ["yesterday", "last week", "while", "ago"],
+        "correct": 2,
+        "explanation": "'While' thường được dùng với Past Continuous để diễn tả hành động đang xảy ra."
+      },
+      {
+        "type": "mcq",
+        "question": "Choose the correct sentence: 'When I _____ (arrive), she _____ (cook) dinner.'",
+        "options": ["arrived / cooked", "was arriving / cooked", "arrived / was cooking", "was arriving / was cooking"],
+        "correct": 2,
+        "explanation": "Hành động đang xảy ra (was cooking) bị ngắt bởi hành động ngắn (arrived)."
+      },
+      {
+        "type": "mcq",
+        "question": "Which verb is a stative verb?",
+        "options": ["run", "believe", "eat", "play"],
+        "correct": 1,
+        "explanation": "'Believe' là stative verb - động từ chỉ trạng thái, thường không dùng ở thể tiếp diễn."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: 'I _____ (read) a book when the lights _____ (go) out.'",
+        "options": ["was reading / went", "read / was going", "was reading / was going", "read / went"],
+        "correct": 0,
+        "explanation": "Past Continuous (was reading) cho hành động nền, Past Simple (went) cho hành động cắt ngang."
+      },
+      {
+        "type": "mcq",
+        "question": "Which sentence with a stative verb is INCORRECT?",
+        "options": ["I believe you", "She is knowing the answer", "He loves his job", "They understand the lesson"],
+        "correct": 1,
+        "explanation": "'Know' là stative verb, không dùng ở thể tiếp diễn (is knowing)."
+      },
+      {
+        "type": "mcq",
+        "question": "Choose the correct signal word for Past Simple:",
+        "options": ["at this time yesterday", "while", "when", "all day yesterday"],
+        "correct": 2,
+        "explanation": "'When' thường dùng với Past Simple để chỉ hành động cắt ngang."
+      },
+      {
+        "type": "mcq",
+        "question": "Which sentence is correct?",
+        "options": ["While I watched TV, she came", "While I was watching TV, she came", "While I was watching TV, she was coming", "While I watched TV, she was coming"],
+        "correct": 1,
+        "explanation": "'While' + Past Continuous (was watching) cho hành động dài, Past Simple (came) cho hành động cắt ngang."
+      },
+      {
+        "type": "mcq",
+        "question": "What type of verb is 'understand'?",
+        "options": ["Action verb", "Stative verb", "Modal verb", "Auxiliary verb"],
+        "correct": 1,
+        "explanation": "'Understand' là stative verb - động từ chỉ nhận thức, trạng thái."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: 'At 8 PM last night, I _____ (study) for my exam.'",
+        "options": ["studied", "was studying", "have studied", "had studied"],
+        "correct": 1,
+        "explanation": "Past Continuous diễn tả hành động đang xảy ra tại một thời điểm cụ thể trong quá khứ."
+      }
+    ],
     "exercises": [
       {
         "id": "grammar-ex1",

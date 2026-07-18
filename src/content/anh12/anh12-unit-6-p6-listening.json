@@ -22,6 +22,128 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Trước khi nghe, chúng ta nên làm gì?",
+        "options": [
+          "Ngủ một giấc",
+          "Đọc câu hỏi để biết cần nghe thông tin gì",
+          "Nhắm mắt lại",
+          "Nói chuyện ồn ào"
+        ],
+        "correct": 1,
+        "explanation": "Đọc trước câu hỏi giúp bạn xác định thông tin cần tìm và tập trung khi nghe."
+      },
+      {
+        "type": "mcq",
+        "question": "Trong khi nghe về AI, bạn nên tập trung vào điều gì?",
+        "options": [
+          "Tiếng ồn xung quanh",
+          "Từ khóa và ý chính",
+          "Không làm gì cả",
+          "Điện thoại của bạn"
+        ],
+        "correct": 1,
+        "explanation": "Tập trung vào từ khóa (key words) và ý chính (main ideas) giúp bạn nắm bắt nội dung bài nghe."
+      },
+      {
+        "type": "mcq",
+        "question": "Nếu nghe thấy 'in the 1950s', điều này ám chỉ thời gian nào?",
+        "options": [
+          "Tương lai",
+          "Quá khứ (những năm 1950-1959)",
+          "Hiện tại",
+          "Năm sau"
+        ],
+        "correct": 1,
+        "explanation": "'In the 1950s' nghĩa là trong những năm 1950, một mốc thời gian trong quá khứ."
+      },
+      {
+        "type": "mcq",
+        "question": "Từ 'revolutionized' trong câu 'AI has revolutionized healthcare' có nghĩa là gì?",
+        "options": [
+          "Không có tác dụng",
+          "Đã thay đổi hoàn toàn, cách mạng hóa",
+          "Có hại cho y tế",
+          "Làm chậm lại"
+        ],
+        "correct": 1,
+        "explanation": "'Revolutionized' nghĩa là đã tạo ra cuộc cách mạng, thay đổi hoàn toàn một lĩnh vực."
+      },
+      {
+        "type": "mcq",
+        "question": "Nếu bạn bỏ lỡ một câu trả lời khi nghe, bạn nên:",
+        "options": [
+          "Dừng lại và bỏ cuộc",
+          "Tiếp tục nghe để trả lời câu tiếp theo",
+          "Rời khỏi phòng",
+          "Khóc"
+        ],
+        "correct": 1,
+        "explanation": "Nếu bỏ lỡ một câu, hãy tiếp tục nghe vì câu trả lời tiếp theo có thể dễ dàng hơn."
+      },
+      {
+        "type": "mcq",
+        "question": "Từ nối nào thể hiện sự tương phản khi nghe?",
+        "options": [
+          "In addition",
+          "However",
+          "Moreover",
+          "Furthermore"
+        ],
+        "correct": 1,
+        "explanation": "'However' (tuy nhiên) là từ nối thể hiện sự tương phản giữa các ý trong bài nghe."
+      },
+      {
+        "type": "mcq",
+        "question": "Kỹ năng 'note-taking' trong nghe hiểu là gì?",
+        "options": [
+          "Học thuộc bài nghe",
+          "Ghi chú các thông tin quan trọng khi nghe",
+          "Dịch từng từ",
+          "Đọc lại bài nghe"
+        ],
+        "correct": 1,
+        "explanation": "Note-taking là kỹ năng ghi chú nhanh các thông tin quan trọng như số liệu, tên riêng, ý chính."
+      },
+      {
+        "type": "mcq",
+        "question": "Cụm từ 'by 2030' trong bài nghe có nghĩa là gì?",
+        "options": [
+          "Trong quá khứ",
+          "Trước hoặc vào năm 2030",
+          "Không bao giờ",
+          "Hôm qua"
+        ],
+        "correct": 1,
+        "explanation": "'By 2030' nghĩa là trước hoặc vào năm 2030 - một mốc thời gian trong tương lai."
+      },
+      {
+        "type": "mcq",
+        "question": "Để nhận biết thái độ người nói, bạn cần chú ý đến:",
+        "options": [
+          "Chỉ từ vựng",
+          "Giọng điệu và từ ngữ thể hiện cảm xúc",
+          "Màu sắc trang phục",
+          "Độ dài bài nói"
+        ],
+        "correct": 1,
+        "explanation": "Giọng điệu và từ ngữ thể hiện cảm xúc (như 'fortunately', 'unfortunately') giúp nhận biết thái độ người nói."
+      },
+      {
+        "type": "mcq",
+        "question": "Sau khi nghe xong, bạn nên làm gì?",
+        "options": [
+          "Quên ngay nội dung",
+          "Kiểm tra lại câu trả lời và đảm bảo chính tả đúng",
+          "Không làm gì cả",
+          "Xóa hết ghi chú"
+        ],
+        "correct": 1,
+        "explanation": "Sau khi nghe nên kiểm tra lại đáp án, đảm bảo chính tả và logic của câu trả lời."
+      }
+    ],
     "exercises": [
       {
         "id": "listening-ex1",

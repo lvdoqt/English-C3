@@ -30,6 +30,18 @@
         }
       ]
     },
+    "practice": [
+      {"type":"mcq","question":"How many independent clauses does a simple sentence have?","options":["Không có","Một","Hai","Ba"],"correct":1,"explanation":"Câu đơn (simple sentence) chỉ có MỘT mệnh đề độc lập."},
+      {"type":"mcq","question":"Which is a coordinating conjunction?","options":["Because","Although","But","When"],"correct":2,"explanation":"'But' là liên từ kết hợp (coordinating conjunction) thuộc nhóm FANBOYS."},
+      {"type":"mcq","question":"Identify the sentence type: 'I sent my CV, and they called me for an interview.'","options":["Simple","Compound","Complex","Fragment"],"correct":1,"explanation":"Đây là câu ghép (compound) vì có hai mệnh đề độc lập nối bằng 'and'."},
+      {"type":"mcq","question":"What does FANBOYS stand for?","options":["Liên từ phụ thuộc","Liên từ kết hợp","Tính từ","Trạng từ"],"correct":1,"explanation":"FANBOYS là các liên từ kết hợp (coordinating conjunctions): For, And, Nor, But, Or, Yet, So."},
+      {"type":"mcq","question":"Complete: 'She has experience, _____ she lacks qualifications.'","options":["and","but","so","or"],"correct":1,"explanation":"'But' (nhưng) thể hiện sự tương phản giữa hai mệnh đề trong câu ghép."},
+      {"type":"mcq","question":"Which is a complex sentence?","options":["She works hard.","She works hard, and she succeeds.","Because she works hard, she succeeds.","She works hard every day."],"correct":2,"explanation":"Câu phức có mệnh đề phụ thuộc 'Because she works hard' + mệnh đề chính 'she succeeds'."},
+      {"type":"mcq","question":"Which conjunction shows condition?","options":["And","Because","If","So"],"correct":2,"explanation":"'If' (nếu) là liên từ phụ thuộc chỉ điều kiện trong câu phức."},
+      {"type":"mcq","question":"Where should the comma go? 'If you work hard you will succeed.'","options":["Không cần dấu phẩy","Sau 'hard'","Sau 'you'","Sau 'will'"],"correct":1,"explanation":"Dùng dấu phẩy sau mệnh đề phụ thuộc đứng trước: 'If you work hard, you will succeed.'"},
+      {"type":"mcq","question":"Complete: 'I will apply _____ the salary is good.'","options":["and","but","if","so"],"correct":2,"explanation":"'If' chỉ điều kiện - tôi sẽ nộp đơn nếu lương tốt (câu phức)."},
+      {"type":"mcq","question":"Which is a subordinating conjunction of time?","options":["And","But","Although","When"],"correct":3,"explanation":"'When' (khi) là liên từ phụ thuộc chỉ thời gian trong câu phức."}
+    ],
     "exercises": [
       {
         "id": "grammar-ex1",

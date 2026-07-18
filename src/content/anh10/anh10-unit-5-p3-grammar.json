@@ -23,6 +23,18 @@
         }
       ]
     },
+    "practice": [
+      {"type":"mcq","question":"Choose the correct answer: 'She _____ a book when I called her.'","options":["read","was reading","reads","is reading"],"correct":1,"explanation":"Dùng Past Continuous (was reading) vì hành động đang diễn ra thì có hành động khác xen vào (called)."},
+      {"type":"mcq","question":"Complete: 'While they _____ dinner, the lights went out.'","options":["have","had","were having","are having"],"correct":2,"explanation":"'While' thường đi với Past Continuous (were having) để diễn tả hành động đang diễn ra."},
+      {"type":"mcq","question":"What tense is used with 'yesterday'?","options":["Present Simple","Past Simple","Future Simple","Present Perfect"],"correct":1,"explanation":"'Yesterday' là dấu hiệu nhận biết của thì Past Simple (quá khứ đơn)."},
+      {"type":"mcq","question":"Which sentence uses Past Continuous correctly?","options":["He was play football","He was playing football","He played football at 8pm","He plays football"],"correct":1,"explanation":"'Was playing' là cấu trúc đúng của Past Continuous (was/were + V-ing)."},
+      {"type":"mcq","question":"Choose: 'When I _____ home, my family was having dinner.'","options":["arrived","was arriving","arrive","am arriving"],"correct":0,"explanation":"'When + Past Simple' cho hành động ngắn xen vào hành động dài đang diễn ra."},
+      {"type":"mcq","question":"Complete: 'Marie Curie _____ two Nobel Prizes in her lifetime.'","options":["wins","won","was winning","is winning"],"correct":1,"explanation":"Dùng Past Simple (won) vì đây là sự thật đã hoàn thành trong quá khứ."},
+      {"type":"mcq","question":"Select the right answer: 'What _____ at 8pm yesterday?'","options":["did you do","were you doing","do you do","are you doing"],"correct":1,"explanation":"'At 8pm yesterday' là thời điểm cụ thể trong quá khứ, dùng Past Continuous."},
+      {"type":"mcq","question":"Which word signals Past Continuous?","options":["Yesterday","Ago","While","Last week"],"correct":2,"explanation":"'While' thường được dùng với Past Continuous để diễn tả hành động đang diễn ra."},
+      {"type":"mcq","question":"Choose the correct form: 'He _____ his homework, then _____ TV.'","options":["finished / watched","was finishing / was watching","finishes / watches","is finishing / is watching"],"correct":0,"explanation":"Dùng Past Simple cho chuỗi hành động liên tiếp trong quá khứ."},
+      {"type":"mcq","question":"Which sentence is grammatically correct?","options":["While I cooked, he was watching TV","While I was cooking, he watched TV","While I was cooking, he was watching TV","Tất cả đều đúng"],"correct":3,"explanation":"Cả ba câu đều có thể đúng tùy ngữ cảnh: While + Past Continuous diễn tả hành động nền."}
+    ],
     "exercises": [
       {
         "id": "p3-ex1",

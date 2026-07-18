@@ -15,6 +15,128 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "What does 'green living' mean?",
+        "options": [
+          "Sống trong ngôi nhà xanh",
+          "Lối sống thân thiện với môi trường",
+          "Trồng cây xanh",
+          "Sơn mọi thứ màu xanh"
+        ],
+        "correct": 1,
+        "explanation": "'Green living' là lối sống thân thiện với môi trường, giảm thiểu tác động tiêu cực đến thiên nhiên."
+      },
+      {
+        "type": "mcq",
+        "question": "What are the 3Rs in green living?",
+        "options": [
+          "Read, Write, Remember",
+          "Reduce, Reuse, Recycle",
+          "Run, Rest, Relax",
+          "Remove, Replace, Repair"
+        ],
+        "correct": 1,
+        "explanation": "3Rs là Reduce (Giảm thiểu), Reuse (Tái sử dụng), Recycle (Tái chế)."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'carbon footprint' measure?",
+        "options": [
+          "Kích thước giày dép",
+          "Tổng lượng khí nhà kính do con người tạo ra",
+          "Quãng đường đi bộ",
+          "Trọng lượng hành lý"
+        ],
+        "correct": 1,
+        "explanation": "'Carbon footprint' là tổng lượng khí nhà kính (greenhouse gases) do hoạt động của con người tạo ra."
+      },
+      {
+        "type": "mcq",
+        "question": "Which energy source is renewable?",
+        "options": [
+          "Than đá (Coal)",
+          "Dầu mỏ (Oil)",
+          "Năng lượng mặt trời (Solar power)",
+          "Khí tự nhiên (Natural gas)"
+        ],
+        "correct": 2,
+        "explanation": "Năng lượng mặt trời là nguồn năng lượng tái tạo (renewable energy), không cạn kiệt theo thời gian."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'biodegradable' mean?",
+        "options": [
+          "Không thể phân hủy",
+          "Có thể phân hủy tự nhiên",
+          "Được làm từ nhựa",
+          "Rất đắt tiền"
+        ],
+        "correct": 1,
+        "explanation": "'Biodegradable' (có thể phân hủy sinh học) là khả năng phân hủy tự nhiên nhờ vi sinh vật."
+      },
+      {
+        "type": "mcq",
+        "question": "Why is green living important?",
+        "options": [
+          "Giúp giảm ô nhiễm môi trường",
+          "Làm tăng khí thải carbon",
+          "Lãng phí tài nguyên thiên nhiên",
+          "Gây hại cho động vật hoang dã"
+        ],
+        "correct": 0,
+        "explanation": "Sống xanh giúp giảm ô nhiễm, bảo vệ tài nguyên và cải thiện sức khỏe cộng đồng."
+      },
+      {
+        "type": "mcq",
+        "question": "What is 'compost'?",
+        "options": [
+          "Một loại túi nhựa",
+          "Phân hữu cơ từ rác thải thực vật",
+          "Hóa chất tẩy rửa",
+          "Hộp đựng kim loại"
+        ],
+        "correct": 1,
+        "explanation": "Compost là phân hữu cơ giàu dinh dưỡng được tạo ra từ quá trình phân hủy rác thải hữu cơ."
+      },
+      {
+        "type": "mcq",
+        "question": "Which action helps save energy at home?",
+        "options": [
+          "Để đèn sáng cả ngày",
+          "Tắt thiết bị điện khi không sử dụng",
+          "Sử dụng nhiều thiết bị cùng lúc",
+          "Bật điều hòa 24/24"
+        ],
+        "correct": 1,
+        "explanation": "Tắt thiết bị điện khi không dùng giúp tiết kiệm năng lượng và giảm hóa đơn tiền điện."
+      },
+      {
+        "type": "mcq",
+        "question": "What is 'sustainable development'?",
+        "options": [
+          "Phát triển bỏ qua vấn đề môi trường",
+          "Phát triển đáp ứng nhu cầu hiện tại không tổn hại thế hệ tương lai",
+          "Phát triển chỉ tập trung vào kinh tế",
+          "Phát triển sử dụng hết tài nguyên hiện có"
+        ],
+        "correct": 1,
+        "explanation": "Phát triển bền vững là sự phát triển đáp ứng nhu cầu hiện tại mà không làm tổn hại đến khả năng đáp ứng nhu cầu của thế hệ tương lai."
+      },
+      {
+        "type": "mcq",
+        "question": "Which of the following is an eco-friendly product?",
+        "options": [
+          "Ống hút nhựa dùng một lần",
+          "Bình nước tái sử dụng",
+          "Cốc giấy dùng một lần",
+          "Hộp xốp đựng thức ăn"
+        ],
+        "correct": 1,
+        "explanation": "Bình nước tái sử dụng (reusable water bottle) là sản phẩm thân thiện với môi trường, giảm rác thải nhựa."
+      }
+    ],
     "exercises": [
       {
         "id": "p1-ex1",

@@ -17,6 +17,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Which word means 'a large hole in the side of a mountain or underground'?",
+        "options": ["cave", "canyon", "cliff", "crevice"],
+        "correct": 0,
+        "explanation": "Cave = hang động, một khoảng trống lớn trong lòng núi."
+      },
+      {
+        "type": "mcq",
+        "question": "How many syllables does the word 'magnificent' have?",
+        "options": ["Three", "Four", "Five", "Six"],
+        "correct": 1,
+        "explanation": "Magnificent có 4 âm tiết: mag-ni-fi-cent."
+      },
+      {
+        "type": "mcq",
+        "question": "The correct stress pattern of 'geographical' is _____.",
+        "options": ["GEOgraphical", "geoGRAPHical", "geograPHICal", "geographiCAL"],
+        "correct": 1,
+        "explanation": "geographical → geo<strong>GRA</strong>phical, trọng âm rơi vào âm tiết thứ ba."
+      },
+      {
+        "type": "mcq",
+        "question": "Which is a natural wonder?",
+        "options": ["A skyscraper", "A waterfall", "A bridge", "A road"],
+        "correct": 1,
+        "explanation": "Waterfall (thác nước) là một kỳ quan thiên nhiên."
+      },
+      {
+        "type": "mcq",
+        "question": "The word 'desert' in Vietnamese means _____.",
+        "options": ["sa mạc", "món tráng miệng", "rừng", "biển"],
+        "correct": 0,
+        "explanation": "Desert = sa mạc (vùng đất khô cằn). Dessert = món tráng miệng."
+      },
+      {
+        "type": "mcq",
+        "question": "Angel Falls is the highest _____ in the world.",
+        "options": ["mountain", "waterfall", "volcano", "building"],
+        "correct": 1,
+        "explanation": "Angel Falls (Venezuela) là thác nước cao nhất thế giới."
+      },
+      {
+        "type": "mcq",
+        "question": "What is the noun form of the verb 'preserve'?",
+        "options": ["preservation", "preserving", "preserved", "preserver"],
+        "correct": 0,
+        "explanation": "Preserve (bảo tồn) → preservation (sự bảo tồn)."
+      },
+      {
+        "type": "mcq",
+        "question": "Which word is NOT a geographical feature?",
+        "options": ["peak", "valley", "island", "guitar"],
+        "correct": 3,
+        "explanation": "Guitar (đàn ghi-ta) không phải là đặc điểm địa lý."
+      },
+      {
+        "type": "mcq",
+        "question": "What is the correct word stress for 'spectacular'?",
+        "options": ["SPECTacular", "specTACular", "spectaCUlr", "spectacuLAR"],
+        "correct": 1,
+        "explanation": "spectacular → spec<strong>TAC</strong>ular, trọng âm rơi vào âm tiết thứ hai."
+      },
+      {
+        "type": "mcq",
+        "question": "Match the phrase 'coral reef' with its correct meaning.",
+        "options": ["Rạn san hô", "Sông băng", "Rừng nhiệt đới", "Hẻm núi"],
+        "correct": 0,
+        "explanation": "Coral reef = rạn san hô dưới đại dương."
+      }
+    ],
     "exercises": [
       {
         "id": "vp-mcq1",

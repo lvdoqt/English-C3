@@ -17,6 +17,127 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "The word 'biodiversity' has stress on which syllable?",
+        "options": [
+          "First",
+          "Second",
+          "Third",
+          "Fourth"
+        ],
+        "correct": 3,
+        "explanation": "Biodiversity → biodi<strong>VER</strong>sity, trọng âm rơi vào âm tiết thứ tư."
+      },
+      {
+        "type": "mcq",
+        "question": "Which word means 'năng lượng tái tạo'?",
+        "options": [
+          "fossil fuel",
+          "renewable energy",
+          "natural gas",
+          "nuclear power"
+        ],
+        "correct": 1,
+        "explanation": "Renewable energy = năng lượng tái tạo (như mặt trời, gió)."
+      },
+      {
+        "type": "mcq",
+        "question": "Burning fossil fuels causes air _____.",
+        "options": [
+          "conservation",
+          "pollution",
+          "ecosystem",
+          "biodiversity"
+        ],
+        "correct": 1,
+        "explanation": "Burning fossil fuels (đốt nhiên liệu hóa thạch) gây ô nhiễm không khí."
+      },
+      {
+        "type": "mcq",
+        "question": "The word 'atmosphere' has stress on which syllable?",
+        "options": [
+          "First",
+          "Second",
+          "Third",
+          "Fourth"
+        ],
+        "correct": 0,
+        "explanation": "Atmosphere → <strong>AT</strong>mosphere, trọng âm rơi vào âm tiết thứ nhất."
+      },
+      {
+        "type": "mcq",
+        "question": "_____ refers to the variety of plant and animal life in a habitat.",
+        "options": [
+          "Pollution",
+          "Biodiversity",
+          "Deforestation",
+          "Climate"
+        ],
+        "correct": 1,
+        "explanation": "Biodiversity = đa dạng sinh học (sự đa dạng của các loài thực vật và động vật)."
+      },
+      {
+        "type": "mcq",
+        "question": "The opposite of 'renewable' is _____.",
+        "options": [
+          "clean",
+          "sustainable",
+          "non-renewable",
+          "green"
+        ],
+        "correct": 2,
+        "explanation": "Non-renewable (không thể tái tạo) là trái nghĩa với renewable (có thể tái tạo)."
+      },
+      {
+        "type": "mcq",
+        "question": "'Pollution' has stress on which syllable?",
+        "options": [
+          "First",
+          "Second",
+          "Third"
+        ],
+        "correct": 1,
+        "explanation": "Pollution → pol<strong>LU</strong>tion, trọng âm rơi vào âm tiết thứ hai."
+      },
+      {
+        "type": "mcq",
+        "question": "We should _____ paper, glass, and plastic to reduce waste.",
+        "options": [
+          "recycle",
+          "waste",
+          "burn",
+          "bury"
+        ],
+        "correct": 0,
+        "explanation": "Recycle (tái chế) giúp giảm rác thải và bảo vệ môi trường."
+      },
+      {
+        "type": "mcq",
+        "question": "The word 'deforestation' has how many syllables?",
+        "options": [
+          "Three",
+          "Four",
+          "Five",
+          "Six"
+        ],
+        "correct": 2,
+        "explanation": "Deforestation có 5 âm tiết: de-for-es-ta-tion."
+      },
+      {
+        "type": "mcq",
+        "question": "'Climate change' refers to long-term changes in _____.",
+        "options": [
+          "temperature and weather patterns",
+          "ocean currents only",
+          "animal populations",
+          "soil composition"
+        ],
+        "correct": 0,
+        "explanation": "Climate change = biến đổi khí hậu, thay đổi nhiệt độ và thời tiết dài hạn."
+      }
+    ],
     "exercises": [
       {
         "id": "p2-mcq1",

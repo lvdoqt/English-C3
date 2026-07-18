@@ -13,6 +13,125 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Which word means 'chống lại' (to fight against)?",
+        "options": [
+          "conserve",
+          "combat",
+          "tackle",
+          "prevent"
+        ],
+        "correct": 1,
+        "explanation": "Combat = chống lại (ví dụ: combat climate change - chống biến đổi khí hậu)."
+      },
+      {
+        "type": "mcq",
+        "question": "The word 'scientific' has stress on which syllable?",
+        "options": [
+          "First",
+          "Second",
+          "Third"
+        ],
+        "correct": 2,
+        "explanation": "Scientific → scien<strong>TIF</strong>ic, trọng âm rơi vào âm tiết thứ ba."
+      },
+      {
+        "type": "mcq",
+        "question": "'Tackle' means _____ in Vietnamese.",
+        "options": [
+          "gây ra",
+          "giải quyết",
+          "bảo tồn",
+          "ngăn chặn"
+        ],
+        "correct": 1,
+        "explanation": "Tackle = giải quyết (We need to tackle pollution - Chúng ta cần giải quyết ô nhiễm)."
+      },
+      {
+        "type": "mcq",
+        "question": "Words ending in '-ic' usually have stress on which syllable?",
+        "options": [
+          "the first",
+          "the one before -ic",
+          "the last",
+          "the second"
+        ],
+        "correct": 1,
+        "explanation": "Từ kết thúc bằng -ic có trọng âm rơi vào âm tiết liền trước -ic."
+      },
+      {
+        "type": "mcq",
+        "question": "'Prevent' is closest in meaning to _____.",
+        "options": [
+          "cause",
+          "allow",
+          "stop from happening",
+          "encourage"
+        ],
+        "correct": 2,
+        "explanation": "Prevent = ngăn chặn, ngăn không cho xảy ra."
+      },
+      {
+        "type": "mcq",
+        "question": "The word 'atmosphere' has stress on which syllable?",
+        "options": [
+          "First",
+          "Second",
+          "Third"
+        ],
+        "correct": 0,
+        "explanation": "Atmosphere → <strong>AT</strong>mosphere, trọng âm rơi vào âm tiết thứ nhất."
+      },
+      {
+        "type": "mcq",
+        "question": "'Converse' is closest in meaning to _____.",
+        "options": [
+          "waste and destroy",
+          "protect and save",
+          "pollute and damage",
+          "ignore and neglect"
+        ],
+        "correct": 1,
+        "explanation": "Converse = bảo tồn (We should converse water - Chúng ta nên bảo tồn nước)."
+      },
+      {
+        "type": "mcq",
+        "question": "Which word is an action to 'ngăn chặn' deforestation?",
+        "options": [
+          "combat",
+          "prevent",
+          "tackle",
+          "converse"
+        ],
+        "correct": 1,
+        "explanation": "Prevent = ngăn chặn (We can prevent deforestation)."
+      },
+      {
+        "type": "mcq",
+        "question": "The word 'climatic' has stress on the _____ syllable.",
+        "options": [
+          "first",
+          "second",
+          "third"
+        ],
+        "correct": 1,
+        "explanation": "Climatic → cli<strong>MAT</strong>ic, trọng âm rơi vào âm tiết thứ hai."
+      },
+      {
+        "type": "mcq",
+        "question": "We need to _____ the problem of plastic pollution in oceans.",
+        "options": [
+          "tackle",
+          "ignore",
+          "create",
+          "increase"
+        ],
+        "correct": 0,
+        "explanation": "Tackle the problem = giải quyết vấn đề (rác thải nhựa ở đại dương)."
+      }
+    ],
     "exercises": [
       {
         "id": "p5-mcq1",

@@ -18,6 +18,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "What should the introduction of a conservation essay include?",
+        "options": ["Chỉ ví dụ", "Giới thiệu vấn đề bảo tồn", "Chỉ kết luận", "Ý tưởng ngẫu nhiên"],
+        "correct": 1,
+        "explanation": "Mở bài nên giới thiệu vấn đề bảo tồn động vật hoang dã và nêu luận điểm chính."
+      },
+      {
+        "type": "mcq",
+        "question": "Which linking word shows contrast in an essay?",
+        "options": ["Moreover", "However", "Therefore", "Furthermore"],
+        "correct": 1,
+        "explanation": "'However' thể hiện sự tương phản, dùng để nối hai ý đối lập nhau."
+      },
+      {
+        "type": "mcq",
+        "question": "What should body paragraphs in a conservation essay include?",
+        "options": ["Chỉ một câu", "Nguyên nhân, hậu quả và giải pháp kèm ví dụ", "Chỉ ý kiến", "Từ ngẫu nhiên"],
+        "correct": 1,
+        "explanation": "Thân bài cần trình bày nguyên nhân, hậu quả và giải pháp với các ví dụ cụ thể."
+      },
+      {
+        "type": "mcq",
+        "question": "Which phrase is used to introduce an example?",
+        "options": ["However", "For example", "Therefore", "In conclusion"],
+        "correct": 1,
+        "explanation": "'For example' dùng để đưa ra ví dụ minh họa cho luận điểm."
+      },
+      {
+        "type": "mcq",
+        "question": "How should you start the conclusion of an essay?",
+        "options": ["Với chủ đề mới", "Với 'In conclusion' hoặc 'To sum up'", "Với câu hỏi", "Với 'First'"],
+        "correct": 1,
+        "explanation": "Kết bài nên bắt đầu với 'In conclusion' hoặc 'To sum up' để tóm tắt bài viết."
+      },
+      {
+        "type": "mcq",
+        "question": "Which sentence correctly discusses threats to wildlife?",
+        "options": ["If we don't protect habitats, animals will die", "If we don't protect habitats, animals dies", "If we doesn't protect habitats, animals will die", "If we don't protecting habitats, animals will die"],
+        "correct": 0,
+        "explanation": "Câu điều kiện loại 1 đúng: If + Present Simple, will + V (ngôi thứ 3 số nhiều 'animals')."
+      },
+      {
+        "type": "mcq",
+        "question": "Which linking word shows result or consequence?",
+        "options": ["Although", "However", "Therefore", "Moreover"],
+        "correct": 2,
+        "explanation": "'Therefore' thể hiện kết quả: do đó, vì vậy."
+      },
+      {
+        "type": "mcq",
+        "question": "What is a good thesis statement for a conservation essay?",
+        "options": ["Tôi thích động vật", "Bảo tồn động vật hoang dã là cấp thiết và cần hành động ngay", "Kết thúc", "Cảm ơn"],
+        "correct": 1,
+        "explanation": "Luận điểm tốt nêu rõ vấn đề (bảo tồn) và tầm quan trọng của nó."
+      },
+      {
+        "type": "mcq",
+        "question": "Which conditional sentence is grammatically correct?",
+        "options": ["Unless we act, species will disappear", "Unless we don't act, species will disappear", "Unless we acts, species will disappear", "Unless we acting, species will disappear"],
+        "correct": 0,
+        "explanation": "Unless + khẳng định (không dùng 'not'): Unless we act = If we don't act."
+      },
+      {
+        "type": "mcq",
+        "question": "Which phrase adds more information to support an argument?",
+        "options": ["However", "Moreover", "Although", "But"],
+        "correct": 1,
+        "explanation": "'Moreover' (hơn nữa) dùng để thêm thông tin hỗ trợ cho luận điểm."
+      }
+    ],
     "exercises": [
       {
         "id": "writing-ex1",

@@ -18,6 +18,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "What is the main idea of the passage about wildlife conservation?",
+        "options": ["Tất cả các loài đều an toàn", "Bảo tồn động vật hoang dã là cấp thiết và cần hành động", "Biến đổi khí hậu không ảnh hưởng đến động vật", "Săn bắt trái phép đã chấm dứt"],
+        "correct": 1,
+        "explanation": "Đoạn văn nhấn mạnh sự cấp thiết của bảo tồn động vật hoang dã và kêu gọi hành động ngay."
+      },
+      {
+        "type": "mcq",
+        "question": "What is the main cause of habitat loss according to the passage?",
+        "options": ["Biến đổi khí hậu", "Phá rừng", "Ô nhiễm", "Đánh bắt cá quá mức"],
+        "correct": 1,
+        "explanation": "Phá rừng (deforestation) là nguyên nhân chính gây mất môi trường sống của động vật."
+      },
+      {
+        "type": "mcq",
+        "question": "The word 'shrunk' in the passage most likely means:",
+        "options": ["mở rộng", "thu nhỏ lại, giảm kích thước", "cải thiện", "giữ nguyên"],
+        "correct": 1,
+        "explanation": "Shrunk = decreased in size (thu nhỏ), diễn tả diện tích rừng sống của hổ đã giảm đáng kể."
+      },
+      {
+        "type": "mcq",
+        "question": "What conservation success story is mentioned in the passage?",
+        "options": ["Hổ", "Gấu trúc khổng lồ", "Voi", "Tê giác"],
+        "correct": 1,
+        "explanation": "Gấu trúc khổng lồ là ví dụ thành công nhờ nỗ lực bảo tồn mạnh mẽ của Trung Quốc."
+      },
+      {
+        "type": "mcq",
+        "question": "According to the passage, how can we help conservation?",
+        "options": ["Không làm gì", "Đầu tư và bảo vệ môi trường sống", "Mua sản phẩm từ động vật hoang dã", "Phớt lờ vấn đề"],
+        "correct": 1,
+        "explanation": "Đầu tư vào bảo tồn và bảo vệ môi trường sống là cách hiệu quả để giúp bảo tồn."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'skimming' mean as a reading skill?",
+        "options": ["Đọc chi tiết từng từ", "Đọc lướt để nắm ý chính", "Tra từ điển", "Viết lại bài"],
+        "correct": 1,
+        "explanation": "Skimming là kỹ năng đọc lướt để nắm ý chính của bài đọc."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'scanning' mean as a reading skill?",
+        "options": ["Đọc toàn bộ bài", "Tìm thông tin cụ thể", "Viết tóm tắt", "Học thuộc lòng"],
+        "correct": 1,
+        "explanation": "Scanning là kỹ năng tìm thông tin cụ thể trong bài đọc."
+      },
+      {
+        "type": "mcq",
+        "question": "Which threat to wildlife is NOT mentioned in the passage?",
+        "options": ["Mất môi trường sống", "Săn bắt trái phép", "Biến đổi khí hậu", "Ô nhiễm tiếng ồn"],
+        "correct": 3,
+        "explanation": "Ô nhiễm tiếng ồn (noise pollution) không được đề cập trong đoạn văn này."
+      },
+      {
+        "type": "mcq",
+        "question": "What happens to animals when climate changes too fast?",
+        "options": ["Chúng thích nghi ngay", "Chúng không thể di chuyển kịp và khó sống sót", "Chúng không bị ảnh hưởng", "Chúng phát triển mạnh"],
+        "correct": 1,
+        "explanation": "Khi khí hậu thay đổi quá nhanh, nhiều loài không thể di chuyển hoặc thích nghi kịp."
+      },
+      {
+        "type": "mcq",
+        "question": "What is the author's message at the end of the passage?",
+        "options": ["Không còn hy vọng", "Nếu chúng ta hợp tác, vẫn còn hy vọng cho động vật hoang dã", "Chỉ chính phủ mới có thể giúp", "Bảo tồn là vô ích"],
+        "correct": 1,
+        "explanation": "Tác giả kết luận rằng nếu chúng ta làm việc cùng nhau, vẫn còn hy vọng cho động vật hoang dã."
+      }
+    ],
     "exercises": [
       {
         "id": "reading-ex1",

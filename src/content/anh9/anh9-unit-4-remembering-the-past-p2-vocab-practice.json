@@ -13,6 +13,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "The opposite of 'remember' is _____.",
+        "options": ["recall", "forget", "remind", "miss"],
+        "correct": 1,
+        "explanation": "forget = quên, trái nghĩa với remember."
+      },
+      {
+        "type": "mcq",
+        "question": "A _____ is a set of people born around the same time.",
+        "options": ["heritage", "generation", "tradition", "memory"],
+        "correct": 1,
+        "explanation": "generation = thế hệ."
+      },
+      {
+        "type": "mcq",
+        "question": "We must preserve our cultural _____ for future generations.",
+        "options": ["heritage", "anxiety", "exercise", "pollution"],
+        "correct": 0,
+        "explanation": "heritage = di sản."
+      },
+      {
+        "type": "mcq",
+        "question": "Which word means 'rất cũ, từ rất lâu trước đây'?",
+        "options": ["modern", "ancient", "recent", "new"],
+        "correct": 1,
+        "explanation": "ancient = cổ đại."
+      },
+      {
+        "type": "mcq",
+        "question": "The phrase 'the past' means _____.",
+        "options": ["quá khứ", "hiện tại", "tương lai", "thời gian"],
+        "correct": 0,
+        "explanation": "the past = quá khứ."
+      },
+      {
+        "type": "mcq",
+        "question": "She felt _____ when she saw her old school.",
+        "options": ["nostalgic", "angry", "hungry", "tired"],
+        "correct": 0,
+        "explanation": "nostalgic = nhớ, hoài niệm."
+      },
+      {
+        "type": "mcq",
+        "question": "A person who lived a long time ago in your family is your _____.",
+        "options": ["descendant", "ancestor", "relative", "parent"],
+        "correct": 1,
+        "explanation": "ancestor = tổ tiên."
+      },
+      {
+        "type": "mcq",
+        "question": "Viet Nam gained _____ in 1945.",
+        "options": ["heritage", "independence", "tradition", "memory"],
+        "correct": 1,
+        "explanation": "independence = độc lập."
+      },
+      {
+        "type": "mcq",
+        "question": "This old photo _____ me of my grandmother.",
+        "options": ["reminds", "regrets", "recalls", "forgets"],
+        "correct": 0,
+        "explanation": "remind sb of sth = gợi nhớ ai về điều gì."
+      },
+      {
+        "type": "mcq",
+        "question": "The word 'childhood' means _____.",
+        "options": ["tuổi thơ", "tuổi trẻ", "tuổi già", "tuổi trưởng thành"],
+        "correct": 0,
+        "explanation": "childhood = tuổi thơ."
+      }
+    ],
     "exercises": [
       {
         "id": "vp-mcq1",

@@ -30,6 +30,18 @@
         }
       ]
     },
+    "practice": [
+      {"type":"mcq","question":"What should a CV include?","options":["Chỉ tên của bạn","Thông tin cá nhân, học vấn, kinh nghiệm và kỹ năng","Món ăn yêu thích","Giấc mơ"],"correct":1,"explanation":"CV cần bao gồm thông tin cá nhân, mục tiêu nghề nghiệp, học vấn, kinh nghiệm và kỹ năng."},
+      {"type":"mcq","question":"How should you start a formal cover letter?","options":["Hi there!","Dear Mr./Ms. [Name],","Hey!","What's up?"],"correct":1,"explanation":"Thư xin việc trang trọng bắt đầu bằng 'Dear Mr./Ms. [Họ]' hoặc 'Dear Hiring Manager'."},
+      {"type":"mcq","question":"Which is an action verb suitable for a CV?","options":["Slept","Managed","Watched","Ate"],"correct":1,"explanation":"'Managed' (quản lý) là động từ hành động mạnh, phù hợp để mô tả kinh nghiệm trong CV."},
+      {"type":"mcq","question":"What should the opening paragraph of a cover letter state?","options":["Câu chuyện cuộc đời","Vị trí bạn đang ứng tuyển","Sở thích","Gia đình"],"correct":1,"explanation":"Đoạn mở đầu thư xin việc nên nêu rõ vị trí bạn đang ứng tuyển và biết tin qua đâu."},
+      {"type":"mcq","question":"How long should a CV ideally be?","options":["10 trang","1-2 trang","Nửa trang","Càng dài càng tốt"],"correct":1,"explanation":"CV lý tưởng nên dài 1-2 trang, trình bày ngắn gọn và tập trung vào thông tin quan trọng."},
+      {"type":"mcq","question":"Which phrase is appropriate for a formal cover letter?","options":["I am writing to apply for...","Yo, I want this job","Give me the job","I need money"],"correct":0,"explanation":"'I am writing to apply for...' là cách mở đầu trang trọng và chuyên nghiệp cho thư xin việc."},
+      {"type":"mcq","question":"What should you do before sending your CV?","options":["Không làm gì","Kiểm tra lỗi chính tả và ngữ pháp","Thêm chuyện cười","Dùng ngôn ngữ thân mật"],"correct":1,"explanation":"Luôn kiểm tra lỗi chính tả và ngữ pháp trước khi gửi CV để tạo ấn tượng chuyên nghiệp."},
+      {"type":"mcq","question":"How should you list education on a CV?","options":["Thứ tự ngẫu nhiên","Cũ nhất trước","Mới nhất trước (reverse chronological)","Không liệt kê"],"correct":2,"explanation":"Nên liệt kê học vấn theo thứ tự từ mới nhất đến cũ nhất (reverse chronological order)."},
+      {"type":"mcq","question":"What is the purpose of a cover letter?","options":["Kể chuyện cười","Giải thích tại sao bạn phù hợp với công việc","Phàn nàn","Viết truyện"],"correct":1,"explanation":"Thư xin việc giải thích lý do bạn phù hợp với công việc và thể hiện sự nhiệt tình."},
+      {"type":"mcq","question":"Which is the correct formal closing for a cover letter?","options":["Bye!","Sincerely,","See ya!","Later!"],"correct":1,"explanation":"'Sincerely,' hoặc 'Yours sincerely,' là cách kết thúc trang trọng cho thư xin việc."}
+    ],
     "exercises": [
       {
         "id": "writing-ex1",

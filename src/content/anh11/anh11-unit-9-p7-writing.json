@@ -27,6 +27,128 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Which tense is mainly used when writing a biography about someone who has died?",
+        "options": [
+          "Hiện tại đơn (Present Simple)",
+          "Quá khứ đơn (Past Simple)",
+          "Tương lai đơn (Future Simple)",
+          "Hiện tại hoàn thành (Present Perfect)"
+        ],
+        "correct": 1,
+        "explanation": "Past Simple được sử dụng chủ yếu khi viết tiểu sử về người đã mất vì các hành động đã hoàn thành trong quá khứ."
+      },
+      {
+        "type": "mcq",
+        "question": "Which is the best opening sentence for a biography?",
+        "options": [
+          "He was nice.",
+          "I like him.",
+          "Nelson Mandela is widely regarded as one of the greatest leaders in history.",
+          "This is about someone."
+        ],
+        "correct": 2,
+        "explanation": "Câu mở đầu tốt cần giới thiệu rõ ràng và ấn tượng về người đó, như câu 'Nelson Mandela is widely regarded as one of the greatest leaders in history.'"
+      },
+      {
+        "type": "mcq",
+        "question": "Which linking word shows contrast?",
+        "options": [
+          "Moreover",
+          "However",
+          "Furthermore",
+          "Additionally"
+        ],
+        "correct": 1,
+        "explanation": "'However' (tuy nhiên) được dùng để chỉ sự tương phản, đối lập. 'Moreover', 'Furthermore', 'Additionally' đều dùng để thêm thông tin."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete the sentence: 'Marie Curie _____ in Poland in 1867.'",
+        "options": [
+          "is born",
+          "was born",
+          "has born",
+          "born"
+        ],
+        "correct": 1,
+        "explanation": "'Was born' (được sinh ra) là cấu trúc đúng ở thì quá khứ đơn khi nói về ngày sinh."
+      },
+      {
+        "type": "mcq",
+        "question": "Which expression is suitable for describing achievements in a biography?",
+        "options": [
+          "He failed at everything",
+          "He made significant contributions to science",
+          "He avoided challenges",
+          "He gave up easily"
+        ],
+        "correct": 1,
+        "explanation": "'Made significant contributions to' (đã có những đóng góp quan trọng) là cách diễn đạt tích cực và trang trọng khi mô tả thành tựu."
+      },
+      {
+        "type": "mcq",
+        "question": "What should a conclusion paragraph in a biography include?",
+        "options": [
+          "Thông tin mới chưa đề cập trước đó",
+          "Di sản và tầm ảnh hưởng của người đó",
+          "Chỉ có ý kiến cá nhân",
+          "Các sự kiện không liên quan"
+        ],
+        "correct": 1,
+        "explanation": "Kết luận nên tóm tắt di sản (legacy) và tầm ảnh hưởng (impact) của người đó, không nên đưa thông tin mới."
+      },
+      {
+        "type": "mcq",
+        "question": "Which sentence correctly uses 'Despite' to show overcoming challenges?",
+        "options": [
+          "Despite facing difficulties, she gave up.",
+          "Despite facing many obstacles, she succeeded.",
+          "Despite she faced obstacles, she succeeded.",
+          "Despite of difficulties, she succeeded."
+        ],
+        "correct": 1,
+        "explanation": "'Despite + V-ing/Noun, S + V' là cấu trúc đúng. Câu 'Despite facing many obstacles, she succeeded' thể hiện việc vượt qua thử thách."
+      },
+      {
+        "type": "mcq",
+        "question": "Which time expression is grammatically correct?",
+        "options": [
+          "In the age of 25",
+          "At the age of 25",
+          "On the age of 25",
+          "By the age of 25"
+        ],
+        "correct": 1,
+        "explanation": "'At the age of + số' là cụm từ đúng để chỉ ở độ tuổi nào đó. 'By the age of' có nghĩa khác (trước khi đạt đến tuổi đó)."
+      },
+      {
+        "type": "mcq",
+        "question": "What makes a biography interesting and engaging?",
+        "options": [
+          "Chỉ liệt kê ngày tháng",
+          "Bao gồm ví dụ và chi tiết cụ thể",
+          "Dùng câu rất đơn giản",
+          "Tránh mô tả"
+        ],
+        "correct": 1,
+        "explanation": "Ví dụ và chi tiết cụ thể làm bài tiểu sử sinh động và hấp dẫn hơn, giúp người đọc hình dung rõ về nhân vật."
+      },
+      {
+        "type": "mcq",
+        "question": "What is the correct structure of a biography?",
+        "options": [
+          "Kết luận → Mở bài → Thân bài",
+          "Mở bài → Thân bài (tuổi thơ, sự nghiệp, thử thách) → Kết luận",
+          "Thân bài → Mở bài → Kết luận",
+          "Chỉ có một đoạn duy nhất"
+        ],
+        "correct": 1,
+        "explanation": "Cấu trúc chuẩn: Mở bài (giới thiệu) → Thân bài (tuổi thơ, sự nghiệp, thành tựu, thử thách) → Kết luận (di sản, ảnh hưởng)."
+      }
+    ],
     "exercises": [
       {
         "id": "p7-ex1",

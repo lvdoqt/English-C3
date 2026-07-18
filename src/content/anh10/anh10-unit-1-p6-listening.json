@@ -27,6 +27,138 @@
         }
       ]
     },
+    "practice": [
+      {
+        "id": "p6-practice-1",
+        "type": "mcq",
+        "question": "What should you do during the pre-listening stage to prepare for a listening passage about a biography?",
+        "options": [
+          "Read the questions carefully and predict the content",
+          "Write down everything you hear immediately",
+          "Focus only on difficult vocabulary words",
+          "Skip to the next section without preparation"
+        ],
+        "correct": 0,
+        "explanation": "Trong giai đoạn pre-listening, bạn nên đọc câu hỏi trước và dự đoán nội dung để chuẩn bị tinh thần cho bài nghe. Đây là chiến lược quan trọng giúp bạn định hướng nội dung sắp nghe."
+      },
+      {
+        "id": "p6-practice-2",
+        "type": "mcq",
+        "question": "According to the listening strategies, what is the most effective way to take notes while listening to a biography?",
+        "options": [
+          "Note down key words, numbers, and proper names",
+          "Try to write every word the speaker says",
+          "Close your eyes and only listen to the tone",
+          "Ignore details and focus only on the conclusion"
+        ],
+        "correct": 0,
+        "explanation": "Trong giai đoạn while-listening, bạn nên ghi chú từ khóa (key words), chú ý số liệu (numbers) và tên riêng (proper names) để nắm bắt thông tin quan trọng một cách hiệu quả."
+      },
+      {
+        "id": "p6-practice-3",
+        "type": "mcq",
+        "question": "When was Steve Jobs born according to the listening passage?",
+        "options": [
+          "February 24, 1955",
+          "March 15, 1960",
+          "January 1, 1950",
+          "October 5, 2011"
+        ],
+        "correct": 0,
+        "explanation": "Bài nghe nói rõ: 'Steve Jobs was born on February 24, 1955, in San Francisco, California.' Ông được sinh ra tại San Francisco và được nhận nuôi bởi Paul và Clara Jobs."
+      },
+      {
+        "id": "p6-practice-4",
+        "type": "mcq",
+        "question": "Who co-founded Apple Computer with Steve Jobs in 1976?",
+        "options": [
+          "Steve Wozniak",
+          "Bill Gates",
+          "Tim Cook",
+          "Jony Ive"
+        ],
+        "correct": 0,
+        "explanation": "Bài nghe: 'he co-founded Apple Computer with his friend Steve Wozniak in his parents' garage.' Steve Wozniak là kỹ sư máy tính đồng sáng lập Apple cùng Jobs."
+      },
+      {
+        "id": "p6-practice-5",
+        "type": "mcq",
+        "question": "What happened to Steve Jobs in 1985?",
+        "options": [
+          "He was forced to leave Apple after a power struggle",
+          "He voluntarily retired from Apple",
+          "He sold Apple to another company",
+          "He became the CEO of Apple"
+        ],
+        "correct": 0,
+        "explanation": "Bài nghe: 'In 1985, after a power struggle with Apple's board of directors, he was forced to leave the company he had created.' Nhiều người nghĩ sự nghiệp của ông đã kết thúc."
+      },
+      {
+        "id": "p6-practice-6",
+        "type": "mcq",
+        "question": "Which company did Steve Jobs buy that later produced hit movies like Toy Story?",
+        "options": [
+          "Pixar Animation Studios",
+          "Walt Disney Company",
+          "NeXT Computer",
+          "DreamWorks Animation"
+        ],
+        "correct": 0,
+        "explanation": "Bài nghe: 'He bought Pixar Animation Studios, which later produced hit movies like Toy Story.' Pixar sau này được Disney mua lại và Jobs trở thành cổ đông lớn nhất của Disney."
+      },
+      {
+        "id": "p6-practice-7",
+        "type": "mcq",
+        "question": "In which year did Steve Jobs return to Apple when the company was struggling?",
+        "options": [
+          "1997",
+          "1985",
+          "2001",
+          "1990"
+        ],
+        "correct": 0,
+        "explanation": "Bài nghe: 'In 1997, Apple was struggling and asked Jobs to return.' Dưới sự lãnh đạo của Jobs, Apple đã ra mắt những sản phẩm mang tính đột phá."
+      },
+      {
+        "id": "p6-practice-8",
+        "type": "mcq",
+        "question": "Which of the following products was NOT mentioned in the listening as a groundbreaking product launched under Jobs' leadership?",
+        "options": [
+          "MacBook",
+          "iPod",
+          "iPhone",
+          "iPad"
+        ],
+        "correct": 0,
+        "explanation": "Bài nghe đề cập các sản phẩm: 'iMac, iPod, iPhone, and iPad' - nhưng không đề cập MacBook. Đây là câu hỏi nghe thông tin cụ thể (listening for details)."
+      },
+      {
+        "id": "p6-practice-9",
+        "type": "mcq",
+        "question": "What does the word 'innovative' mean in the context of the listening passage?",
+        "options": [
+          "Đổi mới, sáng tạo",
+          "Cũ kỹ, lạc hậu",
+          "Đắt đỏ, xa xỉ",
+          "Phức tạp, khó hiểu"
+        ],
+        "correct": 0,
+        "explanation": "Trong bài nghe, Jobs được mô tả là một nhà lãnh đạo đổi mới sáng tạo (innovative leader). Từ vựng này thường xuất hiện trong các bài nghe về danh nhân và thành tựu."
+      },
+      {
+        "id": "p6-practice-10",
+        "type": "mcq",
+        "question": "What is the main message of the listening passage about Steve Jobs?",
+        "options": [
+          "Innovation, creativity, and perseverance can change the world",
+          "Money is the most important thing in life",
+          "Technology should be complicated to be valuable",
+          "Failure means the end of a career"
+        ],
+        "correct": 0,
+        "explanation": "Bài nghe kết luận: 'He showed the world that innovation, creativity, and perseverance can change the world.' Đây là ý chính (main idea/gist) của toàn bộ bài nghe."
+      }
+    ],
     "exercises": [
       {
         "id": "p6-ex1",

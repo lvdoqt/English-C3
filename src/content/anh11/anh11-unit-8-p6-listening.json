@@ -27,6 +27,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Which listening strategy should you do FIRST before listening?",
+        "options": ["Ghi chú trong khi nghe", "Đọc câu hỏi trước và dự đoán nội dung", "Nghe và dịch từng từ", "Viết lại toàn bộ bài nghe"],
+        "correct": 1,
+        "explanation": "Đọc câu hỏi trước khi nghe giúp bạn biết cần tập trung vào thông tin nào."
+      },
+      {
+        "type": "mcq",
+        "question": "Where was Steve Jobs born?",
+        "options": ["New York", "San Francisco", "Los Angeles", "Chicago"],
+        "correct": 1,
+        "explanation": "Steve Jobs sinh ra ở San Francisco, California vào ngày 24 tháng 2 năm 1955."
+      },
+      {
+        "type": "mcq",
+        "question": "What company did Steve Jobs buy that produced Toy Story?",
+        "options": ["Disney", "Pixar", "NeXT", "DreamWorks"],
+        "correct": 1,
+        "explanation": "Jobs mua Pixar Animation Studios, hãng đã sản xuất các bộ phim như Toy Story."
+      },
+      {
+        "type": "mcq",
+        "question": "When did Steve Jobs return to Apple after being forced to leave?",
+        "options": ["1985", "1990", "1997", "2005"],
+        "correct": 2,
+        "explanation": "Jobs trở lại Apple năm 1997 khi công ty đang gặp khó khăn."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'listen for gist' mean?",
+        "options": ["Nghe để tìm thông tin cụ thể", "Nghe để nắm ý chính", "Nghe để dịch từng câu", "Nghe để ghi chép chi tiết"],
+        "correct": 1,
+        "explanation": "Listen for gist là nghe để nắm ý chính, không cần chi tiết."
+      },
+      {
+        "type": "mcq",
+        "question": "What was Steve Jobs known for?",
+        "options": ["Sự lười biếng", "Chủ nghĩa hoàn hảo và chú ý đến chi tiết", "Thái độ thờ ơ", "Sợ thất bại"],
+        "correct": 1,
+        "explanation": "Jobs nổi tiếng với chủ nghĩa hoàn hảo (perfectionism) và sự chú ý đến chi tiết."
+      },
+      {
+        "type": "mcq",
+        "question": "How old was Steve Jobs when he died?",
+        "options": ["50", "56", "60", "65"],
+        "correct": 1,
+        "explanation": "Steve Jobs qua đời ở tuổi 56 vào ngày 5 tháng 10 năm 2011."
+      },
+      {
+        "type": "mcq",
+        "question": "Which product revolutionized the music industry under Jobs' leadership?",
+        "options": ["Macintosh", "iPod", "iPad", "Apple Watch"],
+        "correct": 1,
+        "explanation": "iPod đã cách mạng hóa ngành công nghiệp âm nhạc khi ra mắt."
+      },
+      {
+        "type": "mcq",
+        "question": "What should you do while listening to a recording?",
+        "options": ["Dừng lại sau mỗi từ để tra từ điển", "Ghi chú từ khóa và thông tin quan trọng", "Nói chuyện với bạn bè", "Không làm gì cả"],
+        "correct": 1,
+        "explanation": "Ghi chú từ khóa giúp bạn nhớ và trả lời câu hỏi chính xác hơn."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete Jobs' famous quote: 'Stay hungry, stay _____'.",
+        "options": ["happy", "foolish", "busy", "quiet"],
+        "correct": 1,
+        "explanation": "Câu nói nổi tiếng của Jobs: 'Stay hungry, stay foolish' (Hãy khao khát, hãy dại khờ)."
+      }
+    ],
     "exercises": [
       {
         "id": "p6-ex1",

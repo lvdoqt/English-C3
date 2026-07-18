@@ -23,6 +23,128 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "What does 'admire' (v) /ədˈmaɪə(r)/ mean?",
+        "options": [
+          "ghét bỏ",
+          "ngưỡng mộ",
+          "thờ ơ",
+          "chỉ trích"
+        ],
+        "correct": 1,
+        "explanation": "'Admire' nghĩa là ngưỡng mộ, tôn trọng ai đó vì phẩm chất hoặc thành tựu của họ."
+      },
+      {
+        "type": "mcq",
+        "question": "Which quality means 'continuing to do something despite difficulties'?",
+        "options": [
+          "Courage",
+          "Compassion",
+          "Perseverance",
+          "Discrimination"
+        ],
+        "correct": 2,
+        "explanation": "Perseverance (sự kiên trì) là tiếp tục cố gắng vượt qua khó khăn, không bỏ cuộc."
+      },
+      {
+        "type": "mcq",
+        "question": "According to the dialogue, what challenge did Marie Curie face as a woman in science?",
+        "options": [
+          "Lack of intelligence",
+          "Discrimination",
+          "Poor health",
+          "Lack of funding"
+        ],
+        "correct": 1,
+        "explanation": "Mai nói: 'Despite facing discrimination as a woman in science, she never gave up on her dreams.'"
+      },
+      {
+        "type": "mcq",
+        "question": "Choose the correct word: 'Her _____ to science changed the world.'",
+        "options": [
+          "dedicate",
+          "dedicated",
+          "dedication",
+          "dedicating"
+        ],
+        "correct": 2,
+        "explanation": "'Dedication' (danh từ, sự cống hiến) là từ đúng trong câu này."
+      },
+      {
+        "type": "mcq",
+        "question": "How many Nobel Prizes did Marie Curie win, and in which fields?",
+        "options": [
+          "One — Physics",
+          "Two — Physics and Chemistry",
+          "Three — Physics, Chemistry, and Medicine",
+          "Two — Chemistry and Biology"
+        ],
+        "correct": 1,
+        "explanation": "Marie Curie giành giải Nobel Vật lý (1903) và Hóa học (1911) — là người duy nhất đạt giải Nobel ở hai lĩnh vực khoa học khác nhau."
+      },
+      {
+        "type": "mcq",
+        "question": "Which of the following is NOT a quality of admirable people mentioned in the lesson?",
+        "options": [
+          "Determination",
+          "Compassion",
+          "Selfishness",
+          "Courage"
+        ],
+        "correct": 2,
+        "explanation": "Selfishness (ích kỷ) không phải phẩm chất đáng ngưỡng mộ và không được đề cập trong bài."
+      },
+      {
+        "type": "mcq",
+        "question": "In the dialogue, what does Mai's story about Marie Curie inspire her to do?",
+        "options": [
+          "Become a scientist",
+          "Work hard and overcome obstacles",
+          "Write a biography",
+          "Travel to France"
+        ],
+        "correct": 1,
+        "explanation": "Mai nói: 'Her story really inspires me to work hard and overcome any obstacles in my life.'"
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'overcome' (v) /ˌəʊvəˈkʌm/ mean?",
+        "options": [
+          "đầu hàng",
+          "vượt qua",
+          "bỏ qua",
+          "lảng tránh"
+        ],
+        "correct": 1,
+        "explanation": "'Overcome' nghĩa là vượt qua (khó khăn, trở ngại), thường dùng với 'obstacles' hoặc 'challenges'."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete the sentence: 'Marie Curie never _____ up on her dreams.'",
+        "options": [
+          "give",
+          "gives",
+          "gave",
+          "giving"
+        ],
+        "correct": 2,
+        "explanation": "'Gave' là thì quá khứ đơn của 'give', phù hợp với câu kể về sự kiện trong quá khứ."
+      },
+      {
+        "type": "mcq",
+        "question": "What did Nam say about Marie Curie's impact on the world?",
+        "options": [
+          "She changed the world of music forever.",
+          "She changed the world of science forever.",
+          "She changed the world of art forever.",
+          "She changed the world of literature forever."
+        ],
+        "correct": 1,
+        "explanation": "Nam nói: 'Her perseverance and passion for knowledge changed the world of science forever.'"
+      }
+    ],
     "exercises": [
       {
         "id": "p1-ex1",

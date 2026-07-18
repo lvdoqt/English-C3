@@ -17,6 +17,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "What is the main topic of Lan and Nam's conversation?",
+        "options": ["Vietnamese food", "Vietnamese lifestyles past and now", "Vietnamese festivals", "Vietnamese schools"],
+        "correct": 1,
+        "explanation": "They are discussing Vietnamese lifestyles in the past and now."
+      },
+      {
+        "type": "mcq",
+        "question": "In the past, people lived a _____ life.",
+        "options": ["fast-paced", "slow-paced", "modern", "stressful"],
+        "correct": 1,
+        "explanation": "People lived a slow-paced life in the countryside."
+      },
+      {
+        "type": "mcq",
+        "question": "What did people in the past spend time on?",
+        "options": ["smartphones", "farming and weaving", "social media", "video games"],
+        "correct": 1,
+        "explanation": "They spent time on farming, weaving, and going to traditional markets."
+      },
+      {
+        "type": "mcq",
+        "question": "What does Lan enjoy about living in a modern city?",
+        "options": ["it's peaceful", "it's convenient", "it's slow-paced", "it's traditional"],
+        "correct": 1,
+        "explanation": "Lan enjoys living in a modern city because it's convenient."
+      },
+      {
+        "type": "mcq",
+        "question": "What does Nam enjoy learning about?",
+        "options": ["modern technology", "traditional customs", "foreign languages", "science"],
+        "correct": 1,
+        "explanation": "Nam enjoys learning about traditional customs from his grandparents."
+      },
+      {
+        "type": "mcq",
+        "question": "The phrase 'pace of life' means _____.",
+        "options": ["nhịp sống", "chất lượng cuộc sống", "mức sống", "tuổi thọ"],
+        "correct": 0,
+        "explanation": "pace of life = nhịp sống."
+      },
+      {
+        "type": "mcq",
+        "question": "Lan says we should _____ our traditions.",
+        "options": ["forget", "preserve", "change", "ignore"],
+        "correct": 1,
+        "explanation": "Lan said: 'We should preserve our traditions while enjoying modern life.'"
+      },
+      {
+        "type": "mcq",
+        "question": "What do people use in modern life according to Lan?",
+        "options": ["oil lamps", "smartphones and social media", "bicycles", "folk games"],
+        "correct": 1,
+        "explanation": "People use smartphones, shop online, and spend time on social media."
+      },
+      {
+        "type": "mcq",
+        "question": "Which lifestyle does Lan prefer?",
+        "options": ["only traditional", "only modern", "both — modern city life and visiting the countryside", "neither"],
+        "correct": 2,
+        "explanation": "Lan enjoys modern city life but also loves visiting grandparents in the countryside."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'countryside' mean?",
+        "options": ["vùng nông thôn", "thành phố", "khu công nghiệp", "trung tâm thương mại"],
+        "correct": 0,
+        "explanation": "countryside = vùng nông thôn."
+      }
+    ],
     "exercises": [
       {
         "id": "gs-mcq1",

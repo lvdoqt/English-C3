@@ -18,6 +18,18 @@
         }
       ]
     },
+    "practice": [
+      {"type":"mcq","question":"According to the passage, why is lifelong learning essential?","options":["Technology never changes","Skills can become outdated quickly","Schools provide all knowledge","Learning ends after college"],"correct":1,"explanation":"Kỹ năng có thể trở nên lỗi thời nhanh chóng trong thế giới thay đổi."},
+      {"type":"mcq","question":"What did the career counselor recommend?","options":["Avoid online courses","Take online courses regularly","Focus only on work","Stop learning"],"correct":1,"explanation":"Cố vấn khuyên tham gia khóa học trực tuyến thường xuyên."},
+      {"type":"mcq","question":"Which online learning platforms are mentioned?","options":["Facebook, Instagram, TikTok","Coursera, edX, Udemy","Google, Yahoo, Bing","Amazon, eBay, Alibaba"],"correct":1,"explanation":"Coursera, edX và Udemy được đề cập trong bài đọc."},
+      {"type":"mcq","question":"What did the mentor warn the writer not to do?","options":["Study at all","Take on too many courses at once","Use online platforms","Ask for help"],"correct":1,"explanation":"Người cố vấn cảnh báo không nên tham gia quá nhiều khóa học cùng lúc."},
+      {"type":"mcq","question":"What does lifelong learning require according to the passage?","options":["Only money","Self-discipline and motivation","Natural talent","Luck"],"correct":1,"explanation":"Học tập suốt đời đòi hỏi tự kỷ luật và động lực."},
+      {"type":"mcq","question":"What did completing a data analysis course do for the writer?","options":["Nothing","Improved job performance","Wasted time","Caused stress"],"correct":1,"explanation":"Khóa học phân tích dữ liệu cải thiện hiệu suất công việc của người viết."},
+      {"type":"mcq","question":"Which is a benefit of lifelong learning mentioned?","options":["Boosts confidence","Makes you rich instantly","Guarantees success","Removes all challenges"],"correct":0,"explanation":"Tăng sự tự tin là một lợi ích được đề cập trong bài."},
+      {"type":"mcq","question":"What should learners focus on according to the mentor?","options":["Quantity only","Quality rather than quantity","Speed only","Cost only"],"correct":1,"explanation":"Nên tập trung vào chất lượng hơn là số lượng."},
+      {"type":"mcq","question":"What did the teacher say about learning?","options":["It's a destination","It's a journey","It's a burden","It's a competition"],"correct":1,"explanation":"Giáo viên nói học tập là một hành trình, không phải đích đến."},
+      {"type":"mcq","question":"What is the key to lifelong learning according to the passage?","options":["Stay curious and committed","Give up when facing difficulties","Learn as fast as possible","Only learn what you already know"],"correct":0,"explanation":"Chìa khóa là duy trì sự tò mò và cam kết học tập."}
+    ],
     "exercises": [
       {
         "id": "reading-ex1",

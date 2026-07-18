@@ -26,6 +26,128 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Choose the correct word: 'Solar power is a ______ source of energy.'",
+        "options": [
+          "renew",
+          "renewable",
+          "renewal",
+          "renewing"
+        ],
+        "correct": 1,
+        "explanation": "'Renewable' (adj): có thể tái tạo. Renewable energy là năng lượng tái tạo."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'sustainable' mean?",
+        "options": [
+          "Tạm thời",
+          "Bền vững",
+          "Đắt đỏ",
+          "Khó khăn"
+        ],
+        "correct": 1,
+        "explanation": "'Sustainable' (adj) nghĩa là bền vững, có thể duy trì trong thời gian dài mà không gây hại."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'eco-friendly' mean?",
+        "options": [
+          "Gây hại cho môi trường",
+          "Thân thiện với môi trường",
+          "Tiết kiệm chi phí",
+          "Có hiệu quả cao"
+        ],
+        "correct": 1,
+        "explanation": "'Eco-friendly' (adj) nghĩa là thân thiện với môi trường, không gây hại cho hệ sinh thái."
+      },
+      {
+        "type": "mcq",
+        "question": "Which word means 'to convert waste into reusable material'?",
+        "options": [
+          "Reduce",
+          "Reuse",
+          "Recycle",
+          "Remove"
+        ],
+        "correct": 2,
+        "explanation": "'Recycle' (v): tái chế - biến rác thải thành nguyên liệu có thể sử dụng lại."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'organic food' mean?",
+        "options": [
+          "Thực phẩm trồng bằng hóa chất",
+          "Thực phẩm hữu cơ, không thuốc trừ sâu độc hại",
+          "Thực phẩm chế biến sẵn",
+          "Thực phẩm đông lạnh"
+        ],
+        "correct": 1,
+        "explanation": "Thực phẩm hữu cơ (organic food) được trồng không sử dụng thuốc trừ sâu và hóa chất độc hại."
+      },
+      {
+        "type": "mcq",
+        "question": "The opposite of 'reduce' is ______.",
+        "options": [
+          "Decrease",
+          "Increase",
+          "Minimize",
+          "Lessen"
+        ],
+        "correct": 1,
+        "explanation": "'Increase' (tăng lên) là trái nghĩa với 'reduce' (giảm xuống, cắt giảm)."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'emission' mean?",
+        "options": [
+          "Khí thải",
+          "Năng lượng",
+          "Rác thải rắn",
+          "Tiếng ồn"
+        ],
+        "correct": 0,
+        "explanation": "'Emission' (n): khí thải, chất thải được thải ra môi trường, thường là khí nhà kính."
+      },
+      {
+        "type": "mcq",
+        "question": "'Conservation' is closest in meaning to ______.",
+        "options": [
+          "Destruction (phá hủy)",
+          "Protection (bảo vệ)",
+          "Pollution (ô nhiễm)",
+          "Waste (lãng phí)"
+        ],
+        "correct": 1,
+        "explanation": "'Conservation' (bảo tồn) gần nghĩa với 'protection' (bảo vệ, giữ gìn)."
+      },
+      {
+        "type": "mcq",
+        "question": "What type of word is 'biodegradable'?",
+        "options": [
+          "Danh từ (Noun)",
+          "Động từ (Verb)",
+          "Tính từ (Adjective)",
+          "Trạng từ (Adverb)"
+        ],
+        "correct": 2,
+        "explanation": "'Biodegradable' là tính từ (adjective), chỉ đặc tính có thể phân hủy sinh học."
+      },
+      {
+        "type": "mcq",
+        "question": "Choose the correct collocation: '______ the environment'",
+        "options": [
+          "Protect",
+          "Protection",
+          "Protective",
+          "Protecting"
+        ],
+        "correct": 0,
+        "explanation": "'Protect the environment' (bảo vệ môi trường) là collocation đúng với động từ 'protect'."
+      }
+    ],
     "exercises": [
       {
         "id": "mcq1",

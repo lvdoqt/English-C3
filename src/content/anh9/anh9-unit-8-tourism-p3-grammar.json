@@ -17,6 +17,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Which relative pronoun replaces a person as the subject?",
+        "options": ["which", "who", "where", "when"],
+        "correct": 1,
+        "explanation": "who thay thế cho người (làm chủ ngữ)."
+      },
+      {
+        "type": "mcq",
+        "question": "The hotel _____ we stayed was very comfortable.",
+        "options": ["who", "at which", "when", "whose"],
+        "correct": 1,
+        "explanation": "Sau giới từ 'at' dùng 'which' (at which = nơi mà)."
+      },
+      {
+        "type": "mcq",
+        "question": "Can 'that' be used after a comma?",
+        "options": ["Yes, always", "No, never", "Only for people", "Only for things"],
+        "correct": 1,
+        "explanation": "Không dùng 'that' sau dấu phẩy — phải dùng 'who/which'."
+      },
+      {
+        "type": "mcq",
+        "question": "Choose the correct word: 'The tourist _____ bag was stolen is at the police station.'",
+        "options": ["who", "which", "whose", "whom"],
+        "correct": 2,
+        "explanation": "'whose' chỉ sở hữu — cái túi của du khách."
+      },
+      {
+        "type": "mcq",
+        "question": "'Whom' is used as a(n) _____.",
+        "options": ["subject", "object", "possessive", "place"],
+        "correct": 1,
+        "explanation": "whom thay thế cho người (làm tân ngữ, trang trọng)."
+      },
+      {
+        "type": "mcq",
+        "question": "Which is correct: 'Everything _____ he said was true.'",
+        "options": ["who", "which", "that", "what"],
+        "correct": 2,
+        "explanation": "Sau 'everything' dùng 'that'."
+      },
+      {
+        "type": "mcq",
+        "question": "'Where' is used to replace a _____.",
+        "options": ["person", "thing", "place", "time"],
+        "correct": 2,
+        "explanation": "where thay thế cho nơi chốn (the city where...)."
+      },
+      {
+        "type": "mcq",
+        "question": "Choose the correct word: 'The year _____ I graduated was 2023.'",
+        "options": ["where", "which", "when", "whose"],
+        "correct": 2,
+        "explanation": "when thay thế cho thời gian (the year when...)."
+      },
+      {
+        "type": "mcq",
+        "question": "Which pronoun can replace BOTH people and things?",
+        "options": ["who", "whom", "that", "where"],
+        "correct": 2,
+        "explanation": "'that' có thể thay thế cho cả người và vật."
+      },
+      {
+        "type": "mcq",
+        "question": "She's the nicest person _____ I've ever met.",
+        "options": ["who", "which", "that", "where"],
+        "correct": 2,
+        "explanation": "Sau so sánh nhất ('the nicest') dùng 'that'."
+      }
+    ],
     "exercises": [
       {
         "id": "gr-mcq1",

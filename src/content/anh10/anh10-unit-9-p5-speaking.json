@@ -23,6 +23,128 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Which expression is best for introducing the person you admire?",
+        "options": [
+          "I hate to say",
+          "The person I admire most is",
+          "I don't like",
+          "Maybe someone"
+        ],
+        "correct": 1,
+        "explanation": "'The person I admire most is...' là cách giới thiệu phù hợp nhất."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: 'What I admire most about her is her _____.'",
+        "options": [
+          "boring",
+          "laziness",
+          "determination",
+          "weakness"
+        ],
+        "correct": 2,
+        "explanation": "'Determination' (sự quyết tâm) là phẩm chất tích cực phù hợp để nói về người mình ngưỡng mộ."
+      },
+      {
+        "type": "mcq",
+        "question": "Which phrase means 'ngưỡng mộ' in English?",
+        "options": [
+          "Look down on",
+          "Look up to",
+          "Look after",
+          "Look for"
+        ],
+        "correct": 1,
+        "explanation": "'Look up to' (ngưỡng mộ) là cụm từ đúng để diễn tả sự tôn trọng và ngưỡng mộ."
+      },
+      {
+        "type": "mcq",
+        "question": "What should you include in the introduction of a speaking about an admirable person?",
+        "options": [
+          "The person's weaknesses",
+          "Who the person is",
+          "Your daily routine",
+          "The weather"
+        ],
+        "correct": 1,
+        "explanation": "Phần mở đầu nên giới thiệu người đó là ai."
+      },
+      {
+        "type": "mcq",
+        "question": "Which linking word is used to add more information?",
+        "options": [
+          "However",
+          "Moreover",
+          "Therefore",
+          "Because"
+        ],
+        "correct": 1,
+        "explanation": "'Moreover' (hơn nữa) được dùng để bổ sung thêm thông tin."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete the expression: 'He/She _____ many challenges such as...'",
+        "options": [
+          "ignored",
+          "overcame",
+          "created",
+          "avoided"
+        ],
+        "correct": 1,
+        "explanation": "'Overcome challenges' (vượt qua thử thách) là cụm từ thường dùng khi nói về người đáng ngưỡng mộ."
+      },
+      {
+        "type": "mcq",
+        "question": "What is the correct order of a speaking structure?",
+        "options": [
+          "Conclusion - Introduction - Body",
+          "Introduction - Background - Achievements - Conclusion",
+          "Achievements - Introduction - Conclusion",
+          "Body - Introduction - Conclusion"
+        ],
+        "correct": 1,
+        "explanation": "Cấu trúc bài nói: Introduction → Background → Achievements → Conclusion."
+      },
+      {
+        "type": "mcq",
+        "question": "Which expression is used to describe a person's qualities?",
+        "options": [
+          "He/She is incredibly...",
+          "He/She went to...",
+          "He/She ate...",
+          "He/She bought..."
+        ],
+        "correct": 0,
+        "explanation": "'He/She is incredibly...' được dùng để mô tả phẩm chất của một người."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'I look up to someone' mean?",
+        "options": [
+          "I am taller than someone",
+          "I admire and respect someone",
+          "I search for someone",
+          "I look at someone from above"
+        ],
+        "correct": 1,
+        "explanation": "'Look up to someone' nghĩa là ngưỡng mộ và tôn trọng ai đó."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: 'He/she is known _____ his remarkable achievements.'",
+        "options": [
+          "as",
+          "for",
+          "by",
+          "with"
+        ],
+        "correct": 1,
+        "explanation": "'Be known for' (được biết đến vì) là cấu trúc đúng."
+      }
+    ],
     "exercises": [
       {
         "id": "p5-ex1",

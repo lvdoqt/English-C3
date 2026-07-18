@@ -23,6 +23,128 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "\"Achievement\" có nghĩa là gì trong tiếng Việt?",
+        "options": [
+          "thành tựu",
+          "thất bại",
+          "khó khăn",
+          "mục tiêu"
+        ],
+        "correct": 0,
+        "explanation": "\"Achievement\" là danh từ, nghĩa là thành tựu, điều đạt được sau quá trình nỗ lực."
+      },
+      {
+        "type": "mcq",
+        "question": "Từ nào sau đây có nghĩa là \"người tiên phong\"?",
+        "options": [
+          "follower",
+          "pioneer",
+          "observer",
+          "critic"
+        ],
+        "correct": 1,
+        "explanation": "\"Pioneer\" là người tiên phong, người đầu tiên làm điều gì đó mới mẻ."
+      },
+      {
+        "type": "mcq",
+        "question": "Từ nào đồng nghĩa với \"determined\"?",
+        "options": [
+          "hesitant",
+          "resolute",
+          "indifferent",
+          "uncertain"
+        ],
+        "correct": 1,
+        "explanation": "\"Resolute\" (kiên quyết) là từ đồng nghĩa với \"determined\" (quyết tâm)."
+      },
+      {
+        "type": "mcq",
+        "question": "Từ nào TRÁI nghĩa với \"courageous\"?",
+        "options": [
+          "brave",
+          "fearless",
+          "cowardly",
+          "daring"
+        ],
+        "correct": 2,
+        "explanation": "\"Courageous\" (dũng cảm) trái nghĩa với \"cowardly\" (hèn nhát)."
+      },
+      {
+        "type": "mcq",
+        "question": "Dạng danh từ của \"determined\" là gì?",
+        "options": [
+          "determine",
+          "determination",
+          "determining",
+          "determinant"
+        ],
+        "correct": 1,
+        "explanation": "\"Determination\" (sự quyết tâm) là danh từ của \"determined\" (tính từ)."
+      },
+      {
+        "type": "mcq",
+        "question": "Dạng tính từ của \"vision\" là gì?",
+        "options": [
+          "visible",
+          "visionary",
+          "visual",
+          "viewable"
+        ],
+        "correct": 1,
+        "explanation": "\"Visionary\" (có tầm nhìn xa) là tính từ của \"vision\" (tầm nhìn)."
+      },
+      {
+        "type": "mcq",
+        "question": "Chọn collocation đúng: \"to make a _____\"",
+        "options": [
+          "contribution",
+          "contribute",
+          "contributing",
+          "contributor"
+        ],
+        "correct": 0,
+        "explanation": "\"Make a contribution\" (đóng góp) là collocation chuẩn."
+      },
+      {
+        "type": "mcq",
+        "question": "Chọn collocation đúng: \"to leave a _____\"",
+        "options": [
+          "legacy",
+          "legend",
+          "legal",
+          "leisure"
+        ],
+        "correct": 0,
+        "explanation": "\"Leave a legacy\" (để lại di sản) là collocation chuẩn."
+      },
+      {
+        "type": "mcq",
+        "question": "Điền từ đúng: Marie Curie was a _____ scientist who won two Nobel Prizes.",
+        "options": [
+          "remark",
+          "remarkable",
+          "remarkably",
+          "remarking"
+        ],
+        "correct": 1,
+        "explanation": "\"Remarkable\" (tính từ, nghĩa là xuất sắc, phi thường) bổ nghĩa cho danh từ scientist."
+      },
+      {
+        "type": "mcq",
+        "question": "\"Biography\" là gì?",
+        "options": [
+          "một cuốn sách khoa học",
+          "tiểu sử của một người",
+          "một câu chuyện hư cấu",
+          "một bài thơ"
+        ],
+        "correct": 1,
+        "explanation": "\"Biography\" (tiểu sử) là câu chuyện về cuộc đời có thật của một người."
+      }
+    ],
     "exercises": [
       {
         "id": "p2-ex1",

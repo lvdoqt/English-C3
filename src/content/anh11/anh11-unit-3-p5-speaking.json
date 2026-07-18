@@ -23,6 +23,128 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Which expression is best to start a presentation about a person you admire?",
+        "options": [
+          "I don't like",
+          "The person I admire most is",
+          "Maybe someone",
+          "I hate to say"
+        ],
+        "correct": 1,
+        "explanation": "'The person I admire most is...' là cách mở đầu phù hợp và lịch sự."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: 'What I admire most about her is her _____.'",
+        "options": [
+          "laziness",
+          "selfishness",
+          "determination",
+          "weakness"
+        ],
+        "correct": 2,
+        "explanation": "'Determination' (sự quyết tâm) là phẩm chất tích cực đáng ngưỡng mộ."
+      },
+      {
+        "type": "mcq",
+        "question": "Which linking word shows contrast between two ideas?",
+        "options": [
+          "Moreover",
+          "However",
+          "Furthermore",
+          "Additionally"
+        ],
+        "correct": 1,
+        "explanation": "'However' (tuy nhiên) được dùng để chỉ sự tương phản, đối lập."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: 'I really _____ to my grandmother because she is kind and hardworking.'",
+        "options": [
+          "look down",
+          "look up",
+          "look after",
+          "look for"
+        ],
+        "correct": 1,
+        "explanation": "'Look up to' nghĩa là ngưỡng mộ, tôn trọng ai đó."
+      },
+      {
+        "type": "mcq",
+        "question": "Which phrase is appropriate for describing achievements?",
+        "options": [
+          "She failed completely",
+          "She achieved remarkable success",
+          "She avoided work",
+          "She gave up easily"
+        ],
+        "correct": 1,
+        "explanation": "'Achieved remarkable success' là cách diễn đạt tích cực về thành tựu."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: '_____, I'd like to talk about my mother.'",
+        "options": [
+          "In conclusion",
+          "First of all",
+          "Finally",
+          "Never mind"
+        ],
+        "correct": 1,
+        "explanation": "'First of all' (trước hết) dùng để bắt đầu bài nói."
+      },
+      {
+        "type": "mcq",
+        "question": "What should a conclusion of a speech include?",
+        "options": [
+          "New topic",
+          "Summary and final thoughts",
+          "Irrelevant details",
+          "Another introduction"
+        ],
+        "correct": 1,
+        "explanation": "Kết luận nên tóm tắt lại ý chính và đưa ra suy nghĩ cuối cùng."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: 'She _____ many obstacles to reach her goals.'",
+        "options": [
+          "created",
+          "overcame",
+          "avoided",
+          "ignored"
+        ],
+        "correct": 1,
+        "explanation": "'Overcame' (vượt qua) là từ phù hợp khi nói về vượt qua trở ngại."
+      },
+      {
+        "type": "mcq",
+        "question": "Which quality is NOT positive when describing someone?",
+        "options": [
+          "Compassionate",
+          "Arrogant",
+          "Determined",
+          "Generous"
+        ],
+        "correct": 1,
+        "explanation": "'Arrogant' (kiêu ngạo) là phẩm chất tiêu cực, không đáng ngưỡng mộ."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: '_____ her difficult childhood, she became very successful.'",
+        "options": [
+          "Because of",
+          "Despite",
+          "So",
+          "Therefore"
+        ],
+        "correct": 1,
+        "explanation": "'Despite' (mặc dù) thể hiện sự tương phản giữa khó khăn và thành công."
+      }
+    ],
     "exercises": [
       {
         "id": "p5-ex1",

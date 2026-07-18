@@ -23,6 +23,88 @@
         }
       ]
     },
+    "practice": [
+      {
+        "id": "p5-prac1",
+        "type": "mcq",
+        "question": "Which expression is best for introducing a person in a speech?",
+        "options": ["I hate to say", "The person I admire most is", "Maybe someone", "I don't talk about"],
+        "correct": 1,
+        "explanation": "'The person I admire most is...' là cách giới thiệu phù hợp nhất."
+      },
+      {
+        "id": "p5-prac2",
+        "type": "mcq",
+        "question": "What does 'look up to' mean?",
+        "options": ["To dislike", "To admire and respect", "To look physically up", "To ignore"],
+        "correct": 1,
+        "explanation": "'Look up to' nghĩa là ngưỡng mộ, tôn trọng ai đó."
+      },
+      {
+        "id": "p5-prac3",
+        "type": "mcq",
+        "question": "Which linking word shows cause and reason?",
+        "options": ["However", "Because", "Moreover", "Finally"],
+        "correct": 1,
+        "explanation": "'Because' được dùng để nêu nguyên nhân, lý do."
+      },
+      {
+        "id": "p5-prac4",
+        "type": "mcq",
+        "question": "What is the first step in a speaking structure?",
+        "options": ["Conclusion", "Introduce the person", "Describe achievements", "Give reasons"],
+        "correct": 1,
+        "explanation": "Bước đầu tiên là giới thiệu người mà bạn sẽ nói về."
+      },
+      {
+        "id": "p5-prac5",
+        "type": "mcq",
+        "question": "Which quality is NOT admirable?",
+        "options": ["Determination", "Kindness", "Selfishness", "Perseverance"],
+        "correct": 2,
+        "explanation": "Selfishness (ích kỷ) là phẩm chất tiêu cực, không đáng ngưỡng mộ."
+      },
+      {
+        "id": "p5-prac6",
+        "type": "mcq",
+        "question": "Complete: 'I admire her _____ her dedication.'",
+        "options": ["because of", "despite", "although", "however"],
+        "correct": 0,
+        "explanation": "'Because of' + noun phrase (her dedication) là cấu trúc đúng."
+      },
+      {
+        "id": "p5-prac7",
+        "type": "mcq",
+        "question": "Which phrase describes achievements correctly?",
+        "options": ["She failed everything", "She achieved remarkable success", "She avoided work", "She gave up early"],
+        "correct": 1,
+        "explanation": "'Achieved remarkable success' diễn tả thành tích một cách tích cực."
+      },
+      {
+        "id": "p5-prac8",
+        "type": "mcq",
+        "question": "'Moreover' is used to _____.",
+        "options": ["show contrast", "add information", "give reasons", "summarize"],
+        "correct": 1,
+        "explanation": "'Moreover' (hơn nữa) được dùng để bổ sung thêm thông tin."
+      },
+      {
+        "id": "p5-prac9",
+        "type": "mcq",
+        "question": "What makes a good conclusion in a speech?",
+        "options": ["New topics", "Summarizing impact and legacy", "Repeating everything", "Asking a question"],
+        "correct": 1,
+        "explanation": "Kết luận tốt nên tóm tắt tác động và di sản của người được nói đến."
+      },
+      {
+        "id": "p5-prac10",
+        "type": "mcq",
+        "question": "Which sentence describes overcoming challenges?",
+        "options": ["She avoided problems", "She overcame many obstacles", "She gave up quickly", "She ignored difficulties"],
+        "correct": 1,
+        "explanation": "'Overcame many obstacles' nghĩa là vượt qua nhiều trở ngại."
+      }
+    ],
     "exercises": [
       {
         "id": "p5-ex1",

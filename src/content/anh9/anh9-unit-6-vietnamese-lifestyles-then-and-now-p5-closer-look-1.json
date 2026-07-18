@@ -17,6 +17,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "_____ means 'thuộc nông thôn'.",
+        "options": ["Urban", "Rural", "Industrial", "Modern"],
+        "correct": 1,
+        "explanation": "rural = thuộc nông thôn."
+      },
+      {
+        "type": "mcq",
+        "question": "The word 'traditional' has stress on which syllable?",
+        "options": ["First", "Second", "Third"],
+        "correct": 1,
+        "explanation": "traditional → tra-DI-tion-al."
+      },
+      {
+        "type": "mcq",
+        "question": "Which is a past activity?",
+        "options": ["shopping online", "farming", "using smartphones", "playing video games"],
+        "correct": 1,
+        "explanation": "Farming was a common past activity."
+      },
+      {
+        "type": "mcq",
+        "question": "The word 'technological' has stress on which syllable?",
+        "options": ["First", "Second", "Third", "Fourth"],
+        "correct": 2,
+        "explanation": "technological → tech-no-LO-gi-cal."
+      },
+      {
+        "type": "mcq",
+        "question": "People in the past played _____ for entertainment.",
+        "options": ["video games", "folk games", "online games", "mobile games"],
+        "correct": 1,
+        "explanation": "Folk games were popular in the past."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'industrial' mean?",
+        "options": ["thuộc nông nghiệp", "thuộc công nghiệp", "thuộc giáo dục", "thuộc y tế"],
+        "correct": 1,
+        "explanation": "industrial = thuộc công nghiệp."
+      },
+      {
+        "type": "mcq",
+        "question": "Which modern activity replaces traditional shopping?",
+        "options": ["bartering", "online shopping", "farming", "weaving"],
+        "correct": 1,
+        "explanation": "Online shopping replaces traditional shopping."
+      },
+      {
+        "type": "mcq",
+        "question": "Words ending in '-ial' usually have stress on the syllable _____.",
+        "options": ["first", "before '-ial'", "last", "second"],
+        "correct": 1,
+        "explanation": "Từ kết thúc bằng -ial có trọng âm rơi vào âm tiết liền trước."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'preserve' mean?",
+        "options": ["bảo tồn", "phá hủy", "thay đổi", "quên"],
+        "correct": 0,
+        "explanation": "preserve = bảo tồn."
+      },
+      {
+        "type": "mcq",
+        "question": "The word 'agricultural' has stress on which syllable?",
+        "options": ["First", "Second", "Third", "Fourth"],
+        "correct": 2,
+        "explanation": "agricultural → a-gri-CUL-tur-al."
+      }
+    ],
     "exercises": [
       {
         "id": "acl1-mcq1",

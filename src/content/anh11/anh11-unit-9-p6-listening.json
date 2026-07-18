@@ -27,6 +27,128 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "When was Steve Jobs born according to the listening script?",
+        "options": [
+          "1955",
+          "1965",
+          "1976",
+          "1985"
+        ],
+        "correct": 0,
+        "explanation": "Bài nghe nói rõ: 'Steve Jobs was born on February 24, 1955, in San Francisco, California.'"
+      },
+      {
+        "type": "mcq",
+        "question": "Where did Steve Jobs and Steve Wozniak found Apple?",
+        "options": [
+          "Trong trường đại học",
+          "Trong văn phòng",
+          "Trong ga-ra của bố mẹ Jobs",
+          "Trong nhà máy"
+        ],
+        "correct": 2,
+        "explanation": "Bài nghe nói: 'In 1976, when he was just 21 years old, he co-founded Apple Computer with his friend Steve Wozniak in his parents' garage.'"
+      },
+      {
+        "type": "mcq",
+        "question": "What happened to Steve Jobs in 1985?",
+        "options": [
+          "Ông thành lập Apple",
+          "Ông bị buộc phải rời Apple",
+          "Ông qua đời",
+          "Ông trở thành CEO"
+        ],
+        "correct": 1,
+        "explanation": "Bài nghe nói: 'In 1985, after a power struggle with Apple's board of directors, he was forced to leave the company he had created.'"
+      },
+      {
+        "type": "mcq",
+        "question": "Which animation studio did Jobs buy after leaving Apple?",
+        "options": [
+          "Disney",
+          "Pixar",
+          "DreamWorks",
+          "Netflix"
+        ],
+        "correct": 1,
+        "explanation": "Bài nghe nói: 'He founded NeXT Computer and bought Pixar Animation Studios, which later produced hit movies like Toy Story.'"
+      },
+      {
+        "type": "mcq",
+        "question": "When did Steve Jobs return to Apple?",
+        "options": [
+          "1985",
+          "1990",
+          "1997",
+          "2005"
+        ],
+        "correct": 2,
+        "explanation": "Bài nghe nói: 'In 1997, Apple was struggling and asked Jobs to return. He agreed, and under his leadership, Apple launched groundbreaking products.'"
+      },
+      {
+        "type": "mcq",
+        "question": "Which product is NOT mentioned in the listening script?",
+        "options": [
+          "iPhone",
+          "iPad",
+          "Apple Watch",
+          "iPod"
+        ],
+        "correct": 2,
+        "explanation": "Bài nghe đề cập đến iMac, iPod, iPhone, và iPad nhưng không đề cập đến Apple Watch."
+      },
+      {
+        "type": "mcq",
+        "question": "What was Steve Jobs known for according to the listening?",
+        "options": [
+          "Sự lười biếng",
+          "Sự cầu toàn và chú ý đến chi tiết",
+          "Dễ dàng bỏ cuộc",
+          "Tránh né thử thách"
+        ],
+        "correct": 1,
+        "explanation": "Bài nghe nói: 'Jobs was known for his perfectionism and attention to detail.'"
+      },
+      {
+        "type": "mcq",
+        "question": "What is Steve Jobs' famous quote from his 2005 Stanford speech?",
+        "options": [
+          "Think different",
+          "Stay hungry, stay foolish",
+          "Just do it",
+          "Be yourself"
+        ],
+        "correct": 1,
+        "explanation": "Bài nghe nói: 'His famous quote, Stay hungry, stay foolish, from his 2005 Stanford commencement speech, continues to inspire entrepreneurs worldwide.'"
+      },
+      {
+        "type": "mcq",
+        "question": "How old was Steve Jobs when he died?",
+        "options": [
+          "50",
+          "56",
+          "60",
+          "65"
+        ],
+        "correct": 1,
+        "explanation": "Bài nghe nói: 'Steve Jobs died on October 5, 2011, at the age of 56, after battling pancreatic cancer.'"
+      },
+      {
+        "type": "mcq",
+        "question": "What listening strategy should you use to find specific information like dates and numbers?",
+        "options": [
+          "Nghe để nắm ý chính (listening for gist)",
+          "Nghe để tìm thông tin cụ thể (listening for details)",
+          "Nghe để hiểu thái độ (listening for attitude)",
+          "Đoán nội dung trước khi nghe"
+        ],
+        "correct": 1,
+        "explanation": "Listening for details là chiến lược nghe để tìm thông tin cụ thể như ngày tháng, số liệu, tên riêng. Listening for gist là nghe để nắm ý chính."
+      }
+    ],
     "exercises": [
       {
         "id": "p6-ex1",

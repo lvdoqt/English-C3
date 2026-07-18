@@ -27,6 +27,18 @@
         }
       ]
     },
+    "practice": [
+      {"type":"mcq","question":"Kỹ năng đọc nào giúp tìm ý chính của bài nhanh chóng?","options":["Scanning","Skimming","Inference","Translation"],"correct":1,"explanation":"Skimming là đọc lướt để nắm ý chính, thường đọc câu đầu và câu cuối mỗi đoạn."},
+      {"type":"mcq","question":"Marie Curie học tại trường đại học nào ở Paris?","options":["Oxford University","Sorbonne University","Harvard University","Cambridge University"],"correct":1,"explanation":"Bài đọc nói rõ: 'Marie moved to Paris to study physics and mathematics at the Sorbonne University.'"},
+      {"type":"mcq","question":"Marie và Pierre Curie phát hiện ra hai nguyên tố nào năm 1898?","options":["X-rays và uranium","Polonium và radium","Uranium và plutonium","Radium và X-rays"],"correct":1,"explanation":"Bài đọc: 'the Curies discovered two new radioactive elements: polonium and radium.'"},
+      {"type":"mcq","question":"Kỹ năng 'scanning' có nghĩa là gì?","options":["Đọc từng chữ cẩn thận","Tìm thông tin cụ thể","Đoán nghĩa từ ngữ cảnh","Tóm tắt bài đọc"],"correct":1,"explanation":"Scanning là kỹ năng tìm thông tin cụ thể như ngày tháng, số liệu, tên riêng trong bài."},
+      {"type":"mcq","question":"Nelson Mandela đã ở tù bao nhiêu năm?","options":["17 năm","27 năm","30 năm","20 năm"],"correct":1,"explanation":"Bài đọc nói: 'Mandela spent 27 years in prison, mostly on Robben Island.'"},
+      {"type":"mcq","question":"'Making inferences' là gì?","options":["Đọc to","Hiểu thông tin ngầm","Dịch từ","Học thuộc sự kiện"],"correct":1,"explanation":"Making inferences là suy luận thông tin không được nói trực tiếp nhưng có thể hiểu từ ngữ cảnh."},
+      {"type":"mcq","question":"Steve Jobs đồng sáng lập Apple năm nào?","options":["1955","1976","1985","1997"],"correct":1,"explanation":"Bài đọc: 'In 1976, Jobs and Steve Wozniak founded Apple in Jobs' parents' garage.'"},
+      {"type":"mcq","question":"Điều gì đã xảy ra với Pierre Curie năm 1906?","options":["Ông đoạt giải Nobel","Ông qua đời trong tai nạn","Ông chuyển đến Ba Lan","Ông nghỉ hưu"],"correct":1,"explanation":"Bài đọc: 'Tragedy struck in 1906 when Pierre was killed in a street accident.'"},
+      {"type":"mcq","question":"Từ 'exceptional' trong bài đọc có nghĩa là gì?","options":["bình thường","xuất sắc","kém cỏi","trung bình"],"correct":1,"explanation":"'Exceptional intelligence' nghĩa là trí thông minh xuất sắc, vượt trội."},
+      {"type":"mcq","question":"Ý chính của bài đọc về Marie Curie là gì?","options":["Bà là người nhập cư Ba Lan","Bà vượt qua trở ngại để trở thành nhà khoa học tiên phong","Bà có cuộc sống gia đình hạnh phúc","Bà chỉ quan tâm đến tiền"],"correct":1,"explanation":"Bài đọc tập trung vào hành trình vượt qua khó khăn và những thành tựu khoa học của Marie Curie."}
+    ],
     "exercises": [
       {
         "id": "p4-ex1",

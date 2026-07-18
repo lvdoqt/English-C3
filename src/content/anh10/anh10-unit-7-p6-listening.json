@@ -27,6 +27,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "When was Steve Jobs born according to the listening?",
+        "options": ["February 24, 1955", "February 24, 1965", "March 14, 1955", "January 1, 1955"],
+        "correct": 0,
+        "explanation": "Bài nghe nói rõ: 'Steve Jobs was born on February 24, 1955, in San Francisco, California.'"
+      },
+      {
+        "type": "mcq",
+        "question": "Where did Jobs and Wozniak start Apple?",
+        "options": ["In a university lab", "In Jobs' parents' garage", "In an office building", "In a factory"],
+        "correct": 1,
+        "explanation": "Bài nghe: 'he co-founded Apple Computer with his friend Steve Wozniak in his parents' garage.'"
+      },
+      {
+        "type": "mcq",
+        "question": "What happened to Steve Jobs in 1985?",
+        "options": ["He founded Pixar", "He was forced to leave Apple", "He became CEO", "He died"],
+        "correct": 1,
+        "explanation": "Bài nghe: 'In 1985, after a power struggle... he was forced to leave the company he had created.'"
+      },
+      {
+        "type": "mcq",
+        "question": "Which company did Jobs buy that produced Toy Story?",
+        "options": ["Disney", "Pixar Animation Studios", "NeXT Computer", "Microsoft"],
+        "correct": 1,
+        "explanation": "Bài nghe: 'He bought Pixar Animation Studios, which later produced hit movies like Toy Story.'"
+      },
+      {
+        "type": "mcq",
+        "question": "What listening strategy should you use first?",
+        "options": ["Write everything down", "Read questions beforehand and predict content", "Listen without preparation", "Translate every word"],
+        "correct": 1,
+        "explanation": "Pre-listening strategy: đọc câu hỏi trước và dự đoán nội dung sẽ nghe."
+      },
+      {
+        "type": "mcq",
+        "question": "When did Jobs return to Apple?",
+        "options": ["1985", "1990", "1997", "2005"],
+        "correct": 2,
+        "explanation": "Bài nghe: 'In 1997, Apple was struggling and asked Jobs to return.'"
+      },
+      {
+        "type": "mcq",
+        "question": "What was Steve Jobs' famous quote?",
+        "options": ["Think different", "Stay hungry, stay foolish", "Just do it", "Be the change"],
+        "correct": 1,
+        "explanation": "Bài nghe: 'His famous quote, Stay hungry, stay foolish, from his 2005 Stanford commencement speech.'"
+      },
+      {
+        "type": "mcq",
+        "question": "How old was Steve Jobs when he died?",
+        "options": ["50", "56", "60", "65"],
+        "correct": 1,
+        "explanation": "Bài nghe: 'Steve Jobs died on October 5, 2011, at the age of 56, after battling pancreatic cancer.'"
+      },
+      {
+        "type": "mcq",
+        "question": "Which listening skill involves understanding the speaker's attitude?",
+        "options": ["Listening for details", "Listening for gist", "Listening for attitude", "Listening for numbers"],
+        "correct": 2,
+        "explanation": "Listening for attitude là nghe để hiểu thái độ, cảm xúc của người nói."
+      },
+      {
+        "type": "mcq",
+        "question": "What did Jobs believe about technology?",
+        "options": ["It should be complicated", "It should be beautiful and easy to use", "It should be expensive", "It should be rare"],
+        "correct": 1,
+        "explanation": "Bài nghe: 'He believed that technology should be beautiful and easy to use.'"
+      }
+    ],
     "exercises": [
       {
         "id": "p6-ex1",

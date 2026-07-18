@@ -13,6 +13,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "How long has Lan lived in Ho Chi Minh City?",
+        "options": ["two years", "three years", "four years", "five years"],
+        "correct": 1,
+        "explanation": "Lan moved to Ho Chi Minh City three years ago."
+      },
+      {
+        "type": "mcq",
+        "question": "What overwhelmed Lan at first?",
+        "options": ["the expensive cost", "the fast pace of life", "the unfriendly people", "the bad weather"],
+        "correct": 1,
+        "explanation": "Lan was overwhelmed by the fast pace of life."
+      },
+      {
+        "type": "mcq",
+        "question": "City life has taught Lan to be _____.",
+        "options": ["careful with money", "independent and confident", "a good driver", "a good cook"],
+        "correct": 1,
+        "explanation": "City life taught Lan to be independent and confident."
+      },
+      {
+        "type": "mcq",
+        "question": "What does Lan believe about big cities?",
+        "options": ["the bigger, the more dangerous", "the bigger, the more opportunities", "the bigger, the more polluted", "the bigger, the lonelier"],
+        "correct": 1,
+        "explanation": "Lan believes the bigger the city, the more opportunities it offers."
+      },
+      {
+        "type": "mcq",
+        "question": "In a paragraph about city life, what should the topic sentence do?",
+        "options": ["give examples", "introduce city life in general", "list disadvantages", "conclude"],
+        "correct": 1,
+        "explanation": "The topic sentence introduces the topic of city life in general or a specific city."
+      },
+      {
+        "type": "mcq",
+        "question": "Which is a useful phrase for describing city advantages?",
+        "options": ["crowded and noisy", "convenient and modern", "expensive and stressful", "polluted and dangerous"],
+        "correct": 1,
+        "explanation": "Convenient and modern are useful for describing city advantages."
+      },
+      {
+        "type": "mcq",
+        "question": "What did Lan enjoy about Ho Chi Minh City?",
+        "options": ["nothing", "the facilities and public transport", "the quiet streets", "the cheap housing"],
+        "correct": 1,
+        "explanation": "Lan enjoys excellent facilities and convenient public transport."
+      },
+      {
+        "type": "mcq",
+        "question": "The sample paragraph uses the structure: topic sentence → advantages → _____ → conclusion.",
+        "options": ["disadvantages", "more advantages", "story", "questions"],
+        "correct": 0,
+        "explanation": "The structure is: topic sentence → advantages → disadvantages → conclusion."
+      },
+      {
+        "type": "mcq",
+        "question": "What double comparative does Lan use in the listening passage?",
+        "options": ["the older... the wiser", "the more time... the more I appreciate", "the faster... the better", "the sooner... the better"],
+        "correct": 1,
+        "explanation": "Lan said: 'The more time I spend here, the more I appreciate city life.'"
+      },
+      {
+        "type": "mcq",
+        "question": "When writing a paragraph, the concluding sentence should _____.",
+        "options": ["introduce new ideas", "give your opinion about city life", "list all problems", "ask a question"],
+        "correct": 1,
+        "explanation": "The concluding sentence should contain your opinion about city life."
+      }
+    ],
     "exercises": [
       {
         "id": "sk2-mcq1",

@@ -27,6 +27,138 @@
         }
       ]
     },
+    "practice": [
+      {
+        "id": "p6-prac1",
+        "type": "mcq",
+        "question": "Steve Jobs sinh năm nào?",
+        "options": [
+          "1954",
+          "1955",
+          "1956",
+          "1960"
+        ],
+        "correct": 1,
+        "explanation": "Bài nghe nói: 'Steve Jobs was born on February 24, 1955.' Ông sinh năm 1955 tại San Francisco."
+      },
+      {
+        "id": "p6-prac2",
+        "type": "mcq",
+        "question": "Ai là người đồng sáng lập Apple với Steve Jobs?",
+        "options": [
+          "Bill Gates",
+          "Steve Wozniak",
+          "Tim Cook",
+          "Jony Ive"
+        ],
+        "correct": 1,
+        "explanation": "Bài nghe: 'he co-founded Apple Computer with his friend Steve Wozniak.' Hai người cùng nhau khởi nghiệp trong garage."
+      },
+      {
+        "id": "p6-prac3",
+        "type": "mcq",
+        "question": "Tại sao Steve Jobs rời Apple vào năm 1985?",
+        "options": [
+          "Vì ông muốn nghỉ hưu",
+          "Vì một cuộc đấu tranh quyền lực với hội đồng quản trị",
+          "Vì công ty phá sản",
+          "Vì ông chuyển sang làm việc tại Microsoft"
+        ],
+        "correct": 1,
+        "explanation": "Bài nghe: 'after a power struggle with Apple's board of directors, he was forced to leave the company.'"
+      },
+      {
+        "id": "p6-prac4",
+        "type": "mcq",
+        "question": "Hãng phim nào Jobs mua lại và sản xuất Toy Story?",
+        "options": [
+          "Disney",
+          "DreamWorks",
+          "Pixar",
+          "Universal"
+        ],
+        "correct": 2,
+        "explanation": "Bài nghe: 'He... bought Pixar Animation Studios, which later produced hit movies like Toy Story.'"
+      },
+      {
+        "id": "p6-prac5",
+        "type": "mcq",
+        "question": "Năm nào Jobs quay trở lại Apple?",
+        "options": [
+          "1995",
+          "1996",
+          "1997",
+          "1998"
+        ],
+        "correct": 2,
+        "explanation": "Bài nghe: 'In 1997, Apple was struggling and asked Jobs to return.'"
+      },
+      {
+        "id": "p6-prac6",
+        "type": "mcq",
+        "question": "Sản phẩm nào sau đây KHÔNG được tạo ra dưới thời Jobs lãnh đạo?",
+        "options": [
+          "iMac",
+          "iPod",
+          "Apple Watch",
+          "iPad"
+        ],
+        "correct": 2,
+        "explanation": "Bài nghe liệt kê iMac, iPod, iPhone và iPad. Apple Watch ra mắt sau khi Jobs qua đời."
+      },
+      {
+        "id": "p6-prac7",
+        "type": "mcq",
+        "question": "Câu nói nổi tiếng nào của Jobs được nhắc đến trong bài nghe?",
+        "options": [
+          "Think different",
+          "Stay hungry, stay foolish",
+          "The journey is the reward",
+          "Innovation distinguishes between a leader and a follower"
+        ],
+        "correct": 1,
+        "explanation": "Bài nghe: 'His famous quote, Stay hungry, stay foolish, from his 2005 Stanford commencement speech.'"
+      },
+      {
+        "id": "p6-prac8",
+        "type": "mcq",
+        "question": "Jobs qua đời ở độ tuổi nào và vì căn bệnh gì?",
+        "options": [
+          "50 tuổi, bệnh tim",
+          "56 tuổi, ung thư tụy",
+          "60 tuổi, ung thư phổi",
+          "65 tuổi, đột quỵ"
+        ],
+        "correct": 1,
+        "explanation": "Bài nghe: 'Steve Jobs died on October 5, 2011, at the age of 56, after battling pancreatic cancer.'"
+      },
+      {
+        "id": "p6-prac9",
+        "type": "mcq",
+        "question": "Chiến lược nghe nào giúp dự đoán nội dung trước khi nghe?",
+        "options": [
+          "While-listening",
+          "Post-listening",
+          "Pre-listening",
+          "Note-taking"
+        ],
+        "correct": 2,
+        "explanation": "Phần lý thuyết nêu: 'Pre-listening: Đọc câu hỏi trước, dự đoán nội dung' — đây là bước chuẩn bị quan trọng."
+      },
+      {
+        "id": "p6-prac10",
+        "type": "mcq",
+        "question": "Khi nghe để tìm thông tin cụ thể như số liệu, ngày tháng, ta nên áp dụng kỹ thuật nào?",
+        "options": [
+          "Listen for gist",
+          "Listen for details",
+          "Listen for attitude",
+          "Listen for pronunciation"
+        ],
+        "correct": 1,
+        "explanation": "Phần lý thuyết giải thích: 'Listen for details: Nghe để tìm thông tin cụ thể' — phù hợp với việc tìm số liệu, ngày tháng."
+      }
+    ],
     "exercises": [
       {
         "id": "p6-ex1",

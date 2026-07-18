@@ -17,6 +17,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Mr. Nam is a _____ in the community.",
+        "options": ["police officer", "garbage collector", "firefighter", "postman"],
+        "correct": 1,
+        "explanation": "Mr. Nam is a garbage collector."
+      },
+      {
+        "type": "mcq",
+        "question": "How long has Mr. Nam worked for the local environment service?",
+        "options": ["5 years", "10 years", "15 years", "20 years"],
+        "correct": 2,
+        "explanation": "He has worked there for 15 years."
+      },
+      {
+        "type": "mcq",
+        "question": "What time does Mr. Nam start his work every morning?",
+        "options": ["4 o'clock", "5 o'clock", "6 o'clock", "7 o'clock"],
+        "correct": 1,
+        "explanation": "He starts his work at 5 o'clock every morning."
+      },
+      {
+        "type": "mcq",
+        "question": "Why do people in the neighbourhood love Mr. Nam?",
+        "options": ["He is rich.", "He is friendly and helpful.", "He is famous.", "He is young."],
+        "correct": 1,
+        "explanation": "People love Mr. Nam because he is very friendly and helpful."
+      },
+      {
+        "type": "mcq",
+        "question": "Mr. Nam also reminds children to _____.",
+        "options": ["study hard", "sort rubbish correctly", "play safely", "go to school"],
+        "correct": 1,
+        "explanation": "He reminds children to sort rubbish correctly."
+      },
+      {
+        "type": "mcq",
+        "question": "Why is Mr. Nam proud of his job?",
+        "options": ["He earns a lot of money.", "He helps keep the community clean and beautiful.", "He works alone.", "He has a uniform."],
+        "correct": 1,
+        "explanation": "He is proud because he helps keep the community clean and beautiful."
+      },
+      {
+        "type": "mcq",
+        "question": "According to the writing structure, a paragraph should start with _____.",
+        "options": ["a concluding sentence", "a topic sentence", "a question", "an example"],
+        "correct": 1,
+        "explanation": "A paragraph should start with a topic sentence that introduces the main idea."
+      },
+      {
+        "type": "mcq",
+        "question": "The sample paragraph is about _____.",
+        "options": ["a teacher", "a nurse", "a police officer", "a firefighter"],
+        "correct": 1,
+        "explanation": "The sample paragraph is about 'my aunt Lan' who is a nurse."
+      },
+      {
+        "type": "mcq",
+        "question": "Where does Mr. Nam take the rubbish?",
+        "options": ["to the landfill", "to the recycling centre", "to the river", "to the dump"],
+        "correct": 1,
+        "explanation": "He takes it to the recycling centre."
+      },
+      {
+        "type": "mcq",
+        "question": "The listening passage says Mr. Nam always does his job _____.",
+        "options": ["quickly and quietly", "carefully and happily", "slowly and sadly", "loudly and angrily"],
+        "correct": 1,
+        "explanation": "He always does his job carefully and happily."
+      }
+    ],
     "exercises": [
       {
         "id": "sk2-mcq1",

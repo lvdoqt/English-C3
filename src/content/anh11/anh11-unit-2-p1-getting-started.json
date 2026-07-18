@@ -23,6 +23,138 @@
         }
       ]
     },
+    "practice": [
+      {
+        "id": "p1-prac1",
+        "type": "mcq",
+        "question": "Marie Curie won Nobel Prizes in how many different sciences?",
+        "options": [
+          "One",
+          "Two",
+          "Three",
+          "Four"
+        ],
+        "correct": 1,
+        "explanation": "Bài hội thoại nói: 'She's the only person to win Nobel Prizes in two different sciences.'"
+      },
+      {
+        "id": "p1-prac2",
+        "type": "mcq",
+        "question": "How does Nam describe Marie Curie in the dialogue?",
+        "options": [
+          "A famous teacher",
+          "A brilliant scientist",
+          "A wealthy businesswoman",
+          "A talented artist"
+        ],
+        "correct": 1,
+        "explanation": "Nam nói: 'Yes, she was a brilliant scientist.'"
+      },
+      {
+        "id": "p1-prac3",
+        "type": "mcq",
+        "question": "What does 'discrimination' mean in the dialogue?",
+        "options": [
+          "Equal treatment for everyone",
+          "Unfair treatment of a group of people",
+          "Generous help for the poor",
+          "Special care for children"
+        ],
+        "correct": 1,
+        "explanation": "'Discrimination' nghĩa là sự phân biệt đối xử không công bằng."
+      },
+      {
+        "id": "p1-prac4",
+        "type": "mcq",
+        "question": "Which quality in the warm-up means 'sự kiên trì'?",
+        "options": [
+          "Determination",
+          "Perseverance",
+          "Dedication",
+          "Courage"
+        ],
+        "correct": 1,
+        "explanation": "Perseverance (sự kiên trì) là phẩm chất được liệt kê trong phần warm-up."
+      },
+      {
+        "id": "p1-prac5",
+        "type": "mcq",
+        "question": "Why did Marie Curie face discrimination in science?",
+        "options": [
+          "She was too young",
+          "She was a woman",
+          "She was poor",
+          "She was a foreigner"
+        ],
+        "correct": 1,
+        "explanation": "Bài nói: 'Despite facing discrimination as a woman in science, she never gave up.'"
+      },
+      {
+        "id": "p1-prac6",
+        "type": "mcq",
+        "question": "According to Nam, what changed the world of science forever?",
+        "options": [
+          "Her beauty",
+          "Her perseverance and passion",
+          "Her wealth",
+          "Her family background"
+        ],
+        "correct": 1,
+        "explanation": "Nam kết luận: 'Her perseverance and passion for knowledge changed the world of science forever.'"
+      },
+      {
+        "id": "p1-prac7",
+        "type": "mcq",
+        "question": "What helped Marie Curie overcome obstacles in her life?",
+        "options": [
+          "Giving up easily",
+          "Never giving up on her dreams",
+          "Asking for money",
+          "Moving to many countries"
+        ],
+        "correct": 1,
+        "explanation": "Mai nói: 'Despite facing discrimination as a woman in science, she never gave up on her dreams.'"
+      },
+      {
+        "id": "p1-prac8",
+        "type": "mcq",
+        "question": "Which word means 'đáng chú ý, xuất sắc'?",
+        "options": [
+          "Ordinary",
+          "Remarkable",
+          "Simple",
+          "Boring"
+        ],
+        "correct": 1,
+        "explanation": "'Remarkable' nghĩa là đáng chú ý, xuất sắc."
+      },
+      {
+        "id": "p1-prac9",
+        "type": "mcq",
+        "question": "What is Mai reading for her project?",
+        "options": [
+          "A science textbook",
+          "Marie Curie's biography",
+          "A history of Poland",
+          "A novel about scientists"
+        ],
+        "correct": 1,
+        "explanation": "Mai nói: 'I'm reading her biography for my project.'"
+      },
+      {
+        "id": "p1-prac10",
+        "type": "mcq",
+        "question": "What does Marie Curie's story inspire Mai to do?",
+        "options": [
+          "Travel to Poland",
+          "Work hard and overcome obstacles",
+          "Become a teacher",
+          "Study medicine"
+        ],
+        "correct": 1,
+        "explanation": "Mai nói: 'Her story really inspires me to work hard and overcome any obstacles in my life.'"
+      }
+    ],
     "exercises": [
       {
         "id": "p1-ex1",

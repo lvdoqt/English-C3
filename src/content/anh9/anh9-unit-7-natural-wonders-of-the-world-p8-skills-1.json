@@ -17,6 +17,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Which river carved the Grand Canyon?",
+        "options": ["Mississippi River", "Colorado River", "Amazon River", "Nile River"],
+        "correct": 1,
+        "explanation": "The Grand Canyon was carved by the Colorado River over millions of years."
+      },
+      {
+        "type": "mcq",
+        "question": "How wide is the Grand Canyon at its widest point?",
+        "options": ["Up to 29 km", "Up to 50 km", "Up to 10 km", "Up to 100 km"],
+        "correct": 0,
+        "explanation": "The canyon is up to 29 km wide."
+      },
+      {
+        "type": "mcq",
+        "question": "What can visitors do at the Grand Canyon?",
+        "options": ["Surfing", "Hiking along the rim", "Skiing", "Paragliding"],
+        "correct": 1,
+        "explanation": "Visitors can hike along the rim, take a helicopter tour, or raft down the river."
+      },
+      {
+        "type": "mcq",
+        "question": "How long is the Great Barrier Reef?",
+        "options": ["About 1,000 km", "About 2,300 km", "About 500 km", "About 3,000 km"],
+        "correct": 1,
+        "explanation": "The Great Barrier Reef stretches over 2,300 km."
+      },
+      {
+        "type": "mcq",
+        "question": "What is threatening the Great Barrier Reef?",
+        "options": ["Overfishing", "Climate change", "Tourists", "Ships"],
+        "correct": 1,
+        "explanation": "Climate change is threatening this natural wonder."
+      },
+      {
+        "type": "mcq",
+        "question": "What can tourists do at the Great Barrier Reef?",
+        "options": ["Climb mountains", "Go snorkelling or scuba diving", "Hike in forests", "Camp in deserts"],
+        "correct": 1,
+        "explanation": "Tourists can go snorkelling or scuba diving to explore the colourful underwater world."
+      },
+      {
+        "type": "mcq",
+        "question": "What is Ha Long Bay known for?",
+        "options": ["Its tall buildings", "Thousands of limestone islands and caves", "Its large deserts", "Its glaciers"],
+        "correct": 1,
+        "explanation": "Ha Long Bay has thousands of limestone islands and caves."
+      },
+      {
+        "type": "mcq",
+        "question": "When are the views at the Grand Canyon described as 'breathtaking'?",
+        "options": ["At noon", "At sunrise and sunset", "At midnight", "In the afternoon"],
+        "correct": 1,
+        "explanation": "The views are breathtaking especially at sunrise and sunset."
+      },
+      {
+        "type": "mcq",
+        "question": "How large is Ha Long Bay?",
+        "options": ["Over 500 square km", "Over 1,500 square km", "Over 3,000 square km", "Over 10,000 square km"],
+        "correct": 1,
+        "explanation": "The bay covers an area of over 1,500 square kilometres."
+      },
+      {
+        "type": "mcq",
+        "question": "Why should we protect natural wonders according to the passage?",
+        "options": ["To make money", "To preserve them for future generations", "To build hotels", "To sell tickets"],
+        "correct": 1,
+        "explanation": "It is important to protect and preserve them for future generations."
+      }
+    ],
     "exercises": [
       {
         "id": "sk1-mcq1",

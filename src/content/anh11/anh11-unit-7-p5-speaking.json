@@ -23,6 +23,128 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Which expression is best for introducing a person you admire in a speech?",
+        "options": [
+          "I don't like anyone",
+          "The person I admire most is",
+          "Someone else is better",
+          "Nobody is perfect"
+        ],
+        "correct": 1,
+        "explanation": "'The person I admire most is...' là cách giới thiệu trang trọng và phù hợp."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: 'What I admire most about her is her _____.'",
+        "options": [
+          "selfishness",
+          "determination",
+          "laziness",
+          "arrogance"
+        ],
+        "correct": 1,
+        "explanation": "'Determination' (sự quyết tâm) là phẩm chất tích cực đáng ngưỡng mộ."
+      },
+      {
+        "type": "mcq",
+        "question": "Which phrase means 'to respect and admire someone'?",
+        "options": [
+          "Look down on",
+          "Look up to",
+          "Look away from",
+          "Look into"
+        ],
+        "correct": 1,
+        "explanation": "'Look up to' nghĩa là ngưỡng mộ, tôn trọng ai đó."
+      },
+      {
+        "type": "mcq",
+        "question": "Which linking word shows contrast in a speech?",
+        "options": [
+          "Moreover",
+          "However",
+          "Furthermore",
+          "Additionally"
+        ],
+        "correct": 1,
+        "explanation": "'However' (tuy nhiên) được dùng để chỉ sự tương phản, đối lập."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: 'His story _____ me to pursue my dreams.'",
+        "options": [
+          "discourages",
+          "inspires",
+          "prevents",
+          "stops"
+        ],
+        "correct": 1,
+        "explanation": "'Inspires' (truyền cảm hứng) là động từ tích cực phù hợp với ngữ cảnh."
+      },
+      {
+        "type": "mcq",
+        "question": "Which part of a speech should present the person's main achievements?",
+        "options": [
+          "Introduction",
+          "Body",
+          "Conclusion",
+          "Greeting"
+        ],
+        "correct": 1,
+        "explanation": "Phần thân bài (body) trình bày chi tiết về thành tựu và phẩm chất."
+      },
+      {
+        "type": "mcq",
+        "question": "Choose the best way to conclude a speech about an admirable person.",
+        "options": [
+          "That's all, goodbye",
+          "In conclusion, she has made a lasting impact on my life",
+          "I don't have anything else to say",
+          "The end"
+        ],
+        "correct": 1,
+        "explanation": "Kết luận nên tóm tắt ý chính và nêu ảnh hưởng của người đó."
+      },
+      {
+        "type": "mcq",
+        "question": "What should you do to make your speech more engaging?",
+        "options": [
+          "Speak in a monotone voice",
+          "Use specific examples and details",
+          "Read from a script without looking up",
+          "Speak as fast as possible"
+        ],
+        "correct": 1,
+        "explanation": "Ví dụ cụ thể làm bài nói sinh động và thu hút người nghe."
+      },
+      {
+        "type": "mcq",
+        "question": "Which expression is used to give an example?",
+        "options": [
+          "In conclusion",
+          "For example",
+          "On the other hand",
+          "As a result"
+        ],
+        "correct": 1,
+        "explanation": "'For example' (ví dụ) được dùng để đưa ra dẫn chứng cụ thể."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: 'She _____ many obstacles on her path to success.'",
+        "options": [
+          "created",
+          "overcame",
+          "ignored",
+          "avoided"
+        ],
+        "correct": 1,
+        "explanation": "'Overcame' (vượt qua) thể hiện sự kiên trì và nỗ lực vượt khó."
+      }
+    ],
     "exercises": [
       {
         "id": "p5-ex1",

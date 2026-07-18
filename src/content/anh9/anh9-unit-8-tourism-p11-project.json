@@ -13,6 +13,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "What is the first step in planning a tour itinerary according to the project?",
+        "options": ["Book a hotel", "Choose a region", "Buy tickets", "Pack luggage"],
+        "correct": 1,
+        "explanation": "Step 1 is to choose a region (Northern, Central, or Southern Viet Nam)."
+      },
+      {
+        "type": "mcq",
+        "question": "On which day does the sample tour visit Ba Na Hills?",
+        "options": ["Day 1", "Day 2", "Day 3", "Day 4"],
+        "correct": 1,
+        "explanation": "The sample itinerary shows Ba Na Hills on Day 2."
+      },
+      {
+        "type": "mcq",
+        "question": "What is the destination on Day 3 of the sample tour?",
+        "options": ["Da Nang", "Hoi An", "Hue", "Sapa"],
+        "correct": 1,
+        "explanation": "Day 3 is a trip to Hoi An."
+      },
+      {
+        "type": "mcq",
+        "question": "Which relative pronoun completes: 'Visit places _____ tourists can learn about Vietnamese culture.'",
+        "options": ["who", "which", "where", "when"],
+        "correct": 2,
+        "explanation": "'where' thay thế cho nơi chốn 'places'."
+      },
+      {
+        "type": "mcq",
+        "question": "What makes Hoi An special in the sample tour?",
+        "options": ["Modern buildings", "Unique ancient architecture", "Shopping malls", "Amusement parks"],
+        "correct": 1,
+        "explanation": "Hoi An is described as an ancient town whose architecture is unique."
+      },
+      {
+        "type": "mcq",
+        "question": "Which region is NOT listed as a choice for the tour?",
+        "options": ["Northern Viet Nam", "Central Viet Nam", "Eastern Viet Nam", "Southern Viet Nam"],
+        "correct": 2,
+        "explanation": "The three regions are Northern, Central, and Southern Viet Nam."
+      },
+      {
+        "type": "mcq",
+        "question": "What does the sample tour do on Day 5?",
+        "options": ["Visit Ba Na Hills", "Go to Hoi An", "Last shopping and depart", "Visit Hue"],
+        "correct": 2,
+        "explanation": "Day 5: last shopping at Da Nang's markets and depart."
+      },
+      {
+        "type": "mcq",
+        "question": "Which relative pronoun is used for time: 'The best time _____ to take this tour is from February to August.'",
+        "options": ["who", "which", "where", "when"],
+        "correct": 3,
+        "explanation": "'when' thay thế cho 'the best time' (thời gian)."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'itinerary' mean?",
+        "options": ["hành lý", "lịch trình", "vé tham quan", "khách sạn"],
+        "correct": 1,
+        "explanation": "itinerary = lịch trình chi tiết của chuyến đi."
+      },
+      {
+        "type": "mcq",
+        "question": "This tour is perfect for tourists _____ love history and culture.",
+        "options": ["who", "which", "where", "when"],
+        "correct": 0,
+        "explanation": "'who' thay thế cho 'tourists' (người, chủ ngữ)."
+      }
+    ],
     "exercises": [
       {
         "id": "proj-mcq1",

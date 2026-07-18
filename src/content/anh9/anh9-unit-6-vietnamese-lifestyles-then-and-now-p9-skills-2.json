@@ -17,6 +17,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "How old is Mrs. Hoa?",
+        "options": ["65", "70", "75", "80"],
+        "correct": 2,
+        "explanation": "Mrs. Hoa is 75 years old."
+      },
+      {
+        "type": "mcq",
+        "question": "Where did Mrs. Hoa live when she was young?",
+        "options": ["in Ha Noi", "in a small village", "in a big city", "abroad"],
+        "correct": 1,
+        "explanation": "She lived in a small village in the countryside."
+      },
+      {
+        "type": "mcq",
+        "question": "How did Mrs. Hoa go to school?",
+        "options": ["by bicycle", "walked 3 km", "by bus", "by car"],
+        "correct": 1,
+        "explanation": "She walked three kilometres to school every day."
+      },
+      {
+        "type": "mcq",
+        "question": "What does Mrs. Hoa's grandson spend hours doing?",
+        "options": ["reading books", "playing video games", "helping on the farm", "cooking"],
+        "correct": 1,
+        "explanation": "Her grandson spends hours playing video games."
+      },
+      {
+        "type": "mcq",
+        "question": "What does Mrs. Hoa teach her grandchildren?",
+        "options": ["how to use smartphones", "how to make banh chung and sing folk songs", "how to drive", "how to code"],
+        "correct": 1,
+        "explanation": "She teaches them how to make banh chung and sing folk songs."
+      },
+      {
+        "type": "mcq",
+        "question": "Mrs. Hoa says some changes are _____.",
+        "options": ["bad", "good", "terrible", "useless"],
+        "correct": 1,
+        "explanation": "She thinks some changes are good."
+      },
+      {
+        "type": "mcq",
+        "question": "What did Mrs. Hoa's family use for light?",
+        "options": ["electricity", "oil lamps", "candles", "flashlights"],
+        "correct": 1,
+        "explanation": "They had no electricity, so they used oil lamps."
+      },
+      {
+        "type": "mcq",
+        "question": "Mrs. Hoa misses the _____ life.",
+        "options": ["modern", "peaceful", "fast-paced", "stressful"],
+        "correct": 1,
+        "explanation": "She misses the peaceful life in the countryside."
+      },
+      {
+        "type": "mcq",
+        "question": "The writing structure includes: topic sentence → past → present → _____.",
+        "options": ["future", "conclusion", "introduction", "examples"],
+        "correct": 1,
+        "explanation": "The structure ends with a concluding sentence."
+      },
+      {
+        "type": "mcq",
+        "question": "What does Mrs. Hoa think we should not forget?",
+        "options": ["modern technology", "our traditions", "fast food", "new clothes"],
+        "correct": 1,
+        "explanation": "She says we should not forget our traditions."
+      }
+    ],
     "exercises": [
       {
         "id": "sk2-mcq1",

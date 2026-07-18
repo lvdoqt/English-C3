@@ -26,6 +26,128 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Từ 'artificial intelligence' có nghĩa là gì?",
+        "options": [
+          "Trí tuệ nhân tạo",
+          "Học máy",
+          "Khoa học máy tính",
+          "Mạng nơ-ron"
+        ],
+        "correct": 0,
+        "explanation": "'Artificial intelligence' là trí tuệ nhân tạo - khả năng máy tính thực hiện các nhiệm vụ thông minh."
+      },
+      {
+        "type": "mcq",
+        "question": "Từ nào sau đây có nghĩa là 'thuật toán'?",
+        "options": [
+          "Data",
+          "Algorithm",
+          "Robot",
+          "Process"
+        ],
+        "correct": 1,
+        "explanation": "'Algorithm' là thuật toán - tập hợp các quy tắc giải quyết vấn đề."
+      },
+      {
+        "type": "mcq",
+        "question": "Từ 'data' trong tiếng Việt có nghĩa là gì?",
+        "options": [
+          "Thuật toán",
+          "Dữ liệu",
+          "Phần mềm",
+          "Phần cứng"
+        ],
+        "correct": 1,
+        "explanation": "'Data' là dữ liệu - thông tin được thu thập và lưu trữ để AI phân tích."
+      },
+      {
+        "type": "mcq",
+        "question": "Động từ 'recognize' có nghĩa là gì?",
+        "options": [
+          "Phân tích",
+          "Nhận dạng",
+          "Xử lý",
+          "Dự đoán"
+        ],
+        "correct": 1,
+        "explanation": "'Recognize' là nhận dạng, nhận ra - AI có thể nhận dạng khuôn mặt, giọng nói."
+      },
+      {
+        "type": "mcq",
+        "question": "Cụm từ 'virtual assistant' có nghĩa là gì?",
+        "options": [
+          "Trợ lý ảo",
+          "Người máy",
+          "Hệ thống gợi ý",
+          "Phần mềm dịch thuật"
+        ],
+        "correct": 0,
+        "explanation": "'Virtual assistant' là trợ lý ảo như Siri, Alexa - chương trình AI hỗ trợ người dùng."
+      },
+      {
+        "type": "mcq",
+        "question": "Từ nào sau đây là danh từ của 'automate'?",
+        "options": [
+          "Automation",
+          "Automatic",
+          "Automatically",
+          "Automated"
+        ],
+        "correct": 0,
+        "explanation": "'Automation' (sự tự động hóa) là danh từ của động từ 'automate' (tự động hóa)."
+      },
+      {
+        "type": "mcq",
+        "question": "'Chatbot' là gì?",
+        "options": [
+          "Một ứng dụng mạng xã hội",
+          "Chương trình AI trò chuyện với người dùng",
+          "Một trò chơi điện tử",
+          "Một công cụ tìm kiếm"
+        ],
+        "correct": 1,
+        "explanation": "Chatbot là chương trình AI có khả năng trò chuyện tự động với người dùng qua văn bản hoặc giọng nói."
+      },
+      {
+        "type": "mcq",
+        "question": "Từ 'efficient' có nghĩa là gì?",
+        "options": [
+          "Hiệu quả",
+          "Chậm chạp",
+          "Phức tạp",
+          "Tốn kém"
+        ],
+        "correct": 0,
+        "explanation": "'Efficient' nghĩa là hiệu quả - đạt kết quả cao với ít thời gian và công sức."
+      },
+      {
+        "type": "mcq",
+        "question": "Cụm từ 'make decisions' có nghĩa là gì?",
+        "options": [
+          "Phân tích dữ liệu",
+          "Đưa ra quyết định",
+          "Học từ kinh nghiệm",
+          "Giải quyết vấn đề"
+        ],
+        "correct": 1,
+        "explanation": "'Make decisions' là đưa ra quyết định - AI có thể phân tích dữ liệu để đưa ra quyết định."
+      },
+      {
+        "type": "mcq",
+        "question": "Từ nào trái nghĩa với 'accurate'?",
+        "options": [
+          "Precise",
+          "Inaccurate",
+          "Exact",
+          "Correct"
+        ],
+        "correct": 1,
+        "explanation": "'Inaccurate' (không chính xác) là từ trái nghĩa với 'accurate' (chính xác)."
+      }
+    ],
     "exercises": [
       {
         "id": "vocab-ex1",

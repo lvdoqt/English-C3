@@ -27,6 +27,128 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Which tense is mainly used for writing a biography about someone who has died?",
+        "options": [
+          "Present Simple",
+          "Past Simple",
+          "Future Simple",
+          "Present Continuous"
+        ],
+        "correct": 1,
+        "explanation": "Past Simple là thì chính khi viết tiểu sử về người đã qua đời."
+      },
+      {
+        "type": "mcq",
+        "question": "Which is the best opening sentence for a biography?",
+        "options": [
+          "This is about a person",
+          "Marie Curie is widely regarded as one of the greatest scientists",
+          "There was a person named Marie",
+          "I will write about someone"
+        ],
+        "correct": 1,
+        "explanation": "Mở bài ấn tượng và cụ thể giúp thu hút người đọc ngay từ đầu."
+      },
+      {
+        "type": "mcq",
+        "question": "Which linking word shows contrast in a biography?",
+        "options": [
+          "Moreover",
+          "However",
+          "Furthermore",
+          "Additionally"
+        ],
+        "correct": 1,
+        "explanation": "'However' (tuy nhiên) dùng để chỉ sự tương phản, đối lập."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: 'Marie Curie _____ in Poland in 1867.'",
+        "options": [
+          "is born",
+          "was born",
+          "has been born",
+          "born"
+        ],
+        "correct": 1,
+        "explanation": "'Was born' (được sinh ra) là cấu trúc đúng ở thì quá khứ đơn."
+      },
+      {
+        "type": "mcq",
+        "question": "What should a conclusion paragraph in a biography include?",
+        "options": [
+          "New facts not mentioned before",
+          "Legacy and impact of the person",
+          "Personal opinions only",
+          "Random unrelated information"
+        ],
+        "correct": 1,
+        "explanation": "Kết luận nên tóm tắt di sản và ảnh hưởng của người được viết."
+      },
+      {
+        "type": "mcq",
+        "question": "Which expression is suitable for describing achievements in a biography?",
+        "options": [
+          "He failed at everything he did",
+          "He made significant contributions to science",
+          "He was not very successful",
+          "He gave up on his dreams"
+        ],
+        "correct": 1,
+        "explanation": "'Made significant contributions' là cách diễn đạt tích cực về thành tựu."
+      },
+      {
+        "type": "mcq",
+        "question": "Which time expression is grammatically correct?",
+        "options": [
+          "In the age of 25",
+          "At the age of 25",
+          "On the age of 25",
+          "By the age of 25"
+        ],
+        "correct": 1,
+        "explanation": "'At the age of + số tuổi' là cụm từ đúng để chỉ độ tuổi."
+      },
+      {
+        "type": "mcq",
+        "question": "Which part of a biography describes the person's early life?",
+        "options": [
+          "Introduction",
+          "Body paragraph 1",
+          "Body paragraph 2",
+          "Conclusion"
+        ],
+        "correct": 1,
+        "explanation": "Thân bài 1 thường đề cập đến thời thơ ấu, gia đình và giáo dục."
+      },
+      {
+        "type": "mcq",
+        "question": "What makes a biography interesting and engaging?",
+        "options": [
+          "Only listing dates and events",
+          "Including specific examples and descriptive details",
+          "Using very basic vocabulary",
+          "Writing very short sentences"
+        ],
+        "correct": 1,
+        "explanation": "Ví dụ và chi tiết cụ thể làm bài viết sinh động và hấp dẫn hơn."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: 'Despite _____, she never gave up her dream.'",
+        "options": [
+          "facing many difficulties",
+          "enjoying success",
+          "having everything easy",
+          "receiving help"
+        ],
+        "correct": 0,
+        "explanation": "'Despite facing many difficulties' thể hiện sự vượt khó và kiên trì."
+      }
+    ],
     "exercises": [
       {
         "id": "p7-ex1",

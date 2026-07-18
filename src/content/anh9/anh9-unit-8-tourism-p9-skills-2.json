@@ -13,6 +13,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "How did Sarah travel from Ha Noi to Da Nang?",
+        "options": ["By plane", "By train", "By bus", "By car"],
+        "correct": 1,
+        "explanation": "Sarah says 'Then we took a train to Da Nang.'"
+      },
+      {
+        "type": "mcq",
+        "question": "What did the resort in Da Nang have?",
+        "options": ["A swimming pool", "A private beach", "A gym", "A spa"],
+        "correct": 1,
+        "explanation": "The resort had a private beach."
+      },
+      {
+        "type": "mcq",
+        "question": "Which relative pronoun completes: 'We visited Hoi An, _____ we walked through the ancient streets.'",
+        "options": ["who", "which", "where", "when"],
+        "correct": 2,
+        "explanation": "'where' thay thế cho 'Hoi An' (nơi chốn)."
+      },
+      {
+        "type": "mcq",
+        "question": "Which city did Sarah describe as 'modern and busy'?",
+        "options": ["Ha Noi", "Da Nang", "Hoi An", "Ho Chi Minh City"],
+        "correct": 3,
+        "explanation": "Sarah describes HCMC as 'very modern and busy'."
+      },
+      {
+        "type": "mcq",
+        "question": "What should a paragraph about a trip include?",
+        "options": ["Only the destination", "Introduction, body, and conclusion", "Only photos", "Only dates"],
+        "correct": 1,
+        "explanation": "A trip paragraph needs introduction (where/when), body (what/where), conclusion (feelings)."
+      },
+      {
+        "type": "mcq",
+        "question": "What did Sarah visit in Ha Noi?",
+        "options": ["Ben Thanh Market", "Hoan Kiem Lake and Temple of Literature", "Ba Na Hills", "The Golden Bridge"],
+        "correct": 1,
+        "explanation": "In Ha Noi, Sarah visited Hoan Kiem Lake and the Temple of Literature."
+      },
+      {
+        "type": "mcq",
+        "question": "Which relative pronoun is useful in writing 'The guide _____ showed us around'?",
+        "options": ["which", "who", "where", "when"],
+        "correct": 1,
+        "explanation": "'who' thay thế cho 'the guide' (người)."
+      },
+      {
+        "type": "mcq",
+        "question": "What does Sarah say about the weather?",
+        "options": ["It was cold", "It was hot", "It was rainy", "It was snowy"],
+        "correct": 1,
+        "explanation": "Sarah says 'The weather was hot but we had a wonderful time.'"
+      },
+      {
+        "type": "mcq",
+        "question": "What sentence structure should you use to connect ideas in writing about a trip?",
+        "options": ["Simple sentences only", "Relative pronouns", "Imperative sentences", "Questions"],
+        "correct": 1,
+        "explanation": "Relative pronouns (who, which, where, when) help connect ideas smoothly."
+      },
+      {
+        "type": "mcq",
+        "question": "What souvenir might tourists buy according to Sarah's story?",
+        "options": ["Food", "Souvenirs from Hoi An", "Clothes", "Books"],
+        "correct": 1,
+        "explanation": "In Hoi An, Sarah says 'we walked through the ancient streets and bought souvenirs.'"
+      }
+    ],
     "exercises": [
       {
         "id": "sk2-mcq1",

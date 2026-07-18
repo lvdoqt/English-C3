@@ -27,6 +27,128 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "According to the text, where was Marie Curie born?",
+        "options": [
+          "Paris, France",
+          "Warsaw, Poland",
+          "London, England",
+          "Berlin, Germany"
+        ],
+        "correct": 1,
+        "explanation": "Bài viết nói rõ: 'Marie Curie was born Maria Sklodowska in Warsaw, Poland.'"
+      },
+      {
+        "type": "mcq",
+        "question": "Why did Marie move to Paris in 1891?",
+        "options": [
+          "To visit her family",
+          "To work as a teacher",
+          "To study at the Sorbonne University",
+          "To meet Pierre Curie"
+        ],
+        "correct": 2,
+        "explanation": "Cô chuyển đến Paris để học vật lý và toán tại Đại học Sorbonne."
+      },
+      {
+        "type": "mcq",
+        "question": "What is 'skimming' in reading?",
+        "options": [
+          "Reading every word carefully",
+          "Reading quickly to get the main idea",
+          "Reading aloud",
+          "Reading for specific details"
+        ],
+        "correct": 1,
+        "explanation": "'Skimming' (đọc lướt) là kỹ thuật đọc nhanh để nắm ý chính."
+      },
+      {
+        "type": "mcq",
+        "question": "What did Marie and Pierre discover in 1898?",
+        "options": [
+          "Uranium and plutonium",
+          "Polonium and radium",
+          "Oxygen and hydrogen",
+          "Gold and silver"
+        ],
+        "correct": 1,
+        "explanation": "Năm 1898, họ phát hiện ra hai nguyên tố mới: polonium và radium."
+      },
+      {
+        "type": "mcq",
+        "question": "What does the word 'exceptional' mean in the text?",
+        "options": [
+          "Average",
+          "Outstanding",
+          "Poor",
+          "Ordinary"
+        ],
+        "correct": 1,
+        "explanation": "'Exceptional' (xuất sắc) nghĩa là vượt trội, đặc biệt hơn bình thường."
+      },
+      {
+        "type": "mcq",
+        "question": "When did Marie Curie win her first Nobel Prize?",
+        "options": [
+          "1898",
+          "1903",
+          "1906",
+          "1911"
+        ],
+        "correct": 1,
+        "explanation": "Marie Curie giành giải Nobel Vật lý đầu tiên vào năm 1903."
+      },
+      {
+        "type": "mcq",
+        "question": "What is 'inference' in reading?",
+        "options": [
+          "Finding the meaning of new words",
+          "Making a guess based on given information",
+          "Reading the text aloud",
+          "Counting the number of paragraphs"
+        ],
+        "correct": 1,
+        "explanation": "'Inference' (suy luận) là kỹ năng đọc để hiểu thông tin không được nói trực tiếp."
+      },
+      {
+        "type": "mcq",
+        "question": "Why did Marie Curie die from aplastic anemia?",
+        "options": [
+          "She was old",
+          "She was exposed to radiation",
+          "She had an accident",
+          "She caught a cold"
+        ],
+        "correct": 1,
+        "explanation": "Bà bị nhiễm phóng xạ trong thời gian dài khi làm nghiên cứu mà không có bảo vệ thích hợp."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'scanning' mean?",
+        "options": [
+          "Reading for general understanding",
+          "Reading quickly for specific information",
+          "Reading and taking notes",
+          "Reading and summarizing"
+        ],
+        "correct": 1,
+        "explanation": "'Scanning' (đọc quét) là tìm thông tin cụ thể như ngày tháng, tên riêng, số liệu."
+      },
+      {
+        "type": "mcq",
+        "question": "What happened to Pierre Curie in 1906?",
+        "options": [
+          "He won a Nobel Prize",
+          "He was killed in a street accident",
+          "He moved to Poland",
+          "He retired from science"
+        ],
+        "correct": 1,
+        "explanation": "Pierre Curie qua đời năm 1906 trong một tai nạn đường phố."
+      }
+    ],
     "exercises": [
       {
         "id": "p4-ex1",

@@ -13,6 +13,128 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Approximately how many people in the world speak English?",
+        "options": [
+          "375 million",
+          "1 billion",
+          "1.5 billion",
+          "2 billion"
+        ],
+        "correct": 2,
+        "explanation": "According to the passage, English is spoken by about 1.5 billion people worldwide."
+      },
+      {
+        "type": "mcq",
+        "question": "What percentage of English speakers are native speakers?",
+        "options": [
+          "About 25%",
+          "About 50%",
+          "About 75%",
+          "About 90%"
+        ],
+        "correct": 0,
+        "explanation": "375 million native out of 1.5 billion total = about 25%."
+      },
+      {
+        "type": "mcq",
+        "question": "Which of these is mentioned as an Asian variety of English?",
+        "options": [
+          "Scottish English",
+          "Nigerian English",
+          "Singapore English",
+          "Canadian English"
+        ],
+        "correct": 2,
+        "explanation": "Singapore English is mentioned as a variety developed in Asia."
+      },
+      {
+        "type": "mcq",
+        "question": "English serves as a global _____ in business, science, and aviation.",
+        "options": [
+          "dialect",
+          "accent",
+          "lingua franca",
+          "mother tongue"
+        ],
+        "correct": 2,
+        "explanation": "English serves as a global lingua franca in many fields."
+      },
+      {
+        "type": "mcq",
+        "question": "How many native English speakers are there approximately?",
+        "options": [
+          "375 million",
+          "500 million",
+          "750 million",
+          "1 billion"
+        ],
+        "correct": 0,
+        "explanation": "About 375 million people speak English as their first language."
+      },
+      {
+        "type": "mcq",
+        "question": "According to the passage, each variety of English has its own unique _____.",
+        "options": [
+          "alphabet",
+          "accent, vocabulary, and sometimes grammar",
+          "writing system",
+          "pronouns"
+        ],
+        "correct": 1,
+        "explanation": "Each variety has its own unique accent, vocabulary, and sometimes grammar."
+      },
+      {
+        "type": "mcq",
+        "question": "Why is English important according to the passage?",
+        "options": [
+          "It is the easiest language",
+          "It connects people from different cultures",
+          "It has simple grammar",
+          "Everyone speaks it perfectly"
+        ],
+        "correct": 1,
+        "explanation": "English connects people from different cultures and helps them communicate."
+      },
+      {
+        "type": "mcq",
+        "question": "Which variety of English would you like to learn more about? This is a _____ question.",
+        "options": [
+          "reading comprehension",
+          "discussion",
+          "grammar",
+          "listening"
+        ],
+        "correct": 1,
+        "explanation": "Đây là câu hỏi thảo luận (discussion) trong phần Speaking."
+      },
+      {
+        "type": "mcq",
+        "question": "The passage mentions that English is the most _____ used language in the world.",
+        "options": [
+          "widely",
+          "rarely",
+          "carefully",
+          "slowly"
+        ],
+        "correct": 0,
+        "explanation": "'widely used' = được sử dụng rộng rãi."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'English has many varieties' mean?",
+        "options": [
+          "English has many versions",
+          "English has different forms in different countries",
+          "English is hard to learn",
+          "English is only spoken in the UK"
+        ],
+        "correct": 1,
+        "explanation": "English có nhiều biến thể khác nhau ở các quốc gia khác nhau."
+      }
+    ],
     "exercises": [
       {
         "id": "sk1-mcq1",

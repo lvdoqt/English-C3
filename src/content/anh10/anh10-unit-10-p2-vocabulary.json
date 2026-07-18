@@ -23,6 +23,18 @@
         }
       ]
     },
+    "practice": [
+      {"type":"mcq","question":"What does 'achievement' mean?","options":["A failure","Something successfully completed","A problem","A dream"],"correct":1,"explanation":"'Achievement' (thành tựu) là điều đã đạt được thành công."},
+      {"type":"mcq","question":"A 'pioneer' is someone who _____.","options":["follows others","is the first to do something","gives up easily","avoids challenges"],"correct":1,"explanation":"'Pioneer' (người tiên phong) là người đầu tiên làm điều gì đó."},
+      {"type":"mcq","question":"Which word means 'something left behind for future generations'?","options":["Legend","Legacy","Legal","Leisure"],"correct":1,"explanation":"'Legacy' (di sản) là những gì để lại cho thế hệ sau."},
+      {"type":"mcq","question":"If someone is 'determined', they _____.","options":["give up easily","are very committed to achieving something","are lazy","don't care about anything"],"correct":1,"explanation":"'Determined' (quyết tâm) là rất kiên định đạt được mục tiêu."},
+      {"type":"mcq","question":"What does 'influential' mean?","options":["Having no effect","Having great influence","Being weak","Being unimportant"],"correct":1,"explanation":"'Influential' (có ảnh hưởng) là có tác động lớn đến người khác."},
+      {"type":"mcq","question":"A 'devoted' person is _____.","options":["lazy and careless","dedicated and loyal","selfish and mean","dishonest"],"correct":1,"explanation":"'Devoted' (tận tụy) là hết lòng cống hiến và trung thành."},
+      {"type":"mcq","question":"A 'biography' is _____.","options":["a story about animals","the story of a person's life","a science fiction book","a cooking recipe"],"correct":1,"explanation":"'Biography' (tiểu sử) là câu chuyện về cuộc đời của ai đó."},
+      {"type":"mcq","question":"'Struggle' means _____.","options":["To relax","To fight hard to achieve something","To give up","To ignore problems"],"correct":1,"explanation":"'Struggle' (đấu tranh) là chiến đấu hết mình để đạt được điều gì."},
+      {"type":"mcq","question":"Which word is a synonym of 'courageous'?","options":["Fearful","Brave","Weak","Cowardly"],"correct":1,"explanation":"'Courageous' (dũng cảm) đồng nghĩa với 'brave'."},
+      {"type":"mcq","question":"A 'visionary' leader is someone who _____.","options":["cannot see well","has a clear vision of the future","follows others blindly","avoids making decisions"],"correct":1,"explanation":"'Visionary' (có tầm nhìn) là người có tầm nhìn xa về tương lai."}
+    ],
     "exercises": [
       {
         "id": "p2-ex1",

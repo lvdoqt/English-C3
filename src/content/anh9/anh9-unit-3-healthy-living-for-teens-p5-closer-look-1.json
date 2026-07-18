@@ -17,6 +17,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "A _____ is a session of physical exercise you do regularly.",
+        "options": ["disease", "workout", "illness", "pressure"],
+        "correct": 1,
+        "explanation": "workout = buổi tập luyện."
+      },
+      {
+        "type": "mcq",
+        "question": "Which is a healthy activity?",
+        "options": ["playing video games all day", "go jogging", "eating junk food", "sleeping 4 hours"],
+        "correct": 1,
+        "explanation": "Go jogging is a healthy physical activity."
+      },
+      {
+        "type": "mcq",
+        "question": "The word 'meditation' has stress on which syllable?",
+        "options": ["First", "Second", "Third", "Fourth"],
+        "correct": 2,
+        "explanation": "meditation → me-di-TA-tion, trọng âm rơi vào âm tiết thứ ba."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'disease' mean?",
+        "options": ["sức khỏe", "bệnh tật", "thể lực", "dinh dưỡng"],
+        "correct": 1,
+        "explanation": "disease = bệnh tật."
+      },
+      {
+        "type": "mcq",
+        "question": "School pressure can lead to _____.",
+        "options": ["stress", "happiness", "excitement", "energy"],
+        "correct": 0,
+        "explanation": "School pressure can cause stress."
+      },
+      {
+        "type": "mcq",
+        "question": "How much sleep should teenagers get?",
+        "options": ["4-5 hours", "6-7 hours", "8-10 hours", "11-12 hours"],
+        "correct": 2,
+        "explanation": "Teens should get about 8 to 10 hours of sleep."
+      },
+      {
+        "type": "mcq",
+        "question": "The word 'active' means _____.",
+        "options": ["năng động", "mệt mỏi", "lười biếng", "căng thẳng"],
+        "correct": 0,
+        "explanation": "active = năng động, hoạt bát."
+      },
+      {
+        "type": "mcq",
+        "question": "Which word has the stress on the syllable before '-ic'?",
+        "options": ["energetic", "healthy", "fitness", "water"],
+        "correct": 0,
+        "explanation": "energetic → e-ner-GET-ic, trọng âm rơi trước đuôi -ic."
+      },
+      {
+        "type": "mcq",
+        "question": "What should you do to 'avoid stress'?",
+        "options": ["work all day", "take breaks and relax", "eat junk food", "sleep less"],
+        "correct": 1,
+        "explanation": "Taking breaks and relaxing helps avoid stress."
+      },
+      {
+        "type": "mcq",
+        "question": "The word 'obesity' has stress on which syllable?",
+        "options": ["First", "Second", "Third"],
+        "correct": 1,
+        "explanation": "obesity → o-BE-si-ty, trọng âm rơi vào âm tiết thứ hai."
+      }
+    ],
     "exercises": [
       {
         "id": "acl1-mcq1",

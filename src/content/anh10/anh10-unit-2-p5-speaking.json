@@ -23,6 +23,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Which expression is used to show admiration for someone?",
+        "options": ["Get along with", "Look up to", "Put up with", "Come up with"],
+        "correct": 1,
+        "explanation": "'Look up to' nghĩa là ngưỡng mộ, tôn trọng ai đó."
+      },
+      {
+        "type": "mcq",
+        "question": "What is the first part of a speaking structure about a person you admire?",
+        "options": ["Conclusion", "Achievements", "Introduction", "Qualities"],
+        "correct": 2,
+        "explanation": "Mở bài (Introduction) là phần đầu tiên, giới thiệu người đó là ai."
+      },
+      {
+        "type": "mcq",
+        "question": "Choose the correct linking word: 'She works hard. _____, she always helps others.'",
+        "options": ["However", "Moreover", "Because", "In conclusion"],
+        "correct": 1,
+        "explanation": "'Moreover' (hơn nữa) dùng để bổ sung thêm thông tin."
+      },
+      {
+        "type": "mcq",
+        "question": "Which part of a speech should describe what the person has accomplished?",
+        "options": ["Background", "Achievements", "Conclusion", "Introduction"],
+        "correct": 1,
+        "explanation": "Phần 'Achievements' mô tả thành tựu và đóng góp của người đó."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: 'He is _____ for his scientific discoveries.'",
+        "options": ["famous", "bored", "sorry", "worried"],
+        "correct": 0,
+        "explanation": "'Famous for' nghĩa là nổi tiếng về điều gì đó."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'perseverance' mean?",
+        "options": ["Sự lười biếng", "Sự kiên trì", "Sự ích kỷ", "Sự thờ ơ"],
+        "correct": 1,
+        "explanation": "'Perseverance' là sự kiên trì, bền bỉ — một phẩm chất đáng ngưỡng mộ."
+      },
+      {
+        "type": "mcq",
+        "question": "Which linking word is used to introduce a reason?",
+        "options": ["However", "Moreover", "Because", "In conclusion"],
+        "correct": 2,
+        "explanation": "'Because' (bởi vì) dùng để đưa ra lý do cho một ý kiến."
+      },
+      {
+        "type": "mcq",
+        "question": "In an interview about a person you admire, what should you prepare?",
+        "options": ["Only questions", "Only answers", "Both questions and answers about the person", "Nothing"],
+        "correct": 2,
+        "explanation": "Khi luyện phỏng vấn, bạn cần chuẩn bị cả câu hỏi lẫn câu trả lời."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete the conclusion: '_____, she is a true role model for young people.'",
+        "options": ["In conclusion", "Firstly", "For example", "However"],
+        "correct": 0,
+        "explanation": "'In conclusion' (tóm lại) là cách kết thúc bài nói phù hợp."
+      },
+      {
+        "type": "mcq",
+        "question": "Which quality is LEAST appropriate when describing someone you admire?",
+        "options": ["Kindness", "Dishonesty", "Courage", "Determination"],
+        "correct": 1,
+        "explanation": "'Dishonesty' (không trung thực) là phẩm chất tiêu cực, không phù hợp để mô tả người đáng ngưỡng mộ."
+      }
+    ],
     "exercises": [
       {
         "id": "p5-ex1",

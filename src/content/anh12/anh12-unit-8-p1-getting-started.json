@@ -22,6 +22,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "What is 'wildlife conservation'?",
+        "options": ["Săn bắt động vật", "Bảo vệ động vật và môi trường sống của chúng", "Nuôi động vật làm cảnh", "Phá hủy môi trường sống"],
+        "correct": 1,
+        "explanation": "Wildlife conservation là bảo tồn động vật hoang dã, bao gồm bảo vệ động vật và môi trường sống của chúng."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'endangered species' mean?",
+        "options": ["Loài phổ biến", "Loài có nguy cơ tuyệt chủng", "Loài đã tuyệt chủng", "Loài vật nuôi"],
+        "correct": 1,
+        "explanation": "Endangered species là loài có nguy cơ tuyệt chủng, đang đối mặt với nguy cơ biến mất khỏi tự nhiên."
+      },
+      {
+        "type": "mcq",
+        "question": "What is 'poaching'?",
+        "options": ["Săn bắt hợp pháp", "Săn bắt trái phép", "Bảo vệ động vật", "Cho động vật ăn"],
+        "correct": 1,
+        "explanation": "Poaching là săn bắt trái phép, một trong những mối đe dọa chính đối với động vật hoang dã."
+      },
+      {
+        "type": "mcq",
+        "question": "What is a 'habitat'?",
+        "options": ["Sở thú", "Môi trường sống tự nhiên", "Cửa hàng thú cưng", "Trang trại"],
+        "correct": 1,
+        "explanation": "Habitat là môi trường sống tự nhiên của động vật, nơi chúng sinh sống và phát triển."
+      },
+      {
+        "type": "mcq",
+        "question": "According to the lesson, how many tigers remain in the wild?",
+        "options": ["Hơn 10.000", "Dưới 4.000", "Khoảng 100.000", "Không còn con nào"],
+        "correct": 1,
+        "explanation": "Chỉ còn dưới 4.000 con hổ trong tự nhiên, cho thấy mức độ nguy cấp của loài này."
+      },
+      {
+        "type": "mcq",
+        "question": "What is the main threat to elephants mentioned in the lesson?",
+        "options": ["Biến đổi khí hậu", "Buôn bán ngà voi và săn bắt trái phép", "Thiếu thức ăn", "Dịch bệnh"],
+        "correct": 1,
+        "explanation": "Buôn bán ngà voi và săn bắt trái phép là mối đe dọa chính đối với voi châu Phi."
+      },
+      {
+        "type": "mcq",
+        "question": "What percentage of coral reefs could disappear by 2050?",
+        "options": ["10%", "50%", "90%", "100%"],
+        "correct": 2,
+        "explanation": "90% rạn san hô có thể biến mất vào năm 2050 nếu tình trạng ấm lên toàn cầu tiếp diễn."
+      },
+      {
+        "type": "mcq",
+        "question": "What is rhino horn made of?",
+        "options": ["Vàng", "Keratin (chất liệu như móng tay)", "Xương", "Ngà"],
+        "correct": 1,
+        "explanation": "Sừng tê giác làm từ keratin, cùng chất liệu như móng tay và tóc người."
+      },
+      {
+        "type": "mcq",
+        "question": "Which animal is mentioned as a conservation success story?",
+        "options": ["Hổ", "Voi", "Gấu trúc khổng lồ", "Tê giác"],
+        "correct": 2,
+        "explanation": "Gấu trúc khổng lồ là câu chuyện thành công trong bảo tồn nhờ nỗ lực đầu tư mạnh mẽ của Trung Quốc."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'biodiversity' mean?",
+        "options": ["Một loài duy nhất", "Sự đa dạng của các loài sinh vật", "Sự tuyệt chủng", "Ô nhiễm"],
+        "correct": 1,
+        "explanation": "Biodiversity là đa dạng sinh học, chỉ sự đa dạng và phong phú của các loài sinh vật trên Trái Đất."
+      }
+    ],
     "exercises": [
       {
         "id": "p1-ex1",

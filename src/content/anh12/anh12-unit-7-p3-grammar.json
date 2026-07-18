@@ -34,6 +34,138 @@
         }
       ]
     },
+    "practice": [
+      {
+        "id": "p3-practice-1",
+        "type": "mcq",
+        "question": "Which structure is used to describe an unreal situation?",
+        "options": [
+          "so...that",
+          "such...that",
+          "as if / as though",
+          "the way"
+        ],
+        "correct": 2,
+        "explanation": "As if/as though dùng để diễn tả tình huống không có thật."
+      },
+      {
+        "id": "p3-practice-2",
+        "type": "mcq",
+        "question": "Complete: 'The news spread _____ quickly _____ millions saw it.'",
+        "options": [
+          "such / that",
+          "so / that",
+          "as / that",
+          "too / that"
+        ],
+        "correct": 1,
+        "explanation": "So + adv + that diễn tả kết quả. Tin lan nhanh đến nỗi hàng triệu người thấy."
+      },
+      {
+        "id": "p3-practice-3",
+        "type": "mcq",
+        "question": "Complete: 'It was _____ interesting news _____ everyone shared it.'",
+        "options": [
+          "so / that",
+          "such / that",
+          "as / that",
+          "too / that"
+        ],
+        "correct": 1,
+        "explanation": "Such + adj + noun + that. Đó là tin thú vị đến nỗi mọi người chia sẻ."
+      },
+      {
+        "id": "p3-practice-4",
+        "type": "mcq",
+        "question": "Which sentence uses 'as if' correctly?",
+        "options": [
+          "He talks as if he knew everything.",
+          "He talks as if he knows everything.",
+          "He talks as if he will know everything.",
+          "He talks as if he is knowing everything."
+        ],
+        "correct": 0,
+        "explanation": "As if + Past Simple (knew) diễn tả tình huống không có thật ở hiện tại."
+      },
+      {
+        "id": "p3-practice-5",
+        "type": "mcq",
+        "question": "Complete: 'Do it _____ I showed you.'",
+        "options": [
+          "as if",
+          "the way",
+          "so that",
+          "such that"
+        ],
+        "correct": 1,
+        "explanation": "'The way' dùng để diễn tả cách thức thực tế."
+      },
+      {
+        "id": "p3-practice-6",
+        "type": "mcq",
+        "question": "Which is correct?",
+        "options": [
+          "He has so many followers that he influences millions.",
+          "He has such many followers that he influences millions.",
+          "He has as many followers that he influences millions.",
+          "He has too many followers that he influences millions."
+        ],
+        "correct": 0,
+        "explanation": "'So many + noun + that' là cấu trúc đặc biệt."
+      },
+      {
+        "id": "p3-practice-7",
+        "type": "mcq",
+        "question": "Complete: 'She spoke as if she _____ there before.'",
+        "options": [
+          "is",
+          "was",
+          "had been",
+          "has been"
+        ],
+        "correct": 2,
+        "explanation": "As if + Past Perfect (had been) diễn tả tình huống không có thật trong quá khứ."
+      },
+      {
+        "id": "p3-practice-8",
+        "type": "mcq",
+        "question": "Complete: 'Social media has _____ strong influence _____ it shapes opinions.'",
+        "options": [
+          "so / that",
+          "such a / that",
+          "such / that",
+          "as / that"
+        ],
+        "correct": 1,
+        "explanation": "Such + a + adj + noun + that. Mạng xã hội có ảnh hưởng mạnh đến nỗi nó định hình ý kiến."
+      },
+      {
+        "id": "p3-practice-9",
+        "type": "mcq",
+        "question": "Which sentence shows a real manner?",
+        "options": [
+          "He acts as if he were the boss.",
+          "She talks as if she knew everything.",
+          "Report the news the way it happened.",
+          "He looked as if he had seen a ghost."
+        ],
+        "correct": 2,
+        "explanation": "'The way it happened' diễn tả cách thức thực tế, không phải tình huống giả định."
+      },
+      {
+        "id": "p3-practice-10",
+        "type": "mcq",
+        "question": "Complete: 'The video was _____ popular _____ it went viral.'",
+        "options": [
+          "such / that",
+          "so / that",
+          "as / that",
+          "enough / that"
+        ],
+        "correct": 1,
+        "explanation": "So + adj + that. Video phổ biến đến nỗi nó lan truyền."
+      }
+    ],
     "exercises": [
       {
         "id": "grammar-ex1",

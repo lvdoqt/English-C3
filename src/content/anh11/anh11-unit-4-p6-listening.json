@@ -27,6 +27,128 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "What listening strategy should you use before listening to a text?",
+        "options": [
+          "Close your eyes and relax",
+          "Read the questions first and predict the content",
+          "Start writing immediately",
+          "Ignore the instructions"
+        ],
+        "correct": 1,
+        "explanation": "Trước khi nghe, nên đọc câu hỏi trước để biết thông tin cần tìm và dự đoán nội dung."
+      },
+      {
+        "type": "mcq",
+        "question": "According to the Steve Jobs listening text, what was Apple's first product?",
+        "options": [
+          "iPhone",
+          "iPad",
+          "Apple I",
+          "Macintosh"
+        ],
+        "correct": 2,
+        "explanation": "Bài nghe nói: 'Their first product, the Apple I, was a revolutionary personal computer.'"
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'revolutionary' mean in the listening context?",
+        "options": [
+          "Old and outdated",
+          "Boring and ordinary",
+          "Completely new and innovative",
+          "Difficult and complicated"
+        ],
+        "correct": 2,
+        "explanation": "'Revolutionary' nghĩa là mang tính cách mạng, hoàn toàn mới và đột phá."
+      },
+      {
+        "type": "mcq",
+        "question": "Why did Steve Jobs leave Apple in 1985?",
+        "options": [
+          "He wanted to retire",
+          "He was forced to leave after a power struggle",
+          "He moved to another country",
+          "He started a new company first"
+        ],
+        "correct": 1,
+        "explanation": "Bài nghe: 'after a power struggle with Apple's board of directors, he was forced to leave the company.'"
+      },
+      {
+        "type": "mcq",
+        "question": "What listening skill involves understanding the speaker's attitude and feelings?",
+        "options": [
+          "Listening for gist",
+          "Listening for details",
+          "Listening for attitude",
+          "Listening for numbers"
+        ],
+        "correct": 2,
+        "explanation": "Listening for attitude giúp hiểu thái độ, cảm xúc của người nói qua giọng điệu và từ ngữ."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: 'Jobs was known for his _____ and attention to detail.'",
+        "options": [
+          "laziness",
+          "perfectionism",
+          "carelessness",
+          "indifference"
+        ],
+        "correct": 1,
+        "explanation": "Bài nghe: 'Jobs was known for his perfectionism and attention to detail.'"
+      },
+      {
+        "type": "mcq",
+        "question": "What company did Jobs buy that produced Toy Story?",
+        "options": [
+          "Disney",
+          "Pixar",
+          "NeXT",
+          "DreamWorks"
+        ],
+        "correct": 1,
+        "explanation": "Bài nghe: 'He bought Pixar Animation Studios, which later produced hit movies like Toy Story.'"
+      },
+      {
+        "type": "mcq",
+        "question": "What is the main message of the Steve Jobs listening text?",
+        "options": [
+          "Money is the most important thing",
+          "Innovation and perseverance can change the world",
+          "Technology is dangerous",
+          "Apple is the only successful company"
+        ],
+        "correct": 1,
+        "explanation": "Bài nghe kết luận: 'He showed the world that innovation, creativity, and perseverance can change the world.'"
+      },
+      {
+        "type": "mcq",
+        "question": "During listening, what should you focus on taking notes of?",
+        "options": [
+          "Every single word",
+          "Key words, numbers, names, and main ideas",
+          "Only the first sentence",
+          "The speaker's appearance"
+        ],
+        "correct": 1,
+        "explanation": "Nên ghi chú từ khóa, số liệu, tên riêng và ý chính - không cần ghi mọi từ."
+      },
+      {
+        "type": "mcq",
+        "question": "What listening strategy involves listening for the overall meaning?",
+        "options": [
+          "Listening for details",
+          "Listening for gist",
+          "Listening for attitude",
+          "Listening for inference"
+        ],
+        "correct": 1,
+        "explanation": "Listening for gist là nghe để nắm ý chính, nội dung tổng quát của bài."
+      }
+    ],
     "exercises": [
       {
         "id": "p6-ex1",

@@ -23,6 +23,18 @@
         }
       ]
     },
+    "practice": [
+      {"type":"mcq","question":"Hoàn thành câu: 'She _____ a book when I called her.'","options":["read","was reading","reads","is reading"],"correct":1,"explanation":"Dùng Past Continuous (was reading) cho hành động đang diễn ra khi có hành động khác xen vào (called)."},
+      {"type":"mcq","question":"Trạng từ thời gian nào thường dùng với Past Continuous?","options":["yesterday","at 8pm last night","last week","three days ago"],"correct":1,"explanation":"Thời điểm cụ thể như 'at 8pm last night' thường dùng với Past Continuous để diễn tả hành động đang diễn ra."},
+      {"type":"mcq","question":"Chọn câu đúng:","options":["While I watch TV, my mother cooked dinner.","While I was watching TV, my mother was cooking dinner.","While I watched TV, my mother cooks dinner.","While I am watching TV, my mother was cooking dinner."],"correct":1,"explanation":"While + Past Continuous cho cả hai hành động song song trong quá khứ."},
+      {"type":"mcq","question":"Hoàn thành: 'Marie Curie _____ two Nobel Prizes.'","options":["wins","won","was winning","has won"],"correct":1,"explanation":"Dùng Past Simple (won) vì đây là sự kiện đã hoàn thành trong quá khứ."},
+      {"type":"mcq","question":"'Was working' trong câu 'She was working when I arrived' thuộc thì nào?","options":["Past Simple","Past Continuous","Present Continuous","Present Perfect"],"correct":1,"explanation":"'Was working' là Past Continuous, diễn tả hành động đang diễn ra tại một thời điểm trong quá khứ."},
+      {"type":"mcq","question":"Chọn dạng đúng: 'When I _____ home, my family was having dinner.'","options":["arrive","arrived","was arriving","arriving"],"correct":1,"explanation":"When + Past Simple (arrived) cho hành động ngắn, Past Continuous (was having) cho hành động dài đang diễn ra."},
+      {"type":"mcq","question":"Động từ trạng thái nào KHÔNG thường dùng ở thể tiếp diễn?","options":["run","know","play","eat"],"correct":1,"explanation":"'Know' là động từ trạng thái (stative verb), không dùng ở thể tiếp diễn. Ta nói 'I knew' chứ không nói 'I was knowing'."},
+      {"type":"mcq","question":"Hoàn thành: 'At this time yesterday, I _____ for the exam.'","options":["studied","was studying","study","am studying"],"correct":1,"explanation":"'At this time yesterday' là thời điểm cụ thể trong quá khứ nên dùng Past Continuous (was studying)."},
+      {"type":"mcq","question":"Cấu trúc nào đúng khi kết hợp Past Simple và Past Continuous?","options":["While + Past Simple, while + Past Continuous","Past Continuous + when + Past Simple","When + Past Continuous, when + Past Simple","Past Simple + while + Past Simple"],"correct":1,"explanation":"Cấu trúc phổ biến: Past Continuous (hành động dài) + when + Past Simple (hành động ngắn xen vào)."},
+      {"type":"mcq","question":"Xác định câu đúng:","options":["I was seeing him at the party last night.","I saw him at the party last night.","I was seeing him when the party last night.","I see him at the party last night."],"correct":1,"explanation":"'See' là stative verb, không dùng continuous. 'I saw him' (Past Simple) là đúng khi nói về sự kiện tối qua."}
+    ],
     "exercises": [
       {
         "id": "p3-ex1",

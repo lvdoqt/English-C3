@@ -21,6 +21,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "I suggest ______ a new smartphone.",
+        "options": ["buy", "to buy", "buying", "bought"],
+        "correct": 2,
+        "explanation": "suggest + V-ing: buying."
+      },
+      {
+        "type": "mcq",
+        "question": "She suggests (that) we ______ charge the battery before use.",
+        "options": ["should", "can", "will", "may"],
+        "correct": 0,
+        "explanation": "suggest + (that) + S + should + V."
+      },
+      {
+        "type": "mcq",
+        "question": "The doctor advises ______ more water.",
+        "options": ["drink", "to drink", "drinking", "drank"],
+        "correct": 2,
+        "explanation": "advise + V-ing: drinking."
+      },
+      {
+        "type": "mcq",
+        "question": "He advises (that) she ______ buy a new charger.",
+        "options": ["should", "can", "will", "may"],
+        "correct": 0,
+        "explanation": "advise + (that) + S + should + V."
+      },
+      {
+        "type": "mcq",
+        "question": "I recommend ______ a backup of your files.",
+        "options": ["make", "to make", "making", "made"],
+        "correct": 2,
+        "explanation": "recommend + V-ing: making."
+      },
+      {
+        "type": "mcq",
+        "question": "Choose the correct sentence:",
+        "options": ["I suggest to buy a tablet.", "I suggest buying a tablet.", "I suggest buy a tablet.", "I suggest bought a tablet."],
+        "correct": 1,
+        "explanation": "suggest + V-ing là đúng."
+      },
+      {
+        "type": "mcq",
+        "question": "The technician advised me ______ the computer.",
+        "options": ["restart", "restarting", "to restart", "restarted"],
+        "correct": 2,
+        "explanation": "advise + O + to V là cấu trúc riêng của advise."
+      },
+      {
+        "type": "mcq",
+        "question": "Choose the correct sentence:",
+        "options": ["They recommend to visit the museum.", "They recommend visiting the museum.", "They recommend visit the museum.", "They recommend visited the museum."],
+        "correct": 1,
+        "explanation": "recommend + V-ing là đúng."
+      },
+      {
+        "type": "mcq",
+        "question": "I recommend (that) you ______ update the software regularly.",
+        "options": ["can", "will", "should", "must"],
+        "correct": 2,
+        "explanation": "recommend + (that) + S + should + V."
+      },
+      {
+        "type": "mcq",
+        "question": "Choose the INCORRECT sentence:",
+        "options": ["She advises to study hard.", "She advises studying hard.", "She advises (that) you should study hard.", "She advises me to study hard."],
+        "correct": 0,
+        "explanation": "'advise + to V' là SAI. advise + V-ing hoặc advise + O + to V mới đúng."
+      }
+    ],
     "exercises": [
       {
         "id": "acl2-mcq1",

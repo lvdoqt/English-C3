@@ -13,6 +13,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Which region of Viet Nam has the best time from October to April?",
+        "options": ["Northern", "Central", "Southern", "All regions"],
+        "correct": 0,
+        "explanation": "Northern Viet Nam is best from October to April (cool and dry)."
+      },
+      {
+        "type": "mcq",
+        "question": "What is Ha Long Bay described as in the passage?",
+        "options": ["A modern city", "A UNESCO World Heritage site", "A mountain resort", "A shopping center"],
+        "correct": 1,
+        "explanation": "Ha Long Bay is a UNESCO World Heritage site."
+      },
+      {
+        "type": "mcq",
+        "question": "When is the best time to visit Central Viet Nam?",
+        "options": ["September to January", "February to August", "October to April", "November to April"],
+        "correct": 1,
+        "explanation": "Central Viet Nam has sunny weather from February to August."
+      },
+      {
+        "type": "mcq",
+        "question": "Which city in the passage has well-preserved ancient architecture?",
+        "options": ["Ha Noi", "Da Nang", "Hoi An", "HCMC"],
+        "correct": 2,
+        "explanation": "Hoi An is an ancient town whose architecture is well-preserved."
+      },
+      {
+        "type": "mcq",
+        "question": "What can you explore in the Mekong Delta?",
+        "options": ["Ancient temples", "Floating markets", "Skyscrapers", "Ski resorts"],
+        "correct": 1,
+        "explanation": "The Mekong Delta has floating markets."
+      },
+      {
+        "type": "mcq",
+        "question": "What relative pronoun is used with 'Ha Noi, the capital city _____ you can find ...'?",
+        "options": ["who", "which", "where", "when"],
+        "correct": 2,
+        "explanation": "'where' thay thế cho 'the capital city' (nơi chốn)."
+      },
+      {
+        "type": "mcq",
+        "question": "Which city is described as 'the largest city'?",
+        "options": ["Ha Noi", "Da Nang", "Hoi An", "Ho Chi Minh City"],
+        "correct": 3,
+        "explanation": "HCMC is described as 'the largest city' in the passage."
+      },
+      {
+        "type": "mcq",
+        "question": "What question would you ask when discussing a travel plan?",
+        "options": ["What's your name?", "Where would you like to go?", "How old are you?", "What's your job?"],
+        "correct": 1,
+        "explanation": "'Where would you like to go?' là câu hỏi phù hợp khi lên kế hoạch du lịch."
+      },
+      {
+        "type": "mcq",
+        "question": "When is the dry season in Southern Viet Nam?",
+        "options": ["May to October", "November to April", "February to August", "June to September"],
+        "correct": 1,
+        "explanation": "The dry season in the south is from November to April."
+      },
+      {
+        "type": "mcq",
+        "question": "Which pronoun completes: 'No matter _____ you visit, Viet Nam has something for everyone.'",
+        "options": ["who", "which", "when", "where"],
+        "correct": 2,
+        "explanation": "'when' = khi nào (bất kể khi nào bạn đến thăm)."
+      }
+    ],
     "exercises": [
       {
         "id": "sk1-mcq1",

@@ -27,6 +27,138 @@
         }
       ]
     },
+    "practice": [
+      {
+        "id": "p7-practice-1",
+        "type": "mcq",
+        "question": "Which tense is mainly used in a biography of someone who has died?",
+        "options": [
+          "Present Simple",
+          "Past Simple",
+          "Future Simple",
+          "Present Perfect"
+        ],
+        "correct": 1,
+        "explanation": "Past Simple (quá khứ đơn) được dùng chủ yếu khi viết tiểu sử người đã mất."
+      },
+      {
+        "id": "p7-practice-2",
+        "type": "mcq",
+        "question": "What is the first paragraph of a biography called?",
+        "options": [
+          "Body paragraph",
+          "Introduction",
+          "Conclusion",
+          "Appendix"
+        ],
+        "correct": 1,
+        "explanation": "Đoạn mở đầu (introduction) giới thiệu người được viết và lý do họ nổi tiếng."
+      },
+      {
+        "id": "p7-practice-3",
+        "type": "mcq",
+        "question": "'Moreover' is used to:",
+        "options": [
+          "Show contrast",
+          "Add information",
+          "Give examples",
+          "Conclude"
+        ],
+        "correct": 1,
+        "explanation": "'Moreover' (hơn nữa, thêm vào đó) dùng để thêm thông tin bổ sung."
+      },
+      {
+        "id": "p7-practice-4",
+        "type": "mcq",
+        "question": "What should the conclusion of a biography include?",
+        "options": [
+          "New unrelated information",
+          "Legacy and impact of the person",
+          "Personal opinions only",
+          "Copy of the introduction"
+        ],
+        "correct": 1,
+        "explanation": "Kết luận nên tóm tắt di sản và ảnh hưởng của người đó đối với thế giới."
+      },
+      {
+        "id": "p7-practice-5",
+        "type": "mcq",
+        "question": "'Despite' is followed by:",
+        "options": [
+          "A clause (S + V)",
+          "A noun phrase or V-ing",
+          "A complete sentence",
+          "An adjective only"
+        ],
+        "correct": 1,
+        "explanation": "'Despite' + noun phrase/V-ing (mặc dù...), không phải mệnh đề đầy đủ."
+      },
+      {
+        "id": "p7-practice-6",
+        "type": "mcq",
+        "question": "What is the correct structure for a biography?",
+        "options": [
+          "Introduction - Career - Conclusion only",
+          "Introduction - Early life - Achievements - Challenges - Legacy",
+          "Introduction - Random facts - Conclusion",
+          "Only one long paragraph"
+        ],
+        "correct": 1,
+        "explanation": "Cấu trúc tiểu sử gồm: mở bài - thời thơ ấu - thành tựu - thử thách - di sản."
+      },
+      {
+        "id": "p7-practice-7",
+        "type": "mcq",
+        "question": "Complete: 'He was born _____ 1990.'",
+        "options": [
+          "in",
+          "on",
+          "at",
+          "by"
+        ],
+        "correct": 0,
+        "explanation": "'In' được dùng với năm (in 1990), 'on' dùng với ngày, 'at' dùng với giờ."
+      },
+      {
+        "id": "p7-practice-8",
+        "type": "mcq",
+        "question": "Which linking word shows contrast?",
+        "options": [
+          "Moreover",
+          "However",
+          "Furthermore",
+          "In addition"
+        ],
+        "correct": 1,
+        "explanation": "'However' (tuy nhiên) dùng để chỉ sự tương phản giữa hai ý."
+      },
+      {
+        "id": "p7-practice-9",
+        "type": "mcq",
+        "question": "What is important when describing achievements in a biography?",
+        "options": [
+          "Being vague and general",
+          "Using specific details and examples",
+          "Exaggerating the truth",
+          "Minimizing their importance"
+        ],
+        "correct": 1,
+        "explanation": "Chi tiết và ví dụ cụ thể làm cho thành tựu trở nên thuyết phục và ấn tượng hơn."
+      },
+      {
+        "id": "p7-practice-10",
+        "type": "mcq",
+        "question": "The phrase 'at the age of' is used to:",
+        "options": [
+          "Describe a place",
+          "Indicate someone's age when something happened",
+          "Mention a reason",
+          "Show a result"
+        ],
+        "correct": 1,
+        "explanation": "'At the age of' (ở tuổi) dùng để chỉ độ tuổi khi một sự kiện xảy ra."
+      }
+    ],
     "exercises": [
       {
         "id": "p7-ex1",

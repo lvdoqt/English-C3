@@ -23,6 +23,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Từ 'admire' có nghĩa tiếng Việt là gì?",
+        "options": ["ghét bỏ", "ngưỡng mộ", "thờ ơ", "quên lãng"],
+        "correct": 1,
+        "explanation": "'Admire' nghĩa là ngưỡng mộ, tôn trọng ai đó."
+      },
+      {
+        "type": "mcq",
+        "question": "Mai đang đọc về ai trong đoạn hội thoại?",
+        "options": ["Nelson Mandela", "Steve Jobs", "Marie Curie", "Malala Yousafzai"],
+        "correct": 2,
+        "explanation": "Mai nói: 'I'm reading her biography for my project' - đang nói về Marie Curie."
+      },
+      {
+        "type": "mcq",
+        "question": "Phẩm chất nào KHÔNG được liệt kê trong phần Warm-up Discussion?",
+        "options": ["Determination", "Perseverance", "Arrogance", "Compassion"],
+        "correct": 2,
+        "explanation": "Arrogance (kiêu ngạo) không phải phẩm chất tích cực và không được liệt kê."
+      },
+      {
+        "type": "mcq",
+        "question": "Marie Curie đã giành bao nhiêu giải Nobel?",
+        "options": ["1", "2", "3", "4"],
+        "correct": 1,
+        "explanation": "Marie Curie giành giải Nobel Vật lý (1903) và Hóa học (1911)."
+      },
+      {
+        "type": "mcq",
+        "question": "Marie Curie phải đối mặt với thử thách gì?",
+        "options": ["Cô quá trẻ", "Phân biệt đối xử vì là phụ nữ", "Không có tiền", "Không thông minh"],
+        "correct": 1,
+        "explanation": "Cô phải đối mặt với sự phân biệt đối xử vì là phụ nữ trong khoa học."
+      },
+      {
+        "type": "mcq",
+        "question": "Từ 'overcome' có nghĩa là gì?",
+        "options": ["đầu hàng", "vượt qua", "bỏ cuộc", "tránh né"],
+        "correct": 1,
+        "explanation": "'Overcome' nghĩa là vượt qua (khó khăn, trở ngại)."
+      },
+      {
+        "type": "mcq",
+        "question": "Nam ngưỡng mộ Marie Curie vì điều gì?",
+        "options": ["Sự giàu có", "Sự cống hiến cho khoa học", "Nhan sắc", "Gia đình"],
+        "correct": 1,
+        "explanation": "Nam nói: 'I really admire her dedication to science.'"
+      },
+      {
+        "type": "mcq",
+        "question": "Hoàn thành câu: 'Her story really _____ me to work hard.'",
+        "options": ["bores", "discourages", "inspires", "confuses"],
+        "correct": 2,
+        "explanation": "'Inspires' (truyền cảm hứng) phù hợp với ngữ cảnh câu."
+      },
+      {
+        "type": "mcq",
+        "question": "Từ nào có nghĩa là 'sự cống hiến'?",
+        "options": ["dedication", "discrimination", "determination", "demonstration"],
+        "correct": 0,
+        "explanation": "'Dedication' nghĩa là sự cống hiến, tận tụy."
+      },
+      {
+        "type": "mcq",
+        "question": "Marie Curie giành giải Nobel trong hai lĩnh vực nào?",
+        "options": ["Vật lý và Hóa học", "Sinh học và Hóa học", "Toán học và Vật lý", "Hóa học và Y học"],
+        "correct": 0,
+        "explanation": "Bà giành Nobel Vật lý (1903) và Hóa học (1911)."
+      }
+    ],
     "exercises": [
       {
         "id": "p1-ex1",

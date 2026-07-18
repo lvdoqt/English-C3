@@ -27,6 +27,128 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "What reading skill involves finding specific information quickly?",
+        "options": [
+          "Skimming",
+          "Scanning",
+          "Inferring",
+          "Summarizing"
+        ],
+        "correct": 1,
+        "explanation": "Scanning là kỹ năng tìm thông tin cụ thể nhanh chóng trong bài đọc."
+      },
+      {
+        "type": "mcq",
+        "question": "Where was Marie Curie born?",
+        "options": [
+          "Paris, France",
+          "Warsaw, Poland",
+          "London, England",
+          "Berlin, Germany"
+        ],
+        "correct": 1,
+        "explanation": "Marie Curie sinh ra ở Warsaw, Ba Lan."
+      },
+      {
+        "type": "mcq",
+        "question": "What did Marie Curie study at the Sorbonne?",
+        "options": [
+          "Chemistry and Biology",
+          "Physics and Mathematics",
+          "Literature and History",
+          "Medicine and Pharmacy"
+        ],
+        "correct": 1,
+        "explanation": "Bà học vật lý và toán học tại Đại học Sorbonne ở Paris."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'skimming' mean in reading?",
+        "options": [
+          "Reading slowly and carefully",
+          "Reading quickly to get the main idea",
+          "Reading aloud",
+          "Reading and translating"
+        ],
+        "correct": 1,
+        "explanation": "Skimming là đọc lướt để nắm ý chính của bài."
+      },
+      {
+        "type": "mcq",
+        "question": "Where was Steve Jobs born?",
+        "options": [
+          "New York",
+          "San Francisco",
+          "Los Angeles",
+          "San Diego"
+        ],
+        "correct": 1,
+        "explanation": "Steve Jobs sinh ở San Francisco, California."
+      },
+      {
+        "type": "mcq",
+        "question": "What company did Steve Jobs co-found in 1976?",
+        "options": [
+          "Microsoft",
+          "Apple",
+          "Google",
+          "Amazon"
+        ],
+        "correct": 1,
+        "explanation": "Steve Jobs đồng sáng lập Apple Inc. năm 1976."
+      },
+      {
+        "type": "mcq",
+        "question": "How long was Nelson Mandela imprisoned?",
+        "options": [
+          "17 years",
+          "20 years",
+          "27 years",
+          "30 years"
+        ],
+        "correct": 2,
+        "explanation": "Nelson Mandela bị tù 27 năm vì đấu tranh chống apartheid."
+      },
+      {
+        "type": "mcq",
+        "question": "What reading skill involves understanding the main idea of a text?",
+        "options": [
+          "Scanning",
+          "Skimming",
+          "Guessing meaning from context",
+          "Making inferences"
+        ],
+        "correct": 1,
+        "explanation": "Skimming giúp nắm được ý chính của bài đọc một cách nhanh chóng."
+      },
+      {
+        "type": "mcq",
+        "question": "What was Nelson Mandela's main struggle?",
+        "options": [
+          "Fighting poverty",
+          "Fighting apartheid",
+          "Fighting disease",
+          "Fighting illiteracy"
+        ],
+        "correct": 1,
+        "explanation": "Mandela đấu tranh chống apartheid - chế độ phân biệt chủng tộc ở Nam Phi."
+      },
+      {
+        "type": "mcq",
+        "question": "What is the main purpose of a biography?",
+        "options": [
+          "To teach a lesson",
+          "To tell someone's life story",
+          "To persuade readers",
+          "To describe a place"
+        ],
+        "correct": 1,
+        "explanation": "Mục đích chính của tiểu sử là kể về cuộc đời của một người."
+      }
+    ],
     "exercises": [
       {
         "id": "p4-ex1",

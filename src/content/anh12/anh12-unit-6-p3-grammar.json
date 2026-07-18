@@ -38,6 +38,128 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Cấu trúc thể sai khiến chủ động với 'have' là gì?",
+        "options": [
+          "S + have + O (người) + to V",
+          "S + have + O (người) + V (nguyên thể)",
+          "S + have + O (người) + V-ing",
+          "S + have + O (người) + V3/ed"
+        ],
+        "correct": 1,
+        "explanation": "Thể sai khiến chủ động: S + have + O (người) + V (bare infinitive) - nhờ ai làm gì."
+      },
+      {
+        "type": "mcq",
+        "question": "Câu nào sau đây đúng thể sai khiến chủ động với 'get'?",
+        "options": [
+          "I get my assistant check the data.",
+          "I get my assistant to check the data.",
+          "I get my assistant checked the data.",
+          "I get my assistant checking the data."
+        ],
+        "correct": 1,
+        "explanation": "Get + O + to V - thể sai khiến chủ động: thuyết phục/khiến ai làm gì."
+      },
+      {
+        "type": "mcq",
+        "question": "Thể sai khiến bị động với 'have' dùng cấu trúc nào?",
+        "options": [
+          "S + have + O (vật) + V",
+          "S + have + O (vật) + V3/ed",
+          "S + have + O (vật) + to V",
+          "S + have + O (vật) + V-ing"
+        ],
+        "correct": 1,
+        "explanation": "Thể sai khiến bị động: S + have + O (vật) + V3/ed - nhờ ai làm gì cho mình."
+      },
+      {
+        "type": "mcq",
+        "question": "Chọn câu đúng: 'I _____ my phone _____.'",
+        "options": [
+          "got / fix",
+          "got / fixed",
+          "get / fixing",
+          "getting / fixed"
+        ],
+        "correct": 1,
+        "explanation": "Get + O + V3/ed - thể sai khiến bị động: đã sửa được điện thoại."
+      },
+      {
+        "type": "mcq",
+        "question": "Sau động từ 'make' trong thể sai khiến, động từ theo sau ở dạng nào?",
+        "options": [
+          "to V",
+          "V (nguyên thể)",
+          "V-ing",
+          "V3/ed"
+        ],
+        "correct": 1,
+        "explanation": "Make + O + V (bare infinitive) - bắt buộc ai làm gì."
+      },
+      {
+        "type": "mcq",
+        "question": "Câu nào đúng với 'let' trong thể sai khiến?",
+        "options": [
+          "My parents let me to use AI tools.",
+          "My parents let me use AI tools.",
+          "My parents let me using AI tools.",
+          "My parents let me used AI tools."
+        ],
+        "correct": 1,
+        "explanation": "Let + O + V (bare infinitive) - cho phép ai làm gì."
+      },
+      {
+        "type": "mcq",
+        "question": "Sự khác nhau giữa 'have' và 'get' trong thể sai khiến là gì?",
+        "options": [
+          "Không có gì khác nhau",
+          "Have trang trọng hơn, get thân mật và tốn công sức hơn",
+          "Get dùng được với cả người và vật, have thì không",
+          "Have chỉ dùng ở quá khứ"
+        ],
+        "correct": 1,
+        "explanation": "Have trang trọng hơn và dùng cho việc thường xuyên; get thân mật hơn và dùng cho việc tốn công sức."
+      },
+      {
+        "type": "mcq",
+        "question": "Chọn câu đúng nhất: 'She _____ her hair _____ every month.'",
+        "options": [
+          "has / cut",
+          "has / to cut",
+          "has / cutting",
+          "has / cuts"
+        ],
+        "correct": 0,
+        "explanation": "Has + O + V3/ed - thể sai khiến bị động: cô ấy đi cắt tóc (nhờ thợ cắt)."
+      },
+      {
+        "type": "mcq",
+        "question": "Câu nào KHÔNG đúng thể sai khiến?",
+        "options": [
+          "I have my data analyzed.",
+          "I get my data to analyze.",
+          "I have my assistant check the data.",
+          "I get my assistant to check the data."
+        ],
+        "correct": 1,
+        "explanation": "'Get my data to analyze' sai - thể sai khiến bị động phải là 'get my data analyzed'."
+      },
+      {
+        "type": "mcq",
+        "question": "Chọn đáp án đúng: 'The boss _____ us _____ overtime.'",
+        "options": [
+          "made / work",
+          "made / to work",
+          "make / working",
+          "making / work"
+        ],
+        "correct": 0,
+        "explanation": "Made + O + V (bare infinitive) - sếp bắt chúng tôi làm thêm giờ (quá khứ)."
+      }
+    ],
     "exercises": [
       {
         "id": "grammar-ex1",

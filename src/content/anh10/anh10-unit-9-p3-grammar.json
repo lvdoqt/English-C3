@@ -23,6 +23,128 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Choose the correct tense: 'Marie Curie _____ the Nobel Prize in Physics in 1903.'",
+        "options": [
+          "wins",
+          "won",
+          "was winning",
+          "has won"
+        ],
+        "correct": 1,
+        "explanation": "Dùng Past Simple (won) vì đây là hành động đã hoàn thành trong quá khứ (1903)."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: 'At 10pm last night, I _____ a biography of Steve Jobs.'",
+        "options": [
+          "read",
+          "was reading",
+          "have read",
+          "am reading"
+        ],
+        "correct": 1,
+        "explanation": "Dùng Past Continuous (was reading) vì hành động đang diễn ra tại một thời điểm cụ thể trong quá khứ."
+      },
+      {
+        "type": "mcq",
+        "question": "Which signal word is used with Past Continuous?",
+        "options": [
+          "Yesterday",
+          "Last week",
+          "While",
+          "Ago"
+        ],
+        "correct": 2,
+        "explanation": "'While' (trong khi) thường được dùng với Past Continuous để chỉ hai hành động song song."
+      },
+      {
+        "type": "mcq",
+        "question": "Choose the correct answer: 'She _____ dinner when the phone rang.'",
+        "options": [
+          "cooked",
+          "was cooking",
+          "cooks",
+          "is cooking"
+        ],
+        "correct": 1,
+        "explanation": "Dùng Past Continuous (was cooking) vì hành động đang diễn ra thì bị gián đoạn bởi hành động khác."
+      },
+      {
+        "type": "mcq",
+        "question": "Which sentence is correct?",
+        "options": [
+          "When I was seeing him, he worked in the garden.",
+          "When I saw him, he was working in the garden.",
+          "When I see him, he was working in the garden.",
+          "When I was seeing him, he was work in the garden."
+        ],
+        "correct": 1,
+        "explanation": "'When + Past Simple (saw)', 'Past Continuous (was working)' là cấu trúc đúng."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: 'While they _____ dinner, the lights went out.'",
+        "options": [
+          "have",
+          "had",
+          "were having",
+          "are having"
+        ],
+        "correct": 2,
+        "explanation": "Dùng Past Continuous (were having) với 'while' để chỉ hành động đang diễn ra."
+      },
+      {
+        "type": "mcq",
+        "question": "Which verb is a stative verb and is NOT usually used in continuous form?",
+        "options": [
+          "Run",
+          "Know",
+          "Eat",
+          "Play"
+        ],
+        "correct": 1,
+        "explanation": "'Know' là stative verb (động từ trạng thái), không dùng ở thể tiếp diễn."
+      },
+      {
+        "type": "mcq",
+        "question": "Choose the correct sentence:",
+        "options": [
+          "I was studying when my friend was calling.",
+          "I studied when my friend was calling.",
+          "I was studying when my friend called.",
+          "I was study when my friend called."
+        ],
+        "correct": 2,
+        "explanation": "Past Continuous (was studying) cho hành động đang diễn ra, Past Simple (called) cho hành động xen vào."
+      },
+      {
+        "type": "mcq",
+        "question": "What is the structure of Past Continuous (affirmative)?",
+        "options": [
+          "S + V2/V-ed",
+          "S + was/were + V-ing",
+          "S + have/has + V3",
+          "S + will + V"
+        ],
+        "correct": 1,
+        "explanation": "Past Continuous khẳng định: S + was/were + V-ing."
+      },
+      {
+        "type": "mcq",
+        "question": "Which time expression is used with Past Simple?",
+        "options": [
+          "At this time yesterday",
+          "While",
+          "Ago",
+          "At 8pm last night"
+        ],
+        "correct": 2,
+        "explanation": "'Ago' (cách đây) là dấu hiệu của Past Simple, ví dụ: two years ago."
+      }
+    ],
     "exercises": [
       {
         "id": "p3-ex1",

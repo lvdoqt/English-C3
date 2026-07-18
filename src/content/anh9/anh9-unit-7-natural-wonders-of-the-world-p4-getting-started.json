@@ -17,6 +17,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Who visited Ha Long Bay last weekend?",
+        "options": ["Tom", "Linh", "Both Tom and Linh", "Neither"],
+        "correct": 1,
+        "explanation": "Linh went to Ha Long Bay last weekend."
+      },
+      {
+        "type": "mcq",
+        "question": "How did Linh describe her trip to Ha Long Bay?",
+        "options": ["Boring", "Amazing", "Disappointing", "Tiring"],
+        "correct": 1,
+        "explanation": "Linh said: 'It was amazing!'"
+      },
+      {
+        "type": "mcq",
+        "question": "What activity did Linh do at Ha Long Bay?",
+        "options": ["Swimming", "Boat cruise", "Fishing", "Camping"],
+        "correct": 1,
+        "explanation": "Linh took a boat cruise around the bay."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'kayak' mean in Vietnamese?",
+        "options": ["Chèo thuyền kayak", "Bơi lội", "Lặn biển", "Chèo thuyền buồm"],
+        "correct": 0,
+        "explanation": "Kayak = chèo thuyền kayak."
+      },
+      {
+        "type": "mcq",
+        "question": "What did Linh take hundreds of?",
+        "options": ["Shells", "Photos", "Rocks", "Fish"],
+        "correct": 1,
+        "explanation": "Linh took hundreds of photos!"
+      },
+      {
+        "type": "mcq",
+        "question": "What was magnificent according to Linh?",
+        "options": ["The food", "The sunset", "The cave", "The people"],
+        "correct": 1,
+        "explanation": "The sunset over the bay was magnificent."
+      },
+      {
+        "type": "mcq",
+        "question": "How far is Ha Long Bay from Ha Noi?",
+        "options": ["About 100 km", "About 170 km", "About 50 km", "About 300 km"],
+        "correct": 1,
+        "explanation": "It's about 170 kilometres east of Ha Noi."
+      },
+      {
+        "type": "mcq",
+        "question": "How long does it take to get from Ha Noi to Ha Long Bay?",
+        "options": ["1-2 hours", "3-4 hours", "5-6 hours", "7-8 hours"],
+        "correct": 1,
+        "explanation": "It takes around 3-4 hours by bus or car."
+      },
+      {
+        "type": "mcq",
+        "question": "When does Tom plan to visit Ha Long Bay?",
+        "options": ["Next month", "Next summer", "Next year", "This weekend"],
+        "correct": 1,
+        "explanation": "Tom said: 'I'll ask my parents if I can go there next summer.'"
+      },
+      {
+        "type": "mcq",
+        "question": "What type of islands are in Ha Long Bay according to the dialogue?",
+        "options": ["Sand islands", "Limestone islands", "Volcanic islands", "Coral islands"],
+        "correct": 1,
+        "explanation": "Ha Long Bay is famous for its limestone islands."
+      }
+    ],
     "exercises": [
       {
         "id": "gs-mcq1",

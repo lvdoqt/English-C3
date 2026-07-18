@@ -14,6 +14,79 @@
       "difficulty_level": "easy",
       "is_published": true,
       "thumbnail_url": "https://images.unsplash.com/photo-1514565131-fce0801e5785?q=80&w=2656&auto=format&fit=crop",
+      "has_sub_lessons": true,
+      "sub_lessons": [
+        {
+          "id": "anh6-unit-9-p1",
+          "name": "Part 1: Getting Started",
+          "slug": "p1-getting-started",
+          "description": "Introduction to world cities",
+          "duration_minutes": 45,
+          "difficulty_level": "easy",
+          "order": 1,
+          "file": "anh6-unit-9-p1-getting-started.json"
+        },
+        {
+          "id": "anh6-unit-9-p2",
+          "name": "Part 2: Vocabulary",
+          "slug": "p2-vocabulary",
+          "description": "Key words and phrases about cities",
+          "duration_minutes": 45,
+          "difficulty_level": "easy",
+          "order": 2,
+          "file": "anh6-unit-9-p2-vocabulary.json"
+        },
+        {
+          "id": "anh6-unit-9-p3",
+          "name": "Part 3: Grammar",
+          "slug": "p3-grammar",
+          "description": "Language focus - possessive pronouns and comparatives",
+          "duration_minutes": 60,
+          "difficulty_level": "medium",
+          "order": 3,
+          "file": "anh6-unit-9-p3-grammar.json"
+        },
+        {
+          "id": "anh6-unit-9-p4",
+          "name": "Part 4: Reading",
+          "slug": "p4-reading",
+          "description": "Reading comprehension about world cities",
+          "duration_minutes": 45,
+          "difficulty_level": "medium",
+          "order": 4,
+          "file": "anh6-unit-9-p4-reading.json"
+        },
+        {
+          "id": "anh6-unit-9-p5",
+          "name": "Part 5: Speaking",
+          "slug": "p5-speaking",
+          "description": "Communication skills about cities",
+          "duration_minutes": 45,
+          "difficulty_level": "medium",
+          "order": 5,
+          "file": "anh6-unit-9-p5-speaking.json"
+        },
+        {
+          "id": "anh6-unit-9-p6",
+          "name": "Part 6: Listening",
+          "slug": "p6-listening",
+          "description": "Audio skills about world cities",
+          "duration_minutes": 45,
+          "difficulty_level": "medium",
+          "order": 6,
+          "file": "anh6-unit-9-p6-listening.json"
+        },
+        {
+          "id": "anh6-unit-9-p7",
+          "name": "Part 7: Writing",
+          "slug": "p7-writing",
+          "description": "Write about a city you want to visit",
+          "duration_minutes": 60,
+          "difficulty_level": "hard",
+          "order": 7,
+          "file": "anh6-unit-9-p7-writing.json"
+        }
+      ],
       "question_types": [
         {
           "id": "vocab-9",
@@ -151,7 +224,12 @@
             "id": "mcq1",
             "type": "mcq",
             "question": "This is ______ city.",
-            "options": ["I", "my", "mine", "me"],
+            "options": [
+              "I",
+              "my",
+              "mine",
+              "me"
+            ],
             "correct": 1,
             "explanation": "Tính từ sở hữu đứng trước danh từ → my."
           },
@@ -159,7 +237,12 @@
             "id": "mcq2",
             "type": "mcq",
             "question": "This city is ______.",
-            "options": ["I", "my", "mine", "me"],
+            "options": [
+              "I",
+              "my",
+              "mine",
+              "me"
+            ],
             "correct": 2,
             "explanation": "Đại từ sở hữu đứng một mình → mine."
           },
@@ -167,7 +250,12 @@
             "id": "mcq3",
             "type": "mcq",
             "question": "______ country is beautiful.",
-            "options": ["She", "Her", "Hers", "She's"],
+            "options": [
+              "She",
+              "Her",
+              "Hers",
+              "She's"
+            ],
             "correct": 1,
             "explanation": "Tính từ sở hữu đứng trước danh từ → Her."
           },
@@ -175,7 +263,12 @@
             "id": "mcq4",
             "type": "mcq",
             "question": "That book is ______.",
-            "options": ["you", "your", "yours", "you're"],
+            "options": [
+              "you",
+              "your",
+              "yours",
+              "you're"
+            ],
             "correct": 2,
             "explanation": "Đại từ sở hữu đứng một mình → yours."
           },
@@ -183,7 +276,12 @@
             "id": "mcq5",
             "type": "mcq",
             "question": "______ capital is Paris.",
-            "options": ["They", "Their", "Theirs", "Them"],
+            "options": [
+              "They",
+              "Their",
+              "Theirs",
+              "Them"
+            ],
             "correct": 1,
             "explanation": "Tính từ sở hữu đứng trước danh từ → Their."
           },
@@ -191,7 +289,12 @@
             "id": "mcq6",
             "type": "mcq",
             "question": "The red car is ______.",
-            "options": ["he", "his", "him", "he's"],
+            "options": [
+              "he",
+              "his",
+              "him",
+              "he's"
+            ],
             "correct": 1,
             "explanation": "Đại từ sở hữu đứng một mình → his (his vừa là tính từ vừa là đại từ sở hữu)."
           },
@@ -199,7 +302,12 @@
             "id": "mcq7",
             "type": "mcq",
             "question": "This is ______ favourite city.",
-            "options": ["we", "our", "ours", "us"],
+            "options": [
+              "we",
+              "our",
+              "ours",
+              "us"
+            ],
             "correct": 1,
             "explanation": "Tính từ sở hữu đứng trước danh từ → our."
           },
@@ -207,7 +315,12 @@
             "id": "mcq8",
             "type": "mcq",
             "question": "That house is ______.",
-            "options": ["we", "our", "ours", "us"],
+            "options": [
+              "we",
+              "our",
+              "ours",
+              "us"
+            ],
             "correct": 2,
             "explanation": "Đại từ sở hữu đứng một mình → ours."
           },
@@ -215,7 +328,12 @@
             "id": "mcq9",
             "type": "mcq",
             "question": "London is famous ______ Big Ben.",
-            "options": ["for", "with", "of", "at"],
+            "options": [
+              "for",
+              "with",
+              "of",
+              "at"
+            ],
             "correct": 0,
             "explanation": "Famous for: nổi tiếng về..."
           },
@@ -223,7 +341,12 @@
             "id": "mcq10",
             "type": "mcq",
             "question": "Ha Noi is the capital ______ Vietnam.",
-            "options": ["in", "on", "of", "at"],
+            "options": [
+              "in",
+              "on",
+              "of",
+              "at"
+            ],
             "correct": 2,
             "explanation": "The capital of: thủ đô của..."
           }

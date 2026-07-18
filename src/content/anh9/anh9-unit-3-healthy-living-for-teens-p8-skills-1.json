@@ -17,6 +17,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "What does a balanced diet provide according to the reading?",
+        "options": ["tiredness", "energy for the body and mind", "more stress", "weight gain"],
+        "correct": 1,
+        "explanation": "A balanced diet gives you energy for both body and mind."
+      },
+      {
+        "type": "mcq",
+        "question": "How much daily physical activity is recommended for teens?",
+        "options": ["30 minutes", "45 minutes", "at least 60 minutes", "90 minutes"],
+        "correct": 2,
+        "explanation": "Teens should do at least 60 minutes of physical activity every day."
+      },
+      {
+        "type": "mcq",
+        "question": "How many hours of sleep do teenagers need?",
+        "options": ["5-6 hours", "6-7 hours", "8-10 hours", "10-12 hours"],
+        "correct": 2,
+        "explanation": "Teens need about 8 to 10 hours of sleep each night."
+      },
+      {
+        "type": "mcq",
+        "question": "What can help reduce stress according to the passage?",
+        "options": ["eating junk food", "meditation and deep breathing", "sleeping less", "drinking soft drinks"],
+        "correct": 1,
+        "explanation": "Meditation and deep breathing can help you relax."
+      },
+      {
+        "type": "mcq",
+        "question": "What can lack of sleep affect?",
+        "options": ["your appetite", "your immune system", "your eyesight", "your height"],
+        "correct": 1,
+        "explanation": "Lack of sleep can affect your immune system."
+      },
+      {
+        "type": "mcq",
+        "question": "What does the passage say about exercise and mood?",
+        "options": ["exercise has no effect", "exercise improves mood", "exercise makes mood worse", "exercise only affects the body"],
+        "correct": 1,
+        "explanation": "Exercise helps improve your mood and reduce stress."
+      },
+      {
+        "type": "mcq",
+        "question": "Who should you talk to if you feel stressed?",
+        "options": ["strangers", "someone you trust", "no one", "everyone"],
+        "correct": 1,
+        "explanation": "Talk to someone you trust, such as parents, teachers, or friends."
+      },
+      {
+        "type": "mcq",
+        "question": "What structure is recommended for the speaking task?",
+        "options": ["introduction → diet → exercise → sleep → mental health → conclusion", "problem → solution", "only diet", "only exercise"],
+        "correct": 0,
+        "explanation": "The speaking structure covers diet, exercise, sleep, and mental health."
+      },
+      {
+        "type": "mcq",
+        "question": "The sample talk includes playing football and _____.",
+        "options": ["swimming", "go jogging", "cycling", "dancing"],
+        "correct": 1,
+        "explanation": "The sample says: 'I play football twice a week and go jogging on other days.'"
+      },
+      {
+        "type": "mcq",
+        "question": "What is the main idea of the reading passage?",
+        "options": ["teens should study more", "a healthy lifestyle is essential for teens", "cities are crowded", "junk food is delicious"],
+        "correct": 1,
+        "explanation": "The passage focuses on the importance of a healthy lifestyle for teenagers."
+      }
+    ],
     "exercises": [
       {
         "id": "sk1-mcq1",

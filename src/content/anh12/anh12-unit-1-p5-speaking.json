@@ -23,6 +23,18 @@
         }
       ]
     },
+    "practice": [
+      {"type":"mcq","question":"Cụm từ nào dùng để giới thiệu người bạn ngưỡng mộ?","options":["I hate to say","The person I admire most is","I don't care about","Maybe I'll choose"],"correct":1,"explanation":"'The person I admire most is...' là cách giới thiệu lịch sự và phổ biến khi nói về người mình ngưỡng mộ."},
+      {"type":"mcq","question":"'Look up to' có nghĩa là gì?","options":["nhìn xuống","ngưỡng mộ","quay lưng","chỉ trích"],"correct":1,"explanation":"'Look up to' nghĩa là ngưỡng mộ, tôn trọng và xem ai đó như hình mẫu."},
+      {"type":"mcq","question":"Hoàn thành: 'She is famous _____ her charitable work.'","options":["with","for","about","in"],"correct":1,"explanation":"'Famous for' là collocation đúng, nghĩa là nổi tiếng về điều gì."},
+      {"type":"mcq","question":"Từ nối nào thể hiện nguyên nhân - kết quả?","options":["However","Because","Moreover","Finally"],"correct":1,"explanation":"'Because' (bởi vì) được dùng để đưa ra lý do, nguyên nhân cho một hành động hoặc ý kiến."},
+      {"type":"mcq","question":"Phần kết luận của bài nói nên bao gồm điều gì?","options":["Chủ đề mới","Tóm tắt và suy nghĩ kết thúc","Sự kiện ngẫu nhiên","Phàn nàn cá nhân"],"correct":1,"explanation":"Kết luận nên tóm tắt ý chính và đưa ra suy nghĩ cuối cùng về người được nói đến."},
+      {"type":"mcq","question":"Cụm từ nào mô tả phẩm chất tích cực của một người?","options":["He is lazy","He is incredibly determined","He gives up easily","He ignores others"],"correct":1,"explanation":"'Incredibly determined' (vô cùng quyết tâm) là phẩm chất tích cực đáng ngưỡng mộ."},
+      {"type":"mcq","question":"Hoàn thành: 'I admire her _____ she never gives up.'","options":["although","because","however","therefore"],"correct":1,"explanation":"'Because' giải thích lý do tại sao ngưỡng mộ: bởi vì cô ấy không bao giờ bỏ cuộc."},
+      {"type":"mcq","question":"Cấu trúc đúng cho một bài nói là gì?","options":["Kết luận - Mở bài - Thân bài","Mở bài - Thân bài - Kết luận","Thân bài - Kết luận - Mở bài","Thứ tự ngẫu nhiên"],"correct":1,"explanation":"Cấu trúc chuẩn: Introduction (mở bài) → Body (thân bài) → Conclusion (kết luận)."},
+      {"type":"mcq","question":"Cụm từ nào phù hợp để mô tả thành tựu?","options":["He failed at everything","He achieved remarkable success","He did nothing important","He was useless"],"correct":1,"explanation":"'Achieved remarkable success' (đạt được thành công xuất sắc) là cách mô tả thành tựu tích cực và ấn tượng."},
+      {"type":"mcq","question":"Làm thế nào để bài nói hấp dẫn hơn?","options":["Nói giọng đều đều","Đưa ra ví dụ và chi tiết cụ thể","Nhìn xuống sàn","Nói rất nhanh"],"correct":1,"explanation":"Ví dụ và chi tiết cụ thể làm bài nói sinh động, thuyết phục và hấp dẫn người nghe hơn."}
+    ],
     "exercises": [
       {
         "id": "p5-ex1",

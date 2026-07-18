@@ -27,6 +27,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "When was Steve Jobs born according to the listening?",
+        "options": ["1955", "1965", "1976", "1985"],
+        "correct": 0,
+        "explanation": "Bài nghe nói: 'Steve Jobs was born on February 24, 1955.'"
+      },
+      {
+        "type": "mcq",
+        "question": "Where was Apple first founded?",
+        "options": ["In an office", "In Jobs' parents' garage", "In a factory", "At a university"],
+        "correct": 1,
+        "explanation": "Apple được thành lập trong gara của bố mẹ Jobs."
+      },
+      {
+        "type": "mcq",
+        "question": "What happened to Steve Jobs in 1985?",
+        "options": ["He founded Apple", "He was forced to leave Apple", "He died", "He became CEO"],
+        "correct": 1,
+        "explanation": "Năm 1985, Jobs bị buộc rời khỏi Apple sau cuộc đấu tranh quyền lực."
+      },
+      {
+        "type": "mcq",
+        "question": "Which company did Jobs buy that produced Toy Story?",
+        "options": ["Disney", "Pixar", "NeXT", "Apple"],
+        "correct": 1,
+        "explanation": "Jobs mua Pixar, hãng sản xuất Toy Story."
+      },
+      {
+        "type": "mcq",
+        "question": "When did Steve Jobs return to Apple?",
+        "options": ["1985", "1990", "1997", "2005"],
+        "correct": 2,
+        "explanation": "Jobs trở lại Apple năm 1997 khi công ty đang gặp khó khăn."
+      },
+      {
+        "type": "mcq",
+        "question": "Which product is NOT mentioned in the listening?",
+        "options": ["iPhone", "iPad", "Apple Watch", "iPod"],
+        "correct": 2,
+        "explanation": "Bài nghe không đề cập đến Apple Watch."
+      },
+      {
+        "type": "mcq",
+        "question": "What was Steve Jobs known for?",
+        "options": ["Laziness", "Perfectionism and attention to detail", "Giving up easily", "Avoiding challenges"],
+        "correct": 1,
+        "explanation": "Jobs nổi tiếng với chủ nghĩa hoàn hảo và chú ý đến chi tiết."
+      },
+      {
+        "type": "mcq",
+        "question": "What is Steve Jobs' famous quote from his Stanford speech?",
+        "options": ["Think different", "Stay hungry, stay foolish", "Just do it", "Be yourself"],
+        "correct": 1,
+        "explanation": "Câu nói nổi tiếng: 'Stay hungry, stay foolish.'"
+      },
+      {
+        "type": "mcq",
+        "question": "How old was Steve Jobs when he died?",
+        "options": ["50", "56", "60", "65"],
+        "correct": 1,
+        "explanation": "Steve Jobs mất năm 56 tuổi vì ung thư tuyến tụy."
+      },
+      {
+        "type": "mcq",
+        "question": "What is a good pre-listening strategy?",
+        "options": ["Close your eyes", "Read questions first and predict content", "Ignore the audio", "Take a nap"],
+        "correct": 1,
+        "explanation": "Đọc câu hỏi trước và dự đoán nội dung giúp nghe hiểu tốt hơn."
+      }
+    ],
     "exercises": [
       {
         "id": "p6-ex1",

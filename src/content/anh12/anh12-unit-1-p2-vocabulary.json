@@ -23,6 +23,18 @@
         }
       ]
     },
+    "practice": [
+      {"type":"mcq","question":"Từ 'achievement' có nghĩa là gì?","options":["thất bại","thành tựu","khó khăn","thử thách"],"correct":1,"explanation":"'Achievement' nghĩa là thành tựu, điều đạt được sau quá trình nỗ lực."},
+      {"type":"mcq","question":"Từ nào có nghĩa là 'người tiên phong'?","options":["Pioneer","Follower","Observer","Listener"],"correct":0,"explanation":"'Pioneer' là người tiên phong, người đầu tiên làm điều gì đó mới mẻ."},
+      {"type":"mcq","question":"Hoàn thành câu: 'His _____ to science saved many lives.'","options":["contribute","contribution","contributing","contributor"],"correct":1,"explanation":"'Contribution' (danh từ) nghĩa là sự đóng góp. Câu hoàn chỉnh: 'His contribution to science saved many lives.'"},
+      {"type":"mcq","question":"Từ 'legacy' có nghĩa là gì?","options":["di sản","tài sản","sức khỏe","gia đình"],"correct":0,"explanation":"'Legacy' nghĩa là di sản, những giá trị để lại cho thế hệ sau."},
+      {"type":"mcq","question":"Từ nào trái nghĩa với 'determined'?","options":["Resolute","Committed","Hesitant","Persistent"],"correct":2,"explanation":"'Hesitant' (do dự, lưỡng lự) là trái nghĩa với 'determined' (quyết tâm)."},
+      {"type":"mcq","question":"'Visionary' leader là người như thế nào?","options":["Chỉ nhìn hiện tại","Có tầm nhìn xa","Bỏ qua tương lai","Đi theo người khác"],"correct":1,"explanation":"'Visionary' nghĩa là có tầm nhìn xa, khả năng dự đoán và định hình tương lai."},
+      {"type":"mcq","question":"Từ nào mô tả người có ảnh hưởng lớn?","options":["influential","influence","influencing","influenced"],"correct":0,"explanation":"'Influential' (tính từ) nghĩa là có ảnh hưởng lớn, có sức tác động mạnh mẽ."},
+      {"type":"mcq","question":"Hoàn thành: 'She was _____ to helping the poor.'","options":["devote","devoted","devoting","devotion"],"correct":1,"explanation":"'Devoted to + V-ing' nghĩa là tận tụy, hết lòng với việc gì."},
+      {"type":"mcq","question":"'Biography' là gì?","options":["Truyện động vật","Tiểu sử do người khác viết","Tự truyện","Truyện hư cấu"],"correct":1,"explanation":"'Biography' là tiểu sử, câu chuyện về cuộc đời ai đó do người khác viết."},
+      {"type":"mcq","question":"Từ nào đồng nghĩa với 'courageous'?","options":["Afraid","Brave","Weak","Timid"],"correct":1,"explanation":"'Courageous' và 'brave' đều có nghĩa là dũng cảm, can đảm."}
+    ],
     "exercises": [
       {
         "id": "p2-ex1",

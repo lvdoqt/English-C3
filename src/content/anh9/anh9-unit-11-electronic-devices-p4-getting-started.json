@@ -17,6 +17,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Where does the dialogue take place?",
+        "options": ["At a library", "At an electronics store", "At a school", "At a restaurant"],
+        "correct": 1,
+        "explanation": "The dialogue is 'At the electronics store'."
+      },
+      {
+        "type": "mcq",
+        "question": "What does Lan use her laptop for mostly?",
+        "options": ["Gaming and editing", "Online classes, watching movies, and light work", "Programming and design", "Music production"],
+        "correct": 1,
+        "explanation": "Lan said: 'I need it for online classes, watching movies, and some light work.'"
+      },
+      {
+        "type": "mcq",
+        "question": "What feature of the laptop does Tom highlight first?",
+        "options": ["Big screen", "Fast processor and long battery life", "Light weight", "Cheap price"],
+        "correct": 1,
+        "explanation": "Tom said: 'It has a fast processor and long battery life.'"
+      },
+      {
+        "type": "mcq",
+        "question": "Why is Lan 'on a budget'?",
+        "options": ["She has limited money", "She wants to save time", "She is in a hurry", "She doesn't like shopping"],
+        "correct": 0,
+        "explanation": "'On a budget' = hạn chế về tài chính."
+      },
+      {
+        "type": "mcq",
+        "question": "What type of laptop does Tom recommend for Lan?",
+        "options": ["An expensive laptop", "A mid-range laptop", "A used laptop", "A gaming laptop"],
+        "correct": 1,
+        "explanation": "Tom said: 'I recommend choosing a mid-range laptop.'"
+      },
+      {
+        "type": "mcq",
+        "question": "Why does Tom advise buying the laptop now?",
+        "options": ["It's the last one", "There's a discount this week", "The price will increase", "It's a limited edition"],
+        "correct": 1,
+        "explanation": "Tom said: 'I advise buying it now because there's a discount this week.'"
+      },
+      {
+        "type": "mcq",
+        "question": "How much is the discount?",
+        "options": ["10% off", "15% off", "20% off", "25% off"],
+        "correct": 2,
+        "explanation": "Tom said: '20% off.'"
+      },
+      {
+        "type": "mcq",
+        "question": "What does Tom suggest Lan should do?",
+        "options": ["Wait for a better deal", "Decide quickly before the discount ends", "Look at other stores", "Buy a tablet instead"],
+        "correct": 1,
+        "explanation": "Tom said: 'I suggest (that) you should decide quickly before it ends.'"
+      },
+      {
+        "type": "mcq",
+        "question": "Which grammar structure is used in 'I suggest looking at this model'?",
+        "options": ["suggest + to V", "suggest + V-ing", "suggest + V", "suggest + that clause"],
+        "correct": 1,
+        "explanation": "'I suggest looking at this model' uses suggest + V-ing."
+      },
+      {
+        "type": "mcq",
+        "question": "What is Lan's final decision?",
+        "options": ["She walks away", "She buys the laptop", "She asks for more time", "She goes to another store"],
+        "correct": 1,
+        "explanation": "Lan said: 'OK, I'll take it! Thanks for your advice.'"
+      }
+    ],
     "exercises": [
       {
         "id": "gs-mcq1",

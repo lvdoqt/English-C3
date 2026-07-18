@@ -13,6 +13,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Which word means 'hướng dẫn viên du lịch'?",
+        "options": ["driver", "cook", "guide", "pilot"],
+        "correct": 2,
+        "explanation": "guide = hướng dẫn viên du lịch."
+      },
+      {
+        "type": "mcq",
+        "question": "Choose the correct relative pronoun: 'The resort _____ we stayed was amazing.'",
+        "options": ["who", "which", "at which", "when"],
+        "correct": 2,
+        "explanation": "Sau giới từ 'at' dùng 'which' — 'at which' = nơi mà."
+      },
+      {
+        "type": "mcq",
+        "question": "Which word is a type of accommodation?",
+        "options": ["flight", "ferry", "hostel", "cruise"],
+        "correct": 2,
+        "explanation": "hostel = nhà trọ (một loại chỗ ở)."
+      },
+      {
+        "type": "mcq",
+        "question": "What relative pronoun completes: 'All _____ I need is a map and a backpack.'",
+        "options": ["who", "which", "that", "what"],
+        "correct": 2,
+        "explanation": "Sau 'all' dùng 'that'."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'artisan' mean?",
+        "options": ["khách du lịch", "nghệ nhân", "hướng dẫn viên", "tài xế"],
+        "correct": 1,
+        "explanation": "artisan = nghệ nhân (trong làng nghề thủ công)."
+      },
+      {
+        "type": "mcq",
+        "question": "Which is correct? 'The restaurant _____ serves local food is very popular.'",
+        "options": ["who", "which", "where", "when"],
+        "correct": 1,
+        "explanation": "'which' thay thế cho 'the restaurant' (vật, chủ ngữ)."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'package tour' mean?",
+        "options": ["tour tự túc", "tour trọn gói", "tour miễn phí", "tour ngắn ngày"],
+        "correct": 1,
+        "explanation": "package tour = tour trọn gói (bao gồm transport, accommodation, meals)."
+      },
+      {
+        "type": "mcq",
+        "question": "Find the correct pronoun: 'The guide, _____ was very helpful, showed us around.'",
+        "options": ["who", "that", "which", "whom"],
+        "correct": 0,
+        "explanation": "Sau dấu phẩy dùng 'who' cho người."
+      },
+      {
+        "type": "mcq",
+        "question": "Which word means 'chuyến tham quan ngắn'?",
+        "options": ["tour", "excursion", "cruise", "trip"],
+        "correct": 1,
+        "explanation": "excursion = chuyến tham quan ngắn."
+      },
+      {
+        "type": "mcq",
+        "question": "Is there a shop near here _____ sells postcards?",
+        "options": ["who", "which", "where", "when"],
+        "correct": 1,
+        "explanation": "'which' thay thế cho 'a shop' (vật)."
+      }
+    ],
     "exercises": [
       {
         "id": "lb-mcq1",

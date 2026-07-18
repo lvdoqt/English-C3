@@ -15,6 +15,18 @@
         }
       ]
     },
+    "practice": [
+      {"type":"mcq","question":"What reading skill involves reading quickly to get the main idea?","options":["Scanning","Skimming","Translating","Memorizing"],"correct":1,"explanation":"Skimming là đọc lướt nhanh để nắm ý chính."},
+      {"type":"mcq","question":"Marie Curie is famous for her research in:","options":["Biology","Physics and Chemistry","Literature","Mathematics"],"correct":1,"explanation":"Marie Curie nổi tiếng với nghiên cứu về Vật lý và Hóa học."},
+      {"type":"mcq","question":"What company did Steve Jobs co-found?","options":["Microsoft","Apple","Google","Amazon"],"correct":1,"explanation":"Steve Jobs là đồng sáng lập Apple."},
+      {"type":"mcq","question":"Nelson Mandela is known for his fight against:","options":["Poverty","Apartheid","Disease","Illiteracy"],"correct":1,"explanation":"Nelson Mandela đấu tranh chống chế độ phân biệt chủng tộc Apartheid."},
+      {"type":"mcq","question":"Scanning is used to find:","options":["The main idea of a text","Specific information in a text","The author's opinion","The tone of the text"],"correct":1,"explanation":"Scanning là đọc quét để tìm thông tin cụ thể."},
+      {"type":"mcq","question":"Which quality helped Steve Jobs achieve success?","options":["Laziness","Vision and innovation","Carelessness","Dishonesty"],"correct":1,"explanation":"Tầm nhìn và sự sáng tạo đã giúp Steve Jobs thành công."},
+      {"type":"mcq","question":"Nelson Mandela spent 27 years in:","options":["Hospital","Prison","University","Exile"],"correct":1,"explanation":"Nelson Mandela đã bị giam giữ 27 năm trong tù."},
+      {"type":"mcq","question":"Marie Curie won Nobel Prizes in how many different fields?","options":["One","Two","Three","Four"],"correct":1,"explanation":"Marie Curie giành giải Nobel ở hai lĩnh vực khác nhau: Vật lý và Hóa học."},
+      {"type":"mcq","question":"The main idea of a passage is often found:","options":["In the middle","In the first or last paragraph","Only in the conclusion","Randomly"],"correct":1,"explanation":"Ý chính thường nằm ở đoạn đầu hoặc đoạn cuối của bài."},
+      {"type":"mcq","question":"What can we learn from the lives of Curie, Jobs, and Mandela?","options":["Success comes easily","Perseverance leads to great achievements","Talent alone is enough","Education is not important"],"correct":1,"explanation":"Sự kiên trì và nghị lực đã giúp họ đạt được những thành tựu vĩ đại."}
+    ],
     "exercises": [
       {
         "id": "p4-ex1",

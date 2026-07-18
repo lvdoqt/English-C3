@@ -23,6 +23,88 @@
         }
       ]
     },
+    "practice": [
+      {
+        "id": "p2-prac1",
+        "type": "mcq",
+        "question": "Which word means 'thành tựu' in Vietnamese?",
+        "options": ["Achievement", "Pioneer", "Legacy", "Struggle"],
+        "correct": 0,
+        "explanation": "'Achievement' nghĩa là thành tựu, thành tích đạt được."
+      },
+      {
+        "id": "p2-prac2",
+        "type": "mcq",
+        "question": "What does 'pioneer' mean?",
+        "options": ["A person who copies others", "A person who is first to do something", "A person who gives up easily", "A person who avoids challenges"],
+        "correct": 1,
+        "explanation": "'Pioneer' nghĩa là người tiên phong, người đầu tiên làm một việc gì đó."
+      },
+      {
+        "id": "p2-prac3",
+        "type": "mcq",
+        "question": "Which word describes someone who has great influence on others?",
+        "options": ["Influential", "Ordinary", "Passive", "Helpless"],
+        "correct": 0,
+        "explanation": "'Influential' (tính từ) nghĩa là có ảnh hưởng lớn."
+      },
+      {
+        "id": "p2-prac4",
+        "type": "mcq",
+        "question": "What is a 'legacy'?",
+        "options": ["Something lost forever", "Something left for future generations", "A legal document", "A type of food"],
+        "correct": 1,
+        "explanation": "'Legacy' nghĩa là di sản, những gì để lại cho thế hệ sau."
+      },
+      {
+        "id": "p2-prac5",
+        "type": "mcq",
+        "question": "Complete: 'She was _____ to succeed despite many difficulties.'",
+        "options": ["determine", "determined", "determination", "determining"],
+        "correct": 1,
+        "explanation": "'Determined' (tính từ) nghĩa là quyết tâm."
+      },
+      {
+        "id": "p2-prac6",
+        "type": "mcq",
+        "question": "A 'visionary' leader is someone who _____.",
+        "options": ["only cares about money", "has clear ideas about the future", "follows others blindly", "avoids making decisions"],
+        "correct": 1,
+        "explanation": "'Visionary' nghĩa là có tầm nhìn xa, có ý tưởng rõ ràng về tương lai."
+      },
+      {
+        "id": "p2-prac7",
+        "type": "mcq",
+        "question": "'Devoted' is closest in meaning to _____.",
+        "options": ["lazy", "dedicated", "careless", "selfish"],
+        "correct": 1,
+        "explanation": "'Devoted' và 'dedicated' đều nghĩa là tận tụy, hết lòng."
+      },
+      {
+        "id": "p2-prac8",
+        "type": "mcq",
+        "question": "What is a 'biography'?",
+        "options": ["A fictional story", "A story of someone's life", "A science report", "A news article"],
+        "correct": 1,
+        "explanation": "'Biography' là tiểu sử, câu chuyện về cuộc đời của ai đó."
+      },
+      {
+        "id": "p2-prac9",
+        "type": "mcq",
+        "question": "'Struggle' as a noun means _____.",
+        "options": ["a celebration", "a difficult fight or effort", "a peaceful time", "an easy task"],
+        "correct": 1,
+        "explanation": "'Struggle' nghĩa là cuộc đấu tranh, sự vật lộn gian khổ."
+      },
+      {
+        "id": "p2-prac10",
+        "type": "mcq",
+        "question": "Which word means 'dũng cảm'?",
+        "options": ["Courageous", "Timid", "Fearful", "Hesitant"],
+        "correct": 0,
+        "explanation": "'Courageous' (tính từ) nghĩa là dũng cảm, can đảm."
+      }
+    ],
     "exercises": [
       {
         "id": "p2-ex1",

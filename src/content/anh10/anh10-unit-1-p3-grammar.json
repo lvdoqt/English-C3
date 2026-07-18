@@ -23,6 +23,128 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Which tense is used with the signal word 'yesterday'?",
+        "options": [
+          "Past Simple",
+          "Past Continuous",
+          "Present Simple",
+          "Present Continuous"
+        ],
+        "correct": 0,
+        "explanation": "'Yesterday' là dấu hiệu của thì Past Simple (Quá khứ đơn), dùng cho hành động đã hoàn thành trong quá khứ."
+      },
+      {
+        "type": "mcq",
+        "question": "What is the Past Simple form of the regular verb 'study'?",
+        "options": [
+          "studied",
+          "studying",
+          "studies",
+          "studyed"
+        ],
+        "correct": 0,
+        "explanation": "Động từ có quy tắc thêm -ed ở Past Simple. 'study' → 'studied' (y → ied)."
+      },
+      {
+        "type": "mcq",
+        "question": "Choose the correct Past Simple form of the irregular verb 'go':",
+        "options": [
+          "goed",
+          "went",
+          "gone",
+          "going"
+        ],
+        "correct": 1,
+        "explanation": "'Go' là động từ bất quy tắc, Past Simple là 'went' (V2)."
+      },
+      {
+        "type": "mcq",
+        "question": "Which tense should be used with the time expression 'at 8pm last night'?",
+        "options": [
+          "Past Simple",
+          "Past Continuous",
+          "Present Perfect",
+          "Future Simple"
+        ],
+        "correct": 1,
+        "explanation": "'At 8pm last night' chỉ một thời điểm cụ thể trong quá khứ → dùng Past Continuous (was/were + V-ing)."
+      },
+      {
+        "type": "mcq",
+        "question": "She _____ TV when the phone rang.",
+        "options": [
+          "watched",
+          "was watching",
+          "watches",
+          "is watching"
+        ],
+        "correct": 1,
+        "explanation": "Hành động đang diễn ra (watch TV) bị gián đoạn bởi hành động khác (rang) → dùng Past Continuous (was watching)."
+      },
+      {
+        "type": "mcq",
+        "question": "While my mother _____ dinner, my father _____ the newspaper.",
+        "options": [
+          "cooked / read",
+          "was cooking / read",
+          "was cooking / was reading",
+          "cooks / reads"
+        ],
+        "correct": 2,
+        "explanation": "'While' + Past Continuous cho cả hai hành động song song đang diễn ra trong quá khứ (was cooking / was reading)."
+      },
+      {
+        "type": "mcq",
+        "question": "Which verb is a stative verb and is NOT usually used in the Past Continuous?",
+        "options": [
+          "run",
+          "know",
+          "sing",
+          "cook"
+        ],
+        "correct": 1,
+        "explanation": "'Know' là stative verb (động từ chỉ trạng thái), thường không dùng ở dạng tiếp diễn. Ta nói 'I knew', không nói 'I was knowing'."
+      },
+      {
+        "type": "mcq",
+        "question": "While I _____ home, it started to rain.",
+        "options": [
+          "walked",
+          "was walking",
+          "walk",
+          "am walking"
+        ],
+        "correct": 1,
+        "explanation": "'While' + Past Continuous (was walking) cho hành động đang diễn ra, bị gián đoạn bởi hành động ngắn (started)."
+      },
+      {
+        "type": "mcq",
+        "question": "When I _____ the room, everyone _____.",
+        "options": [
+          "entered / was dancing",
+          "was entering / danced",
+          "entered / danced",
+          "was entering / was dancing"
+        ],
+        "correct": 0,
+        "explanation": "When + Past Simple (entered - hành động ngắn), Past Continuous (was dancing - hành động đang diễn ra)."
+      },
+      {
+        "type": "mcq",
+        "question": "Choose the correct sentence:",
+        "options": [
+          "I was knowing the answer yesterday.",
+          "I knew the answer yesterday.",
+          "I was knowing the answer when he asked.",
+          "I am knowing the answer."
+        ],
+        "correct": 1,
+        "explanation": "'Know' là stative verb, không dùng ở dạng tiếp diễn. Câu đúng là 'I knew the answer yesterday' (Past Simple)."
+      }
+    ],
     "exercises": [
       {
         "id": "p3-ex1",

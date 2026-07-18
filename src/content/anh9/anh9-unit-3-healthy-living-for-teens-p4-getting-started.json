@@ -17,6 +17,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "What routine has Lan been following?",
+        "options": ["a strict diet", "a healthy routine", "a study plan", "a sleep schedule"],
+        "correct": 1,
+        "explanation": "Lan has been following a healthy routine for a month."
+      },
+      {
+        "type": "mcq",
+        "question": "What does Lan do every morning?",
+        "options": ["skip breakfast", "do yoga", "play football", "drink coffee"],
+        "correct": 1,
+        "explanation": "Lan wakes up early and does yoga for 30 minutes."
+      },
+      {
+        "type": "mcq",
+        "question": "What happens if you skip breakfast according to Lan?",
+        "options": ["you have more energy", "you may feel tired and unable to focus", "you lose weight fast", "you become stronger"],
+        "correct": 1,
+        "explanation": "Lan said: 'If you skip breakfast, you may feel tired and unable to focus.'"
+      },
+      {
+        "type": "mcq",
+        "question": "What does Lan drink every day?",
+        "options": ["soft drinks", "at least 2 litres of water", "coffee", "energy drinks"],
+        "correct": 1,
+        "explanation": "Lan drinks at least 2 litres of water a day."
+      },
+      {
+        "type": "mcq",
+        "question": "Who eats a lot of junk food and drinks soft drinks?",
+        "options": ["Lan", "Minh", "Lan's mother", "the doctor"],
+        "correct": 1,
+        "explanation": "Minh eats junk food and drinks soft drinks."
+      },
+      {
+        "type": "mcq",
+        "question": "How many hours of sleep does Lan get?",
+        "options": ["6 hours", "at least 8 hours", "10 hours", "5 hours"],
+        "correct": 1,
+        "explanation": "Lan makes sure she gets at least 8 hours of sleep."
+      },
+      {
+        "type": "mcq",
+        "question": "The word 'whole grains' appears in Lan's breakfast. What are they?",
+        "options": ["ngũ cốc nguyên hạt", "bánh mì trắng", "thịt nguội", "phô mai"],
+        "correct": 0,
+        "explanation": "whole grains = ngũ cốc nguyên hạt."
+      },
+      {
+        "type": "mcq",
+        "question": "What is Minh's bad habit?",
+        "options": ["eating too much fruit", "skipping breakfast", "exercising too much", "drinking too much water"],
+        "correct": 1,
+        "explanation": "Minh usually skips breakfast because he's in a rush."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'can't concentrate' mean?",
+        "options": ["không thể tập trung", "không thể ăn", "không thể ngủ", "không thể chạy"],
+        "correct": 0,
+        "explanation": "can't concentrate = không thể tập trung."
+      },
+      {
+        "type": "mcq",
+        "question": "Minh's reaction at the end is _____.",
+        "options": ["he ignores Lan", "he is inspired to live healthier", "he feels angry", "he doesn't care"],
+        "correct": 1,
+        "explanation": "Minh said: 'Thanks, Lan! You've inspired me to live healthier.'"
+      }
+    ],
     "exercises": [
       {
         "id": "gs-mcq1",

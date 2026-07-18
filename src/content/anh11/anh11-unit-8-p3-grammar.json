@@ -23,6 +23,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Which tense is used for completed actions in the past?",
+        "options": ["Present Simple", "Past Simple", "Future Simple", "Present Continuous"],
+        "correct": 1,
+        "explanation": "Past Simple được dùng cho hành động đã hoàn thành trong quá khứ."
+      },
+      {
+        "type": "mcq",
+        "question": "Choose the correct form: 'She _____ (read) a book when I called her.'",
+        "options": ["reads", "read", "was reading", "is reading"],
+        "correct": 2,
+        "explanation": "Dùng Past Continuous (was reading) vì hành động đang diễn ra khi bị gián đoạn."
+      },
+      {
+        "type": "mcq",
+        "question": "We use Past Continuous to express:",
+        "options": ["Một thói quen", "Một hành động đang diễn ra trong quá khứ", "Một sự thật hiển nhiên", "Một kế hoạch tương lai"],
+        "correct": 1,
+        "explanation": "Past Continuous diễn tả hành động đang diễn ra tại một thời điểm trong quá khứ."
+      },
+      {
+        "type": "mcq",
+        "question": "Which signal word is typically used with Past Continuous?",
+        "options": ["yesterday", "ago", "while", "last year"],
+        "correct": 2,
+        "explanation": "'While' thường được dùng với Past Continuous để diễn tả hành động đang diễn ra."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: 'While they _____ (have) dinner, the lights went out.'",
+        "options": ["had", "were having", "have", "are having"],
+        "correct": 1,
+        "explanation": "Dùng 'were having' (Past Continuous) với 'while' cho hành động đang diễn ra."
+      },
+      {
+        "type": "mcq",
+        "question": "Choose: 'Marie Curie _____ (win) two Nobel Prizes in her lifetime.'",
+        "options": ["wins", "won", "was winning", "has won"],
+        "correct": 1,
+        "explanation": "Dùng Past Simple (won) vì đây là sự kiện đã hoàn thành trong quá khứ."
+      },
+      {
+        "type": "mcq",
+        "question": "What is the correct structure of Past Continuous?",
+        "options": ["S + V2/V-ed", "S + was/were + V-ing", "S + have/has + V3", "S + had + V3"],
+        "correct": 1,
+        "explanation": "Past Continuous có cấu trúc: S + was/were + V-ing."
+      },
+      {
+        "type": "mcq",
+        "question": "Which verb is a stative verb and NOT usually used in continuous form?",
+        "options": ["run", "know", "eat", "play"],
+        "correct": 1,
+        "explanation": "'Know' là động từ trạng thái (stative verb), không dùng ở dạng tiếp diễn."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: 'When I _____ (arrive), she was cooking dinner.'",
+        "options": ["arrive", "arrived", "was arriving", "arrives"],
+        "correct": 1,
+        "explanation": "Dùng Past Simple (arrived) với 'when' cho hành động ngắn xen vào hành động dài."
+      },
+      {
+        "type": "mcq",
+        "question": "Choose the correct sentence:",
+        "options": ["She was watching TV yesterday.", "She watched TV when I was arriving.", "She was watching TV when I arrived.", "She watches TV when I arrived."],
+        "correct": 2,
+        "explanation": "Past Continuous (was watching) + when + Past Simple (arrived) là cấu trúc đúng."
+      }
+    ],
     "exercises": [
       {
         "id": "p3-ex1",

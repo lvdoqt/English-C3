@@ -17,6 +17,128 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Which relative pronoun is used for people in non-defining relative clauses?",
+        "options": [
+          "which",
+          "who",
+          "whose",
+          "where"
+        ],
+        "correct": 1,
+        "explanation": "Who được dùng cho người trong mệnh đề quan hệ không xác định."
+      },
+      {
+        "type": "mcq",
+        "question": "Can we use 'that' in a non-defining relative clause?",
+        "options": [
+          "Yes, always",
+          "No, never",
+          "Only for things",
+          "Only for people"
+        ],
+        "correct": 1,
+        "explanation": "Không bao giờ được dùng 'that' trong mệnh đề quan hệ không xác định."
+      },
+      {
+        "type": "mcq",
+        "question": "A non-defining relative clause _____ be removed without changing the main meaning.",
+        "options": [
+          "must",
+          "can",
+          "cannot",
+          "should"
+        ],
+        "correct": 1,
+        "explanation": "Mệnh đề không xác định có thể bỏ mà câu vẫn có nghĩa đầy đủ."
+      },
+      {
+        "type": "mcq",
+        "question": "The Amazon rainforest, _____ is in Brazil, is the largest rainforest.",
+        "options": [
+          "who",
+          "which",
+          "that",
+          "where"
+        ],
+        "correct": 1,
+        "explanation": "Non-defining: which cho vật (the Amazon rainforest). Không dùng that."
+      },
+      {
+        "type": "mcq",
+        "question": "My teacher, _____ I respect deeply, is retiring this year.",
+        "options": [
+          "who",
+          "which",
+          "that",
+          "where"
+        ],
+        "correct": 0,
+        "explanation": "Who cho người (my teacher) trong mệnh đề không xác định."
+      },
+      {
+        "type": "mcq",
+        "question": "Ho Chi Minh City, _____ I was born, is a bustling metropolis.",
+        "options": [
+          "who",
+          "which",
+          "whose",
+          "where"
+        ],
+        "correct": 3,
+        "explanation": "Where = nơi chốn (Ho Chi Minh City)."
+      },
+      {
+        "type": "mcq",
+        "question": "My neighbor, _____ dog barks loudly, is very friendly.",
+        "options": [
+          "who",
+          "which",
+          "whose",
+          "where"
+        ],
+        "correct": 2,
+        "explanation": "Whose = sở hữu (the dog of my neighbor)."
+      },
+      {
+        "type": "mcq",
+        "question": "Summer, _____ the weather is hot, is my favorite season.",
+        "options": [
+          "who",
+          "which",
+          "when",
+          "where"
+        ],
+        "correct": 2,
+        "explanation": "When = thời gian (summer)."
+      },
+      {
+        "type": "mcq",
+        "question": "Which sentence contains a non-defining relative clause?",
+        "options": [
+          "The book that I read was interesting.",
+          "The student who studies hard will pass.",
+          "My mother, who is a doctor, works at the hospital.",
+          "The car that I bought is red."
+        ],
+        "correct": 2,
+        "explanation": "Câu 'My mother, who is a doctor...' có dấu phẩy => non-defining relative clause."
+      },
+      {
+        "type": "mcq",
+        "question": "Choose the correct sentence:",
+        "options": [
+          "Ha Long Bay, that is in Vietnam, is beautiful.",
+          "Ha Long Bay, which is in Vietnam, is beautiful.",
+          "Ha Long Bay which is in Vietnam is beautiful.",
+          "Ha Long Bay, who is in Vietnam, is beautiful."
+        ],
+        "correct": 1,
+        "explanation": "Đúng: dùng which (không dùng that) và có dấu phẩy."
+      }
+    ],
     "exercises": [
       {
         "id": "mcq1",

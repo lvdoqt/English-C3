@@ -13,6 +13,128 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Australian English is known for its _____ intonation.",
+        "options": [
+          "falling",
+          "rising",
+          "flat",
+          "musical"
+        ],
+        "correct": 1,
+        "explanation": "Australian English is known for its rising intonation (cao giọng ở cuối câu)."
+      },
+      {
+        "type": "mcq",
+        "question": "Indian English has _____ speech patterns with different stress patterns.",
+        "options": [
+          "slow",
+          "rhythmic",
+          "monotone",
+          "fast"
+        ],
+        "correct": 1,
+        "explanation": "Indian English có nhịp điệu (rhythmic) và cách nhấn trọng âm khác."
+      },
+      {
+        "type": "mcq",
+        "question": "American English is described as having a _____ sound.",
+        "options": [
+          "silent 'r'",
+          "rhotic 'r'",
+          "trilled 'r'",
+          "dropped 'r'"
+        ],
+        "correct": 1,
+        "explanation": "American English is rhotic – âm 'r' được phát âm rõ."
+      },
+      {
+        "type": "mcq",
+        "question": "Australian English uses shortened words like 'arvo' which means _____.",
+        "options": [
+          "afternoon",
+          "evening",
+          "morning",
+          "midnight"
+        ],
+        "correct": 0,
+        "explanation": "arvo = afternoon in Australian English slang."
+      },
+      {
+        "type": "mcq",
+        "question": "What is a good way to improve your listening skills when learning English?",
+        "options": [
+          "Only reading books",
+          "Listening to different English accents",
+          "Avoiding conversations",
+          "Translating every word"
+        ],
+        "correct": 1,
+        "explanation": "Nghe các giọng tiếng Anh khác nhau giúp cải thiện kỹ năng nghe."
+      },
+      {
+        "type": "mcq",
+        "question": "Which variety of English uses 'flat a' pronunciation?",
+        "options": [
+          "British English",
+          "American English",
+          "Australian English",
+          "Indian English"
+        ],
+        "correct": 1,
+        "explanation": "American English has a flat 'a' sound (e.g., 'dance' /dæns/)."
+      },
+      {
+        "type": "mcq",
+        "question": "When writing about learning English, you should include all EXCEPT _____.",
+        "options": [
+          "how long you've studied",
+          "which skills you find difficult",
+          "your favorite food",
+          "which variety you prefer"
+        ],
+        "correct": 2,
+        "explanation": "The writing task asks about learning English, not personal food preferences."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'rhotic' mean?",
+        "options": [
+          "The 'r' sound is pronounced",
+          "The 'r' sound is silent",
+          "The 'r' is rolled",
+          "There is no 'r' sound"
+        ],
+        "correct": 0,
+        "explanation": "Rhotic = âm 'r' được phát âm (như trong American English)."
+      },
+      {
+        "type": "mcq",
+        "question": "Speaker 1 in the listening exercise is from which country?",
+        "options": [
+          "India",
+          "Australia",
+          "USA",
+          "UK"
+        ],
+        "correct": 1,
+        "explanation": "Speaker 1 is from Australia with rising intonation and shortened words."
+      },
+      {
+        "type": "mcq",
+        "question": "What should your paragraph about learning English include?",
+        "options": [
+          "Your favorite movie",
+          "Your English learning experience and goals",
+          "Your daily schedule",
+          "Your vacation plans"
+        ],
+        "correct": 1,
+        "explanation": "Đoạn văn nên bao gồm trải nghiệm học tiếng Anh và kế hoạch cải thiện."
+      }
+    ],
     "exercises": [
       {
         "id": "sk2-mcq1",

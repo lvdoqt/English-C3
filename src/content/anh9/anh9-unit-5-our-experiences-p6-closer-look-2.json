@@ -17,6 +17,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Have you _____ been to Japan?",
+        "options": ["ever", "never", "just", "yet"],
+        "correct": 0,
+        "explanation": "ever dùng trong câu hỏi về kinh nghiệm."
+      },
+      {
+        "type": "mcq",
+        "question": "I have _____ eaten snake meat. It was delicious!",
+        "options": ["ever", "never", "just", "already"],
+        "correct": 2,
+        "explanation": "just = vừa mới."
+      },
+      {
+        "type": "mcq",
+        "question": "She has _____ finished her homework, so she can go out.",
+        "options": ["yet", "never", "already", "ever"],
+        "correct": 2,
+        "explanation": "already = đã...rồi."
+      },
+      {
+        "type": "mcq",
+        "question": "I haven't visited the museum _____.",
+        "options": ["just", "already", "yet", "ever"],
+        "correct": 2,
+        "explanation": "yet đứng cuối câu phủ định."
+      },
+      {
+        "type": "mcq",
+        "question": "They have lived here _____ 10 years.",
+        "options": ["since", "for", "yet", "ago"],
+        "correct": 1,
+        "explanation": "for + khoảng thời gian."
+      },
+      {
+        "type": "mcq",
+        "question": "She has worked here _____ 2018.",
+        "options": ["for", "since", "yet", "ago"],
+        "correct": 1,
+        "explanation": "since + mốc thời gian."
+      },
+      {
+        "type": "mcq",
+        "question": "Have you _____ tried Vietnamese pho?",
+        "options": ["ever", "never", "just", "already"],
+        "correct": 0,
+        "explanation": "ever dùng trong câu hỏi."
+      },
+      {
+        "type": "mcq",
+        "question": "I have _____ been to the US, but I want to go.",
+        "options": ["ever", "never", "just", "already"],
+        "correct": 1,
+        "explanation": "never = chưa bao giờ."
+      },
+      {
+        "type": "mcq",
+        "question": "Have you done your homework _____?",
+        "options": ["just", "already", "yet", "ever"],
+        "correct": 2,
+        "explanation": "yet dùng cuối câu nghi vấn."
+      },
+      {
+        "type": "mcq",
+        "question": "We have been friends _____ childhood.",
+        "options": ["for", "since", "yet", "ago"],
+        "correct": 1,
+        "explanation": "since + mốc thời gian (childhood)."
+      }
+    ],
     "exercises": [
       {
         "id": "cl2-mcq1",

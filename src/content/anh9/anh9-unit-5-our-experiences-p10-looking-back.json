@@ -13,6 +13,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Traveling to a new country is a great _____.",
+        "options": ["adventure", "experience", "trip", "journey"],
+        "correct": 1,
+        "explanation": "experience = trải nghiệm."
+      },
+      {
+        "type": "mcq",
+        "question": "I _____ to Ha Long Bay three times.",
+        "options": ["go", "went", "have been", "was"],
+        "correct": 2,
+        "explanation": "have been = đã từng đến."
+      },
+      {
+        "type": "mcq",
+        "question": "She _____ never eaten Korean food.",
+        "options": ["do", "did", "have", "has"],
+        "correct": 3,
+        "explanation": "has + never + V3."
+      },
+      {
+        "type": "mcq",
+        "question": "They have _____ arrived home.",
+        "options": ["just", "yet", "ever", "never"],
+        "correct": 0,
+        "explanation": "just = vừa mới."
+      },
+      {
+        "type": "mcq",
+        "question": "We have lived here _____ 2015.",
+        "options": ["for", "since", "yet", "ago"],
+        "correct": 1,
+        "explanation": "since + mốc thời gian."
+      },
+      {
+        "type": "mcq",
+        "question": "A thrilling and exciting experience is called an _____.",
+        "options": ["adventure", "experience", "trip", "journey"],
+        "correct": 0,
+        "explanation": "adventure = cuộc phiêu lưu."
+      },
+      {
+        "type": "mcq",
+        "question": "He has _____ finished his homework.",
+        "options": ["already", "yet", "ever", "never"],
+        "correct": 0,
+        "explanation": "already = đã...rồi."
+      },
+      {
+        "type": "mcq",
+        "question": "The word 'discover' means _____.",
+        "options": ["phát hiện", "mất", "quên", "giấu"],
+        "correct": 0,
+        "explanation": "discover = phát hiện."
+      },
+      {
+        "type": "mcq",
+        "question": "Learning a new language is _____ but rewarding.",
+        "options": ["challenging", "easy", "boring", "simple"],
+        "correct": 0,
+        "explanation": "challenging = đầy thử thách."
+      },
+      {
+        "type": "mcq",
+        "question": "They have been friends _____ 10 years.",
+        "options": ["for", "since", "yet", "ago"],
+        "correct": 0,
+        "explanation": "for + khoảng thời gian (10 years)."
+      }
+    ],
     "exercises": [
       {
         "id": "lb-mcq1",

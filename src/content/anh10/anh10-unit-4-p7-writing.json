@@ -27,6 +27,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Which tense is mainly used when writing about someone who has died?",
+        "options": ["Present Simple", "Past Simple", "Future Simple", "Present Perfect"],
+        "correct": 1,
+        "explanation": "Past Simple được dùng chủ yếu khi viết về người đã qua đời."
+      },
+      {
+        "type": "mcq",
+        "question": "Which is the best opening sentence for a biography?",
+        "options": ["He was nice.", "I like him.", "Nelson Mandela is widely regarded as one of the greatest leaders.", "This is about someone."],
+        "correct": 2,
+        "explanation": "Mở bài ấn tượng và giới thiệu rõ ràng về nhân vật."
+      },
+      {
+        "type": "mcq",
+        "question": "Which linking word shows contrast?",
+        "options": ["Moreover", "However", "Furthermore", "Additionally"],
+        "correct": 1,
+        "explanation": "'However' được dùng để chỉ sự tương phản."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: 'Marie Curie _____ in Poland in 1867.'",
+        "options": ["is born", "was born", "has born", "born"],
+        "correct": 1,
+        "explanation": "'Was born' là cấu trúc đúng ở thì quá khứ đơn."
+      },
+      {
+        "type": "mcq",
+        "question": "Which expression is suitable for describing achievements?",
+        "options": ["He failed at everything", "He made significant contributions to", "He avoided challenges", "He gave up easily"],
+        "correct": 1,
+        "explanation": "'Made significant contributions to' là cách diễn đạt tích cực về thành tựu."
+      },
+      {
+        "type": "mcq",
+        "question": "What should a conclusion paragraph in a biography include?",
+        "options": ["New information", "Legacy and impact", "Personal opinions only", "Unrelated facts"],
+        "correct": 1,
+        "explanation": "Kết luận nên tóm tắt di sản và ảnh hưởng của nhân vật."
+      },
+      {
+        "type": "mcq",
+        "question": "Which sentence best shows overcoming challenges?",
+        "options": ["Despite facing difficulties, she gave up.", "Although she faced obstacles, she succeeded.", "She avoided all problems.", "She never had any challenges."],
+        "correct": 1,
+        "explanation": "'Although... she succeeded' thể hiện việc vượt qua thử thách."
+      },
+      {
+        "type": "mcq",
+        "question": "Choose the best way to describe someone's qualities in writing:",
+        "options": ["He was okay.", "He possessed remarkable leadership skills.", "He was a person.", "He existed."],
+        "correct": 1,
+        "explanation": "Mô tả cụ thể và chi tiết về phẩm chất làm bài viết sinh động hơn."
+      },
+      {
+        "type": "mcq",
+        "question": "Which time expression is grammatically correct?",
+        "options": ["In the age of 25", "At the age of 25", "On the age of 25", "By the age of 25"],
+        "correct": 1,
+        "explanation": "'At the age of' là cụm từ đúng để chỉ tuổi."
+      },
+      {
+        "type": "mcq",
+        "question": "What makes a biography interesting and effective?",
+        "options": ["Only listing dates", "Including specific examples and details", "Using very simple sentences", "Avoiding any description"],
+        "correct": 1,
+        "explanation": "Ví dụ và chi tiết cụ thể làm bài tiểu sử hấp dẫn và sinh động."
+      }
+    ],
     "exercises": [
       {
         "id": "p7-ex1",

@@ -17,6 +17,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "What product is being reviewed in the listening passage?",
+        "options": ["iPhone 15", "Galaxy Watch 6", "iPad Air", "MacBook Pro"],
+        "correct": 1,
+        "explanation": "The listening passage reviews the Galaxy Watch 6 smartwatch."
+      },
+      {
+        "type": "mcq",
+        "question": "How long does the Galaxy Watch 6 battery last?",
+        "options": ["24 hours", "30 hours", "40 hours", "50 hours"],
+        "correct": 2,
+        "explanation": "The battery lasts up to 40 hours on a single charge."
+      },
+      {
+        "type": "mcq",
+        "question": "What health tracking feature does the watch have?",
+        "options": ["Blood pressure", "Heart rate tracking", "Blood sugar", "Cholesterol"],
+        "correct": 1,
+        "explanation": "It tracks your heart rate, steps, and sleep quality."
+      },
+      {
+        "type": "mcq",
+        "question": "Which feature is great for runners?",
+        "options": ["AMOLED display", "Built-in GPS", "Silicone band", "Water resistance"],
+        "correct": 1,
+        "explanation": "The built-in GPS is great for runners."
+      },
+      {
+        "type": "mcq",
+        "question": "How much does the Galaxy Watch 6 cost?",
+        "options": ["$200", "$250", "$300", "$400"],
+        "correct": 2,
+        "explanation": "The price is around $300."
+      },
+      {
+        "type": "mcq",
+        "question": "Is the watch suitable for swimming?",
+        "options": ["Yes, it's water-resistant up to 50 metres", "No, it's not water-resistant", "Only in shallow water", "Not mentioned"],
+        "correct": 0,
+        "explanation": "The watch is water-resistant up to 50 metres."
+      },
+      {
+        "type": "mcq",
+        "question": "What type of display does the Galaxy Watch 6 have?",
+        "options": ["LCD", "AMOLED", "OLED", "LED"],
+        "correct": 1,
+        "explanation": "It has a beautiful AMOLED display."
+      },
+      {
+        "type": "mcq",
+        "question": "Which devices is the watch compatible with?",
+        "options": ["Android only", "iOS only", "Both Android and iOS", "Neither"],
+        "correct": 2,
+        "explanation": "It's compatible with both Android and iOS devices."
+      },
+      {
+        "type": "mcq",
+        "question": "In the writing section, what is the first part of a device review?",
+        "options": ["Features", "Pros and Cons", "Introduction", "Recommendation"],
+        "correct": 2,
+        "explanation": "The introduction names the device and what it is."
+      },
+      {
+        "type": "mcq",
+        "question": "What is the sample review in the writing section about?",
+        "options": ["iPhone 15", "Samsung Galaxy Tab S9", "iPad Air", "Galaxy Watch 6"],
+        "correct": 1,
+        "explanation": "The sample paragraph reviews the Samsung Galaxy Tab S9."
+      }
+    ],
     "exercises": [
       {
         "id": "sk2-mcq1",

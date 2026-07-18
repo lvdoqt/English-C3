@@ -18,6 +18,128 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Kỹ năng 'skimming' trong đọc hiểu là gì?",
+        "options": [
+          "Đọc chi tiết từng từ",
+          "Đọc lướt để nắm ý chính",
+          "Đọc và dịch từng câu",
+          "Đọc to thành tiếng"
+        ],
+        "correct": 1,
+        "explanation": "Skimming là kỹ năng đọc lướt nhanh để nắm được ý chính và nội dung tổng quát của bài đọc."
+      },
+      {
+        "type": "mcq",
+        "question": "Kỹ năng 'scanning' được dùng để làm gì?",
+        "options": [
+          "Đọc lướt toàn bộ bài",
+          "Đọc để giải trí",
+          "Tìm thông tin cụ thể trong bài",
+          "Học thuộc lòng bài đọc"
+        ],
+        "correct": 2,
+        "explanation": "Scanning là kỹ năng tìm kiếm thông tin cụ thể như tên riêng, số liệu, ngày tháng trong bài đọc."
+      },
+      {
+        "type": "mcq",
+        "question": "Từ 'transformative' trong bài đọc về AI có nghĩa là gì?",
+        "options": [
+          "Không thay đổi",
+          "Gây ra thay đổi lớn, mang tính cách mạng",
+          "Vô dụng",
+          "Đắt đỏ"
+        ],
+        "correct": 1,
+        "explanation": "'Transformative' nghĩa là mang tính thay đổi lớn, có khả năng biến đổi hoàn toàn."
+      },
+      {
+        "type": "mcq",
+        "question": "Theo bài đọc, lợi ích chính của AI trong giáo dục là gì?",
+        "options": [
+          "Thay thế giáo viên",
+          "Cung cấp trải nghiệm học tập cá nhân hóa",
+          "Chấm điểm tự động",
+          "Tạo bài kiểm tra"
+        ],
+        "correct": 1,
+        "explanation": "AI trong giáo dục cung cấp trải nghiệm học tập cá nhân hóa dựa trên nhu cầu của từng học sinh."
+      },
+      {
+        "type": "mcq",
+        "question": "Thách thức nào của AI được đề cập trong bài đọc?",
+        "options": [
+          "AI quá rẻ",
+          "Mất việc làm và vấn đề riêng tư",
+          "AI quá chậm",
+          "AI quá đơn giản"
+        ],
+        "correct": 1,
+        "explanation": "Bài đọc đề cập đến lo ngại về mất việc làm, quyền riêng tư và các câu hỏi đạo đức về AI."
+      },
+      {
+        "type": "mcq",
+        "question": "Để phát triển AI có trách nhiệm, chúng ta cần làm gì?",
+        "options": [
+          "Phát triển nhanh nhất có thể",
+          "Cân bằng giữa đổi mới với quy định và đạo đức",
+          "Ngừng mọi nghiên cứu AI",
+          "Chỉ dùng AI trong giải trí"
+        ],
+        "correct": 1,
+        "explanation": "Cần cân bằng giữa đổi mới công nghệ với các quy định và cân nhắc đạo đức để AI phát triển bền vững."
+      },
+      {
+        "type": "mcq",
+        "question": "Đoán nghĩa của từ 'abnormality' trong ngữ cảnh y tế: 'AI can detect abnormalities in X-rays.'",
+        "options": [
+          "Sự bình thường",
+          "Sự bất thường, dấu hiệu bệnh",
+          "Sự khỏe mạnh",
+          "Sự lành tính"
+        ],
+        "correct": 1,
+        "explanation": "'Abnormality' là sự bất thường, dấu hiệu khác lạ - trong y tế thường chỉ dấu hiệu của bệnh."
+      },
+      {
+        "type": "mcq",
+        "question": "Bài đọc thứ hai đề cập đến AI trong lĩnh vực nào?",
+        "options": [
+          "Giải trí",
+          "Y tế",
+          "Thể thao",
+          "Ẩm thực"
+        ],
+        "correct": 1,
+        "explanation": "Bài đọc thứ hai nói về AI trong lĩnh vực y tế - cách mạng hóa chẩn đoán và điều trị bệnh."
+      },
+      {
+        "type": "mcq",
+        "question": "Từ 'ethical' trong câu 'ethical questions about AI' có nghĩa là gì?",
+        "options": [
+          "Kỹ thuật",
+          "Đạo đức",
+          "Pháp lý",
+          "Kinh tế"
+        ],
+        "correct": 1,
+        "explanation": "'Ethical' là thuộc về đạo đức - các câu hỏi về đạo đức trong sử dụng AI."
+      },
+      {
+        "type": "mcq",
+        "question": "Ý chính của bài đọc về AI là gì?",
+        "options": [
+          "AI không có tác dụng gì",
+          "AI đang thay đổi xã hội với cả lợi ích và thách thức",
+          "AI nên bị cấm hoàn toàn",
+          "AI chỉ dùng trong y tế"
+        ],
+        "correct": 1,
+        "explanation": "Bài đọc nhấn mạnh AI đang chuyển đổi xã hội với nhiều lợi ích nhưng cũng đặt ra nhiều thách thức cần giải quyết."
+      }
+    ],
     "exercises": [
       {
         "id": "reading-ex1",

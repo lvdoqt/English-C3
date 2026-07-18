@@ -27,6 +27,88 @@
         }
       ]
     },
+    "practice": [
+      {
+        "id": "p7-prac1",
+        "type": "mcq",
+        "question": "Which tense is mainly used for writing a biography of a deceased person?",
+        "options": ["Present Simple", "Past Simple", "Future Simple", "Present Perfect"],
+        "correct": 1,
+        "explanation": "Past Simple là thì chính khi viết tiểu sử về người đã qua đời."
+      },
+      {
+        "id": "p7-prac2",
+        "type": "mcq",
+        "question": "What should the introduction of a biography include?",
+        "options": ["Personal opinions", "The person's name and significance", "Only dates", "A long story"],
+        "correct": 1,
+        "explanation": "Mở bài nên giới thiệu người đó là ai và tại sao họ quan trọng."
+      },
+      {
+        "id": "p7-prac3",
+        "type": "mcq",
+        "question": "Which linking word shows contrast?",
+        "options": ["Moreover", "However", "Furthermore", "Additionally"],
+        "correct": 1,
+        "explanation": "'However' được dùng để chỉ sự tương phản, đối lập."
+      },
+      {
+        "id": "p7-prac4",
+        "type": "mcq",
+        "question": "Complete: 'Marie Curie _____ in Poland in 1867.'",
+        "options": ["is born", "was born", "has born", "born"],
+        "correct": 1,
+        "explanation": "'Was born' là cấu trúc đúng ở thì quá khứ đơn."
+      },
+      {
+        "id": "p7-prac5",
+        "type": "mcq",
+        "question": "Which expression best describes someone's qualities in writing?",
+        "options": ["He was okay", "He possessed remarkable leadership skills", "He was a person", "He existed"],
+        "correct": 1,
+        "explanation": "Mô tả cụ thể như 'possessed remarkable leadership' giúp bài viết sinh động."
+      },
+      {
+        "id": "p7-prac6",
+        "type": "mcq",
+        "question": "What should the conclusion of a biography emphasize?",
+        "options": ["New topics", "Legacy and impact", "Only the person's death", "Random facts"],
+        "correct": 1,
+        "explanation": "Kết luận nên nhấn mạnh di sản và ảnh hưởng của người được viết."
+      },
+      {
+        "id": "p7-prac7",
+        "type": "mcq",
+        "question": "Which time expression is grammatically correct?",
+        "options": ["In the age of 25", "At the age of 25", "On the age of 25", "By the age of 25"],
+        "correct": 1,
+        "explanation": "'At the age of' là cụm từ đúng để chỉ tuổi tác."
+      },
+      {
+        "id": "p7-prac8",
+        "type": "mcq",
+        "question": "What makes a biography interesting and engaging?",
+        "options": ["Only listing dates", "Including specific examples and details", "Very simple sentences", "No descriptions"],
+        "correct": 1,
+        "explanation": "Ví dụ và chi tiết cụ thể làm bài tiểu sử hấp dẫn hơn."
+      },
+      {
+        "id": "p7-prac9",
+        "type": "mcq",
+        "question": "Which word is a descriptive adjective for achievements?",
+        "options": ["Groundbreaking", "Ordinary", "Boring", "Simple"],
+        "correct": 0,
+        "explanation": "'Groundbreaking' (đột phá, mang tính cách mạng) là từ mô tả thành tựu."
+      },
+      {
+        "id": "p7-prac10",
+        "type": "mcq",
+        "question": "What should the body paragraphs of a biography cover?",
+        "options": ["Only the person's name", "Early life, career, achievements, and challenges", "Only the conclusion", "Random facts about the author"],
+        "correct": 1,
+        "explanation": "Thân bài nên đề cập đến thời thơ ấu, sự nghiệp, thành tựu và thử thách."
+      }
+    ],
     "exercises": [
       {
         "id": "p7-ex1",

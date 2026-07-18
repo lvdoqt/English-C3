@@ -18,6 +18,128 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "What is the main purpose of green living according to the passage?",
+        "options": [
+          "Sử dụng nhiều tài nguyên hơn",
+          "Giảm tác động tiêu cực đến môi trường",
+          "Gia tăng ô nhiễm",
+          "Lãng phí năng lượng"
+        ],
+        "correct": 1,
+        "explanation": "Mục đích chính của sống xanh là giảm tác động tiêu cực đến môi trường."
+      },
+      {
+        "type": "mcq",
+        "question": "What do the 3Rs help reduce according to the passage?",
+        "options": [
+          "Lượng rác thải gửi đến bãi rác",
+          "Chi phí sinh hoạt",
+          "Số lượng cây xanh",
+          "Tốc độ tăng dân số"
+        ],
+        "correct": 0,
+        "explanation": "3Rs giúp giảm lượng rác thải gửi đến bãi rác (landfills)."
+      },
+      {
+        "type": "mcq",
+        "question": "The word 'conservation' in the passage is closest in meaning to ______.",
+        "options": [
+          "Destruction (phá hủy)",
+          "Preservation (bảo tồn)",
+          "Pollution (ô nhiễm)",
+          "Consumption (tiêu thụ)"
+        ],
+        "correct": 1,
+        "explanation": "'Conservation' (sự bảo tồn) gần nghĩa với 'preservation' (giữ gìn, bảo vệ)."
+      },
+      {
+        "type": "mcq",
+        "question": "What does installing solar panels help with?",
+        "options": [
+          "Tăng hóa đơn tiền điện",
+          "Sử dụng năng lượng tái tạo",
+          "Tạo ra nhiều rác thải hơn",
+          "Đốt nhiều than đá hơn"
+        ],
+        "correct": 1,
+        "explanation": "Lắp tấm pin mặt trời giúp sử dụng năng lượng tái tạo (renewable energy)."
+      },
+      {
+        "type": "mcq",
+        "question": "Which of the following is NOT mentioned as part of green living?",
+        "options": [
+          "Reducing waste",
+          "Conserving energy",
+          "Making more money",
+          "Using sustainable products"
+        ],
+        "correct": 2,
+        "explanation": "Kiếm nhiều tiền hơn (making more money) không phải mục tiêu của sống xanh."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'biodegradable' products mean in the passage?",
+        "options": [
+          "Sản phẩm tồn tại mãi mãi",
+          "Sản phẩm có thể phân hủy tự nhiên",
+          "Sản phẩm làm từ nhựa",
+          "Sản phẩm đắt tiền"
+        ],
+        "correct": 1,
+        "explanation": "Sản phẩm 'biodegradable' có thể phân hủy tự nhiên nhờ vi sinh vật."
+      },
+      {
+        "type": "mcq",
+        "question": "According to the passage, organic food is better because ______.",
+        "options": [
+          "Rẻ hơn thực phẩm thường",
+          "Được trồng không có hóa chất độc hại",
+          "Dễ nấu hơn",
+          "Bảo quản được lâu hơn"
+        ],
+        "correct": 1,
+        "explanation": "Thực phẩm hữu cơ tốt hơn vì được trồng không có hóa chất độc hại."
+      },
+      {
+        "type": "mcq",
+        "question": "What can individuals do to reduce carbon emissions?",
+        "options": [
+          "Lái xe nhiều hơn",
+          "Sử dụng phương tiện công cộng hoặc xe đạp",
+          "Lãng phí điện",
+          "Mua nhiều đồ nhựa"
+        ],
+        "correct": 1,
+        "explanation": "Sử dụng phương tiện công cộng hoặc đi xe đạp giúp giảm khí thải carbon."
+      },
+      {
+        "type": "mcq",
+        "question": "What does the passage say about recycling?",
+        "options": [
+          "Làm tăng lượng rác thải",
+          "Giúp giảm rác tại bãi rác",
+          "Gây ô nhiễm nguồn nước",
+          "Gây hại cho động vật"
+        ],
+        "correct": 1,
+        "explanation": "Tái chế giúp giảm lượng rác thải gửi đến bãi rác (landfills)."
+      },
+      {
+        "type": "mcq",
+        "question": "What is the tone of the passage?",
+        "options": [
+          "Tiêu cực và chỉ trích",
+          "Trung lập và cung cấp thông tin",
+          "Hài hước và vui nhộn",
+          "Tức giận và gay gắt"
+        ],
+        "correct": 1,
+        "explanation": "Đoạn văn có giọng điệu trung lập, cung cấp thông tin khách quan về sống xanh."
+      }
+    ],
     "exercises": [
       {
         "id": "reading1",

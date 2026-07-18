@@ -23,6 +23,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "What does the word 'admire' mean in the dialogue?",
+        "options": ["Không thích", "Ngưỡng mộ, tôn trọng", "Ghét bỏ", "Thờ ơ"],
+        "correct": 1,
+        "explanation": "'Admire' nghĩa là ngưỡng mộ, tôn trọng ai đó, phù hợp với ngữ cảnh Nam nói 'I really admire her dedication'."
+      },
+      {
+        "type": "mcq",
+        "question": "According to the dialogue, what challenge did Marie Curie face?",
+        "options": ["Bà không đủ thông minh", "Bà bị phân biệt đối xử vì là phụ nữ", "Bà không có tiền học", "Bà sống ở nông thôn"],
+        "correct": 1,
+        "explanation": "Mai nói: 'Despite facing discrimination as a woman in science, she never gave up on her dreams.'"
+      },
+      {
+        "type": "mcq",
+        "question": "How many Nobel Prizes did Marie Curie win according to the dialogue?",
+        "options": ["1", "2", "3", "4"],
+        "correct": 1,
+        "explanation": "Nam nói: 'She won two Nobel Prizes, which is remarkable!'"
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'discrimination' mean in Vietnamese?",
+        "options": ["Sự bình đẳng", "Sự phân biệt đối xử", "Sự công bằng", "Sự tôn trọng"],
+        "correct": 1,
+        "explanation": "'Discrimination' nghĩa là sự phân biệt đối xử, đặc biệt dựa trên giới tính, chủng tộc."
+      },
+      {
+        "type": "mcq",
+        "question": "Which quality is NOT listed as a key quality of admirable people in the warm-up?",
+        "options": ["Determination", "Compassion", "Arrogance", "Courage"],
+        "correct": 2,
+        "explanation": "Arrogance (sự kiêu ngạo) không được liệt kê là phẩm chất của người đáng ngưỡng mộ."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'perseverance' mean?",
+        "options": ["Sự bỏ cuộc", "Sự kiên trì", "Sự lười biếng", "Sự chán nản"],
+        "correct": 1,
+        "explanation": "'Perseverance' nghĩa là sự kiên trì, tiếp tục cố gắng bất chấp khó khăn."
+      },
+      {
+        "type": "mcq",
+        "question": "What is Mai reading about for her project?",
+        "options": ["Tiểu sử của Nelson Mandela", "Tiểu sử của Marie Curie", "Tiểu sử của Steve Jobs", "Tiểu sử của Albert Einstein"],
+        "correct": 1,
+        "explanation": "Mai nói: 'I'm reading her biography for my project' - 'her' chỉ Marie Curie."
+      },
+      {
+        "type": "mcq",
+        "question": "The word 'inspire' in the dialogue means:",
+        "options": ["Làm ai đó buồn", "Truyền cảm hứng cho ai đó", "Làm ai đó sợ hãi", "Làm ai đó tức giận"],
+        "correct": 1,
+        "explanation": "'Inspire' nghĩa là truyền cảm hứng, như trong câu 'Her story really inspires me.'"
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'remarkable' mean?",
+        "options": ["Bình thường", "Đáng chú ý, xuất sắc", "Tệ hại", "Nhàm chán"],
+        "correct": 1,
+        "explanation": "'Remarkable' nghĩa là đáng chú ý, xuất sắc, phi thường."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: 'She _____ many obstacles to achieve success in science.'",
+        "options": ["overcame", "overcome", "overcoming", "overcomes"],
+        "correct": 0,
+        "explanation": "'Overcame' là thì quá khứ đơn của 'overcome', nghĩa là vượt qua."
+      }
+    ],
     "exercises": [
       {
         "id": "p1-ex1",

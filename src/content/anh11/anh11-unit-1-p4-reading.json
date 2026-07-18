@@ -27,6 +27,138 @@
         }
       ]
     },
+    "practice": [
+      {
+        "id": "p4-practice-1",
+        "type": "mcq",
+        "question": "What reading skill is used to find the main idea of a text?",
+        "options": [
+          "Scanning",
+          "Skimming",
+          "Inferring",
+          "Translating"
+        ],
+        "correct": 1,
+        "explanation": "Skimming (đọc lướt) giúp nắm ý chính của bài đọc."
+      },
+      {
+        "id": "p4-practice-2",
+        "type": "mcq",
+        "question": "When did Marie Curie win her first Nobel Prize?",
+        "options": [
+          "1898",
+          "1903",
+          "1911",
+          "1921"
+        ],
+        "correct": 1,
+        "explanation": "Marie Curie giành giải Nobel Vật lý năm 1903 cùng với Pierre Curie và Henri Becquerel."
+      },
+      {
+        "id": "p4-practice-3",
+        "type": "mcq",
+        "question": "What is scanning used for?",
+        "options": [
+          "Reading every word carefully",
+          "Finding specific information quickly",
+          "Understanding the main idea",
+          "Summarizing the text"
+        ],
+        "correct": 1,
+        "explanation": "Scanning là kỹ năng tìm thông tin cụ thể nhanh chóng (ngày tháng, số liệu, tên riêng)."
+      },
+      {
+        "id": "p4-practice-4",
+        "type": "mcq",
+        "question": "What product did Steve Jobs NOT create according to the reading?",
+        "options": [
+          "iMac",
+          "iPhone",
+          "Apple Watch",
+          "iPad"
+        ],
+        "correct": 2,
+        "explanation": "Apple Watch không được đề cập trong bài đọc về Steve Jobs."
+      },
+      {
+        "id": "p4-practice-5",
+        "type": "mcq",
+        "question": "Where was Nelson Mandela born?",
+        "options": [
+          "South Africa",
+          "United States",
+          "England",
+          "India"
+        ],
+        "correct": 0,
+        "explanation": "Nelson Mandela sinh ra ở Nam Phi năm 1918."
+      },
+      {
+        "id": "p4-practice-6",
+        "type": "mcq",
+        "question": "What can be inferred about Marie Curie's working conditions?",
+        "options": [
+          "They were safe and modern",
+          "They were dangerous with no proper protection",
+          "She had the best equipment",
+          "She worked from home"
+        ],
+        "correct": 1,
+        "explanation": "Bài đọc cho thấy bà làm việc với vật liệu phóng xạ mà không có bảo hộ đầy đủ."
+      },
+      {
+        "id": "p4-practice-7",
+        "type": "mcq",
+        "question": "What does 'exceptional' mean?",
+        "options": [
+          "Bình thường",
+          "Xuất sắc, đặc biệt",
+          "Kém cỏi",
+          "Trung bình"
+        ],
+        "correct": 1,
+        "explanation": "'Exceptional' nghĩa là xuất sắc, đặc biệt hơn người."
+      },
+      {
+        "id": "p4-practice-8",
+        "type": "mcq",
+        "question": "Which reading strategy helps you understand words from context?",
+        "options": [
+          "Making inferences",
+          "Understanding context clues",
+          "Memorizing vocabulary",
+          "Reading aloud"
+        ],
+        "correct": 1,
+        "explanation": "Understanding context clues giúp đoán nghĩa từ mới dựa vào ngữ cảnh xung quanh."
+      },
+      {
+        "id": "p4-practice-9",
+        "type": "mcq",
+        "question": "How many years was Nelson Mandela imprisoned?",
+        "options": [
+          "17 years",
+          "20 years",
+          "27 years",
+          "30 years"
+        ],
+        "correct": 2,
+        "explanation": "Nelson Mandela bị tù 27 năm vì đấu tranh chống apartheid."
+      },
+      {
+        "id": "p4-practice-10",
+        "type": "mcq",
+        "question": "What is the main idea of the Marie Curie reading text?",
+        "options": [
+          "Science is difficult",
+          "Marie Curie was a pioneering scientist who overcame obstacles",
+          "Women should not study science",
+          "Nobel Prizes are easy to win"
+        ],
+        "correct": 1,
+        "explanation": "Ý chính của bài là Marie Curie là nhà khoa học tiên phong đã vượt qua nhiều trở ngại."
+      }
+    ],
     "exercises": [
       {
         "id": "p4-ex1",

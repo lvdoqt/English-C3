@@ -27,6 +27,128 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "What tense is primarily used when writing about someone who has died?",
+        "options": [
+          "Present Simple",
+          "Past Simple",
+          "Future Simple",
+          "Present Perfect"
+        ],
+        "correct": 1,
+        "explanation": "Past Simple được sử dụng chủ yếu khi viết về người đã qua đời vì các hành động đã hoàn thành."
+      },
+      {
+        "type": "mcq",
+        "question": "Which linking word shows contrast in a biography?",
+        "options": [
+          "Moreover",
+          "However",
+          "Furthermore",
+          "Additionally"
+        ],
+        "correct": 1,
+        "explanation": "'However' (tuy nhiên) được dùng để chỉ sự tương phản, đối lập giữa hai ý."
+      },
+      {
+        "type": "mcq",
+        "question": "What should the introduction of a biography include?",
+        "options": [
+          "Detailed family history",
+          "Who the person is and why they are significant",
+          "List of all achievements",
+          "Personal opinions only"
+        ],
+        "correct": 1,
+        "explanation": "Mở bài nên giới thiệu người đó là ai và tại sao họ quan trọng/đáng chú ý."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: 'Marie Curie _____ in Poland in 1867.'",
+        "options": [
+          "is born",
+          "was born",
+          "has born",
+          "born"
+        ],
+        "correct": 1,
+        "explanation": "'Was born' là cấu trúc đúng ở thì quá khứ đơn cho sự kiện sinh ra."
+      },
+      {
+        "type": "mcq",
+        "question": "Which expression is suitable for describing challenges someone overcame?",
+        "options": [
+          "He gave up easily",
+          "Despite facing many difficulties, she succeeded",
+          "He avoided all problems",
+          "She had an easy life"
+        ],
+        "correct": 1,
+        "explanation": "'Despite facing many difficulties, she succeeded' thể hiện việc vượt qua thử thách."
+      },
+      {
+        "type": "mcq",
+        "question": "What makes a biography effective and interesting?",
+        "options": [
+          "Only listing dates and events",
+          "Including specific examples, details, and varied vocabulary",
+          "Using very short sentences",
+          "Writing only one paragraph"
+        ],
+        "correct": 1,
+        "explanation": "Bài viết hiệu quả cần ví dụ cụ thể, chi tiết và từ vựng đa dạng."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: '_____ the age of 25, she had already achieved great success.'",
+        "options": [
+          "In",
+          "At",
+          "On",
+          "By"
+        ],
+        "correct": 1,
+        "explanation": "'At the age of' là cụm từ đúng để chỉ số tuổi."
+      },
+      {
+        "type": "mcq",
+        "question": "Which sentence is the best conclusion for a biography?",
+        "options": [
+          "That's all I know.",
+          "His legacy continues to inspire people around the world today.",
+          "He was born and then he died.",
+          "The end."
+        ],
+        "correct": 1,
+        "explanation": "Kết luận tốt nên nói về di sản và ảnh hưởng lâu dài của người đó."
+      },
+      {
+        "type": "mcq",
+        "question": "What should each body paragraph in a biography focus on?",
+        "options": [
+          "Random facts",
+          "One specific aspect (early life, achievements, challenges, etc.)",
+          "Only positive things",
+          "The writer's personal feelings"
+        ],
+        "correct": 1,
+        "explanation": "Mỗi đoạn thân bài nên tập trung vào một khía cạnh cụ thể như thời thơ ấu, thành tựu, thử thách."
+      },
+      {
+        "type": "mcq",
+        "question": "Which word is appropriate for describing someone's outstanding achievements?",
+        "options": [
+          "Ordinary",
+          "Remarkable",
+          "Average",
+          "Forgettable"
+        ],
+        "correct": 1,
+        "explanation": "'Remarkable' (xuất sắc, đáng chú ý) là từ phù hợp để mô tả thành tựu nổi bật."
+      }
+    ],
     "exercises": [
       {
         "id": "p7-ex1",

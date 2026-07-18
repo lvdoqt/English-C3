@@ -19,185 +19,74 @@
     },
     "practice": [
       {
-        "type": "flashcard",
-        "term": "community",
-        "ipa": "/kəˈmjuːnəti/",
-        "meaning": "(n) cộng đồng",
-        "image": "https://img.loigiaihay.com/picture/2024/0701/2-community.jpg",
-        "example": "Our <b>community</b> organizes a festival every year.",
-        "example_vi": "Cộng đồng của họ tổ chức lễ hội hàng năm, tạo cơ hội cho mọi người gặp gỡ và giao lưu."
-      },
-      {
-        "type": "audio",
-        "question": "Nghe và chọn nghĩa đúng của từ vừa nghe:",
-        "options": [
-          "(n) đồ gốm",
-          "(n) ngoại ô",
-          "(n)  nhân viên cảnh sát",
-          "(n) thợ thủ công"
-        ],
-        "correct": 2,
-        "explanation": "police officer = (n)  nhân viên cảnh sát"
-      },
-      {
         "type": "mcq",
         "question": "Từ 'suburb' có nghĩa là gì?",
-        "options": [
-          "ngoại ô",
-          "trung tâm thành phố",
-          "cộng đồng",
-          "cơ sở vật chất"
-        ],
+        "options": ["ngoại ô", "trung tâm thành phố", "cộng đồng", "cơ sở vật chất"],
         "correct": 0,
         "explanation": "suburb = ngoại ô (khu vực bên ngoài trung tâm)."
       },
       {
-        "type": "fib",
-        "question_text": "Điền từ thích hợp vào chỗ trống (dựa vào ví dụ Unit 1):",
-        "sentences": [
-          "They live in a quiet {0} outside the city centre.",
-          "A {1} collects rubbish every morning.",
-          "We should {2} {3} our traditional crafts."
-        ],
-        "blanks": [
-          "suburb",
-          "garbage collector",
-          "preserve",
-          "down"
-        ],
-        "explanation": "suburb = ngoại ô, garbage collector = người thu gom rác, preserve = bảo tồn, (pass) down = truyền lại."
-      },
-      {
-        "type": "flashcard",
-        "term": "suburb",
-        "ipa": "/ˈsʌbɜːb/",
-        "meaning": "(n) ngoại ô",
-        "image": "https://img.loigiaihay.com/picture/2024/0701/4-suburb.jpg",
-        "example": "They live in a quiet <b>suburb</b> outside the city.",
-        "example_vi": "Họ sống ở một vùng ngoại ô yên tĩnh bên ngoài thành phố."
-      },
-      {
-        "type": "audio",
-        "question": "Nghe và chọn nghĩa đúng của từ vừa nghe:",
-        "options": [
-          "(n) nhân viên cứu hỏa",
-          "(n) thợ thủ công",
-          "(n) đồ gốm",
-          "(n) ngoại ô"
-        ],
-        "correct": 0,
-        "explanation": "firefighter = (n) nhân viên cứu hỏa"
-      },
-      {
         "type": "mcq",
-        "question": "‘artisan’ là người như thế nào?",
-        "options": [
-          "nghệ nhân / thợ thủ công",
-          "thợ điện",
-          "cảnh sát",
-          "người giao hàng"
-        ],
+        "question": "'artisan' là người như thế nào?",
+        "options": ["nghệ nhân / thợ thủ công", "thợ điện", "cảnh sát", "người giao hàng"],
         "correct": 0,
         "explanation": "artisan = thợ thủ công, nghệ nhân."
       },
       {
-        "type": "fib",
-        "question_text": "Điền cụm động từ thích hợp:",
-        "sentences": [
-          "I {0} {1} my new neighbours - they are very friendly.",
-          "Traditional skills are {2} {3} from generation to generation."
-        ],
-        "blanks": [
-          "get",
-          "on with",
-          "passed",
-          "down"
-        ],
-        "explanation": "get on with = hòa thuận với; pass down = truyền lại (quá khứ: passed down)."
-      },
-      {
-        "type": "flashcard",
-        "term": "garbage collector",
-        "ipa": "/ˈɡɑːbɪdʒ kəˈlektər/",
-        "meaning": "(n) người thu gom rác",
-        "image": "https://img.loigiaihay.com/picture/2024/0701/14-garbage-collector.jpg",
-        "example": "The <b>garbage collector</b> comes every Tuesday morning.",
-        "example_vi": "Người thu gom rác đến vào mỗi sáng thứ Ba."
-      },
-      {
-        "type": "audio",
-        "question": "Nghe và chọn nghĩa đúng của từ vừa nghe:",
-        "options": [
-          "(n) đồ gốm",
-          "(n) đặc sản địa phương",
-          "(n) thợ thủ công",
-          "(n) ngoại ô"
-        ],
-        "correct": 1,
-        "explanation": "speciality food = (n) đặc sản địa phương"
-      },
-      {
         "type": "mcq",
-        "question": "‘pottery’ nghĩa là?",
-        "options": [
-          "đồ gốm",
-          "dệt vải",
-          "thêu",
-          "chạm khắc gỗ"
-        ],
+        "question": "'pottery' nghĩa là?",
+        "options": ["đồ gốm", "dệt vải", "thêu", "chạm khắc gỗ"],
         "correct": 0,
         "explanation": "pottery = đồ gốm (làm từ đất sét)."
       },
       {
-        "type": "flashcard",
-        "term": "artisan",
-        "ipa": "/ˌɑːtɪˈzæn/",
-        "meaning": "(n) thợ thủ công",
-        "image": "https://img.loigiaihay.com/picture/2024/0701/18-artisan.jpg",
-        "example": "The <b>artisan</b> crafts beautiful handmade jewelry.",
-        "example_vi": "Người thợ thủ công chế tác những món trang sức thủ công đẹp."
-      },
-      {
-        "type": "audio",
-        "question": "Nghe và chọn nghĩa đúng của từ vừa nghe:",
-        "options": [
-          "(n) đèn lồng",
-          "(n) đồ gốm",
-          "(n) ngoại ô",
-          "(n) thợ thủ công"
-        ],
-        "correct": 0,
-        "explanation": "lantern = (n) đèn lồng"
-      },
-      {
         "type": "mcq",
-        "question": "Cụm ‘get on with’ có nghĩa là?",
-        "options": [
-          "hòa thuận với",
-          "tìm kiếm",
-          "chăm sóc",
-          "gợi nhớ về"
-        ],
+        "question": "Cụm 'get on with' có nghĩa là?",
+        "options": ["hòa thuận với", "tìm kiếm", "chăm sóc", "gợi nhớ về"],
         "correct": 0,
         "explanation": "get on with = có mối quan hệ tốt / hòa thuận với ai."
       },
       {
-        "type": "flashcard",
-        "term": "pottery",
-        "ipa": "/ˈpɒtəri/",
-        "meaning": "(n) đồ gốm",
-        "image": "https://img.loigiaihay.com/picture/2024/0701/24-pottery.jpg",
-        "example": "She collects antique <b>pottery</b> from different cultures.",
-        "example_vi": "Cô ấy sưu tầm đồ gốm cổ từ các nền văn hóa khác nhau."
+        "type": "mcq",
+        "question": "What does the word 'tradesperson' mean?",
+        "options": ["thợ thủ công", "người buôn bán", "nghệ nhân", "thợ điện"],
+        "correct": 1,
+        "explanation": "tradesperson = người buôn bán / thương nhân."
       },
       {
-        "type": "flashcard",
-        "term": "get on (well) with someone",
-        "ipa": "/ɡet ɒn (wel) wɪðˈsʌmwn/",
-        "meaning": "(phr.v) có mối quan hệ tốt với ai",
-        "image": "",
-        "example": "I <b>get on well with</b> my new colleagues.",
-        "example_vi": "Tôi hòa thuận tốt với các đồng nghiệp mới."
+        "type": "mcq",
+        "question": "A _____ puts out fires and rescues people from burning buildings.",
+        "options": ["police officer", "firefighter", "ambulance driver", "lifeguard"],
+        "correct": 1,
+        "explanation": "firefighter = lính cứu hỏa."
+      },
+      {
+        "type": "mcq",
+        "question": "'Weaving' is the process of making _____.",
+        "options": ["pottery", "fabric", "paper", "glass"],
+        "correct": 1,
+        "explanation": "weaving = dệt vải."
+      },
+      {
+        "type": "mcq",
+        "question": "The phrasal verb 'take care of' means _____.",
+        "options": ["chăm sóc", "tìm kiếm", "cắt giảm", "thành lập"],
+        "correct": 0,
+        "explanation": "take care of = chăm sóc."
+      },
+      {
+        "type": "mcq",
+        "question": "Which word has the stress on the SECOND syllable?",
+        "options": ["suburb", "artisan", "pottery", "garbage"],
+        "correct": 1,
+        "explanation": "artisan /ɑːˈtɪzæn/ - trọng âm rơi vào âm tiết thứ hai."
+      },
+      {
+        "type": "mcq",
+        "question": "A _____ collects rubbish from people's houses.",
+        "options": ["garbage collector", "delivery person", "cleaner", "gardener"],
+        "correct": 0,
+        "explanation": "garbage collector = người thu gom rác."
       }
     ],
     "exercises": [

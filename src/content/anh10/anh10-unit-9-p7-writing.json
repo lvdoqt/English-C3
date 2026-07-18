@@ -27,6 +27,128 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Which tense is mainly used for writing about someone who has died?",
+        "options": [
+          "Present Simple",
+          "Past Simple",
+          "Future Simple",
+          "Present Perfect"
+        ],
+        "correct": 1,
+        "explanation": "Past Simple được sử dụng chủ yếu khi viết về người đã qua đời."
+      },
+      {
+        "type": "mcq",
+        "question": "Which is the best opening sentence for a biography?",
+        "options": [
+          "He was nice.",
+          "I like him.",
+          "Nelson Mandela was born in South Africa in 1918.",
+          "This is about a person."
+        ],
+        "correct": 2,
+        "explanation": "Mở bài tiểu sử nên giới thiệu thông tin cơ bản như tên, nơi sinh, năm sinh."
+      },
+      {
+        "type": "mcq",
+        "question": "What should a biography introduction include?",
+        "options": [
+          "The person's favorite food",
+          "Who the person is and what they are known for",
+          "The weather on their birthday",
+          "What they ate for breakfast"
+        ],
+        "correct": 1,
+        "explanation": "Phần mở bài nên giới thiệu người đó là ai và nổi tiếng về điều gì."
+      },
+      {
+        "type": "mcq",
+        "question": "Which linking word shows contrast?",
+        "options": [
+          "Moreover",
+          "However",
+          "Furthermore",
+          "In addition"
+        ],
+        "correct": 1,
+        "explanation": "'However' (tuy nhiên) là linking word dùng để chỉ sự tương phản."
+      },
+      {
+        "type": "mcq",
+        "question": "In a biography, what should the body paragraphs describe?",
+        "options": [
+          "The writer's opinion only",
+          "Early life, career, achievements, and challenges",
+          "Future predictions",
+          "A summary of the book"
+        ],
+        "correct": 1,
+        "explanation": "Thân bài nên mô tả thời thơ ấu, sự nghiệp, thành tựu và thử thách đã vượt qua."
+      },
+      {
+        "type": "mcq",
+        "question": "Which time expression is appropriate for a biography?",
+        "options": [
+          "At the moment",
+          "In 1990",
+          "Nowadays",
+          "Right now"
+        ],
+        "correct": 1,
+        "explanation": "'In 1990' là cụm từ chỉ thời gian phù hợp khi viết tiểu sử về quá khứ."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: 'Despite _____ many difficulties, she never gave up.'",
+        "options": [
+          "face",
+          "faced",
+          "facing",
+          "to face"
+        ],
+        "correct": 2,
+        "explanation": "'Despite + V-ing' (mặc dù) là cấu trúc đúng: 'Despite facing many difficulties'."
+      },
+      {
+        "type": "mcq",
+        "question": "Which word is a descriptive adjective for a biography?",
+        "options": [
+          "Quickly",
+          "Remarkable",
+          "Slowly",
+          "Carefully"
+        ],
+        "correct": 1,
+        "explanation": "'Remarkable' (xuất sắc, đáng chú ý) là tính từ mô tả tích cực trong tiểu sử."
+      },
+      {
+        "type": "mcq",
+        "question": "What should the conclusion of a biography include?",
+        "options": [
+          "The person's phone number",
+          "The person's legacy and impact",
+          "A new topic",
+          "What the person ate"
+        ],
+        "correct": 1,
+        "explanation": "Kết bài nên nói về di sản và ảnh hưởng của người đó."
+      },
+      {
+        "type": "mcq",
+        "question": "Which linking word shows sequence?",
+        "options": [
+          "However",
+          "Therefore",
+          "First",
+          "Because"
+        ],
+        "correct": 2,
+        "explanation": "'First' (đầu tiên) là linking word chỉ trình tự thời gian, thường dùng trong tiểu sử."
+      }
+    ],
     "exercises": [
       {
         "id": "p7-ex1",

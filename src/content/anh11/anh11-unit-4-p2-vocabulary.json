@@ -23,6 +23,128 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Which word means 'người tiên phong'?",
+        "options": [
+          "achievement",
+          "pioneer",
+          "legacy",
+          "contribution"
+        ],
+        "correct": 1,
+        "explanation": "'Pioneer' nghĩa là người tiên phong, người đầu tiên làm điều gì đó."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: 'His _____ to the community was recognized with an award.'",
+        "options": [
+          "contribute",
+          "contribution",
+          "contributing",
+          "contributor"
+        ],
+        "correct": 1,
+        "explanation": "'Contribution' (danh từ) nghĩa là sự đóng góp, là từ đúng trong câu này."
+      },
+      {
+        "type": "mcq",
+        "question": "What is a synonym for 'determined'?",
+        "options": [
+          "Lazy",
+          "Resolute",
+          "Uncertain",
+          "Hesitant"
+        ],
+        "correct": 1,
+        "explanation": "'Resolute' là từ đồng nghĩa với 'determined', nghĩa là quyết tâm, kiên quyết."
+      },
+      {
+        "type": "mcq",
+        "question": "Which word best completes: 'Steve Jobs was a _____ leader who predicted future technology trends.'",
+        "options": [
+          "vision",
+          "visionary",
+          "visible",
+          "visual"
+        ],
+        "correct": 1,
+        "explanation": "'Visionary' (tính từ) nghĩa là có tầm nhìn xa trông rộng."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'legacy' mean?",
+        "options": [
+          "Di sản",
+          "Thành tựu",
+          "Cuộc đời",
+          "Khó khăn"
+        ],
+        "correct": 0,
+        "explanation": "'Legacy' nghĩa là di sản, những gì một người để lại cho thế hệ sau."
+      },
+      {
+        "type": "mcq",
+        "question": "Choose the correct word: 'She showed great _____ in achieving her goals.'",
+        "options": [
+          "determine",
+          "determined",
+          "determination",
+          "determining"
+        ],
+        "correct": 2,
+        "explanation": "'Determination' (danh từ) nghĩa là sự quyết tâm, phù hợp với câu này."
+      },
+      {
+        "type": "mcq",
+        "question": "Which word means 'có ảnh hưởng'?",
+        "options": [
+          "influential",
+          "influence",
+          "influencing",
+          "influenced"
+        ],
+        "correct": 0,
+        "explanation": "'Influential' (tính từ) nghĩa là có ảnh hưởng lớn."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: 'Nelson Mandela's _____ for freedom lasted 27 years in prison.'",
+        "options": [
+          "struggle",
+          "struggling",
+          "struggled",
+          "struggles"
+        ],
+        "correct": 0,
+        "explanation": "'Struggle' (danh từ) nghĩa là cuộc đấu tranh, phù hợp với ngữ cảnh."
+      },
+      {
+        "type": "mcq",
+        "question": "What is a 'biography'?",
+        "options": [
+          "A story about animals",
+          "A story about someone's life",
+          "A science textbook",
+          "A fictional novel"
+        ],
+        "correct": 1,
+        "explanation": "'Biography' là tiểu sử, câu chuyện kể về cuộc đời của một người có thật."
+      },
+      {
+        "type": "mcq",
+        "question": "Choose the correct form: 'She was _____ to helping the poor throughout her life.'",
+        "options": [
+          "devote",
+          "devoted",
+          "devoting",
+          "devotion"
+        ],
+        "correct": 1,
+        "explanation": "'Devoted' (tính từ) nghĩa là tận tụy, hết lòng, đi với giới từ 'to'."
+      }
+    ],
     "exercises": [
       {
         "id": "p2-ex1",

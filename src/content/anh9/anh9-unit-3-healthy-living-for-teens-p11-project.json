@@ -13,6 +13,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "What is the first step of the project?",
+        "options": ["make a poster", "choose your campaign focus", "present", "write a report"],
+        "correct": 1,
+        "explanation": "Step 1: Choose your campaign focus."
+      },
+      {
+        "type": "mcq",
+        "question": "Which is NOT a suggested campaign focus?",
+        "options": ["healthy eating", "physical activity", "learning English", "mental health"],
+        "correct": 2,
+        "explanation": "Learning English is not a suggested campaign focus."
+      },
+      {
+        "type": "mcq",
+        "question": "What should your campaign have besides a name?",
+        "options": ["a logo", "a slogan", "a mascot", "a song"],
+        "correct": 1,
+        "explanation": "The campaign should have a name and a slogan."
+      },
+      {
+        "type": "mcq",
+        "question": "The sample campaign 'Eat Smart, Live Strong' focuses on _____.",
+        "options": ["physical activity", "healthy eating habits", "mental health", "sleep hygiene"],
+        "correct": 1,
+        "explanation": "'Eat Smart, Live Strong' focuses on healthy eating habits."
+      },
+      {
+        "type": "mcq",
+        "question": "What is the slogan of the sample campaign?",
+        "options": ["Move more, stress less", "You are what you eat", "Sleep well, live well", "Get moving"],
+        "correct": 1,
+        "explanation": "The slogan is 'You are what you eat!'"
+      },
+      {
+        "type": "mcq",
+        "question": "What activity is suggested in the sample campaign?",
+        "options": ["marathon", "poster competition", "swimming contest", "cooking class"],
+        "correct": 1,
+        "explanation": "A poster competition about healthy food is suggested."
+      },
+      {
+        "type": "mcq",
+        "question": "What result does the sample campaign hope to achieve?",
+        "options": ["reduce junk food by 30%", "increase test scores", "build a new gym", "hire more teachers"],
+        "correct": 0,
+        "explanation": "They hope to reduce junk food consumption by 30% in one month."
+      },
+      {
+        "type": "mcq",
+        "question": "The project presentation should include: Introduction, Problem, Activities, Expected results, and _____.",
+        "options": ["Budget", "Conclusion", "Timeline", "Q&A"],
+        "correct": 1,
+        "explanation": "The presentation ends with a conclusion and call for action."
+      },
+      {
+        "type": "mcq",
+        "question": "The essay asks students to write about their campaign including name, focus, activities, and _____.",
+        "options": ["budget", "expected results", "timeline", "team members"],
+        "correct": 1,
+        "explanation": "The essay should include expected results."
+      },
+      {
+        "type": "mcq",
+        "question": "The sample campaign invites students to join by saying: 'If you care about your health, you _____ join.'",
+        "options": ["can", "may", "should", "must"],
+        "correct": 2,
+        "explanation": "'You should join' is used to encourage participation."
+      }
+    ],
     "exercises": [
       {
         "id": "proj-essay1",

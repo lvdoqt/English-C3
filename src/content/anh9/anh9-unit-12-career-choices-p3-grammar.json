@@ -17,6 +17,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "_____ he is young, he is very talented.",
+        "options": ["Although", "Despite", "Because", "So"],
+        "correct": 0,
+        "explanation": "although + clause (mệnh đề): 'Although he is young' — mặc dù anh ấy còn trẻ."
+      },
+      {
+        "type": "mcq",
+        "question": "He is _____ smart that he can solve any problem.",
+        "options": ["so", "such", "very", "too"],
+        "correct": 0,
+        "explanation": "so + adj + that: 'so smart that' — quá thông minh đến nỗi."
+      },
+      {
+        "type": "mcq",
+        "question": "I chose this career _____ I love helping people.",
+        "options": ["although", "despite", "because", "so"],
+        "correct": 2,
+        "explanation": "because + clause (lý do): because I love helping people."
+      },
+      {
+        "type": "mcq",
+        "question": "_____ the rain, we went out.",
+        "options": ["Although", "Despite", "Because", "So"],
+        "correct": 1,
+        "explanation": "despite + N: despite the rain = mặc dù trời mưa."
+      },
+      {
+        "type": "mcq",
+        "question": "It was _____ a difficult test that no one passed.",
+        "options": ["so", "such", "very", "too"],
+        "correct": 1,
+        "explanation": "such + a/an + adj + N + that: 'such a difficult test that'."
+      },
+      {
+        "type": "mcq",
+        "question": "I was late _____ the traffic.",
+        "options": ["although", "despite", "because", "because of"],
+        "correct": 3,
+        "explanation": "because of + N: because of the traffic = vì tắc đường."
+      },
+      {
+        "type": "mcq",
+        "question": "_____ being tired, she continued working.",
+        "options": ["Although", "Despite", "Because", "So"],
+        "correct": 1,
+        "explanation": "despite + V-ing: Despite being tired = mặc dù mệt mỏi."
+      },
+      {
+        "type": "mcq",
+        "question": "_____ he studied hard, he passed the exam.",
+        "options": ["Although", "Despite", "Because", "Such"],
+        "correct": 2,
+        "explanation": "because + clause: because he studied hard = vì anh ấy học chăm chỉ."
+      },
+      {
+        "type": "mcq",
+        "question": "She works _____ hard that she always succeeds.",
+        "options": ["so", "such", "very", "too"],
+        "correct": 0,
+        "explanation": "so + adv + that: 'so hard that' — chăm chỉ đến nỗi."
+      },
+      {
+        "type": "mcq",
+        "question": "_____ his hard work, he succeeded.",
+        "options": ["Although", "Despite", "Because", "Because of"],
+        "correct": 3,
+        "explanation": "because of + N: because of his hard work = nhờ làm việc chăm chỉ."
+      }
+    ],
     "exercises": [
       {
         "id": "gr-mcq1",

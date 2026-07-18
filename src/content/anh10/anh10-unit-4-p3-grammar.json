@@ -23,6 +23,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Complete: 'She _____ a book when I called her.'",
+        "options": ["read", "was reading", "reads", "is reading"],
+        "correct": 1,
+        "explanation": "Dùng Past Continuous (was reading) cho hành động đang diễn ra khi có hành động khác xen vào."
+      },
+      {
+        "type": "mcq",
+        "question": "Choose: 'While they _____ dinner, the lights went out.'",
+        "options": ["have", "had", "were having", "are having"],
+        "correct": 2,
+        "explanation": "'While' + Past Continuous (were having) diễn tả hành động đang diễn ra."
+      },
+      {
+        "type": "mcq",
+        "question": "Marie Curie _____ two Nobel Prizes in her lifetime.",
+        "options": ["wins", "won", "was winning", "is winning"],
+        "correct": 1,
+        "explanation": "Dùng Past Simple (won) vì đây là hành động hoàn thành trong quá khứ."
+      },
+      {
+        "type": "mcq",
+        "question": "What _____ at 8pm yesterday?",
+        "options": ["did you do", "were you doing", "do you do", "are you doing"],
+        "correct": 1,
+        "explanation": "Dùng Past Continuous để hỏi về hành động đang diễn ra tại thời điểm cụ thể."
+      },
+      {
+        "type": "mcq",
+        "question": "He _____ his homework, then _____ TV.",
+        "options": ["finished / watched", "was finishing / was watching", "finishes / watches", "is finishing / is watching"],
+        "correct": 0,
+        "explanation": "Past Simple cho chuỗi hành động liên tiếp trong quá khứ."
+      },
+      {
+        "type": "mcq",
+        "question": "When I _____ home, my family _____ dinner.",
+        "options": ["arrived / had", "arrived / were having", "was arriving / had", "was arriving / were having"],
+        "correct": 1,
+        "explanation": "When + Past Simple (arrived), Past Continuous (were having) - hành động ngắn xen vào hành động dài."
+      },
+      {
+        "type": "mcq",
+        "question": "Which signal word is typically used with Past Continuous?",
+        "options": ["Yesterday", "Last week", "While", "Ago"],
+        "correct": 2,
+        "explanation": "'While' thường được dùng với Past Continuous để chỉ hành động đang diễn ra."
+      },
+      {
+        "type": "mcq",
+        "question": "They _____ football when it started to rain.",
+        "options": ["played", "were playing", "play", "are playing"],
+        "correct": 1,
+        "explanation": "Past Continuous (were playing) cho hành động đang diễn ra thì có việc khác xen vào."
+      },
+      {
+        "type": "mcq",
+        "question": "I _____ him at the party last night.",
+        "options": ["see", "saw", "was seeing", "am seeing"],
+        "correct": 1,
+        "explanation": "Past Simple (saw) với thời gian xác định 'last night'."
+      },
+      {
+        "type": "mcq",
+        "question": "At this time yesterday, we _____ for our exam.",
+        "options": ["studied", "were studying", "study", "are studying"],
+        "correct": 1,
+        "explanation": "Past Continuous với 'at this time yesterday' - thời điểm cụ thể trong quá khứ."
+      }
+    ],
     "exercises": [
       {
         "id": "p3-ex1",

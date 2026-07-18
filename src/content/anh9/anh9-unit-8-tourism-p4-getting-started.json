@@ -13,6 +13,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "What are Mai and Tom planning?",
+        "options": ["A business trip", "A summer trip", "A school trip", "A weekend trip"],
+        "correct": 1,
+        "explanation": "They are planning a summer trip to Da Nang."
+      },
+      {
+        "type": "mcq",
+        "question": "What does Tom say about the beaches in Da Nang?",
+        "options": ["They are crowded", "They are clean and peaceful", "They are expensive", "They are far"],
+        "correct": 1,
+        "explanation": "Tom says Da Nang has beaches which are clean and peaceful."
+      },
+      {
+        "type": "mcq",
+        "question": "How were the hotels Mai stayed at in Da Nang?",
+        "options": ["Expensive", "Comfortable", "Small", "Noisy"],
+        "correct": 1,
+        "explanation": "Mai says the hotels that we stayed at were very comfortable."
+      },
+      {
+        "type": "mcq",
+        "question": "What does Tom love that is fresh from the sea?",
+        "options": ["Vegetables", "Fruit", "Seafood", "Bread"],
+        "correct": 2,
+        "explanation": "Tom loves seafood which is fresh from the sea."
+      },
+      {
+        "type": "mcq",
+        "question": "Which relative pronoun is used in: 'Da Nang has many restaurants _____ serve delicious seafood'?",
+        "options": ["who", "which", "that", "where"],
+        "correct": 2,
+        "explanation": "Cả 'which' và 'that' đều đúng, nhưng 'that' là phổ biến nhất ở đây."
+      },
+      {
+        "type": "mcq",
+        "question": "Where can they visit in Da Nang for amazing views?",
+        "options": ["Dragon Bridge", "Ba Na Hills", "My Khe Beach", "Son Tra Peninsula"],
+        "correct": 1,
+        "explanation": "Mai suggests visiting Ba Na Hills, where there are amazing views."
+      },
+      {
+        "type": "mcq",
+        "question": "What feature does Mai want the hotel to have?",
+        "options": ["A gym", "A swimming pool", "Free WiFi", "A restaurant"],
+        "correct": 1,
+        "explanation": "Mai says 'I'll book a hotel which has a swimming pool.'"
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'explore' mean in Vietnamese?",
+        "options": ["thư giãn", "khám phá", "mua sắm", "nghỉ ngơi"],
+        "correct": 1,
+        "explanation": "explore = khám phá."
+      },
+      {
+        "type": "mcq",
+        "question": "When do they plan to travel?",
+        "options": ["June", "July", "August", "September"],
+        "correct": 2,
+        "explanation": "Tom suggests the first week of August."
+      },
+      {
+        "type": "mcq",
+        "question": "Which sentence uses a relative pronoun for place?",
+        "options": ["The hotel which has a pool", "The person who is friendly", "The day when we go", "The food which is fresh"],
+        "correct": 0,
+        "explanation": "'The hotel which has a pool' dùng 'which' cho nơi chốn (hotel)."
+      }
+    ],
     "exercises": [
       {
         "id": "gs-mcq1",

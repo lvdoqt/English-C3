@@ -27,6 +27,128 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "What reading skill involves reading quickly to get the main idea?",
+        "options": [
+          "Scanning",
+          "Skimming",
+          "Inferring",
+          "Summarizing"
+        ],
+        "correct": 1,
+        "explanation": "Skimming là kỹ năng đọc lướt để nắm ý chính của bài viết."
+      },
+      {
+        "type": "mcq",
+        "question": "According to the reading text, where was Marie Curie born?",
+        "options": [
+          "Paris, France",
+          "Warsaw, Poland",
+          "London, England",
+          "Berlin, Germany"
+        ],
+        "correct": 1,
+        "explanation": "Bài viết nói rõ: 'Marie Curie was born Maria Sklodowska in Warsaw, Poland, on November 7, 1867.'"
+      },
+      {
+        "type": "mcq",
+        "question": "What did Marie and Pierre Curie discover in 1898?",
+        "options": [
+          "Tia X",
+          "Polonium và radium",
+          "Uranium",
+          "Điện"
+        ],
+        "correct": 1,
+        "explanation": "Bài viết nói: 'the Curies discovered two new radioactive elements: polonium and radium.'"
+      },
+      {
+        "type": "mcq",
+        "question": "What happened to Pierre Curie in 1906?",
+        "options": [
+          "Ông giành giải Nobel",
+          "Ông qua đời trong một tai nạn",
+          "Ông nghỉ hưu",
+          "Ông chuyển đến nước khác"
+        ],
+        "correct": 1,
+        "explanation": "Bài viết nói: 'Tragedy struck in 1906 when Pierre was killed in a street accident.'"
+      },
+      {
+        "type": "mcq",
+        "question": "Where did Steve Jobs and Wozniak found Apple?",
+        "options": [
+          "Trong trường đại học",
+          "Trong văn phòng",
+          "Trong garage nhà bố mẹ Jobs",
+          "Trong nhà máy"
+        ],
+        "correct": 2,
+        "explanation": "Bài viết: 'Steve Jobs and Steve Wozniak founded Apple in Jobs' parents' garage.'"
+      },
+      {
+        "type": "mcq",
+        "question": "How long was Nelson Mandela imprisoned?",
+        "options": [
+          "17 năm",
+          "20 năm",
+          "27 năm",
+          "30 năm"
+        ],
+        "correct": 2,
+        "explanation": "Bài viết: 'Mandela spent 27 years in prison, mostly on Robben Island.'"
+      },
+      {
+        "type": "mcq",
+        "question": "What can be inferred about Marie Curie's life in Paris as a student?",
+        "options": [
+          "Cô sống thoải mái",
+          "Cô gặp khó khăn về tài chính",
+          "Cô có nhiều bạn",
+          "Cô không học hành chăm chỉ"
+        ],
+        "correct": 1,
+        "explanation": "Bài viết mô tả: 'She lived in a tiny, cold attic room and often went hungry to save money.'"
+      },
+      {
+        "type": "mcq",
+        "question": "What is the main purpose of a biography text?",
+        "options": [
+          "Dạy ngữ pháp",
+          "Mô tả cuộc đời và thành tựu của ai đó",
+          "Bán sản phẩm",
+          "Chỉ đường"
+        ],
+        "correct": 1,
+        "explanation": "Mục đích chính của tiểu sử là kể về cuộc đời và thành tựu của một người."
+      },
+      {
+        "type": "mcq",
+        "question": "What quality is common among Marie Curie, Steve Jobs, and Nelson Mandela?",
+        "options": [
+          "Sự giàu có",
+          "Sự quyết tâm",
+          "Sự nổi tiếng",
+          "Tuổi trẻ"
+        ],
+        "correct": 1,
+        "explanation": "Cả ba người đều thể hiện sự quyết tâm (determination) vượt qua nghịch cảnh."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'exceptional' mean in the reading passage about Marie Curie?",
+        "options": [
+          "Trung bình",
+          "Bình thường",
+          "Xuất sắc",
+          "Khó khăn"
+        ],
+        "correct": 2,
+        "explanation": "'Exceptional intelligence' nghĩa là trí thông minh xuất sắc, vượt trội."
+      }
+    ],
     "exercises": [
       {
         "id": "p4-ex1",

@@ -23,6 +23,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "What is a 'biography'?",
+        "options": ["Một câu chuyện về động vật", "Tiểu sử của một người", "Một cuốn sách khoa học", "Một bài thơ"],
+        "correct": 1,
+        "explanation": "'Biography' là tiểu sử, câu chuyện về cuộc đời của ai đó."
+      },
+      {
+        "type": "mcq",
+        "question": "Choose the synonym of 'determined':",
+        "options": ["lazy", "resolute", "careless", "weak"],
+        "correct": 1,
+        "explanation": "'Resolute' (kiên quyết) là từ đồng nghĩa với 'determined' (quyết tâm)."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'pioneer' mean?",
+        "options": ["Người đi sau", "Người tiên phong", "Người thất bại", "Người lười biếng"],
+        "correct": 1,
+        "explanation": "'Pioneer' là người tiên phong, người đầu tiên làm điều gì đó."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: 'His _____ to science earned him international recognition.'",
+        "options": ["contribute", "contribution", "contributing", "contributor"],
+        "correct": 1,
+        "explanation": "'Contribution' (danh từ - sự đóng góp) là từ đúng trong câu này."
+      },
+      {
+        "type": "mcq",
+        "question": "The word 'legacy' refers to:",
+        "options": ["Tài sản hiện tại", "Di sản để lại", "Công việc hiện tại", "Kế hoạch tương lai"],
+        "correct": 1,
+        "explanation": "'Legacy' là di sản, những gì một người để lại cho thế hệ sau."
+      },
+      {
+        "type": "mcq",
+        "question": "Which word means 'có tầm nhìn xa' in Vietnamese?",
+        "options": ["vision", "visionary", "visible", "visual"],
+        "correct": 1,
+        "explanation": "'Visionary' (tính từ) nghĩa là có tầm nhìn xa trông rộng."
+      },
+      {
+        "type": "mcq",
+        "question": "Choose the correct form: 'She was completely _____ to her work.'",
+        "options": ["devote", "devoted", "devoting", "devotion"],
+        "correct": 1,
+        "explanation": "'Devoted' (tính từ - tận tụy) là dạng đúng trong câu này."
+      },
+      {
+        "type": "mcq",
+        "question": "What is the noun form of 'achieve'?",
+        "options": ["achievable", "achievement", "achieving", "achiever"],
+        "correct": 1,
+        "explanation": "'Achievement' (danh từ) nghĩa là thành tựu."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'courageous' mean?",
+        "options": ["hèn nhát", "dũng cảm", "lười biếng", "thờ ơ"],
+        "correct": 1,
+        "explanation": "'Courageous' (tính từ) nghĩa là dũng cảm, can đảm."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: 'She _____ (struggle) to overcome her illness but never gave up.'",
+        "options": ["struggle", "struggled", "struggling", "struggles"],
+        "correct": 1,
+        "explanation": "'Struggled' (quá khứ đơn) là dạng đúng, nghĩa là cô ấy đã đấu tranh."
+      }
+    ],
     "exercises": [
       {
         "id": "p2-ex1",

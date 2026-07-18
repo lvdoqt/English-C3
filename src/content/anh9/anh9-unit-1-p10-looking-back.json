@@ -13,6 +13,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Which is the correct structure: 'I don't know _____'?",
+        "options": ["why to do", "what to do", "what doing", "what done"],
+        "correct": 1,
+        "explanation": "'what to do' là cấu trúc Wh-word + to-infinitive đúng."
+      },
+      {
+        "type": "mcq",
+        "question": "The phrasal verb 'cut down on' means _____.",
+        "options": ["chặt cây", "cắt giảm", "ngừng", "phá hủy"],
+        "correct": 1,
+        "explanation": "cut down on = cắt giảm."
+      },
+      {
+        "type": "mcq",
+        "question": "A _____ is a person who makes or mends wooden objects.",
+        "options": ["tradesperson", "carpenter", "electrician", "mechanic"],
+        "correct": 1,
+        "explanation": "carpenter = thợ mộc."
+      },
+      {
+        "type": "mcq",
+        "question": "The phrase 'look forward to' means _____.",
+        "options": ["mong đợi", "tìm kiếm", "nhìn về phía trước", "chăm sóc"],
+        "correct": 0,
+        "explanation": "look forward to = mong đợi (một điều gì đó)."
+      },
+      {
+        "type": "mcq",
+        "question": "Which verb cannot be followed by 'Wh-word + to-infinitive'?",
+        "options": ["know", "tell", "eat", "learn"],
+        "correct": 2,
+        "explanation": "'Eat' là động từ hành động, không dùng với cấu trúc Wh-word + to-infinitive."
+      },
+      {
+        "type": "mcq",
+        "question": "Conical hat making is a traditional _____ in Viet Nam.",
+        "options": ["handicraft", "dish", "dance", "song"],
+        "correct": 0,
+        "explanation": "conical hat making = làm nón lá (một nghề thủ công truyền thống)."
+      },
+      {
+        "type": "mcq",
+        "question": "The phrasal verb 'turn down' means _____.",
+        "options": ["bật lên", "từ chối", "xây dựng", "lật đổ"],
+        "correct": 1,
+        "explanation": "turn down = từ chối."
+      },
+      {
+        "type": "mcq",
+        "question": "Which word is NOT a community helper?",
+        "options": ["nurse", "postman", "artisan", "tradesperson"],
+        "correct": 2,
+        "explanation": "artisan = nghệ nhân (thuộc nhóm handicraft, không phải community helper)."
+      },
+      {
+        "type": "mcq",
+        "question": "'Find out' means to _____.",
+        "options": ["discover or learn something", "lose something", "hide something", "buy something"],
+        "correct": 0,
+        "explanation": "find out = tìm ra, khám phá."
+      },
+      {
+        "type": "mcq",
+        "question": "Which is a traditional handicraft?",
+        "options": ["smartphone", "embroidery", "computer", "television"],
+        "correct": 1,
+        "explanation": "embroidery = thêu (một nghề thủ công truyền thống)."
+      }
+    ],
     "exercises": [
       {
         "id": "lb-mcq1",

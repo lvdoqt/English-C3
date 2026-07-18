@@ -27,6 +27,18 @@
         }
       ]
     },
+    "practice": [
+      {"type":"mcq","question":"When was Steve Jobs born?","options":["1955","1965","1976","1985"],"correct":0,"explanation":"Bài nghe nói: 'Steve Jobs was born on February 24, 1955.'"},
+      {"type":"mcq","question":"Where did Jobs and Wozniak found Apple?","options":["Trong trường đại học","Trong văn phòng","Trong gara của bố mẹ Jobs","Trong nhà máy"],"correct":2,"explanation":"Bài nghe: 'he co-founded Apple... in his parents' garage.'"},
+      {"type":"mcq","question":"What happened to Steve Jobs in 1985?","options":["Ông thành lập Apple","Ông bị buộc rời khỏi Apple","Ông qua đời","Ông trở thành CEO"],"correct":1,"explanation":"'In 1985, after a power struggle... he was forced to leave the company.'"},
+      {"type":"mcq","question":"Which company did Jobs buy that produced Toy Story?","options":["Disney","Pixar","NeXT","Apple"],"correct":1,"explanation":"Bài nghe: 'He bought Pixar Animation Studios, which later produced hit movies like Toy Story.'"},
+      {"type":"mcq","question":"When did Jobs return to Apple?","options":["1985","1990","1997","2005"],"correct":2,"explanation":"'In 1997, Apple was struggling and asked Jobs to return.'"},
+      {"type":"mcq","question":"Which product is NOT mentioned in the listening?","options":["iPhone","iPad","Apple Watch","iPod"],"correct":2,"explanation":"Bài nghe đề cập iMac, iPod, iPhone, iPad nhưng không đề cập Apple Watch."},
+      {"type":"mcq","question":"What was Steve Jobs known for?","options":["Lười biếng","Cầu toàn và chú ý đến chi tiết","Dễ bỏ cuộc","Tránh thử thách"],"correct":1,"explanation":"'Jobs was known for his perfectionism and attention to detail.'"},
+      {"type":"mcq","question":"What is Jobs' famous quote?","options":["Think different","Stay hungry, stay foolish","Just do it","Be yourself"],"correct":1,"explanation":"Bài nghe: 'His famous quote, Stay hungry, stay foolish.'"},
+      {"type":"mcq","question":"How old was Steve Jobs when he died?","options":["50","56","60","65"],"correct":1,"explanation":"'Steve Jobs died... at the age of 56.'"},
+      {"type":"mcq","question":"What did Jobs believe about technology?","options":["Nên phức tạp","Nên đẹp và dễ sử dụng","Nên đắt tiền","Nên khó học"],"correct":1,"explanation":"'He believed that technology should be beautiful and easy to use.'"}
+    ],
     "exercises": [
       {
         "id": "p6-ex1",

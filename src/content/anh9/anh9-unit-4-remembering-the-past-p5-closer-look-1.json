@@ -17,6 +17,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Which word has stress on the FIRST syllable?",
+        "options": ["tradition", "nostalgia", "memory", "historic"],
+        "correct": 2,
+        "explanation": "memory → ME-mory, trọng âm rơi vào âm tiết thứ nhất."
+      },
+      {
+        "type": "mcq",
+        "question": "Our cultural _____ includes traditions and customs from the past.",
+        "options": ["heritage", "memory", "youth", "future"],
+        "correct": 0,
+        "explanation": "heritage = di sản."
+      },
+      {
+        "type": "mcq",
+        "question": "The word 'nostalgia' has stress on which syllable?",
+        "options": ["First", "Second", "Third"],
+        "correct": 1,
+        "explanation": "nostalgia → nos-TAL-gia, trọng âm rơi vào âm tiết thứ hai."
+      },
+      {
+        "type": "mcq",
+        "question": "A _____ is a custom passed down through generations.",
+        "options": ["tradition", "memory", "feeling", "thought"],
+        "correct": 0,
+        "explanation": "tradition = truyền thống."
+      },
+      {
+        "type": "mcq",
+        "question": "The word 'ancient' means _____.",
+        "options": ["hiện đại", "cổ đại", "mới mẻ", "trẻ trung"],
+        "correct": 1,
+        "explanation": "ancient = cổ đại."
+      },
+      {
+        "type": "mcq",
+        "question": "The stress in 'generation' falls on which syllable?",
+        "options": ["First", "Second", "Third", "Fourth"],
+        "correct": 2,
+        "explanation": "generation → ge-ne-RA-tion, trọng âm rơi vào âm tiết thứ ba."
+      },
+      {
+        "type": "mcq",
+        "question": "A _____ is an object or building from the past that is historically important.",
+        "options": ["monument", "tradition", "memory", "feeling"],
+        "correct": 0,
+        "explanation": "monument = tượng đài, di tích."
+      },
+      {
+        "type": "mcq",
+        "question": "Which word means 'thuộc về lịch sử'?",
+        "options": ["historical", "ancient", "modern", "youthful"],
+        "correct": 0,
+        "explanation": "historical = thuộc về lịch sử."
+      },
+      {
+        "type": "mcq",
+        "question": "The stress rule for words ending in '-ion' is: stress falls on the syllable _____.",
+        "options": ["first", "before '-ion'", "last", "second"],
+        "correct": 1,
+        "explanation": "Words ending in -ion have stress on the syllable before -ion."
+      },
+      {
+        "type": "mcq",
+        "question": "A person who preserves history is called a _____.",
+        "options": ["preservationist", "teacher", "doctor", "engineer"],
+        "correct": 0,
+        "explanation": "preservationist = người bảo tồn."
+      }
+    ],
     "exercises": [
       {
         "id": "acl1-mcq1",

@@ -27,6 +27,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Which reading skill involves looking for specific information like dates or names?",
+        "options": ["Skimming", "Scanning", "Inferring", "Summarizing"],
+        "correct": 1,
+        "explanation": "Scanning là kỹ năng tìm thông tin cụ thể như ngày tháng, tên riêng."
+      },
+      {
+        "type": "mcq",
+        "question": "When did Marie Curie win her first Nobel Prize?",
+        "options": ["1898", "1903", "1906", "1911"],
+        "correct": 1,
+        "explanation": "Marie Curie giành giải Nobel Vật lý năm 1903 cùng Pierre Curie và Henri Becquerel."
+      },
+      {
+        "type": "mcq",
+        "question": "What did Steve Jobs co-found in 1976?",
+        "options": ["Microsoft", "Apple", "Google", "Amazon"],
+        "correct": 1,
+        "explanation": "Steve Jobs đồng sáng lập Apple Computer với Steve Wozniak năm 1976."
+      },
+      {
+        "type": "mcq",
+        "question": "How long was Nelson Mandela imprisoned?",
+        "options": ["17 years", "20 years", "27 years", "30 years"],
+        "correct": 2,
+        "explanation": "Nelson Mandela bị tù 27 năm, chủ yếu ở đảo Robben."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'skimming' mean in reading?",
+        "options": ["Đọc chi tiết từng từ", "Đọc lướt để nắm ý chính", "Đọc và dịch từng câu", "Đọc to thành tiếng"],
+        "correct": 1,
+        "explanation": "Skimming là đọc lướt để nắm ý chính của bài."
+      },
+      {
+        "type": "mcq",
+        "question": "According to the text, what made Marie Curie's life difficult as a student in Paris?",
+        "options": ["She didn't like studying", "She lived in poverty and often went hungry", "She had too many friends", "She failed her exams"],
+        "correct": 1,
+        "explanation": "Bài đọc nói cô sống trong căn gác nhỏ lạnh lẽo và thường xuyên nhịn đói để tiết kiệm tiền."
+      },
+      {
+        "type": "mcq",
+        "question": "Which product did Steve Jobs NOT develop?",
+        "options": ["iMac", "iPhone", "Microsoft Windows", "iPad"],
+        "correct": 2,
+        "explanation": "Microsoft Windows là sản phẩm của Microsoft, không phải của Apple."
+      },
+      {
+        "type": "mcq",
+        "question": "What is the main idea of a biography of Nelson Mandela?",
+        "options": ["Ông là tổng thống Nam Phi", "Ông đấu tranh chống apartheid và đề cao sự tha thứ", "Ông giàu có", "Ông sống ở Mỹ"],
+        "correct": 1,
+        "explanation": "Ý chính là Mandela đấu tranh chống apartheid và đề cao sự tha thứ, hòa giải."
+      },
+      {
+        "type": "mcq",
+        "question": "Which reading skill helps identify the main idea of a paragraph?",
+        "options": ["Scanning", "Skimming", "Translating", "Memorizing"],
+        "correct": 1,
+        "explanation": "Skimming giúp xác định ý chính của đoạn văn hoặc bài đọc."
+      },
+      {
+        "type": "mcq",
+        "question": "The word 'exceptional' in the Marie Curie text means:",
+        "options": ["bình thường", "xuất sắc, đặc biệt", "tồi tệ", "trung bình"],
+        "correct": 1,
+        "explanation": "'Exceptional' nghĩa là xuất sắc, vượt trội so với bình thường."
+      }
+    ],
     "exercises": [
       {
         "id": "p4-ex1",

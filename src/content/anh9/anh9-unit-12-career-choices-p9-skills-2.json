@@ -13,6 +13,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "What career does Minh want to pursue according to the listening?",
+        "options": ["Software developer", "Doctor", "Teacher", "Pilot"],
+        "correct": 0,
+        "explanation": "Minh wants to become a software engineer/developer."
+      },
+      {
+        "type": "mcq",
+        "question": "What skill does Minh need for his career?",
+        "options": ["Cooking", "Problem-solving", "Driving", "Singing"],
+        "correct": 1,
+        "explanation": "Minh needs problem-solving skills (kỹ năng giải quyết vấn đề)."
+      },
+      {
+        "type": "mcq",
+        "question": "Why does Lan choose a career in medicine?",
+        "options": ["Because of high salary", "Because she loves helping people", "Because it's easy", "Because her parents forced her"],
+        "correct": 1,
+        "explanation": "Lan loves helping people, so she chose medicine."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: 'I want to become a designer _____ I love creativity.'",
+        "options": ["although", "despite", "because", "so"],
+        "correct": 2,
+        "explanation": "because + clause gives the reason (lý do)."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: '_____ the field is competitive, I believe I can succeed.'",
+        "options": ["Although", "Despite", "Because", "So"],
+        "correct": 0,
+        "explanation": "Although + clause indicates concession (nhượng bộ)."
+      },
+      {
+        "type": "mcq",
+        "question": "What should you include in your writing about your future career?",
+        "options": ["Career choice, reasons, skills, and challenges", "Only the job title", "Only the salary", "Only the location"],
+        "correct": 0,
+        "explanation": "Include career choice, reasons (because/since/as), skills, and challenges (although/despite)."
+      },
+      {
+        "type": "mcq",
+        "question": "In the sample writing, why does the writer want to become a graphic designer?",
+        "options": ["Because of high salary", "Because of love for art and creativity", "Because it's easy", "Because of family pressure"],
+        "correct": 1,
+        "explanation": "The writer says 'because I love art and creativity.'"
+      },
+      {
+        "type": "mcq",
+        "question": "What grammar structure does the sample use to talk about challenges?",
+        "options": ["Although", "Because", "So...that", "Such...that"],
+        "correct": 0,
+        "explanation": "The sample uses 'Although the field is competitive...'"
+      },
+      {
+        "type": "mcq",
+        "question": "What does Lan need for her career?",
+        "options": ["Cooking skills", "Communication skills", "Driving skills", "Flying skills"],
+        "correct": 1,
+        "explanation": "Lan needs communication skills (kỹ năng giao tiếp)."
+      },
+      {
+        "type": "mcq",
+        "question": "In the writing section, how many words should your paragraph be?",
+        "options": ["20-30 words", "80-100 words", "200-300 words", "500-600 words"],
+        "correct": 1,
+        "explanation": "The instruction says '80-100 words' (từ 80 đến 100 từ)."
+      }
+    ],
     "exercises": [
       {
         "id": "sk2-mcq1",

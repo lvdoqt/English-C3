@@ -21,6 +21,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Has Nam ever been to Ha Long Bay?",
+        "options": ["No, he hasn't", "Yes, he has", "He doesn't know", "Not mentioned"],
+        "correct": 1,
+        "explanation": "Nam said: 'Yes, I have! I visited it last summer.'"
+      },
+      {
+        "type": "mcq",
+        "question": "What did Nam do in Ha Long Bay?",
+        "options": ["only swam", "took a boat cruise, explored caves, swam", "took photos", "went shopping"],
+        "correct": 1,
+        "explanation": "Nam took a boat cruise, explored caves, and swam."
+      },
+      {
+        "type": "mcq",
+        "question": "Has Mai ever been to Ha Long Bay?",
+        "options": ["Yes, she has", "No, she hasn't", "She lives there", "Not mentioned"],
+        "correct": 1,
+        "explanation": "Mai said: 'I have never been to Ha Long Bay.'"
+      },
+      {
+        "type": "mcq",
+        "question": "Where has Mai traveled to?",
+        "options": ["Ha Long Bay", "Da Nang", "Ho Chi Minh City", "Nha Trang"],
+        "correct": 1,
+        "explanation": "Mai has traveled to Da Nang."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'memorable' mean?",
+        "options": ["nhàm chán", "đáng nhớ", "đáng sợ", "bình thường"],
+        "correct": 1,
+        "explanation": "memorable = đáng nhớ."
+      },
+      {
+        "type": "mcq",
+        "question": "What did Mai think of Da Nang?",
+        "options": ["it was boring", "it was amazing", "it was crowded", "it was cold"],
+        "correct": 1,
+        "explanation": "Mai said Da Nang was amazing."
+      },
+      {
+        "type": "mcq",
+        "question": "Nam says Ha Long Bay has _____ scenery.",
+        "options": ["ugly", "beautiful", "scary", "ordinary"],
+        "correct": 1,
+        "explanation": "Nam has never seen such beautiful scenery before."
+      },
+      {
+        "type": "mcq",
+        "question": "The phrase 'boat cruise' means _____.",
+        "options": ["du thuyền", "bơi lội", "câu cá", "lặn biển"],
+        "correct": 0,
+        "explanation": "boat cruise = du thuyền."
+      },
+      {
+        "type": "mcq",
+        "question": "Mai says the beaches in Da Nang were _____.",
+        "options": ["dirty", "beautiful", "small", "crowded"],
+        "correct": 1,
+        "explanation": "Mai said the beaches were beautiful."
+      },
+      {
+        "type": "mcq",
+        "question": "What does Nam invite Mai to do?",
+        "options": ["visit Ha Long Bay", "go shopping", "study together", "cook dinner"],
+        "correct": 0,
+        "explanation": "Nam said: 'You should! It's an unforgettable experience.'"
+      }
+    ],
     "exercises": [
       {
         "id": "gs-mcq1",

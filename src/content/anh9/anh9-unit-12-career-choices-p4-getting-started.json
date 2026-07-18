@@ -17,6 +17,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "What does Nam want to become?",
+        "options": ["A doctor", "A software engineer", "A teacher", "A nurse"],
+        "correct": 1,
+        "explanation": "Nam said: 'I want to become a software engineer.'"
+      },
+      {
+        "type": "mcq",
+        "question": "Mai is considering becoming a _____ or a _____.",
+        "options": ["pilot; chef", "doctor; nurse", "lawyer; teacher", "artist; musician"],
+        "correct": 1,
+        "explanation": "Mai said she is considering becoming a doctor or a nurse."
+      },
+      {
+        "type": "mcq",
+        "question": "Which word in the dialogue means 'đầy thử thách'?",
+        "options": ["Challenging", "Noble", "Confused", "Unsure"],
+        "correct": 0,
+        "explanation": "challenging = đầy thử thách."
+      },
+      {
+        "type": "mcq",
+        "question": "Nam uses 'Although it's a challenging field...' What grammar point is this?",
+        "options": ["Concession", "Result", "Reason", "Condition"],
+        "correct": 0,
+        "explanation": "'Although' is used for concession (nhượng bộ)."
+      },
+      {
+        "type": "mcq",
+        "question": "Mai says: 'I'm so confused that I can't decide yet.' This expresses _____.",
+        "options": ["concession", "result", "reason", "comparison"],
+        "correct": 1,
+        "explanation": "'so...that' expresses result (kết quả)."
+      },
+      {
+        "type": "mcq",
+        "question": "What does Nam say he is doing to get into a good university?",
+        "options": ["Playing sports", "Studying hard", "Working part-time", "Traveling"],
+        "correct": 1,
+        "explanation": "Nam said: 'I'm studying hard so that I can get into a good university.'"
+      },
+      {
+        "type": "mcq",
+        "question": "The word 'opportunity' in the dialogue means _____.",
+        "options": ["cơ hội", "thử thách", "nghề nghiệp", "bằng cấp"],
+        "correct": 0,
+        "explanation": "opportunity = cơ hội."
+      },
+      {
+        "type": "mcq",
+        "question": "What does Mai love that makes her confused about career choice?",
+        "options": ["Science and math", "Art and design", "Sports and music", "History and literature"],
+        "correct": 1,
+        "explanation": "Mai said: 'I also love art and design.'"
+      },
+      {
+        "type": "mcq",
+        "question": "Nam says 'Since you're good at Science, you should consider medicine.' 'Since' expresses _____.",
+        "options": ["concession", "result", "reason", "time"],
+        "correct": 2,
+        "explanation": "'Since' here means 'bởi vì' — expressing reason."
+      },
+      {
+        "type": "mcq",
+        "question": "What does Nam advise Mai to do to find her path?",
+        "options": ["Give up", "Do career tests", "Ignore her feelings", "Ask her parents"],
+        "correct": 1,
+        "explanation": "Nam said: 'You should do some career tests.'"
+      }
+    ],
     "exercises": [
       {
         "id": "gs-mcq1",

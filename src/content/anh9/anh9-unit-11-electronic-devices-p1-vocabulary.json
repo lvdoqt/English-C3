@@ -13,6 +13,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "What is a 'smartwatch' used for?",
+        "options": ["Reading books", "Tracking fitness and showing notifications", "Playing music loudly", "Taking photos"],
+        "correct": 1,
+        "explanation": "Smartwatch = đồng hồ thông minh, dùng để theo dõi sức khỏe và hiển thị thông báo."
+      },
+      {
+        "type": "mcq",
+        "question": "You use a ______ to type text on a computer.",
+        "options": ["mouse", "keyboard", "speaker", "screen"],
+        "correct": 1,
+        "explanation": "Keyboard = bàn phím, dùng để gõ chữ."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'wireless' mean?",
+        "options": ["Có dây", "Không dây", "Có thể sạc", "Có thể gập"],
+        "correct": 1,
+        "explanation": "Wireless = không dây, kết nối mà không cần dây cáp."
+      },
+      {
+        "type": "mcq",
+        "question": "Which action means 'to remove a file or program'?",
+        "options": ["Install", "Upload", "Delete", "Charge"],
+        "correct": 2,
+        "explanation": "Delete = xóa."
+      },
+      {
+        "type": "mcq",
+        "question": "What is a 'drone'?",
+        "options": ["A type of speaker", "An unmanned flying device", "A wearable watch", "A portable charger"],
+        "correct": 1,
+        "explanation": "Drone = thiết bị bay không người lái."
+      },
+      {
+        "type": "mcq",
+        "question": "When a computer screen is 'frozen', it means ______.",
+        "options": ["it is very cold", "it is not responding", "it is turned off", "it is charging"],
+        "correct": 1,
+        "explanation": "Frozen = bị treo, không phản hồi."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'USB' stand for in computing?",
+        "options": ["Universal Serial Bus", "United System Board", "Universal Storage Backup", "User Service Box"],
+        "correct": 0,
+        "explanation": "USB = Universal Serial Bus, cổng kết nối phổ biến trên thiết bị điện tử."
+      },
+      {
+        "type": "mcq",
+        "question": "Which device is specifically designed for reading digital books?",
+        "options": ["Smartwatch", "E-reader", "Speaker", "Drone"],
+        "correct": 1,
+        "explanation": "E-reader = máy đọc sách điện tử, thiết bị chuyên dụng để đọc sách kỹ thuật số."
+      },
+      {
+        "type": "mcq",
+        "question": "What happens when you 'restart' a computer?",
+        "options": ["You turn it off completely", "You turn it off and on again", "You delete files", "You install software"],
+        "correct": 1,
+        "explanation": "Restart = khởi động lại (tắt rồi bật lại)."
+      },
+      {
+        "type": "mcq",
+        "question": "A 'touchscreen' allows you to ______.",
+        "options": ["type on a physical keyboard", "interact with the device by touching the screen", "connect to Wi-Fi", "charge the battery"],
+        "correct": 1,
+        "explanation": "Touchscreen = màn hình cảm ứng, cho phép tương tác bằng cách chạm vào màn hình."
+      }
+    ],
     "exercises": [
       {
         "id": "v-mcq1",

@@ -17,6 +17,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Life in the past was _____ and slow-paced.",
+        "options": ["modern", "stressful", "peaceful", "urban"],
+        "correct": 2,
+        "explanation": "peaceful = yên bình."
+      },
+      {
+        "type": "mcq",
+        "question": "Big cities are _____ and crowded.",
+        "options": ["peaceful", "rural", "modern", "agricultural"],
+        "correct": 2,
+        "explanation": "modern = hiện đại."
+      },
+      {
+        "type": "mcq",
+        "question": "Many people use _____ to connect with friends.",
+        "options": ["social media", "oil lamps", "folk games", "bicycles"],
+        "correct": 0,
+        "explanation": "social media = mạng xã hội."
+      },
+      {
+        "type": "mcq",
+        "question": "Farming was an _____ activity in the past.",
+        "options": ["industrial", "agricultural", "technological", "urban"],
+        "correct": 1,
+        "explanation": "agricultural = thuộc nông nghiệp."
+      },
+      {
+        "type": "mcq",
+        "question": "Nowadays, people prefer _____ because it's fast and easy.",
+        "options": ["traditional markets", "online shopping", "walking", "farming"],
+        "correct": 1,
+        "explanation": "online shopping = mua sắm trực tuyến."
+      },
+      {
+        "type": "mcq",
+        "question": "The word 'traditional' has stress on which syllable?",
+        "options": ["First", "Second", "Third", "Fourth"],
+        "correct": 1,
+        "explanation": "traditional → tra-DI-tion-al, trọng âm rơi vào âm tiết thứ hai."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'transform' mean?",
+        "options": ["biến đổi", "giữ nguyên", "phá hủy", "di chuyển"],
+        "correct": 0,
+        "explanation": "transform = biến đổi."
+      },
+      {
+        "type": "mcq",
+        "question": "The word 'convenient' has stress on which syllable?",
+        "options": ["First", "Second", "Third"],
+        "correct": 1,
+        "explanation": "convenient → con-VE-nient."
+      },
+      {
+        "type": "mcq",
+        "question": "Life in the countryside is more _____ than in the city.",
+        "options": ["stressful", "peaceful", "fast-paced", "modern"],
+        "correct": 1,
+        "explanation": "peaceful = yên bình."
+      },
+      {
+        "type": "mcq",
+        "question": "The word 'industrial' means _____.",
+        "options": ["thuộc công nghiệp", "thuộc nông nghiệp", "thuộc giáo dục", "thuộc y tế"],
+        "correct": 0,
+        "explanation": "industrial = thuộc công nghiệp."
+      }
+    ],
     "exercises": [
       {
         "id": "vp-mcq1",

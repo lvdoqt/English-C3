@@ -23,6 +23,18 @@
         }
       ]
     },
+    "practice": [
+      {"type":"mcq","question":"Which expression is best for introducing the person you admire?","options":["I hate to say","The person I admire most is","I don't like","Maybe someone"],"correct":1,"explanation":"'The person I admire most is...' là cách giới thiệu phù hợp và lịch sự nhất khi nói về người mình ngưỡng mộ."},
+      {"type":"mcq","question":"Complete: 'What I admire most about her is her _____.'","options":["boring","laziness","determination","weakness"],"correct":2,"explanation":"'Determination' (sự quyết tâm) là phẩm chất tích cực và đáng ngưỡng mộ."},
+      {"type":"mcq","question":"Which phrase means 'ngưỡng mộ ai đó'?","options":["Look down on","Look up to","Turn away from","Run away from"],"correct":1,"explanation":"'Look up to someone' nghĩa là ngưỡng mộ, tôn trọng ai đó vì phẩm chất hoặc thành tựu của họ."},
+      {"type":"mcq","question":"Choose the best linking word to give a reason:","options":["However","Because","Moreover","Finally"],"correct":1,"explanation":"'Because' (bởi vì) được dùng để đưa ra lý do cho một hành động hoặc ý kiến."},
+      {"type":"mcq","question":"Complete: 'His story _____ me to work harder.'","options":["bores","inspires","discourages","confuses"],"correct":1,"explanation":"'Inspires' (truyền cảm hứng) là từ phù hợp nhất trong ngữ cảnh tích cực này."},
+      {"type":"mcq","question":"Which phrase describes overcoming challenges?","options":["She gave up easily","She avoided problems","She overcame many obstacles","She created difficulties"],"correct":2,"explanation":"'Overcame many obstacles' nghĩa là vượt qua nhiều trở ngại, thể hiện sự kiên cường và nghị lực."},
+      {"type":"mcq","question":"Choose the correct conclusion expression:","options":["In conclusion","In the beginning","Never mind","I don't care"],"correct":0,"explanation":"'In conclusion' (kết luận lại) được dùng để kết thúc bài nói một cách trang trọng và có tổ chức."},
+      {"type":"mcq","question":"Which quality is most appropriate to describe an admirable person?","options":["Selfishness","Laziness","Perseverance","Arrogance"],"correct":2,"explanation":"'Perseverance' (sự kiên trì) là phẩm chất tích cực và đáng ngưỡng mộ."},
+      {"type":"mcq","question":"Complete: 'She is _____ for her contributions to education.'","options":["unknown","famous","forgotten","ignored"],"correct":1,"explanation":"'Famous for' (nổi tiếng vì) là cụm từ đúng để chỉ ai đó nổi tiếng về một lĩnh vực nào đó."},
+      {"type":"mcq","question":"Which structure should a good speaking answer follow?","options":["Chỉ nói một câu duy nhất","Introduction → Details → Conclusion","Chỉ đưa ra ý kiến cá nhân","Không cần cấu trúc"],"correct":1,"explanation":"Một bài nói tốt cần có cấu trúc rõ ràng: Mở đầu → Chi tiết → Kết luận."}
+    ],
     "exercises": [
       {
         "id": "p5-ex1",

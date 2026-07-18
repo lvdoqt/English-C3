@@ -21,6 +21,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "The tourists _____ arrived late missed the tour. Which word fits?",
+        "options": ["who", "which", "where", "when"],
+        "correct": 0,
+        "explanation": "who thay thế cho 'the tourists' (người, chủ ngữ)."
+      },
+      {
+        "type": "mcq",
+        "question": "Which is correct? 'The museum _____ we visited was fascinating.'",
+        "options": ["who", "which", "where", "when"],
+        "correct": 1,
+        "explanation": "which thay thế cho 'the museum' (vật, tân ngữ)."
+      },
+      {
+        "type": "mcq",
+        "question": "What relative pronoun is used after a preposition like 'at' or 'in'?",
+        "options": ["that", "who", "which", "where"],
+        "correct": 2,
+        "explanation": "Sau giới từ dùng 'which' (không dùng 'that') — at which, in which."
+      },
+      {
+        "type": "mcq",
+        "question": "Choose the correct word: 'The guide _____ showed us around was very friendly.'",
+        "options": ["who", "which", "whose", "whom"],
+        "correct": 0,
+        "explanation": "who thay thế cho 'the guide' (người, làm chủ ngữ)."
+      },
+      {
+        "type": "mcq",
+        "question": "Can 'that' replace 'who' or 'which' in any situation?",
+        "options": ["Yes, always", "No, never", "No, not after commas or prepositions", "Only for people"],
+        "correct": 2,
+        "explanation": "'that' không dùng sau dấu phẩy và sau giới từ."
+      },
+      {
+        "type": "mcq",
+        "question": "Find the correct completion: 'The reason _____ she left is still unknown.'",
+        "options": ["who", "which", "why", "where"],
+        "correct": 2,
+        "explanation": "'why' thay thế cho lý do (the reason why...)."
+      },
+      {
+        "type": "mcq",
+        "question": "Is this sentence correct? 'Da Nang, that is a coastal city, attracts many tourists.'",
+        "options": ["Yes", "No, use 'which' instead of 'that'", "No, use 'who'", "No, use 'where'"],
+        "correct": 1,
+        "explanation": "Sau dấu phẩy không dùng 'that' — phải dùng 'which'."
+      },
+      {
+        "type": "mcq",
+        "question": "Choose the correct word: 'Do you know the date _____ the tour starts?'",
+        "options": ["who", "which", "where", "when"],
+        "correct": 3,
+        "explanation": "when thay thế cho 'the date' (thời gian)."
+      },
+      {
+        "type": "mcq",
+        "question": "That's the most beautiful beach _____ I've ever seen!",
+        "options": ["who", "which", "that", "where"],
+        "correct": 2,
+        "explanation": "Sau so sánh nhất 'the most beautiful' dùng 'that'."
+      },
+      {
+        "type": "mcq",
+        "question": "Which pronoun shows possession?",
+        "options": ["who", "which", "whose", "whom"],
+        "correct": 2,
+        "explanation": "'whose' chỉ sở hữu — the tourist whose bag, the city whose name..."
+      }
+    ],
     "exercises": [
       {
         "id": "cl2-mcq1",

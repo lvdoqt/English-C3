@@ -22,6 +22,18 @@
         }
       ]
     },
+    "practice": [
+      {"type":"mcq","question":"How do you report a command in speaking?","options":["She said to me study","She told me to study","She told to study me","She said me study"],"correct":1,"explanation":"Cấu trúc đúng: told + O + to V cho mệnh lệnh."},
+      {"type":"mcq","question":"Which expression is used to report advice?","options":["She offered me to...","She advised me to...","She ordered me to...","She commanded me to..."],"correct":1,"explanation":"'Advised me to' được dùng để tường thuật lời khuyên."},
+      {"type":"mcq","question":"In Dialogue 1, what did the manager tell B to complete?","options":["A cooking course","A digital marketing course","A language course","A music course"],"correct":1,"explanation":"Quản lý bảo hoàn thành khóa học digital marketing."},
+      {"type":"mcq","question":"How do you express a future learning plan?","options":["I was learning","I'm planning to learn","I learned","I have learned"],"correct":1,"explanation":"'I'm planning to' diễn tả kế hoạch học tập trong tương lai."},
+      {"type":"mcq","question":"How do you express interest in learning?","options":["I hate learning","I'm interested in learning","I avoid learning","I'm bored of learning"],"correct":1,"explanation":"'I'm interested in' diễn tả sự quan tâm đến việc học."},
+      {"type":"mcq","question":"In Dialogue 2, what did the counselor advise?","options":["Learn Python programming","Stop learning","Change careers","Avoid technology"],"correct":0,"explanation":"Cố vấn khuyên học lập trình Python."},
+      {"type":"mcq","question":"What did the counselor volunteer to do in Dialogue 2?","options":["Nothing","Pay for courses","Connect with professionals","Do the work"],"correct":2,"explanation":"Cố vấn tự nguyện kết nối với các chuyên gia trong ngành."},
+      {"type":"mcq","question":"Which expression is correct for reporting a suggestion?","options":["She suggested to study","She suggested studying","She suggested studied","She suggested study"],"correct":1,"explanation":"Suggested + V-ing là cấu trúc đúng."},
+      {"type":"mcq","question":"How do you talk about a current learning activity?","options":["I'm currently taking","I took","I will take","I was taking"],"correct":0,"explanation":"'I'm currently taking' diễn tả hành động đang học hiện tại."},
+      {"type":"mcq","question":"What platform is B using in Dialogue 1?","options":["Facebook","Coursera","Udemy","edX"],"correct":1,"explanation":"B đang sử dụng Coursera để học."}
+    ],
     "exercises": [
       {
         "id": "speaking-ex1",

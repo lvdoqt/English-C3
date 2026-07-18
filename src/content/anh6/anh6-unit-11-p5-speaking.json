@@ -1,25 +1,21 @@
 {
   "id": "anh6-unit-11-p5",
-  "name": "Part 5: Speaking - Communication",
+  "name": "Part 5: Communication Skills",
   "content": {
     "theory": {
-      "title": "Speaking: Our Greener World",
+      "title": "Communication: Talking About the Environment",
       "sections": [
         {
-          "heading": "1. Warm-up Discussion",
-          "content": "<p><strong>Think about these questions:</strong></p><ul class='list-disc pl-6 space-y-2'><li>Who do you admire most in your life?</li><li>What makes someone admirable?</li><li>What qualities do great people have?</li></ul><div class='bg-blue-50 dark:bg-blue-900/20 p-4 rounded-lg mt-4'><p class='font-semibold text-blue-900 dark:text-blue-300'>💡 Key qualities of admirable people:</p><ul class='list-disc pl-6 mt-2 space-y-1'><li><strong>Determination</strong> (sự quyết tâm)</li><li><strong>Perseverance</strong> (sự kiên trì)</li><li><strong>Dedication</strong> (sự cống hiến)</li><li><strong>Courage</strong> (lòng dũng cảm)</li><li><strong>Compassion</strong> (lòng trắc ẩn)</li></ul></div>"
+          "heading": "1. Useful Expressions",
+          "content": "<div class='grid grid-cols-1 md:grid-cols-2 gap-4'><div class='bg-blue-50 p-4 rounded-lg'><p class='font-semibold'>Asking about environmental issues:</p><ul class='list-disc pl-5 mt-2 space-y-1'><li>What can we do to protect the environment?</li><li>How can we reduce pollution?</li><li>Do you recycle at home?</li><li>Why is it important to save energy?</li></ul></div><div class='bg-green-50 p-4 rounded-lg'><p class='font-semibold'>Suggesting solutions:</p><ul class='list-disc pl-5 mt-2 space-y-1'><li>We should...</li><li>We can...</li><li>If we..., we will...</li><li>It's important to...</li><li>Don't forget to...</li></ul></div></div>"
         },
         {
-          "heading": "2. Dialogue: Talking About Inspiring People",
-          "content": "<div class='bg-gray-50 dark:bg-gray-800 p-6 rounded-xl'><p class='font-bold text-lg mb-4'>📖 Conversation between Mai and Nam</p><div class='space-y-3'><p><strong class='text-blue-600'>Mai:</strong> Have you heard about Marie Curie? I'm reading her biography for my project.</p><p><strong class='text-green-600'>Nam:</strong> Yes, she was a brilliant scientist. I really admire her dedication to science.</p><p><strong class='text-blue-600'>Mai:</strong> Me too! Despite facing discrimination as a woman in science, she never gave up on her dreams.</p><p><strong class='text-green-600'>Nam:</strong> That's right. She won two Nobel Prizes, which is remarkable! She's the only person to win Nobel Prizes in two different sciences.</p><p><strong class='text-blue-600'>Mai:</strong> Her story really inspires me to work hard and overcome any obstacles in my life.</p><p><strong class='text-green-600'>Nam:</strong> Absolutely. Her perseverance and passion for knowledge changed the world of science forever.</p></div></div>"
+          "heading": "2. Sample Dialogue",
+          "content": "<div class='bg-gray-50 p-6 rounded-xl'><p><strong class='text-blue-600'>A:</strong> What can we do to protect the environment?</p><p><strong class='text-green-600'>B:</strong> We should follow the 3Rs: Reduce, Reuse, Recycle. If we reduce waste, we will help the planet.</p><p><strong class='text-blue-600'>A:</strong> Do you recycle at home?</p><p><strong class='text-green-600'>B:</strong> Yes, I do. I separate paper, plastic, and glass. What about you?</p><p><strong class='text-blue-600'>A:</strong> I reuse old bottles and bags. It's important to save energy too. I always turn off lights when I leave a room.</p><p><strong class='text-green-600'>B:</strong> Great! If everyone does these small things, we will have a greener world.</p></div>"
         },
         {
-          "heading": "3. Key Vocabulary from the Dialogue",
-          "content": "<div class='overflow-x-auto'><table class='min-w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-blue-100 dark:bg-blue-900/30'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Word</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Type & Pronunciation</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Vietnamese</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Example</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>admire</strong></td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>(v) /ədˈmaɪə(r)/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>ngưỡng mộ</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>I admire her courage.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>inspire</strong></td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>(v) /ɪnˈspaɪə(r)/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>truyền cảm hứng</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Her story inspires millions.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>dedication</strong></td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>(n) /ˌdedɪˈkeɪʃn/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>sự cống hiến</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>His dedication to work is amazing.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>discrimination</strong></td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>(n) /dɪˌskrɪmɪˈneɪʃn/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>sự phân biệt đối xử</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>She faced discrimination at work.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>remarkable</strong></td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>(adj) /rɪˈmɑːkəbl/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>đáng chú ý, xuất sắc</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>She made remarkable achievements.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>overcome</strong></td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>(v) /ˌəʊvəˈkʌm/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>vượt qua</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>He overcame many obstacles.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>perseverance</strong></td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>(n) /ˌpɜːsɪˈvɪərəns/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>sự kiên trì</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Perseverance leads to success.</td></tr></tbody></table></div>"
-        },
-        {
-          "heading": "4. Comprehension Questions",
-          "content": "<div class='bg-yellow-50 dark:bg-yellow-900/20 p-5 rounded-lg'><p class='font-semibold mb-3'>Answer these questions about the dialogue:</p><ol class='list-decimal pl-6 space-y-2'><li>What is Mai reading about?</li><li>Why does Nam admire Marie Curie?</li><li>What challenges did Marie Curie face?</li><li>How many Nobel Prizes did she win?</li><li>What does her story inspire Mai to do?</li></ol><div class='mt-4 p-4 bg-white dark:bg-gray-800 rounded'><p class='font-semibold text-green-700 dark:text-green-400'>✓ Answers:</p><ol class='list-decimal pl-6 space-y-1 mt-2'><li>She's reading Marie Curie's biography for her project.</li><li>Because of her dedication to science.</li><li>She faced discrimination as a woman in science.</li><li>She won two Nobel Prizes (in Physics and Chemistry).</li><li>It inspires her to work hard and overcome obstacles.</li></ol></div></div>"
+          "heading": "3. Discussion Topics",
+          "content": "<p><strong>Discuss with your partner:</strong></p><ul class='list-disc pl-6 space-y-2'><li>What environmental problems does your local area have?</li><li>What can students do to make school greener?</li><li>How can we reduce plastic waste?</li><li>Why is planting trees important?</li></ul>"
         }
       ]
     },
@@ -27,290 +23,126 @@
       {
         "id": "p5-ex1",
         "type": "mcq",
-        "question": "What does 'admire' mean?",
-        "options": [
-          "To hate someone",
-          "To respect and look up to someone",
-          "To ignore someone",
-          "To forget about someone"
-        ],
-        "correct": 1,
-        "explanation": "'Admire' nghĩa là ngưỡng mộ, tôn trọng và ngưỡng vọng ai đó."
+        "question": "How do you ask for suggestions about environmental protection?",
+        "options": ["What can we do to protect the environment?", "Where is the park?", "What time is it?", "How are you?"],
+        "correct": 0,
+        "explanation": "'What can we do to protect the environment?' hỏi về cách bảo vệ môi trường."
       },
       {
         "id": "p5-ex2",
         "type": "mcq",
-        "question": "Marie Curie won Nobel Prizes in which two sciences?",
-        "options": [
-          "Biology and Chemistry",
-          "Physics and Chemistry",
-          "Mathematics and Physics",
-          "Chemistry and Medicine"
-        ],
-        "correct": 1,
-        "explanation": "Marie Curie giành giải Nobel Vật lý (1903) và Hóa học (1911)."
+        "question": "Which word completes: 'We ______ follow the 3Rs.'",
+        "options": ["should", "are", "were", "have"],
+        "correct": 0,
+        "explanation": "'Should' dùng để đưa ra lời khuyên."
       },
       {
         "id": "p5-ex3",
         "type": "mcq",
-        "question": "What challenge did Marie Curie face?",
-        "options": [
-          "She was too young",
-          "She faced discrimination as a woman",
-          "She didn't have money",
-          "She wasn't intelligent"
-        ],
-        "correct": 1,
-        "explanation": "Marie Curie phải đối mặt với sự phân biệt đối xử vì là phụ nữ trong lĩnh vực khoa học."
+        "question": "How do you respond to 'Do you recycle at home?'",
+        "options": ["Yes, I do.", "I am recycling.", "I recycled yesterday.", "I will recycle."],
+        "correct": 0,
+        "explanation": "Câu hỏi hiện tại đơn 'Do you...?' trả lời 'Yes, I do.'"
       },
       {
         "id": "p5-ex4",
         "type": "mcq",
-        "question": "Choose the correct word: 'Her _____ to science changed the world.'",
-        "options": [
-          "dedicate",
-          "dedicated",
-          "dedication",
-          "dedicating"
-        ],
-        "correct": 2,
-        "explanation": "'Dedication' (danh từ) là từ đúng trong câu này, nghĩa là sự cống hiến."
+        "question": "Complete: 'It's ______ to save energy.'",
+        "options": ["important", "importance", "importantly", "more important"],
+        "correct": 0,
+        "explanation": "'It's important to + V' - Thật quan trọng để làm gì."
       },
       {
         "id": "p5-ex5",
         "type": "mcq",
-        "question": "What does 'perseverance' mean?",
-        "options": [
-          "Giving up easily",
-          "Being lazy",
-          "Continuing despite difficulties",
-          "Avoiding challenges"
-        ],
-        "correct": 2,
-        "explanation": "'Perseverance' nghĩa là sự kiên trì, tiếp tục cố gắng bất chấp khó khăn."
+        "question": "What does 'Don't forget to...' mean?",
+        "options": ["Hãy nhớ...", "Đừng quên...", "Hãy cố gắng...", "Đừng làm..."],
+        "correct": 1,
+        "explanation": "'Don't forget to...' nghĩa là 'Đừng quên...'."
       },
       {
         "id": "p5-ex6",
         "type": "mcq",
-        "question": "Complete: 'She _____ many obstacles to achieve success.'",
-        "options": [
-          "overcome",
-          "overcame",
-          "overcoming",
-          "overcomes"
-        ],
-        "correct": 1,
-        "explanation": "'Overcame' là thì quá khứ đơn của 'overcome', phù hợp với ngữ cảnh câu."
+        "question": "Which response is appropriate for 'Why is it important to plant trees?'",
+        "options": ["Because they clean the air.", "I like trees.", "Trees are green.", "I have a tree."],
+        "correct": 0,
+        "explanation": "'Because they clean the air' là câu trả lời hợp lý."
       },
       {
         "id": "p5-ex7",
         "type": "mcq",
-        "question": "According to the dialogue, what is Mai doing?",
-        "options": [
-          "Writing a novel",
-          "Reading Marie Curie's biography for a project",
-          "Watching a documentary",
-          "Studying mathematics"
-        ],
-        "correct": 1,
-        "explanation": "Mai nói: 'I'm reading her biography for my project.'"
+        "question": "Complete: 'If we ______ waste, we will help the environment.'",
+        "options": ["reduce", "will reduce", "reduced", "reducing"],
+        "correct": 0,
+        "explanation": "Mệnh đề If dùng hiện tại đơn → 'reduce'."
       },
       {
         "id": "p5-ex8",
         "type": "mcq",
-        "question": "What does 'inspire' mean in the dialogue?",
-        "options": [
-          "To make someone feel tired",
-          "To motivate or encourage someone",
-          "To confuse someone",
-          "To disappoint someone"
-        ],
+        "question": "What does 'We should...' express?",
+        "options": ["A fact", "A suggestion", "A question", "A past action"],
         "correct": 1,
-        "explanation": "'Inspire' nghĩa là truyền cảm hứng, động viên ai đó."
+        "explanation": "'We should...' diễn tả lời đề nghị hoặc khuyên bảo."
       },
       {
         "id": "p5-ex9",
-        "type": "mcq",
-        "question": "Which quality is NOT mentioned in the warm-up discussion?",
+        "type": "msq",
+        "question_text": "Which are good questions about environmental protection?",
         "options": [
-          "Determination",
-          "Perseverance",
-          "Arrogance",
-          "Courage"
+          "What can we do to reduce pollution?",
+          "Do you recycle at home?",
+          "What is your favourite colour?",
+          "Why is saving energy important?"
         ],
-        "correct": 2,
-        "explanation": "Arrogance (sự kiêu ngạo) không phải là phẩm chất đáng ngưỡng mộ và không được đề cập."
+        "correct": [0, 1, 3],
+        "explanation": "Các câu hỏi về môi trường: reduce pollution, recycle, save energy. 'Favourite colour' không liên quan."
       },
       {
         "id": "p5-ex10",
-        "type": "mcq",
-        "question": "Complete the sentence: 'Her story really _____ me to work hard.'",
+        "type": "msq",
+        "question_text": "Which suggestions help the environment?",
         "options": [
-          "inspires",
-          "inspire",
-          "inspiring",
-          "inspired"
+          "We should recycle more.",
+          "We should throw rubbish on streets.",
+          "We should plant trees.",
+          "We should save energy."
         ],
-        "correct": 0,
-        "explanation": "'Inspires' (hiện tại đơn, ngôi thứ 3 số ít) là đúng với chủ ngữ 'Her story'."
+        "correct": [0, 2, 3],
+        "explanation": "Recycle, plant trees, save energy giúp môi trường. Throw rubbish không."
       },
       {
         "id": "p5-ex11",
         "type": "msq",
-        "question_text": "Read the dialogue and decide if these statements are True or False:",
+        "question_text": "Which responses use conditional sentences correctly?",
         "options": [
-          "Mai is reading about Marie Curie.",
-          "Nam doesn't admire Marie Curie.",
-          "Marie Curie won two Nobel Prizes.",
-          "Marie Curie gave up when facing discrimination."
+          "If we plant trees, the air will be cleaner.",
+          "If we will recycle, we help the planet.",
+          "If you reduce waste, you will save money.",
+          "If we pollute the river, the fish will die."
         ],
-        "correct": [
-          0,
-          2
-        ],
-        "explanation": "a) True - Mai đang đọc về Marie Curie. b) False - Nam ngưỡng mộ bà. c) True - Bà giành 2 giải Nobel. d) False - Bà không bao giờ từ bỏ."
+        "correct": [0, 2, 3],
+        "explanation": "a) Đúng. b) Sai - 'If + will' không đúng. c) Đúng. d) Đúng."
       },
       {
         "id": "p5-ex12",
-        "type": "msq",
-        "question_text": "Decide if these qualities are admirable (True) or not admirable (False):",
-        "options": [
-          "Determination (quyết tâm)",
-          "Laziness (lười biếng)",
-          "Compassion (lòng trắc ẩn)",
-          "Selfishness (ích kỷ)"
-        ],
-        "correct": [
-          0,
-          2
-        ],
-        "explanation": "a) True - Quyết tâm là phẩm chất tốt. b) False - Lười biếng không đáng ngưỡng mộ. c) True - Lòng trắc ẩn đáng quý. d) False - Ích kỷ không phải phẩm chất tốt."
+        "type": "sa",
+        "question_text": "Complete: 'We should separate paper, plastic, and ______ for recycling.'",
+        "correct": "glass",
+        "explanation": "Nên phân loại giấy, nhựa và thủy tinh để tái chế."
       },
       {
         "id": "p5-ex13",
-        "type": "msq",
-        "question_text": "Based on the vocabulary table, mark True or False:",
-        "options": [
-          "'Admire' is a verb.",
-          "'Discrimination' means equal treatment.",
-          "'Remarkable' means ordinary.",
-          "'Overcome' means to successfully deal with a problem."
-        ],
-        "correct": [
-          0,
-          3
-        ],
-        "explanation": "a) True - 'Admire' là động từ. b) False - 'Discrimination' là phân biệt đối xử. c) False - 'Remarkable' nghĩa là xuất sắc. d) True - 'Overcome' nghĩa là vượt qua."
+        "type": "sa",
+        "question_text": "Complete the suggestion: '______'s important to turn off lights when not in use.'",
+        "correct": "It",
+        "explanation": "'It's important to + V' - Thật quan trọng để làm gì."
       },
       {
         "id": "p5-ex14",
-        "type": "reading",
-        "passage": "Rosa Parks (1913-2005) was an African American civil rights activist. On December 1, 1955, in Montgomery, Alabama, she refused to give up her bus seat to a white passenger. This act of courage sparked the Montgomery Bus Boycott, a pivotal event in the Civil Rights Movement. Parks faced arrest and threats, but her determination inspired millions. She became known as 'the mother of the civil rights movement.' Her simple act of defiance showed that one person's courage can change history. Parks received numerous honors, including the Presidential Medal of Freedom. She dedicated her life to fighting for equality and justice. Today, she is remembered as a symbol of dignity and strength in the face of injustice.",
-        "questions": [
-          {
-            "question": "What did Rosa Parks refuse to do?",
-            "options": [
-              "Pay bus fare",
-              "Give up her seat",
-              "Leave the bus",
-              "Talk to others"
-            ],
-            "correct": 1,
-            "explanation": "Rosa Parks từ chối nhường ghế của mình cho một hành khách da trắng."
-          },
-          {
-            "question": "When did this event happen?",
-            "options": [
-              "1913",
-              "1945",
-              "1955",
-              "2005"
-            ],
-            "correct": 2,
-            "explanation": "Sự kiện xảy ra vào ngày 1 tháng 12 năm 1955."
-          },
-          {
-            "question": "What did her action spark?",
-            "options": [
-              "A war",
-              "The Montgomery Bus Boycott",
-              "A celebration",
-              "A new law immediately"
-            ],
-            "correct": 1,
-            "explanation": "Hành động của bà đã châm ngòi cho Phong trào Tẩy chay Xe buýt Montgomery."
-          },
-          {
-            "question": "What is Rosa Parks known as?",
-            "options": [
-              "The mother of the civil rights movement",
-              "The first bus driver",
-              "A famous singer",
-              "A politician"
-            ],
-            "correct": 0,
-            "explanation": "Rosa Parks được biết đến với danh xưng 'người mẹ của phong trào dân quyền'."
-          },
-          {
-            "question": "What quality did Rosa Parks demonstrate?",
-            "options": [
-              "Fear",
-              "Courage",
-              "Indifference",
-              "Confusion"
-            ],
-            "correct": 1,
-            "explanation": "Rosa Parks thể hiện lòng dũng cảm (courage) trong hành động của mình."
-          }
-        ]
-      },
-      {
-        "id": "p5-ex15",
-        "type": "sa",
-        "question_text": "Complete the sentence: 'I really _____ people who help others.' (Use one word from the vocabulary list)",
-        "correct": "admire",
-        "explanation": "'Admire' (ngưỡng mộ) là từ phù hợp nhất trong ngữ cảnh này. Câu hoàn chỉnh: 'I really admire people who help others.'"
-      },
-      {
-        "id": "p5-ex16",
-        "type": "sa",
-        "question_text": "Fill in the blank: 'Her _____ to her work is amazing.' (dedication/determination)",
-        "correct": "dedication",
-        "explanation": "'Dedication' (sự cống hiến) là từ đúng. Câu hoàn chỉnh: 'Her dedication to her work is amazing.'"
-      },
-      {
-        "id": "p5-ex17",
-        "type": "sa",
-        "question_text": "What is the Vietnamese meaning of 'perseverance'? (Write in Vietnamese)",
-        "correct": "sự kiên trì",
-        "explanation": "'Perseverance' nghĩa là sự kiên trì, tiếp tục cố gắng bất chấp khó khăn."
-      },
-      {
-        "id": "p5-ex18",
-        "type": "sa",
-        "question_text": "Complete: 'She _____ many obstacles to achieve success.' (Use past tense of 'overcome')",
-        "correct": "overcame",
-        "explanation": "'Overcame' là thì quá khứ đơn của 'overcome'. Câu hoàn chỉnh: 'She overcame many obstacles to achieve success.'"
-      },
-      {
-        "id": "p5-ex19",
-        "type": "mcq",
-        "question": "Choose the correct form: 'Her story _____ (inspire) me to work harder.'",
-        "options": [
-          "inspire",
-          "inspires",
-          "inspiring",
-          "inspired"
-        ],
-        "correct": 1,
-        "explanation": "'Inspires' là dạng đúng (hiện tại đơn, ngôi thứ 3 số ít) với chủ ngữ 'Her story'."
-      },
-      {
-        "id": "p5-ex20",
         "type": "essay",
-        "question": "Writing Task: Write a short paragraph (80-100 words) about a person you admire. Include:\n\n• Who the person is (name and relationship to you)\n• What they do or have done\n• What qualities make them admirable\n• How they have inspired or influenced you\n\nUse at least 4 vocabulary words from this lesson (admire, inspire, dedication, perseverance, overcome, remarkable, etc.)",
-        "answer_guide": "Sample Answer:\n\nThe person I admire most is my grandmother. She is 75 years old and has lived through many difficult times. What makes her truly admirable is her perseverance and dedication to our family. Despite facing poverty when she was young, she worked hard to raise five children and give them a good education. She overcame many obstacles with courage and never complained. Her remarkable strength and kindness inspire me every day. She always helps others in our community and teaches me important values. Thanks to her example, I've learned that determination and compassion are more valuable than wealth. I hope to be as strong and caring as she is when I grow up.\n\n(Word count: 115 words)\n\nKey features:\n✓ Clear introduction of the person\n✓ Specific examples of their qualities\n✓ Use of vocabulary: admire, perseverance, dedication, overcame, remarkable, inspire, determination, compassion\n✓ Personal connection and influence\n✓ Well-structured with good flow",
-        "explanation": "Bài viết cần giới thiệu rõ người bạn ngưỡng mộ, mô tả phẩm chất và hành động của họ, sử dụng từ vựng đã học, và giải thích ảnh hưởng của họ đến bạn. Viết với cảm xúc chân thật và ví dụ cụ thể."
+        "question": "Speaking/Writing Task: Write a conversation (4-6 exchanges) between two friends about protecting the environment. Include:\n- Asking for suggestions\n- Giving advice using 'should'\n- Using conditional sentences (If... will...)\n- Discussing the 3Rs (Reduce, Reuse, Recycle)",
+        "answer_guide": "Sample Conversation:\n\nA: What can we do to make our school greener?\nB: We should start recycling paper in every classroom.\nA: Good idea! If we recycle paper, we will save trees.\nB: We should also reduce plastic use. Don't forget to bring reusable water bottles!\nA: And we can reuse old notebooks for drafts. If everyone tries, our school will be much greener.\nB: Let's make a poster to tell other students about the 3Rs!",
+        "explanation": "Viết hội thoại 4-6 lượt lời về bảo vệ môi trường. Sử dụng 'should', câu điều kiện, và 3Rs."
       }
     ]
   }

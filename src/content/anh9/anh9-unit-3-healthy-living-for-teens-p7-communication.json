@@ -21,6 +21,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Which phrase is used to give advice?",
+        "options": ["You should + V", "You are + V-ing", "You have + V-ed", "You will + V"],
+        "correct": 0,
+        "explanation": "You should + V = bạn nên... (đưa lời khuyên)."
+      },
+      {
+        "type": "mcq",
+        "question": "What is a polite response to advice?",
+        "options": ["I don't know", "That's a good idea", "No", "Maybe later"],
+        "correct": 1,
+        "explanation": "'That's a good idea' là phản hồi lịch sự khi nhận lời khuyên."
+      },
+      {
+        "type": "mcq",
+        "question": "According to the survey, what percentage of teens skip breakfast?",
+        "options": ["25%", "35%", "40%", "50%"],
+        "correct": 1,
+        "explanation": "35% of teens skip breakfast."
+      },
+      {
+        "type": "mcq",
+        "question": "What should replace soft drinks according to the survey?",
+        "options": ["juice", "water", "milk", "tea"],
+        "correct": 1,
+        "explanation": "The advice is to replace soft drinks with water."
+      },
+      {
+        "type": "mcq",
+        "question": "How many teens sleep less than 7 hours?",
+        "options": ["35%", "40%", "50%", "60%"],
+        "correct": 2,
+        "explanation": "50% of teens sleep less than 7 hours."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'Why don't you try yoga?' express?",
+        "options": ["an order", "a suggestion", "a question about ability", "a complaint"],
+        "correct": 1,
+        "explanation": "'Why don't you...?' is used to make a suggestion."
+      },
+      {
+        "type": "mcq",
+        "question": "If I were you, I _____ drink more water.",
+        "options": ["will", "would", "can", "may"],
+        "correct": 1,
+        "explanation": "'If I were you, I would + V' = nếu tôi là bạn, tôi sẽ..."
+      },
+      {
+        "type": "mcq",
+        "question": "The phrase 'You had better get enough sleep' is _____.",
+        "options": ["a suggestion", "a question", "a command", "a refusal"],
+        "correct": 0,
+        "explanation": "'You had better + V' = bạn nên... (một lời khuyên mạnh)."
+      },
+      {
+        "type": "mcq",
+        "question": "In the speaking section, what question asks about sleep?",
+        "options": ["What do you eat?", "How many hours do you sleep?", "How often do you exercise?", "What sport do you play?"],
+        "correct": 1,
+        "explanation": "'How many hours do you sleep?' asks about sleep."
+      },
+      {
+        "type": "mcq",
+        "question": "What advice would you give to someone who eats too much junk food?",
+        "options": ["Eat more junk food", "You should eat more fruits and vegetables", "Skip meals", "Drink soft drinks"],
+        "correct": 1,
+        "explanation": "The best advice is to eat more fruits and vegetables instead."
+      }
+    ],
     "exercises": [
       {
         "id": "comm-mcq1",

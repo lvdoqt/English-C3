@@ -23,6 +23,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "What does the word 'admire' mean in the dialogue?",
+        "options": ["To hate someone", "To respect and look up to someone", "To ignore someone", "To forget someone"],
+        "correct": 1,
+        "explanation": "'Admire' nghĩa là ngưỡng mộ, tôn trọng ai đó, phù hợp với ngữ cảnh Mai và Nam nói về Marie Curie."
+      },
+      {
+        "type": "mcq",
+        "question": "According to the dialogue, what challenge did Marie Curie face?",
+        "options": ["She was too poor to study", "Discrimination as a woman in science", "She didn't have a laboratory", "She was not intelligent enough"],
+        "correct": 1,
+        "explanation": "Mai nói: 'Despite facing discrimination as a woman in science, she never gave up on her dreams.'"
+      },
+      {
+        "type": "mcq",
+        "question": "Which word is closest in meaning to 'remarkable'?",
+        "options": ["Ordinary", "Extraordinary", "Boring", "Simple"],
+        "correct": 1,
+        "explanation": "'Remarkable' nghĩa là đáng chú ý, xuất sắc, tương đương với 'extraordinary'."
+      },
+      {
+        "type": "mcq",
+        "question": "How many Nobel Prizes did Marie Curie win according to Nam?",
+        "options": ["One", "Two", "Three", "Four"],
+        "correct": 1,
+        "explanation": "Nam nói: 'She won two Nobel Prizes, which is remarkable! She's the only person to win Nobel Prizes in two different sciences.'"
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'inspire' mean in the dialogue?",
+        "options": ["To discourage", "To motivate or encourage", "To confuse", "To frighten"],
+        "correct": 1,
+        "explanation": "'Inspire' nghĩa là truyền cảm hứng. Mai nói: 'Her story really inspires me to work hard.'"
+      },
+      {
+        "type": "mcq",
+        "question": "What is Mai reading for her project?",
+        "options": ["A novel about war", "Marie Curie's biography", "A science textbook", "A history book"],
+        "correct": 1,
+        "explanation": "Mai nói: 'I'm reading her biography for my project.'"
+      },
+      {
+        "type": "mcq",
+        "question": "Which quality is listed as a key quality of admirable people in the warm-up?",
+        "options": ["Arrogance", "Determination", "Selfishness", "Laziness"],
+        "correct": 1,
+        "explanation": "Determination (sự quyết tâm) là một trong những phẩm chất đáng ngưỡng mộ được liệt kê."
+      },
+      {
+        "type": "mcq",
+        "question": "Choose the correct form: 'Her perseverance and passion for knowledge _____ the world of science forever.'",
+        "options": ["change", "changed", "changing", "changes"],
+        "correct": 1,
+        "explanation": "Câu của Nam dùng thì quá khứ đơn: 'changed the world of science forever.'"
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'overcome' mean?",
+        "options": ["To give up", "To successfully deal with a problem", "To avoid", "To create"],
+        "correct": 1,
+        "explanation": "'Overcome' nghĩa là vượt qua. Mai nói: 'Her story really inspires me to work hard and overcome any obstacles.'"
+      },
+      {
+        "type": "mcq",
+        "question": "What is the Vietnamese meaning of 'dedication'?",
+        "options": ["Sự lười biếng", "Sự cống hiến", "Sự thất bại", "Sự kiêu ngạo"],
+        "correct": 1,
+        "explanation": "'Dedication' nghĩa là sự cống hiến, tận tụy với công việc."
+      }
+    ],
     "exercises": [
       {
         "id": "p1-ex1",

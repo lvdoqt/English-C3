@@ -17,6 +17,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "How did people communicate fifty years ago according to the passage?",
+        "options": ["By email", "By text messages", "By writing letters", "By video calls"],
+        "correct": 2,
+        "explanation": "People had to write letters and wait days or weeks for a reply."
+      },
+      {
+        "type": "mcq",
+        "question": "What devices do students use to access thousands of books?",
+        "options": ["Desktop computer", "Tablet or e-reader", "Smartwatch", "Speaker"],
+        "correct": 1,
+        "explanation": "With a tablet or an e-reader, students can access thousands of books."
+      },
+      {
+        "type": "mcq",
+        "question": "What health issues can too much screen time cause?",
+        "options": ["Headache and fever", "Eye strain and lack of sleep", "Back pain", "Allergies"],
+        "correct": 1,
+        "explanation": "Too much screen time can lead to eye strain and lack of sleep."
+      },
+      {
+        "type": "mcq",
+        "question": "What do experts recommend doing before bedtime?",
+        "options": ["Reading on a tablet", "Turning off devices at least one hour before", "Watching TV", "Playing video games"],
+        "correct": 1,
+        "explanation": "Experts recommend turning off devices at least one hour before bedtime."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'collaborate' mean in the passage?",
+        "options": ["To work together", "To compete", "To communicate", "To celebrate"],
+        "correct": 0,
+        "explanation": "Collaborate = cộng tác, làm việc cùng nhau."
+      },
+      {
+        "type": "mcq",
+        "question": "What allows people to work from home according to the passage?",
+        "options": ["Desktop computers", "Laptops and video calls", "Printed documents", "Landline phones"],
+        "correct": 1,
+        "explanation": "People can work from home using laptops and video calls."
+      },
+      {
+        "type": "mcq",
+        "question": "What is cloud storage used for?",
+        "options": ["Storing physical books", "Sharing documents and collaborating in real time", "Charging devices", "Printing documents"],
+        "correct": 1,
+        "explanation": "Cloud storage allows teams to share documents and collaborate in real time."
+      },
+      {
+        "type": "mcq",
+        "question": "What is a disadvantage of technology mentioned in the passage?",
+        "options": ["It is too expensive", "People spend too much time on their devices", "It is difficult to use", "It breaks easily"],
+        "correct": 1,
+        "explanation": "Many people spend too much time on their devices, causing health issues."
+      },
+      {
+        "type": "mcq",
+        "question": "In the speaking section, which device is recommended as a sample presentation?",
+        "options": ["Samsung Galaxy Tab", "iPad Air", "iPhone 15", "MacBook Pro"],
+        "correct": 1,
+        "explanation": "The sample presentation recommends the iPad Air."
+      },
+      {
+        "type": "mcq",
+        "question": "What is the first part of a presentation structure according to the lesson?",
+        "options": ["Features", "Benefits", "Introduction", "Conclusion"],
+        "correct": 2,
+        "explanation": "The first part is Introduction - name of the device and what it is."
+      }
+    ],
     "exercises": [
       {
         "id": "sk1-mcq1",

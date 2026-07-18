@@ -27,6 +27,128 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "What reading skill involves reading quickly to get the main idea?",
+        "options": [
+          "Scanning",
+          "Skimming",
+          "Inferring",
+          "Paraphrasing"
+        ],
+        "correct": 1,
+        "explanation": "Skimming là đọc lướt để nắm ý chính, khác với scanning (tìm thông tin cụ thể)."
+      },
+      {
+        "type": "mcq",
+        "question": "According to the reading text, where was Marie Curie born?",
+        "options": [
+          "Paris, France",
+          "Warsaw, Poland",
+          "Berlin, Germany",
+          "London, England"
+        ],
+        "correct": 1,
+        "explanation": "Bài đọc nêu rõ Marie Curie sinh ra ở Warsaw, Ba Lan."
+      },
+      {
+        "type": "mcq",
+        "question": "What did Marie and Pierre Curie discover in 1898?",
+        "options": [
+          "X-rays and uranium",
+          "Polonium and radium",
+          "Radiation and electricity",
+          "Neutrons and protons"
+        ],
+        "correct": 1,
+        "explanation": "Năm 1898, hai ông bà Curie phát hiện ra polonium và radium."
+      },
+      {
+        "type": "mcq",
+        "question": "What happened to Pierre Curie in 1906?",
+        "options": [
+          "He won his second Nobel Prize",
+          "He died in a street accident",
+          "He moved to the United States",
+          "He retired from research"
+        ],
+        "correct": 1,
+        "explanation": "Pierre Curie qua đời trong một tai nạn đường phố năm 1906."
+      },
+      {
+        "type": "mcq",
+        "question": "According to the Steve Jobs passage, what influenced Apple's typography?",
+        "options": [
+          "Engineering classes",
+          "Calligraphy classes",
+          "Art school",
+          "Computer science"
+        ],
+        "correct": 1,
+        "explanation": "Jobs học calligraphy (thư pháp) và sau đó áp dụng vào thiết kế chữ của Apple."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'scanning' mean in reading?",
+        "options": [
+          "Reading every word carefully",
+          "Looking for specific information",
+          "Guessing meaning from context",
+          "Summarizing the main points"
+        ],
+        "correct": 1,
+        "explanation": "Scanning là kỹ thuật đọc để tìm thông tin cụ thể như ngày tháng, tên riêng."
+      },
+      {
+        "type": "mcq",
+        "question": "What was apartheid according to the Nelson Mandela text?",
+        "options": [
+          "A political party",
+          "A system of racial segregation",
+          "A type of government",
+          "A religious movement"
+        ],
+        "correct": 1,
+        "explanation": "Apartheid là hệ thống phân biệt chủng tộc ở Nam Phi."
+      },
+      {
+        "type": "mcq",
+        "question": "How long was Nelson Mandela imprisoned?",
+        "options": [
+          "17 years",
+          "20 years",
+          "27 years",
+          "30 years"
+        ],
+        "correct": 2,
+        "explanation": "Mandela bị tù 27 năm, chủ yếu ở đảo Robben."
+      },
+      {
+        "type": "mcq",
+        "question": "What is the main idea of the Marie Curie biography?",
+        "options": [
+          "How to discover chemical elements",
+          "Marie Curie's life, challenges, and achievements",
+          "The history of radioactivity",
+          "Women's rights in Poland"
+        ],
+        "correct": 1,
+        "explanation": "Bài đọc tập trung vào cuộc đời, những thử thách và thành tựu của Marie Curie."
+      },
+      {
+        "type": "mcq",
+        "question": "Which reading strategy helps you understand new words from the surrounding text?",
+        "options": [
+          "Context clues",
+          "Memorization",
+          "Translation",
+          "Dictionary lookup"
+        ],
+        "correct": 0,
+        "explanation": "Context clues (ngữ cảnh) giúp suy luận nghĩa của từ mới mà không cần tra từ điển."
+      }
+    ],
     "exercises": [
       {
         "id": "p4-ex1",

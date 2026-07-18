@@ -18,6 +18,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "What is the main topic of a conservation talk?",
+        "options": ["Nấu ăn", "Bảo vệ động vật hoang dã và môi trường sống", "Thể thao", "Du lịch"],
+        "correct": 1,
+        "explanation": "Chủ đề chính của bài nói về bảo tồn là bảo vệ động vật hoang dã và môi trường sống của chúng."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'endangered' mean in a listening context?",
+        "options": ["An toàn", "Có nguy cơ tuyệt chủng", "Đã tuyệt chủng", "Phổ biến"],
+        "correct": 1,
+        "explanation": "Endangered = có nguy cơ tuyệt chủng, một từ khóa quan trọng khi nghe về bảo tồn."
+      },
+      {
+        "type": "mcq",
+        "question": "What is 'poaching'?",
+        "options": ["Săn bắt hợp pháp", "Săn bắt trái phép", "Bảo vệ động vật", "Cho động vật ăn"],
+        "correct": 1,
+        "explanation": "Poaching là săn bắt trái phép, thường xuất hiện trong các bài nghe về bảo tồn."
+      },
+      {
+        "type": "mcq",
+        "question": "What is a 'sanctuary'?",
+        "options": ["Sở thú", "Khu bảo tồn động vật hoang dã", "Trang trại", "Cửa hàng thú cưng"],
+        "correct": 1,
+        "explanation": "Sanctuary là khu bảo tồn, nơi động vật hoang dã được bảo vệ."
+      },
+      {
+        "type": "mcq",
+        "question": "What should you do before listening to a conservation talk?",
+        "options": ["Ngủ", "Đọc trước câu hỏi", "Nhắm mắt", "Nói chuyện ồn ào"],
+        "correct": 1,
+        "explanation": "Nên đọc câu hỏi trước khi nghe để biết thông tin cần tìm."
+      },
+      {
+        "type": "mcq",
+        "question": "If someone says 'species are declining', what does it mean?",
+        "options": ["Số lượng loài đang tăng", "Số lượng loài đang giảm", "Các loài đang an toàn", "Các loài đã tuyệt chủng"],
+        "correct": 1,
+        "explanation": "Declining nghĩa là đang giảm, trái nghĩa với increasing (đang tăng)."
+      },
+      {
+        "type": "mcq",
+        "question": "What is 'habitat loss'?",
+        "options": ["Có thêm môi trường sống", "Mất môi trường sống tự nhiên", "Xây dựng môi trường sống", "Bảo vệ môi trường sống"],
+        "correct": 1,
+        "explanation": "Habitat loss là mất môi trường sống tự nhiên, một mối đe dọa lớn đối với động vật."
+      },
+      {
+        "type": "mcq",
+        "question": "What conservation action might you hear about in a listening passage?",
+        "options": ["Phá hủy rừng", "Tạo khu bảo tồn động vật hoang dã", "Săn bắt động vật", "Gây ô nhiễm sông"],
+        "correct": 1,
+        "explanation": "Tạo khu bảo tồn là một hành động bảo tồn tích cực thường được đề cập."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'biodiversity' mean?",
+        "options": ["Một loài duy nhất", "Sự đa dạng của các loài sinh vật", "Sự tuyệt chủng", "Ô nhiễm"],
+        "correct": 1,
+        "explanation": "Biodiversity là đa dạng sinh học, chỉ sự phong phú của các loài sinh vật."
+      },
+      {
+        "type": "mcq",
+        "question": "If you hear the word 'currently' in a listening passage, what does it refer to?",
+        "options": ["Trong quá khứ", "Hiện tại", "Không bao giờ", "Trong tương lai"],
+        "correct": 1,
+        "explanation": "'Currently' nghĩa là hiện tại, một từ chỉ thời gian thường gặp trong bài nghe."
+      }
+    ],
     "exercises": [
       {
         "id": "listening-ex1",

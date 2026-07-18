@@ -18,6 +18,18 @@
         }
       ]
     },
+    "practice": [
+      {"type":"mcq","question":"What is the first step in career planning according to the theory?","options":["Nộp đơn xin việc","Tự đánh giá (Self-assessment)","Viết CV","Tham gia phỏng vấn"],"correct":1,"explanation":"Bước đầu tiên là self-assessment - hiểu rõ sở thích, kỹ năng, giá trị và tính cách của bản thân."},
+      {"type":"mcq","question":"What does 'skimming' mean in reading skills?","options":["Đọc chi tiết từng từ","Đọc lướt để nắm ý chính","Tìm thông tin cụ thể","Suy luận nội dung"],"correct":1,"explanation":"'Skimming' là kỹ năng đọc lướt để nắm ý chính của bài đọc một cách nhanh chóng."},
+      {"type":"mcq","question":"What is 'scanning' used for?","options":["Đọc để giải trí","Tìm thông tin cụ thể như ngày tháng, tên riêng","Đọc để hiểu toàn bộ bài","Phân tích ngữ pháp"],"correct":1,"explanation":"'Scanning' là kỹ năng đọc để tìm thông tin cụ thể như ngày tháng, số liệu, tên riêng."},
+      {"type":"mcq","question":"Complete: 'Career planning is not a _____ activity.'","options":["important","one-time","regular","necessary"],"correct":1,"explanation":"Lập kế hoạch nghề nghiệp không phải là hoạt động một lần - cần xem xét và cập nhật thường xuyên."},
+      {"type":"mcq","question":"What should you do during the research step of career planning?","options":["Bỏ qua thông tin","Tìm hiểu về bằng cấp, thị trường việc làm và lương","Chỉ đọc sách","Không làm gì"],"correct":1,"explanation":"Bước nghiên cứu cần tìm hiểu về bằng cấp yêu cầu, thị trường việc làm và mức lương."},
+      {"type":"mcq","question":"What does 'networking' mean in job hunting?","options":["Chơi game","Xây dựng mối quan hệ nghề nghiệp","Ngủ","Ăn uống"],"correct":1,"explanation":"'Networking' là xây dựng và duy trì mối quan hệ nghề nghiệp để hỗ trợ phát triển sự nghiệp."},
+      {"type":"mcq","question":"Why is online presence important for job hunting?","options":["Không quan trọng","Nhà tuyển dụng tìm kiếm ứng viên trực tuyến","Để chơi game","Để lãng phí thời gian"],"correct":1,"explanation":"Nhà tuyển dụng thường tìm kiếm ứng viên trên LinkedIn và mạng xã hội chuyên nghiệp."},
+      {"type":"mcq","question":"What does 'customize' mean in the context of CV writing?","options":["Sao chép","Tùy chỉnh theo nhu cầu cụ thể","Xóa bỏ","Bỏ qua"],"correct":1,"explanation":"'Customize CV' nghĩa là tùy chỉnh CV cho phù hợp với từng vị trí công việc cụ thể."},
+      {"type":"mcq","question":"What should you do after an interview?","options":["Quên ngay","Gửi email cảm ơn","Phàn nàn","Không làm gì"],"correct":1,"explanation":"Sau phỏng vấn, nên gửi email cảm ơn để thể hiện sự chuyên nghiệp và lịch sự."},
+      {"type":"mcq","question":"According to the theory, what does 'proactive' mean?","options":["Lười biếng","Chủ động, tích cực hành động","Thụ động","Chờ đợi người khác"],"correct":1,"explanation":"'Proactive' nghĩa là chủ động, tích cực hành động để tạo cơ hội cho bản thân."}
+    ],
     "exercises": [
       {
         "id": "reading-ex1",

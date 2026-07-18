@@ -18,6 +18,18 @@
         }
       ]
     },
+    "practice": [
+      {"type":"mcq","question":"What is the main reason people migrate to cities according to the passage?","options":["Du lịch","Cơ hội kinh tế","Thời tiết tốt hơn","Học nấu ăn"],"correct":1,"explanation":"Bài đọc nói lý do chính là cơ hội kinh tế (economic opportunity)."},
+      {"type":"mcq","question":"What does 'inadequate infrastructure' mean?","options":["Cơ sở hạ tầng đầy đủ","Cơ sở hạ tầng không đủ","Cơ sở hạ tầng hiện đại","Cơ sở hạ tầng hoàn hảo"],"correct":1,"explanation":"'Inadequate' nghĩa là không đủ, thiếu."},
+      {"type":"mcq","question":"According to the reading, what is a benefit of urbanisation?","options":["Ô nhiễm không khí","Cơ hội việc làm tốt hơn","Kẹt xe","Khu ổ chuột"],"correct":1,"explanation":"Cơ hội việc làm tốt hơn là lợi ích của đô thị hóa."},
+      {"type":"mcq","question":"What reading skill means 'reading quickly to get the main idea'?","options":["Scanning","Skimming","Inferring","Summarizing"],"correct":1,"explanation":"Skimming là đọc lướt để nắm ý chính."},
+      {"type":"mcq","question":"What is a challenge of rapid urbanisation mentioned in the passage?","options":["Quá nhiều công viên","Tắc nghẽn giao thông","Đường phố vắng vẻ","Không khí trong lành"],"correct":1,"explanation":"Tắc nghẽn giao thông (traffic congestion) là thách thức của đô thị hóa."},
+      {"type":"mcq","question":"What is the population of Hanoi mentioned in the second passage?","options":["Hơn 5 triệu","Hơn 8 triệu","Hơn 10 triệu","Hơn 12 triệu"],"correct":1,"explanation":"Hà Nội có hơn 8 triệu dân theo bài đọc."},
+      {"type":"mcq","question":"What was the main transportation in old Hanoi?","options":["Xe hơi và xe buýt","Xe đạp và xích lô","Tàu điện ngầm","Xe máy"],"correct":1,"explanation":"Xe đạp và xích lô là phương tiện chính ở Hà Nội xưa."},
+      {"type":"mcq","question":"The word 'retain' in the passage means:","options":["Mất đi","Giữ lại","Phá hủy","Quên lãng"],"correct":1,"explanation":"'Retain' nghĩa là giữ lại, duy trì (ở đây là Phố cổ vẫn giữ được nét quyến rũ)."},
+      {"type":"mcq","question":"What does 'metropolis' mean?","options":["Làng nhỏ","Đô thị lớn","Nông trại","Ngọn núi"],"correct":1,"explanation":"'Metropolis' nghĩa là đô thị lớn, thủ đô."},
+      {"type":"mcq","question":"What solution does the passage suggest for urbanisation challenges?","options":["Ngừng đô thị hóa","Đầu tư vào quy hoạch và cơ sở hạ tầng","Đưa mọi người về nông thôn","Xây thêm khu ổ chuột"],"correct":1,"explanation":"Giải pháp là đầu tư vào quy hoạch đô thị và cơ sở hạ tầng."}
+    ],
     "exercises": [
       {
         "id": "reading-ex1",

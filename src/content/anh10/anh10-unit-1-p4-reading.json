@@ -27,6 +27,138 @@
         }
       ]
     },
+    "practice": [
+      {
+        "id": "p4-practice-1",
+        "type": "mcq",
+        "question": "What is the purpose of the 'Introduction' section in a biography?",
+        "options": [
+          "To describe the person's childhood in detail",
+          "To introduce who the person is and what they are famous for",
+          "To list all of the person's achievements",
+          "To discuss the person's daily habits"
+        ],
+        "correct": 1,
+        "explanation": "Phần Introduction trong tiểu sử có chức năng giới thiệu nhân vật là ai và nổi tiếng về điều gì. Thời thơ ấu thuộc 'Early life', thành tựu thuộc 'Career/Achievements', thói quen không phải nội dung chính."
+      },
+      {
+        "id": "p4-practice-2",
+        "type": "mcq",
+        "question": "Which of the following best defines 'skimming' as a reading skill?",
+        "options": [
+          "Reading every word carefully to understand details",
+          "Reading quickly to get the general idea of the text",
+          "Searching for specific information such as dates or names",
+          "Reading the text aloud to check pronunciation"
+        ],
+        "correct": 1,
+        "explanation": "Skimming là đọc lướt để nắm ý chính (general idea). Tìm thông tin cụ thể là scanning, đọc chi tiết là intensive reading."
+      },
+      {
+        "id": "p4-practice-3",
+        "type": "mcq",
+        "question": "To find the year Marie Curie won her first Nobel Prize, which reading skill should you use?",
+        "options": [
+          "Skimming",
+          "Scanning",
+          "Making inferences",
+          "Summarizing"
+        ],
+        "correct": 1,
+        "explanation": "Scanning là kỹ năng tìm thông tin cụ thể (ngày tháng, số liệu) trong bài đọc. Bạn scan để tìm nhanh năm 1903 trong bài."
+      },
+      {
+        "id": "p4-practice-4",
+        "type": "mcq",
+        "question": "What is the main idea of the passage about Steve Jobs?",
+        "options": [
+          "Apple is a successful technology company",
+          "Steve Jobs was a visionary entrepreneur who overcame failure to transform technology",
+          "Calligraphy influenced the design of Apple computers",
+          "Steve Jobs died from pancreatic cancer in 2011"
+        ],
+        "correct": 1,
+        "explanation": "Ý chính của bài là Steve Jobs là một nhà sáng lập có tầm nhìn, vượt qua thất bại (bị sa thải) để tạo ra những sản phẩm đột phá và biến Apple thành công ty giá trị nhất thế giới."
+      },
+      {
+        "id": "p4-practice-5",
+        "type": "mcq",
+        "question": "From the fact that Nelson Mandela spent 27 years in prison but later promoted reconciliation, what can we infer about his character?",
+        "options": [
+          "He was weak and easily influenced by others",
+          "He was vengeful and held grudges",
+          "He was resilient, forgiving, and committed to peace",
+          "He was indifferent to the suffering of others"
+        ],
+        "correct": 2,
+        "explanation": "Có thể suy luận (infer) rằng Mandela là người kiên cường (resilient), biết tha thứ (forgiving) và cam kết với hòa bình. Dù bị tù 27 năm, ông vẫn thúc đẩy hòa giải chủng tộc thay vì trả thù."
+      },
+      {
+        "id": "p4-practice-6",
+        "type": "mcq",
+        "question": "In the sentence 'Marie Curie made groundbreaking discoveries about radioactivity,' the word 'groundbreaking' most nearly means:",
+        "options": [
+          "Traditional and expected",
+          "Revolutionary and innovative",
+          "Simple and straightforward",
+          "Dangerous and risky"
+        ],
+        "correct": 1,
+        "explanation": "'Groundbreaking' có nghĩa là đột phá, mang tính cách mạng (revolutionary and innovative). Từ này thường dùng để mô tả những khám phá hoặc phát minh thay đổi cách hiểu biết của con người."
+      },
+      {
+        "id": "p4-practice-7",
+        "type": "mcq",
+        "question": "What made Marie Curie unique in the history of the Nobel Prize?",
+        "options": [
+          "She won a Nobel Prize at the youngest age ever",
+          "She was the first woman to win and the only person to win in two different sciences",
+          "She won three Nobel Prizes in different fields",
+          "She was the first person to refuse a Nobel Prize"
+        ],
+        "correct": 1,
+        "explanation": "Marie Curie là người phụ nữ đầu tiên đoạt giải Nobel (1903 - Vật lý) và là người duy nhất đoạt giải Nobel ở hai lĩnh vực khoa học khác nhau (Vật lý 1903 và Hóa học 1911)."
+      },
+      {
+        "id": "p4-practice-8",
+        "type": "mcq",
+        "question": "Which of the following products is NOT mentioned in the passage about Steve Jobs?",
+        "options": [
+          "Macintosh",
+          "iPod",
+          "iPad",
+          "Apple Watch"
+        ],
+        "correct": 3,
+        "explanation": "Bài đọc về Steve Jobs đề cập đến Macintosh, iPod, iPhone, và iPad. Apple Watch không được nhắc đến trong đoạn văn này."
+      },
+      {
+        "id": "p4-practice-9",
+        "type": "mcq",
+        "question": "What did Nelson Mandela establish to address past injustices in South Africa?",
+        "options": [
+          "A new military government",
+          "The Truth and Reconciliation Commission",
+          "An international court of justice",
+          "A system of racial segregation"
+        ],
+        "correct": 1,
+        "explanation": "Mandela thành lập 'The Truth and Reconciliation Commission' (Ủy ban Sự thật và Hòa giải) để giải quyết những bất công trong quá khứ, thay vì trả thù hay xét xử."
+      },
+      {
+        "id": "p4-practice-10",
+        "type": "mcq",
+        "question": "Which reading strategy involves using surrounding words and sentences to understand the meaning of an unfamiliar word?",
+        "options": [
+          "Skimming",
+          "Scanning",
+          "Understanding context",
+          "Making inferences"
+        ],
+        "correct": 2,
+        "explanation": "Understanding context (hiểu ngữ cảnh) là chiến lược dùng các từ và câu xung quanh để đoán nghĩa của từ mới. Đây là kỹ năng quan trọng khi đọc mà không có từ điển."
+      }
+    ],
     "exercises": [
       {
         "id": "p4-ex1",

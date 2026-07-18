@@ -17,6 +17,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "How many hours do many people spend working during their lifetime?",
+        "options": ["More than 40,000 hours", "More than 80,000 hours", "More than 100,000 hours", "More than 200,000 hours"],
+        "correct": 1,
+        "explanation": "The passage says more than 80,000 hours."
+      },
+      {
+        "type": "mcq",
+        "question": "According to the passage, which should NOT be the only factor when choosing a career?",
+        "options": ["Interest", "Skills", "Salary", "Opportunities"],
+        "correct": 2,
+        "explanation": "Salary shouldn't be the only factor when choosing a career."
+      },
+      {
+        "type": "mcq",
+        "question": "If you love what you do, you'll be _____ motivated that you will succeed.",
+        "options": ["so", "such", "very", "too"],
+        "correct": 0,
+        "explanation": "so + adj + that: 'so motivated that'."
+      },
+      {
+        "type": "mcq",
+        "question": "What are the three things to consider when choosing a career?",
+        "options": ["Interests, skills, and job opportunities", "Salary, location, and hours", "Friends, family, and hobbies", "Age, height, and weight"],
+        "correct": 0,
+        "explanation": "The passage mentions interests, skills/strengths, and job opportunities."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: 'Some fields have so many candidates _____ competition is fierce.'",
+        "options": ["that", "which", "who", "what"],
+        "correct": 0,
+        "explanation": "so + many + N + that: so many candidates that."
+      },
+      {
+        "type": "mcq",
+        "question": "People with high salaries may suffer from _____ if they don't enjoy their work.",
+        "options": ["stress and boredom", "happiness", "excitement", "success"],
+        "correct": 0,
+        "explanation": "The passage says they may suffer from stress and boredom."
+      },
+      {
+        "type": "mcq",
+        "question": "According to the passage, career choices _____ your whole life.",
+        "options": ["affect", "ignore", "avoid", "forget"],
+        "correct": 0,
+        "explanation": "Career choices affect your whole life."
+      },
+      {
+        "type": "mcq",
+        "question": "What does the passage suggest you do to learn about different careers?",
+        "options": ["Ignore other professions", "Talk to people in various professions", "Only focus on salary", "Choose randomly"],
+        "correct": 1,
+        "explanation": "The passage advises talking to people in various professions."
+      },
+      {
+        "type": "mcq",
+        "question": "What skill does a graphic designer need according to the speaking section?",
+        "options": ["Creativity and attention to detail", "Cooking", "Driving", "Flying"],
+        "correct": 0,
+        "explanation": "A graphic designer needs creativity, attention to detail, and communication."
+      },
+      {
+        "type": "mcq",
+        "question": "What is the main idea of the reading passage?",
+        "options": ["How to choose the right career", "How to earn more money", "How to apply for a job", "How to write a resume"],
+        "correct": 0,
+        "explanation": "The passage is about 'How to Choose the Right Career' (chọn nghề nghiệp phù hợp)."
+      }
+    ],
     "exercises": [
       {
         "id": "sk1-mcq1",

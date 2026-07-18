@@ -22,6 +22,128 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Câu nào sau đây dùng đúng để nói về việc sử dụng AI?",
+        "options": [
+          "I like playing games",
+          "I have Siri set reminders for me",
+          "Good morning everyone",
+          "How are you today"
+        ],
+        "correct": 1,
+        "explanation": "'I have Siri set reminders for me' sử dụng thể sai khiến (have + O + V) để diễn tả việc dùng AI."
+      },
+      {
+        "type": "mcq",
+        "question": "Để diễn tả lợi ích của AI, ta dùng cấu trúc nào?",
+        "options": [
+          "AI is useless because...",
+          "One benefit of AI is that...",
+          "AI makes everything worse",
+          "I hate using AI"
+        ],
+        "correct": 1,
+        "explanation": "'One benefit of AI is that...' là cách diễn đạt phù hợp để nêu lợi ích của AI."
+      },
+      {
+        "type": "mcq",
+        "question": "Cấu trúc nào thể hiện sự lo ngại về AI?",
+        "options": [
+          "AI is perfect",
+          "I'm worried that AI may replace workers",
+          "AI has no problems",
+          "Everything is fine with AI"
+        ],
+        "correct": 1,
+        "explanation": "'I'm worried that...' thể hiện sự lo ngại một cách lịch sự và tự nhiên khi thảo luận về AI."
+      },
+      {
+        "type": "mcq",
+        "question": "Hoàn thành câu: 'AI _____ by analyzing large amounts of data.'",
+        "options": [
+          "work",
+          "works",
+          "working",
+          "worked"
+        ],
+        "correct": 1,
+        "explanation": "'Works' (số ít) phù hợp với chủ ngữ 'AI' - AI hoạt động bằng cách phân tích dữ liệu."
+      },
+      {
+        "type": "mcq",
+        "question": "Cụm từ nào dùng để đưa ra ý kiến cá nhân?",
+        "options": [
+          "In my opinion",
+          "On the other hand",
+          "For example",
+          "As a result"
+        ],
+        "correct": 0,
+        "explanation": "'In my opinion' (theo ý kiến của tôi) là cụm từ dùng để bày tỏ quan điểm cá nhân."
+      },
+      {
+        "type": "mcq",
+        "question": "Ứng dụng nào sau đây KHÔNG phải là ứng dụng AI?",
+        "options": [
+          "Trợ lý ảo Siri",
+          "Nhận dạng khuôn mặt",
+          "Bút chì",
+          "Xe tự lái"
+        ],
+        "correct": 2,
+        "explanation": "Bút chì (pencil) không phải là ứng dụng AI. Siri, nhận dạng khuôn mặt và xe tự lái đều dùng AI."
+      },
+      {
+        "type": "mcq",
+        "question": "Hoàn thành câu: 'Thanks to AI, we can work more _____.'",
+        "options": [
+          "efficient",
+          "efficiently",
+          "efficiency",
+          "efficiencies"
+        ],
+        "correct": 1,
+        "explanation": "'Efficiently' (trạng từ) bổ nghĩa cho động từ 'work' - nhờ AI, chúng ta làm việc hiệu quả hơn."
+      },
+      {
+        "type": "mcq",
+        "question": "Để thảo luận về giải pháp cho thách thức AI, ta nói:",
+        "options": [
+          "There are no solutions",
+          "To address this issue, we should...",
+          "AI has no problems",
+          "Just ignore the problems"
+        ],
+        "correct": 1,
+        "explanation": "'To address this issue, we should...' là cách lịch sự để đề xuất giải pháp cho vấn đề."
+      },
+      {
+        "type": "mcq",
+        "question": "Cụm từ 'be careful about' có nghĩa là gì?",
+        "options": [
+          "Phớt lờ",
+          "Cẩn thận về, quan tâm đến",
+          "Vui vẻ về",
+          "Buồn về"
+        ],
+        "correct": 1,
+        "explanation": "'Be careful about' nghĩa là cẩn thận, quan tâm đến một vấn đề nào đó."
+      },
+      {
+        "type": "mcq",
+        "question": "Khi đồng ý với ý kiến về AI, ta nói:",
+        "options": [
+          "That's wrong",
+          "I agree that AI has great potential",
+          "I don't care",
+          "You're incorrect"
+        ],
+        "correct": 1,
+        "explanation": "'I agree that...' là cách lịch sự để bày tỏ sự đồng tình trong thảo luận."
+      }
+    ],
     "exercises": [
       {
         "id": "speaking-ex1",

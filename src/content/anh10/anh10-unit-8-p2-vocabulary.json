@@ -23,6 +23,128 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "What does 'achievement' mean?",
+        "options": [
+          "A failure or mistake",
+          "Something successfully completed through effort",
+          "A daily routine task",
+          "An unexpected problem"
+        ],
+        "correct": 1,
+        "explanation": "'Achievement' nghĩa là thành tựu, điều đạt được sau nỗ lực."
+      },
+      {
+        "type": "mcq",
+        "question": "Choose the correct form: 'She showed great _____ in her research work.'",
+        "options": [
+          "determine",
+          "determined",
+          "determination",
+          "determining"
+        ],
+        "correct": 2,
+        "explanation": "'Determination' (danh từ) nghĩa là sự quyết tâm, phù hợp làm tân ngữ trong câu."
+      },
+      {
+        "type": "mcq",
+        "question": "What is a 'pioneer'?",
+        "options": [
+          "Someone who follows others blindly",
+          "Someone who is first to explore or develop something",
+          "Someone who gives up at the first obstacle",
+          "Someone who avoids new ideas"
+        ],
+        "correct": 1,
+        "explanation": "'Pioneer' nghĩa là người tiên phong, người đầu tiên khám phá hoặc phát triển điều gì đó."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: 'His _____ to the field of medicine saved many lives.'",
+        "options": [
+          "contribute",
+          "contribution",
+          "contributing",
+          "contributed"
+        ],
+        "correct": 1,
+        "explanation": "'Contribution' (danh từ) nghĩa là sự đóng góp, phù hợp với cấu trúc câu."
+      },
+      {
+        "type": "mcq",
+        "question": "Which word means 'có ảnh hưởng lớn' in Vietnamese?",
+        "options": [
+          "Visionary",
+          "Influential",
+          "Devoted",
+          "Courageous"
+        ],
+        "correct": 1,
+        "explanation": "'Influential' nghĩa là có ảnh hưởng lớn, có sức tác động mạnh mẽ."
+      },
+      {
+        "type": "mcq",
+        "question": "Find the synonym of 'devoted':",
+        "options": [
+          "Lazy and careless",
+          "Dedicated and committed",
+          "Indifferent and cold",
+          "Selfish and greedy"
+        ],
+        "correct": 1,
+        "explanation": "'Devoted' đồng nghĩa với 'dedicated', nghĩa là tận tụy, hết lòng."
+      },
+      {
+        "type": "mcq",
+        "question": "What is a 'biography'?",
+        "options": [
+          "A fictional short story",
+          "An account of someone's life written by another person",
+          "A scientific research paper",
+          "A collection of poems and songs"
+        ],
+        "correct": 1,
+        "explanation": "'Biography' là tiểu sử, câu chuyện về cuộc đời của ai đó do người khác viết."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: 'Steve Jobs was a _____ leader who transformed the technology industry.'",
+        "options": [
+          "vision",
+          "visionary",
+          "visible",
+          "visual"
+        ],
+        "correct": 1,
+        "explanation": "'Visionary' (tính từ/danh từ) nghĩa là có tầm nhìn xa trông rộng."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'struggle' mean?",
+        "options": [
+          "To relax and enjoy life",
+          "To fight or make a great effort to achieve something",
+          "To give up without trying",
+          "To ignore problems completely"
+        ],
+        "correct": 1,
+        "explanation": "'Struggle' nghĩa là đấu tranh, nỗ lực rất nhiều để đạt được điều gì."
+      },
+      {
+        "type": "mcq",
+        "question": "Which word means 'di sản để lại'?",
+        "options": [
+          "Legacy",
+          "Achievement",
+          "Contribution",
+          "Biography"
+        ],
+        "correct": 0,
+        "explanation": "'Legacy' nghĩa là di sản, những giá trị để lại cho thế hệ sau."
+      }
+    ],
     "exercises": [
       {
         "id": "p2-ex1",

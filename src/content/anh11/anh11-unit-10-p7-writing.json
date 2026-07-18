@@ -27,6 +27,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Thì nào được dùng chủ yếu khi viết về người đã qua đời?",
+        "options": ["Present Simple", "Past Simple", "Future Simple", "Present Perfect"],
+        "correct": 1,
+        "explanation": "Past Simple được dùng cho hành động đã hoàn thành trong quá khứ."
+      },
+      {
+        "type": "mcq",
+        "question": "Câu mở đầu tiểu sử nào tốt nhất?",
+        "options": ["He was nice", "Marie Curie is widely regarded as a pioneering scientist", "I like him", "This is about someone"],
+        "correct": 1,
+        "explanation": "Mở đầu ấn tượng và giới thiệu rõ ràng về nhân vật."
+      },
+      {
+        "type": "mcq",
+        "question": "Từ nối nào thể hiện sự bổ sung thêm thông tin?",
+        "options": ["However", "Although", "Moreover", "Despite"],
+        "correct": 2,
+        "explanation": "'Moreover' dùng để thêm thông tin, nghĩa là 'hơn nữa'."
+      },
+      {
+        "type": "mcq",
+        "question": "'She _____ in Poland in 1867.'",
+        "options": ["is born", "was born", "has born", "born"],
+        "correct": 1,
+        "explanation": "'Was born' là cấu trúc đúng ở quá khứ đơn để chỉ nơi sinh."
+      },
+      {
+        "type": "mcq",
+        "question": "Cụm từ nào phù hợp để nói về thành tựu?",
+        "options": ["He failed at everything", "He made significant contributions", "He avoided challenges", "He gave up easily"],
+        "correct": 1,
+        "explanation": "'Made significant contributions' diễn tả thành tựu tích cực."
+      },
+      {
+        "type": "mcq",
+        "question": "Phần kết luận của tiểu sử nên bao gồm gì?",
+        "options": ["Thông tin mới chưa đề cập", "Di sản và ảnh hưởng", "Chỉ ý kiến cá nhân", "Sự kiện không liên quan"],
+        "correct": 1,
+        "explanation": "Kết luận nên tóm tắt di sản và ảnh hưởng của người đó."
+      },
+      {
+        "type": "mcq",
+        "question": "'At the _____ of 25, she started her career.'",
+        "options": ["year", "age", "time", "period"],
+        "correct": 1,
+        "explanation": "'At the age of' là cụm từ đúng để chỉ số tuổi."
+      },
+      {
+        "type": "mcq",
+        "question": "Điều gì làm tiểu sử hấp dẫn?",
+        "options": ["Chỉ liệt kê ngày tháng", "Ví dụ và chi tiết cụ thể", "Câu rất ngắn", "Không mô tả"],
+        "correct": 1,
+        "explanation": "Ví dụ và chi tiết cụ thể làm bài viết sinh động và hấp dẫn."
+      },
+      {
+        "type": "mcq",
+        "question": "_____ facing many difficulties, she succeeded.'",
+        "options": ["Because", "Despite", "So", "And"],
+        "correct": 1,
+        "explanation": "'Despite' (mặc dù) + V-ing, chỉ sự nhượng bộ."
+      },
+      {
+        "type": "mcq",
+        "question": "Mục đích của một bài tiểu sử là gì?",
+        "options": ["Kể chuyện hư cấu", "Mô tả cuộc đời và thành tựu của ai đó", "Đưa ra hướng dẫn", "Thuyết phục người đọc"],
+        "correct": 1,
+        "explanation": "Tiểu sử nhằm mô tả cuộc đời, thành tựu và ảnh hưởng của một người."
+      }
+    ],
     "exercises": [
       {
         "id": "p7-ex1",

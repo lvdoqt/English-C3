@@ -23,6 +23,18 @@
         }
       ]
     },
+    "practice": [
+      {"type":"mcq","question":"Cuộc trò chuyện giữa Mai và Nam nói về ai?","options":["Marie Curie","Steve Jobs","Nelson Mandela","Malala Yousafzai"],"correct":0,"explanation":"Đoạn hội thoại nói về Marie Curie - nhà khoa học nữ lừng danh mà Mai đang đọc tiểu sử."},
+      {"type":"mcq","question":"Nam ngưỡng mộ Marie Curie vì phẩm chất nào?","options":["Sự giàu có","Sự cống hiến cho khoa học","Sự nổi tiếng","Vẻ đẹp"],"correct":1,"explanation":"Nam nói: 'I really admire her dedication to science.' - sự cống hiến cho khoa học."},
+      {"type":"mcq","question":"Từ 'admire' có nghĩa là gì?","options":["ghét bỏ","ngưỡng mộ","thờ ơ","chỉ trích"],"correct":1,"explanation":"'Admire' nghĩa là ngưỡng mộ, tôn trọng ai đó vì phẩm chất hoặc thành tựu của họ."},
+      {"type":"mcq","question":"Marie Curie phải đối mặt với thách thức gì?","options":["Nghèo đói","Phân biệt đối xử vì là phụ nữ","Thiếu thông minh","Bệnh tật"],"correct":1,"explanation":"Bài hội thoại đề cập: 'Despite facing discrimination as a woman in science, she never gave up.'"},
+      {"type":"mcq","question":"Marie Curie đã giành bao nhiêu giải Nobel?","options":["1","2","3","4"],"correct":1,"explanation":"Bà giành giải Nobel Vật lý (1903) và Hóa học (1911) - là người duy nhất giành Nobel ở hai lĩnh vực khoa học khác nhau."},
+      {"type":"mcq","question":"Từ 'perseverance' có nghĩa là gì?","options":["sự lười biếng","sự kiên trì","sự thờ ơ","sự từ bỏ"],"correct":1,"explanation":"'Perseverance' nghĩa là sự kiên trì, tiếp tục cố gắng bất chấp khó khăn."},
+      {"type":"mcq","question":"Hoàn thành câu: 'Her story really _____ me to work hard.'","options":["admires","inspires","dedicates","overcomes"],"correct":1,"explanation":"'Inspires' (truyền cảm hứng) là từ phù hợp nhất - câu chuyện của bà truyền cảm hứng cho Mai làm việc chăm chỉ."},
+      {"type":"mcq","question":"'Lòng trắc ẩn' trong tiếng Anh là từ nào?","options":["Determination","Perseverance","Compassion","Courage"],"correct":2,"explanation":"'Compassion' nghĩa là lòng trắc ẩn, sự đồng cảm và quan tâm đến người khác."},
+      {"type":"mcq","question":"Từ 'remarkable' có nghĩa gần nhất với từ nào?","options":["bình thường","xuất sắc","tệ hại","nhỏ bé"],"correct":1,"explanation":"'Remarkable' nghĩa là đáng chú ý, xuất sắc, phi thường."},
+      {"type":"mcq","question":"Bài học Mai rút ra từ câu chuyện Marie Curie là gì?","options":["Bỏ cuộc khi gặp khó khăn","Làm việc chăm chỉ và vượt qua trở ngại","Tránh thử thách","Chỉ tập trung vào tiền bạc"],"correct":1,"explanation":"Mai nói: 'Her story really inspires me to work hard and overcome any obstacles in my life.'"}
+    ],
     "exercises": [
       {
         "id": "p1-ex1",

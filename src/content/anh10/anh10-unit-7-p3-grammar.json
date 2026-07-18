@@ -23,6 +23,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Choose the correct tense: 'Marie Curie _____ two Nobel Prizes in her lifetime.'",
+        "options": ["wins", "won", "was winning", "has won"],
+        "correct": 1,
+        "explanation": "Dùng Past Simple (won) vì đây là hành động hoàn thành trong quá khứ, không còn tiếp diễn."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: 'While she _____ in the laboratory, she discovered radium.'",
+        "options": ["worked", "was working", "works", "has worked"],
+        "correct": 1,
+        "explanation": "'While' thường đi với Past Continuous (was working) để diễn tả hành động đang diễn ra."
+      },
+      {
+        "type": "mcq",
+        "question": "Which signal word is typically used with Past Continuous?",
+        "options": ["Yesterday", "Last week", "At 8pm last night", "In 1990"],
+        "correct": 2,
+        "explanation": "'At 8pm last night' chỉ thời điểm cụ thể trong quá khứ, thường dùng với Past Continuous."
+      },
+      {
+        "type": "mcq",
+        "question": "Select the correct sentence:",
+        "options": ["When I was seeing him, he worked", "When I saw him, he was working", "When I see him, he works", "When I seen him, he worked"],
+        "correct": 1,
+        "explanation": "'When I saw him' (Past Simple) + 'he was working' (Past Continuous) là cấu trúc đúng."
+      },
+      {
+        "type": "mcq",
+        "question": "Which verb is a stative verb and should NOT be used in continuous form?",
+        "options": ["Run", "Eat", "Know", "Sing"],
+        "correct": 2,
+        "explanation": "'Know' là stative verb (động từ trạng thái), không dùng ở thể tiếp diễn."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: 'I _____ a book when my friend called me.'",
+        "options": ["read", "was reading", "have read", "am reading"],
+        "correct": 1,
+        "explanation": "Past Continuous (was reading) cho hành động đang diễn ra thì bị gián đoạn bởi hành động khác."
+      },
+      {
+        "type": "mcq",
+        "question": "What is the correct structure for Past Simple negative?",
+        "options": ["S + didn't + V-ed", "S + didn't + V(inf)", "S + wasn't + V-ing", "S + not + V2"],
+        "correct": 1,
+        "explanation": "Past Simple phủ định: S + didn't + V(nguyên thể)."
+      },
+      {
+        "type": "mcq",
+        "question": "Choose: 'At this time yesterday, we _____ for the exam.'",
+        "options": ["studied", "were studying", "study", "are studying"],
+        "correct": 1,
+        "explanation": "'At this time yesterday' là thời điểm cụ thể, dùng Past Continuous (were studying)."
+      },
+      {
+        "type": "mcq",
+        "question": "Which conjunction is used to connect two simultaneous past actions?",
+        "options": ["Because", "While", "So", "But"],
+        "correct": 1,
+        "explanation": "'While' được dùng để nối hai hành động diễn ra song song trong quá khứ."
+      },
+      {
+        "type": "mcq",
+        "question": "Identify the correct sentence:",
+        "options": ["She was getting up, had breakfast, and left", "She got up, had breakfast, and left", "She was getting up, was having breakfast, and was leaving", "She gets up, has breakfast, and leaves"],
+        "correct": 1,
+        "explanation": "Chuỗi hành động liên tiếp trong quá khứ dùng Past Simple (got up, had, left)."
+      }
+    ],
     "exercises": [
       {
         "id": "p3-ex1",

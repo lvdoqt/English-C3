@@ -27,6 +27,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Steve Jobs sinh năm nào?",
+        "options": ["1955", "1965", "1976", "1985"],
+        "correct": 0,
+        "explanation": "Bài nghe nói: 'Steve Jobs was born on February 24, 1955.'"
+      },
+      {
+        "type": "mcq",
+        "question": "Ai đồng sáng lập Apple với Steve Jobs?",
+        "options": ["Bill Gates", "Steve Wozniak", "Tim Cook", "Mark Zuckerberg"],
+        "correct": 1,
+        "explanation": "Jobs đồng sáng lập Apple với Steve Wozniak năm 1976."
+      },
+      {
+        "type": "mcq",
+        "question": "Jobs và Wozniak bắt đầu Apple ở đâu?",
+        "options": ["Trong nhà máy", "Trong garage", "Trong trường học", "Trong văn phòng"],
+        "correct": 1,
+        "explanation": "Họ bắt đầu Apple trong garage nhà bố mẹ Jobs."
+      },
+      {
+        "type": "mcq",
+        "question": "Điều gì xảy ra năm 1985?",
+        "options": ["Jobs thành lập Apple", "Jobs rời Apple", "Jobs quay lại Apple", "Jobs qua đời"],
+        "correct": 1,
+        "explanation": "Jobs bị buộc phải rời Apple năm 1985 sau đấu tranh quyền lực."
+      },
+      {
+        "type": "mcq",
+        "question": "Sản phẩm nào KHÔNG phải của Apple theo bài nghe?",
+        "options": ["iMac", "iPod", "iPhone", "Android"],
+        "correct": 3,
+        "explanation": "Android là hệ điều hành của Google, không phải sản phẩm của Apple."
+      },
+      {
+        "type": "mcq",
+        "question": "Câu nói nổi tiếng của Steve Jobs là gì?",
+        "options": ["Think different", "Stay hungry, stay foolish", "Just do it", "Be yourself"],
+        "correct": 1,
+        "explanation": "Câu nói nổi tiếng: 'Stay hungry, stay foolish' từ bài phát biểu tại Stanford."
+      },
+      {
+        "type": "mcq",
+        "question": "Steve Jobs mất ở tuổi bao nhiêu?",
+        "options": ["50", "56", "60", "65"],
+        "correct": 1,
+        "explanation": "Jobs qua đời ngày 5/10/2011 ở tuổi 56 vì ung thư tụy."
+      },
+      {
+        "type": "mcq",
+        "question": "Jobs tin rằng công nghệ nên như thế nào?",
+        "options": ["Đắt tiền", "Đẹp và dễ sử dụng", "Phức tạp", "Hiếm"],
+        "correct": 1,
+        "explanation": "Jobs tin công nghệ nên đẹp và dễ sử dụng (beautiful and easy to use)."
+      },
+      {
+        "type": "mcq",
+        "question": "Chiến lược nghe nào tốt nhất để tìm số liệu, ngày tháng?",
+        "options": ["Nghe ý chính", "Nghe thông tin cụ thể", "Nghe thái độ", "Nghe giọng điệu"],
+        "correct": 1,
+        "explanation": "Listening for specific information giúp tìm số liệu, ngày tháng chính xác."
+      },
+      {
+        "type": "mcq",
+        "question": "Jobs đã mua công ty nào đã sản xuất Toy Story?",
+        "options": ["Disney", "Pixar", "NeXT", "Microsoft"],
+        "correct": 1,
+        "explanation": "Jobs mua Pixar, hãng phim sản xuất Toy Story và các phim hoạt hình nổi tiếng."
+      }
+    ],
     "exercises": [
       {
         "id": "p6-ex1",

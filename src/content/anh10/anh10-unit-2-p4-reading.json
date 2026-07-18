@@ -27,6 +27,128 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "What did Marie Curie study at the Sorbonne University in Paris?",
+        "options": [
+          "Physics and mathematics",
+          "Chemistry and biology",
+          "Literature and history",
+          "Philosophy and art"
+        ],
+        "correct": 0,
+        "explanation": "Bài viết nói: 'Marie moved to Paris to study physics and mathematics at the Sorbonne University.'"
+      },
+      {
+        "type": "mcq",
+        "question": "What subject did Steve Jobs audit in college that later influenced Apple's typography?",
+        "options": [
+          "Engineering",
+          "Business",
+          "Calligraphy",
+          "Computer science"
+        ],
+        "correct": 2,
+        "explanation": "Bài viết nói Jobs tham dự tự do các lớp calligraphy, sau đó ảnh hưởng đến kiểu chữ của Apple."
+      },
+      {
+        "type": "mcq",
+        "question": "What did Nelson Mandela focus on during his presidency from 1994 to 1999?",
+        "options": [
+          "Economic growth and trade",
+          "Reconciliation between races",
+          "Military expansion",
+          "Educational reform only"
+        ],
+        "correct": 1,
+        "explanation": "Bài viết nói: 'he focused on reconciliation between races and building a new democratic South Africa.'"
+      },
+      {
+        "type": "mcq",
+        "question": "What is the main purpose of skimming when reading a biography?",
+        "options": [
+          "To find specific numbers and dates",
+          "To get a general idea of the content",
+          "To understand every word in detail",
+          "To analyze grammar structures"
+        ],
+        "correct": 1,
+        "explanation": "Skimming là đọc lướt để nắm ý chính, không phải tìm thông tin chi tiết."
+      },
+      {
+        "type": "mcq",
+        "question": "What is the main idea of the Steve Jobs passage?",
+        "options": [
+          "How Apple computers were built",
+          "The life story of an innovative entrepreneur",
+          "The history of the iPhone",
+          "How to succeed in business"
+        ],
+        "correct": 1,
+        "explanation": "Đoạn văn tóm tắt toàn bộ cuộc đời và sự nghiệp của Steve Jobs, từ khi sinh ra đến khi qua đời."
+      },
+      {
+        "type": "mcq",
+        "question": "In the Nelson Mandela passage, what does 'reconciliation' most closely mean?",
+        "options": [
+          "Conflict and division",
+          "Competition for power",
+          "Forgiveness and restoring harmony",
+          "Isolation and separation"
+        ],
+        "correct": 2,
+        "explanation": "Reconciliation có nghĩa là hòa giải, hàn gắn và khôi phục sự hòa hợp giữa các bên."
+      },
+      {
+        "type": "mcq",
+        "question": "What can be inferred about Marie Curie's character from the text?",
+        "options": [
+          "She gave up easily when facing difficulties",
+          "She was determined and resilient",
+          "She only cared about money",
+          "She preferred to work alone"
+        ],
+        "correct": 1,
+        "explanation": "Có thể suy luận từ việc bà vượt qua nghèo khó, mất chồng, làm việc trong điều kiện nguy hiểm — tất cả cho thấy bà kiên cường và quyết tâm."
+      },
+      {
+        "type": "mcq",
+        "question": "In a biography, which section typically comes right after the introduction?",
+        "options": [
+          "Major achievements",
+          "Early life and education",
+          "Legacy and influence",
+          "Challenges and obstacles"
+        ],
+        "correct": 1,
+        "explanation": "Cấu trúc tiểu sử điển hình: Introduction → Early life → Career/Achievements → Challenges → Legacy."
+      },
+      {
+        "type": "mcq",
+        "question": "In which year was Steve Jobs fired from Apple according to the passage?",
+        "options": [
+          "1976",
+          "1985",
+          "1997",
+          "2005"
+        ],
+        "correct": 1,
+        "explanation": "Bài viết nói: 'He was fired from Apple in 1985 but returned in 1997.'"
+      },
+      {
+        "type": "mcq",
+        "question": "In the Marie Curie text, what does 'groundbreaking' most closely mean?",
+        "options": [
+          "Damaging and harmful",
+          "Traditional and expected",
+          "Innovative and revolutionary",
+          "Simple and easy"
+        ],
+        "correct": 2,
+        "explanation": "'Groundbreaking' nghĩa là đột phá, mang tính cách mạng — chỉ những khám phá làm thay đổi nền khoa học."
+      }
+    ],
     "exercises": [
       {
         "id": "p4-ex1",

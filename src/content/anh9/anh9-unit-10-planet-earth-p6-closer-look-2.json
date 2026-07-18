@@ -13,6 +13,128 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "The Earth, _____ is the third planet from the Sun, orbits at 107,000 km/h.",
+        "options": [
+          "who",
+          "which",
+          "that",
+          "where"
+        ],
+        "correct": 1,
+        "explanation": "Non-defining: which cho vật (The Earth). Không dùng that."
+      },
+      {
+        "type": "mcq",
+        "question": "My school, _____ has a large garden, teaches students about the environment.",
+        "options": [
+          "who",
+          "which",
+          "whose",
+          "when"
+        ],
+        "correct": 1,
+        "explanation": "Which cho vật (my school) trong mệnh đề không xác định."
+      },
+      {
+        "type": "mcq",
+        "question": "'Which' is used for _____ in non-defining relative clauses.",
+        "options": [
+          "people",
+          "things and animals",
+          "places only",
+          "time only"
+        ],
+        "correct": 1,
+        "explanation": "Which dùng cho vật, động vật, sự việc."
+      },
+      {
+        "type": "mcq",
+        "question": "Ha Long Bay, _____ is a UNESCO World Heritage site, attracts millions of tourists.",
+        "options": [
+          "who",
+          "which",
+          "that",
+          "whose"
+        ],
+        "correct": 1,
+        "explanation": "Non-defining: which cho Ha Long Bay (vật)."
+      },
+      {
+        "type": "mcq",
+        "question": "Our teacher, _____ we greatly admire, is passionate about environmental education.",
+        "options": [
+          "who",
+          "which",
+          "that",
+          "where"
+        ],
+        "correct": 0,
+        "explanation": "Who cho người (our teacher) trong mệnh đề không xác định."
+      },
+      {
+        "type": "mcq",
+        "question": "Can we omit the relative pronoun in a non-defining relative clause?",
+        "options": [
+          "Yes, always",
+          "No, never",
+          "Only if it's 'who'",
+          "Only if it's 'which'"
+        ],
+        "correct": 1,
+        "explanation": "Không được bỏ đại từ quan hệ trong mệnh đề không xác định."
+      },
+      {
+        "type": "mcq",
+        "question": "Solar energy, _____ is clean and renewable, is becoming more affordable.",
+        "options": [
+          "who",
+          "which",
+          "whose",
+          "where"
+        ],
+        "correct": 1,
+        "explanation": "Which cho solar energy (năng lượng mặt trời)."
+      },
+      {
+        "type": "mcq",
+        "question": "Vietnam, _____ is in Southeast Asia, has a long coastline.",
+        "options": [
+          "who",
+          "which",
+          "that",
+          "where"
+        ],
+        "correct": 1,
+        "explanation": "Non-defining: which cho Vietnam."
+      },
+      {
+        "type": "mcq",
+        "question": "Non-defining relative clauses provide _____ information.",
+        "options": [
+          "essential",
+          "extra",
+          "defining",
+          "no"
+        ],
+        "correct": 1,
+        "explanation": "Non-defining clauses cung cấp thông tin bổ sung (extra information), không phải thông tin cốt yếu."
+      },
+      {
+        "type": "mcq",
+        "question": "My friend, _____ mother is a marine biologist, knows a lot about ocean conservation.",
+        "options": [
+          "who",
+          "which",
+          "whose",
+          "where"
+        ],
+        "correct": 2,
+        "explanation": "Whose = sở hữu (the mother of my friend là nhà sinh vật biển)."
+      }
+    ],
     "exercises": [
       {
         "id": "p6-mcq1",

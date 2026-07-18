@@ -22,6 +22,18 @@
         }
       ]
     },
+    "practice": [
+      {"type":"mcq","question":"Which expression is used to describe changes in a city?","options":["I like it","The city has become more crowded","Thank you","Good morning"],"correct":1,"explanation":"'The city has become...' là cách diễn đạt sự thay đổi."},
+      {"type":"mcq","question":"Complete: 'In the past, the streets were empty, but _____ they are very busy.'","options":["yesterday","nowadays","tomorrow","last year"],"correct":1,"explanation":"'Nowadays' (ngày nay) dùng để so sánh quá khứ và hiện tại."},
+      {"type":"mcq","question":"Which phrase expresses an opinion?","options":["In my opinion","Goodbye","See you","How much"],"correct":0,"explanation":"'In my opinion' (theo ý kiến tôi) dùng để bày tỏ quan điểm."},
+      {"type":"mcq","question":"Complete: 'One _____ of living in the city is better job opportunities.'","options":["disadvantage","advantage","problem","difficulty"],"correct":1,"explanation":"'Advantage' (lợi ích) phù hợp với ngữ cảnh tích cực."},
+      {"type":"mcq","question":"Which word describes the PAST of a city?","options":["High-rise buildings","Metro system","Rice fields","Shopping malls"],"correct":2,"explanation":"Rice fields (cánh đồng lúa) thường mô tả quá khứ trước khi đô thị hóa."},
+      {"type":"mcq","question":"Complete the double comparative: 'The _____ people move to cities, the _____ crowded they become.'","options":["many/much","more/more","most/most","much/many"],"correct":1,"explanation":"So sánh kép: The more..., the more..."},
+      {"type":"mcq","question":"Which sentence suggests a solution to urban problems?","options":["I don't care","We should improve public transport","It's too bad","Maybe later"],"correct":1,"explanation":"'We should...' đề xuất giải pháp."},
+      {"type":"mcq","question":"Which describes modern cities?","options":["Đường vắng vẻ","Chợ truyền thống","Siêu thị và cửa hàng tiện lợi","Không có tòa nhà"],"correct":2,"explanation":"Siêu thị và cửa hàng tiện lợi là đặc điểm của thành phố hiện đại."},
+      {"type":"mcq","question":"Complete: 'It used to be peaceful, but now it is _____.'","options":["quiet","empty","noisy and crowded","small"],"correct":2,"explanation":"Thành phố ngày nay thường ồn ào và đông đúc (noisy and crowded)."},
+      {"type":"mcq","question":"Which phrase discusses a disadvantage of urbanisation?","options":["The main benefit is...","One problem is traffic congestion","It's wonderful","I enjoy city life"],"correct":1,"explanation":"'One problem is...' thảo luận về vấn đề / nhược điểm."}
+    ],
     "exercises": [
       {
         "id": "speaking-ex1",

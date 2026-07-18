@@ -17,6 +17,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "According to the dialogue, which country did Mark just come back from?",
+        "options": ["Malaysia", "Singapore", "Thailand", "India"],
+        "correct": 1,
+        "explanation": "Mark said: 'I've just come back from Singapore.'"
+      },
+      {
+        "type": "mcq",
+        "question": "What languages does Singlish mix with English?",
+        "options": ["Chinese and Malay", "Hindi and Tamil", "Japanese and Korean", "French and Spanish"],
+        "correct": 0,
+        "explanation": "Singlish mixes English with Chinese and Malay (and Tamil)."
+      },
+      {
+        "type": "mcq",
+        "question": "What does Mark say is the most important thing about learning English?",
+        "options": ["Speaking like a native", "Being able to communicate", "Knowing all grammar", "Writing perfectly"],
+        "correct": 1,
+        "explanation": "Mark said: 'The most important thing is that we can communicate with other English speakers.'"
+      },
+      {
+        "type": "mcq",
+        "question": "What does Nam say about English across countries?",
+        "options": ["It is the same everywhere", "It varies across countries", "Only British English is correct", "American English is easiest"],
+        "correct": 1,
+        "explanation": "Nam said: 'English varies across countries. British English, American English, Australian English...'"
+      },
+      {
+        "type": "mcq",
+        "question": "The term 'World Englishes' refers to _____.",
+        "options": ["only British English", "only American English", "different varieties of English worldwide", "English dictionaries"],
+        "correct": 2,
+        "explanation": "World Englishes = các biến thể tiếng Anh trên thế giới."
+      },
+      {
+        "type": "mcq",
+        "question": "At first, Mark found Singlish _____.",
+        "options": ["easy to understand", "a bit difficult", "impossible", "boring"],
+        "correct": 1,
+        "explanation": "Mark said: 'At first it was a bit difficult because they mix English with Chinese and Malay words.'"
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'get used to' mean in the dialogue?",
+        "options": ["stop doing", "become familiar with", "start hating", "forget about"],
+        "correct": 1,
+        "explanation": "Mark said: 'after a few days, I got used to it' → quen với."
+      },
+      {
+        "type": "mcq",
+        "question": "According to Mark, which variety we learn _____.",
+        "options": ["matters a lot", "doesn't really matter", "is the most important", "should be British English"],
+        "correct": 1,
+        "explanation": "Mark said: 'Not really. The most important thing is that we can communicate.'"
+      },
+      {
+        "type": "mcq",
+        "question": "English is described as a global _____ in the dialogue.",
+        "options": ["language", "lingua franca", "dialect", "accent"],
+        "correct": 1,
+        "explanation": "Mark said: 'English is a global lingua franca now.'"
+      },
+      {
+        "type": "mcq",
+        "question": "How did Mark feel about Singlish after a few days?",
+        "options": ["He still found it difficult", "He got used to it", "He gave up", "He moved to another country"],
+        "correct": 1,
+        "explanation": "Mark said: 'After a few days, I got used to it.'"
+      }
+    ],
     "exercises": [
       {
         "id": "gs-mcq1",

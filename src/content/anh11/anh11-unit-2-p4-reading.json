@@ -27,6 +27,88 @@
         }
       ]
     },
+    "practice": [
+      {
+        "id": "p4-prac1",
+        "type": "mcq",
+        "question": "What is 'skimming' in reading?",
+        "options": ["Reading every word carefully", "Reading quickly for main ideas", "Reading aloud", "Reading only the conclusion"],
+        "correct": 1,
+        "explanation": "Skimming là đọc lướt để nắm ý chính của bài."
+      },
+      {
+        "id": "p4-prac2",
+        "type": "mcq",
+        "question": "Where was Marie Curie born?",
+        "options": ["Paris, France", "Warsaw, Poland", "London, England", "Berlin, Germany"],
+        "correct": 1,
+        "explanation": "Bài đọc nói: 'Marie Curie was born Maria Sklodowska in Warsaw, Poland.'"
+      },
+      {
+        "id": "p4-prac3",
+        "type": "mcq",
+        "question": "In which year did Marie move to Paris to study?",
+        "options": ["1867", "1881", "1891", "1901"],
+        "correct": 2,
+        "explanation": "Bài đọc: 'In 1891, at the age of 24, Marie moved to Paris to study physics and mathematics.'"
+      },
+      {
+        "id": "p4-prac4",
+        "type": "mcq",
+        "question": "What elements did Marie and Pierre discover?",
+        "options": ["Uranium and thorium", "Polonium and radium", "Gold and silver", "Nitrogen and oxygen"],
+        "correct": 1,
+        "explanation": "Bài đọc: 'In 1898, the Curies discovered two new radioactive elements: polonium and radium.'"
+      },
+      {
+        "id": "p4-prac5",
+        "type": "mcq",
+        "question": "What was Steve Jobs known for?",
+        "options": ["Laziness", "Perfectionism and innovation", "Avoiding challenges", "Being ordinary"],
+        "correct": 1,
+        "explanation": "Bài đọc về Steve Jobs: 'Jobs was known for his perfectionism and innovative vision.'"
+      },
+      {
+        "id": "p4-prac6",
+        "type": "mcq",
+        "question": "How long was Nelson Mandela imprisoned?",
+        "options": ["17 years", "20 years", "27 years", "30 years"],
+        "correct": 2,
+        "explanation": "Bài đọc: 'Mandela spent 27 years in prison, mostly on Robben Island.'"
+      },
+      {
+        "id": "p4-prac7",
+        "type": "mcq",
+        "question": "Scanning is a reading technique used to find _____.",
+        "options": ["main ideas", "specific information", "new vocabulary", "the author's opinion"],
+        "correct": 1,
+        "explanation": "Scanning là kỹ thuật tìm thông tin cụ thể như ngày tháng, tên riêng, số liệu."
+      },
+      {
+        "id": "p4-prac8",
+        "type": "mcq",
+        "question": "What does 'exceptional' mean in the Marie Curie text?",
+        "options": ["Average", "Ordinary", "Outstanding", "Mediocre"],
+        "correct": 2,
+        "explanation": "'Exceptional' nghĩa là xuất sắc, đặc biệt (outstanding)."
+      },
+      {
+        "id": "p4-prac9",
+        "type": "mcq",
+        "question": "What caused Marie Curie's death?",
+        "options": ["Old age", "A car accident", "Aplastic anemia from radiation", "Heart disease"],
+        "correct": 2,
+        "explanation": "Bài đọc: 'Marie Curie died from aplastic anemia, likely caused by prolonged exposure to radiation.'"
+      },
+      {
+        "id": "p4-prac10",
+        "type": "mcq",
+        "question": "What is the main purpose of a biography?",
+        "options": ["To teach a lesson", "To tell someone's life story", "To give instructions", "To argue a point"],
+        "correct": 1,
+        "explanation": "Mục đích chính của tiểu sử là kể về câu chuyện cuộc đời của ai đó."
+      }
+    ],
     "exercises": [
       {
         "id": "p4-ex1",

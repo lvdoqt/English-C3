@@ -21,6 +21,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "What does 'adventure' mean?",
+        "options": ["chuyến đi ngắn", "cuộc phiêu lưu", "bữa ăn", "cuốn sách"],
+        "correct": 1,
+        "explanation": "adventure = cuộc phiêu lưu."
+      },
+      {
+        "type": "mcq",
+        "question": "Which word means 'thưởng thức'?",
+        "options": ["explore", "enjoy", "discover", "taste"],
+        "correct": 1,
+        "explanation": "enjoy = thưởng thức."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'unforgettable' mean?",
+        "options": ["đáng nhớ", "không thể quên", "tuyệt vời", "thú vị"],
+        "correct": 1,
+        "explanation": "unforgettable = không thể quên."
+      },
+      {
+        "type": "mcq",
+        "question": "Which word means 'lặn'?",
+        "options": ["surf", "dive", "swim", "ski"],
+        "correct": 1,
+        "explanation": "dive = lặn."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'challenging' mean?",
+        "options": ["dễ dàng", "đầy thử thách", "nhàm chán", "thư giãn"],
+        "correct": 1,
+        "explanation": "challenging = đầy thử thách."
+      },
+      {
+        "type": "mcq",
+        "question": "A long trip to a distant place is called a _____.",
+        "options": ["trip", "journey", "visit", "tour"],
+        "correct": 1,
+        "explanation": "journey = hành trình dài."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'explore' mean?",
+        "options": ["khám phá", "nấu ăn", "ngủ", "học"],
+        "correct": 0,
+        "explanation": "explore = khám phá."
+      },
+      {
+        "type": "mcq",
+        "question": "The word 'rewarding' means _____.",
+        "options": ["đáng giá", "tệ", "nhàm chán", "nguy hiểm"],
+        "correct": 0,
+        "explanation": "rewarding = đáng giá."
+      },
+      {
+        "type": "mcq",
+        "question": "Which word describes a view that is very beautiful?",
+        "options": ["scenery", "noise", "traffic", "building"],
+        "correct": 0,
+        "explanation": "scenery = phong cảnh."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'memorable' mean?",
+        "options": ["đáng nhớ", "đáng quên", "bình thường", "nhàm chán"],
+        "correct": 0,
+        "explanation": "memorable = đáng nhớ."
+      }
+    ],
     "exercises": [
       {
         "id": "vocab-mcq1",

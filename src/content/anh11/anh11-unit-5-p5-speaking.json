@@ -23,6 +23,128 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Which expression is best to start a speech about someone you admire?",
+        "options": [
+          "I don't like talking about...",
+          "The person I admire most is...",
+          "Nobody cares about...",
+          "Let me forget about..."
+        ],
+        "correct": 1,
+        "explanation": "'The person I admire most is...' là cách mở đầu bài nói phù hợp."
+      },
+      {
+        "type": "mcq",
+        "question": "Which linking word shows addition?",
+        "options": [
+          "However",
+          "Moreover",
+          "Therefore",
+          "Although"
+        ],
+        "correct": 1,
+        "explanation": "'Moreover' (hơn nữa) được dùng để thêm thông tin."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete the expression: 'I really _____ to her.'",
+        "options": [
+          "look up",
+          "look down",
+          "look after",
+          "look for"
+        ],
+        "correct": 0,
+        "explanation": "'Look up to someone' nghĩa là ngưỡng mộ, tôn trọng ai đó."
+      },
+      {
+        "type": "mcq",
+        "question": "Which is a good way to conclude a speech?",
+        "options": [
+          "That's all. Goodbye.",
+          "Thank you for your attention.",
+          "I have nothing else to say.",
+          "The end."
+        ],
+        "correct": 1,
+        "explanation": "'Thank you for your attention' là cách kết thúc lịch sự và chuyên nghiệp."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'However' express in a speech?",
+        "options": [
+          "Addition",
+          "Contrast",
+          "Cause and effect",
+          "Sequence"
+        ],
+        "correct": 1,
+        "explanation": "'However' (tuy nhiên) diễn tả sự tương phản, đối lập."
+      },
+      {
+        "type": "mcq",
+        "question": "Which phrase introduces a reason?",
+        "options": [
+          "As a result",
+          "Because of",
+          "In addition",
+          "For example"
+        ],
+        "correct": 1,
+        "explanation": "'Because of' (bởi vì) được dùng để đưa ra lý do."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: 'What I admire _____ about her is her kindness.'",
+        "options": [
+          "least",
+          "most",
+          "little",
+          "less"
+        ],
+        "correct": 1,
+        "explanation": "'What I admire most about...' nghĩa là điều tôi ngưỡng mộ nhất ở..."
+      },
+      {
+        "type": "mcq",
+        "question": "Which expression describes overcoming difficulties?",
+        "options": [
+          "She gave up easily",
+          "She overcame many obstacles",
+          "She avoided challenges",
+          "She ignored problems"
+        ],
+        "correct": 1,
+        "explanation": "'Overcame many obstacles' nghĩa là vượt qua nhiều trở ngại."
+      },
+      {
+        "type": "mcq",
+        "question": "Which word shows contrast and is often used in speaking?",
+        "options": [
+          "Moreover",
+          "Furthermore",
+          "However",
+          "Additionally"
+        ],
+        "correct": 2,
+        "explanation": "'However' (tuy nhiên) được dùng để chỉ sự đối lập."
+      },
+      {
+        "type": "mcq",
+        "question": "Which structure is correct for a speech introduction?",
+        "options": [
+          "Start with a joke only",
+          "Introduce the topic and grab attention",
+          "Say nothing and wait",
+          "Read from a paper silently"
+        ],
+        "correct": 1,
+        "explanation": "Mở đầu bài nói nên giới thiệu chủ đề và thu hút sự chú ý."
+      }
+    ],
     "exercises": [
       {
         "id": "p5-ex1",

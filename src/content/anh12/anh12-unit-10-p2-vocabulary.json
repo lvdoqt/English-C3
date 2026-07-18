@@ -26,6 +26,18 @@
         }
       ]
     },
+    "practice": [
+      {"type":"mcq","question":"What does 'certificate' mean?","options":["Bằng cấp","Chứng chỉ","Giấy khen","Học bổng"],"correct":1,"explanation":"'Certificate' nghĩa là chứng chỉ."},
+      {"type":"mcq","question":"Which word means 'to register for a course'?","options":["Enroll","Quit","Reject","Avoid"],"correct":0,"explanation":"'Enroll' nghĩa là đăng ký khóa học."},
+      {"type":"mcq","question":"What is a 'workshop'?","options":["A long lecture","A practical training session","An online test","A textbook"],"correct":1,"explanation":"Workshop là buổi hội thảo thực hành."},
+      {"type":"mcq","question":"What does 'acquire knowledge' mean?","options":["Lose knowledge","Gain knowledge","Ignore knowledge","Forget knowledge"],"correct":1,"explanation":"'Acquire knowledge' nghĩa là thu nhận kiến thức."},
+      {"type":"mcq","question":"Which word describes a person eager to learn?","options":["Curious","Lazy","Bored","Indifferent"],"correct":0,"explanation":"'Curious' nghĩa là tò mò, ham học hỏi."},
+      {"type":"mcq","question":"What is 'digital literacy'?","options":["Reading printed books","Skills to use digital technology","Writing letters","Speaking foreign languages"],"correct":1,"explanation":"Digital literacy là kỹ năng sử dụng công nghệ số."},
+      {"type":"mcq","question":"What does 'motivation' mean?","options":["Sự ép buộc","Động lực","Sự thờ ơ","Sự chán nản"],"correct":1,"explanation":"'Motivation' nghĩa là động lực."},
+      {"type":"mcq","question":"Which verb means 'to give advice'?","options":["Order","Advise","Command","Request"],"correct":1,"explanation":"'Advise' nghĩa là khuyên bảo, đưa ra lời khuyên."},
+      {"type":"mcq","question":"What type of word is 'accessible'?","options":["Noun","Verb","Adjective","Adverb"],"correct":2,"explanation":"'Accessible' là tính từ, nghĩa là có thể tiếp cận được."},
+      {"type":"mcq","question":"What does MOOC stand for?","options":["My Open Online Class","Massive Open Online Course","Modern Online Open Course","Multiple Open Online Classes"],"correct":1,"explanation":"MOOC là viết tắt của Massive Open Online Course."}
+    ],
     "exercises": [
       {
         "id": "vocab-ex1",

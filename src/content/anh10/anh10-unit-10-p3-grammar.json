@@ -23,6 +23,18 @@
         }
       ]
     },
+    "practice": [
+      {"type":"mcq","question":"Which signal word is commonly used with Past Simple?","options":["While","At this time yesterday","Yesterday","As"],"correct":2,"explanation":"'Yesterday' là dấu hiệu điển hình của thì Past Simple."},
+      {"type":"mcq","question":"Complete: 'Marie Curie _____ (win) two Nobel Prizes.'","options":["wins","won","was winning","has won"],"correct":1,"explanation":"'Won' là Past Simple của 'win', diễn tả hành động hoàn thành trong quá khứ."},
+      {"type":"mcq","question":"Which sentence uses Past Continuous correctly?","options":["I was go to school yesterday.","She was reading at 8pm last night.","They was playing football.","He were studying."],"correct":1,"explanation":"'She was reading at 8pm last night' dùng đúng Past Continuous."},
+      {"type":"mcq","question":"Complete: 'While I _____ (walk) to school, I met my friend.'","options":["walked","was walking","walk","am walking"],"correct":1,"explanation":"'While' + Past Continuous (was walking) cho hành động đang diễn ra."},
+      {"type":"mcq","question":"Which sentence is correct?","options":["When I was seeing him, he worked.","When I saw him, he was working.","When I see him, he works.","When I seen him, he working."],"correct":1,"explanation":"'When + Past Simple (saw), Past Continuous (was working)' là cấu trúc đúng."},
+      {"type":"mcq","question":"Which verb is NOT typically used in Past Continuous?","options":["know","study","read","work"],"correct":0,"explanation":"'Know' là stative verb (động từ chỉ trạng thái), không dùng ở thể tiếp diễn."},
+      {"type":"mcq","question":"Complete: 'What _____ at 9pm yesterday?'","options":["did you do","were you doing","do you do","are you doing"],"correct":1,"explanation":"'At 9pm yesterday' chỉ thời điểm cụ thể, dùng Past Continuous."},
+      {"type":"mcq","question":"Choose the correct form: 'He _____ (have) dinner when the phone rang.'","options":["had","was having","has","is having"],"correct":1,"explanation":"'Was having' (Past Continuous) cho hành động đang diễn ra khi bị gián đoạn."},
+      {"type":"mcq","question":"Which sentence uses both tenses correctly?","options":["While she cooks, I was watching TV.","While she was cooking, I was watching TV.","While she cooked, I watch TV.","While she cooking, I watching TV."],"correct":1,"explanation":"'While + Past Continuous, Past Continuous' cho hai hành động song song."},
+      {"type":"mcq","question":"Identify the mistake: 'They were play football when it rained.'","options":["play → playing","were → was","rained → was raining","when → while"],"correct":0,"explanation":"Sai: 'were play' → đúng phải là 'were playing' (Past Continuous)."}
+    ],
     "exercises": [
       {
         "id": "p3-ex1",

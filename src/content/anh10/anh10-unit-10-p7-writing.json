@@ -27,6 +27,18 @@
         }
       ]
     },
+    "practice": [
+      {"type":"mcq","question":"What tense is mainly used in a biography of someone who has died?","options":["Present Simple","Past Simple","Future Simple","Present Perfect"],"correct":1,"explanation":"Past Simple được dùng chủ yếu khi viết về người đã qua đời."},
+      {"type":"mcq","question":"What should the introduction of a biography include?","options":["Detailed childhood stories","Who the person is and why they are significant","Conclusion about legacy","Personal opinions"],"correct":1,"explanation":"Mở bài nên giới thiệu người đó là ai và tầm quan trọng của họ."},
+      {"type":"mcq","question":"Which linking word is best for showing sequence?","options":["However","Then","Moreover","Because"],"correct":1,"explanation":"'Then' (sau đó) dùng để chỉ trình tự thời gian."},
+      {"type":"mcq","question":"Complete: 'She was born in 1867 _____ Poland.'","options":["on","in","at","by"],"correct":1,"explanation":"'In' dùng trước tên nước: 'in Poland'."},
+      {"type":"mcq","question":"What does 'legacy' mean in the context of a biography conclusion?","options":["Wealth left behind","Impact and influence left for future","A type of story","A legal document"],"correct":1,"explanation":"'Legacy' (di sản) là ảnh hưởng để lại cho thế hệ sau."},
+      {"type":"mcq","question":"Which time expression is correctly used?","options":["In the age of 30","At the age of 30","On the age of 30","By the age 30"],"correct":1,"explanation":"Cụm từ đúng: 'At the age of...' (ở tuổi...)."},
+      {"type":"mcq","question":"Which word is a descriptive adjective suitable for a biography?","options":["Bad","Outstanding","Small","Quick"],"correct":1,"explanation":"'Outstanding' (xuất sắc) là tính từ mô tả phù hợp trong tiểu sử."},
+      {"type":"mcq","question":"What should the body paragraphs of a biography contain?","options":["Only the person's name","Early life, career, achievements, and challenges","Only famous quotes","The writer's opinions"],"correct":1,"explanation":"Thân bài nên gồm: thời thơ ấu, sự nghiệp, thành tựu và thử thách."},
+      {"type":"mcq","question":"Complete: '_____, she made significant contributions to science.'","options":["In summary","Despite","Because","While"],"correct":0,"explanation":"'In summary' (tóm lại) dùng trong kết luận."},
+      {"type":"mcq","question":"Which correction fixes this sentence: 'She was born in 1867 and die in 1934.'","options":["die → died","born → birth","in → on","and → but"],"correct":0,"explanation":"Cần chia 'die' thành 'died' (Past Simple) để đúng thì."}
+    ],
     "exercises": [
       {
         "id": "p7-ex1",

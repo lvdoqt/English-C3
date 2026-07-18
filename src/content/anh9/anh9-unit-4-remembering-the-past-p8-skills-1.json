@@ -17,6 +17,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Where did the writer live as a child?",
+        "options": ["in a big city", "in a small village", "in a town", "in another country"],
+        "correct": 1,
+        "explanation": "The writer lived in a small village in the north of Viet Nam."
+      },
+      {
+        "type": "mcq",
+        "question": "What was the grandmother doing under the banyan tree?",
+        "options": ["sleeping", "telling folk tales", "cooking", "reading"],
+        "correct": 1,
+        "explanation": "The grandmother was telling folk tales."
+      },
+      {
+        "type": "mcq",
+        "question": "What was the writer collecting while his father prepared fishing rods?",
+        "options": ["shells", "worms", "leaves", "stones"],
+        "correct": 1,
+        "explanation": "The writer was collecting worms for bait."
+      },
+      {
+        "type": "mcq",
+        "question": "The phrase 'a trip down memory lane' means _____.",
+        "options": ["đi du lịch", "hồi tưởng về quá khứ", "bị lạc", "đi nghỉ"],
+        "correct": 1,
+        "explanation": "'A trip down memory lane' = hồi tưởng về quá khứ."
+      },
+      {
+        "type": "mcq",
+        "question": "How does the writer feel about childhood memories?",
+        "options": ["sad and angry", "happy and nostalgic", "bored and tired", "scared and worried"],
+        "correct": 1,
+        "explanation": "The memories bring a smile to the writer's face."
+      },
+      {
+        "type": "mcq",
+        "question": "What tense is mainly used in the reading passage?",
+        "options": ["present simple", "past continuous", "future simple", "present perfect"],
+        "correct": 1,
+        "explanation": "Past continuous is used to describe ongoing actions in the past."
+      },
+      {
+        "type": "mcq",
+        "question": "What does the writer wish at the end?",
+        "options": ["to stay in the city", "to go back to the childhood village", "to forget the past", "to travel abroad"],
+        "correct": 1,
+        "explanation": "The writer wishes to go back to the childhood village."
+      },
+      {
+        "type": "mcq",
+        "question": "In the speaking section, what should the introduction include?",
+        "options": ["only the date", "what the memory is and when it happened", "only feelings", "only names"],
+        "correct": 1,
+        "explanation": "The introduction should describe the memory and when it happened."
+      },
+      {
+        "type": "mcq",
+        "question": "The sample speaking memory is about _____.",
+        "options": ["Tet holiday", "Mid-Autumn Festival", "summer vacation", "birthday party"],
+        "correct": 1,
+        "explanation": "The sample is about Mid-Autumn Festival when the speaker was six."
+      },
+      {
+        "type": "mcq",
+        "question": "What does the writer's grandmother's stories include?",
+        "options": ["science facts", "brave heroes and kind fairies", "math problems", "news updates"],
+        "correct": 1,
+        "explanation": "Her stories were about brave heroes, kind fairies, and wise animals."
+      }
+    ],
     "exercises": [
       {
         "id": "sk1-mcq1",

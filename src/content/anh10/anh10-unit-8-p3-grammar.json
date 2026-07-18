@@ -23,6 +23,128 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Which tense is used for actions that were in progress at a specific time in the past?",
+        "options": [
+          "Past Simple",
+          "Past Continuous",
+          "Present Simple",
+          "Present Perfect"
+        ],
+        "correct": 1,
+        "explanation": "Past Continuous diễn tả hành động đang diễn ra tại một thời điểm cụ thể trong quá khứ."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: 'Marie Curie _____ two Nobel Prizes in her lifetime.'",
+        "options": [
+          "wins",
+          "won",
+          "was winning",
+          "is winning"
+        ],
+        "correct": 1,
+        "explanation": "Past Simple (won) vì đây là hành động đã hoàn thành trong quá khứ."
+      },
+      {
+        "type": "mcq",
+        "question": "Choose: 'While I _____ dinner, my friend called me.'",
+        "options": [
+          "have",
+          "had",
+          "was having",
+          "am having"
+        ],
+        "correct": 2,
+        "explanation": "While + Past Continuous (was having) diễn tả hành động đang diễn ra."
+      },
+      {
+        "type": "mcq",
+        "question": "Which signal word is typically used with Past Continuous?",
+        "options": [
+          "Yesterday",
+          "Last year",
+          "While",
+          "Ago"
+        ],
+        "correct": 2,
+        "explanation": "'While' thường đi với Past Continuous để diễn tả hành động đang diễn ra."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: 'When I _____ home, my family _____ dinner.'",
+        "options": [
+          "arrived / had",
+          "arrived / were having",
+          "was arriving / had",
+          "was arriving / were having"
+        ],
+        "correct": 1,
+        "explanation": "When + Past Simple (arrived), hành động đang diễn ra dùng Past Continuous (were having)."
+      },
+      {
+        "type": "mcq",
+        "question": "Which tense describes a completed action in the past?",
+        "options": [
+          "Past Simple",
+          "Past Continuous",
+          "Present Perfect",
+          "Present Continuous"
+        ],
+        "correct": 0,
+        "explanation": "Past Simple dùng cho hành động đã hoàn thành trong quá khứ."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: 'She _____ a biography of Steve Jobs at 8pm last night.'",
+        "options": [
+          "reads",
+          "read",
+          "was reading",
+          "is reading"
+        ],
+        "correct": 2,
+        "explanation": "Past Continuous (was reading) với thời điểm cụ thể 'at 8pm last night'."
+      },
+      {
+        "type": "mcq",
+        "question": "What is the difference between Past Simple and Past Continuous?",
+        "options": [
+          "Past Simple is for ongoing actions, Past Continuous for completed ones",
+          "Past Simple is for completed actions, Past Continuous for ongoing actions",
+          "Both tenses are used exactly the same way",
+          "Past Simple is only for future actions"
+        ],
+        "correct": 1,
+        "explanation": "Past Simple dùng cho hành động hoàn thành; Past Continuous dùng cho hành động đang diễn ra."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: 'They _____ football when it started to rain.'",
+        "options": [
+          "played",
+          "were playing",
+          "play",
+          "are playing"
+        ],
+        "correct": 1,
+        "explanation": "Past Continuous (were playing) diễn tả hành động đang xảy ra thì có sự việc khác xen vào."
+      },
+      {
+        "type": "mcq",
+        "question": "Which time expression is commonly used with Past Continuous?",
+        "options": [
+          "At this time yesterday",
+          "Last week",
+          "In 1990",
+          "Two days ago"
+        ],
+        "correct": 0,
+        "explanation": "'At this time yesterday' là thời điểm cụ thể trong quá khứ, thường dùng với Past Continuous."
+      }
+    ],
     "exercises": [
       {
         "id": "p3-ex1",

@@ -13,6 +13,128 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "What is Mai and Nam's conversation mainly about?",
+        "options": [
+          "sports and music",
+          "climate change and environmental issues",
+          "school subjects",
+          "travel destinations"
+        ],
+        "correct": 1,
+        "explanation": "They discuss climate change, pollution, deforestation, and tree-planting."
+      },
+      {
+        "type": "mcq",
+        "question": "The word 'alarming' is closest in meaning to _____.",
+        "options": [
+          "comforting",
+          "worrying",
+          "boring",
+          "exciting"
+        ],
+        "correct": 1,
+        "explanation": "Alarming = đáng báo động, gây lo lắng."
+      },
+      {
+        "type": "mcq",
+        "question": "What is Nam's school organizing?",
+        "options": [
+          "a music concert",
+          "a tree-planting event",
+          "a sports day",
+          "a science fair"
+        ],
+        "correct": 1,
+        "explanation": "Nam says: 'My school is organizing a tree-planting event this weekend.'"
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'in danger' mean in Vietnamese?",
+        "options": [
+          "an toàn",
+          "đang gặp nguy hiểm",
+          "phát triển",
+          "bình thường"
+        ],
+        "correct": 1,
+        "explanation": "In danger = đang gặp nguy hiểm (the Earth is in danger)."
+      },
+      {
+        "type": "mcq",
+        "question": "According to Mai, planting trees helps _____.",
+        "options": [
+          "increase CO2",
+          "reduce CO2",
+          "produce plastic",
+          "destroy forests"
+        ],
+        "correct": 1,
+        "explanation": "Mai says: 'Planting trees, which helps reduce CO2, is one of the best ways.'"
+      },
+      {
+        "type": "mcq",
+        "question": "'Green Club' means _____ in Vietnamese.",
+        "options": [
+          "Câu lạc bộ Xanh",
+          "Câu lạc bộ Sách",
+          "Câu lạc bộ Thể thao",
+          "Câu lạc bộ Âm nhạc"
+        ],
+        "correct": 0,
+        "explanation": "Green Club = Câu lạc bộ Xanh (câu lạc bộ bảo vệ môi trường)."
+      },
+      {
+        "type": "mcq",
+        "question": "Who joins the tree-planting event?",
+        "options": [
+          "Only Nam",
+          "Mai and Nam",
+          "Only Mai",
+          "Their teacher"
+        ],
+        "correct": 1,
+        "explanation": "Mai says 'That sounds great! I'll join.' → Both Mai and Nam will participate."
+      },
+      {
+        "type": "mcq",
+        "question": "What causes temperatures to rise according to Mai?",
+        "options": [
+          "too many trees",
+          "pollution and deforestation",
+          "too much rain",
+          "solar energy"
+        ],
+        "correct": 1,
+        "explanation": "Mai says rising temperatures are because of pollution and deforestation."
+      },
+      {
+        "type": "mcq",
+        "question": "'Tree-planting' is a _____ activity.",
+        "options": [
+          "sports",
+          "environmental",
+          "musical",
+          "academic"
+        ],
+        "correct": 1,
+        "explanation": "Tree-planting (trồng cây) là hoạt động bảo vệ môi trường."
+      },
+      {
+        "type": "mcq",
+        "question": "The dialogue uses the non-defining clause 'which is our home' to describe _____.",
+        "options": [
+          "the Sun",
+          "the Moon",
+          "the Earth",
+          "Mars"
+        ],
+        "correct": 2,
+        "explanation": "The Earth, which is our home, is in danger' - mệnh đề không xác định bổ sung thông tin về Trái Đất."
+      }
+    ],
     "exercises": [
       {
         "id": "p4-mcq1",

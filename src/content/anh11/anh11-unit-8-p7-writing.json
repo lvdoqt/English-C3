@@ -27,6 +27,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Which tense is mainly used for writing biographies of deceased people?",
+        "options": ["Present Simple", "Past Simple", "Future Simple", "Present Perfect"],
+        "correct": 1,
+        "explanation": "Past Simple được sử dụng chủ yếu khi viết tiểu sử về người đã qua đời."
+      },
+      {
+        "type": "mcq",
+        "question": "What is the first paragraph of a biography called?",
+        "options": ["Kết luận", "Mở bài (Introduction)", "Thân bài", "Nội dung chính"],
+        "correct": 1,
+        "explanation": "Mở bài (introduction) giới thiệu người đó là ai và tầm quan trọng của họ."
+      },
+      {
+        "type": "mcq",
+        "question": "Which linking word shows contrast?",
+        "options": ["Moreover", "Furthermore", "However", "Additionally"],
+        "correct": 2,
+        "explanation": "'However' (tuy nhiên) được dùng để chỉ sự tương phản, đối lập."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: 'Marie Curie _____ in Poland in 1867.'",
+        "options": ["is born", "was born", "has born", "born"],
+        "correct": 1,
+        "explanation": "'Was born' là cấu trúc đúng ở thì quá khứ đơn cho động từ 'be born'."
+      },
+      {
+        "type": "mcq",
+        "question": "What should a conclusion paragraph include in a biography?",
+        "options": ["Hoàn toàn thông tin mới", "Di sản và ảnh hưởng của người đó", "Chỉ ý kiến cá nhân", "Câu hỏi cho người đọc"],
+        "correct": 1,
+        "explanation": "Kết luận nên tóm tắt di sản (legacy) và ảnh hưởng (impact) của người đó."
+      },
+      {
+        "type": "mcq",
+        "question": "The word 'remarkable' in 'remarkable achievements' is:",
+        "options": ["Tính từ miêu tả", "Động từ", "Danh từ", "Trạng từ"],
+        "correct": 0,
+        "explanation": "'Remarkable' là tính từ (adjective) bổ nghĩa cho danh từ 'achievements'."
+      },
+      {
+        "type": "mcq",
+        "question": "Which is NOT a good writing tip for a biography?",
+        "options": ["Sử dụng thông tin cụ thể", "Chỉ liệt kê ngày tháng mà không có mô tả", "Dùng từ vựng đa dạng", "Có cấu trúc rõ ràng"],
+        "correct": 1,
+        "explanation": "Chỉ liệt kê ngày tháng mà không có mô tả và chi tiết sẽ làm bài viết khô khan."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: '_____, he faced many difficulties, he never gave up on his dream.'",
+        "options": ["Although", "Because", "Moreover", "First"],
+        "correct": 0,
+        "explanation": "'Although' (mặc dù) dùng để nối hai ý tương phản."
+      },
+      {
+        "type": "mcq",
+        "question": "Which time expression is grammatically correct?",
+        "options": ["In the age of 25", "At the age of 25", "On the age of 25", "By age of 25"],
+        "correct": 1,
+        "explanation": "'At the age of' là cụm từ đúng để chỉ tuổi tác."
+      },
+      {
+        "type": "mcq",
+        "question": "What makes a biography engaging and interesting?",
+        "options": ["Chỉ sử dụng câu đơn giản", "Bao gồm ví dụ cụ thể và chi tiết", "Không có kết nối giữa các ý", "Lặp lại từ ngữ nhiều lần"],
+        "correct": 1,
+        "explanation": "Ví dụ cụ thể và chi tiết sinh động làm bài tiểu sử hấp dẫn người đọc."
+      }
+    ],
     "exercises": [
       {
         "id": "p7-ex1",

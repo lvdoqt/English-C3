@@ -17,6 +17,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "What was Nam looking at when Mai saw him?",
+        "options": ["a book", "an old photo", "a letter", "a phone"],
+        "correct": 1,
+        "explanation": "Nam was looking at an old photo."
+      },
+      {
+        "type": "mcq",
+        "question": "What did Nam and Mai do in the treehouse?",
+        "options": ["play games", "read comics and tell stories", "sleep", "study"],
+        "correct": 1,
+        "explanation": "They read comics and told stories in the treehouse."
+      },
+      {
+        "type": "mcq",
+        "question": "Who told scary stories in the treehouse?",
+        "options": ["Mai", "Nam", "both", "Nam's dad"],
+        "correct": 1,
+        "explanation": "Nam was the one telling scary stories."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'bring back memories' mean?",
+        "options": ["tạo ký ức mới", "gợi lại ký ức cũ", "xoá ký ức", "ghi lại ký ức"],
+        "correct": 1,
+        "explanation": "bring back memories = gợi lại ký ức."
+      },
+      {
+        "type": "mcq",
+        "question": "What do Mai and Nam plan to do this weekend?",
+        "options": ["build a treehouse", "visit the old neighbourhood", "read comics", "take photos"],
+        "correct": 1,
+        "explanation": "They plan to visit the old neighbourhood."
+      },
+      {
+        "type": "mcq",
+        "question": "The word 'treehouse' means _____.",
+        "options": ["nhà trên cây", "nhà tranh", "nhà gạch", "nhà cao tầng"],
+        "correct": 0,
+        "explanation": "treehouse = nhà trên cây."
+      },
+      {
+        "type": "mcq",
+        "question": "Why does Nam look thoughtful?",
+        "options": ["he's worried about exams", "he's remembering the past", "he's angry", "he's hungry"],
+        "correct": 1,
+        "explanation": "Nam was looking at an old photo and remembering childhood."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'those were the days' express?",
+        "options": ["tức giận", "hoài niệm về quá khứ", "lo lắng", "thất vọng"],
+        "correct": 1,
+        "explanation": "'Those were the days' = thời đó thật tuyệt (hoài niệm)."
+      },
+      {
+        "type": "mcq",
+        "question": "I wish we could go back to those _____ times.",
+        "options": ["difficult", "simple", "boring", "terrible"],
+        "correct": 1,
+        "explanation": "Nam and Mai miss the simple times of childhood."
+      },
+      {
+        "type": "mcq",
+        "question": "Back then, we didn't _____ about anything.",
+        "options": ["worry", "care", "think", "know"],
+        "correct": 0,
+        "explanation": "Nam said: 'Back then, we didn't worry about anything.'"
+      }
+    ],
     "exercises": [
       {
         "id": "gs-mcq1",

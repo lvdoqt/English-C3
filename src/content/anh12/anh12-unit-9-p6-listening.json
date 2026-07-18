@@ -26,6 +26,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "What is the best strategy before listening to a passage?",
+        "options": ["Close your eyes", "Read the questions first", "Start writing immediately", "Talk to friends"],
+        "correct": 1,
+        "explanation": "Đọc câu hỏi trước khi nghe giúp bạn biết cần tập trung vào thông tin nào."
+      },
+      {
+        "type": "mcq",
+        "question": "Steve Jobs dropped out of which college?",
+        "options": ["Harvard", "Reed College", "Stanford", "MIT"],
+        "correct": 1,
+        "explanation": "Steve Jobs bỏ học tại Reed College sau một học kỳ."
+      },
+      {
+        "type": "mcq",
+        "question": "What should you do if you miss a word while listening?",
+        "options": ["Stop and panic", "Keep listening and use context", "Rewind immediately", "Skip the whole exercise"],
+        "correct": 1,
+        "explanation": "Nếu bỏ lỡ một từ, hãy tiếp tục nghe và dùng ngữ cảnh để đoán nghĩa."
+      },
+      {
+        "type": "mcq",
+        "question": "Steve Jobs co-founded Apple in which year?",
+        "options": ["1974", "1976", "1980", "1984"],
+        "correct": 1,
+        "explanation": "Steve Jobs đồng sáng lập Apple vào năm 1976 trong ga-ra của gia đình."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'taking notes' help with during listening?",
+        "options": ["Nothing", "Remembering main points", "Talking to others", "Daydreaming"],
+        "correct": 1,
+        "explanation": "Ghi chép giúp nhớ các ý chính và thông tin quan trọng khi nghe."
+      },
+      {
+        "type": "mcq",
+        "question": "Which product is Steve Jobs most associated with?",
+        "options": ["Windows PC", "iPhone", "Android", "PlayStation"],
+        "correct": 1,
+        "explanation": "Steve Jobs gắn liền với iPhone, một sản phẩm cách mạng của Apple."
+      },
+      {
+        "type": "mcq",
+        "question": "What should you listen for first when hearing a passage?",
+        "options": ["Every single word", "The main idea", "Grammar mistakes", "Accent details"],
+        "correct": 1,
+        "explanation": "Nghe ý chính (main idea) trước, sau đó mới nghe chi tiết cụ thể."
+      },
+      {
+        "type": "mcq",
+        "question": "What illness did Steve Jobs battle?",
+        "options": ["Heart disease", "Cancer", "Diabetes", "Malaria"],
+        "correct": 1,
+        "explanation": "Steve Jobs chiến đấu với bệnh ung thư tuyến tụy (pancreatic cancer)."
+      },
+      {
+        "type": "mcq",
+        "question": "Which strategy helps you understand unfamiliar words in listening?",
+        "options": ["Ignore them", "Use context clues", "Look up dictionary", "Ask a friend"],
+        "correct": 1,
+        "explanation": "Dùng ngữ cảnh (context clues) để suy luận nghĩa của từ không quen."
+      },
+      {
+        "type": "mcq",
+        "question": "What is Steve Jobs' famous philosophy?",
+        "options": ["Work less", "Stay hungry, stay foolish", "Sleep more", "Give up early"],
+        "correct": 1,
+        "explanation": "'Stay hungry, stay foolish' là triết lý nổi tiếng của Steve Jobs."
+      }
+    ],
     "exercises": [
       {
         "id": "listening-ex1",

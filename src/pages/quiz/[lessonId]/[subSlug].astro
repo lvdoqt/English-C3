@@ -234,7 +234,7 @@ const lessonHref = `${base}lessons/${lesson.subject_slug}-${lesson.conf_grade}/$
                   <div class="matching-area">
                     <div class="flex flex-col md:flex-row gap-6">
                       <div class="flex-1">
-                        <h4 class="text-sm font-semibold text-pink-800 dark:text-pink-300 mb-3 text-center uppercase tracking-wider">Từ vựng</h4>
+                         <h4 class="text-sm font-semibold text-blue-800 dark:text-blue-300 mb-3 text-center uppercase tracking-wider">Từ vựng</h4>
                         <div class="space-y-3">
                           ${leftItems.map((item) => `
                             <div class="matching-left-item cursor-pointer p-4 rounded-xl border-2 border-pink-200 dark:border-pink-700 bg-white dark:bg-gray-800 text-center font-bold text-gray-800 dark:text-gray-200 transition-all hover:border-pink-400 hover:shadow-md hover:bg-pink-50 dark:hover:bg-pink-900/20"
@@ -247,10 +247,10 @@ const lessonHref = `${base}lessons/${lesson.subject_slug}-${lesson.conf_grade}/$
                         </div>
                       </div>
                       <div class="flex-1">
-                        <h4 class="text-sm font-semibold text-rose-800 dark:text-rose-300 mb-3 text-center uppercase tracking-wider">Định nghĩa</h4>
+                         <h4 class="text-sm font-semibold text-orange-800 dark:text-orange-300 mb-3 text-center uppercase tracking-wider">Định nghĩa</h4>
                         <div class="space-y-3">
-                          ${rightItems.map((item) => `
-                            <div class="matching-right-item p-4 rounded-xl border-2 border-rose-200 dark:border-rose-700 bg-white dark:bg-gray-800 text-center text-gray-700 dark:text-gray-300 transition-all hover:border-rose-400 hover:shadow-md hover:bg-rose-50 dark:hover:bg-rose-900/20"
+                           ${rightItems.map((item) => `
+                            <div class="matching-right-item p-4 rounded-xl border-2 border-orange-200 dark:border-orange-700 bg-white dark:bg-gray-800 text-center text-gray-700 dark:text-gray-300 transition-all hover:border-orange-400 hover:shadow-md hover:bg-orange-50 dark:hover:bg-orange-900/20"
                                  data-right-original-index="${item.originalIndex}"
                                  data-text="${item.text}">
                               ${item.text}
@@ -276,25 +276,25 @@ const lessonHref = `${base}lessons/${lesson.subject_slug}-${lesson.conf_grade}/$
 
               function clearSelection() {
                 selectedLeft = null;
-                leftEls.forEach(el => el.classList.remove('ring-2', 'ring-pink-500', 'bg-pink-100'));
+                leftEls.forEach(el => el.classList.remove('ring-2', 'ring-blue-500', 'bg-blue-100'));
               }
 
               function updateUI() {
                 leftEls.forEach(el => {
-                  el.classList.remove('border-green-500', 'bg-green-100', 'ring-2', 'ring-green-300');
+                  el.classList.remove('border-blue-500', 'bg-blue-100', 'ring-2', 'ring-blue-300');
                   const li = el.dataset.leftIndex;
                   if (matches[li] !== undefined) {
-                    el.classList.add('border-green-500', 'bg-green-100', 'ring-2', 'ring-green-300');
+                    el.classList.add('border-blue-500', 'bg-blue-100', 'ring-2', 'ring-blue-300');
                     el.classList.remove('hover:border-pink-400', 'hover:shadow-md', 'hover:bg-pink-50');
                   }
                 });
                 rightEls.forEach(el => {
-                  el.classList.remove('border-green-500', 'bg-green-100', 'ring-2', 'ring-green-300', 'border-yellow-500', 'bg-yellow-100');
+                  el.classList.remove('border-orange-500', 'bg-orange-100', 'ring-2', 'ring-orange-300', 'border-yellow-500', 'bg-yellow-100');
                   const ri = el.dataset.rightOriginalIndex;
                   const isMatched = Object.values(matches).includes(ri);
                   el.style.opacity = isMatched ? '1' : '0.7';
                   if (isMatched) {
-                    el.classList.add('border-green-500', 'bg-green-100', 'ring-2', 'ring-green-300');
+                    el.classList.add('border-orange-500', 'bg-orange-100', 'ring-2', 'ring-orange-300');
                     el.classList.remove('hover:border-rose-400', 'hover:shadow-md', 'hover:bg-rose-50');
                   }
                 });
@@ -307,7 +307,7 @@ const lessonHref = `${base}lessons/${lesson.subject_slug}-${lesson.conf_grade}/$
                   if (matches[li] !== undefined) { delete matches[li]; clearSelection(); updateUI(); return; }
                   clearSelection();
                   selectedLeft = li;
-                  el.classList.add('ring-2', 'ring-pink-500', 'bg-pink-100');
+                  el.classList.add('ring-2', 'ring-blue-500', 'bg-blue-100');
                 });
                 el.addEventListener('dragstart', (e) => { e.dataTransfer.setData('text/plain', el.dataset.leftIndex); el.classList.add('opacity-50'); });
                 el.addEventListener('dragend', () => { el.classList.remove('opacity-50'); });
@@ -325,11 +325,11 @@ const lessonHref = `${base}lessons/${lesson.subject_slug}-${lesson.conf_grade}/$
                   clearSelection();
                   updateUI();
                 });
-                el.addEventListener('dragover', (e) => { e.preventDefault(); el.classList.add('border-pink-500', 'bg-pink-100'); });
-                el.addEventListener('dragleave', () => { el.classList.remove('border-pink-500', 'bg-pink-100'); });
+                el.addEventListener('dragover', (e) => { e.preventDefault(); el.classList.add('border-orange-500', 'bg-orange-100'); });
+                el.addEventListener('dragleave', () => { el.classList.remove('border-orange-500', 'bg-orange-100'); });
                 el.addEventListener('drop', (e) => {
                   e.preventDefault();
-                  el.classList.remove('border-pink-500', 'bg-pink-100');
+                  el.classList.remove('border-orange-500', 'bg-orange-100');
                   const li = e.dataTransfer.getData('text/plain');
                   const ri = el.dataset.rightOriginalIndex;
                   Object.keys(matches).forEach(k => { if (matches[k] === ri) delete matches[k]; });

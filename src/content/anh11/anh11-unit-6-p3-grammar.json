@@ -23,6 +23,128 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Which tense is used for an action that was in progress at a specific time in the past?",
+        "options": [
+          "Past Simple",
+          "Past Continuous",
+          "Present Perfect",
+          "Future Simple"
+        ],
+        "correct": 1,
+        "explanation": "Past Continuous (was/were + V-ing) diễn tả hành động đang diễn ra tại một thời điểm cụ thể trong quá khứ."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: 'She _____ (study) when I called her.'",
+        "options": [
+          "studied",
+          "was studying",
+          "studies",
+          "is studying"
+        ],
+        "correct": 1,
+        "explanation": "Dùng Past Continuous (was studying) vì hành động đang diễn ra khi có hành động khác xen vào."
+      },
+      {
+        "type": "mcq",
+        "question": "Choose the correct form: 'Marie Curie _____ two Nobel Prizes.'",
+        "options": [
+          "wins",
+          "won",
+          "was winning",
+          "has won"
+        ],
+        "correct": 1,
+        "explanation": "Dùng Past Simple (won) vì đây là hành động hoàn thành trong quá khứ."
+      },
+      {
+        "type": "mcq",
+        "question": "Which time expression is typically used with Past Continuous?",
+        "options": [
+          "yesterday",
+          "last week",
+          "at 8pm last night",
+          "in 2020"
+        ],
+        "correct": 2,
+        "explanation": "'At 8pm last night' là thời điểm cụ thể trong quá khứ, thường dùng với Past Continuous."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: 'While I _____ (walk) to school, I met my friend.'",
+        "options": [
+          "walked",
+          "was walking",
+          "walk",
+          "am walking"
+        ],
+        "correct": 1,
+        "explanation": "'While' thường đi với Past Continuous để diễn tả hành động đang diễn ra."
+      },
+      {
+        "type": "mcq",
+        "question": "Choose the correct answer: 'When I _____ home, my family was having dinner.'",
+        "options": [
+          "arrive",
+          "arrived",
+          "was arriving",
+          "arriving"
+        ],
+        "correct": 1,
+        "explanation": "When + Past Simple (arrived) diễn tả hành động ngắn xen vào hành động đang diễn ra."
+      },
+      {
+        "type": "mcq",
+        "question": "Which sentence uses Past Continuous correctly?",
+        "options": [
+          "She was reading at 8pm yesterday.",
+          "She was read a book.",
+          "She reading a book.",
+          "She were reading."
+        ],
+        "correct": 0,
+        "explanation": "Câu 'She was reading at 8pm yesterday' đúng cấu trúc Past Continuous với thời điểm cụ thể."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'while' usually introduce?",
+        "options": [
+          "Một hành động hoàn thành",
+          "Một hành động đang diễn ra dài hơn",
+          "Một hành động tương lai",
+          "Một thói quen"
+        ],
+        "correct": 1,
+        "explanation": "'While' thường giới thiệu một hành động đang diễn ra (Past Continuous)."
+      },
+      {
+        "type": "mcq",
+        "question": "Choose the correct form: 'They _____ (play) football when it started to rain.'",
+        "options": [
+          "played",
+          "were playing",
+          "play",
+          "are playing"
+        ],
+        "correct": 1,
+        "explanation": "Past Continuous (were playing) diễn tả hành động đang diễn ra khi có sự việc khác xảy ra."
+      },
+      {
+        "type": "mcq",
+        "question": "Identify the error: 'I was seeing him yesterday.'",
+        "options": [
+          "'was seeing' nên đổi thành 'saw'",
+          "'yesterday' nên đổi thành 'tomorrow'",
+          "'I' nên đổi thành 'Me'",
+          "'him' nên đổi thành 'he'"
+        ],
+        "correct": 0,
+        "explanation": "'See' là động từ chỉ nhận thức, không dùng ở thể tiếp diễn. Nên dùng Past Simple: 'I saw him yesterday.'"
+      }
+    ],
     "exercises": [
       {
         "id": "p3-ex1",

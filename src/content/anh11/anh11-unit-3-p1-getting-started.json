@@ -23,6 +23,128 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "What is the main topic of the dialogue between Mai and Nam?",
+        "options": [
+          "A science lesson",
+          "Marie Curie's life and achievements",
+          "A school project",
+          "Nobel Prizes"
+        ],
+        "correct": 1,
+        "explanation": "Đoạn hội thoại giữa Mai và Nam chủ yếu nói về cuộc đời và thành tựu của Marie Curie."
+      },
+      {
+        "type": "mcq",
+        "question": "What does Mai say about Marie Curie's attitude toward discrimination?",
+        "options": [
+          "She gave up",
+          "She never gave up on her dreams",
+          "She ignored it",
+          "She was afraid"
+        ],
+        "correct": 1,
+        "explanation": "Mai nói: 'Despite facing discrimination... she never gave up on her dreams.'"
+      },
+      {
+        "type": "mcq",
+        "question": "Which word from the dialogue means 'truyền cảm hứng'?",
+        "options": [
+          "Admire",
+          "Inspire",
+          "Dedication",
+          "Overcome"
+        ],
+        "correct": 1,
+        "explanation": "'Inspire' nghĩa là truyền cảm hứng, khơi gợi động lực cho ai đó."
+      },
+      {
+        "type": "mcq",
+        "question": "What makes Marie Curie 'remarkable' according to Nam?",
+        "options": [
+          "She was rich",
+          "She won two Nobel Prizes",
+          "She lived in Paris",
+          "She was a teacher"
+        ],
+        "correct": 1,
+        "explanation": "Nam nói: 'She won two Nobel Prizes, which is remarkable!'"
+      },
+      {
+        "type": "mcq",
+        "question": "Which quality is described as 'sự cống hiến' in the vocabulary table?",
+        "options": [
+          "Admire",
+          "Inspire",
+          "Dedication",
+          "Perseverance"
+        ],
+        "correct": 2,
+        "explanation": "'Dedication' (danh từ) nghĩa là sự cống hiến, tận tụy."
+      },
+      {
+        "type": "mcq",
+        "question": "What does Mai say about Marie Curie's story?",
+        "options": [
+          "It's boring",
+          "It inspires her to work hard",
+          "It's sad",
+          "It's difficult to understand"
+        ],
+        "correct": 1,
+        "explanation": "Mai nói: 'Her story really inspires me to work hard and overcome any obstacles.'"
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'overcome' mean in the dialogue?",
+        "options": [
+          "To give up",
+          "To successfully deal with a problem",
+          "To ignore",
+          "To forget"
+        ],
+        "correct": 1,
+        "explanation": "'Overcome' nghĩa là vượt qua (khó khăn, trở ngại)."
+      },
+      {
+        "type": "mcq",
+        "question": "According to the warm-up discussion, which is NOT a key quality of admirable people?",
+        "options": [
+          "Determination",
+          "Perseverance",
+          "Arrogance",
+          "Compassion"
+        ],
+        "correct": 2,
+        "explanation": "'Arrogance' (sự kiêu ngạo) không phải là phẩm chất đáng ngưỡng mộ và không được đề cập."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete the sentence: 'Her _____ to science changed the world.'",
+        "options": [
+          "dedicate",
+          "dedicated",
+          "dedication",
+          "dedicating"
+        ],
+        "correct": 2,
+        "explanation": "'Dedication' (danh từ) là từ đúng, nghĩa là sự cống hiến."
+      },
+      {
+        "type": "mcq",
+        "question": "What can be inferred about Marie Curie from the dialogue?",
+        "options": [
+          "She was born in France",
+          "She was determined and hardworking",
+          "She only won one Nobel Prize",
+          "She didn't face any challenges"
+        ],
+        "correct": 1,
+        "explanation": "Qua đoạn hội thoại, có thể thấy Marie Curie là người quyết tâm, chăm chỉ và không bỏ cuộc."
+      }
+    ],
     "exercises": [
       {
         "id": "p1-ex1",

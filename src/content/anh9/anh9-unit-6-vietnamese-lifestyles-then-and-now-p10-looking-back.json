@@ -13,6 +13,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "My grandfather wants ______ me about traditional farming.",
+        "options": ["teach", "to teach", "teaching", "taught"],
+        "correct": 1,
+        "explanation": "want + to V."
+      },
+      {
+        "type": "mcq",
+        "question": "I enjoy ______ about Vietnamese history.",
+        "options": ["learn", "to learn", "learning", "learned"],
+        "correct": 2,
+        "explanation": "enjoy + V-ing."
+      },
+      {
+        "type": "mcq",
+        "question": "They decided ______ to the countryside.",
+        "options": ["move", "to move", "moving", "moved"],
+        "correct": 1,
+        "explanation": "decide + to V."
+      },
+      {
+        "type": "mcq",
+        "question": "You should avoid ______ too much fast food.",
+        "options": ["eat", "to eat", "eating", "ate"],
+        "correct": 2,
+        "explanation": "avoid + V-ing."
+      },
+      {
+        "type": "mcq",
+        "question": "She promised ______ me with my homework.",
+        "options": ["help", "to help", "helping", "helped"],
+        "correct": 1,
+        "explanation": "promise + to V."
+      },
+      {
+        "type": "mcq",
+        "question": "The word 'rural' means _____.",
+        "options": ["đô thị", "nông thôn", "công nghiệp", "hiện đại"],
+        "correct": 1,
+        "explanation": "rural = nông thôn."
+      },
+      {
+        "type": "mcq",
+        "question": "Life in the past was more _____ than now.",
+        "options": ["stressful", "peaceful", "modern", "fast-paced"],
+        "correct": 1,
+        "explanation": "peaceful = yên bình."
+      },
+      {
+        "type": "mcq",
+        "question": "He finished ______ his project last week.",
+        "options": ["do", "to do", "doing", "did"],
+        "correct": 2,
+        "explanation": "finish + V-ing."
+      },
+      {
+        "type": "mcq",
+        "question": "I remember ______ my grandmother when I was young.",
+        "options": ["visit", "to visit", "visiting", "visited"],
+        "correct": 2,
+        "explanation": "remember + V-ing = nhớ đã làm."
+      },
+      {
+        "type": "mcq",
+        "question": "The word 'modern' is the opposite of _____.",
+        "options": ["traditional", "urban", "industrial", "technological"],
+        "correct": 0,
+        "explanation": "modern ≠ traditional."
+      }
+    ],
     "exercises": [
       {
         "id": "lb-mcq1",

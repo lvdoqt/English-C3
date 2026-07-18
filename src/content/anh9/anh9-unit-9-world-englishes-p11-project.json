@@ -13,6 +13,128 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "What should your project introduction include?",
+        "options": [
+          "Only the history",
+          "What the variety is and where it's spoken",
+          "Only vocabulary",
+          "Only grammar rules"
+        ],
+        "correct": 1,
+        "explanation": "The introduction should explain what the variety is and where it is spoken."
+      },
+      {
+        "type": "mcq",
+        "question": "Which variety mixes English with Chinese, Malay, and Tamil?",
+        "options": [
+          "Indian English",
+          "Singapore English",
+          "Nigerian English",
+          "Australian English"
+        ],
+        "correct": 1,
+        "explanation": "Singapore English (Singlish) mixes English with Chinese, Malay, and Tamil."
+      },
+      {
+        "type": "mcq",
+        "question": "The project requires you to present a _____ of English.",
+        "options": [
+          "dialect",
+          "variety",
+          "language",
+          "country"
+        ],
+        "correct": 1,
+        "explanation": "The project asks you to research a variety of English."
+      },
+      {
+        "type": "mcq",
+        "question": "How many sections should your presentation include according to the guide?",
+        "options": [
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "correct": 3,
+        "explanation": "The guide lists 6 sections: Introduction, History, Features, Examples, Comparison, Conclusion."
+      },
+      {
+        "type": "mcq",
+        "question": "The 'Features' section should cover unique _____, vocabulary, and grammar.",
+        "options": [
+          "spelling",
+          "accent",
+          "writing",
+          "reading"
+        ],
+        "correct": 1,
+        "explanation": "The Features section should include unique accent, vocabulary, and grammar features."
+      },
+      {
+        "type": "mcq",
+        "question": "How many people speak Indian English according to the guide?",
+        "options": [
+          "Over 25 million",
+          "Over 125 million",
+          "Over 500 million",
+          "Over 1 billion"
+        ],
+        "correct": 1,
+        "explanation": "Indian English is spoken by over 125 million people."
+      },
+      {
+        "type": "mcq",
+        "question": "Nigerian English is a _____ variety of English.",
+        "options": [
+          "East African",
+          "West African",
+          "South African",
+          "North African"
+        ],
+        "correct": 1,
+        "explanation": "Nigerian English is a West African variety with unique expressions."
+      },
+      {
+        "type": "mcq",
+        "question": "Hong Kong English is influenced by _____.",
+        "options": [
+          "Hindi",
+          "Cantonese",
+          "Malay",
+          "Tamil"
+        ],
+        "correct": 1,
+        "explanation": "Hong Kong English is influenced by Chinese (Cantonese)."
+      },
+      {
+        "type": "mcq",
+        "question": "Philippine English is influenced by Spanish and _____ languages.",
+        "options": [
+          "Chinese",
+          "Filipino",
+          "Malay",
+          "Hindi"
+        ],
+        "correct": 1,
+        "explanation": "Philippine English is influenced by Spanish and Filipino languages."
+      },
+      {
+        "type": "mcq",
+        "question": "The 'Comparison' section should compare the chosen variety with _____.",
+        "options": [
+          "only British English",
+          "British/American English",
+          "all Asian languages",
+          "French"
+        ],
+        "correct": 1,
+        "explanation": "The guide says: Compare how it is different from British/American English."
+      }
+    ],
     "exercises": [
       {
         "id": "pj-mcq1",

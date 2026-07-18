@@ -13,6 +13,128 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "What should you say when you want someone to explain something more clearly?",
+        "options": [
+          "How are you?",
+          "What do you mean by that?",
+          "Where are you from?",
+          "Nice to meet you."
+        ],
+        "correct": 1,
+        "explanation": "'What do you mean by that?' được dùng để yêu cầu giải thích rõ hơn."
+      },
+      {
+        "type": "mcq",
+        "question": "If someone speaks too fast, you can politely say _____.",
+        "options": [
+          "Stop talking!",
+          "Could you speak more slowly, please?",
+          "I don't understand you.",
+          "That's wrong."
+        ],
+        "correct": 1,
+        "explanation": "'Could you speak more slowly?' is a polite way to ask someone to slow down."
+      },
+      {
+        "type": "mcq",
+        "question": "When you hear a word you don't know, you can say _____.",
+        "options": [
+          "I know that word.",
+          "Sorry, I didn't catch that.",
+          "That's correct.",
+          "See you later."
+        ],
+        "correct": 1,
+        "explanation": "'Sorry, I didn't catch that' = Xin lỗi, tôi không nghe kịp."
+      },
+      {
+        "type": "mcq",
+        "question": "In British English, 'flat' means 'apartment'. What should you say if an American doesn't understand?",
+        "options": [
+          "You are wrong.",
+          "In American English, we say 'apartment'.",
+          "That's not important.",
+          "Forget it."
+        ],
+        "correct": 1,
+        "explanation": "Giải thích sự khác biệt giúp giao tiếp hiệu quả hơn."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'culturally aware' mean?",
+        "options": [
+          "Knowing only your own culture",
+          "Understanding and respecting different cultures",
+          "Speaking many languages",
+          "Traveling to many countries"
+        ],
+        "correct": 1,
+        "explanation": "culturally aware = nhạy bén về văn hóa, hiểu và tôn trọng các nền văn hóa khác nhau."
+      },
+      {
+        "type": "mcq",
+        "question": "When communicating with someone from another country, you should _____.",
+        "options": [
+          "only speak your language",
+          "be patient and try to understand",
+          "ignore differences",
+          "correct their grammar"
+        ],
+        "correct": 1,
+        "explanation": "Nên kiên nhẫn và cố gắng hiểu khi giao tiếp với người từ nền văn hóa khác."
+      },
+      {
+        "type": "mcq",
+        "question": "Which expression is used to ask someone to say something again?",
+        "options": [
+          "Never mind.",
+          "Could you repeat that, please?",
+          "I agree.",
+          "That's interesting."
+        ],
+        "correct": 1,
+        "explanation": "'Could you repeat that, please?' = Bạn có thể nhắc lại được không?"
+      },
+      {
+        "type": "mcq",
+        "question": "A person who understands different English varieties is considered _____.",
+        "options": [
+          "confused",
+          "culturally aware",
+          "uneducated",
+          "lucky"
+        ],
+        "correct": 1,
+        "explanation": "Hiểu các biến thể tiếng Anh thể hiện sự hiểu biết văn hóa."
+      },
+      {
+        "type": "mcq",
+        "question": "What is the American English word for 'biscuit'?",
+        "options": [
+          "cookie",
+          "cake",
+          "cracker",
+          "bread"
+        ],
+        "correct": 0,
+        "explanation": "BrE: biscuit = AmE: cookie (bánh quy)."
+      },
+      {
+        "type": "mcq",
+        "question": "In a cross-cultural conversation, if you misunderstand something, you should _____.",
+        "options": [
+          "pretend you understand",
+          "ask for clarification",
+          "get angry",
+          "stop talking"
+        ],
+        "correct": 1,
+        "explanation": "Nên hỏi lại để làm rõ thay vì giả vờ hiểu."
+      }
+    ],
     "exercises": [
       {
         "id": "com-mcq1",
@@ -38,7 +160,7 @@
           "What's your name?"
         ],
         "correct": 1,
-        "explanation": "'What do you mean by that?' là câu hỏi để làm rõ ý nghĩa."
+        "explanation": "'What do you mean by that?' lÃ  cÃ¢u há»i Ä‘á»ƒ lÃ m rÃµ Ã½ nghÄ©a."
       },
       {
         "id": "com-mcq3",
@@ -51,7 +173,7 @@
           "ignore what they say"
         ],
         "correct": 1,
-        "explanation": "Khi giao tiếp với người nói biến thể tiếng Anh khác, ta nên cố gắng hiểu và thích nghi."
+        "explanation": "Khi giao tiáº¿p vá»›i ngÆ°á»i nÃ³i biáº¿n thá»ƒ tiáº¿ng Anh khÃ¡c, ta nÃªn cá»‘ gáº¯ng hiá»ƒu vÃ  thÃ­ch nghi."
       },
       {
         "id": "com-mcq4",
@@ -77,7 +199,7 @@
           "annoyed"
         ],
         "correct": 2,
-        "explanation": "Hiểu các biến thể tiếng Anh khác nhau thể hiện sự nhạy bén về văn hóa (culturally aware)."
+        "explanation": "Hiá»ƒu cÃ¡c biáº¿n thá»ƒ tiáº¿ng Anh khÃ¡c nhau thá»ƒ hiá»‡n sá»± nháº¡y bÃ©n vá» vÄƒn hÃ³a (culturally aware)."
       }
     ]
   }

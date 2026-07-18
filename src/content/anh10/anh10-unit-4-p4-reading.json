@@ -27,6 +27,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "According to the reading, where was Marie Curie born?",
+        "options": ["Paris, France", "Warsaw, Poland", "London, England", "Berlin, Germany"],
+        "correct": 1,
+        "explanation": "Bài đọc nói: 'Marie Curie was born... in Warsaw, Poland.'"
+      },
+      {
+        "type": "mcq",
+        "question": "What did Marie Curie study at the Sorbonne?",
+        "options": ["Biology and Chemistry", "Physics and Mathematics", "Literature and History", "Medicine"],
+        "correct": 1,
+        "explanation": "Cô học vật lý và toán học tại Đại học Sorbonne."
+      },
+      {
+        "type": "mcq",
+        "question": "Which elements did the Curies discover in 1898?",
+        "options": ["Uranium and plutonium", "Polonium and radium", "Gold and silver", "Carbon and oxygen"],
+        "correct": 1,
+        "explanation": "Họ phát hiện ra polonium và radium năm 1898."
+      },
+      {
+        "type": "mcq",
+        "question": "How did Pierre Curie die?",
+        "options": ["Old age", "Street accident", "Illness", "War"],
+        "correct": 1,
+        "explanation": "Pierre qua đời trong một tai nạn đường phố năm 1906."
+      },
+      {
+        "type": "mcq",
+        "question": "What reading skill means 'reading quickly to get the main idea'?",
+        "options": ["Scanning", "Skimming", "Inferring", "Summarizing"],
+        "correct": 1,
+        "explanation": "Skimming là đọc lướt để nắm ý chính."
+      },
+      {
+        "type": "mcq",
+        "question": "What did Steve Jobs co-found according to the reading?",
+        "options": ["Microsoft", "Apple", "Google", "Amazon"],
+        "correct": 1,
+        "explanation": "Steve Jobs đồng sáng lập Apple Inc."
+      },
+      {
+        "type": "mcq",
+        "question": "How long was Nelson Mandela imprisoned?",
+        "options": ["17 years", "20 years", "27 years", "30 years"],
+        "correct": 2,
+        "explanation": "Mandela bị tù 27 năm."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'scanning' mean in reading?",
+        "options": ["Reading every word carefully", "Looking for specific information", "Guessing meaning", "Writing a summary"],
+        "correct": 1,
+        "explanation": "Scanning là tìm thông tin cụ thể (ngày tháng, tên, số liệu)."
+      },
+      {
+        "type": "mcq",
+        "question": "What caused Marie Curie's death?",
+        "options": ["Old age", "Radiation exposure", "Heart disease", "Accident"],
+        "correct": 1,
+        "explanation": "Bà mất vì thiếu máu bất sản, likely caused by prolonged exposure to radiation."
+      },
+      {
+        "type": "mcq",
+        "question": "What is the main idea of the Marie Curie reading text?",
+        "options": ["Science is difficult", "Marie Curie overcame obstacles to achieve greatness", "Women should not study science", "Nobel Prizes are easy to win"],
+        "correct": 1,
+        "explanation": "Bài đọc kể về cách Marie Curie vượt qua khó khăn để đạt thành tựu vĩ đại."
+      }
+    ],
     "exercises": [
       {
         "id": "p4-ex1",

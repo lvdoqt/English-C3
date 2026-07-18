@@ -30,6 +30,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Which expression is used to start talking about someone you admire?",
+        "options": ["I hate...", "The person I admire most is...", "I don't care about...", "I forget..."],
+        "correct": 1,
+        "explanation": "'The person I admire most is...' là cách bắt đầu phù hợp khi nói về người mình ngưỡng mộ."
+      },
+      {
+        "type": "mcq",
+        "question": "What linking word shows contrast in a speech?",
+        "options": ["and", "however", "therefore", "also"],
+        "correct": 1,
+        "explanation": "'However' (tuy nhiên) là linking word chỉ sự tương phản."
+      },
+      {
+        "type": "mcq",
+        "question": "Which phrase is used to describe someone's quality?",
+        "options": ["She is such a...", "She went to...", "She ate...", "She bought..."],
+        "correct": 0,
+        "explanation": "'She is such a...' là cấu trúc dùng để mô tả phẩm chất của ai đó."
+      },
+      {
+        "type": "mcq",
+        "question": "What structure should a good speech about a person have?",
+        "options": ["Only introduction", "Introduction, body, conclusion", "Only body", "Only conclusion"],
+        "correct": 1,
+        "explanation": "Bài nói tốt cần có mở bài (introduction), thân bài (body) và kết luận (conclusion)."
+      },
+      {
+        "type": "mcq",
+        "question": "Which linking word adds information?",
+        "options": ["but", "however", "moreover", "although"],
+        "correct": 2,
+        "explanation": "'Moreover' (hơn nữa) dùng để thêm thông tin."
+      },
+      {
+        "type": "mcq",
+        "question": "How do you express that someone inspires you?",
+        "options": ["He makes me sleep", "He inspires me to...", "He ignores me", "He annoys me"],
+        "correct": 1,
+        "explanation": "'He inspires me to...' diễn tả ai đó truyền cảm hứng cho bạn."
+      },
+      {
+        "type": "mcq",
+        "question": "Which quality describes someone who never gives up?",
+        "options": ["Lazy", "Determined", "Careless", "Selfish"],
+        "correct": 1,
+        "explanation": "'Determined' (quyết tâm) miêu tả người không bao giờ từ bỏ."
+      },
+      {
+        "type": "mcq",
+        "question": "What linking word shows cause and effect?",
+        "options": ["and", "but", "therefore", "or"],
+        "correct": 2,
+        "explanation": "'Therefore' (do đó) là linking word chỉ nguyên nhân - kết quả."
+      },
+      {
+        "type": "mcq",
+        "question": "How can you end a speech about someone you admire?",
+        "options": ["That's all, goodbye", "In conclusion, I admire...", "I'm done", "Bye bye"],
+        "correct": 1,
+        "explanation": "'In conclusion, I admire...' là cách kết thúc bài nói phù hợp."
+      },
+      {
+        "type": "mcq",
+        "question": "Which linking word is used to show sequence?",
+        "options": ["however", "firstly", "because", "so"],
+        "correct": 1,
+        "explanation": "'Firstly' (thứ nhất) dùng để chỉ trình tự, thứ tự các ý."
+      }
+    ],
     "exercises": [
       {
         "id": "speaking-ex1",

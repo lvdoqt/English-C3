@@ -23,6 +23,128 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "What does the word 'admire' mean in Vietnamese?",
+        "options": [
+          "Ghét bỏ",
+          "Ngưỡng mộ",
+          "Thờ ơ",
+          "Lãng quên"
+        ],
+        "correct": 1,
+        "explanation": "'Admire' nghĩa là ngưỡng mộ, tôn trọng và đánh giá cao ai đó. Trong đoạn hội thoại, Nam nói 'I really admire her dedication to science.'"
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'discrimination' mean in the dialogue?",
+        "options": [
+          "Sự bình đẳng",
+          "Sự hợp tác",
+          "Sự phân biệt đối xử",
+          "Sự ủng hộ"
+        ],
+        "correct": 2,
+        "explanation": "'Discrimination' nghĩa là sự phân biệt đối xử. Mai nói Marie Curie faced 'discrimination as a woman in science' (phân biệt đối xử vì là phụ nữ trong khoa học)."
+      },
+      {
+        "type": "mcq",
+        "question": "What is the closest meaning of 'remarkable'?",
+        "options": [
+          "Bình thường",
+          "Nhàm chán",
+          "Đáng chú ý / Phi thường",
+          "Thất bại"
+        ],
+        "correct": 2,
+        "explanation": "'Remarkable' nghĩa là đáng chú ý, phi thường, xuất sắc. Nam dùng từ này để nói về thành tích hai giải Nobel của Marie Curie."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'overcome' mean?",
+        "options": [
+          "Đầu hàng",
+          "Vượt qua",
+          "Bỏ cuộc",
+          "Tránh né"
+        ],
+        "correct": 1,
+        "explanation": "'Overcome' nghĩa là vượt qua (khó khăn, trở ngại). Mai nói 'her story really inspires me to ... overcome any obstacles in my life.'"
+      },
+      {
+        "type": "mcq",
+        "question": "According to the dialogue, how many Nobel Prizes did Marie Curie win?",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correct": 1,
+        "explanation": "Marie Curie giành 2 giải Nobel: Vật lý (1903) và Hóa học (1911). Nam nói 'She won two Nobel Prizes, which is remarkable!'"
+      },
+      {
+        "type": "mcq",
+        "question": "What difficulty did Marie Curie face according to Mai?",
+        "options": [
+          "Thiếu tiền làm nghiên cứu",
+          "Phân biệt đối xử vì là phụ nữ trong khoa học",
+          "Không có bằng đại học",
+          "Bị gia đình phản đối"
+        ],
+        "correct": 1,
+        "explanation": "Mai nói: 'Despite facing discrimination as a woman in science, she never gave up on her dreams.' Đây là khó khăn chính được nhắc đến."
+      },
+      {
+        "type": "mcq",
+        "question": "In the dialogue, what does Nam say about Marie Curie?",
+        "options": [
+          "Anh ấy không quan tâm đến bà",
+          "Anh ấy ngưỡng mộ sự cống hiến của bà cho khoa học",
+          "Anh ấy nghĩ bà quá nổi tiếng",
+          "Anh ấy muốn gặp bà"
+        ],
+        "correct": 1,
+        "explanation": "Nam nói: 'I really admire her dedication to science.' Điều này cho thấy Nam ngưỡng mộ sự cống hiến của Marie Curie."
+      },
+      {
+        "type": "mcq",
+        "question": "Which quality means 'sự quyết tâm'?",
+        "options": [
+          "Perseverance",
+          "Compassion",
+          "Determination",
+          "Courage"
+        ],
+        "correct": 2,
+        "explanation": "'Determination' nghĩa là sự quyết tâm. Đây là một trong những phẩm chất của người đáng ngưỡng mộ được liệt kê trong phần Warm-up."
+      },
+      {
+        "type": "mcq",
+        "question": "Which quality means 'lòng trắc ẩn'?",
+        "options": [
+          "Courage",
+          "Dedication",
+          "Perseverance",
+          "Compassion"
+        ],
+        "correct": 3,
+        "explanation": "'Compassion' nghĩa là lòng trắc ẩn, sự đồng cảm với người khác. Đây là phẩm chất quan trọng của người đáng ngưỡng mộ."
+      },
+      {
+        "type": "mcq",
+        "question": "What makes Marie Curie unique in Nobel Prize history according to Nam?",
+        "options": [
+          "Bà là phụ nữ đầu tiên đoạt giải Nobel",
+          "Bà là người duy nhất đoạt giải Nobel ở hai lĩnh vực khoa học khác nhau",
+          "Bà đoạt giải Nobel khi mới 20 tuổi",
+          "Bà từ chối nhận giải Nobel"
+        ],
+        "correct": 1,
+        "explanation": "Nam nói: 'She's the only person to win Nobel Prizes in two different sciences.' Marie Curie là người duy nhất trong lịch sử đạt được điều này."
+      }
+    ],
     "exercises": [
       {
         "id": "p1-ex1",

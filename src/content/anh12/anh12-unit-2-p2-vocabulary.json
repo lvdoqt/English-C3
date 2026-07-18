@@ -15,6 +15,18 @@
         }
       ]
     },
+    "practice": [
+      {"type":"mcq","question":"The word 'achievement' refers to:","options":["A failure","Something accomplished through effort","A random event","A mistake"],"correct":1,"explanation":"'Achievement' nghĩa là thành tựu đạt được nhờ nỗ lực."},
+      {"type":"mcq","question":"A 'pioneer' is someone who:","options":["Follows others","Is the first to explore or develop something","Avoids risks","Stays in one place"],"correct":1,"explanation":"'Pioneer' là người tiên phong, đi đầu trong lĩnh vực nào đó."},
+      {"type":"mcq","question":"What does 'contribution' mean?","options":["A problem","The act of giving or helping achieve something","Something taken away","A restriction"],"correct":1,"explanation":"'Contribution' nghĩa là sự đóng góp."},
+      {"type":"mcq","question":"The word 'legacy' refers to:","options":["Something new","Something left behind by previous generations","A current situation","A temporary trend"],"correct":1,"explanation":"'Legacy' nghĩa là di sản để lại cho thế hệ sau."},
+      {"type":"mcq","question":"A 'determined' person is someone who:","options":["Gives up easily","Is firm in their purpose","Changes their mind often","Never tries anything new"],"correct":1,"explanation":"'Determined' nghĩa là kiên quyết, có mục tiêu rõ ràng."},
+      {"type":"mcq","question":"The word 'visionary' describes someone who:","options":["Has poor eyesight","Has clear ideas about the future","Only thinks about the past","Dislikes change"],"correct":1,"explanation":"'Visionary' là người có tầm nhìn xa về tương lai."},
+      {"type":"mcq","question":"An 'influential' person:","options":["Has no impact on others","Has the power to affect others","Is easily influenced","Avoids people"],"correct":1,"explanation":"'Influential' nghĩa là có ảnh hưởng đến người khác."},
+      {"type":"mcq","question":"The word 'devoted' means:","options":["Uninterested","Very loyal and dedicated","Careless","Selfish"],"correct":1,"explanation":"'Devoted' nghĩa là tận tụy, hết lòng cống hiến."},
+      {"type":"mcq","question":"Which word has a NEGATIVE meaning?","options":["Determined","Visionary","Lazy","Devoted"],"correct":2,"explanation":"'Lazy' (lười biếng) mang nghĩa tiêu cực, các từ còn lại mang nghĩa tích cực."},
+      {"type":"mcq","question":"A person's _____ to society can be remembered for generations.","options":["Refusal","Contribution","Problem","Mistake"],"correct":1,"explanation":"'Contribution' (sự đóng góp) là từ phù hợp nhất trong câu này."}
+    ],
     "exercises": [
       {
         "id": "p2-ex1",

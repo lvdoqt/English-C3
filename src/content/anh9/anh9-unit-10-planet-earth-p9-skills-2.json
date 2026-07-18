@@ -13,6 +13,128 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "'Carbon footprint' refers to the amount of _____ emitted by a person or activity.",
+        "options": [
+          "CO2",
+          "oxygen",
+          "water vapor",
+          "nitrogen"
+        ],
+        "correct": 0,
+        "explanation": "Carbon footprint = dấu chân carbon, lượng khí CO2 thải ra từ hoạt động của con người."
+      },
+      {
+        "type": "mcq",
+        "question": "'Sustainable' means _____ in Vietnamese.",
+        "options": [
+          "tạm thời",
+          "bền vững",
+          "có hại",
+          "nguy hiểm"
+        ],
+        "correct": 1,
+        "explanation": "Sustainable = bền vững (phát triển bền vững - sustainable development)."
+      },
+      {
+        "type": "mcq",
+        "question": "What should a writing paragraph about protecting the environment include?",
+        "options": [
+          "a song",
+          "an introduction, body, and conclusion",
+          "only pictures",
+          "a list of words"
+        ],
+        "correct": 1,
+        "explanation": "The writing outline includes introduction, body (2-3 actions), and conclusion."
+      },
+      {
+        "type": "mcq",
+        "question": "'Eco-friendly' means _____.",
+        "options": [
+          "thân thiện với môi trường",
+          "gây hại cho môi trường",
+          "đắt tiền",
+          "khó sử dụng"
+        ],
+        "correct": 0,
+        "explanation": "Eco-friendly = thân thiện với môi trường."
+      },
+      {
+        "type": "mcq",
+        "question": "How does the writer's family make recycling easy?",
+        "options": [
+          "They throw everything in one bin",
+          "They have separate bins for each type",
+          "They burn recyclable waste",
+          "They give waste to neighbors"
+        ],
+        "correct": 1,
+        "explanation": "The family has separate bins for plastic, paper, and glass."
+      },
+      {
+        "type": "mcq",
+        "question": "What does the writer do to save energy?",
+        "options": [
+          "leave lights on all day",
+          "turn off lights when not in use",
+          "use more electricity",
+          "keep appliances running"
+        ],
+        "correct": 1,
+        "explanation": "The writer turns off lights when not in use (tắt đèn khi không sử dụng)."
+      },
+      {
+        "type": "mcq",
+        "question": "'Initiative' means _____ in Vietnamese.",
+        "options": [
+          "sáng kiến",
+          "thất bại",
+          "ô nhiễm",
+          "năng lượng"
+        ],
+        "correct": 0,
+        "explanation": "Initiative = sáng kiến (ý tưởng mới để giải quyết vấn đề)."
+      },
+      {
+        "type": "mcq",
+        "question": "Why does the writer walk or cycle to school?",
+        "options": [
+          "because it's faster",
+          "to reduce their carbon footprint",
+          "because they have no car",
+          "to meet friends"
+        ],
+        "correct": 1,
+        "explanation": "Walking or cycling reduces the carbon footprint (giảm dấu chân carbon)."
+      },
+      {
+        "type": "mcq",
+        "question": "The listening section introduces vocabulary related to _____.",
+        "options": [
+          "sports and games",
+          "environmental protection",
+          "music and arts",
+          "food and cooking"
+        ],
+        "correct": 1,
+        "explanation": "Pre-listening vocabulary includes carbon footprint, sustainable, eco-friendly, initiative."
+      },
+      {
+        "type": "mcq",
+        "question": "The sample paragraph uses the non-defining clause 'which has a separate bin for each type' to describe _____.",
+        "options": [
+          "the school",
+          "the writer's family",
+          "the environment",
+          "the park"
+        ],
+        "correct": 1,
+        "explanation": "'My family, which has a separate bin for each type, makes recycling easy.'"
+      }
+    ],
     "exercises": [
       {
         "id": "p9-mcq1",

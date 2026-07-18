@@ -23,6 +23,18 @@
         }
       ]
     },
+    "practice": [
+      {"type":"mcq","question":"What does the word 'admire' mean?","options":["Ngưỡng mộ, tôn trọng","Ghét bỏ, căm ghét","Thờ ơ, không quan tâm","Coi thường, khinh miệt"],"correct":0,"explanation":"'Admire' nghĩa là ngưỡng mộ, tôn trọng ai đó vì phẩm chất hoặc thành tựu của họ."},
+      {"type":"mcq","question":"According to the dialogue, what is Mai reading?","options":["Một cuốn tiểu thuyết tình cảm","Tiểu sử của Marie Curie","Một cuốn sách giáo khoa khoa học","Một cuốn sách lịch sử"],"correct":1,"explanation":"Mai nói: 'I'm reading her biography for my project.' - Cô ấy đang đọc tiểu sử của Marie Curie."},
+      {"type":"mcq","question":"Which quality is mentioned as a key quality of admirable people?","options":["Lười biếng (Laziness)","Quyết tâm (Determination)","Ích kỷ (Selfishness)","Kiêu ngạo (Arrogance)"],"correct":1,"explanation":"'Determination' (sự quyết tâm) là một trong những phẩm chất của người đáng ngưỡng mộ được liệt kê trong bài."},
+      {"type":"mcq","question":"What challenge did Marie Curie face according to the dialogue?","options":["Bà còn quá trẻ","Bà bị phân biệt đối xử vì là phụ nữ","Bà không có tiền","Bà không thông minh"],"correct":1,"explanation":"Bài hội thoại nói: 'Despite facing discrimination as a woman in science, she never gave up.'"},
+      {"type":"mcq","question":"The word 'inspire' means:","options":["Làm ai đó buồn","Truyền cảm hứng, động viên","Làm ai đó sợ hãi","Làm ai đó tức giận"],"correct":1,"explanation":"'Inspire' nghĩa là truyền cảm hứng, khích lệ ai đó làm điều gì đó tốt đẹp hơn."},
+      {"type":"mcq","question":"How many Nobel Prizes did Marie Curie win?","options":["Một","Hai","Ba","Bốn"],"correct":1,"explanation":"Marie Curie giành 2 giải Nobel: Vật lý (1903) và Hóa học (1911)."},
+      {"type":"mcq","question":"Complete: 'Her _____ to science changed the world.'","options":["dedicate","dedicated","dedication","dedicating"],"correct":2,"explanation":"'Dedication' (danh từ - sự cống hiến) là từ đúng trong câu này."},
+      {"type":"mcq","question":"What does 'remarkable' mean?","options":["Bình thường, tầm thường","Đáng chú ý, xuất sắc","Tệ hại, kém cỏi","Nhàm chán, buồn tẻ"],"correct":1,"explanation":"'Remarkable' nghĩa là đáng chú ý, xuất sắc, phi thường."},
+      {"type":"mcq","question":"Choose the correct past tense: 'She _____ many obstacles to achieve success.'","options":["overcome","overcame","overcoming","overcomes"],"correct":1,"explanation":"'Overcame' là thì quá khứ đơn của 'overcome', phù hợp với ngữ cảnh câu kể về quá khứ."},
+      {"type":"mcq","question":"What does Nam think about Marie Curie?","options":["Anh ấy không biết bà","Anh ấy ngưỡng mộ sự cống hiến của bà","Anh ấy không thích bà","Anh ấy thờ ơ với bà"],"correct":1,"explanation":"Nam nói: 'Yes, she was a brilliant scientist. I really admire her dedication to science.'"}
+    ],
     "exercises": [
       {
         "id": "p1-ex1",

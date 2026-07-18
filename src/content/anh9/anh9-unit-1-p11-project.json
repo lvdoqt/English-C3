@@ -13,6 +13,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "What should you do FIRST in a project about your community?",
+        "options": ["write the conclusion", "prepare interview questions", "design a poster", "record a video"],
+        "correct": 1,
+        "explanation": "Step 1 is to prepare interview questions."
+      },
+      {
+        "type": "mcq",
+        "question": "How many people should you interview for the project?",
+        "options": ["1 person", "2-3 people", "5-6 people", "10 people"],
+        "correct": 1,
+        "explanation": "You should interview 2-3 people."
+      },
+      {
+        "type": "mcq",
+        "question": "Which is a good interview question about the community?",
+        "options": ["What is your favourite colour?", "What do you like about our community?", "How old are you?", "Where do you work?"],
+        "correct": 1,
+        "explanation": "'What do you like about our community?' is a relevant interview question."
+      },
+      {
+        "type": "mcq",
+        "question": "According to the sample project, the town is famous for _____.",
+        "options": ["silk weaving", "pottery", "wood carving", "fishing"],
+        "correct": 1,
+        "explanation": "The town is famous for traditional pottery."
+      },
+      {
+        "type": "mcq",
+        "question": "What facilities are mentioned in the sample project?",
+        "options": ["cinema and mall", "park, swimming pool, and library", "school and hospital", "restaurant and café"],
+        "correct": 1,
+        "explanation": "The sample mentions a park, a swimming pool, and a library."
+      },
+      {
+        "type": "mcq",
+        "question": "What makes the community special according to the sample?",
+        "options": ["It is big and modern.", "It is peaceful, clean, and friendly.", "It is cheap to live there.", "It has many shops."],
+        "correct": 1,
+        "explanation": "The writer loves the community because it is peaceful, clean, and friendly."
+      },
+      {
+        "type": "mcq",
+        "question": "The project presentation should include _____.",
+        "options": ["only introduction", "introduction, facilities, people, specialities, and conclusion", "only pictures", "only the conclusion"],
+        "correct": 1,
+        "explanation": "The presentation includes introduction, facilities, people, specialities, and conclusion."
+      },
+      {
+        "type": "mcq",
+        "question": "The skills in the pottery town have been _____ for many generations.",
+        "options": ["handed down", "bought", "sold", "forgotten"],
+        "correct": 0,
+        "explanation": "The skills have been handed down for many generations."
+      },
+      {
+        "type": "mcq",
+        "question": "According to the project, what do the police officer and garbage collectors do?",
+        "options": ["They clean the streets.", "They keep the streets safe and clean.", "They teach children.", "They sell products."],
+        "correct": 1,
+        "explanation": "The police officer keeps our streets safe, and the garbage collectors keep the town clean."
+      },
+      {
+        "type": "mcq",
+        "question": "The writer of the sample project feels _____ about their community.",
+        "options": ["sad", "angry", "proud", "bored"],
+        "correct": 2,
+        "explanation": "The writer says 'I am proud to live here.'"
+      }
+    ],
     "exercises": [
       {
         "id": "proj-essay1",

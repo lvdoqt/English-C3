@@ -17,6 +17,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Who discovered Son Doong cave?",
+        "options": ["A scientist", "A local man named Ho Khanh", "A group of tourists", "A photographer"],
+        "correct": 1,
+        "explanation": "Son Doong cave was discovered by Ho Khanh in 1990."
+      },
+      {
+        "type": "mcq",
+        "question": "When was Son Doong cave first explored?",
+        "options": ["1990", "2000", "2009", "2015"],
+        "correct": 2,
+        "explanation": "It wasn't explored until 2009."
+      },
+      {
+        "type": "mcq",
+        "question": "How high is Son Doong cave?",
+        "options": ["100 metres", "200 metres", "500 metres", "1,000 metres"],
+        "correct": 1,
+        "explanation": "The cave is 200 metres high."
+      },
+      {
+        "type": "mcq",
+        "question": "What makes Son Doong cave unique?",
+        "options": ["It is under the ocean", "It has its own jungle, river, and climate", "It is the deepest cave", "It is made of gold"],
+        "correct": 1,
+        "explanation": "Son Doong cave has its own jungle, river, and climate inside."
+      },
+      {
+        "type": "mcq",
+        "question": "What allows sunlight to enter Son Doong cave?",
+        "options": ["A giant mirror", "A huge skylight", "A window", "The entrance"],
+        "correct": 1,
+        "explanation": "A huge skylight allows sunlight to enter, creating stunning green scenery."
+      },
+      {
+        "type": "mcq",
+        "question": "How many visitors are allowed to Son Doong cave each year?",
+        "options": ["Unlimited", "A limited number", "No visitors", "Only scientists"],
+        "correct": 1,
+        "explanation": "Only a limited number of visitors are allowed each year."
+      },
+      {
+        "type": "mcq",
+        "question": "How long does a Son Doong cave tour last?",
+        "options": ["2 days", "4 days", "One week", "One day"],
+        "correct": 1,
+        "explanation": "The tour lasts for four days."
+      },
+      {
+        "type": "mcq",
+        "question": "According to the writing structure, what should the topic sentence include?",
+        "options": ["The writer's opinion", "Name and location of the natural wonder", "Activities to do there", "The price"],
+        "correct": 1,
+        "explanation": "The topic sentence should introduce the name and location of the natural wonder."
+      },
+      {
+        "type": "mcq",
+        "question": "What should be included in the body of a paragraph about a natural wonder?",
+        "options": ["Only the name", "Description of size, features, and activities", "Just the location", "The writer's biography"],
+        "correct": 1,
+        "explanation": "The body should describe size, features, and what visitors can do."
+      },
+      {
+        "type": "mcq",
+        "question": "What is a good concluding sentence for a paragraph about a natural wonder?",
+        "options": ["It is near Hanoi.", "I think everyone should visit this amazing place.", "The food is good.", "There are many hotels."],
+        "correct": 1,
+        "explanation": "A good conclusion gives the writer's opinion or recommendation about visiting."
+      }
+    ],
     "exercises": [
       {
         "id": "sk2-mcq1",

@@ -23,6 +23,128 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Which tense is used for an action that was in progress at a specific time in the past?",
+        "options": [
+          "Past Simple",
+          "Past Continuous",
+          "Present Perfect",
+          "Future Simple"
+        ],
+        "correct": 1,
+        "explanation": "Past Continuous (was/were + V-ing) được dùng cho hành động đang diễn ra tại một thời điểm cụ thể trong quá khứ."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: 'While I _____ (study), my brother _____ (play) games.'",
+        "options": [
+          "studied / played",
+          "was studying / was playing",
+          "study / play",
+          "have studied / have played"
+        ],
+        "correct": 1,
+        "explanation": "Với 'While', cả hai hành động song song đều dùng Past Continuous (was studying / was playing)."
+      },
+      {
+        "type": "mcq",
+        "question": "Which signal word is typically used with Past Continuous?",
+        "options": [
+          "Yesterday",
+          "Last week",
+          "While",
+          "Ago"
+        ],
+        "correct": 2,
+        "explanation": "'While' thường được dùng với Past Continuous để diễn tả hành động đang diễn ra."
+      },
+      {
+        "type": "mcq",
+        "question": "Choose the correct sentence:",
+        "options": [
+          "She was reading when I called her.",
+          "She read when I was calling her.",
+          "She was reading when I was call her.",
+          "She reads when I called her."
+        ],
+        "correct": 0,
+        "explanation": "When + Past Simple (called) xen vào hành động Past Continuous (was reading) là cấu trúc đúng."
+      },
+      {
+        "type": "mcq",
+        "question": "What tense is used for a completed action in the past?",
+        "options": [
+          "Past Continuous",
+          "Past Simple",
+          "Present Perfect",
+          "Past Perfect"
+        ],
+        "correct": 1,
+        "explanation": "Past Simple được dùng cho hành động đã hoàn thành trong quá khứ."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: 'She _____ (cook) dinner when the phone rang.'",
+        "options": [
+          "cooked",
+          "was cooking",
+          "has cooked",
+          "cooks"
+        ],
+        "correct": 1,
+        "explanation": "Past Continuous (was cooking) vì hành động đang diễn ra khi có hành động khác xen vào (rang)."
+      },
+      {
+        "type": "mcq",
+        "question": "Which sentence is correct?",
+        "options": [
+          "At 8pm yesterday, I watched TV.",
+          "At 8pm yesterday, I was watching TV.",
+          "At 8pm yesterday, I watch TV.",
+          "At 8pm yesterday, I have watched TV."
+        ],
+        "correct": 1,
+        "explanation": "Tại thời điểm cụ thể trong quá khứ (At 8pm yesterday), ta dùng Past Continuous."
+      },
+      {
+        "type": "mcq",
+        "question": "'I _____ (see) him yesterday.' - Choose the correct form.",
+        "options": [
+          "see",
+          "saw",
+          "was seeing",
+          "have seen"
+        ],
+        "correct": 1,
+        "explanation": "'Saw' là Past Simple của 'see', dùng với thời gian xác định 'yesterday'."
+      },
+      {
+        "type": "mcq",
+        "question": "What does Past Continuous emphasize?",
+        "options": [
+          "The completion of an action",
+          "The ongoing nature of an action",
+          "The repetition of an action",
+          "The result of an action"
+        ],
+        "correct": 1,
+        "explanation": "Past Continuous nhấn mạnh hành động đang diễn ra, kéo dài tại một thời điểm trong quá khứ."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: 'At 8pm last night, they _____ (watch) a movie.'",
+        "options": [
+          "watched",
+          "were watching",
+          "have watched",
+          "watch"
+        ],
+        "correct": 1,
+        "explanation": "Past Continuous (were watching) diễn tả hành động đang diễn ra tại thời điểm '8pm last night'."
+      }
+    ],
     "exercises": [
       {
         "id": "p3-ex1",

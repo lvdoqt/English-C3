@@ -17,6 +17,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Where did Phong's family move to?",
+        "options": ["a suburb", "the city centre", "a village", "another country"],
+        "correct": 1,
+        "explanation": "Phong said they moved to a new flat in the city centre."
+      },
+      {
+        "type": "mcq",
+        "question": "How does Phong describe city life compared to the suburb?",
+        "options": ["more boring", "more exciting", "more expensive", "more peaceful"],
+        "correct": 1,
+        "explanation": "Phong said: 'It's much more exciting than living in the suburb.'"
+      },
+      {
+        "type": "mcq",
+        "question": "What does Phong say about the metro?",
+        "options": ["it's slow", "it's fast", "it's expensive", "it's crowded"],
+        "correct": 1,
+        "explanation": "Phong said the metro is fast."
+      },
+      {
+        "type": "mcq",
+        "question": "The phrase 'show someone around' means _____.",
+        "options": ["dẫn đi tham quan", "chỉ đường", "gặp gỡ", "giới thiệu"],
+        "correct": 0,
+        "explanation": "show around = dẫn đi tham quan."
+      },
+      {
+        "type": "mcq",
+        "question": "What does Phong enjoy about the city?",
+        "options": ["the quiet streets", "the busy atmosphere", "the fresh air", "the cheap food"],
+        "correct": 1,
+        "explanation": "Phong said: 'I enjoy the busy atmosphere.'"
+      },
+      {
+        "type": "mcq",
+        "question": "The word 'convenient' in the dialogue means _____.",
+        "options": ["thuận tiện", "đắt đỏ", "ồn ào", "xa xôi"],
+        "correct": 0,
+        "explanation": "convenient = thuận tiện."
+      },
+      {
+        "type": "mcq",
+        "question": "How does city life change as the city develops according to Phong?",
+        "options": ["transport gets worse", "public transport gets better", "everything gets more expensive", "people move away"],
+        "correct": 1,
+        "explanation": "Phong said: 'The more the city develops, the better the public transport becomes.'"
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'public transport' include?",
+        "options": ["cars and motorbikes", "buses and metro", "bicycles", "taxis only"],
+        "correct": 1,
+        "explanation": "Public transport includes buses and metro."
+      },
+      {
+        "type": "mcq",
+        "question": "Tom says 'Isn't it noisy and crowded?' - This shows _____.",
+        "options": ["excitement", "concern about city problems", "happiness", "surprise"],
+        "correct": 1,
+        "explanation": "Tom is concerned about noise and crowds — common city problems."
+      },
+      {
+        "type": "mcq",
+        "question": "Phong's attitude toward city life is _____.",
+        "options": ["negative", "positive", "neutral", "worried"],
+        "correct": 1,
+        "explanation": "Phong loves city life and finds it exciting."
+      }
+    ],
     "exercises": [
       {
         "id": "gs-mcq1",

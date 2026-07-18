@@ -17,6 +17,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Which is a polite way to ask about a place?",
+        "options": ["Tell me now!", "Could you tell me about...?", "Give me information!", "I want to know!"],
+        "correct": 1,
+        "explanation": "Could you tell me about...? là cách hỏi lịch sự."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'What is it famous for?' mean in Vietnamese?",
+        "options": ["Nó ở đâu?", "Nó nổi tiếng về gì?", "Nó lớn như thế nào?", "Nó có gì đặc biệt?"],
+        "correct": 1,
+        "explanation": "What is it famous for? = Nó nổi tiếng về gì?"
+      },
+      {
+        "type": "mcq",
+        "question": "If someone asks 'How can I get there?', they want to know _____.",
+        "options": ["the price", "the way to go", "the weather", "the food"],
+        "correct": 1,
+        "explanation": "How can I get there? = Làm thế nào để đến đó?"
+      },
+      {
+        "type": "mcq",
+        "question": "Son Doong cave is located in _____ province.",
+        "options": ["Quang Ninh", "Quang Binh", "Ha Noi", "Da Nang"],
+        "correct": 1,
+        "explanation": "Son Doong cave is in Phong Nha-Ke Bang National Park, Quang Binh province."
+      },
+      {
+        "type": "mcq",
+        "question": "Which phrase is used to describe the location of a place?",
+        "options": ["It's located in...", "What time is it?", "How much is it?", "Is it expensive?"],
+        "correct": 0,
+        "explanation": "It's located in... = Nó nằm ở... dùng để chỉ vị trí."
+      },
+      {
+        "type": "mcq",
+        "question": "You are describing Ha Long Bay. Which sentence is correct?",
+        "options": ["It's located in Quang Ninh province.", "It locate in Quang Ninh province.", "It's locate in Quang Ninh province.", "It located in Quang Ninh province."],
+        "correct": 0,
+        "explanation": "It's located in... = Nó nằm ở... (cấu trúc bị động đúng)."
+      },
+      {
+        "type": "mcq",
+        "question": "Which question is appropriate to ask about a natural wonder?",
+        "options": ["How much does it cost to visit?", "What is it famous for?", "What is your name?", "How old are you?"],
+        "correct": 1,
+        "explanation": "What is it famous for? là câu hỏi phù hợp về kỳ quan thiên nhiên."
+      },
+      {
+        "type": "mcq",
+        "question": "What would you say to recommend someone visit a place?",
+        "options": ["Stay away from it.", "You should visit it at least once!", "It's not interesting.", "Don't go there."],
+        "correct": 1,
+        "explanation": "You should visit it at least once! = Bạn nên đến thăm ít nhất một lần!"
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'You'll be amazed by the stunning scenery' express?",
+        "options": ["Boredom", "Admiration", "Anger", "Confusion"],
+        "correct": 1,
+        "explanation": "Câu này thể hiện sự ngưỡng mộ: Bạn sẽ ngạc nhiên bởi phong cảnh tuyệt đẹp."
+      },
+      {
+        "type": "mcq",
+        "question": "Which expression is used to ask about transportation?",
+        "options": ["What is it made of?", "How can I get there?", "How old is it?", "What colour is it?"],
+        "correct": 1,
+        "explanation": "How can I get there? = Làm thế nào để đến đó? (hỏi về phương tiện di chuyển)."
+      }
+    ],
     "exercises": [
       {
         "id": "comm-mcq1",

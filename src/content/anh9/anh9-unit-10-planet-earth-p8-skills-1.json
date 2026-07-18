@@ -13,6 +13,128 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "What position is Earth from the Sun?",
+        "options": [
+          "First",
+          "Second",
+          "Third",
+          "Fourth"
+        ],
+        "correct": 2,
+        "explanation": "Earth is the third planet from the Sun (Trái Đất là hành tinh thứ ba từ Mặt Trời)."
+      },
+      {
+        "type": "mcq",
+        "question": "What is causing climate change according to the passage?",
+        "options": [
+          "volcanic eruptions",
+          "greenhouse gas emissions",
+          "ocean currents",
+          "solar activity"
+        ],
+        "correct": 1,
+        "explanation": "Climate change is caused by greenhouse gas emissions (khí thải nhà kính)."
+      },
+      {
+        "type": "mcq",
+        "question": "Deforestation destroys _____ worldwide.",
+        "options": [
+          "natural habitats",
+          "cities",
+          "roads",
+          "schools"
+        ],
+        "correct": 0,
+        "explanation": "Deforestation destroys natural habitats and threatens biodiversity."
+      },
+      {
+        "type": "mcq",
+        "question": "Which renewable energy sources are mentioned in the passage?",
+        "options": [
+          "coal and oil",
+          "solar and wind power",
+          "nuclear and gas",
+          "hydro and geothermal"
+        ],
+        "correct": 1,
+        "explanation": "The passage mentions solar and wind power as renewable energy sources."
+      },
+      {
+        "type": "mcq",
+        "question": "According to the passage, who can make a difference through small actions?",
+        "options": [
+          "only governments",
+          "only scientists",
+          "individuals",
+          "only companies"
+        ],
+        "correct": 2,
+        "explanation": "Individuals (cá nhân) can make a difference through small actions like recycling."
+      },
+      {
+        "type": "mcq",
+        "question": "The future of the Earth depends on _____.",
+        "options": [
+          "our actions today",
+          "technology only",
+          "natural events",
+          "other planets"
+        ],
+        "correct": 0,
+        "explanation": "The future of the Earth depends on our actions today (hành động hôm nay của chúng ta)."
+      },
+      {
+        "type": "mcq",
+        "question": "What is NOT mentioned as a way to protect the planet?",
+        "options": [
+          "Recycling",
+          "Reducing plastic use",
+          "Planting trees",
+          "Using more fossil fuels"
+        ],
+        "correct": 3,
+        "explanation": "Using more fossil fuels (dùng nhiều nhiên liệu hóa thạch) gây hại, không được khuyến khích."
+      },
+      {
+        "type": "mcq",
+        "question": "Which countries are taking action according to the passage?",
+        "options": [
+          "only rich countries",
+          "many countries",
+          "only Asian countries",
+          "no countries"
+        ],
+        "correct": 1,
+        "explanation": "Many countries which have recognized the urgency are taking action."
+      },
+      {
+        "type": "mcq",
+        "question": "The speaking section asks students to discuss _____.",
+        "options": [
+          "solutions to environmental problems",
+          "favorite movies",
+          "sports teams",
+          "holiday plans"
+        ],
+        "correct": 0,
+        "explanation": "The speaking topic is discussing solutions to environmental problems."
+      },
+      {
+        "type": "mcq",
+        "question": "What grammar structure is used in the reading passage?",
+        "options": [
+          "conditional sentences",
+          "non-defining relative clauses",
+          "passive voice only",
+          "comparative adjectives"
+        ],
+        "correct": 1,
+        "explanation": "The passage uses non-defining relative clauses (e.g., 'which is the third planet from the sun')."
+      }
+    ],
     "exercises": [
       {
         "id": "p8-mcq1",

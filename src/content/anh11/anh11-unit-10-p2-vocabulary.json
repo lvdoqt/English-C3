@@ -23,6 +23,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "'Achievement' có nghĩa tiếng Việt là gì?",
+        "options": ["thất bại", "thành tựu", "khó khăn", "may mắn"],
+        "correct": 1,
+        "explanation": "'Achievement' nghĩa là thành tựu, điều đạt được sau khi phấn đấu."
+      },
+      {
+        "type": "mcq",
+        "question": "Từ nào có nghĩa là 'người tiên phong'?",
+        "options": ["pioneer", "follower", "loser", "beginner"],
+        "correct": 0,
+        "explanation": "'Pioneer' là người tiên phong, người đầu tiên làm điều gì đó."
+      },
+      {
+        "type": "mcq",
+        "question": "'Legacy' có nghĩa là gì?",
+        "options": ["di sản", "tài sản", "quà tặng", "phần thưởng"],
+        "correct": 0,
+        "explanation": "'Legacy' là di sản, những gì để lại cho thế hệ sau."
+      },
+      {
+        "type": "mcq",
+        "question": "Từ nào mang nghĩa 'có ảnh hưởng lớn'?",
+        "options": ["influential", "weak", "ordinary", "lazy"],
+        "correct": 0,
+        "explanation": "'Influential' (tính từ) nghĩa là có ảnh hưởng lớn."
+      },
+      {
+        "type": "mcq",
+        "question": "'Devoted' gần nghĩa nhất với từ nào?",
+        "options": ["lazy", "dedicated", "careless", "indifferent"],
+        "correct": 1,
+        "explanation": "'Devoted' và 'dedicated' đều nghĩa là tận tụy, hết lòng."
+      },
+      {
+        "type": "mcq",
+        "question": "Từ nào mô tả người có tầm nhìn xa?",
+        "options": ["visionary", "blind", "confused", "ordinary"],
+        "correct": 0,
+        "explanation": "'Visionary' nghĩa là có tầm nhìn xa trông rộng."
+      },
+      {
+        "type": "mcq",
+        "question": "'Biography' là gì?",
+        "options": ["tiểu sử", "địa lý", "sinh học", "lịch sử"],
+        "correct": 0,
+        "explanation": "'Biography' là tiểu sử, câu chuyện về cuộc đời ai đó."
+      },
+      {
+        "type": "mcq",
+        "question": "Hoàn thành câu: 'She made significant _____ to science.'",
+        "options": ["contribute", "contributions", "contributing", "contributes"],
+        "correct": 1,
+        "explanation": "'Contributions' (danh từ số nhiều) - những đóng góp."
+      },
+      {
+        "type": "mcq",
+        "question": "'Determined' có nghĩa tiếng Việt là gì?",
+        "options": ["do dự", "quyết tâm", "lười biếng", "sợ hãi"],
+        "correct": 1,
+        "explanation": "'Determined' nghĩa là quyết tâm, kiên định."
+      },
+      {
+        "type": "mcq",
+        "question": "'Courageous' trái nghĩa với từ nào?",
+        "options": ["brave", "fearless", "cowardly", "bold"],
+        "correct": 2,
+        "explanation": "'Courageous' (dũng cảm) trái nghĩa với 'cowardly' (hèn nhát)."
+      }
+    ],
     "exercises": [
       {
         "id": "p2-ex1",

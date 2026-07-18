@@ -22,6 +22,128 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Remember to ______ the lights before leaving the classroom.",
+        "options": [
+          "turn on",
+          "turn off",
+          "turn up",
+          "turn down"
+        ],
+        "correct": 1,
+        "explanation": "'Turn off' (tắt) - tắt đèn trước khi rời phòng học giúp tiết kiệm năng lượng."
+      },
+      {
+        "type": "mcq",
+        "question": "We should ______ using plastic bags and switch to reusable ones.",
+        "options": [
+          "give up",
+          "give in",
+          "give away",
+          "give out"
+        ],
+        "correct": 0,
+        "explanation": "'Give up' (từ bỏ) - từ bỏ thói quen sử dụng túi nhựa để bảo vệ môi trường."
+      },
+      {
+        "type": "mcq",
+        "question": "Solar energy, ______ is clean and renewable, is becoming more popular.",
+        "options": [
+          "who",
+          "which",
+          "where",
+          "when"
+        ],
+        "correct": 1,
+        "explanation": "'Which' thay thế cho 'Solar energy' (vật) trong mệnh đề quan hệ không xác định (có dấu phẩy)."
+      },
+      {
+        "type": "mcq",
+        "question": "Don't ______ these old newspapers. We can recycle them.",
+        "options": [
+          "throw away",
+          "throw up",
+          "throw in",
+          "throw out"
+        ],
+        "correct": 0,
+        "explanation": "'Throw away' (vứt bỏ) - đừng vứt bỏ báo cũ vì có thể tái chế."
+      },
+      {
+        "type": "mcq",
+        "question": "The problem ______ we are discussing is very serious.",
+        "options": [
+          "which",
+          "who",
+          "whom",
+          "where"
+        ],
+        "correct": 0,
+        "explanation": "'Which' thay thế cho 'the problem' (vật) trong mệnh đề quan hệ xác định."
+      },
+      {
+        "type": "mcq",
+        "question": "We are ______ natural resources. We need to act now.",
+        "options": [
+          "running out of",
+          "running into",
+          "running after",
+          "running over"
+        ],
+        "correct": 0,
+        "explanation": "'Run out of' (hết, cạn kiệt) - chúng ta đang cạn kiệt tài nguyên thiên nhiên."
+      },
+      {
+        "type": "mcq",
+        "question": "Scientists have ______ a new solution to reduce pollution.",
+        "options": [
+          "come up with",
+          "come across",
+          "come over",
+          "come down"
+        ],
+        "correct": 0,
+        "explanation": "'Come up with' (nghĩ ra, tìm ra) - các nhà khoa học đã tìm ra giải pháp mới."
+      },
+      {
+        "type": "mcq",
+        "question": "Please ______ the litter you see in the park.",
+        "options": [
+          "pick up",
+          "pick out",
+          "pick in",
+          "pick over"
+        ],
+        "correct": 0,
+        "explanation": "'Pick up' (nhặt lên) - nhặt rác trong công viên để giữ môi trường sạch đẹp."
+      },
+      {
+        "type": "mcq",
+        "question": "Plastic bags, ______ take hundreds of years to decompose, harm the environment.",
+        "options": [
+          "who",
+          "which",
+          "whose",
+          "whom"
+        ],
+        "correct": 1,
+        "explanation": "'Which' thay thế cho 'Plastic bags' (vật) trong mệnh đề không xác định (có dấu phẩy)."
+      },
+      {
+        "type": "mcq",
+        "question": "We must ______ the environment for future generations.",
+        "options": [
+          "look after",
+          "look for",
+          "look up",
+          "look into"
+        ],
+        "correct": 0,
+        "explanation": "'Look after' (chăm sóc, bảo vệ) - chúng ta phải bảo vệ môi trường cho thế hệ mai sau."
+      }
+    ],
     "exercises": [
       {
         "id": "mcq1",

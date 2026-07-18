@@ -27,6 +27,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "What reading skill involves reading quickly to get the main idea?",
+        "options": ["Scanning", "Skimming", "Inferring", "Summarizing"],
+        "correct": 1,
+        "explanation": "Skimming là đọc lướt để nắm ý chính, khác với scanning là tìm thông tin cụ thể."
+      },
+      {
+        "type": "mcq",
+        "question": "Where was Marie Curie born?",
+        "options": ["Paris, France", "Warsaw, Poland", "London, England", "Berlin, Germany"],
+        "correct": 1,
+        "explanation": "Bài đọc nói: 'Marie Curie was born Maria Sklodowska in Warsaw, Poland, on November 7, 1867.'"
+      },
+      {
+        "type": "mcq",
+        "question": "What did Steve Jobs co-found in 1976?",
+        "options": ["Microsoft", "Apple Inc.", "Google", "Amazon"],
+        "correct": 1,
+        "explanation": "Bài đọc nói: 'In 1976, Jobs and Steve Wozniak founded Apple in Jobs' parents' garage.'"
+      },
+      {
+        "type": "mcq",
+        "question": "What is scanning used for?",
+        "options": ["Reading every word carefully", "Finding specific information like dates and names", "Understanding the writer's opinion", "Summarizing the text"],
+        "correct": 1,
+        "explanation": "Scanning là kỹ năng tìm thông tin cụ thể như ngày tháng, tên riêng, số liệu."
+      },
+      {
+        "type": "mcq",
+        "question": "How long was Nelson Mandela imprisoned?",
+        "options": ["17 years", "20 years", "27 years", "30 years"],
+        "correct": 2,
+        "explanation": "Bài đọc nói: 'Mandela spent 27 years in prison, mostly on Robben Island.'"
+      },
+      {
+        "type": "mcq",
+        "question": "What can be inferred about Marie Curie's life as a student in Paris?",
+        "options": ["She lived comfortably", "She struggled financially", "She had many friends", "She didn't study hard"],
+        "correct": 1,
+        "explanation": "Có thể suy luận từ: 'She lived in a tiny, cold attic room and often went hungry to save money.'"
+      },
+      {
+        "type": "mcq",
+        "question": "What did Marie Curie develop during World War I?",
+        "options": ["New weapons", "Mobile X-ray units", "Airplanes", "Medicines"],
+        "correct": 1,
+        "explanation": "Bài đọc nói: 'Marie developed mobile X-ray units, called petites Curies, to help wounded soldiers.'"
+      },
+      {
+        "type": "mcq",
+        "question": "According to the passage, what was Steve Jobs known for?",
+        "options": ["Being lazy", "Perfectionism and innovative vision", "Being easy-going", "Avoiding challenges"],
+        "correct": 1,
+        "explanation": "Bài đọc nói: 'Jobs was known for his perfectionism and innovative vision.'"
+      },
+      {
+        "type": "mcq",
+        "question": "What was apartheid according to the Mandela passage?",
+        "options": ["A political party", "A system of racial segregation", "A type of government", "A religious movement"],
+        "correct": 1,
+        "explanation": "Bài đọc giải thích: 'apartheid - a system of racial segregation.'"
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'exceptional' mean in the reading text?",
+        "options": ["Average", "Ordinary", "Outstanding", "Difficult"],
+        "correct": 2,
+        "explanation": "'Exceptional intelligence' nghĩa là trí thông minh xuất sắc, vượt trội."
+      }
+    ],
     "exercises": [
       {
         "id": "p4-ex1",

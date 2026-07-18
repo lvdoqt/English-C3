@@ -22,6 +22,128 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "What is the correct structure for a proposal about green living?",
+        "options": [
+          "Tiêu đề - Giới thiệu - Thân bài - Kết luận",
+          "Giới thiệu - Câu chuyện - Bài thơ - Bài hát",
+          "Tiêu đề - Đối thoại - Tóm tắt",
+          "Chào hỏi - Câu đùa - Kết luận"
+        ],
+        "correct": 0,
+        "explanation": "Cấu trúc đề xuất chuẩn: Title (tiêu đề) - Introduction (giới thiệu) - Body (thân bài) - Conclusion (kết luận)."
+      },
+      {
+        "type": "mcq",
+        "question": "What tense is commonly used in a proposal?",
+        "options": [
+          "Quá khứ đơn (Past simple)",
+          "Hiện tại đơn (Present simple)",
+          "Tương lai đơn (Future simple)",
+          "Quá khứ hoàn thành (Past perfect)"
+        ],
+        "correct": 2,
+        "explanation": "Thì tương lai đơn (will + V) thường được dùng để trình bày các đề xuất và kế hoạch."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: 'This proposal ______ to reduce plastic waste in our school.'",
+        "options": [
+          "aim",
+          "aims",
+          "aiming",
+          "aimed"
+        ],
+        "correct": 1,
+        "explanation": "'This proposal aims to...' - chủ ngữ 'this proposal' (số ít) nên động từ thêm 's'."
+      },
+      {
+        "type": "mcq",
+        "question": "Which linking word is used to add more information?",
+        "options": [
+          "However",
+          "Moreover",
+          "Therefore",
+          "Although"
+        ],
+        "correct": 1,
+        "explanation": "'Moreover' (hơn nữa, ngoài ra) được dùng để thêm thông tin bổ sung."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: 'I would like to ______ that we start a recycling program.'",
+        "options": [
+          "propose",
+          "proposal",
+          "proposing",
+          "proposed"
+        ],
+        "correct": 0,
+        "explanation": "'Propose' (đề xuất) là động từ nguyên thể sau cấu trúc 'would like to'."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'implement' mean in a proposal context?",
+        "options": [
+          "Hủy bỏ",
+          "Thực hiện, triển khai",
+          "Trì hoãn",
+          "Xem xét"
+        ],
+        "correct": 1,
+        "explanation": "'Implement' (v): thực hiện, triển khai một kế hoạch hoặc giải pháp."
+      },
+      {
+        "type": "mcq",
+        "question": "Which of the following is a good conclusion for a proposal?",
+        "options": [
+          "Đó là tất cả những gì tôi muốn nói",
+          "Tôi khuyến nghị mạnh mẽ hành động ngay",
+          "Tôi không biết phải làm gì",
+          "Có lẽ chúng ta nên suy nghĩ về điều đó"
+        ],
+        "correct": 1,
+        "explanation": "Kết luận mạnh mẽ nên kêu gọi hành động (call to action) rõ ràng."
+      },
+      {
+        "type": "mcq",
+        "question": "Choose the correct collocation: '______ a positive impact'",
+        "options": [
+          "Make",
+          "Do",
+          "Have",
+          "Take"
+        ],
+        "correct": 0,
+        "explanation": "'Make an impact' (tạo ra tác động) là collocation chuẩn trong tiếng Anh."
+      },
+      {
+        "type": "mcq",
+        "question": "What linking word shows contrast?",
+        "options": [
+          "And (và)",
+          "Also (cũng)",
+          "However (tuy nhiên)",
+          "Because (bởi vì)"
+        ],
+        "correct": 2,
+        "explanation": "'However' (tuy nhiên) dùng để nối hai ý tương phản hoặc đối lập."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: 'One solution ______ to install solar panels on the school roof.'",
+        "options": [
+          "be",
+          "is",
+          "are",
+          "am"
+        ],
+        "correct": 1,
+        "explanation": "'One solution is to...' - chủ ngữ 'one solution' (số ít) đi với 'is'."
+      }
+    ],
     "exercises": []
   }
 }

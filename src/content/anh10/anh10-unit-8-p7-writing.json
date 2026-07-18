@@ -27,6 +27,128 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Which tense is mainly used when writing about someone who has died?",
+        "options": [
+          "Present Simple",
+          "Past Simple",
+          "Future Simple",
+          "Present Continuous"
+        ],
+        "correct": 1,
+        "explanation": "Past Simple được dùng chủ yếu khi viết về người đã qua đời và các sự kiện đã hoàn thành."
+      },
+      {
+        "type": "mcq",
+        "question": "Which is the best opening sentence for a biography?",
+        "options": [
+          "He was a very nice person in my opinion",
+          "Marie Curie is widely regarded as a pioneering scientist in history",
+          "This essay is all about someone who is famous",
+          "I will now write about a person that I like"
+        ],
+        "correct": 1,
+        "explanation": "Câu mở đầu tốt cần giới thiệu rõ ràng và ấn tượng về nhân vật."
+      },
+      {
+        "type": "mcq",
+        "question": "Which linking word shows a contrast between ideas?",
+        "options": [
+          "Moreover",
+          "Furthermore",
+          "However",
+          "Additionally"
+        ],
+        "correct": 2,
+        "explanation": "'However' (tuy nhiên) được dùng để chỉ sự tương phản hoặc đối lập."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete the sentence: 'Marie Curie _____ in Poland in 1867.'",
+        "options": [
+          "is born",
+          "was born",
+          "has born",
+          "born"
+        ],
+        "correct": 1,
+        "explanation": "'Was born' là cấu trúc bị động đúng ở quá khứ đơn."
+      },
+      {
+        "type": "mcq",
+        "question": "What should a conclusion paragraph focus on?",
+        "options": [
+          "Introducing new facts not mentioned before",
+          "Summarizing the person's legacy and impact",
+          "Sharing only the writer's personal opinions",
+          "Discussing unrelated historical events"
+        ],
+        "correct": 1,
+        "explanation": "Kết luận nên tóm tắt di sản và ảnh hưởng của người đó."
+      },
+      {
+        "type": "mcq",
+        "question": "Which expression is suitable for describing achievements in a biography?",
+        "options": [
+          "He failed at everything he attempted",
+          "He made significant contributions to science and medicine",
+          "He avoided all hard work and responsibility",
+          "He was not interested in anything important"
+        ],
+        "correct": 1,
+        "explanation": "'Made significant contributions to' là cách diễn đạt tích cực về thành tựu."
+      },
+      {
+        "type": "mcq",
+        "question": "Which time expression is grammatically correct?",
+        "options": [
+          "In the age of 25",
+          "At the age of 25",
+          "On the age of 25",
+          "By the age of 25"
+        ],
+        "correct": 1,
+        "explanation": "'At the age of' là cụm từ đúng để chỉ một độ tuổi cụ thể."
+      },
+      {
+        "type": "mcq",
+        "question": "What makes a biography more interesting and engaging?",
+        "options": [
+          "Only listing dates and events without description",
+          "Including specific examples and detailed descriptions",
+          "Using very short and simple sentences only",
+          "Avoiding any mention of challenges or difficulties"
+        ],
+        "correct": 1,
+        "explanation": "Ví dụ và chi tiết cụ thể làm bài tiểu sử sinh động và hấp dẫn hơn."
+      },
+      {
+        "type": "mcq",
+        "question": "Which sentence correctly shows overcoming challenges?",
+        "options": [
+          "Despite facing many difficulties, she gave up completely",
+          "Although she faced many obstacles, she eventually succeeded",
+          "She never had any challenges in her entire life",
+          "She simply avoided all difficult situations"
+        ],
+        "correct": 1,
+        "explanation": "'Although... succeeded' thể hiện đúng việc vượt qua thử thách."
+      },
+      {
+        "type": "mcq",
+        "question": "What is the correct structure of a biography?",
+        "options": [
+          "Introduction, body paragraphs, and conclusion",
+          "Only one long paragraph without breaks",
+          "A random list of facts and dates",
+          "Just personal feelings and opinions"
+        ],
+        "correct": 0,
+        "explanation": "Một bài tiểu sử hoàn chỉnh cần có mở bài, thân bài và kết luận rõ ràng."
+      }
+    ],
     "exercises": [
       {
         "id": "p7-ex1",

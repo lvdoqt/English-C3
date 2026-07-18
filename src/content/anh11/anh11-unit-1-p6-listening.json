@@ -27,6 +27,138 @@
         }
       ]
     },
+    "practice": [
+      {
+        "id": "p6-practice-1",
+        "type": "mcq",
+        "question": "What should you do BEFORE listening to a recording?",
+        "options": [
+          "Close your eyes and relax",
+          "Read the questions and predict the content",
+          "Start writing your answers immediately",
+          "Talk to your friends"
+        ],
+        "correct": 1,
+        "explanation": "Đọc câu hỏi trước và dự đoán nội dung giúp bạn nghe hiệu quả hơn."
+      },
+      {
+        "id": "p6-practice-2",
+        "type": "mcq",
+        "question": "Where was Steve Jobs born?",
+        "options": [
+          "New York",
+          "San Francisco",
+          "Los Angeles",
+          "Chicago"
+        ],
+        "correct": 1,
+        "explanation": "Steve Jobs sinh ra ở San Francisco, California vào ngày 24/2/1955."
+      },
+      {
+        "id": "p6-practice-3",
+        "type": "mcq",
+        "question": "What strategy involves taking notes while listening?",
+        "options": [
+          "Pre-listening",
+          "While-listening note-taking",
+          "Post-listening",
+          "Ignoring details"
+        ],
+        "correct": 1,
+        "explanation": "Ghi chú trong khi nghe giúp bạn nhớ thông tin quan trọng."
+      },
+      {
+        "id": "p6-practice-4",
+        "type": "mcq",
+        "question": "What year was Apple founded?",
+        "options": [
+          "1971",
+          "1976",
+          "1980",
+          "1985"
+        ],
+        "correct": 1,
+        "explanation": "Apple được thành lập năm 1976 bởi Steve Jobs và Steve Wozniak."
+      },
+      {
+        "id": "p6-practice-5",
+        "type": "mcq",
+        "question": "What company did Jobs found after leaving Apple?",
+        "options": [
+          "Microsoft",
+          "NeXT Computer",
+          "Google",
+          "Amazon"
+        ],
+        "correct": 1,
+        "explanation": "Sau khi rời Apple, Jobs thành lập NeXT Computer và mua lại Pixar."
+      },
+      {
+        "id": "p6-practice-6",
+        "type": "mcq",
+        "question": "'Listening for gist' means:",
+        "options": [
+          "Listening for specific details",
+          "Listening to understand the main idea",
+          "Listening for new vocabulary",
+          "Listening to check grammar"
+        ],
+        "correct": 1,
+        "explanation": "Listen for gist là nghe để nắm ý chính, không phải chi tiết cụ thể."
+      },
+      {
+        "id": "p6-practice-7",
+        "type": "mcq",
+        "question": "When did Steve Jobs return to Apple?",
+        "options": [
+          "1985",
+          "1995",
+          "1997",
+          "2000"
+        ],
+        "correct": 2,
+        "explanation": "Jobs quay lại Apple năm 1997 khi công ty đang gặp khó khăn."
+      },
+      {
+        "id": "p6-practice-8",
+        "type": "mcq",
+        "question": "What caused Steve Jobs' death?",
+        "options": [
+          "Heart attack",
+          "Car accident",
+          "Pancreatic cancer",
+          "Old age"
+        ],
+        "correct": 2,
+        "explanation": "Steve Jobs qua đời vì ung thư tụy vào ngày 5/10/2011."
+      },
+      {
+        "id": "p6-practice-9",
+        "type": "mcq",
+        "question": "What does paraphrasing in listening mean?",
+        "options": [
+          "Repeating exactly what you hear",
+          "Understanding the same idea expressed in different words",
+          "Translating every word",
+          "Ignoring unknown words"
+        ],
+        "correct": 1,
+        "explanation": "Paraphrasing là diễn đạt cùng ý tưởng bằng từ ngữ khác, rất phổ biến trong bài nghe."
+      },
+      {
+        "id": "p6-practice-10",
+        "type": "mcq",
+        "question": "What should you focus on when listening for specific details?",
+        "options": [
+          "The speaker's accent",
+          "Keywords like numbers, dates, names",
+          "The background music",
+          "The speaker's emotions only"
+        ],
+        "correct": 1,
+        "explanation": "Khi nghe tìm thông tin cụ thể, hãy chú ý đến số liệu, ngày tháng, tên riêng."
+      }
+    ],
     "exercises": [
       {
         "id": "p6-ex1",

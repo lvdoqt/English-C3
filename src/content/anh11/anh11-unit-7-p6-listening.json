@@ -27,6 +27,128 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "What should you do before listening to a recording?",
+        "options": [
+          "Read the questions carefully",
+          "Close your eyes and relax",
+          "Start writing immediately",
+          "Talk to your classmates"
+        ],
+        "correct": 0,
+        "explanation": "Đọc câu hỏi trước khi nghe giúp bạn biết cần tập trung vào thông tin nào."
+      },
+      {
+        "type": "mcq",
+        "question": "According to the listening, when was Steve Jobs born?",
+        "options": [
+          "1955",
+          "1965",
+          "1976",
+          "1985"
+        ],
+        "correct": 0,
+        "explanation": "Bài nghe nói rõ: 'Steve Jobs was born on February 24, 1955.'"
+      },
+      {
+        "type": "mcq",
+        "question": "Where did Jobs and Wozniak found Apple?",
+        "options": [
+          "In a university lab",
+          "In Jobs' parents' garage",
+          "In an office building",
+          "In a computer store"
+        ],
+        "correct": 1,
+        "explanation": "Apple được thành lập trong garage nhà của bố mẹ Jobs."
+      },
+      {
+        "type": "mcq",
+        "question": "What happened to Steve Jobs in 1985?",
+        "options": [
+          "He founded Apple",
+          "He was forced to leave Apple",
+          "He launched the iPhone",
+          "He gave a famous speech"
+        ],
+        "correct": 1,
+        "explanation": "Jobs bị buộc phải rời Apple năm 1985 sau cuộc đấu tranh quyền lực."
+      },
+      {
+        "type": "mcq",
+        "question": "Which company did Jobs buy that produced Toy Story?",
+        "options": [
+          "Disney",
+          "Pixar",
+          "NeXT",
+          "Microsoft"
+        ],
+        "correct": 1,
+        "explanation": "Jobs mua lại Pixar, hãng phim sản xuất Toy Story và nhiều phim hoạt hình nổi tiếng."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'listening for gist' mean?",
+        "options": [
+          "Listening for specific numbers",
+          "Listening for the main idea",
+          "Listening for every single word",
+          "Listening for pronunciation"
+        ],
+        "correct": 1,
+        "explanation": "Listen for gist là nghe để nắm ý chính, không cần hiểu từng chi tiết."
+      },
+      {
+        "type": "mcq",
+        "question": "When did Jobs return to Apple?",
+        "options": [
+          "1985",
+          "1990",
+          "1997",
+          "2001"
+        ],
+        "correct": 2,
+        "explanation": "Jobs trở lại Apple năm 1997 khi công ty đang gặp khó khăn."
+      },
+      {
+        "type": "mcq",
+        "question": "What was Steve Jobs' famous quote from his Stanford speech?",
+        "options": [
+          "Think different",
+          "Stay hungry, stay foolish",
+          "Just do it",
+          "The sky is the limit"
+        ],
+        "correct": 1,
+        "explanation": "'Stay hungry, stay foolish' là câu nói nổi tiếng của Jobs trong bài phát biểu tại Stanford."
+      },
+      {
+        "type": "mcq",
+        "question": "What should you focus on while listening for specific details?",
+        "options": [
+          "The speaker's accent",
+          "Numbers, dates, and names",
+          "Background music",
+          "The length of the recording"
+        ],
+        "correct": 1,
+        "explanation": "Khi nghe chi tiết, hãy tập trung vào số liệu, ngày tháng và tên riêng."
+      },
+      {
+        "type": "mcq",
+        "question": "How old was Steve Jobs when he died?",
+        "options": [
+          "50",
+          "56",
+          "60",
+          "65"
+        ],
+        "correct": 1,
+        "explanation": "Steve Jobs qua đời năm 56 tuổi vì bệnh ung thư tụy."
+      }
+    ],
     "exercises": [
       {
         "id": "p6-ex1",

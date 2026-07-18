@@ -13,6 +13,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "I ______ dinner when you called.",
+        "options": ["have", "had", "was having", "am having"],
+        "correct": 2,
+        "explanation": "Past continuous + when + past simple."
+      },
+      {
+        "type": "mcq",
+        "question": "While I ______, my brother was playing games.",
+        "options": ["study", "studied", "was studying", "am studying"],
+        "correct": 2,
+        "explanation": "While + past continuous (song song)."
+      },
+      {
+        "type": "mcq",
+        "question": "At 7 p.m. yesterday, they ______ football.",
+        "options": ["play", "played", "were playing", "are playing"],
+        "correct": 2,
+        "explanation": "At + thời điểm cụ thể → past continuous."
+      },
+      {
+        "type": "mcq",
+        "question": "She wishes she ______ taller.",
+        "options": ["is", "was", "were", "be"],
+        "correct": 2,
+        "explanation": "wish + were (tất cả ngôi)."
+      },
+      {
+        "type": "mcq",
+        "question": "I wish I ______ fly.",
+        "options": ["can", "could", "will", "would"],
+        "correct": 1,
+        "explanation": "wish + could (can → could)."
+      },
+      {
+        "type": "mcq",
+        "question": "When the teacher ______, the students were talking.",
+        "options": ["arrives", "arrived", "was arriving", "arrive"],
+        "correct": 1,
+        "explanation": "When + past simple (hành động xen vào)."
+      },
+      {
+        "type": "mcq",
+        "question": "I wish I ______ more free time.",
+        "options": ["have", "has", "had", "having"],
+        "correct": 2,
+        "explanation": "wish + past simple (had)."
+      },
+      {
+        "type": "mcq",
+        "question": "They ______ when it started to rain.",
+        "options": ["play", "were playing", "are playing", "will play"],
+        "correct": 1,
+        "explanation": "Past continuous + when + past simple."
+      },
+      {
+        "type": "mcq",
+        "question": "He wishes he ______ speak English well.",
+        "options": ["can", "could", "will", "would"],
+        "correct": 1,
+        "explanation": "wish + could."
+      },
+      {
+        "type": "mcq",
+        "question": "While my mum ______, my dad was reading.",
+        "options": ["cooks", "cooked", "was cooking", "is cooking"],
+        "correct": 2,
+        "explanation": "While + past continuous (song song)."
+      }
+    ],
     "exercises": [
       {
         "id": "gr-mcq1",

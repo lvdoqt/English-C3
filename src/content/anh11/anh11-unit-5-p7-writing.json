@@ -27,6 +27,128 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Which tense is mainly used when writing a biography of a deceased person?",
+        "options": [
+          "Present Simple",
+          "Past Simple",
+          "Future Simple",
+          "Present Continuous"
+        ],
+        "correct": 1,
+        "explanation": "Past Simple (quá khứ đơn) là thì chính khi viết tiểu sử người đã mất."
+      },
+      {
+        "type": "mcq",
+        "question": "What is the first paragraph of a biography called?",
+        "options": [
+          "Conclusion",
+          "Introduction",
+          "Body paragraph",
+          "Appendix"
+        ],
+        "correct": 1,
+        "explanation": "Đoạn đầu tiên là Introduction (mở bài), giới thiệu về người đó."
+      },
+      {
+        "type": "mcq",
+        "question": "Which linking word shows contrast?",
+        "options": [
+          "Moreover",
+          "Nevertheless",
+          "Furthermore",
+          "Additionally"
+        ],
+        "correct": 1,
+        "explanation": "'Nevertheless' (tuy nhiên) chỉ sự tương phản, đối lập."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: 'Marie Curie _____ in Poland in 1867.'",
+        "options": [
+          "is born",
+          "was born",
+          "has been born",
+          "were born"
+        ],
+        "correct": 1,
+        "explanation": "'Was born' (được sinh ra) là cấu trúc đúng ở quá khứ."
+      },
+      {
+        "type": "mcq",
+        "question": "What should a conclusion paragraph include?",
+        "options": [
+          "New facts",
+          "Legacy and impact",
+          "Random opinions",
+          "Unrelated information"
+        ],
+        "correct": 1,
+        "explanation": "Kết bài nên tóm tắt di sản và ảnh hưởng của người đó."
+      },
+      {
+        "type": "mcq",
+        "question": "Which word means 'sự kiên trì' in English?",
+        "options": [
+          "Perfection",
+          "Perseverance",
+          "Presentation",
+          "Preference"
+        ],
+        "correct": 1,
+        "explanation": "'Perseverance' nghĩa là sự kiên trì, bền bỉ."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'legacy' mean in a biography?",
+        "options": [
+          "Tiền bạc",
+          "Di sản để lại",
+          "Tài năng",
+          "Học vấn"
+        ],
+        "correct": 1,
+        "explanation": "'Legacy' là di sản, những gì một người để lại cho thế hệ sau."
+      },
+      {
+        "type": "mcq",
+        "question": "Which time expression is grammatically correct?",
+        "options": [
+          "In the age of 20",
+          "At the age of 20",
+          "On the age of 20",
+          "By the age of 20"
+        ],
+        "correct": 1,
+        "explanation": "'At the age of' là cụm từ đúng để chỉ số tuổi."
+      },
+      {
+        "type": "mcq",
+        "question": "Which sentence best describes a person's quality?",
+        "options": [
+          "He was born in 1960.",
+          "He possessed remarkable determination.",
+          "He lived in London.",
+          "He had two children."
+        ],
+        "correct": 1,
+        "explanation": "'Possessed remarkable determination' mô tả phẩm chất của con người."
+      },
+      {
+        "type": "mcq",
+        "question": "What makes a biography interesting to read?",
+        "options": [
+          "Long lists of dates",
+          "Specific examples and details",
+          "Repeating the same facts",
+          "Very short sentences"
+        ],
+        "correct": 1,
+        "explanation": "Ví dụ và chi tiết cụ thể làm bài viết hấp dẫn và sinh động."
+      }
+    ],
     "exercises": [
       {
         "id": "p7-ex1",

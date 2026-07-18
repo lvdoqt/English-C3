@@ -25,6 +25,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Which word means 'người đi du lịch'?",
+        "options": ["traveler", "tourist", "visitor", "guide"],
+        "correct": 0,
+        "explanation": "traveler = người đi du lịch nói chung."
+      },
+      {
+        "type": "mcq",
+        "question": "A 'landmark' is a _____.",
+        "options": ["famous building or place", "type of food", "means of transport", "kind of hotel"],
+        "correct": 0,
+        "explanation": "landmark = địa danh nổi bật, dễ nhận biết."
+      },
+      {
+        "type": "mcq",
+        "question": "What is the English word for 'chuyến bay'?",
+        "options": ["flight", "cruise", "ferry", "trip"],
+        "correct": 0,
+        "explanation": "flight = chuyến bay."
+      },
+      {
+        "type": "mcq",
+        "question": "A 'homestay' is a type of _____.",
+        "options": ["transportation", "accommodation", "activity", "souvenir"],
+        "correct": 1,
+        "explanation": "homestay = hình thức ở cùng gia đình địa phương."
+      },
+      {
+        "type": "mcq",
+        "question": "Which word means 'lướt sóng'?",
+        "options": ["surfing", "diving", "hiking", "sightseeing"],
+        "correct": 0,
+        "explanation": "surfing = lướt sóng."
+      },
+      {
+        "type": "mcq",
+        "question": "'Souvenir' means _____ in Vietnamese.",
+        "options": ["quà lưu niệm", "đặc sản", "vé tham quan", "hành lý"],
+        "correct": 0,
+        "explanation": "souvenir = quà lưu niệm."
+      },
+      {
+        "type": "mcq",
+        "question": "A 'monument' is a structure built to _____.",
+        "options": ["live in", "remember a person or event", "eat in", "sleep in"],
+        "correct": 1,
+        "explanation": "monument = tượng đài / công trình kỷ niệm."
+      },
+      {
+        "type": "mcq",
+        "question": "What is the meaning of 'backpacking'?",
+        "options": ["du lịch sang trọng", "du lịch bụi (ba lô)", "du lịch biển", "du lịch văn hóa"],
+        "correct": 1,
+        "explanation": "backpacking = du lịch ba lô, tự túc."
+      },
+      {
+        "type": "mcq",
+        "question": "A 'museum' is a place where _____ are displayed.",
+        "options": ["movies", "historical objects", "sports equipment", "cars"],
+        "correct": 1,
+        "explanation": "museum = bảo tàng (trưng bày hiện vật lịch sử)."
+      },
+      {
+        "type": "mcq",
+        "question": "The word 'scenic' means _____.",
+        "options": ["thơ mộng, đẹp", "đông đúc", "hiện đại", "xa xôi"],
+        "correct": 0,
+        "explanation": "scenic = có cảnh đẹp (scenic view, scenic route)."
+      }
+    ],
     "exercises": [
       {
         "id": "v-mcq1",

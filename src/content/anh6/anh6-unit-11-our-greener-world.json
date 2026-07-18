@@ -14,6 +14,79 @@
       "difficulty_level": "easy",
       "is_published": true,
       "thumbnail_url": "https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?q=80&w=2670&auto=format&fit=crop",
+      "has_sub_lessons": true,
+      "sub_lessons": [
+        {
+          "id": "anh6-unit-11-p1",
+          "name": "Part 1: Getting Started",
+          "slug": "p1-getting-started",
+          "description": "Introduction to environmental protection",
+          "duration_minutes": 45,
+          "difficulty_level": "easy",
+          "order": 1,
+          "file": "anh6-unit-11-p1-getting-started.json"
+        },
+        {
+          "id": "anh6-unit-11-p2",
+          "name": "Part 2: Vocabulary",
+          "slug": "p2-vocabulary",
+          "description": "Key words and phrases about environment",
+          "duration_minutes": 45,
+          "difficulty_level": "easy",
+          "order": 2,
+          "file": "anh6-unit-11-p2-vocabulary.json"
+        },
+        {
+          "id": "anh6-unit-11-p3",
+          "name": "Part 3: Grammar",
+          "slug": "p3-grammar",
+          "description": "Language focus - conditional sentences type 1",
+          "duration_minutes": 60,
+          "difficulty_level": "medium",
+          "order": 3,
+          "file": "anh6-unit-11-p3-grammar.json"
+        },
+        {
+          "id": "anh6-unit-11-p4",
+          "name": "Part 4: Reading",
+          "slug": "p4-reading",
+          "description": "Reading comprehension about going green",
+          "duration_minutes": 45,
+          "difficulty_level": "medium",
+          "order": 4,
+          "file": "anh6-unit-11-p4-reading.json"
+        },
+        {
+          "id": "anh6-unit-11-p5",
+          "name": "Part 5: Speaking",
+          "slug": "p5-speaking",
+          "description": "Communication skills about environment",
+          "duration_minutes": 45,
+          "difficulty_level": "medium",
+          "order": 5,
+          "file": "anh6-unit-11-p5-speaking.json"
+        },
+        {
+          "id": "anh6-unit-11-p6",
+          "name": "Part 6: Listening",
+          "slug": "p6-listening",
+          "description": "Audio skills about environmental issues",
+          "duration_minutes": 45,
+          "difficulty_level": "medium",
+          "order": 6,
+          "file": "anh6-unit-11-p6-listening.json"
+        },
+        {
+          "id": "anh6-unit-11-p7",
+          "name": "Part 7: Writing",
+          "slug": "p7-writing",
+          "description": "Write about how to protect the environment",
+          "duration_minutes": 60,
+          "difficulty_level": "hard",
+          "order": 7,
+          "file": "anh6-unit-11-p7-writing.json"
+        }
+      ],
       "question_types": [
         {
           "id": "vocab-11",
@@ -151,7 +224,12 @@
             "id": "mcq1",
             "type": "mcq",
             "question": "If we ______ more, we will help the Earth.",
-            "options": ["recycle", "will recycle", "recycled", "recycling"],
+            "options": [
+              "recycle",
+              "will recycle",
+              "recycled",
+              "recycling"
+            ],
             "correct": 0,
             "explanation": "Mệnh đề If dùng hiện tại đơn → 'recycle'."
           },
@@ -159,7 +237,12 @@
             "id": "mcq2",
             "type": "mcq",
             "question": "If you throw rubbish in the river, it ______ polluted.",
-            "options": ["is", "will be", "was", "be"],
+            "options": [
+              "is",
+              "will be",
+              "was",
+              "be"
+            ],
             "correct": 1,
             "explanation": "Mệnh đề chính dùng will + V → 'will be'."
           },
@@ -167,7 +250,12 @@
             "id": "mcq3",
             "type": "mcq",
             "question": "I have ______ apple.",
-            "options": ["a", "an", "the", "x"],
+            "options": [
+              "a",
+              "an",
+              "the",
+              "x"
+            ],
             "correct": 1,
             "explanation": "Apple bắt đầu bằng nguyên âm → dùng 'an'."
           },
@@ -175,7 +263,12 @@
             "id": "mcq4",
             "type": "mcq",
             "question": "______ Earth is our home.",
-            "options": ["A", "An", "The", "x"],
+            "options": [
+              "A",
+              "An",
+              "The",
+              "x"
+            ],
             "correct": 2,
             "explanation": "Earth là danh từ duy nhất → dùng 'the'."
           },
@@ -183,7 +276,12 @@
             "id": "mcq5",
             "type": "mcq",
             "question": "We should ______ plastic bottles.",
-            "options": ["recycle", "recycling", "recycled", "to recycle"],
+            "options": [
+              "recycle",
+              "recycling",
+              "recycled",
+              "to recycle"
+            ],
             "correct": 0,
             "explanation": "Should + V nguyên mẫu → 'recycle'."
           },
@@ -191,7 +289,12 @@
             "id": "mcq6",
             "type": "mcq",
             "question": "If we plant more trees, the air ______ cleaner.",
-            "options": ["is", "will be", "was", "be"],
+            "options": [
+              "is",
+              "will be",
+              "was",
+              "be"
+            ],
             "correct": 1,
             "explanation": "Câu điều kiện loại 1 → mệnh đề chính dùng 'will be'."
           },
@@ -199,7 +302,12 @@
             "id": "mcq7",
             "type": "mcq",
             "question": "We should ______ old bags instead of buying new ones.",
-            "options": ["reduce", "reuse", "recycle", "throw"],
+            "options": [
+              "reduce",
+              "reuse",
+              "recycle",
+              "throw"
+            ],
             "correct": 1,
             "explanation": "Dùng lại đồ cũ → 'reuse'."
           },
@@ -207,7 +315,12 @@
             "id": "mcq8",
             "type": "mcq",
             "question": "I have ______ book.",
-            "options": ["a", "an", "the", "x"],
+            "options": [
+              "a",
+              "an",
+              "the",
+              "x"
+            ],
             "correct": 0,
             "explanation": "Book bắt đầu bằng phụ âm → dùng 'a'."
           },
@@ -215,7 +328,12 @@
             "id": "mcq9",
             "type": "mcq",
             "question": "If people use public transport, there ______ less pollution.",
-            "options": ["is", "will be", "was", "are"],
+            "options": [
+              "is",
+              "will be",
+              "was",
+              "are"
+            ],
             "correct": 1,
             "explanation": "Câu điều kiện loại 1 → 'will be'."
           },
@@ -223,7 +341,12 @@
             "id": "mcq10",
             "type": "mcq",
             "question": "We should ______ waste to protect the environment.",
-            "options": ["reduce", "reuse", "recycle", "all are correct"],
+            "options": [
+              "reduce",
+              "reuse",
+              "recycle",
+              "all are correct"
+            ],
             "correct": 0,
             "explanation": "Giảm thiểu rác thải → 'reduce'."
           }

@@ -14,6 +14,79 @@
       "difficulty_level": "easy",
       "is_published": true,
       "thumbnail_url": "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?q=80&w=2670&auto=format&fit=crop",
+      "has_sub_lessons": true,
+      "sub_lessons": [
+        {
+          "id": "anh6-unit-2-p1",
+          "name": "Part 1: Getting Started",
+          "slug": "p1-getting-started",
+          "description": "Introduction to rooms and houses",
+          "duration_minutes": 45,
+          "difficulty_level": "easy",
+          "order": 1,
+          "file": "anh6-unit-2-p1-getting-started.json"
+        },
+        {
+          "id": "anh6-unit-2-p2",
+          "name": "Part 2: Vocabulary",
+          "slug": "p2-vocabulary",
+          "description": "Key words and phrases about houses",
+          "duration_minutes": 45,
+          "difficulty_level": "easy",
+          "order": 2,
+          "file": "anh6-unit-2-p2-vocabulary.json"
+        },
+        {
+          "id": "anh6-unit-2-p3",
+          "name": "Part 3: Grammar",
+          "slug": "p3-grammar",
+          "description": "Language focus - possessive case and there is/are",
+          "duration_minutes": 60,
+          "difficulty_level": "medium",
+          "order": 3,
+          "file": "anh6-unit-2-p3-grammar.json"
+        },
+        {
+          "id": "anh6-unit-2-p4",
+          "name": "Part 4: Reading",
+          "slug": "p4-reading",
+          "description": "Reading comprehension about houses",
+          "duration_minutes": 45,
+          "difficulty_level": "medium",
+          "order": 4,
+          "file": "anh6-unit-2-p4-reading.json"
+        },
+        {
+          "id": "anh6-unit-2-p5",
+          "name": "Part 5: Speaking",
+          "slug": "p5-speaking",
+          "description": "Communication skills about houses",
+          "duration_minutes": 45,
+          "difficulty_level": "medium",
+          "order": 5,
+          "file": "anh6-unit-2-p5-speaking.json"
+        },
+        {
+          "id": "anh6-unit-2-p6",
+          "name": "Part 6: Listening",
+          "slug": "p6-listening",
+          "description": "Audio skills about houses",
+          "duration_minutes": 45,
+          "difficulty_level": "medium",
+          "order": 6,
+          "file": "anh6-unit-2-p6-listening.json"
+        },
+        {
+          "id": "anh6-unit-2-p7",
+          "name": "Part 7: Writing",
+          "slug": "p7-writing",
+          "description": "Write about your house",
+          "duration_minutes": 60,
+          "difficulty_level": "hard",
+          "order": 7,
+          "file": "anh6-unit-2-p7-writing.json"
+        }
+      ],
       "question_types": [
         {
           "id": "vocab-2",
@@ -29,8 +102,7 @@
             {
               "heading": "1. Từ vựng (Vocabulary)",
               "content": "<div class='overflow-x-auto'><table class='min-w-full divide-y divide-gray-200'><thead><tr><th class='px-4 py-2 text-left text-xs font-medium text-gray-500 uppercase'>Word</th><th class='px-4 py-2 text-left text-xs font-medium text-gray-500 uppercase'>Type & IPA</th><th class='px-4 py-2 text-left text-xs font-medium text-gray-500 uppercase'>Meaning</th><th class='px-4 py-2 text-left text-xs font-medium text-gray-500 uppercase'>Example</th></tr></thead><tbody class='divide-y divide-gray-200'><tr><td class='px-4 py-2 font-bold'>House</td><td class='px-4 py-2'>(n) /haʊs/</td><td class='px-4 py-2'>Ngôi nhà</td><td class='px-4 py-2'>I live in a big house.</td></tr><tr><td class='px-4 py-2 font-bold'>Room</td><td class='px-4 py-2'>(n) /ruːm/</td><td class='px-4 py-2'>Phòng</td><td class='px-4 py-2'>There are five rooms in my house.</td></tr><tr><td class='px-4 py-2 font-bold'>Kitchen</td><td class='px-4 py-2'>(n) /ˈkɪtʃɪn/</td><td class='px-4 py-2'>Nhà bếp</td><td class='px-4 py-2'>My mother cooks in the kitchen.</td></tr><tr><td class='px-4 py-2 font-bold'>Bedroom</td><td class='px-4 py-2'>(n) /ˈbedruːm/</td><td class='px-4 py-2'>Phòng ngủ</td><td class='px-4 py-2'>I sleep in my bedroom.</td></tr><tr><td class='px-4 py-2 font-bold'>Bathroom</td><td class='px-4 py-2'>(n) /ˈbɑːθruːm/</td><td class='px-4 py-2'>Phòng tắm</td><td class='px-4 py-2'>The bathroom is upstairs.</td></tr><tr><td class='px-4 py-2 font-bold'>Living room</td><td class='px-4 py-2'>(n) /ˈlɪvɪŋ ruːm/</td><td class='px-4 py-2'>Phòng khách</td><td class='px-4 py-2'>We watch TV in the living room.</td></tr><tr><td class='px-4 py-2 font-bold'>Garden</td><td class='px-4 py-2'>(n) /ˈɡɑːdn/</td><td class='px-4 py-2'>Vườn</td><td class='px-4 py-2'>There are flowers in the garden.</td></tr><tr><td class='px-4 py-2 font-bold'>Furniture</td><td class='px-4 py-2'>(n) /ˈfɜːnɪtʃə(r)/</td><td class='px-4 py-2'>Đồ đạc, nội thất</td><td class='px-4 py-2'>We have new furniture.</td></tr><tr><td class='px-4 py-2 font-bold'>Bed</td><td class='px-4 py-2'>(n) /bed/</td><td class='px-4 py-2'>Giường</td><td class='px-4 py-2'>My bed is comfortable.</td></tr><tr><td class='px-4 py-2 font-bold'>Table</td><td class='px-4 py-2'>(n) /ˈteɪbl/</td><td class='px-4 py-2'>Bàn</td><td class='px-4 py-2'>There is a table in the kitchen.</td></tr><tr><td class='px-4 py-2 font-bold'>Chair</td><td class='px-4 py-2'>(n) /tʃeə(r)/</td><td class='px-4 py-2'>Ghế</td><td class='px-4 py-2'>We have six chairs.</td></tr><tr><td class='px-4 py-2 font-bold'>Sofa</td><td class='px-4 py-2'>(n) /ˈsəʊfə/</td><td class='px-4 py-2'>Ghế sofa</td><td class='px-4 py-2'>The sofa is in the living room.</td></tr><tr><td class='px-4 py-2 font-bold'>Lamp</td><td class='px-4 py-2'>(n) /læmp/</td><td class='px-4 py-2'>Đèn</td><td class='px-4 py-2'>There is a lamp on the table.</td></tr><tr><td class='px-4 py-2 font-bold'>Picture</td><td class='px-4 py-2'>(n) /ˈpɪktʃə(r)/</td><td class='px-4 py-2'>Tranh, ảnh</td><td class='px-4 py-2'>There are pictures on the wall.</td></tr><tr><td class='px-4 py-2 font-bold'>Window</td><td class='px-4 py-2'>(n) /ˈwɪndəʊ/</td><td class='px-4 py-2'>Cửa sổ</td><td class='px-4 py-2'>The window is big.</td></tr></tbody></table></div>"
-            }
-,
+            },
             {
               "heading": "2. Luyện tập từ vựng (Vocabulary Practice)",
               "content": "<p><strong>Rooms in a house (Các phòng trong nhà):</strong></p><ul class='list-disc pl-5 space-y-2'><li><strong>living room:</strong> phòng khách</li><li><strong>bedroom:</strong> phòng ngủ</li><li><strong>bathroom:</strong> phòng tắm</li><li><strong>kitchen:</strong> nhà bếp</li><li><strong>dining room:</strong> phòng ăn</li><li><strong>study room:</strong> phòng học</li><li><strong>garage:</strong> nhà để xe</li><li><strong>attic:</strong> gác mái</li><li><strong>basement:</strong> tầng hầm</li></ul><p><strong>Furniture (Đồ đạc):</strong></p><ul class='list-disc pl-5 space-y-2'><li><strong>bed:</strong> giường</li><li><strong>wardrobe:</strong> tủ quần áo</li><li><strong>desk:</strong> bàn học</li><li><strong>chair:</strong> ghế</li><li><strong>table:</strong> bàn</li><li><strong>sofa:</strong> ghế sofa</li><li><strong>bookshelf:</strong> giá sách</li><li><strong>cupboard:</strong> tủ chén</li><li><strong>chest of drawers:</strong> tủ ngăn kéo</li></ul><p><strong>Appliances (Thiết bị):</strong></p><ul class='list-disc pl-5 space-y-2'><li><strong>TV (television):</strong> ti vi</li><li><strong>fridge:</strong> tủ lạnh</li><li><strong>cooker:</strong> bếp nấu</li><li><strong>washing machine:</strong> máy giặt</li><li><strong>air conditioner:</strong> máy lạnh</li><li><strong>fan:</strong> quạt</li><li><strong>lamp:</strong> đèn</li><li><strong>clock:</strong> đồng hồ</li></ul><p><strong>Prepositions of place (Giới từ chỉ nơi chốn):</strong></p><ul class='list-disc pl-5 space-y-2'><li><strong>in:</strong> trong, ở trong</li><li><strong>on:</strong> trên</li><li><strong>under:</strong> dưới</li><li><strong>behind:</strong> phía sau</li><li><strong>in front of:</strong> phía trước</li><li><strong>next to:</strong> bên cạnh</li><li><strong>between:</strong> giữa (hai vật)</li><li><strong>opposite:</strong> đối diện</li></ul>"
@@ -42,8 +114,7 @@
             {
               "heading": "4. Ngữ pháp (Grammar)",
               "content": "<h3>A. There is / There are</h3><p><strong>1. Cách dùng:</strong></p><ul class='list-disc pl-5 space-y-2'><li>Dùng để nói về sự tồn tại của người/vật ở đâu đó</li><li>There is: có (một)</li><li>There are: có (nhiều)</li></ul><p><strong>2. Cấu trúc:</strong></p><p><strong>a) Khẳng định:</strong></p><ul class='list-disc pl-5 space-y-2'><li><strong>There is + a/an + N (số ít)</strong></li><li>Ex: There <strong>is a</strong> bed in my room.</li><li>Ex: There <strong>is an</strong> armchair in the living room.</li><li><strong>There are + N (số nhiều)</strong></li><li>Ex: There <strong>are</strong> two chairs in the kitchen.</li><li>Ex: There <strong>are</strong> many books on the shelf.</li></ul><p><strong>b) Phủ định:</strong></p><ul class='list-disc pl-5 space-y-2'><li><strong>There isn't + a/an + N (số ít)</strong></li><li>Ex: There <strong>isn't a</strong> TV in my bedroom.</li><li><strong>There aren't + any + N (số nhiều)</strong></li><li>Ex: There <strong>aren't any</strong> pictures on the wall.</li></ul><p><strong>c) Nghi vấn:</strong></p><ul class='list-disc pl-5 space-y-2'><li><strong>Is there + a/an + N (số ít)?</strong></li><li>Ex: <strong>Is there a</strong> lamp on the desk?</li><li>Yes, there is. / No, there isn't.</li><li><strong>Are there + any + N (số nhiều)?</strong></li><li>Ex: <strong>Are there any</strong> chairs in the room?</li><li>Yes, there are. / No, there aren't.</li></ul><h3>B. Prepositions of place (Giới từ chỉ nơi chốn)</h3><p><strong>Các giới từ thường dùng:</strong></p><ul class='list-disc pl-5 space-y-2'><li><strong>in:</strong> trong, ở trong</li><li>Ex: The book is <strong>in</strong> the bag.</li><li><strong>on:</strong> trên (bề mặt)</li><li>Ex: The lamp is <strong>on</strong> the table.</li><li><strong>under:</strong> dưới</li><li>Ex: The cat is <strong>under</strong> the bed.</li><li><strong>behind:</strong> phía sau</li><li>Ex: The garden is <strong>behind</strong> the house.</li><li><strong>in front of:</strong> phía trước</li><li>Ex: There is a tree <strong>in front of</strong> my house.</li><li><strong>next to / beside:</strong> bên cạnh</li><li>Ex: The chair is <strong>next to</strong> the desk.</li><li><strong>between:</strong> giữa (hai vật)</li><li>Ex: The table is <strong>between</strong> two chairs.</li><li><strong>opposite:</strong> đối diện</li><li>Ex: My house is <strong>opposite</strong> the park.</li></ul><h3>C. Possessive case (Sở hữu cách)</h3><p><strong>1. Cách dùng:</strong></p><ul class='list-disc pl-5 space-y-2'><li>Dùng để chỉ sự sở hữu</li><li>Thêm 's vào sau danh từ</li></ul><p><strong>2. Cấu trúc:</strong></p><ul class='list-disc pl-5 space-y-2'><li><strong>N (số ít) + 's</strong></li><li>Ex: This is <strong>Tom's</strong> room.</li><li>Ex: My <strong>sister's</strong> bedroom is big.</li><li><strong>N (số nhiều có 's') + '</strong></li><li>Ex: The <strong>students'</strong> books are on the desk.</li><li><strong>N (số nhiều không có 's') + 's</strong></li><li>Ex: The <strong>children's</strong> toys are in the box.</li></ul>"
-            }
-,
+            },
             {
               "heading": "5. Getting Started",
               "content": "<p><strong>Chủ đề:</strong> A new home - Ngôi nhà mới</p><p><strong>Nội dung chính:</strong></p><ul class='list-disc pl-5 space-y-2'><li>Hội thoại về ngôi nhà mới</li><li>Mô tả các phòng trong nhà</li><li>Nói về đồ đạc trong phòng</li></ul>"
@@ -153,7 +224,12 @@
             "id": "mcq1",
             "type": "mcq",
             "question": "There ______ a sofa in the living room.",
-            "options": ["is", "are", "am", "be"],
+            "options": [
+              "is",
+              "are",
+              "am",
+              "be"
+            ],
             "correct": 0,
             "explanation": "Danh từ 'a sofa' là số ít nên dùng 'There is'."
           },
@@ -161,7 +237,12 @@
             "id": "mcq2",
             "type": "mcq",
             "question": "There ______ two bathrooms in my house.",
-            "options": ["is", "are", "am", "be"],
+            "options": [
+              "is",
+              "are",
+              "am",
+              "be"
+            ],
             "correct": 1,
             "explanation": "Danh từ 'two bathrooms' là số nhiều nên dùng 'There are'."
           },
@@ -169,7 +250,12 @@
             "id": "mcq3",
             "type": "mcq",
             "question": "The book is ______ the table.",
-            "options": ["in", "on", "at", "of"],
+            "options": [
+              "in",
+              "on",
+              "at",
+              "of"
+            ],
             "correct": 1,
             "explanation": "Sách ở trên bề mặt bàn nên dùng 'on'."
           },
@@ -177,7 +263,12 @@
             "id": "mcq4",
             "type": "mcq",
             "question": "The cat is ______ the chair.",
-            "options": ["on", "under", "in", "at"],
+            "options": [
+              "on",
+              "under",
+              "in",
+              "at"
+            ],
             "correct": 1,
             "explanation": "Con mèo ở dưới ghế nên dùng 'under'."
           },
@@ -185,7 +276,12 @@
             "id": "mcq5",
             "type": "mcq",
             "question": "This is ______ bedroom.",
-            "options": ["my sister", "my sister's", "my sisters", "my sisters'"],
+            "options": [
+              "my sister",
+              "my sister's",
+              "my sisters",
+              "my sisters'"
+            ],
             "correct": 1,
             "explanation": "Sở hữu cách: thêm 's vào sau 'my sister' → my sister's."
           },
@@ -193,7 +289,12 @@
             "id": "mcq6",
             "type": "mcq",
             "question": "______ there a TV in your room?",
-            "options": ["Is", "Are", "Am", "Be"],
+            "options": [
+              "Is",
+              "Are",
+              "Am",
+              "Be"
+            ],
             "correct": 0,
             "explanation": "Câu hỏi với danh từ số ít 'a TV' dùng 'Is there'."
           },
@@ -201,7 +302,12 @@
             "id": "mcq7",
             "type": "mcq",
             "question": "The lamp is ______ the desk and the bed.",
-            "options": ["next to", "between", "behind", "in front of"],
+            "options": [
+              "next to",
+              "between",
+              "behind",
+              "in front of"
+            ],
             "correct": 1,
             "explanation": "Giữa hai vật (desk và bed) dùng 'between'."
           },
@@ -209,7 +315,12 @@
             "id": "mcq8",
             "type": "mcq",
             "question": "There ______ any pictures on the wall.",
-            "options": ["isn't", "aren't", "is", "are"],
+            "options": [
+              "isn't",
+              "aren't",
+              "is",
+              "are"
+            ],
             "correct": 1,
             "explanation": "Phủ định với danh từ số nhiều 'pictures' dùng 'aren't'."
           },
@@ -217,7 +328,12 @@
             "id": "mcq9",
             "type": "mcq",
             "question": "My house is ______ the park.",
-            "options": ["opposite", "between", "under", "on"],
+            "options": [
+              "opposite",
+              "between",
+              "under",
+              "on"
+            ],
             "correct": 0,
             "explanation": "Nhà đối diện công viên dùng 'opposite'."
           },
@@ -225,7 +341,12 @@
             "id": "mcq10",
             "type": "mcq",
             "question": "The ______ toys are in the box.",
-            "options": ["childrens", "children's", "childrens'", "children"],
+            "options": [
+              "childrens",
+              "children's",
+              "childrens'",
+              "children"
+            ],
             "correct": 1,
             "explanation": "'Children' là danh từ số nhiều không có 's' nên thêm 's → children's."
           }

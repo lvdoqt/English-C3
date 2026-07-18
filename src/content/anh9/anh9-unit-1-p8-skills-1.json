@@ -17,6 +17,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Bat Trang village is famous for _____.",
+        "options": ["silk weaving", "pottery", "coconut candy", "lanterns"],
+        "correct": 1,
+        "explanation": "Bat Trang village is famous for pottery."
+      },
+      {
+        "type": "mcq",
+        "question": "Van Phuc village is famous for _____.",
+        "options": ["pottery", "coconut candy", "silk weaving", "wood carving"],
+        "correct": 2,
+        "explanation": "Van Phuc silk village produces high-quality silk products."
+      },
+      {
+        "type": "mcq",
+        "question": "Ben Tre is known for _____.",
+        "options": ["pottery", "silk", "coconut candy and handicrafts", "lanterns"],
+        "correct": 2,
+        "explanation": "Ben Tre is known for coconut candy and handicrafts made from coconut leaves."
+      },
+      {
+        "type": "mcq",
+        "question": "Hoi An lanterns are made with _____.",
+        "options": ["paper and bamboo", "colourful silk and bamboo frames", "wood and glass", "metal and plastic"],
+        "correct": 1,
+        "explanation": "Hoi An lanterns are made with colourful silk and bamboo frames."
+      },
+      {
+        "type": "mcq",
+        "question": "How are skills in Bat Trang passed on?",
+        "options": ["Through books", "Through the internet", "From generation to generation", "Through schools"],
+        "correct": 2,
+        "explanation": "The skills are handed down from generation to generation."
+      },
+      {
+        "type": "mcq",
+        "question": "The word 'handed down' in the reading means _____.",
+        "options": ["truyền lại", "viết xuống", "nhặt lên", "bỏ đi"],
+        "correct": 0,
+        "explanation": "hand down = truyền lại (kiến thức, kỹ năng)."
+      },
+      {
+        "type": "mcq",
+        "question": "What should you include when giving a presentation about a speciality?",
+        "options": ["only the price", "introduction, description, significance, and conclusion", "only the name", "only where to buy it"],
+        "correct": 1,
+        "explanation": "A good presentation includes introduction, description, significance, and conclusion."
+      },
+      {
+        "type": "mcq",
+        "question": "The sample presentation talks about _____.",
+        "options": ["Phở", "Bánh mì", "Bún chả", "Cà phê"],
+        "correct": 0,
+        "explanation": "The sample presentation talks about Phở, a famous Vietnamese speciality from Ha Noi."
+      },
+      {
+        "type": "mcq",
+        "question": "Which region is Phở from according to the sample?",
+        "options": ["Huế", "Hà Nội", "Sài Gòn", "Đà Nẵng"],
+        "correct": 1,
+        "explanation": "Phở is a famous Vietnamese speciality from Ha Noi."
+      },
+      {
+        "type": "mcq",
+        "question": "The broth for Phở is simmered with _____.",
+        "options": ["sugar and salt", "bones and spices", "vegetables", "fish sauce"],
+        "correct": 1,
+        "explanation": "The broth is simmered for hours with bones and spices like cinnamon and star anise."
+      }
+    ],
     "exercises": [
       {
         "id": "sk1-mcq1",

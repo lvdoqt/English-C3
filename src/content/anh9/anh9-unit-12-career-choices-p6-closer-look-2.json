@@ -17,6 +17,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "_____ he has no experience, he got the job.",
+        "options": ["Although", "Despite", "Because", "So"],
+        "correct": 0,
+        "explanation": "Although + clause (concession): 'Although he has no experience' — mặc dù không có kinh nghiệm."
+      },
+      {
+        "type": "mcq",
+        "question": "The job was _____ well-paid that many people applied.",
+        "options": ["so", "such", "very", "too"],
+        "correct": 0,
+        "explanation": "so + adj + that: so well-paid that = được trả lương cao đến nỗi."
+      },
+      {
+        "type": "mcq",
+        "question": "She got the job _____ her excellent qualifications.",
+        "options": ["because", "because of", "although", "despite"],
+        "correct": 1,
+        "explanation": "because of + N: because of her excellent qualifications = nhờ bằng cấp xuất sắc."
+      },
+      {
+        "type": "mcq",
+        "question": "_____ having a degree, she couldn't find a job.",
+        "options": ["Although", "Despite", "Because", "Since"],
+        "correct": 1,
+        "explanation": "Despite + V-ing: Despite having a degree = mặc dù có bằng cấp."
+      },
+      {
+        "type": "mcq",
+        "question": "He was _____ a talented candidate that the company hired him immediately.",
+        "options": ["so", "such", "very", "too"],
+        "correct": 1,
+        "explanation": "such + a/an + adj + N + that: such a talented candidate that."
+      },
+      {
+        "type": "mcq",
+        "question": "_____ the low salary, she loves her job.",
+        "options": ["Although", "Despite", "Because", "Since"],
+        "correct": 1,
+        "explanation": "Despite + N: Despite the low salary = mặc dù lương thấp."
+      },
+      {
+        "type": "mcq",
+        "question": "He studied _____ hard that he passed with flying colors.",
+        "options": ["so", "such", "very", "too"],
+        "correct": 0,
+        "explanation": "so + adv + that: so hard that = học chăm đến nỗi."
+      },
+      {
+        "type": "mcq",
+        "question": "_____ you are interested in technology, you should consider IT.",
+        "options": ["Although", "Despite", "Since", "So"],
+        "correct": 2,
+        "explanation": "Since + clause (reason): Since you are interested = bởi vì bạn quan tâm."
+      },
+      {
+        "type": "mcq",
+        "question": "It was _____ a great opportunity that I couldn't refuse it.",
+        "options": ["so", "such", "very", "too"],
+        "correct": 1,
+        "explanation": "such + a/an + adj + N + that: such a great opportunity that."
+      },
+      {
+        "type": "mcq",
+        "question": "_____ his hard work, he was promoted.",
+        "options": ["Because of", "Although", "Despite", "So"],
+        "correct": 0,
+        "explanation": "because of + N: Because of his hard work = nhờ làm việc chăm chỉ."
+      }
+    ],
     "exercises": [
       {
         "id": "acl2-mcq1",

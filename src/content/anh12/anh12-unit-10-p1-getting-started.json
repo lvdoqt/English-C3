@@ -22,6 +22,18 @@
         }
       ]
     },
+    "practice": [
+      {"type":"mcq","question":"What is the main idea of lifelong learning?","options":["Learning stops after school","Learning continues throughout life","Only formal education matters","Learning is only for young people"],"correct":1,"explanation":"Học tập suốt đời có nghĩa là học liên tục trong suốt cuộc đời."},
+      {"type":"mcq","question":"Which is NOT mentioned as a benefit of lifelong learning?","options":["Career advancement","Personal growth","Guaranteed wealth","Better opportunities"],"correct":2,"explanation":"Làm giàu chắc chắn không được đề cập là lợi ích của học tập suốt đời."},
+      {"type":"mcq","question":"What quality is essential for a lifelong learner?","options":["Laziness","Self-discipline","Procrastination","Indifference"],"correct":1,"explanation":"Tự kỷ luật là phẩm chất cần thiết cho người học suốt đời."},
+      {"type":"mcq","question":"What does 'self-directed learning' involve?","options":["Following a teacher's instructions","Taking control of your own learning","Learning only in groups","Avoiding all guidance"],"correct":1,"explanation":"Tự học có định hướng là tự chủ trong việc học."},
+      {"type":"mcq","question":"Which platform is commonly used for online learning?","options":["Facebook","Coursera","Instagram","Twitter"],"correct":1,"explanation":"Coursera là nền tảng học trực tuyến phổ biến."},
+      {"type":"mcq","question":"How does lifelong learning affect career opportunities?","options":["Reduces them","Has no effect","Improves them","Limits them"],"correct":2,"explanation":"Học tập suốt đời cải thiện cơ hội nghề nghiệp."},
+      {"type":"mcq","question":"What is 'professional development'?","options":["Taking vacations","Improving job-related skills","Changing jobs frequently","Retiring early"],"correct":1,"explanation":"Phát triển chuyên môn là cải thiện kỹ năng nghề nghiệp."},
+      {"type":"mcq","question":"Which quality helps overcome learning challenges?","options":["Giving up easily","Persistence","Avoiding difficulties","Waiting for help"],"correct":1,"explanation":"Kiên trì giúp vượt qua thách thức trong học tập."},
+      {"type":"mcq","question":"What does 'continuous education' mean?","options":["Stopping after graduation","Education that never ends","Learning only at school","Education for children only"],"correct":1,"explanation":"Giáo dục liên tục có nghĩa là không ngừng học hỏi."},
+      {"type":"mcq","question":"According to the lesson, what should learners do with new knowledge?","options":["Keep it to themselves","Apply it in practice","Forget it quickly","Avoid using it"],"correct":1,"explanation":"Người học nên áp dụng kiến thức mới vào thực tế."}
+    ],
     "exercises": [
       {
         "id": "p1-ex1",

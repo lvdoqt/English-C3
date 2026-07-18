@@ -23,6 +23,128 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Cụm từ nào sau đây dùng để giới thiệu người bạn ngưỡng mộ?",
+        "options": [
+          "I hate to say",
+          "The person I admire most is",
+          "I don't care about",
+          "Maybe someone else"
+        ],
+        "correct": 1,
+        "explanation": "'The person I admire most is...' là cách mở đầu phù hợp để giới thiệu người mình ngưỡng mộ."
+      },
+      {
+        "type": "mcq",
+        "question": "'Look up to someone' có nghĩa là gì?",
+        "options": [
+          "Nhìn xuống ai đó",
+          "Ngưỡng mộ và tôn trọng ai đó",
+          "Bỏ qua ai đó",
+          "Ghét bỏ ai đó"
+        ],
+        "correct": 1,
+        "explanation": "'Look up to' là cụm động từ chỉ sự ngưỡng mộ, kính trọng ai đó."
+      },
+      {
+        "type": "mcq",
+        "question": "Cấu trúc đúng của bài nói về người ngưỡng mộ nên bắt đầu bằng phần nào?",
+        "options": [
+          "Kết luận",
+          "Giới thiệu",
+          "Thành tựu",
+          "Ảnh hưởng"
+        ],
+        "correct": 1,
+        "explanation": "Bài nói nên bắt đầu bằng phần giới thiệu người đó là ai trước khi đi vào chi tiết."
+      },
+      {
+        "type": "mcq",
+        "question": "Hoàn thành câu: 'He is famous _____ his contributions to science.'",
+        "options": [
+          "for",
+          "with",
+          "about",
+          "in"
+        ],
+        "correct": 0,
+        "explanation": "'Famous for' là cấu trúc đúng, nghĩa là nổi tiếng về điều gì."
+      },
+      {
+        "type": "mcq",
+        "question": "Từ nối nào dùng để thêm thông tin trong bài nói?",
+        "options": [
+          "However",
+          "Moreover",
+          "Therefore",
+          "Because"
+        ],
+        "correct": 1,
+        "explanation": "'Moreover' (hơn nữa) được dùng để thêm thông tin bổ sung, mở rộng ý."
+      },
+      {
+        "type": "mcq",
+        "question": "Phẩm chất nào sau đây phù hợp để mô tả người đáng ngưỡng mộ?",
+        "options": [
+          "Selfishness",
+          "Determination",
+          "Laziness",
+          "Arrogance"
+        ],
+        "correct": 1,
+        "explanation": "'Determination' (sự quyết tâm) là phẩm chất tích cực và đáng ngưỡng mộ."
+      },
+      {
+        "type": "mcq",
+        "question": "Cách diễn đạt nào thể hiện việc vượt qua thử thách?",
+        "options": [
+          "She gave up easily",
+          "She overcame many obstacles",
+          "She avoided problems",
+          "She ignored difficulties"
+        ],
+        "correct": 1,
+        "explanation": "'Overcame many obstacles' (vượt qua nhiều trở ngại) là cách diễn đạt tích cực về vượt khó."
+      },
+      {
+        "type": "mcq",
+        "question": "Trong bài nói, phần 'personal connection' nên bao gồm điều gì?",
+        "options": [
+          "Thông tin về gia đình người đó",
+          "Người đó ảnh hưởng đến bạn như thế nào",
+          "Người đó sinh năm bao nhiêu",
+          "Người đó học ở trường nào"
+        ],
+        "correct": 1,
+        "explanation": "'Personal connection' là phần bạn chia sẻ người đó đã ảnh hưởng đến bạn ra sao."
+      },
+      {
+        "type": "mcq",
+        "question": "Hoàn thành: 'I admire her _____ she never gives up.'",
+        "options": [
+          "but",
+          "because",
+          "however",
+          "so"
+        ],
+        "correct": 1,
+        "explanation": "'Because' được dùng để đưa ra lý do tại sao bạn ngưỡng mộ ai đó."
+      },
+      {
+        "type": "mcq",
+        "question": "Cụm từ nào thích hợp để kết thúc bài nói?",
+        "options": [
+          "In the beginning",
+          "In conclusion",
+          "By the way",
+          "For instance"
+        ],
+        "correct": 1,
+        "explanation": "'In conclusion' (kết luận lại) là cụm từ phù hợp để kết thúc bài nói một cách trang trọng."
+      }
+    ],
     "exercises": [
       {
         "id": "p5-ex1",

@@ -17,6 +17,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "The word 'traditional' means _____.",
+        "options": ["truyền thống", "hiện đại", "nông thôn", "đô thị"],
+        "correct": 0,
+        "explanation": "traditional = truyền thống."
+      },
+      {
+        "type": "mcq",
+        "question": "A _____ area is related to the countryside.",
+        "options": ["urban", "rural", "modern", "industrial"],
+        "correct": 1,
+        "explanation": "rural = nông thôn."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'modernize' mean?",
+        "options": ["hiện đại hóa", "truyền thống", "phát triển", "thay đổi"],
+        "correct": 0,
+        "explanation": "modernize = hiện đại hóa."
+      },
+      {
+        "type": "mcq",
+        "question": "Life in the past was _____ and slow-paced.",
+        "options": ["stressful", "peaceful", "modern", "urban"],
+        "correct": 1,
+        "explanation": "peaceful = yên bình."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'technological' mean?",
+        "options": ["thuộc công nghệ", "thuộc nông nghiệp", "thuộc công nghiệp", "thuộc giáo dục"],
+        "correct": 0,
+        "explanation": "technological = thuộc công nghệ."
+      },
+      {
+        "type": "mcq",
+        "question": "A _____ is a belief or custom passed down through generations.",
+        "options": ["tradition", "invention", "machine", "problem"],
+        "correct": 0,
+        "explanation": "tradition = truyền thống."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'handmade' mean?",
+        "options": ["làm bằng máy", "làm bằng tay", "mua ở cửa hàng", "nhập khẩu"],
+        "correct": 1,
+        "explanation": "handmade = làm bằng tay."
+      },
+      {
+        "type": "mcq",
+        "question": "An _____ country focuses on farming.",
+        "options": ["industrial", "agricultural", "technological", "urban"],
+        "correct": 1,
+        "explanation": "agricultural = thuộc nông nghiệp."
+      },
+      {
+        "type": "mcq",
+        "question": "The word 'convenient' means _____.",
+        "options": ["tiện lợi", "bất tiện", "đắt đỏ", "rẻ"],
+        "correct": 0,
+        "explanation": "convenient = tiện lợi."
+      },
+      {
+        "type": "mcq",
+        "question": "Many people move to _____ areas for better jobs.",
+        "options": ["rural", "urban", "agricultural", "remote"],
+        "correct": 1,
+        "explanation": "urban = đô thị."
+      }
+    ],
     "exercises": [
       {
         "id": "v-mcq1",

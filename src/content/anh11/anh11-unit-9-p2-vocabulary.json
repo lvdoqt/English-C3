@@ -23,6 +23,128 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Choose the correct word: 'Her scientific _____ changed the world of medicine forever.'",
+        "options": [
+          "achieving",
+          "achievement",
+          "achieved",
+          "achieve"
+        ],
+        "correct": 1,
+        "explanation": "Cần một danh từ làm chủ ngữ. 'Achievement' (thành tựu) là danh từ phù hợp. Câu hoàn chỉnh: 'Her scientific achievement changed the world of medicine forever.'"
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'pioneer' mean?",
+        "options": [
+          "Người đi sau",
+          "Người tiên phong, người đầu tiên làm điều gì đó",
+          "Người thất bại",
+          "Người lười biếng"
+        ],
+        "correct": 1,
+        "explanation": "'Pioneer' (n) /ˌpaɪəˈnɪə(r)/ nghĩa là người tiên phong, người đầu tiên làm hoặc khám phá điều gì đó."
+      },
+      {
+        "type": "mcq",
+        "question": "Choose the synonym of 'devoted':",
+        "options": [
+          "lazy",
+          "dedicated",
+          "careless",
+          "selfish"
+        ],
+        "correct": 1,
+        "explanation": "'Devoted' (tận tụy) có nghĩa tương đương với 'dedicated' (hết lòng, cống hiến)."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: 'His _____ of peace and equality continues to inspire millions.'",
+        "options": [
+          "leg",
+          "legacy",
+          "legal",
+          "legend"
+        ],
+        "correct": 1,
+        "explanation": "'Legacy' (n) /ˈleɡəsi/ nghĩa là di sản, những gì để lại cho thế hệ sau."
+      },
+      {
+        "type": "mcq",
+        "question": "Which word means 'having great influence or power'?",
+        "options": [
+          "influential",
+          "influence",
+          "influencing",
+          "influenced"
+        ],
+        "correct": 0,
+        "explanation": "'Influential' (adj) /ˌɪnfluˈenʃl/ nghĩa là có ảnh hưởng lớn, có tầm ảnh hưởng."
+      },
+      {
+        "type": "mcq",
+        "question": "Choose the correct word form: 'She was _____ to succeed despite many obstacles.'",
+        "options": [
+          "determine",
+          "determined",
+          "determination",
+          "determining"
+        ],
+        "correct": 1,
+        "explanation": "Cần một tính từ sau 'was'. 'Determined' (adj) /dɪˈtɜːmɪnd/ nghĩa là quyết tâm."
+      },
+      {
+        "type": "mcq",
+        "question": "What is a 'biography'?",
+        "options": [
+          "Một câu chuyện về động vật",
+          "Một câu chuyện về cuộc đời của ai đó",
+          "Một cuốn sách khoa học",
+          "Một cuốn sách lịch sử"
+        ],
+        "correct": 1,
+        "explanation": "'Biography' (n) /baɪˈɒɡrəfi/ là tiểu sử, câu chuyện được viết về cuộc đời của một người."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: 'He made significant _____ to the field of medicine.'",
+        "options": [
+          "contribute",
+          "contribution",
+          "contributions",
+          "contributing"
+        ],
+        "correct": 2,
+        "explanation": "'Made significant contributions to' là cụm từ phổ biến, nghĩa là đã có những đóng góp quan trọng cho lĩnh vực nào đó."
+      },
+      {
+        "type": "mcq",
+        "question": "Steve Jobs was a _____ leader who changed the technology industry.",
+        "options": [
+          "vision",
+          "visionary",
+          "visible",
+          "visit"
+        ],
+        "correct": 1,
+        "explanation": "'Visionary' (adj) /ˈvɪʒənri/ nghĩa là có tầm nhìn xa trông rộng, thường dùng để miêu tả những nhà lãnh đạo có tầm nhìn."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'courageous' mean?",
+        "options": [
+          "Nhút nhát",
+          "Dũng cảm",
+          "Lười biếng",
+          "Thờ ơ"
+        ],
+        "correct": 1,
+        "explanation": "'Courageous' (adj) /kəˈreɪdʒəs/ nghĩa là dũng cảm, can đảm, sẵn sàng đối mặt với nguy hiểm hay khó khăn."
+      }
+    ],
     "exercises": [
       {
         "id": "p2-ex1",

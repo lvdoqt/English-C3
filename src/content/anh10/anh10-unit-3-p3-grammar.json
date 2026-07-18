@@ -23,6 +23,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Choose the correct tense: 'She _____ a book when I called her.'",
+        "options": ["read", "was reading", "reads", "is reading"],
+        "correct": 1,
+        "explanation": "Dùng Past Continuous (was reading) cho hành động đang diễn ra khi có hành động khác (called) xen vào."
+      },
+      {
+        "type": "mcq",
+        "question": "Which signal word is commonly used with Past Continuous?",
+        "options": ["Yesterday", "While", "Ago", "Last week"],
+        "correct": 1,
+        "explanation": "'While' thường được dùng với Past Continuous để diễn tả hành động đang diễn ra."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: 'Marie Curie _____ two Nobel Prizes in 1903 and 1911.'",
+        "options": ["wins", "won", "was winning", "has won"],
+        "correct": 1,
+        "explanation": "Dùng Past Simple (won) vì đây là hành động đã hoàn thành trong quá khứ với thời gian xác định."
+      },
+      {
+        "type": "mcq",
+        "question": "What is the correct structure for Past Continuous?",
+        "options": ["S + V-ed", "S + was/were + V-ing", "S + have + V3", "S + will + V"],
+        "correct": 1,
+        "explanation": "Past Continuous có cấu trúc: S + was/were + V-ing."
+      },
+      {
+        "type": "mcq",
+        "question": "Choose the correct answer: 'While he _____ (walk) home, it started to rain.'",
+        "options": ["walked", "was walking", "walks", "is walking"],
+        "correct": 1,
+        "explanation": "'While' + Past Continuous (was walking) cho hành động đang diễn ra."
+      },
+      {
+        "type": "mcq",
+        "question": "Which sentence uses Past Simple correctly?",
+        "options": ["I was seeing him yesterday", "I saw him yesterday", "I was see him yesterday", "I am seeing him yesterday"],
+        "correct": 1,
+        "explanation": "'See' là stative verb, không dùng ở dạng tiếp diễn. Câu đúng: 'I saw him yesterday.'"
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: 'At 8pm last night, I _____ (study) for the exam.'",
+        "options": ["studied", "was studying", "study", "am studying"],
+        "correct": 1,
+        "explanation": "Dùng Past Continuous (was studying) với thời điểm cụ thể 'at 8pm last night'."
+      },
+      {
+        "type": "mcq",
+        "question": "When do we use Past Simple?",
+        "options": ["Hành động đang diễn ra tại một thời điểm", "Hành động đã hoàn thành trong quá khứ", "Hành động sẽ xảy ra trong tương lai", "Hành động vẫn đang tiếp tục đến hiện tại"],
+        "correct": 1,
+        "explanation": "Past Simple dùng cho hành động đã hoàn thành trong quá khứ."
+      },
+      {
+        "type": "mcq",
+        "question": "Choose: 'When I _____ (arrive), they _____ (have) dinner.'",
+        "options": ["arrived / had", "arrived / were having", "was arriving / had", "was arriving / were having"],
+        "correct": 1,
+        "explanation": "When + Past Simple (arrived), Past Continuous (were having) - hành động ngắn xen vào hành động dài."
+      },
+      {
+        "type": "mcq",
+        "question": "Identify the stative verb that is NOT usually used in continuous form:",
+        "options": ["Run", "Know", "Eat", "Write"],
+        "correct": 1,
+        "explanation": "'Know' là stative verb (động từ trạng thái), không dùng ở dạng tiếp diễn."
+      }
+    ],
     "exercises": [
       {
         "id": "p3-ex1",

@@ -5,49 +5,269 @@
       "sections": [
         {
           "heading": "1. Community Helpers",
-          "content": "<table class='w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-gray-100 dark:bg-gray-800'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Word</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Meaning</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Job Description</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>garbage collector</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>người thu gom rác</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>collects rubbish</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>firefighter</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>lính cứu hỏa</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>puts out fires</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>police officer</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>cảnh sát</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>keeps law and order</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>nurse</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>y tá</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>takes care of patients</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>postman</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>người đưa thư</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>delivers letters</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>tradesperson</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>thợ thủ công</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>makes or sells goods</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>artisan</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>nghệ nhân</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>makes traditional products</td></tr></tbody></table>"
+          "content": "<table class='w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-gray-100 dark:bg-gray-800'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Community Helper</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Meaning</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Responsibility</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>police officer</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>cảnh sát</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>protects people and property, makes people obey the law, prevents and solves crimes</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>garbage collector</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>người thu gom rác</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>takes people's rubbish away</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>electrician</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>điện công</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>puts in, checks, and repairs electrical wires and equipment</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>firefighter</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>lính cứu hỏa</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>puts out fires and saves people from dangerous fires</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>delivery person</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>người giao hàng</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>delivers goods to people's houses or workplaces</td></tr></tbody></table>"
         },
         {
-          "heading": "2. Traditional Handicrafts",
-          "content": "<table class='w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-gray-100 dark:bg-gray-800'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Craft</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Vietnamese</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Description</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>pottery</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>đồ gốm</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>objects made out of clay</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>weaving</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>dệt vải</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>making fabric by crossing threads</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>embroidery</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>thêu</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>decorating fabric with needle and thread</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>wood carving</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>chạm khắc gỗ</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>carving designs on wood</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>silk-making</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>làm lụa</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>producing silk fabric</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>conical hat making</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>làm nón lá</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>making traditional Vietnamese hats</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>incense making</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>làm hương</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>producing incense sticks</td></tr></tbody></table>"
+          "heading": "2. Traditional Handicrafts & Specialities",
+          "content": "<table class='w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-gray-100 dark:bg-gray-800'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Word/Phrase</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Meaning</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Example</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>artisan</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>nghệ nhân, thợ thủ công</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Skilled local artisans made these beautiful flower vases.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>handicraft</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>đồ thủ công mỹ nghệ</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Tourists to Hoi An usually buy traditional handicrafts such as lanterns as souvenirs.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>speciality food</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>đặc sản ẩm thực</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Bun cha, pho, and hu tieu are examples of famous Vietnamese speciality food.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>pottery</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>đồ gốm</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>objects made out of clay</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>weaving</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>dệt vải</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>making fabric by crossing threads</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>embroidery</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>thêu</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>decorating fabric with needle and thread</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>wood carving</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>chạm khắc gỗ</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>carving designs on wood</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>silk-making</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>làm lụa</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>producing silk fabric</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>conical hat making</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>làm nón lá</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>making traditional conical hats</td></tr></tbody></table>"
         },
         {
-          "heading": "3. Pronunciation: Word Stress",
-          "content": "<p><strong>Quy tắc:</strong> Các từ kết thúc bằng <strong>-tion, -ic, -ity, -ial, -ian</strong> thường có trọng âm rơi vào âm tiết liền trước hậu tố.</p><table class='w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-gray-100 dark:bg-gray-800'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Word</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Stress</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>community</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>com<strong>MU</strong>ni<strong>ty</strong></td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>tradition</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>tra<strong>DI</strong>tion</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>facility</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>fa<strong>CIL</strong>ity</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>artisan</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>AR</strong>tisan</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>handicraft</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>HAN</strong>dicraft</td></tr></tbody></table>"
+          "heading": "3. Pronunciation: /æ/, /ɑ:/, /e/",
+          "content": "<p><strong>Phân biệt các âm:</strong> /æ/ (ngắn), /ɑ:/ (dài), /e/ (ngắn).</p><table class='w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-gray-100 dark:bg-gray-800'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/æ/</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ɑ:/</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/e/</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>pack /pæk/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>park /pɑːk/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>kettle /ˈket.əl/</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>cattle /ˈkæt.əl/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>chart /tʃɑːt/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>merry /ˈmer.i/</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>marry /ˈmær.i/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'></td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'></td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>chat /tʃæt/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'></td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'></td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>thanks /θæŋks/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'></td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'></td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>garbage /ˈɡɑː.bɪdʒ/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'></td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'></td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'></td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'></td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'></td></tr></tbody></table>"
         }
       ]
     },
-    "exercises": [
+    "practice": [
       {
-        "id": "acl1-mcq1",
         "type": "mcq",
-        "question": "A _____ puts out fires and helps people in emergencies.",
-        "options": [
-          "police officer",
-          "firefighter",
-          "garbage collector",
-          "postman"
-        ],
+        "question": "A _____ puts out fires and saves people from dangerous fires.",
+        "options": ["police officer", "firefighter", "electrician", "delivery person"],
         "correct": 1,
         "explanation": "firefighter = lính cứu hỏa."
       },
       {
+        "type": "mcq",
+        "question": "Which sound is different?",
+        "options": ["pack /pæk/", "park /pɑːk/", "chat /tʃæt/", "cattle /ˈkæt.əl/"],
+        "correct": 1,
+        "explanation": "'park' có âm /ɑː/, các từ còn lại có âm /æ/."
+      },
+      {
+        "type": "mcq",
+        "question": "A skilled worker who makes traditional products by hand is called _____.",
+        "options": ["an artisan", "a doctor", "a teacher", "a driver"],
+        "correct": 0,
+        "explanation": "artisan = thợ thủ công, nghệ nhân."
+      },
+      {
+        "type": "mcq",
+        "question": "Which word has the sound /e/ as in 'kettle'?",
+        "options": ["marry", "merry", "garbage", "chart"],
+        "correct": 1,
+        "explanation": "'merry' /ˈmer.i/ có âm /e/. 'marry' có /æ/, 'garbage' có /ɑː/."
+      },
+      {
+        "type": "mcq",
+        "question": "Making fabric by crossing threads is called _____.",
+        "options": ["pottery", "weaving", "embroidery", "wood carving"],
+        "correct": 1,
+        "explanation": "weaving = dệt vải."
+      },
+      {
+        "type": "mcq",
+        "question": "An _____ puts in, checks, and repairs electrical wires.",
+        "options": ["electrician", "artist", "engineer", "architect"],
+        "correct": 0,
+        "explanation": "electrician = thợ điện."
+      },
+      {
+        "type": "mcq",
+        "question": "Which word means 'đặc sản ẩm thực'?",
+        "options": ["handicraft", "speciality food", "community helper", "facility"],
+        "correct": 1,
+        "explanation": "speciality food = đặc sản ẩm thực."
+      },
+      {
+        "type": "mcq",
+        "question": "'Embroidery' is a craft that involves _____.",
+        "options": ["weaving threads", "decorating fabric with needles and thread", "shaping clay", "carving wood"],
+        "correct": 1,
+        "explanation": "embroidery = thêu."
+      },
+      {
+        "type": "mcq",
+        "question": "A delivery person _____ goods to people's houses or workplaces.",
+        "options": ["delivers", "sells", "makes", "buys"],
+        "correct": 0,
+        "explanation": "delivery person = người giao hàng."
+      },
+      {
+        "type": "mcq",
+        "question": "Which pair of words has the SAME vowel sound?",
+        "options": ["pack - park", "chat - cattle", "kettle - chart", "marry - merry"],
+        "correct": 1,
+        "explanation": "'chat' /tʃæt/ và 'cattle' /ˈkæt.əl/ đều có âm /æ/."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "acl1-ex1",
+        "type": "matching",
+        "heading": "Bài 1: Match the community helpers with their responsibilities. (Nối những người phục vụ cộng đồng với trách nhiệm của họ.)",
+        "instructions": "Kéo thả hoặc chọn đáp án đúng cho mỗi người phục vụ cộng đồng.",
+        "pairs": [
+          {
+            "left": "police officer",
+            "right": "protects people and property, makes people obey the law, prevents and solves crimes"
+          },
+          {
+            "left": "garbage collector",
+            "right": "takes people's rubbish away"
+          },
+          {
+            "left": "electrician",
+            "right": "puts in, checks, and repairs electrical wires and equipment"
+          },
+          {
+            "left": "firefighter",
+            "right": "puts out fires and saves people from dangerous fires"
+          },
+          {
+            "left": "delivery person",
+            "right": "delivers goods to people's houses or workplaces"
+          }
+        ]
+      },
+      {
+        "id": "acl1-ex2",
+        "type": "vocabulary-pictures",
+        "heading": "Bài 2: Write a word or phrase in the box under the correct picture. (Viết một từ hoặc cụm từ vào ô bên dưới bức tranh đúng.)",
+        "instructions": "Điền từ vựng phù hợp cho mỗi hình ảnh.",
+        "words": ["artisan", "handicraft", "speciality food", "pottery", "weaving", "embroidery", "wood carving", "silk-making", "conical hat making"],
+        "answers": {
+          "pic1": "artisan",
+          "pic2": "handicraft",
+          "pic3": "speciality food",
+          "pic4": "pottery",
+          "pic5": "weaving",
+          "pic6": "embroidery",
+          "pic7": "wood carving",
+          "pic8": "silk-making",
+          "pic9": "conical hat making"
+        }
+      },
+      {
+        "id": "acl1-ex3",
+        "type": "fill-in-blanks",
+        "heading": "Bài 3: Fill in each blank with a word or phrase from the box. (Điền vào mỗi chỗ trống một từ hoặc cụm từ trong khung.)",
+        "instructions": "Sử dụng các từ: artisan, electrician, speciality food, garbage collector, handicrafts",
+        "box": ["artisan", "electrician", "speciality food", "garbage collector", "handicrafts"],
+        "questions": [
+          {
+            "id": "q1",
+            "sentence": "Skilled local _______ made these beautiful flower vases.",
+            "answer": "artisans",
+            "explanation": "artisan = nghệ nhân, thợ thủ công. Số nhiều: artisans."
+          },
+          {
+            "id": "q2",
+            "sentence": "The electrical wires in our neighbourhood broke down yesterday, so we had to call a(n) _______.",
+            "answer": "electrician",
+            "explanation": "electrician = điện công, người sửa điện."
+          },
+          {
+            "id": "q3",
+            "sentence": "Bun cha, pho, and hu tieu are examples of famous Vietnamese _______.",
+            "answer": "speciality food",
+            "explanation": "speciality food = đặc sản ẩm thực."
+          },
+          {
+            "id": "q4",
+            "sentence": "The _______ in our street usually comes at 6 p.m. to take the rubbish away.",
+            "answer": "garbage collector",
+            "explanation": "garbage collector = người thu gom rác."
+          },
+          {
+            "id": "q5",
+            "sentence": "Tourists to Hoi An usually buy traditional _______ such as lanterns as souvenirs.",
+            "answer": "handicrafts",
+            "explanation": "handicraft = đồ thủ công mỹ nghệ. Số nhiều: handicrafts."
+          }
+        ]
+      },
+      {
+        "id": "acl1-ex4",
+        "type": "listening-number",
+        "heading": "Bài 4: Listen and number the words you hear. Then listen again and repeat. (Nghe và đánh số những từ bạn nghe được. Sau đó nghe lại và nhắc lại.)",
+        "instructions": "Nghe audio và đánh số thứ tự các từ theo thứ tự nghe được.",
+        "words": [
+          {"word": "pack", "phonetic": "/pæk/", "number": 1},
+          {"word": "park", "phonetic": "/pɑːk/", "number": 2},
+          {"word": "kettle", "phonetic": "/ˈket.əl/", "number": 3},
+          {"word": "cattle", "phonetic": "/ˈkæt.əl/", "number": 4},
+          {"word": "marry", "phonetic": "/ˈmær.i/", "number": 5},
+          {"word": "merry", "phonetic": "/ˈmer.i/", "number": 6},
+          {"word": "chart", "phonetic": "/tʃɑːt/", "number": 7},
+          {"word": "chat", "phonetic": "/tʃæt/", "number": 8}
+        ]
+      },
+      {
+        "id": "acl1-ex5",
+        "type": "listening-pronunciation",
+        "heading": "Bài 5: Listen and practise the sentences. Underline the bold words with /æ/, circle the bold words with /ɑ:/, and tick the bold words with /e/. (Nghe và thực hành các câu. Gạch chân những từ in đậm bằng /æ/, khoanh tròn những từ in đậm bằng /ɑ:/, và đánh dấu vào những từ in đậm bằng /e/.)",
+        "instructions": "Nghe audio và phân loại các từ in đậm theo âm vị.",
+        "sentences": [
+          {
+            "text": "Thanks to garbage collectors, our streets are clean.",
+            "words": [
+              {"word": "Thanks", "phonetic": "/θæŋks/", "sound": "/æ/"},
+              {"word": "garbage", "phonetic": "/ˈɡɑː.bɪdʒ/", "sound": "/ɑ:/"},
+              {"word": "collectors", "phonetic": "/kəˈlek.tərz/", "sound": "none"},
+              {"word": "streets", "phonetic": "/striːts/", "sound": "/e/"},
+              {"word": "clean", "phonetic": "/kliːn/", "sound": "none"}
+            ]
+          },
+          {
+            "text": "My grandmother is a well-known artist.",
+            "words": [
+              {"word": "grandmother", "phonetic": "/ˈɡræn.mʌð.ər/", "sound": "/æ/"},
+              {"word": "artist", "phonetic": "/ˈɑː.tɪst/", "sound": "/ɑ:/"}
+            ]
+          },
+          {
+            "text": "That bakery makes the best bread in our neighbourhood.",
+            "words": [
+              {"word": "bakery", "phonetic": "/ˈbeɪ.kər.i/", "sound": "/e/"},
+              {"word": "best", "phonetic": "/best/", "sound": "/e/"},
+              {"word": "bread", "phonetic": "/bred/", "sound": "/e/"}
+            ]
+          },
+          {
+            "text": "Do you know where to buy bamboo beds?",
+            "words": [
+              {"word": "bamboo", "phonetic": "/bæmˈbuː/", "sound": "/æ/"},
+              {"word": "beds", "phonetic": "/bedz/", "sound": "/e/"}
+            ]
+          },
+          {
+            "text": "We sometimes go to the park to relax.",
+            "words": [
+              {"word": "park", "phonetic": "/pɑːk/", "sound": "/ɑ:/"},
+              {"word": "relax", "phonetic": "/rɪˈlæks/", "sound": "/æ/"}
+            ]
+          }
+        ]
+      },
+      {
+        "id": "acl1-mcq1",
+        "type": "mcq",
+        "question": "A _______ puts out fires and saves people from dangerous fires.",
+        "options": [
+          "police officer",
+          "firefighter",
+          "garbage collector",
+          "delivery person"
+        ],
+        "correct": 1,
+        "explanation": "firefighter = lính cứu hỏa: puts out fires and saves people from dangerous fires."
+      },
+      {
         "id": "acl1-mcq2",
         "type": "mcq",
-        "question": "A _____ keeps law and order in the community.",
+        "question": "A _______ protects people and property, makes people obey the law, prevents and solves crimes.",
         "options": [
           "nurse",
-          "tradesperson",
+          "electrician",
           "police officer",
-          "postman"
+          "delivery person"
         ],
         "correct": 2,
-        "explanation": "police officer = cảnh sát."
+        "explanation": "police officer = cảnh sát: protects people and property, makes people obey the law, prevents and solves crimes."
       },
       {
         "id": "acl1-mcq3",
         "type": "mcq",
-        "question": "_____ are objects made out of clay.",
+        "question": "_______ are objects made out of clay.",
         "options": [
           "Embroidery",
           "Pottery",
@@ -55,33 +275,32 @@
           "Wood carving"
         ],
         "correct": 1,
-        "explanation": "Pottery = đồ gốm."
+        "explanation": "Pottery = đồ gốm: objects made out of clay."
       },
       {
         "id": "acl1-mcq4",
         "type": "mcq",
-        "question": "The word 'community' has stress on which syllable?",
+        "question": "The word 'garbage' has which vowel sound?",
         "options": [
-          "First",
-          "Second",
-          "Third",
-          "Fourth"
+          "/æ/",
+          "/ɑ:/",
+          "/e/"
         ],
         "correct": 1,
-        "explanation": "community → com<strong>MU</strong>nity."
+        "explanation": "garbage /ˈɡɑː.bɪdʒ/ có âm /ɑ:/."
       },
       {
         "id": "acl1-mcq5",
         "type": "mcq",
-        "question": "Making fabric by crossing threads is called _____.",
+        "question": "Which word has the sound /æ/?",
         "options": [
-          "embroidery",
-          "pottery",
-          "weaving",
-          "silk-making"
+          "park",
+          "kettle",
+          "cattle",
+          "chart"
         ],
         "correct": 2,
-        "explanation": "Weaving = dệt vải."
+        "explanation": "cattle /ˈkæt.əl/ có âm /æ/."
       }
     ]
   }

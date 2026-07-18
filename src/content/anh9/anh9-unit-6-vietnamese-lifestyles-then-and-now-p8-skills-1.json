@@ -17,6 +17,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "What was Viet Nam mainly in the past?",
+        "options": ["industrial country", "agricultural country", "technological country", "modern country"],
+        "correct": 1,
+        "explanation": "Viet Nam was mainly an agricultural country."
+      },
+      {
+        "type": "mcq",
+        "question": "Where did most people live in the past?",
+        "options": ["in cities", "in rural areas", "in factories", "abroad"],
+        "correct": 1,
+        "explanation": "Most people lived in rural areas."
+      },
+      {
+        "type": "mcq",
+        "question": "What did people do for entertainment in the past?",
+        "options": ["played video games", "folk games and festivals", "watched YouTube", "used social media"],
+        "correct": 1,
+        "explanation": "Entertainment meant folk games and traditional festivals."
+      },
+      {
+        "type": "mcq",
+        "question": "Why do many people feel stressed today?",
+        "options": ["slow pace of life", "fast pace of life", "too much free time", "too many holidays"],
+        "correct": 1,
+        "explanation": "Many people feel stressed because of the fast pace of life."
+      },
+      {
+        "type": "mcq",
+        "question": "What should we do to preserve our traditions?",
+        "options": ["forget the past", "find a balance between old and new", "only live in the past", "ignore modern life"],
+        "correct": 1,
+        "explanation": "We should find a balance between old and new."
+      },
+      {
+        "type": "mcq",
+        "question": "What is disappearing according to the passage?",
+        "options": ["modern buildings", "traditional values and customs", "shopping malls", "factories"],
+        "correct": 1,
+        "explanation": "Some traditional values and customs are disappearing."
+      },
+      {
+        "type": "mcq",
+        "question": "How did people travel in the past?",
+        "options": ["by motorbike", "by bicycle or walking", "by car", "by plane"],
+        "correct": 1,
+        "explanation": "People walked or rode bicycles because cars were rare."
+      },
+      {
+        "type": "mcq",
+        "question": "Young people today enjoy using _____.",
+        "options": ["oil lamps", "smartphones and social media", "folk games", "bicycles"],
+        "correct": 1,
+        "explanation": "Young people enjoy using smartphones and browsing social media."
+      },
+      {
+        "type": "mcq",
+        "question": "The passage says we should preserve our _____.",
+        "options": ["modern conveniences", "cultural heritage", "cars", "smartphones"],
+        "correct": 1,
+        "explanation": "We should preserve our cultural heritage."
+      },
+      {
+        "type": "mcq",
+        "question": "In the speaking section, which topic is NOT mentioned?",
+        "options": ["living places", "food recipes", "transportation", "entertainment"],
+        "correct": 1,
+        "explanation": "Food recipes are not mentioned in the speaking prompts."
+      }
+    ],
     "exercises": [
       {
         "id": "sk1-mcq1",

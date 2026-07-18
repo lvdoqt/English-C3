@@ -22,6 +22,18 @@
         }
       ]
     },
+    "practice": [
+      {"type":"mcq","question":"According to the theory, what is a 'career'?","options":["Một công việc tạm thời","Con đường nghề nghiệp dài hạn","Một sở thích","Một môn học"],"correct":1,"explanation":"'Career' là con đường nghề nghiệp dài hạn của một người, khác với 'job' là công việc cụ thể."},
+      {"type":"mcq","question":"What is the first step in the job application process?","options":["Phỏng vấn","Tìm kiếm công việc phù hợp","Nhận kết quả","Bắt đầu làm việc"],"correct":1,"explanation":"Bước đầu tiên là tìm kiếm công việc phù hợp, sau đó mới chuẩn bị CV và nộp đơn."},
+      {"type":"mcq","question":"What does 'qualification' mean?","options":["Kinh nghiệm làm việc","Bằng cấp và chứng chỉ","Kỹ năng mềm","Sở thích cá nhân"],"correct":1,"explanation":"'Qualification' là bằng cấp và chứng chỉ chứng minh năng lực của một người."},
+      {"type":"mcq","question":"What are 'soft skills'?","options":["Kỹ năng kỹ thuật","Kỹ năng giao tiếp và làm việc nhóm","Bằng cấp chuyên môn","Chương trình máy tính"],"correct":1,"explanation":"'Soft skills' là kỹ năng mềm như giao tiếp, làm việc nhóm và giải quyết vấn đề."},
+      {"type":"mcq","question":"Complete: 'After graduating, I need to _____ a suitable career.'","options":["choose","choosing","chose","chosen"],"correct":0,"explanation":"'Choose' là động từ nguyên thể sau 'need to', nghĩa là chọn lựa nghề nghiệp."},
+      {"type":"mcq","question":"What does 'CV' stand for?","options":["Career Vision","Curriculum Vitae","Company Value","Career Volunteer"],"correct":1,"explanation":"'CV' là viết tắt của 'Curriculum Vitae' - sơ yếu lý lịch."},
+      {"type":"mcq","question":"What should you prepare for a job application?","options":["Chỉ tên của bạn","CV và thư xin việc","Album ảnh","Nhật ký cá nhân"],"correct":1,"explanation":"Đơn xin việc cần có CV (sơ yếu lý lịch) và cover letter (thư xin việc)."},
+      {"type":"mcq","question":"What is an 'internship'?","options":["Công việc toàn thời gian","Thực tập tạm thời cho sinh viên","Kỳ nghỉ","Nghỉ hưu"],"correct":1,"explanation":"'Internship' là kỳ thực tập dành cho sinh viên để tích lũy kinh nghiệm."},
+      {"type":"mcq","question":"What does 'promotion' mean?","options":["Bị sa thải","Thăng chức lên vị trí cao hơn","Nghỉ việc","Bắt đầu làm việc"],"correct":1,"explanation":"'Promotion' là thăng chức, chuyển lên vị trí cao hơn trong công ty."},
+      {"type":"mcq","question":"Which is most important when choosing a career?","options":["Chỉ lương cao","Sở thích, kỹ năng và mục tiêu","Bạn bè làm gì","Chọn ngẫu nhiên"],"correct":1,"explanation":"Nên chọn nghề dựa trên sở thích, kỹ năng và mục tiêu cá nhân để có sự nghiệp bền vững."}
+    ],
     "exercises": [
       {
         "id": "p1-ex1",

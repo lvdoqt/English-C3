@@ -17,6 +17,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "What does 'fit' mean?",
+        "options": ["mệt mỏi", "cân đối, khỏe", "ốm yếu", "căng thẳng"],
+        "correct": 1,
+        "explanation": "fit = cân đối, khỏe mạnh."
+      },
+      {
+        "type": "mcq",
+        "question": "A _____ diet gives you all the nutrients you need.",
+        "options": ["junk", "fast", "balanced", "strict"],
+        "correct": 2,
+        "explanation": "balanced diet = chế độ ăn cân bằng."
+      },
+      {
+        "type": "mcq",
+        "question": "Which food contains a lot of protein?",
+        "options": ["meat", "candy", "soft drink", "chips"],
+        "correct": 0,
+        "explanation": "Meat is rich in protein."
+      },
+      {
+        "type": "mcq",
+        "question": "The word 'stress' means _____.",
+        "options": ["căng thẳng", "thư giãn", "vui vẻ", "bình tĩnh"],
+        "correct": 0,
+        "explanation": "stress = căng thẳng."
+      },
+      {
+        "type": "mcq",
+        "question": "Doing yoga helps you _____.",
+        "options": ["gain weight", "stay active and relaxed", "feel more stressed", "skip meals"],
+        "correct": 1,
+        "explanation": "Yoga helps you stay active and relaxed."
+      },
+      {
+        "type": "mcq",
+        "question": "Which is a healthy drink?",
+        "options": ["soft drink", "water", "energy drink", "coffee"],
+        "correct": 1,
+        "explanation": "Water is the healthiest drink."
+      },
+      {
+        "type": "mcq",
+        "question": "Feeling 'exhausted' means you are _____.",
+        "options": ["tràn đầy năng lượng", "kiệt sức", "khỏe mạnh", "vui vẻ"],
+        "correct": 1,
+        "explanation": "exhausted = kiệt sức."
+      },
+      {
+        "type": "mcq",
+        "question": "What is an example of 'junk food'?",
+        "options": ["apple", "french fries", "broccoli", "rice"],
+        "correct": 1,
+        "explanation": "French fries are junk food."
+      },
+      {
+        "type": "mcq",
+        "question": "The word 'meditation' means _____.",
+        "options": ["thiền", "chạy bộ", "tập tạ", "nhảy múa"],
+        "correct": 0,
+        "explanation": "meditation = thiền (tập trung tâm trí để thư giãn)."
+      },
+      {
+        "type": "mcq",
+        "question": "To 'stay positive' means to _____.",
+        "options": ["luôn lạc quan", "lo lắng", "căng thẳng", "buồn bã"],
+        "correct": 0,
+        "explanation": "stay positive = giữ thái độ lạc quan, tích cực."
+      }
+    ],
     "exercises": [
       {
         "id": "v-mcq1",

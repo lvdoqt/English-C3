@@ -23,6 +23,128 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "What does the word 'admire' mean in the context of the lesson?",
+        "options": [
+          "To hate someone",
+          "To respect and look up to someone",
+          "To ignore someone",
+          "To be jealous of someone"
+        ],
+        "correct": 1,
+        "explanation": "'Admire' (ngưỡng mộ) có nghĩa là tôn trọng và ngưỡng vọng ai đó."
+      },
+      {
+        "type": "mcq",
+        "question": "Which quality means 'sự quyết tâm' in Vietnamese?",
+        "options": [
+          "Compassion",
+          "Perseverance",
+          "Determination",
+          "Courage"
+        ],
+        "correct": 2,
+        "explanation": "'Determination' (sự quyết tâm) là phẩm chất thể hiện ý chí mạnh mẽ để đạt được mục tiêu."
+      },
+      {
+        "type": "mcq",
+        "question": "How many Nobel Prizes did Marie Curie win?",
+        "options": [
+          "One",
+          "Two",
+          "Three",
+          "Four"
+        ],
+        "correct": 1,
+        "explanation": "Marie Curie đã giành hai giải Nobel: Vật lý (1903) và Hóa học (1911)."
+      },
+      {
+        "type": "mcq",
+        "question": "What challenge did Marie Curie face as a woman in science?",
+        "options": [
+          "Lack of intelligence",
+          "Discrimination",
+          "Poor health",
+          "Lack of funding"
+        ],
+        "correct": 1,
+        "explanation": "Marie Curie phải đối mặt với sự phân biệt đối xử (discrimination) vì là phụ nữ trong lĩnh vực khoa học."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'remarkable' mean?",
+        "options": [
+          "Ordinary and common",
+          "Extraordinary and impressive",
+          "Boring and dull",
+          "Simple and easy"
+        ],
+        "correct": 1,
+        "explanation": "'Remarkable' (đáng chú ý, xuất sắc) nghĩa là đặc biệt và ấn tượng."
+      },
+      {
+        "type": "mcq",
+        "question": "What does Mai's story about Marie Curie inspire her to do?",
+        "options": [
+          "Give up on her dreams",
+          "Work hard and overcome obstacles",
+          "Become a scientist immediately",
+          "Move to France"
+        ],
+        "correct": 1,
+        "explanation": "Mai được truyền cảm hứng để làm việc chăm chỉ và vượt qua mọi trở ngại."
+      },
+      {
+        "type": "mcq",
+        "question": "Which word means 'sự cống hiến' in English?",
+        "options": [
+          "Determination",
+          "Perseverance",
+          "Dedication",
+          "Compassion"
+        ],
+        "correct": 2,
+        "explanation": "'Dedication' (sự cống hiến) là sự tận tụy và hi sinh cho công việc."
+      },
+      {
+        "type": "mcq",
+        "question": "What is the Vietnamese meaning of 'perseverance'?",
+        "options": [
+          "Lòng trắc ẩn",
+          "Sự kiên trì",
+          "Lòng dũng cảm",
+          "Sự quyết tâm"
+        ],
+        "correct": 1,
+        "explanation": "'Perseverance' (sự kiên trì) là khả năng tiếp tục cố gắng dù gặp khó khăn."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'inspire' mean?",
+        "options": [
+          "To discourage someone",
+          "To motivate someone to do something",
+          "To force someone to work",
+          "To ignore someone's efforts"
+        ],
+        "correct": 1,
+        "explanation": "'Inspire' (truyền cảm hứng) có nghĩa là thúc đẩy ai đó làm điều gì đó."
+      },
+      {
+        "type": "mcq",
+        "question": "Which quality is described as 'lòng dũng cảm'?",
+        "options": [
+          "Compassion",
+          "Determination",
+          "Courage",
+          "Dedication"
+        ],
+        "correct": 2,
+        "explanation": "'Courage' (lòng dũng cảm) là khả năng đối mặt với nguy hiểm, khó khăn."
+      }
+    ],
     "exercises": [
       {
         "id": "p1-ex1",

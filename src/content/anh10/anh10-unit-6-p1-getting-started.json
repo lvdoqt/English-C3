@@ -23,6 +23,128 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Từ 'admire' trong bài đối thoại có nghĩa là gì?",
+        "options": [
+          "Ghét bỏ",
+          "Ngưỡng mộ, khâm phục",
+          "Thờ ơ",
+          "Lãng quên"
+        ],
+        "correct": 1,
+        "explanation": "'Admire' nghĩa là ngưỡng mộ, khâm phục ai đó vì phẩm chất hoặc thành tựu của họ."
+      },
+      {
+        "type": "mcq",
+        "question": "Marie Curie đã giành được giải Nobel trong những lĩnh vực nào?",
+        "options": [
+          "Vật lý và Hóa học",
+          "Toán học và Vật lý",
+          "Sinh học và Hóa học",
+          "Hóa học và Y học"
+        ],
+        "correct": 0,
+        "explanation": "Marie Curie giành giải Nobel Vật lý năm 1903 và Nobel Hóa học năm 1911."
+      },
+      {
+        "type": "mcq",
+        "question": "Marie Curie phải đối mặt với thách thức gì khi theo đuổi khoa học?",
+        "options": [
+          "Thiếu tiền",
+          "Phân biệt đối xử vì là phụ nữ",
+          "Không có tài năng",
+          "Bị gia đình phản đối"
+        ],
+        "correct": 1,
+        "explanation": "Là phụ nữ trong lĩnh vực khoa học thế kỷ 19, bà phải đối mặt với sự phân biệt đối xử nặng nề."
+      },
+      {
+        "type": "mcq",
+        "question": "Từ nào sau đây đồng nghĩa với 'inspire'?",
+        "options": [
+          "Discourage",
+          "Motivate",
+          "Ignore",
+          "Forbid"
+        ],
+        "correct": 1,
+        "explanation": "'Inspire' (truyền cảm hứng) đồng nghĩa với 'motivate' (động viên, thúc đẩy)."
+      },
+      {
+        "type": "mcq",
+        "question": "Trong đoạn hội thoại, Mai đang đọc gì?",
+        "options": [
+          "Một cuốn tiểu thuyết",
+          "Tiểu sử của Marie Curie",
+          "Sách giáo khoa Vật lý",
+          "Một bài báo khoa học"
+        ],
+        "correct": 1,
+        "explanation": "Mai nói: 'I'm reading her biography for my project.' (Tôi đang đọc tiểu sử của bà ấy cho dự án của tôi.)"
+      },
+      {
+        "type": "mcq",
+        "question": "Từ 'discrimination' trong bài có nghĩa là gì?",
+        "options": [
+          "Sự bình đẳng",
+          "Sự phân biệt đối xử",
+          "Sự công bằng",
+          "Sự tôn trọng"
+        ],
+        "correct": 1,
+        "explanation": "'Discrimination' là sự phân biệt đối xử, đối xử không công bằng dựa trên giới tính, chủng tộc, v.v."
+      },
+      {
+        "type": "mcq",
+        "question": "Câu nào sau đây dùng đúng từ 'overcome'?",
+        "options": [
+          "She overcome many difficulties.",
+          "She overcame many difficulties.",
+          "She overcoming many difficulties.",
+          "She overcomed many difficulties."
+        ],
+        "correct": 1,
+        "explanation": "'Overcame' là dạng quá khứ của 'overcome'. Câu đúng: 'She overcame many difficulties.'"
+      },
+      {
+        "type": "mcq",
+        "question": "Phẩm chất nào sau đây KHÔNG phải là phẩm chất đáng ngưỡng mộ?",
+        "options": [
+          "Determination (quyết tâm)",
+          "Perseverance (kiên trì)",
+          "Arrogance (kiêu ngạo)",
+          "Compassion (lòng trắc ẩn)"
+        ],
+        "correct": 2,
+        "explanation": "Arrogance (kiêu ngạo) là phẩm chất tiêu cực, không đáng ngưỡng mộ."
+      },
+      {
+        "type": "mcq",
+        "question": "Marie Curie là người phụ nữ đầu tiên làm điều gì?",
+        "options": [
+          "Trở thành giáo sư đại học",
+          "Giành giải Nobel",
+          "Du học Paris",
+          "Phát hiện ra nguyên tố phóng xạ"
+        ],
+        "correct": 1,
+        "explanation": "Marie Curie là người phụ nữ đầu tiên trên thế giới giành giải Nobel."
+      },
+      {
+        "type": "mcq",
+        "question": "Từ 'remarkable' trong câu 'This is remarkable!' có nghĩa gần nhất với từ nào?",
+        "options": [
+          "Ordinary",
+          "Outstanding",
+          "Terrible",
+          "Boring"
+        ],
+        "correct": 1,
+        "explanation": "'Remarkable' (xuất sắc, đáng chú ý) gần nghĩa với 'outstanding' (nổi bật, xuất sắc)."
+      }
+    ],
     "exercises": [
       {
         "id": "p1-ex1",

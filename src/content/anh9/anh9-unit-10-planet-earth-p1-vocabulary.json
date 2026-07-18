@@ -17,6 +17,127 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Which word means 'hành tinh'?",
+        "options": [
+          "planet",
+          "atmosphere",
+          "climate",
+          "ecosystem"
+        ],
+        "correct": 0,
+        "explanation": "Planet = hành tinh (Trái Đất là một hành tinh)."
+      },
+      {
+        "type": "mcq",
+        "question": "The layer of gases surrounding the Earth is called the _____.",
+        "options": [
+          "ecosystem",
+          "atmosphere",
+          "climate",
+          "biodiversity"
+        ],
+        "correct": 1,
+        "explanation": "Atmosphere = khí quyển, lớp khí bao quanh Trái Đất."
+      },
+      {
+        "type": "mcq",
+        "question": "'Deforestation' means _____ in Vietnamese.",
+        "options": [
+          "trồng rừng",
+          "bảo vệ rừng",
+          "phá rừng",
+          "tái trồng rừng"
+        ],
+        "correct": 2,
+        "explanation": "Deforestation = phá rừng, gây mất môi trường sống của nhiều loài."
+      },
+      {
+        "type": "mcq",
+        "question": "Which is a renewable energy source?",
+        "options": [
+          "coal",
+          "natural gas",
+          "solar power",
+          "oil"
+        ],
+        "correct": 2,
+        "explanation": "Solar power (năng lượng mặt trời) là nguồn năng lượng tái tạo."
+      },
+      {
+        "type": "mcq",
+        "question": "The word 'pollution' has stress on which syllable?",
+        "options": [
+          "First",
+          "Second",
+          "Third"
+        ],
+        "correct": 1,
+        "explanation": "Pollution → pol<strong>LU</strong>tion, trọng âm rơi vào âm tiết thứ hai."
+      },
+      {
+        "type": "mcq",
+        "question": "'Conservation' means _____.",
+        "options": [
+          "ô nhiễm",
+          "bảo tồn",
+          "phá hủy",
+          "khí hậu"
+        ],
+        "correct": 1,
+        "explanation": "Conservation = bảo tồn (ví dụ: wildlife conservation bảo tồn động vật hoang dã)."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'global warming' cause?",
+        "options": [
+          "lower temperatures",
+          "sea levels to rise",
+          "more forests",
+          "cleaner air"
+        ],
+        "correct": 1,
+        "explanation": "Global warming (sự nóng lên toàn cầu) làm mực nước biển dâng cao."
+      },
+      {
+        "type": "mcq",
+        "question": "'Ecosystem' is a community of _____ interacting with their environment.",
+        "options": [
+          "humans only",
+          "living organisms",
+          "machines",
+          "buildings"
+        ],
+        "correct": 1,
+        "explanation": "Ecosystem = hệ sinh thái, bao gồm các sinh vật sống và môi trường xung quanh."
+      },
+      {
+        "type": "mcq",
+        "question": "The word 'biodiversity' has _____ syllables.",
+        "options": [
+          "Four",
+          "Five",
+          "Six",
+          "Seven"
+        ],
+        "correct": 2,
+        "explanation": "Biodiversity có 6 âm tiết: bi-o-di-ver-si-ty."
+      },
+      {
+        "type": "mcq",
+        "question": "'Preserve' is closest in meaning to _____.",
+        "options": [
+          "destroy",
+          "protect and keep",
+          "pollute",
+          "waste"
+        ],
+        "correct": 1,
+        "explanation": "Preserve = gìn giữ, bảo vệ, gần nghĩa với protect and keep."
+      }
+    ],
     "exercises": [
       {
         "id": "p1-mcq1",

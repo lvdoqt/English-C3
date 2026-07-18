@@ -27,6 +27,128 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Where was Marie Curie born according to the reading text?",
+        "options": [
+          "Paris, France",
+          "Warsaw, Poland",
+          "London, England",
+          "Berlin, Germany"
+        ],
+        "correct": 1,
+        "explanation": "Bài đọc nói rõ: 'Marie Curie was born Maria Sklodowska in Warsaw, Poland.'"
+      },
+      {
+        "type": "mcq",
+        "question": "Why did Marie Curie move to Paris in 1891?",
+        "options": [
+          "To get married to Pierre Curie",
+          "To study physics and mathematics at the Sorbonne",
+          "To work as a laboratory assistant",
+          "To escape political problems in Poland"
+        ],
+        "correct": 1,
+        "explanation": "Bài đọc: 'Marie moved to Paris to study physics and mathematics at the Sorbonne University.'"
+      },
+      {
+        "type": "mcq",
+        "question": "What did Marie and Pierre Curie discover in 1898?",
+        "options": [
+          "X-rays and uranium",
+          "Polonium and radium",
+          "Electricity and magnetism",
+          "Penicillin and vaccines"
+        ],
+        "correct": 1,
+        "explanation": "Bài đọc: 'the Curies discovered two new radioactive elements: polonium and radium.'"
+      },
+      {
+        "type": "mcq",
+        "question": "Where was Apple founded according to the Steve Jobs passage?",
+        "options": [
+          "In a university dormitory",
+          "In Jobs' parents' garage",
+          "In a rented office building",
+          "In a computer store"
+        ],
+        "correct": 1,
+        "explanation": "Bài đọc: 'Jobs and Steve Wozniak founded Apple in Jobs' parents' garage.'"
+      },
+      {
+        "type": "mcq",
+        "question": "How long was Nelson Mandela imprisoned?",
+        "options": [
+          "17 years",
+          "20 years",
+          "27 years",
+          "30 years"
+        ],
+        "correct": 2,
+        "explanation": "Bài đọc: 'Mandela spent 27 years in prison, mostly on Robben Island.'"
+      },
+      {
+        "type": "mcq",
+        "question": "Which reading skill involves looking for specific information quickly?",
+        "options": [
+          "Skimming",
+          "Scanning",
+          "Inferring meaning",
+          "Predicting content"
+        ],
+        "correct": 1,
+        "explanation": "Scanning là kỹ năng đọc lướt để tìm thông tin cụ thể như ngày tháng, tên riêng."
+      },
+      {
+        "type": "mcq",
+        "question": "What happened to Steve Jobs in 1985?",
+        "options": [
+          "He co-founded Apple Inc.",
+          "He was fired from Apple after a power struggle",
+          "He delivered his famous Stanford speech",
+          "He invented the first iPhone"
+        ],
+        "correct": 1,
+        "explanation": "Bài đọc: 'He was fired from Apple in 1985 but returned in 1997 to save the struggling company.'"
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'exceptional' mean in the reading text?",
+        "options": [
+          "Average and ordinary",
+          "Outstanding and extraordinary",
+          "Difficult and complicated",
+          "Common and usual"
+        ],
+        "correct": 1,
+        "explanation": "'Exceptional' nghĩa là xuất sắc, đặc biệt, vượt trội so với bình thường."
+      },
+      {
+        "type": "mcq",
+        "question": "When did Nelson Mandela become president of South Africa?",
+        "options": [
+          "1990",
+          "1993",
+          "1994",
+          "1999"
+        ],
+        "correct": 2,
+        "explanation": "Bài đọc: 'In South Africa's first democratic elections, Mandela was elected president in 1994.'"
+      },
+      {
+        "type": "mcq",
+        "question": "What is the main purpose of the Marie Curie reading passage?",
+        "options": [
+          "To explain how radioactivity works",
+          "To describe Marie Curie's life and achievements in science",
+          "To compare male and female scientists",
+          "To discuss the history of Nobel Prizes"
+        ],
+        "correct": 1,
+        "explanation": "Mục đích chính của bài đọc là giới thiệu cuộc đời và thành tựu của Marie Curie."
+      }
+    ],
     "exercises": [
       {
         "id": "p4-ex1",

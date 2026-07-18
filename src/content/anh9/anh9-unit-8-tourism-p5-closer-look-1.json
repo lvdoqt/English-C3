@@ -13,6 +13,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "What does 'go backpacking' mean?",
+        "options": ["đi du thuyền", "du lịch ba lô", "ở khu nghỉ dưỡng", "đi bộ đường dài"],
+        "correct": 1,
+        "explanation": "go backpacking = du lịch ba lô."
+      },
+      {
+        "type": "mcq",
+        "question": "The word 'economic' has stress on which syllable?",
+        "options": ["First", "Second", "Third", "Fourth"],
+        "correct": 2,
+        "explanation": "economic → e.co.NO.mic, trọng âm rơi vào âm tiết thứ ba."
+      },
+      {
+        "type": "mcq",
+        "question": "Which phrase means 'thử ẩm thực địa phương'?",
+        "options": ["travel abroad", "stay at a resort", "try local cuisine", "take a guided tour"],
+        "correct": 2,
+        "explanation": "try local cuisine = thử ẩm thực địa phương."
+      },
+      {
+        "type": "mcq",
+        "question": "Words ending with '-ic' usually have stress on the _____ syllable from the end.",
+        "options": ["first", "second", "third", "last"],
+        "correct": 1,
+        "explanation": "Hậu tố -ic: trọng âm rơi vào âm tiết liền trước nó."
+      },
+      {
+        "type": "mcq",
+        "question": "Which phrase means 'đi du thuyền'?",
+        "options": ["go on a cruise", "go backpacking", "stay at a resort", "travel abroad"],
+        "correct": 0,
+        "explanation": "go on a cruise = đi du thuyền."
+      },
+      {
+        "type": "mcq",
+        "question": "The word 'scenic' has stress on which syllable?",
+        "options": ["First", "Second", "Third", "Fourth"],
+        "correct": 0,
+        "explanation": "scenic → SCENic, trọng âm rơi vào âm tiết thứ nhất."
+      },
+      {
+        "type": "mcq",
+        "question": "Which activity involves staying at a luxury vacation property?",
+        "options": ["go backpacking", "stay at a resort", "go sightseeing", "take a guided tour"],
+        "correct": 1,
+        "explanation": "stay at a resort = ở khu nghỉ dưỡng cao cấp."
+      },
+      {
+        "type": "mcq",
+        "question": "Which word has the suffix '-tion'?",
+        "options": ["scenic", "economic", "destination", "tourist"],
+        "correct": 2,
+        "explanation": "destination kết thúc bằng -tion, trọng âm rơi vào -NA-."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'travel abroad' mean?",
+        "options": ["đi du lịch trong nước", "đi du lịch nước ngoài", "đi công tác", "đi học"],
+        "correct": 1,
+        "explanation": "travel abroad = du lịch nước ngoài."
+      },
+      {
+        "type": "mcq",
+        "question": "Which word means 'điểm đến'?",
+        "options": ["attraction", "destination", "accommodation", "transportation"],
+        "correct": 1,
+        "explanation": "destination = điểm đến."
+      }
+    ],
     "exercises": [
       {
         "id": "cl1-mcq1",

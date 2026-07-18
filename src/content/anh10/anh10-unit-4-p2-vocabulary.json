@@ -23,6 +23,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "What does 'achievement' mean?",
+        "options": ["Thất bại", "Thành tựu", "Khó khăn", "Mục tiêu"],
+        "correct": 1,
+        "explanation": "'Achievement' nghĩa là thành tựu, điều đạt được."
+      },
+      {
+        "type": "mcq",
+        "question": "A 'pioneer' is someone who _____.",
+        "options": ["Follows others", "Is first to do something", "Gives up easily", "Avoids challenges"],
+        "correct": 1,
+        "explanation": "'Pioneer' là người tiên phong, người đầu tiên làm điều gì đó."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'legacy' mean?",
+        "options": ["Di sản", "Quà tặng", "Món nợ", "Công việc"],
+        "correct": 0,
+        "explanation": "'Legacy' nghĩa là di sản, những gì để lại cho thế hệ sau."
+      },
+      {
+        "type": "mcq",
+        "question": "Which word is closest in meaning to 'devoted'?",
+        "options": ["Lazy", "Dedicated", "Careless", "Selfish"],
+        "correct": 1,
+        "explanation": "'Devoted' có nghĩa là tận tụy, tương đương với 'dedicated'."
+      },
+      {
+        "type": "mcq",
+        "question": "A 'visionary' leader is someone who _____.",
+        "options": ["Lives in the past", "Has forward-thinking vision", "Ignores the future", "Avoids change"],
+        "correct": 1,
+        "explanation": "'Visionary' nghĩa là có tầm nhìn xa, nhìn thấy trước tương lai."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'influential' mean?",
+        "options": ["Có ảnh hưởng", "Yếu đuối", "Vô dụng", "Bình thường"],
+        "correct": 0,
+        "explanation": "'Influential' nghĩa là có ảnh hưởng lớn."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: 'She was _____ to succeed despite many obstacles.'",
+        "options": ["determine", "determined", "determination", "determining"],
+        "correct": 1,
+        "explanation": "'Determined' (tính từ) nghĩa là quyết tâm, phù hợp trong câu này."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'contribution' mean?",
+        "options": ["Sự đóng góp", "Sự phá hủy", "Sự im lặng", "Sự lãng phí"],
+        "correct": 0,
+        "explanation": "'Contribution' nghĩa là sự đóng góp."
+      },
+      {
+        "type": "mcq",
+        "question": "What part of speech is 'determined'?",
+        "options": ["Noun", "Verb", "Adjective", "Adverb"],
+        "correct": 2,
+        "explanation": "'Determined' là tính từ (adjective) chỉ phẩm chất."
+      },
+      {
+        "type": "mcq",
+        "question": "Which word best describes Steve Jobs as a technology leader?",
+        "options": ["Visionary", "Lazy", "Ordinary", "Forgetful"],
+        "correct": 0,
+        "explanation": "Steve Jobs là một nhà lãnh đạo có tầm nhìn xa (visionary) trong công nghệ."
+      }
+    ],
     "exercises": [
       {
         "id": "p2-ex1",

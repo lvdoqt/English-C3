@@ -27,6 +27,128 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Khi viết tiểu sử về người đã mất, thì nào được sử dụng chủ yếu?",
+        "options": [
+          "Present Simple",
+          "Past Simple",
+          "Future Simple",
+          "Present Perfect"
+        ],
+        "correct": 1,
+        "explanation": "Past Simple là thì chính khi viết tiểu sử về người đã qua đời."
+      },
+      {
+        "type": "mcq",
+        "question": "Cấu trúc đúng của một bài viết tiểu sử gồm những phần nào?",
+        "options": [
+          "Mở bài, thân bài, kết bài",
+          "Chỉ có thân bài",
+          "Chỉ có mở bài và kết bài",
+          "Mở bài và thân bài"
+        ],
+        "correct": 0,
+        "explanation": "Bài viết tiểu sử cần có đủ 3 phần: mở bài (giới thiệu), thân bài (nội dung chính), kết bài (di sản)."
+      },
+      {
+        "type": "mcq",
+        "question": "Từ nối nào thể hiện sự tương phản (contrast)?",
+        "options": [
+          "Moreover",
+          "However",
+          "Furthermore",
+          "Additionally"
+        ],
+        "correct": 1,
+        "explanation": "'However' (tuy nhiên) được dùng để nối hai ý tương phản, đối lập nhau."
+      },
+      {
+        "type": "mcq",
+        "question": "Hoàn thành: 'Marie Curie _____ in Poland in 1867.'",
+        "options": [
+          "is born",
+          "was born",
+          "has born",
+          "were born"
+        ],
+        "correct": 1,
+        "explanation": "'Was born' (được sinh ra) là cấu trúc đúng ở thì quá khứ đơn."
+      },
+      {
+        "type": "mcq",
+        "question": "Cụm từ nào phù hợp để mô tả thành tựu của ai đó?",
+        "options": [
+          "He failed completely",
+          "He made significant contributions to",
+          "He avoided responsibilities",
+          "He gave up easily"
+        ],
+        "correct": 1,
+        "explanation": "'Made significant contributions to' (có những đóng góp quan trọng) là cách nói tích cực về thành tựu."
+      },
+      {
+        "type": "mcq",
+        "question": "Trong kết bài của một bài tiểu sử, bạn nên đề cập đến điều gì?",
+        "options": [
+          "Thông tin mới chưa nói đến",
+          "Di sản và ảnh hưởng của người đó",
+          "Chỉ ý kiến cá nhân",
+          "Những sự kiện không liên quan"
+        ],
+        "correct": 1,
+        "explanation": "Kết bài nên tóm tắt di sản, ảnh hưởng lâu dài và tầm quan trọng của người đó."
+      },
+      {
+        "type": "mcq",
+        "question": "Từ nối nào dùng để thêm thông tin trong bài viết?",
+        "options": [
+          "However",
+          "Moreover",
+          "Therefore",
+          "Although"
+        ],
+        "correct": 1,
+        "explanation": "'Moreover' (hơn nữa, ngoài ra) được dùng để bổ sung thêm thông tin."
+      },
+      {
+        "type": "mcq",
+        "question": "Cụm từ 'Despite facing many challenges' có cấu trúc đúng không?",
+        "options": [
+          "Đúng, 'Despite' + V-ing",
+          "Sai, phải là 'Despite of' + V-ing",
+          "Sai, phải là 'Despite to' + V",
+          "Sai, phải là 'Although' + V-ing"
+        ],
+        "correct": 0,
+        "explanation": "'Despite' + V-ing/cụm danh từ là cấu trúc đúng, nghĩa là 'mặc dù phải đối mặt với...'"
+      },
+      {
+        "type": "mcq",
+        "question": "Tính từ nào phù hợp để mô tả một nhà khoa học xuất sắc?",
+        "options": [
+          "Ordinary",
+          "Remarkable",
+          "Forgettable",
+          "Average"
+        ],
+        "correct": 1,
+        "explanation": "'Remarkable' (xuất sắc, đáng chú ý) là tính từ phù hợp để khen ngợi thành tựu."
+      },
+      {
+        "type": "mcq",
+        "question": "Thứ tự đúng của các phần trong thân bài tiểu sử là gì?",
+        "options": [
+          "Thành tựu → Thời thơ ấu → Thử thách",
+          "Thời thơ ấu → Thành tựu → Thử thách",
+          "Thử thách → Thành tựu → Thời thơ ấu",
+          "Thành tựu → Thử thách → Thời thơ ấu"
+        ],
+        "correct": 1,
+        "explanation": "Thân bài nên theo trình tự thời gian: thời thơ ấu → sự nghiệp/thành tựu → thử thách đã vượt qua."
+      }
+    ],
     "exercises": [
       {
         "id": "p7-ex1",

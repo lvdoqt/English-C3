@@ -17,6 +17,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "If you eat well, you _____ stay healthy.",
+        "options": ["can", "will can", "could", "cans"],
+        "correct": 0,
+        "explanation": "can + V = có thể (khả năng)."
+      },
+      {
+        "type": "mcq",
+        "question": "If you want to be strong, you _____ exercise regularly.",
+        "options": ["can", "may", "should", "might"],
+        "correct": 2,
+        "explanation": "should = nên (lời khuyên)."
+      },
+      {
+        "type": "mcq",
+        "question": "Unless you drink enough water, you _____ get dehydrated.",
+        "options": ["can", "may", "should", "must"],
+        "correct": 1,
+        "explanation": "Unless = If not; may = có thể."
+      },
+      {
+        "type": "mcq",
+        "question": "If you feel dizzy, you _____ sit down and rest.",
+        "options": ["can", "may", "should", "might"],
+        "correct": 2,
+        "explanation": "should = nên (lời khuyên)."
+      },
+      {
+        "type": "mcq",
+        "question": "If you have a fever, you _____ see a doctor.",
+        "options": ["can", "may", "should", "must"],
+        "correct": 3,
+        "explanation": "must = phải (bắt buộc)."
+      },
+      {
+        "type": "mcq",
+        "question": "Unless you rest, you _____ not recover quickly.",
+        "options": ["can", "will", "should", "must"],
+        "correct": 1,
+        "explanation": "Unless = If not; will not = sẽ không."
+      },
+      {
+        "type": "mcq",
+        "question": "If you eat too much sugar, you _____ develop health problems.",
+        "options": ["can", "may", "should", "must"],
+        "correct": 1,
+        "explanation": "may = có thể (không chắc chắn)."
+      },
+      {
+        "type": "mcq",
+        "question": "If you want to concentrate better, you _____ get enough sleep.",
+        "options": ["can", "may", "should", "might"],
+        "correct": 2,
+        "explanation": "should = nên (lời khuyên)."
+      },
+      {
+        "type": "mcq",
+        "question": "If you stay positive, you _____ overcome any challenge.",
+        "options": ["can", "may", "should", "must"],
+        "correct": 0,
+        "explanation": "can = có thể (khả năng)."
+      },
+      {
+        "type": "mcq",
+        "question": "Unless you change your habits, you _____ not get better.",
+        "options": ["can", "will", "should", "must"],
+        "correct": 1,
+        "explanation": "Unless = If not; will not = sẽ không."
+      }
+    ],
     "exercises": [
       {
         "id": "gr-mcq1",

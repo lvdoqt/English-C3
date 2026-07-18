@@ -23,6 +23,128 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "What is Mai reading about in the dialogue?",
+        "options": [
+          "Steve Jobs' biography",
+          "Nelson Mandela's biography",
+          "Marie Curie's biography",
+          "Albert Einstein's biography"
+        ],
+        "correct": 2,
+        "explanation": "Trong đoạn hội thoại, Mai nói: 'I'm reading her biography for my project' - cô ấy đang đọc về Marie Curie."
+      },
+      {
+        "type": "mcq",
+        "question": "What does Nam admire about Marie Curie?",
+        "options": [
+          "Her wealth and fame",
+          "Her dedication to science",
+          "Her physical appearance",
+          "Her political power"
+        ],
+        "correct": 1,
+        "explanation": "Nam nói: 'I really admire her dedication to science' - Nam ngưỡng mộ sự cống hiến của bà cho khoa học."
+      },
+      {
+        "type": "mcq",
+        "question": "What challenge did Marie Curie face according to the dialogue?",
+        "options": [
+          "She was too young to study",
+          "She faced discrimination as a woman in science",
+          "She didn't have enough money",
+          "She lacked educational qualifications"
+        ],
+        "correct": 1,
+        "explanation": "Mai nói: 'Despite facing discrimination as a woman in science, she never gave up on her dreams.'"
+      },
+      {
+        "type": "mcq",
+        "question": "How many Nobel Prizes did Marie Curie win?",
+        "options": [
+          "One",
+          "Two",
+          "Three",
+          "Four"
+        ],
+        "correct": 1,
+        "explanation": "Marie Curie giành 2 giải Nobel: Vật lý (1903) và Hóa học (1911)."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'admire' mean in Vietnamese?",
+        "options": [
+          "Khinh thường",
+          "Ngưỡng mộ",
+          "Phớt lờ",
+          "Lãng quên"
+        ],
+        "correct": 1,
+        "explanation": "'Admire' nghĩa là ngưỡng mộ, tôn trọng ai đó vì phẩm chất hoặc thành tựu của họ."
+      },
+      {
+        "type": "mcq",
+        "question": "Which quality is NOT listed in the warm-up discussion about admirable people?",
+        "options": [
+          "Determination",
+          "Perseverance",
+          "Arrogance",
+          "Compassion"
+        ],
+        "correct": 2,
+        "explanation": "Arrogance (sự kiêu ngạo) là phẩm chất tiêu cực và không được liệt kê trong phần thảo luận."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: 'Her story really _____ me to work hard.'",
+        "options": [
+          "inspire",
+          "inspires",
+          "inspiring",
+          "inspired"
+        ],
+        "correct": 1,
+        "explanation": "'Inspires' (hiện tại đơn, ngôi thứ 3 số ít) phù hợp với chủ ngữ 'Her story'."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'perseverance' mean?",
+        "options": [
+          "Bỏ cuộc dễ dàng",
+          "Sự kiên trì vượt qua khó khăn",
+          "Trốn tránh thử thách",
+          "Sự lười biếng"
+        ],
+        "correct": 1,
+        "explanation": "'Perseverance' nghĩa là sự kiên trì, tiếp tục cố gắng bất chấp khó khăn."
+      },
+      {
+        "type": "mcq",
+        "question": "Choose the correct word: 'Despite facing _____, she never gave up.'",
+        "options": [
+          "discrimination",
+          "discriminate",
+          "discriminating",
+          "discriminated"
+        ],
+        "correct": 0,
+        "explanation": "'Discrimination' (danh từ) nghĩa là sự phân biệt đối xử, là từ đúng trong câu."
+      },
+      {
+        "type": "mcq",
+        "question": "What is the main message of the dialogue?",
+        "options": [
+          "Science is easy to study",
+          "Great people overcome obstacles to achieve success",
+          "Money is the key to success",
+          "Everyone should become a scientist"
+        ],
+        "correct": 1,
+        "explanation": "Đoạn hội thoại nhấn mạnh rằng những người vĩ đại vượt qua khó khăn để đạt được thành công."
+      }
+    ],
     "exercises": [
       {
         "id": "p1-ex1",

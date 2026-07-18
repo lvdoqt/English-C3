@@ -13,6 +13,128 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Which of the following is NOT an environmental issue?",
+        "options": [
+          "global warming",
+          "deforestation",
+          "mathematics",
+          "pollution"
+        ],
+        "correct": 2,
+        "explanation": "Mathematics (toán học) không phải là vấn đề môi trường."
+      },
+      {
+        "type": "mcq",
+        "question": "The Amazon rainforest, _____ is the largest rainforest, is often called the 'lungs of the Earth'.",
+        "options": [
+          "who",
+          "which",
+          "that",
+          "where"
+        ],
+        "correct": 1,
+        "explanation": "Non-defining: which cho vật (the Amazon rainforest)."
+      },
+      {
+        "type": "mcq",
+        "question": "'Reduce' means _____ in Vietnamese.",
+        "options": [
+          "tăng lên",
+          "giảm bớt",
+          "tái chế",
+          "phá hủy"
+        ],
+        "correct": 1,
+        "explanation": "Reduce = giảm bớt (Reduce, Reuse, Recycle)."
+      },
+      {
+        "type": "mcq",
+        "question": "Which relative pronoun is used for places in non-defining clauses?",
+        "options": [
+          "who",
+          "which",
+          "whose",
+          "where"
+        ],
+        "correct": 3,
+        "explanation": "Where được dùng cho nơi chốn (Ha Long Bay, where I visited last year...)."
+      },
+      {
+        "type": "mcq",
+        "question": "'Preserve' is similar in meaning to _____.",
+        "options": [
+          "destroy",
+          "protect",
+          "pollute",
+          "ignore"
+        ],
+        "correct": 1,
+        "explanation": "Preserve = bảo vệ, gìn giữ, gần nghĩa với protect."
+      },
+      {
+        "type": "mcq",
+        "question": "What does a non-defining relative clause NOT use?",
+        "options": [
+          "commas",
+          "'that'",
+          "relative pronouns",
+          "extra information"
+        ],
+        "correct": 1,
+        "explanation": "Non-defining clauses không bao giờ được dùng 'that'."
+      },
+      {
+        "type": "mcq",
+        "question": "'Biodiversity' refers to _____.",
+        "options": [
+          "sự ô nhiễm",
+          "sự đa dạng sinh học",
+          "sự nóng lên toàn cầu",
+          "sự phá rừng"
+        ],
+        "correct": 1,
+        "explanation": "Biodiversity = đa dạng sinh học (sự phong phú của các loài)."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: '2010, _____ I started primary school, was a memorable year.'",
+        "options": [
+          "who",
+          "which",
+          "when",
+          "where"
+        ],
+        "correct": 2,
+        "explanation": "When = thời gian (2010)."
+      },
+      {
+        "type": "mcq",
+        "question": "'Fossil fuels' include coal, oil, and _____.",
+        "options": [
+          "solar power",
+          "natural gas",
+          "wind energy",
+          "hydro power"
+        ],
+        "correct": 1,
+        "explanation": "Fossil fuels (nhiên liệu hóa thạch) gồm coal, oil, và natural gas."
+      },
+      {
+        "type": "mcq",
+        "question": "Which sentence has a non-defining relative clause?",
+        "options": [
+          "The student who studies hard will pass.",
+          "The house that I live in is old.",
+          "My grandmother, who is 80, still walks every day.",
+          "The book which I bought is expensive."
+        ],
+        "correct": 2,
+        "explanation": "'My grandmother, who is 80, still walks every day' có dấu phẩy → non-defining."
+      }
+    ],
     "exercises": [
       {
         "id": "p10-mcq1",

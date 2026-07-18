@@ -26,6 +26,138 @@
         }
       ]
     },
+    "practice": [
+      {
+        "id": "p7-practice-1",
+        "type": "mcq",
+        "question": "What should a good headline be?",
+        "options": [
+          "Long and boring",
+          "Short and catchy",
+          "Confusing",
+          "Random"
+        ],
+        "correct": 1,
+        "explanation": "Tiêu đề nên ngắn gọn và thu hút."
+      },
+      {
+        "id": "p7-practice-2",
+        "type": "mcq",
+        "question": "What should the lead paragraph of a news article answer?",
+        "options": [
+          "Only one question",
+          "Who, What, When, Where, Why, How",
+          "Random information",
+          "Nothing important"
+        ],
+        "correct": 1,
+        "explanation": "Đoạn mở đầu nên trả lời các câu hỏi: Who, What, When, Where, Why, How."
+      },
+      {
+        "id": "p7-practice-3",
+        "type": "mcq",
+        "question": "Which linking word shows addition?",
+        "options": [
+          "However",
+          "Moreover",
+          "Although",
+          "But"
+        ],
+        "correct": 1,
+        "explanation": "'Moreover' (hơn nữa) dùng để thêm thông tin."
+      },
+      {
+        "id": "p7-practice-4",
+        "type": "mcq",
+        "question": "Which linking word shows result?",
+        "options": [
+          "Although",
+          "However",
+          "Therefore",
+          "Moreover"
+        ],
+        "correct": 2,
+        "explanation": "'Therefore' (do đó) thể hiện kết quả."
+      },
+      {
+        "id": "p7-practice-5",
+        "type": "mcq",
+        "question": "What voice should headlines use?",
+        "options": [
+          "Passive voice",
+          "Active voice",
+          "No verbs",
+          "Complex sentences"
+        ],
+        "correct": 1,
+        "explanation": "Tiêu đề nên dùng thể chủ động (active voice) để thu hút."
+      },
+      {
+        "id": "p7-practice-6",
+        "type": "mcq",
+        "question": "How should you quote an expert in an article?",
+        "options": [
+          "Make up quotes",
+          "Use 'According to Dr. Smith, ...'",
+          "Don't quote anyone",
+          "Copy without attribution"
+        ],
+        "correct": 1,
+        "explanation": "Nên dùng 'According to...' để trích dẫn chuyên gia đúng cách."
+      },
+      {
+        "id": "p7-practice-7",
+        "type": "mcq",
+        "question": "What should body paragraphs include?",
+        "options": [
+          "Only one sentence",
+          "Details, examples, and evidence",
+          "Only opinions",
+          "Random words"
+        ],
+        "correct": 1,
+        "explanation": "Đoạn thân bài cần chi tiết, ví dụ và bằng chứng."
+      },
+      {
+        "id": "p7-practice-8",
+        "type": "mcq",
+        "question": "What is the purpose of a conclusion in a news article?",
+        "options": [
+          "Introduce new topics",
+          "Summarize key points and discuss implications",
+          "Write examples only",
+          "Ask many questions"
+        ],
+        "correct": 1,
+        "explanation": "Kết bài tóm tắt điểm chính và thảo luận ý nghĩa."
+      },
+      {
+        "id": "p7-practice-9",
+        "type": "mcq",
+        "question": "Which adverbial clause is correct for writing about fake news?",
+        "options": [
+          "People share news as if it were verified.",
+          "People share news as if it is verified.",
+          "People share news so if it were verified.",
+          "People share news such if it were verified."
+        ],
+        "correct": 0,
+        "explanation": "As if + Past Simple (were) - tình huống không có thật."
+      },
+      {
+        "id": "p7-practice-10",
+        "type": "mcq",
+        "question": "Which linking word introduces an example?",
+        "options": [
+          "However",
+          "For example",
+          "Therefore",
+          "In conclusion"
+        ],
+        "correct": 1,
+        "explanation": "'For example' (ví dụ) dùng để đưa ra ví dụ minh họa."
+      }
+    ],
     "exercises": [
       {
         "id": "writing-ex1",

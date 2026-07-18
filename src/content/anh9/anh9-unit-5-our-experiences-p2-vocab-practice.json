@@ -17,6 +17,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "We had an exciting _____ in the jungle.",
+        "options": ["experience", "adventure", "trip", "journey"],
+        "correct": 1,
+        "explanation": "adventure = cuộc phiêu lưu, phù hợp với 'trong rừng'."
+      },
+      {
+        "type": "mcq",
+        "question": "I want to _____ new places when I travel.",
+        "options": ["enjoy", "explore", "taste", "climb"],
+        "correct": 1,
+        "explanation": "explore = khám phá địa điểm mới."
+      },
+      {
+        "type": "mcq",
+        "question": "The word 'experience' has stress on which syllable?",
+        "options": ["First", "Second", "Third"],
+        "correct": 1,
+        "explanation": "experience → ex-PE-rience, trọng âm rơi vào âm tiết thứ hai."
+      },
+      {
+        "type": "mcq",
+        "question": "Which word means 'đáng nhớ'?",
+        "options": ["memorable", "unforgettable", "exciting", "rewarding"],
+        "correct": 0,
+        "explanation": "memorable = đáng nhớ."
+      },
+      {
+        "type": "mcq",
+        "question": "Climbing the mountain was _____ but rewarding.",
+        "options": ["exciting", "challenging", "amazing", "fantastic"],
+        "correct": 1,
+        "explanation": "challenging = đầy thử thách."
+      },
+      {
+        "type": "mcq",
+        "question": "She _____ local food at the night market.",
+        "options": ["tried", "climbed", "slept", "ran"],
+        "correct": 0,
+        "explanation": "try = thử (đồ ăn)."
+      },
+      {
+        "type": "mcq",
+        "question": "The _____ to Ha Long Bay was unforgettable.",
+        "options": ["trip", "book", "meal", "song"],
+        "correct": 0,
+        "explanation": "trip = chuyến đi."
+      },
+      {
+        "type": "mcq",
+        "question": "Which word has stress on the first syllable?",
+        "options": ["adventure", "memorable", "explore", "discover"],
+        "correct": 1,
+        "explanation": "memorable → MEM-o-ra-ble, trọng âm rơi vào âm tiết thứ nhất."
+      },
+      {
+        "type": "mcq",
+        "question": "The word 'unforgettable' means _____.",
+        "options": ["không thể quên", "đáng nhớ", "thú vị", "nhàm chán"],
+        "correct": 0,
+        "explanation": "unforgettable = không thể quên."
+      },
+      {
+        "type": "mcq",
+        "question": "'Discover' means _____.",
+        "options": ["phát hiện", "mất", "quên", "giấu"],
+        "correct": 0,
+        "explanation": "discover = phát hiện."
+      }
+    ],
     "exercises": [
       {
         "id": "vp-mcq1",

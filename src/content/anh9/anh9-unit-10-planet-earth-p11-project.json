@@ -13,6 +13,128 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "What is the project about?",
+        "options": [
+          "creating a music video",
+          "designing an environmental campaign",
+          "writing a novel",
+          "building a robot"
+        ],
+        "correct": 1,
+        "explanation": "The project is to design a campaign to protect Planet Earth (bảo vệ Trái Đất)."
+      },
+      {
+        "type": "mcq",
+        "question": "What is the first step in creating the campaign?",
+        "options": [
+          "design a poster",
+          "choose an environmental issue",
+          "make a presentation",
+          "find a sponsor"
+        ],
+        "correct": 1,
+        "explanation": "Bước đầu tiên là chọn một vấn đề môi trường (pick one environmental problem)."
+      },
+      {
+        "type": "mcq",
+        "question": "How many specific actions should the campaign list?",
+        "options": [
+          "1-2",
+          "3-5",
+          "6-10",
+          "as many as possible"
+        ],
+        "correct": 1,
+        "explanation": "The instructions say: 'List 3-5 specific actions people can take.'"
+      },
+      {
+        "type": "mcq",
+        "question": "What grammar structure must be used in the presentation?",
+        "options": [
+          "defining relative clauses",
+          "non-defining relative clauses",
+          "simple present tense",
+          "conditional type 2"
+        ],
+        "correct": 1,
+        "explanation": "The project requires using non-defining relative clauses in the presentation."
+      },
+      {
+        "type": "mcq",
+        "question": "'Our campaign, which is called Clean Ocean, focuses on plastic waste.' This is an example of _____.",
+        "options": [
+          "a defining relative clause",
+          "a non-defining relative clause",
+          "a simple sentence",
+          "a question"
+        ],
+        "correct": 1,
+        "explanation": "Đây là mệnh đề quan hệ không xác định (non-defining), có dấu phẩy."
+      },
+      {
+        "type": "mcq",
+        "question": "What should the campaign poster include?",
+        "options": [
+          "only text",
+          "images and key messages",
+          "a song",
+          "a video link"
+        ],
+        "correct": 1,
+        "explanation": "The poster should include images and key messages (hình ảnh và thông điệp chính)."
+      },
+      {
+        "type": "mcq",
+        "question": "What is an example campaign name mentioned in the sample?",
+        "options": [
+          "Green Earth",
+          "Clean Ocean",
+          "Save the Forest",
+          "Blue Sky"
+        ],
+        "correct": 1,
+        "explanation": "The sample campaign is called 'Clean Ocean' (Đại dương sạch)."
+      },
+      {
+        "type": "mcq",
+        "question": "In the sample, what problem does 'Clean Ocean' focus on?",
+        "options": [
+          "air pollution",
+          "plastic waste",
+          "deforestation",
+          "noise pollution"
+        ],
+        "correct": 1,
+        "explanation": "'Clean Ocean' focuses on reducing plastic waste (rác thải nhựa)."
+      },
+      {
+        "type": "mcq",
+        "question": "According to the sample, where is the perfect place to start?",
+        "options": [
+          "the government office",
+          "our school",
+          "the ocean",
+          "the forest"
+        ],
+        "correct": 1,
+        "explanation": "'Our school, where we spend most of our time, is the perfect place to start.'"
+      },
+      {
+        "type": "mcq",
+        "question": "What is the ultimate goal of the project?",
+        "options": [
+          "to win a prize",
+          "to raise awareness and protect the environment",
+          "to get good grades",
+          "to impress the teacher"
+        ],
+        "correct": 1,
+        "explanation": "The goal is to raise awareness about an environmental issue and protect Planet Earth."
+      }
+    ],
     "exercises": [
       {
         "id": "p11-mcq1",

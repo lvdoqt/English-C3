@@ -17,6 +17,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Which expression is used to give a recommendation?",
+        "options": ["I suggest buying this phone.", "I don't like this phone.", "This phone is expensive.", "I bought this phone yesterday."],
+        "correct": 0,
+        "explanation": "'I suggest buying this phone' là cách đưa ra đề xuất."
+      },
+      {
+        "type": "mcq",
+        "question": "How do you respond positively to a suggestion?",
+        "options": ["No, I don't.", "That's a good idea.", "I'm not sure.", "Why not?"],
+        "correct": 1,
+        "explanation": "'That's a good idea' thể hiện sự đồng ý với đề xuất."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'Why don't you buy a tablet?' mean?",
+        "options": ["A question about why you didn't buy", "A suggestion to buy a tablet", "A criticism about buying", "A command to buy"],
+        "correct": 1,
+        "explanation": "'Why don't you + V?' là cách đề xuất một cách lịch sự."
+      },
+      {
+        "type": "mcq",
+        "question": "Which phrase is used to ask about the price of a device?",
+        "options": ["What are the features?", "How much is it?", "What brand is it?", "What colour is it?"],
+        "correct": 1,
+        "explanation": "'How much is it?' = Bao nhiêu tiền?"
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'It's good value for money' mean?",
+        "options": ["It's too expensive", "It's worth the price", "It's very cheap", "It's not available"],
+        "correct": 1,
+        "explanation": "Good value for money = đáng tiền."
+      },
+      {
+        "type": "mcq",
+        "question": "Which is a polite way to respond when you are not sure about a suggestion?",
+        "options": ["That's great!", "I'm not sure about that.", "I agree.", "Absolutely!"],
+        "correct": 1,
+        "explanation": "'I'm not sure about that' = Tôi không chắc lắm."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'How about getting a new phone?' express?",
+        "options": ["A command", "A suggestion", "A question about location", "A complaint"],
+        "correct": 1,
+        "explanation": "'How about + V-ing?' = Còn... thì sao? Dùng để đề xuất."
+      },
+      {
+        "type": "mcq",
+        "question": "Which response shows strong agreement with a recommendation?",
+        "options": ["I'll think about it.", "That sounds great!", "Maybe later.", "I'm not sure."],
+        "correct": 1,
+        "explanation": "'That sounds great!' = Nghe tuyệt đấy! Thể hiện sự hào hứng đồng ý."
+      },
+      {
+        "type": "mcq",
+        "question": "Your brother's laptop is slow. What do you advise?",
+        "options": ["Buy a new one immediately", "Delete unused programs and update the OS", "Ignore the problem", "Throw it away"],
+        "correct": 1,
+        "explanation": "In the lesson, advising to delete unused programs and update the OS is recommended."
+      },
+      {
+        "type": "mcq",
+        "question": "Which question would you ask to learn about a device's specifications?",
+        "options": ["How much is it?", "What are the features?", "Who made it?", "Where is it from?"],
+        "correct": 1,
+        "explanation": "'What are the features?' hỏi về các tính năng của thiết bị."
+      }
+    ],
     "exercises": [
       {
         "id": "comm-mcq1",

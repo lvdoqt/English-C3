@@ -23,6 +23,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Which expression is best for introducing the person you admire in a speaking task?",
+        "options": ["I hate to say", "The person I admire most is", "I don't like", "Maybe someone"],
+        "correct": 1,
+        "explanation": "'The person I admire most is...' là cách mở đầu bài nói phù hợp nhất."
+      },
+      {
+        "type": "mcq",
+        "question": "What does the phrase 'look up to' mean?",
+        "options": ["Nhìn lên", "Ngưỡng mộ, tôn trọng", "Nhìn xuống", "Quay đi"],
+        "correct": 1,
+        "explanation": "'Look up to' nghĩa là ngưỡng mộ và tôn trọng ai đó."
+      },
+      {
+        "type": "mcq",
+        "question": "Which linking word is used to show contrast in a speaking task?",
+        "options": ["Moreover", "However", "Therefore", "In addition"],
+        "correct": 1,
+        "explanation": "'However' được dùng để chỉ sự tương phản hoặc đối lập."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: 'She is _____ for her contributions to education.'",
+        "options": ["unknown", "famous", "forgotten", "ignored"],
+        "correct": 1,
+        "explanation": "'Famous for' (nổi tiếng về) là cụm từ đúng trong ngữ cảnh này."
+      },
+      {
+        "type": "mcq",
+        "question": "Which part should come FIRST in a speaking structure?",
+        "options": ["Kết luận", "Giới thiệu người đó", "Mô tả thành tựu", "Nêu ảnh hưởng"],
+        "correct": 1,
+        "explanation": "Phần giới thiệu người đó là ai luôn đến đầu tiên trong bài nói."
+      },
+      {
+        "type": "mcq",
+        "question": "What is a good way to describe someone's qualities in a speech?",
+        "options": ["He is okay", "He possesses remarkable determination and compassion", "He is a person", "I don't know"],
+        "correct": 1,
+        "explanation": "Mô tả chi tiết và cụ thể về phẩm chất làm bài nói hấp dẫn hơn."
+      },
+      {
+        "type": "mcq",
+        "question": "Choose the correct expression for giving reasons:",
+        "options": ["I don't know why", "I admire her because", "Maybe not", "I'm not sure"],
+        "correct": 1,
+        "explanation": "'I admire her because...' là cách đưa ra lý do rõ ràng."
+      },
+      {
+        "type": "mcq",
+        "question": "Which phrase describes overcoming challenges correctly?",
+        "options": ["She gave up easily", "She overcame many obstacles", "She avoided problems", "She created difficulties"],
+        "correct": 1,
+        "explanation": "'Overcame many obstacles' nghĩa là vượt qua nhiều trở ngại."
+      },
+      {
+        "type": "mcq",
+        "question": "What should a conclusion in a speaking task include?",
+        "options": ["Thông tin mới chưa đề cập", "Tóm tắt và ảnh hưởng của người đó", "Ý kiến cá nhân không liên quan", "Câu hỏi cho người nghe"],
+        "correct": 1,
+        "explanation": "Kết luận nên tóm tắt và đề cập đến ảnh hưởng/di sản của người đó."
+      },
+      {
+        "type": "mcq",
+        "question": "Which quality is most appropriate to describe an admirable person?",
+        "options": ["Selfishness", "Laziness", "Perseverance", "Arrogance"],
+        "correct": 2,
+        "explanation": "'Perseverance' (sự kiên trì) là phẩm chất tích cực đáng ngưỡng mộ."
+      }
+    ],
     "exercises": [
       {
         "id": "p5-ex1",

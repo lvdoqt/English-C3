@@ -21,6 +21,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "What is the English word for 'núi lửa'?",
+        "options": ["mountain", "volcano", "waterfall", "canyon"],
+        "correct": 1,
+        "explanation": "Volcano = núi lửa, một kỳ quan thiên nhiên phun trào dung nham."
+      },
+      {
+        "type": "mcq",
+        "question": "Which word means 'a steep rock face, especially at the edge of the sea'?",
+        "options": ["valley", "peak", "cliff", "bay"],
+        "correct": 2,
+        "explanation": "Cliff = vách đá dựng đứng, thường ở bờ biển."
+      },
+      {
+        "type": "mcq",
+        "question": "Which adjective means 'extremely beautiful, impressive'?",
+        "options": ["breathtaking", "ordinary", "tiny", "ugly"],
+        "correct": 0,
+        "explanation": "Breathtaking = ngoạn mục, đẹp đến nghẹt thở."
+      },
+      {
+        "type": "mcq",
+        "question": "The word 'preserve' means _____.",
+        "options": ["phá hủy", "bảo tồn", "khám phá", "leo núi"],
+        "correct": 1,
+        "explanation": "Preserve = bảo tồn, giữ gìn cho thế hệ mai sau."
+      },
+      {
+        "type": "mcq",
+        "question": "Which natural wonder is the highest mountain in the world?",
+        "options": ["Mount Fuji", "Mount Everest", "Mount Kilimanjaro", "Mount Vesuvius"],
+        "correct": 1,
+        "explanation": "Mount Everest is the highest mountain in the world at 8,848m."
+      },
+      {
+        "type": "mcq",
+        "question": "A _____ is a large crack in the Earth's surface, often with a river flowing through it.",
+        "options": ["canyon", "volcano", "glacier", "peak"],
+        "correct": 0,
+        "explanation": "Canyon = hẻm núi lớn, thường có sông chảy qua."
+      },
+      {
+        "type": "mcq",
+        "question": "The Great Wall is not a natural wonder; it is a _____ wonder.",
+        "options": ["man-made", "natural", "geographical", "marine"],
+        "correct": 0,
+        "explanation": "Man-made wonder = kỳ quan nhân tạo (do con người tạo ra)."
+      },
+      {
+        "type": "mcq",
+        "question": "Which word has the stress pattern 'oOo' (second syllable stressed)?",
+        "options": ["waterfall", "volcano", "mountain", "island"],
+        "correct": 1,
+        "explanation": "volcano → vol<strong>CA</strong>no, trọng âm rơi vào âm tiết thứ hai."
+      },
+      {
+        "type": "mcq",
+        "question": "What is the meaning of 'majestic'?",
+        "options": ["nhỏ bé", "hùng vĩ", "xấu xí", "bình thường"],
+        "correct": 1,
+        "explanation": "Majestic = hùng vĩ, thường dùng để miêu tả núi non."
+      },
+      {
+        "type": "mcq",
+        "question": "Which activity involves walking for long distances in nature?",
+        "options": ["hike", "admire", "explore", "preserve"],
+        "correct": 0,
+        "explanation": "Hike = đi bộ đường dài trong tự nhiên."
+      }
+    ],
     "exercises": [
       {
         "id": "v-mcq1",

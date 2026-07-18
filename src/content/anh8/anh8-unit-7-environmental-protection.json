@@ -14,6 +14,79 @@
       "difficulty_level": "medium",
       "is_published": true,
       "thumbnail_url": "https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?q=80&w=2613&auto=format&fit=crop",
+      "has_sub_lessons": true,
+      "sub_lessons": [
+        {
+          "id": "anh8-unit-7-p1",
+          "name": "Part 1: Getting Started",
+          "slug": "p1-getting-started",
+          "description": "Giới thiệu về bảo vệ môi trường",
+          "duration_minutes": 45,
+          "difficulty_level": "easy",
+          "order": 1,
+          "file": "anh8-unit-7-p1-getting-started.json"
+        },
+        {
+          "id": "anh8-unit-7-p2",
+          "name": "Part 2: Vocabulary",
+          "slug": "p2-vocabulary",
+          "description": "Từ vựng về môi trường và bảo vệ môi trường",
+          "duration_minutes": 45,
+          "difficulty_level": "easy",
+          "order": 2,
+          "file": "anh8-unit-7-p2-vocabulary.json"
+        },
+        {
+          "id": "anh8-unit-7-p3",
+          "name": "Part 3: Grammar",
+          "slug": "p3-grammar",
+          "description": "Câu phức với mệnh đề trạng từ chỉ thời gian",
+          "duration_minutes": 60,
+          "difficulty_level": "medium",
+          "order": 3,
+          "file": "anh8-unit-7-p3-grammar.json"
+        },
+        {
+          "id": "anh8-unit-7-p4",
+          "name": "Part 4: Reading",
+          "slug": "p4-reading",
+          "description": "Đọc hiểu về bảo vệ môi trường",
+          "duration_minutes": 45,
+          "difficulty_level": "medium",
+          "order": 4,
+          "file": "anh8-unit-7-p4-reading.json"
+        },
+        {
+          "id": "anh8-unit-7-p5",
+          "name": "Part 5: Speaking",
+          "slug": "p5-speaking",
+          "description": "Thảo luận về bảo vệ môi trường",
+          "duration_minutes": 45,
+          "difficulty_level": "medium",
+          "order": 5,
+          "file": "anh8-unit-7-p5-speaking.json"
+        },
+        {
+          "id": "anh8-unit-7-p6",
+          "name": "Part 6: Listening",
+          "slug": "p6-listening",
+          "description": "Nghe về bảo vệ môi trường",
+          "duration_minutes": 45,
+          "difficulty_level": "medium",
+          "order": 6,
+          "file": "anh8-unit-7-p6-listening.json"
+        },
+        {
+          "id": "anh8-unit-7-p7",
+          "name": "Part 7: Writing",
+          "slug": "p7-writing",
+          "description": "Viết về bảo vệ môi trường",
+          "duration_minutes": 60,
+          "difficulty_level": "hard",
+          "order": 7,
+          "file": "anh8-unit-7-p7-writing.json"
+        }
+      ],
       "question_types": [
         {
           "id": "vocab-7",

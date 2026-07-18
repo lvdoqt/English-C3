@@ -22,6 +22,18 @@
         }
       ]
     },
+    "practice": [
+      {"type":"mcq","question":"Which expression is used to talk about career plans?","options":["I like pizza","I'm planning to become a doctor","Good morning","How are you?"],"correct":1,"explanation":"'I'm planning to become...' là cách nói về kế hoạch nghề nghiệp phổ biến."},
+      {"type":"mcq","question":"Complete: 'I'm _____ at problem-solving.'","options":["bad","good","terrible","poor"],"correct":1,"explanation":"'Good at' (giỏi về) dùng để mô tả kỹ năng và thế mạnh của bản thân."},
+      {"type":"mcq","question":"Which phrase gives advice appropriately?","options":["I don't know","You should prepare well for the interview","I'm tired","What time is it?"],"correct":1,"explanation":"'You should...' là cấu trúc đưa ra lời khuyên phù hợp và lịch sự."},
+      {"type":"mcq","question":"What does 'full-time job' mean?","options":["Làm việc vài giờ","Làm việc toàn thời gian","Không làm việc","Tình nguyện"],"correct":1,"explanation":"'Full-time job' là công việc toàn thời gian, thường 40 giờ/tuần."},
+      {"type":"mcq","question":"Complete: 'My goal is to _____ as a software engineer.'","options":["work","working","worked","works"],"correct":0,"explanation":"'To work' là động từ nguyên thể sau cấu trúc 'is to'."},
+      {"type":"mcq","question":"What is 'remote work'?","options":["Làm việc tại văn phòng","Làm việc từ xa","Không làm việc","Làm thêm giờ"],"correct":1,"explanation":"'Remote work' là hình thức làm việc từ xa, không cần đến văn phòng."},
+      {"type":"mcq","question":"Which describes a positive job characteristic?","options":["Stressful","Boring","Rewarding","Difficult"],"correct":2,"explanation":"'Rewarding' (đáng giá, bổ ích) là đặc điểm tích cực của công việc."},
+      {"type":"mcq","question":"Complete: 'If I were you, I _____ apply for that position.'","options":["will","would","can","may"],"correct":1,"explanation":"'Would' dùng trong câu điều kiện loại 2 để đưa ra lời khuyên lịch sự."},
+      {"type":"mcq","question":"Which is a common interview question?","options":["What's your favorite color?","Tell me about yourself","Do you like pizza?","What's the weather like?"],"correct":1,"explanation":"'Tell me about yourself' là câu hỏi phỏng vấn phổ biến nhất trong các buổi tuyển dụng."},
+      {"type":"mcq","question":"What does 'freelance work' mean?","options":["Làm việc cố định cho một công ty","Làm việc tự do cho nhiều khách hàng","Không làm việc","Học tập"],"correct":1,"explanation":"'Freelance work' là công việc tự do, làm việc độc lập cho nhiều khách hàng khác nhau."}
+    ],
     "exercises": [
       {
         "id": "speaking-ex1",

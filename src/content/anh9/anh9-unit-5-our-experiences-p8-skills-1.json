@@ -17,6 +17,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Where did the writer go for an unforgettable experience?",
+        "options": ["Ha Long Bay", "Sapa", "Da Nang", "Ho Chi Minh City"],
+        "correct": 1,
+        "explanation": "The writer traveled to Sapa."
+      },
+      {
+        "type": "mcq",
+        "question": "How long was the journey to Sapa?",
+        "options": ["4 hours", "6 hours", "8 hours", "10 hours"],
+        "correct": 2,
+        "explanation": "The journey by train took about 8 hours."
+      },
+      {
+        "type": "mcq",
+        "question": "What did the writer think of Sapa?",
+        "options": ["boring", "the most beautiful place they have visited", "too cold", "crowded"],
+        "correct": 1,
+        "explanation": "Sapa is the most beautiful place they have visited."
+      },
+      {
+        "type": "mcq",
+        "question": "What activities did the writer do in Sapa?",
+        "options": ["swimming and sunbathing", "hiking and visiting markets", "shopping", "fishing"],
+        "correct": 1,
+        "explanation": "They went hiking and visited local markets."
+      },
+      {
+        "type": "mcq",
+        "question": "What was the best according to the writer?",
+        "options": ["the scenery", "the local food", "the hiking", "the homestay"],
+        "correct": 1,
+        "explanation": "The food in Sapa was the best they have ever tried."
+      },
+      {
+        "type": "mcq",
+        "question": "The writer stayed in a _____ with a local family.",
+        "options": ["hotel", "homestay", "resort", "hostel"],
+        "correct": 1,
+        "explanation": "They stayed in a homestay."
+      },
+      {
+        "type": "mcq",
+        "question": "How did the writer travel to Sapa?",
+        "options": ["by bus", "by train", "by plane", "by car"],
+        "correct": 1,
+        "explanation": "The journey by train took about 8 hours."
+      },
+      {
+        "type": "mcq",
+        "question": "What did the writer see at the local markets?",
+        "options": ["modern clothes", "colorful traditional clothes", "electronics", "books"],
+        "correct": 1,
+        "explanation": "The writer saw colorful traditional clothes."
+      },
+      {
+        "type": "mcq",
+        "question": "The writer says the trip was _____.",
+        "options": ["forgettable", "truly memorable", "boring", "too short"],
+        "correct": 1,
+        "explanation": "The writer said it was truly memorable."
+      },
+      {
+        "type": "mcq",
+        "question": "In the speaking section, what question asks about food?",
+        "options": ["Have you ever tried new food?", "Where did you go?", "Who was with you?", "What was the weather like?"],
+        "correct": 0,
+        "explanation": "'Have you ever tried new food?' hỏi về đồ ăn."
+      }
+    ],
     "exercises": [
       {
         "id": "sk1-mcq1",

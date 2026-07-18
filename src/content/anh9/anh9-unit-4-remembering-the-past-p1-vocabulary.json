@@ -17,6 +17,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "The word 'memory' means _____.",
+        "options": ["ký ức", "tương lai", "cảm xúc", "suy nghĩ"],
+        "correct": 0,
+        "explanation": "memory = ký ức, trí nhớ."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'recall' mean?",
+        "options": ["quên", "nhớ lại", "hối tiếc", "nhắc nhở"],
+        "correct": 1,
+        "explanation": "recall = nhớ lại, gợi lại."
+      },
+      {
+        "type": "mcq",
+        "question": "Our _____ are our family members from long ago.",
+        "options": ["ancestors", "descendants", "neighbours", "colleagues"],
+        "correct": 0,
+        "explanation": "ancestors = tổ tiên."
+      },
+      {
+        "type": "mcq",
+        "question": "The word 'nostalgia' means _____.",
+        "options": ["tức giận", "hoài niệm", "sợ hãi", "vui mừng"],
+        "correct": 1,
+        "explanation": "nostalgia = nỗi nhớ, hoài niệm."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'heritage' mean?",
+        "options": ["di sản", "truyền thống", "văn hóa", "lịch sử"],
+        "correct": 0,
+        "explanation": "heritage = di sản."
+      },
+      {
+        "type": "mcq",
+        "question": "A person's early years are called their _____.",
+        "options": ["youth", "elderly", "middle age", "infant"],
+        "correct": 0,
+        "explanation": "youth = tuổi trẻ."
+      },
+      {
+        "type": "mcq",
+        "question": "The phrase 'back then' refers to _____.",
+        "options": ["tương lai", "một thời gian trong quá khứ", "hiện tại", "ngay bây giờ"],
+        "correct": 1,
+        "explanation": "back then = hồi đó, chỉ quá khứ."
+      },
+      {
+        "type": "mcq",
+        "question": "If you 'miss' something, you _____.",
+        "options": ["ghét nó", "nhớ nó", "quên nó", "phá hủy nó"],
+        "correct": 1,
+        "explanation": "miss = nhớ, nhung nhớ."
+      },
+      {
+        "type": "mcq",
+        "question": "To 'remind' someone means to _____.",
+        "options": ["làm ai đó nhớ", "làm ai đó quên", "làm ai đó buồn", "làm ai đó vui"],
+        "correct": 0,
+        "explanation": "remind = nhắc nhở, gợi nhớ."
+      },
+      {
+        "type": "mcq",
+        "question": "The word 'regret' means _____.",
+        "options": ["vui mừng", "hối tiếc", "ngạc nhiên", "tự hào"],
+        "correct": 1,
+        "explanation": "regret = hối tiếc."
+      }
+    ],
     "exercises": [
       {
         "id": "v-mcq1",

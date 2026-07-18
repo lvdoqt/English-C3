@@ -13,6 +13,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Which device is a portable computer?",
+        "options": ["Desktop", "Laptop", "Speaker", "Camera"],
+        "correct": 1,
+        "explanation": "Laptop = máy tính xách tay, có thể mang theo."
+      },
+      {
+        "type": "mcq",
+        "question": "Which word has the stress on the FIRST syllable?",
+        "options": ["download", "update", "laptop", "install"],
+        "correct": 2,
+        "explanation": "LAPtop - trọng âm rơi vào âm tiết thứ nhất."
+      },
+      {
+        "type": "mcq",
+        "question": "Which device is used for listening to audio privately?",
+        "options": ["Speaker", "Headphones", "Microphone", "Camera"],
+        "correct": 1,
+        "explanation": "Headphones = tai nghe, nghe riêng tư."
+      },
+      {
+        "type": "mcq",
+        "question": "A 'touchscreen' is a feature of which device?",
+        "options": ["Desktop computer", "Printer", "Tablet", "Speaker"],
+        "correct": 2,
+        "explanation": "Tablet thường có màn hình cảm ứng (touchscreen)."
+      },
+      {
+        "type": "mcq",
+        "question": "Which word has stress on the SECOND syllable?",
+        "options": ["smartphone", "laptop", "tablet", "update"],
+        "correct": 3,
+        "explanation": "upDATE - trọng âm rơi vào âm tiết thứ hai."
+      },
+      {
+        "type": "mcq",
+        "question": "An 'e-reader' is specifically designed for ______.",
+        "options": ["Making phone calls", "Reading digital books", "Playing games", "Taking photos"],
+        "correct": 1,
+        "explanation": "E-reader = máy đọc sách điện tử."
+      },
+      {
+        "type": "mcq",
+        "question": "Which word is stressed on the first syllable?",
+        "options": ["delete", "connect", "smartphone", "upload"],
+        "correct": 2,
+        "explanation": "SMARTphone - trọng âm rơi vào âm tiết thứ nhất."
+      },
+      {
+        "type": "mcq",
+        "question": "A 'smartwatch' belongs to which category?",
+        "options": ["Portable computer", "Wearable device", "Audio device", "Flying device"],
+        "correct": 1,
+        "explanation": "Smartwatch là thiết bị đeo tay (wearable device)."
+      },
+      {
+        "type": "mcq",
+        "question": "What is the correct stress pattern for 'headphones'?",
+        "options": ["head-PHONES", "HEAD-phones", "head-PHON-ES", "HEAD-phon-ES"],
+        "correct": 1,
+        "explanation": "HEADphones - trọng âm rơi vào âm tiết thứ nhất."
+      },
+      {
+        "type": "mcq",
+        "question": "Which device is an unmanned flying device?",
+        "options": ["Smartwatch", "Drone", "Speaker", "E-reader"],
+        "correct": 1,
+        "explanation": "Drone = thiết bị bay không người lái."
+      }
+    ],
     "exercises": [
       {
         "id": "acl1-mcq1",

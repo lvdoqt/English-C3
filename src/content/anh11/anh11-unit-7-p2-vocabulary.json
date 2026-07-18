@@ -23,6 +23,128 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Which word means 'a person who is first to do something new'?",
+        "options": [
+          "Follower",
+          "Pioneer",
+          "Observer",
+          "Critic"
+        ],
+        "correct": 1,
+        "explanation": "'Pioneer' nghĩa là người tiên phong, người đầu tiên làm điều gì đó mới mẻ."
+      },
+      {
+        "type": "mcq",
+        "question": "Choose the synonym of 'determined': 'She was _____ to achieve her goals.'",
+        "options": [
+          "lazy",
+          "resolute",
+          "uncertain",
+          "hesitant"
+        ],
+        "correct": 1,
+        "explanation": "'Resolute' là từ đồng nghĩa với 'determined', nghĩa là quyết tâm, kiên định."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: 'His _____ to the community will never be forgotten.'",
+        "options": [
+          "contribute",
+          "contribution",
+          "contributing",
+          "contributor"
+        ],
+        "correct": 1,
+        "explanation": "'Contribution' (danh từ) nghĩa là sự đóng góp, phù hợp trong câu này."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'legacy' mean?",
+        "options": [
+          "Something given up easily",
+          "Something left for future generations",
+          "Something lost forever",
+          "Something borrowed temporarily"
+        ],
+        "correct": 1,
+        "explanation": "'Legacy' là di sản, những gì để lại cho thế hệ sau."
+      },
+      {
+        "type": "mcq",
+        "question": "Choose the correct word: 'Steve Jobs was a _____ leader in the technology industry.'",
+        "options": [
+          "vision",
+          "visionary",
+          "visible",
+          "visual"
+        ],
+        "correct": 1,
+        "explanation": "'Visionary' (có tầm nhìn xa) là tính từ phù hợp để mô tả Steve Jobs."
+      },
+      {
+        "type": "mcq",
+        "question": "What is the meaning of 'influential'?",
+        "options": [
+          "Having no effect",
+          "Having great influence or power",
+          "Being easily influenced",
+          "Being unimportant"
+        ],
+        "correct": 1,
+        "explanation": "'Influential' nghĩa là có ảnh hưởng lớn, có tác động mạnh mẽ."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: 'She made significant _____ to the field of education.'",
+        "options": [
+          "contributions",
+          "contributes",
+          "contributors",
+          "contributive"
+        ],
+        "correct": 0,
+        "explanation": "'Contributions' (danh từ số nhiều) - những đóng góp quan trọng."
+      },
+      {
+        "type": "mcq",
+        "question": "Which word describes someone who gives their time and energy to a cause?",
+        "options": [
+          "Indifferent",
+          "Devoted",
+          "Careless",
+          "Lazy"
+        ],
+        "correct": 1,
+        "explanation": "'Devoted' nghĩa là tận tụy, hết lòng vì một mục đích nào đó."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'struggle' mean in the context of life stories?",
+        "options": [
+          "To relax and enjoy life",
+          "To fight hard against difficulties",
+          "To ignore problems",
+          "To give up easily"
+        ],
+        "correct": 1,
+        "explanation": "'Struggle' nghĩa là đấu tranh, vật lộn với khó khăn để đạt được mục tiêu."
+      },
+      {
+        "type": "mcq",
+        "question": "Choose the correct word form: 'She showed great _____ in achieving her goals.'",
+        "options": [
+          "determine",
+          "determined",
+          "determination",
+          "determining"
+        ],
+        "correct": 2,
+        "explanation": "'Determination' (danh từ) - sự quyết tâm, là dạng từ đúng trong câu này."
+      }
+    ],
     "exercises": [
       {
         "id": "p2-ex1",

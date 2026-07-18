@@ -26,6 +26,128 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Một bài luận gồm mấy phần chính?",
+        "options": [
+          "2 phần",
+          "3 phần (Mở bài, Thân bài, Kết bài)",
+          "4 phần",
+          "5 phần"
+        ],
+        "correct": 1,
+        "explanation": "Bài luận cơ bản có 3 phần: Mở bài (Introduction), Thân bài (Body), Kết bài (Conclusion)."
+      },
+      {
+        "type": "mcq",
+        "question": "Câu luận điểm (thesis statement) nằm ở đâu trong bài luận?",
+        "options": [
+          "Cuối kết bài",
+          "Cuối phần mở bài",
+          "Đầu thân bài",
+          "Giữa thân bài"
+        ],
+        "correct": 1,
+        "explanation": "Thesis statement (câu luận điểm) thường nằm ở cuối phần mở bài, nêu ý chính của toàn bài."
+      },
+      {
+        "type": "mcq",
+        "question": "Từ nối nào dùng để thêm thông tin?",
+        "options": [
+          "However",
+          "Moreover",
+          "Therefore",
+          "Although"
+        ],
+        "correct": 1,
+        "explanation": "'Moreover' (hơn nữa) dùng để thêm thông tin bổ sung cho ý trước."
+      },
+      {
+        "type": "mcq",
+        "question": "Từ nối nào dùng để đưa ra ví dụ?",
+        "options": [
+          "However",
+          "For example",
+          "Therefore",
+          "In conclusion"
+        ],
+        "correct": 1,
+        "explanation": "'For example' hoặc 'For instance' dùng để đưa ra ví dụ minh họa cho luận điểm."
+      },
+      {
+        "type": "mcq",
+        "question": "Chọn câu mở đầu (hook) tốt cho bài luận về AI:",
+        "options": [
+          "The end",
+          "Artificial Intelligence has become one of the most transformative technologies of our time",
+          "I like pizza",
+          "Thank you for reading"
+        ],
+        "correct": 1,
+        "explanation": "Câu mở đầu tốt thu hút sự chú ý và giới thiệu chủ đề một cách ấn tượng."
+      },
+      {
+        "type": "mcq",
+        "question": "Trong thân bài, mỗi đoạn nên có gì?",
+        "options": [
+          "Chỉ một câu",
+          "Câu chủ đề, chi tiết hỗ trợ và ví dụ",
+          "Chỉ ví dụ",
+          "Từ ngẫu nhiên"
+        ],
+        "correct": 1,
+        "explanation": "Mỗi đoạn thân bài cần có câu chủ đề (topic sentence), các chi tiết hỗ trợ và ví dụ cụ thể."
+      },
+      {
+        "type": "mcq",
+        "question": "Kết bài nên làm gì?",
+        "options": [
+          "Giới thiệu chủ đề mới",
+          "Tóm tắt ý chính và nhắc lại luận điểm",
+          "Chỉ viết ví dụ",
+          "Đặt nhiều câu hỏi"
+        ],
+        "correct": 1,
+        "explanation": "Kết bài tóm tắt các ý chính và nhắc lại luận điểm, tạo ấn tượng cuối cùng cho người đọc."
+      },
+      {
+        "type": "mcq",
+        "question": "Từ nối nào thể hiện kết quả?",
+        "options": [
+          "Although",
+          "However",
+          "Therefore",
+          "Moreover"
+        ],
+        "correct": 2,
+        "explanation": "'Therefore' (do đó) dùng để chỉ kết quả hoặc kết luận từ ý đã nêu trước."
+      },
+      {
+        "type": "mcq",
+        "question": "Khi viết về thách thức của AI, ta dùng từ nối nào để chuyển ý?",
+        "options": [
+          "First of all",
+          "However / On the other hand",
+          "For example",
+          "In addition"
+        ],
+        "correct": 1,
+        "explanation": "'However' hoặc 'On the other hand' dùng để chuyển từ lợi ích sang thách thức của AI."
+      },
+      {
+        "type": "mcq",
+        "question": "Câu nào sử dụng thể sai khiến đúng trong bài luận về AI?",
+        "options": [
+          "We can have AI to analyze data",
+          "We can have AI analyze data",
+          "We can have AI analyzing data",
+          "We can have AI analyzed data"
+        ],
+        "correct": 1,
+        "explanation": "Have + O + V (bare infinitive) - thể sai khiến chủ động đúng trong văn viết học thuật."
+      }
+    ],
     "exercises": [
       {
         "id": "writing-ex1",

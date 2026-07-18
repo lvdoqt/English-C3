@@ -23,6 +23,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Which expression is best to start a speech about a person you admire?",
+        "options": ["I hate to say", "The person I admire most is", "I don't care about", "Maybe I will talk"],
+        "correct": 1,
+        "explanation": "'The person I admire most is...' là cách giới thiệu phù hợp và tự nhiên nhất."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: 'I really _____ to my mother because she is kind and hardworking.'",
+        "options": ["look down", "look up", "look after", "look for"],
+        "correct": 1,
+        "explanation": "'Look up to' nghĩa là ngưỡng mộ, tôn trọng ai đó."
+      },
+      {
+        "type": "mcq",
+        "question": "What is the correct order of a well-structured speech?",
+        "options": ["Kết luận → Mở bài → Thân bài", "Mở bài → Thân bài → Kết luận", "Thân bài → Kết luận → Mở bài", "Kết luận → Thân bài → Mở bài"],
+        "correct": 1,
+        "explanation": "Một bài nói có cấu trúc: Mở bài (Introduction) → Thân bài (Body) → Kết luận (Conclusion)."
+      },
+      {
+        "type": "mcq",
+        "question": "Which linking word shows addition of information?",
+        "options": ["However", "Because", "Moreover", "Therefore"],
+        "correct": 2,
+        "explanation": "'Moreover' (hơn nữa) được dùng để thêm thông tin."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: 'She _____ many obstacles in her life but never gave up.'",
+        "options": ["created", "avoided", "overcame", "ignored"],
+        "correct": 2,
+        "explanation": "'Overcame' (vượt qua) phù hợp với ngữ cảnh vượt qua trở ngại."
+      },
+      {
+        "type": "mcq",
+        "question": "Which phrase is used to give reasons in a speech?",
+        "options": ["For example", "I admire him/her because", "In conclusion", "First of all"],
+        "correct": 1,
+        "explanation": "'I admire him/her because...' là cách đưa ra lý do cho sự ngưỡng mộ."
+      },
+      {
+        "type": "mcq",
+        "question": "What should a conclusion include in a speaking task?",
+        "options": ["Thông tin mới", "Tóm tắt ý chính và ảnh hưởng", "Câu hỏi cho khán giả", "Giới thiệu lại từ đầu"],
+        "correct": 1,
+        "explanation": "Kết luận nên tóm tắt ý chính và nêu ảnh hưởng của người đó."
+      },
+      {
+        "type": "mcq",
+        "question": "Choose the best quality to describe an admirable person:",
+        "options": ["lazy", "selfish", "compassionate", "arrogant"],
+        "correct": 2,
+        "explanation": "'Compassionate' (giàu lòng trắc ẩn) là phẩm chất đáng ngưỡng mộ."
+      },
+      {
+        "type": "mcq",
+        "question": "Which expression shows a personal connection to the person you admire?",
+        "options": ["He was born in 1990", "His story inspires me because", "She won many awards", "He is famous"],
+        "correct": 1,
+        "explanation": "'His story inspires me because...' thể hiện kết nối cá nhân với người đó."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: '_____, she has made a significant impact on our community.'",
+        "options": ["In conclusion", "In the beginning", "For instance", "On the other hand"],
+        "correct": 0,
+        "explanation": "'In conclusion' (tóm lại) là cụm từ kết luận phù hợp."
+      }
+    ],
     "exercises": [
       {
         "id": "p5-ex1",

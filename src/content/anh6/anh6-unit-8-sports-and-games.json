@@ -14,6 +14,79 @@
       "difficulty_level": "easy",
       "is_published": true,
       "thumbnail_url": "https://images.unsplash.com/photo-1461896836934-ffe607ba8211?q=80&w=2670&auto=format&fit=crop",
+      "has_sub_lessons": true,
+      "sub_lessons": [
+        {
+          "id": "anh6-unit-8-p1",
+          "name": "Part 1: Getting Started",
+          "slug": "p1-getting-started",
+          "description": "Introduction to sports and games",
+          "duration_minutes": 45,
+          "difficulty_level": "easy",
+          "order": 1,
+          "file": "anh6-unit-8-p1-getting-started.json"
+        },
+        {
+          "id": "anh6-unit-8-p2",
+          "name": "Part 2: Vocabulary",
+          "slug": "p2-vocabulary",
+          "description": "Key words and phrases about sports and games",
+          "duration_minutes": 45,
+          "difficulty_level": "easy",
+          "order": 2,
+          "file": "anh6-unit-8-p2-vocabulary.json"
+        },
+        {
+          "id": "anh6-unit-8-p3",
+          "name": "Part 3: Grammar",
+          "slug": "p3-grammar",
+          "description": "Language focus - past simple tense",
+          "duration_minutes": 60,
+          "difficulty_level": "medium",
+          "order": 3,
+          "file": "anh6-unit-8-p3-grammar.json"
+        },
+        {
+          "id": "anh6-unit-8-p4",
+          "name": "Part 4: Reading",
+          "slug": "p4-reading",
+          "description": "Reading comprehension about sports",
+          "duration_minutes": 45,
+          "difficulty_level": "medium",
+          "order": 4,
+          "file": "anh6-unit-8-p4-reading.json"
+        },
+        {
+          "id": "anh6-unit-8-p5",
+          "name": "Part 5: Speaking",
+          "slug": "p5-speaking",
+          "description": "Communication skills about sports",
+          "duration_minutes": 45,
+          "difficulty_level": "medium",
+          "order": 5,
+          "file": "anh6-unit-8-p5-speaking.json"
+        },
+        {
+          "id": "anh6-unit-8-p6",
+          "name": "Part 6: Listening",
+          "slug": "p6-listening",
+          "description": "Audio skills about sports",
+          "duration_minutes": 45,
+          "difficulty_level": "medium",
+          "order": 6,
+          "file": "anh6-unit-8-p6-listening.json"
+        },
+        {
+          "id": "anh6-unit-8-p7",
+          "name": "Part 7: Writing",
+          "slug": "p7-writing",
+          "description": "Write about a sport or game",
+          "duration_minutes": 60,
+          "difficulty_level": "hard",
+          "order": 7,
+          "file": "anh6-unit-8-p7-writing.json"
+        }
+      ],
       "question_types": [
         {
           "id": "vocab-8",
@@ -151,7 +224,12 @@
             "id": "mcq1",
             "type": "mcq",
             "question": "I ______ football yesterday.",
-            "options": ["play", "played", "plays", "playing"],
+            "options": [
+              "play",
+              "played",
+              "plays",
+              "playing"
+            ],
             "correct": 1,
             "explanation": "Có 'yesterday' → Past Simple. Play + ed → played."
           },
@@ -159,7 +237,12 @@
             "id": "mcq2",
             "type": "mcq",
             "question": "She ______ swimming last week.",
-            "options": ["go", "goes", "went", "going"],
+            "options": [
+              "go",
+              "goes",
+              "went",
+              "going"
+            ],
             "correct": 2,
             "explanation": "Có 'last week' → Past Simple. Go (bất quy tắc) → went."
           },
@@ -167,7 +250,12 @@
             "id": "mcq3",
             "type": "mcq",
             "question": "I ______ play football yesterday.",
-            "options": ["don't", "doesn't", "didn't", "not"],
+            "options": [
+              "don't",
+              "doesn't",
+              "didn't",
+              "not"
+            ],
             "correct": 2,
             "explanation": "Phủ định ở quá khứ đơn: didn't + V (nguyên mẫu)."
           },
@@ -175,7 +263,12 @@
             "id": "mcq4",
             "type": "mcq",
             "question": "______ you watch the match?",
-            "options": ["Do", "Does", "Did", "Are"],
+            "options": [
+              "Do",
+              "Does",
+              "Did",
+              "Are"
+            ],
             "correct": 2,
             "explanation": "Câu hỏi ở quá khứ đơn: Did + S + V?"
           },
@@ -183,7 +276,12 @@
             "id": "mcq5",
             "type": "mcq",
             "question": "______ faster!",
-            "options": ["Run", "Runs", "Running", "To run"],
+            "options": [
+              "Run",
+              "Runs",
+              "Running",
+              "To run"
+            ],
             "correct": 0,
             "explanation": "Câu mệnh lệnh: V (nguyên mẫu)."
           },
@@ -191,7 +289,12 @@
             "id": "mcq6",
             "type": "mcq",
             "question": "______ play in the street!",
-            "options": ["Not", "Don't", "Doesn't", "Didn't"],
+            "options": [
+              "Not",
+              "Don't",
+              "Doesn't",
+              "Didn't"
+            ],
             "correct": 1,
             "explanation": "Câu mệnh lệnh phủ định: Don't + V."
           },
@@ -199,7 +302,12 @@
             "id": "mcq7",
             "type": "mcq",
             "question": "I ______ football every day.",
-            "options": ["play", "go", "do", "make"],
+            "options": [
+              "play",
+              "go",
+              "do",
+              "make"
+            ],
             "correct": 0,
             "explanation": "Football là ball sport → dùng 'play'."
           },
@@ -207,7 +315,12 @@
             "id": "mcq8",
             "type": "mcq",
             "question": "She ______ swimming on Sundays.",
-            "options": ["plays", "goes", "does", "makes"],
+            "options": [
+              "plays",
+              "goes",
+              "does",
+              "makes"
+            ],
             "correct": 1,
             "explanation": "Swimming là -ing sport → dùng 'go'."
           },
@@ -215,7 +328,12 @@
             "id": "mcq9",
             "type": "mcq",
             "question": "Our team ______ the match yesterday.",
-            "options": ["win", "wins", "won", "winning"],
+            "options": [
+              "win",
+              "wins",
+              "won",
+              "winning"
+            ],
             "correct": 2,
             "explanation": "Có 'yesterday' → Past Simple. Win (bất quy tắc) → won."
           },
@@ -223,7 +341,12 @@
             "id": "mcq10",
             "type": "mcq",
             "question": "______ sit down, please.",
-            "options": ["Please", "You", "Do", "Are"],
+            "options": [
+              "Please",
+              "You",
+              "Do",
+              "Are"
+            ],
             "correct": 0,
             "explanation": "Câu mệnh lệnh lịch sự: Please + V."
           }

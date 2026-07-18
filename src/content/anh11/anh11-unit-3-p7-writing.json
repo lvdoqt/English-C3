@@ -27,6 +27,128 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Which tense is mainly used when writing a biography of a deceased person?",
+        "options": [
+          "Present Simple",
+          "Past Simple",
+          "Future Simple",
+          "Present Continuous"
+        ],
+        "correct": 1,
+        "explanation": "Past Simple được sử dụng chủ yếu khi viết về người đã qua đời và các sự kiện đã hoàn thành."
+      },
+      {
+        "type": "mcq",
+        "question": "What should the introduction of a biography include?",
+        "options": [
+          "Random facts",
+          "Who the person is and why they are significant",
+          "Only the date of birth",
+          "A personal story about the writer"
+        ],
+        "correct": 1,
+        "explanation": "Mở bài nên giới thiệu người đó là ai và tại sao họ quan trọng/đáng chú ý."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: '_____, she faced many challenges. _____, she never gave up.'",
+        "options": [
+          "However / Moreover",
+          "Although / However",
+          "Therefore / Although",
+          "First / Finally"
+        ],
+        "correct": 1,
+        "explanation": "'Although' (mặc dù) và 'However' (tuy nhiên) thể hiện sự tương phản hợp lý."
+      },
+      {
+        "type": "mcq",
+        "question": "Which linking word shows addition of information?",
+        "options": [
+          "However",
+          "Moreover",
+          "Therefore",
+          "Although"
+        ],
+        "correct": 1,
+        "explanation": "'Moreover' (hơn nữa) được dùng để thêm thông tin bổ sung."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: 'Marie Curie _____ in Poland in 1867.'",
+        "options": [
+          "is born",
+          "was born",
+          "has born",
+          "born"
+        ],
+        "correct": 1,
+        "explanation": "'Was born' là cấu trúc đúng ở thì quá khứ đơn cho sự kiện sinh ra."
+      },
+      {
+        "type": "mcq",
+        "question": "What makes a biography interesting and engaging?",
+        "options": [
+          "Only listing dates and places",
+          "Including specific examples and details",
+          "Using very short sentences",
+          "Avoiding any descriptive language"
+        ],
+        "correct": 1,
+        "explanation": "Ví dụ và chi tiết cụ thể làm bài viết sinh động, hấp dẫn người đọc."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: 'He _____ significant contributions to the field of physics.'",
+        "options": [
+          "made",
+          "did",
+          "took",
+          "gave"
+        ],
+        "correct": 0,
+        "explanation": "'Made contributions' là collocation đúng, nghĩa là đã có những đóng góp."
+      },
+      {
+        "type": "mcq",
+        "question": "Which expression is used to describe overcoming challenges?",
+        "options": [
+          "Despite facing difficulties, she succeeded",
+          "Because of her laziness, she failed",
+          "She avoided all problems",
+          "She never tried anything difficult"
+        ],
+        "correct": 0,
+        "explanation": "'Despite facing difficulties, she succeeded' thể hiện việc vượt qua thử thách."
+      },
+      {
+        "type": "mcq",
+        "question": "What should the conclusion of a biography focus on?",
+        "options": [
+          "New information not mentioned before",
+          "The person's legacy and impact",
+          "Only negative aspects",
+          "The writer's personal life"
+        ],
+        "correct": 1,
+        "explanation": "Kết luận nên tập trung vào di sản và ảnh hưởng của người đó."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: '_____, she was also a devoted mother and a brilliant scientist.'",
+        "options": [
+          "In addition",
+          "However",
+          "Therefore",
+          "Although"
+        ],
+        "correct": 0,
+        "explanation": "'In addition' (thêm vào đó) dùng để bổ sung thông tin tích cực."
+      }
+    ],
     "exercises": [
       {
         "id": "p7-ex1",

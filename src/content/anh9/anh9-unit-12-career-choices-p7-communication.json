@@ -17,6 +17,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "How do you politely ask someone about their career plans?",
+        "options": ["What do you want to be when you grow up?", "You must be a doctor.", "Go get a job!", "Stop thinking about it."],
+        "correct": 0,
+        "explanation": "'What do you want to be when you grow up?' is a polite and common question."
+      },
+      {
+        "type": "mcq",
+        "question": "Which phrase expresses a career aspiration?",
+        "options": ["I hate working.", "My dream job is to be a designer.", "Jobs are boring.", "I don't care."],
+        "correct": 1,
+        "explanation": "'My dream job is...' expresses a career aspiration (nguyện vọng nghề nghiệp)."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'work-life balance' mean?",
+        "options": ["Working all day", "Balancing job and personal life", "Life without work", "Working at home"],
+        "correct": 1,
+        "explanation": "Work-life balance = cân bằng công việc và cuộc sống."
+      },
+      {
+        "type": "mcq",
+        "question": "Which is NOT a factor in career choice according to the lesson?",
+        "options": ["Salary", "Interest", "Weather", "Job opportunities"],
+        "correct": 2,
+        "explanation": "Weather is not discussed as a factor."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: 'I hope to _____ as a software engineer.'",
+        "options": ["work", "working", "worked", "works"],
+        "correct": 0,
+        "explanation": "hope to + V (infinitive): hope to work."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'I'm considering becoming a teacher' mean in Vietnamese?",
+        "options": ["Tôi đang cân nhắc trở thành giáo viên", "Tôi ghét làm giáo viên", "Tôi là giáo viên", "Tôi sẽ không làm giáo viên"],
+        "correct": 0,
+        "explanation": "'I'm considering...' = Tôi đang cân nhắc..."
+      },
+      {
+        "type": "mcq",
+        "question": "Which phrase means 'theo ý kiến của tôi'?",
+        "options": ["In my opinion", "From my point", "I don't think", "It seems"],
+        "correct": 0,
+        "explanation": "'In my opinion' = theo ý kiến của tôi."
+      },
+      {
+        "type": "mcq",
+        "question": "What skills does a good engineer need according to the lesson?",
+        "options": ["Problem-solving and creativity", "Cooking and driving", "Singing and dancing", "Painting and drawing"],
+        "correct": 0,
+        "explanation": "An engineer needs problem-solving skills and creativity."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: 'What _____ are you interested in?' — a question about career choice.",
+        "options": ["career", "color", "food", "movie"],
+        "correct": 0,
+        "explanation": "'What career are you interested in?' = Em quan tâm đến nghề nghiệp nào?"
+      },
+      {
+        "type": "mcq",
+        "question": "Which factor refers to 'ảnh hưởng gia đình'?",
+        "options": ["Family influence", "Salary", "Interest", "Work-life balance"],
+        "correct": 0,
+        "explanation": "Family influence = ảnh hưởng gia đình."
+      }
+    ],
     "exercises": [
       {
         "id": "comm-mcq1",

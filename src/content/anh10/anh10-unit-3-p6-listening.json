@@ -27,6 +27,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "What should you do FIRST in a listening task?",
+        "options": ["Nghe và ghi chú ngay", "Đọc câu hỏi trước khi nghe", "Trả lời câu hỏi", "Dịch toàn bộ bài nghe"],
+        "correct": 1,
+        "explanation": "Pre-listening: đọc câu hỏi trước để biết thông tin cần tìm khi nghe."
+      },
+      {
+        "type": "mcq",
+        "question": "When was Steve Jobs born according to the listening?",
+        "options": ["1954", "1955", "1956", "1976"],
+        "correct": 1,
+        "explanation": "Bài nghe: 'Steve Jobs was born on February 24, 1955, in San Francisco.'"
+      },
+      {
+        "type": "mcq",
+        "question": "What did Steve Jobs co-found in 1976?",
+        "options": ["Microsoft", "Apple", "Google", "Amazon"],
+        "correct": 1,
+        "explanation": "Bài nghe: 'In 1976, he co-founded Apple Computer with Steve Wozniak.'"
+      },
+      {
+        "type": "mcq",
+        "question": "What listening strategy is best for understanding the main idea?",
+        "options": ["Nghe từng từ một", "Nghe để nắm ý chính (gist)", "Dừng lại sau mỗi câu", "Viết lại toàn bộ bài nghe"],
+        "correct": 1,
+        "explanation": "Listen for gist là nghe để nắm ý chính, không cần hiểu từng từ."
+      },
+      {
+        "type": "mcq",
+        "question": "Why was Steve Jobs forced to leave Apple in 1985?",
+        "options": ["Ông từ chức", "Đấu tranh quyền lực với hội đồng quản trị", "Ông bị ốm", "Công ty phá sản"],
+        "correct": 1,
+        "explanation": "Bài nghe: 'after a power struggle with Apple's board of directors, he was forced to leave.'"
+      },
+      {
+        "type": "mcq",
+        "question": "Which company did Steve Jobs buy that produced Toy Story?",
+        "options": ["Disney", "Pixar", "NeXT", "Microsoft"],
+        "correct": 1,
+        "explanation": "Bài nghe: 'He bought Pixar Animation Studios, which later produced hit movies like Toy Story.'"
+      },
+      {
+        "type": "mcq",
+        "question": "What is a good note-taking strategy during listening?",
+        "options": ["Viết cả câu dài", "Ghi chú từ khóa và số liệu", "Không ghi chú gì", "Chép lại nguyên văn"],
+        "correct": 1,
+        "explanation": "Ghi chú từ khóa, tên riêng, số liệu giúp tập trung và trả lời câu hỏi chính xác."
+      },
+      {
+        "type": "mcq",
+        "question": "What was Steve Jobs' famous quote from his Stanford speech?",
+        "options": ["Think different", "Stay hungry, stay foolish", "Just do it", "Be yourself"],
+        "correct": 1,
+        "explanation": "Bài nghe: 'His famous quote, Stay hungry, stay foolish, from his 2005 Stanford commencement speech.'"
+      },
+      {
+        "type": "mcq",
+        "question": "When did Steve Jobs return to Apple?",
+        "options": ["1985", "1997", "2005", "2011"],
+        "correct": 1,
+        "explanation": "Bài nghe: 'In 1997, Apple was struggling and asked Jobs to return.'"
+      },
+      {
+        "type": "mcq",
+        "question": "What is the key to improving listening skills according to the theory?",
+        "options": ["Chỉ nghe một lần", "Luyện tập thường xuyên với chiến lược phù hợp", "Không cần học từ vựng", "Chỉ đọc transcript"],
+        "correct": 1,
+        "explanation": "Luyện tập thường xuyên kết hợp các chiến lược nghe (pre, while, post) giúp cải thiện kỹ năng."
+      }
+    ],
     "exercises": [
       {
         "id": "p6-ex1",

@@ -13,6 +13,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "What is the FIRST step of the project?",
+        "options": ["write a report", "choose a city problem", "make a poster", "present"],
+        "correct": 1,
+        "explanation": "Step 1: Choose a problem (traffic congestion, air pollution, etc.)."
+      },
+      {
+        "type": "mcq",
+        "question": "Which part of the presentation should describe the problem and give examples?",
+        "options": ["introduction", "description", "causes", "solutions"],
+        "correct": 1,
+        "explanation": "The description part describes how serious the problem is with examples."
+      },
+      {
+        "type": "mcq",
+        "question": "According to the sample project, what is the main cause of traffic congestion in Ha Noi?",
+        "options": ["too many buses", "increase in private vehicles", "narrow roads", "bad weather"],
+        "correct": 1,
+        "explanation": "The main cause is the rapid increase in the number of private vehicles."
+      },
+      {
+        "type": "mcq",
+        "question": "What solution does the sample project suggest for traffic congestion?",
+        "options": ["ban all motorbikes", "improve public transport and build more metro lines", "build more parking lots", "charge drivers more"],
+        "correct": 1,
+        "explanation": "The project suggests improving public transport by building more metro lines and bus routes."
+      },
+      {
+        "type": "mcq",
+        "question": "In the sample project conclusion, what double comparative is used?",
+        "options": ["the sooner... the better", "the more we act now, the better our future will be", "the harder... the better", "the more money... the more problems"],
+        "correct": 1,
+        "explanation": "The conclusion says: 'The more we act now, the better our future will be.'"
+      },
+      {
+        "type": "mcq",
+        "question": "What city does the sample project focus on?",
+        "options": ["Ho Chi Minh City", "Ha Noi", "Da Nang", "Hai Phong"],
+        "correct": 1,
+        "explanation": "The sample project is about traffic congestion in Ha Noi."
+      },
+      {
+        "type": "mcq",
+        "question": "The 'Solutions' part should suggest _____ practical solutions.",
+        "options": ["1", "2-3", "5-6", "10"],
+        "correct": 1,
+        "explanation": "The Solutions part should suggest 2-3 practical solutions."
+      },
+      {
+        "type": "mcq",
+        "question": "What does the essay ask students to write about?",
+        "options": ["their favourite city", "a city problem and solutions", "a holiday trip", "daily routine"],
+        "correct": 1,
+        "explanation": "The essay asks students to write about a city problem and suggest solutions."
+      },
+      {
+        "type": "mcq",
+        "question": "Which is a suggested problem for the project?",
+        "options": ["lack of schools", "waste management", "too many parks", "not enough food"],
+        "correct": 1,
+        "explanation": "Waste management is one of the suggested problems."
+      },
+      {
+        "type": "mcq",
+        "question": "The presentation should include: Introduction, Description, Causes, Solutions, and _____.",
+        "options": ["Conclusion", "Budget", "Timeline", "Questions"],
+        "correct": 0,
+        "explanation": "The presentation structure: Introduction → Description → Causes → Solutions → Conclusion."
+      }
+    ],
     "exercises": [
       {
         "id": "proj-essay1",

@@ -17,6 +17,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "How old is Minh in the listening passage?",
+        "options": ["14", "15", "16", "17"],
+        "correct": 1,
+        "explanation": "Minh is a 15-year-old student."
+      },
+      {
+        "type": "mcq",
+        "question": "What did Minh use to do before changing his lifestyle?",
+        "options": ["exercise daily", "eat junk food and play video games", "eat healthy food", "sleep early"],
+        "correct": 1,
+        "explanation": "Minh used to eat junk food and spend hours playing video games."
+      },
+      {
+        "type": "mcq",
+        "question": "How much weight did Minh gain?",
+        "options": ["5 kg", "8 kg", "10 kg", "12 kg"],
+        "correct": 2,
+        "explanation": "He gained 10 kilograms."
+      },
+      {
+        "type": "mcq",
+        "question": "Who took Minh to see the doctor?",
+        "options": ["his father", "his mother", "his teacher", "his friend"],
+        "correct": 1,
+        "explanation": "His mother took him to see a doctor."
+      },
+      {
+        "type": "mcq",
+        "question": "What sport did Minh start playing?",
+        "options": ["basketball", "football", "swimming", "tennis"],
+        "correct": 1,
+        "explanation": "He joined a football club."
+      },
+      {
+        "type": "mcq",
+        "question": "How much weight did Minh lose after three months?",
+        "options": ["5 kg", "8 kg", "10 kg", "15 kg"],
+        "correct": 1,
+        "explanation": "Minh lost 8 kilograms after three months."
+      },
+      {
+        "type": "mcq",
+        "question": "What does Minh say about a healthy lifestyle?",
+        "options": ["it's boring", "it's the best gift you can give yourself", "it's too hard", "it's expensive"],
+        "correct": 1,
+        "explanation": "Minh says: 'A healthy lifestyle is the best gift you can give yourself.'"
+      },
+      {
+        "type": "mcq",
+        "question": "What is the first part of the writing structure?",
+        "options": ["body", "topic sentence", "conclusion", "examples"],
+        "correct": 1,
+        "explanation": "The topic sentence introduces your healthy habits and why they matter."
+      },
+      {
+        "type": "mcq",
+        "question": "The sample paragraph suggests going to bed before _____.",
+        "options": ["9 p.m.", "10 p.m.", "11 p.m.", "midnight"],
+        "correct": 1,
+        "explanation": "The sample says: 'I make sure to go to bed before 10 p.m.'"
+      },
+      {
+        "type": "mcq",
+        "question": "The concluding sentence should explain _____.",
+        "options": ["a new habit", "how these habits benefit your life", "a recipe", "a schedule"],
+        "correct": 1,
+        "explanation": "The conclusion explains how these habits benefit your life."
+      }
+    ],
     "exercises": [
       {
         "id": "sk2-mcq1",

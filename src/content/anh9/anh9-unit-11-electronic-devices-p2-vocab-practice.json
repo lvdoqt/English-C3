@@ -13,6 +13,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Which device is a 'wearable device' that can track your health?",
+        "options": ["Laptop", "Smartwatch", "Tablet", "Speaker"],
+        "correct": 1,
+        "explanation": "Smartwatch là thiết bị đeo tay thông minh."
+      },
+      {
+        "type": "mcq",
+        "question": "What do you need to 'charge' your phone?",
+        "options": ["A keyboard", "A charger", "A mouse", "A screen"],
+        "correct": 1,
+        "explanation": "Charger = sạc pin."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'Bluetooth' allow you to do?",
+        "options": ["Connect to the internet", "Exchange data over short distances wirelessly", "Charge your device", "Take photos"],
+        "correct": 1,
+        "explanation": "Bluetooth cho phép trao đổi dữ liệu không dây trong khoảng cách ngắn."
+      },
+      {
+        "type": "mcq",
+        "question": "Which word means 'to put software onto a device'?",
+        "options": ["Delete", "Upload", "Install", "Disconnect"],
+        "correct": 2,
+        "explanation": "Install = cài đặt."
+      },
+      {
+        "type": "mcq",
+        "question": "A _____ is a portable computer with a touchscreen, larger than a smartphone.",
+        "options": ["Desktop", "Tablet", "Smartwatch", "E-reader"],
+        "correct": 1,
+        "explanation": "Tablet = máy tính bảng."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'upload' mean?",
+        "options": ["To receive files from the internet", "To send files from your device to the internet", "To delete files", "To edit files"],
+        "correct": 1,
+        "explanation": "Upload = tải lên."
+      },
+      {
+        "type": "mcq",
+        "question": "Your computer is 'slow'. What is the problem?",
+        "options": ["It doesn't have a screen", "It runs at a low speed", "It is broken", "It has no battery"],
+        "correct": 1,
+        "explanation": "Slow = chậm, tốc độ xử lý thấp."
+      },
+      {
+        "type": "mcq",
+        "question": "What is a 'virus' in computing?",
+        "options": ["A type of hardware", "A harmful program that can damage your system", "A tool to speed up your computer", "A wireless connection"],
+        "correct": 1,
+        "explanation": "Virus = chương trình độc hại có thể gây hại cho máy tính."
+      },
+      {
+        "type": "mcq",
+        "question": "You use a ______ to hear audio without disturbing others.",
+        "options": ["Speaker", "Headphones", "Microphone", "Camera"],
+        "correct": 1,
+        "explanation": "Headphones = tai nghe."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'update' mean when talking about software?",
+        "options": ["Remove the software", "Install the latest version", "Turn off the device", "Break the software"],
+        "correct": 1,
+        "explanation": "Update = cập nhật lên phiên bản mới nhất."
+      }
+    ],
     "exercises": [
       {
         "id": "vp-mcq1",

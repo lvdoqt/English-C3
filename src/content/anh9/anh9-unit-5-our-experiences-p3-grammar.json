@@ -9,6 +9,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "_____ you ever been to Paris?",
+        "options": ["Do", "Did", "Have", "Has"],
+        "correct": 2,
+        "explanation": "Have + ever + V3 (kinh nghiệm)."
+      },
+      {
+        "type": "mcq",
+        "question": "I _____ never eaten sushi.",
+        "options": ["do", "did", "have", "has"],
+        "correct": 2,
+        "explanation": "have + never + V3."
+      },
+      {
+        "type": "mcq",
+        "question": "She _____ never seen the ocean.",
+        "options": ["do", "did", "have", "has"],
+        "correct": 3,
+        "explanation": "has + never + V3."
+      },
+      {
+        "type": "mcq",
+        "question": "I have _____ finished my homework.",
+        "options": ["just", "yet", "ago", "yesterday"],
+        "correct": 0,
+        "explanation": "just = vừa mới."
+      },
+      {
+        "type": "mcq",
+        "question": "She has _____ left.",
+        "options": ["just", "already", "yet", "ago"],
+        "correct": 1,
+        "explanation": "already = đã...rồi."
+      },
+      {
+        "type": "mcq",
+        "question": "I haven't finished _____.",
+        "options": ["just", "already", "yet", "ago"],
+        "correct": 2,
+        "explanation": "yet = chưa (cuối câu phủ định)."
+      },
+      {
+        "type": "mcq",
+        "question": "I _____ here for 5 years.",
+        "options": ["live", "lived", "have lived", "has lived"],
+        "correct": 2,
+        "explanation": "have + V3 + for + khoảng thời gian."
+      },
+      {
+        "type": "mcq",
+        "question": "She _____ here since 2020.",
+        "options": ["work", "worked", "have worked", "has worked"],
+        "correct": 3,
+        "explanation": "has + V3 + since + mốc thời gian."
+      },
+      {
+        "type": "mcq",
+        "question": "I _____ Paris last year.",
+        "options": ["visit", "visited", "have visited", "has visited"],
+        "correct": 1,
+        "explanation": "Có thời gian cụ thể (last year) → past simple."
+      },
+      {
+        "type": "mcq",
+        "question": "They _____ been friends for 10 years.",
+        "options": ["have", "has", "had", "are"],
+        "correct": 0,
+        "explanation": "have + been + for + khoảng thời gian."
+      }
+    ],
     "exercises": [
       {
         "id": "gram-mcq1",

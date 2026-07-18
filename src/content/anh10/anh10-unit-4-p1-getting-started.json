@@ -23,6 +23,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "What quality does Marie Curie demonstrate by continuing her research after Pierre's death?",
+        "options": ["Arrogance", "Perseverance", "Laziness", "Indifference"],
+        "correct": 1,
+        "explanation": "Marie Curie thể hiện sự kiên trì (perseverance) khi tiếp tục nghiên cứu sau cái chết của Pierre."
+      },
+      {
+        "type": "mcq",
+        "question": "What does the word 'admire' mean in the dialogue?",
+        "options": ["Ghét", "Ngưỡng mộ", "Phớt lờ", "Quên"],
+        "correct": 1,
+        "explanation": "'Admire' nghĩa là ngưỡng mộ, tôn trọng ai đó."
+      },
+      {
+        "type": "mcq",
+        "question": "How many Nobel Prizes did Marie Curie win according to the dialogue?",
+        "options": ["One", "Two", "Three", "Four"],
+        "correct": 1,
+        "explanation": "Bài hội thoại đề cập Marie Curie giành hai giải Nobel."
+      },
+      {
+        "type": "mcq",
+        "question": "Which quality is NOT listed in the warm-up discussion about admirable people?",
+        "options": ["Determination", "Compassion", "Arrogance", "Courage"],
+        "correct": 2,
+        "explanation": "Arrogance (kiêu ngạo) không phải phẩm chất tích cực và không được liệt kê."
+      },
+      {
+        "type": "mcq",
+        "question": "What challenge did Marie Curie face as mentioned in the dialogue?",
+        "options": ["Poverty", "Discrimination as a woman", "Lack of intelligence", "Family problems"],
+        "correct": 1,
+        "explanation": "Marie Curie phải đối mặt với sự phân biệt đối xử vì là phụ nữ trong khoa học."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'inspire' mean?",
+        "options": ["Làm thất vọng", "Truyền cảm hứng", "Gây nhầm lẫn", "Làm mệt mỏi"],
+        "correct": 1,
+        "explanation": "'Inspire' nghĩa là truyền cảm hứng, động viên."
+      },
+      {
+        "type": "mcq",
+        "question": "Which word means 'sự cống hiến'?",
+        "options": ["Discrimination", "Dedication", "Determination", "Perseverance"],
+        "correct": 1,
+        "explanation": "'Dedication' nghĩa là sự cống hiến, tận tụy."
+      },
+      {
+        "type": "mcq",
+        "question": "What is Mai doing in the dialogue?",
+        "options": ["Writing a book", "Reading Marie Curie's biography", "Watching a film", "Doing homework"],
+        "correct": 1,
+        "explanation": "Mai nói: 'I'm reading her biography for my project.'"
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'remarkable' mean?",
+        "options": ["Bình thường", "Đáng chú ý, xuất sắc", "Tệ hại", "Nhàm chán"],
+        "correct": 1,
+        "explanation": "'Remarkable' nghĩa là đáng chú ý, xuất sắc, phi thường."
+      },
+      {
+        "type": "mcq",
+        "question": "The dialogue says Marie Curie's story inspires Mai to _____.",
+        "options": ["Give up", "Work hard and overcome obstacles", "Change her career", "Move to another country"],
+        "correct": 1,
+        "explanation": "Mai nói: 'Her story really inspires me to work hard and overcome any obstacles in my life.'"
+      }
+    ],
     "exercises": [
       {
         "id": "p1-ex1",

@@ -26,6 +26,138 @@
         }
       ]
     },
+    "practice": [
+      {
+        "id": "p2-practice-1",
+        "type": "mcq",
+        "question": "What is the correct word for 'a person who reports news'?",
+        "options": [
+          "Journalism",
+          "Journalist",
+          "Journal",
+          "Journey"
+        ],
+        "correct": 1,
+        "explanation": "Journalist (nhà báo) là người đưa tin."
+      },
+      {
+        "id": "p2-practice-2",
+        "type": "mcq",
+        "question": "What does 'headline' mean?",
+        "options": [
+          "The end of an article",
+          "The title of a news story",
+          "A photo in a newspaper",
+          "An advertisement"
+        ],
+        "correct": 1,
+        "explanation": "Headline là tiêu đề của một bài báo."
+      },
+      {
+        "id": "p2-practice-3",
+        "type": "mcq",
+        "question": "Complete: 'The news story went _____ on social media.'",
+        "options": [
+          "virus",
+          "viral",
+          "virally",
+          "viruses"
+        ],
+        "correct": 1,
+        "explanation": "'Go viral' nghĩa là lan truyền nhanh trên mạng."
+      },
+      {
+        "id": "p2-practice-4",
+        "type": "mcq",
+        "question": "What does 'bias' mean in journalism?",
+        "options": [
+          "Objectivity and fairness",
+          "Prejudice or favoritism in reporting",
+          "Accuracy",
+          "Entertainment"
+        ],
+        "correct": 1,
+        "explanation": "Bias là thiên kiến hoặc thiên vị trong đưa tin."
+      },
+      {
+        "id": "p2-practice-5",
+        "type": "mcq",
+        "question": "Choose the correct word: 'We should get news from _____ sources.'",
+        "options": [
+          "rely",
+          "reliable",
+          "reliably",
+          "reliance"
+        ],
+        "correct": 1,
+        "explanation": "'Reliable' (adj) nghĩa là đáng tin cậy."
+      },
+      {
+        "id": "p2-practice-6",
+        "type": "mcq",
+        "question": "What is 'coverage' in a news context?",
+        "options": [
+          "A blanket",
+          "The reporting of an event or topic",
+          "A cover of a book",
+          "A type of camera"
+        ],
+        "correct": 1,
+        "explanation": "'Coverage' (sự đưa tin) là việc tường thuật một sự kiện hoặc chủ đề."
+      },
+      {
+        "id": "p2-practice-7",
+        "type": "mcq",
+        "question": "What does 'verify' mean?",
+        "options": [
+          "To ignore",
+          "To check the truth or accuracy of something",
+          "To delete",
+          "To share"
+        ],
+        "correct": 1,
+        "explanation": "'Verify' nghĩa là xác minh, kiểm tra tính đúng đắn."
+      },
+      {
+        "id": "p2-practice-8",
+        "type": "mcq",
+        "question": "Which word describes a person who watches television?",
+        "options": [
+          "Audience",
+          "Viewer",
+          "Listener",
+          "Reader"
+        ],
+        "correct": 1,
+        "explanation": "Viewer là người xem (truyền hình)."
+      },
+      {
+        "id": "p2-practice-9",
+        "type": "mcq",
+        "question": "Choose the correct collocation: 'The journalist _____ a story about the election.'",
+        "options": [
+          "made",
+          "broke",
+          "took",
+          "gave"
+        ],
+        "correct": 1,
+        "explanation": "'Break a story' nghĩa là đưa tin đầu tiên về một sự kiện."
+      },
+      {
+        "id": "p2-practice-10",
+        "type": "mcq",
+        "question": "What is 'misinformation'?",
+        "options": [
+          "Accurate information",
+          "False or incorrect information",
+          "Educational content",
+          "Entertainment news"
+        ],
+        "correct": 1,
+        "explanation": "Misinformation là thông tin sai lệch hoặc không chính xác."
+      }
+    ],
     "exercises": [
       {
         "id": "vocab-ex1",

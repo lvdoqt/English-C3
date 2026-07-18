@@ -27,6 +27,128 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "When was Steve Jobs born?",
+        "options": [
+          "1955",
+          "1965",
+          "1976",
+          "1985"
+        ],
+        "correct": 0,
+        "explanation": "Bài nghe nói rõ: 'Steve Jobs was born on February 24, 1955.'"
+      },
+      {
+        "type": "mcq",
+        "question": "Where did Jobs and Wozniak found Apple?",
+        "options": [
+          "In a university",
+          "In an office",
+          "In a garage",
+          "In a factory"
+        ],
+        "correct": 2,
+        "explanation": "Họ thành lập Apple trong garage của bố mẹ Jobs."
+      },
+      {
+        "type": "mcq",
+        "question": "What should you do before listening?",
+        "options": [
+          "Close your eyes",
+          "Read the questions and predict content",
+          "Start writing immediately",
+          "Talk to your friend"
+        ],
+        "correct": 1,
+        "explanation": "Trước khi nghe, nên đọc câu hỏi và dự đoán nội dung (pre-listening strategy)."
+      },
+      {
+        "type": "mcq",
+        "question": "Why did Jobs leave Apple in 1985?",
+        "options": [
+          "He wanted to retire",
+          "He was sick",
+          "He lost a power struggle with the board",
+          "He moved to another country"
+        ],
+        "correct": 2,
+        "explanation": "Jobs rời Apple sau cuộc đấu tranh quyền lực với ban giám đốc."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'listen for gist' mean?",
+        "options": [
+          "Listen for specific numbers",
+          "Listen for the main idea",
+          "Listen for every word",
+          "Listen for names"
+        ],
+        "correct": 1,
+        "explanation": "'Listen for gist' là nghe để nắm ý chính, không chú ý đến chi tiết."
+      },
+      {
+        "type": "mcq",
+        "question": "What product did Apple launch under Jobs' leadership?",
+        "options": [
+          "Android phone",
+          "iPhone",
+          "Windows PC",
+          "PlayStation"
+        ],
+        "correct": 1,
+        "explanation": "Dưới sự lãnh đạo của Jobs, Apple đã ra mắt iPhone, iPod, iPad và iMac."
+      },
+      {
+        "type": "mcq",
+        "question": "What is a useful strategy while listening?",
+        "options": [
+          "Sleep during the recording",
+          "Take notes of keywords",
+          "Ignore unfamiliar words",
+          "Repeat every sentence"
+        ],
+        "correct": 1,
+        "explanation": "Trong khi nghe, nên ghi chú từ khóa, chú ý số liệu và tên riêng."
+      },
+      {
+        "type": "mcq",
+        "question": "What was Steve Jobs famous for saying?",
+        "options": [
+          "Just do it",
+          "Stay hungry, stay foolish",
+          "I have a dream",
+          "Think different"
+        ],
+        "correct": 1,
+        "explanation": "'Stay hungry, stay foolish' là câu nói nổi tiếng của Steve Jobs trong bài phát biểu tại Stanford năm 2005."
+      },
+      {
+        "type": "mcq",
+        "question": "Which company did Jobs buy that produced Toy Story?",
+        "options": [
+          "Disney",
+          "Pixar Animation Studios",
+          "DreamWorks",
+          "Marvel"
+        ],
+        "correct": 1,
+        "explanation": "Jobs mua lại Pixar Animation Studios, nơi sản xuất các bộ phim như Toy Story."
+      },
+      {
+        "type": "mcq",
+        "question": "What is 'paraphrase' in listening?",
+        "options": [
+          "Repeating the exact words",
+          "Saying the same thing in different words",
+          "Ignoring the speaker",
+          "Speaking louder"
+        ],
+        "correct": 1,
+        "explanation": "'Paraphrase' (diễn giải) là nói lại cùng một ý bằng từ ngữ khác, thường gặp trong bài nghe."
+      }
+    ],
     "exercises": [
       {
         "id": "p6-ex1",

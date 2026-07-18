@@ -18,6 +18,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "What is the main idea of a biography?",
+        "options": ["A fictional story", "Someone's life story", "A scientific report", "A news article"],
+        "correct": 1,
+        "explanation": "Biography (tiểu sử) là câu chuyện về cuộc đời của một người."
+      },
+      {
+        "type": "mcq",
+        "question": "Steve Jobs is best known as the co-founder of which company?",
+        "options": ["Microsoft", "Apple", "Google", "Amazon"],
+        "correct": 1,
+        "explanation": "Steve Jobs là đồng sáng lập của Apple Inc."
+      },
+      {
+        "type": "mcq",
+        "question": "What skill is most important when reading a biography?",
+        "options": ["Skimming for main ideas", "Memorizing dates", "Counting words", "Ignoring details"],
+        "correct": 0,
+        "explanation": "Đọc lướt (skimming) để tìm ý chính là kỹ năng quan trọng khi đọc tiểu sử."
+      },
+      {
+        "type": "mcq",
+        "question": "Nelson Mandela is famous for his fight against what?",
+        "options": ["Poverty", "Apartheid", "Disease", "Illiteracy"],
+        "correct": 1,
+        "explanation": "Nelson Mandela đấu tranh chống apartheid (phân biệt chủng tộc) ở Nam Phi."
+      },
+      {
+        "type": "mcq",
+        "question": "When you read 'in 1903, Marie Curie won the Nobel Prize', what reading skill do you use?",
+        "options": ["Inferring", "Scanning for details", "Predicting", "Summarizing"],
+        "correct": 1,
+        "explanation": "Scanning (đọc quét) giúp tìm thông tin cụ thể như năm, tên, số liệu."
+      },
+      {
+        "type": "mcq",
+        "question": "What does scanning mean in reading?",
+        "options": ["Reading every word carefully", "Looking for specific information", "Reading quickly for general idea", "Reading aloud"],
+        "correct": 1,
+        "explanation": "Scanning là kỹ năng đọc quét để tìm thông tin cụ thể."
+      },
+      {
+        "type": "mcq",
+        "question": "Marie Curie won Nobel Prizes in which fields?",
+        "options": ["Biology and Chemistry", "Physics and Chemistry", "Mathematics and Physics", "Chemistry and Medicine"],
+        "correct": 1,
+        "explanation": "Marie Curie giành giải Nobel Vật lý (1903) và Hóa học (1911)."
+      },
+      {
+        "type": "mcq",
+        "question": "What is the purpose of predicting before reading?",
+        "options": ["To guess what the text is about", "To memorize the text", "To write answers", "To count paragraphs"],
+        "correct": 0,
+        "explanation": "Predicting (dự đoán) giúp kích hoạt kiến thức nền và tăng khả năng hiểu bài."
+      },
+      {
+        "type": "mcq",
+        "question": "What challenge did Marie Curie face as a scientist?",
+        "options": ["Lack of funding", "Discrimination as a woman", "Poor health", "Lack of education"],
+        "correct": 1,
+        "explanation": "Marie Curie phải đối mặt với sự phân biệt đối xử vì là phụ nữ trong khoa học."
+      },
+      {
+        "type": "mcq",
+        "question": "What can you infer about Steve Jobs from his biography?",
+        "options": ["He was lazy", "He was a visionary leader", "He avoided challenges", "He worked alone"],
+        "correct": 1,
+        "explanation": "Từ tiểu sử, ta có thể suy luận Steve Jobs là nhà lãnh đạo có tầm nhìn xa."
+      }
+    ],
     "exercises": [
       {
         "id": "reading-ex1",

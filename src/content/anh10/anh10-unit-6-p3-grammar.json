@@ -23,6 +23,128 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Chọn đáp án đúng: 'She _____ a book when I called her.'",
+        "options": [
+          "read",
+          "was reading",
+          "reads",
+          "has read"
+        ],
+        "correct": 1,
+        "explanation": "Dùng Past Continuous (was reading) vì hành động đang diễn ra thì có hành động khác xen vào (called)."
+      },
+      {
+        "type": "mcq",
+        "question": "Cấu trúc đúng của Past Continuous là gì?",
+        "options": [
+          "S + V2/V-ed",
+          "S + was/were + V-ing",
+          "S + have/has + V3",
+          "S + had + V3"
+        ],
+        "correct": 1,
+        "explanation": "Past Continuous: S + was/were + V-ing (diễn tả hành động đang diễn ra tại một thời điểm trong quá khứ)."
+      },
+      {
+        "type": "mcq",
+        "question": "Dấu hiệu nhận biết nào thường đi với Past Continuous?",
+        "options": [
+          "Yesterday, last week",
+          "At 8pm last night, while",
+          "Usually, often",
+          "Since, for"
+        ],
+        "correct": 1,
+        "explanation": "'At 8pm last night' (thời điểm cụ thể) và 'while' thường đi với Past Continuous."
+      },
+      {
+        "type": "mcq",
+        "question": "Chọn câu đúng: 'While I _____ TV, the phone rang.'",
+        "options": [
+          "watched",
+          "was watching",
+          "watch",
+          "have watched"
+        ],
+        "correct": 1,
+        "explanation": "'While' + Past Continuous (was watching) diễn tả hành động đang diễn ra thì có hành động khác (rang)."
+      },
+      {
+        "type": "mcq",
+        "question": "Chọn đáp án đúng: 'Marie Curie _____ two Nobel Prizes.'",
+        "options": [
+          "win",
+          "won",
+          "was winning",
+          "has won"
+        ],
+        "correct": 1,
+        "explanation": "Dùng Past Simple (won) vì đây là hành động hoàn thành trong quá khứ, không còn tiếp diễn."
+      },
+      {
+        "type": "mcq",
+        "question": "Điền từ thích hợp: 'When I _____ home, my mother was cooking dinner.'",
+        "options": [
+          "arrived",
+          "was arriving",
+          "arrive",
+          "had arrived"
+        ],
+        "correct": 0,
+        "explanation": "'When' + Past Simple (arrived) cho hành động ngắn xen vào hành động dài (was cooking)."
+      },
+      {
+        "type": "mcq",
+        "question": "Trong câu 'She was reading while he was cooking', hai hành động diễn ra như thế nào?",
+        "options": [
+          "Nối tiếp nhau",
+          "Song song cùng lúc",
+          "Xen vào nhau",
+          "Không liên quan"
+        ],
+        "correct": 1,
+        "explanation": "'While' + Past Continuous ở cả hai vế chỉ hai hành động diễn ra song song cùng lúc trong quá khứ."
+      },
+      {
+        "type": "mcq",
+        "question": "Động từ nào sau đây KHÔNG thường dùng ở dạng tiếp diễn (Continuous)?",
+        "options": [
+          "Read",
+          "Know",
+          "Sleep",
+          "Walk"
+        ],
+        "correct": 1,
+        "explanation": "'Know' là động từ trạng thái (stative verb), thường không dùng ở dạng tiếp diễn."
+      },
+      {
+        "type": "mcq",
+        "question": "Chọn câu sai về ngữ pháp:",
+        "options": [
+          "She was cooking when I arrived.",
+          "While I was studying, my friend called.",
+          "I was seeing him yesterday.",
+          "They were playing football at 5pm yesterday."
+        ],
+        "correct": 2,
+        "explanation": "'See' là stative verb, không dùng ở dạng tiếp diễn. Câu đúng: 'I saw him yesterday.'"
+      },
+      {
+        "type": "mcq",
+        "question": "Hoàn thành câu: 'At this time yesterday, we _____ for the exam.'",
+        "options": [
+          "studied",
+          "were studying",
+          "study",
+          "have studied"
+        ],
+        "correct": 1,
+        "explanation": "'At this time yesterday' là thời điểm cụ thể trong quá khứ, dùng Past Continuous (were studying)."
+      }
+    ],
     "exercises": [
       {
         "id": "p3-ex1",

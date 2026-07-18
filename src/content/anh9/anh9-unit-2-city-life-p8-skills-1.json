@@ -17,6 +17,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "According to the reading, what is one of the most serious city problems?",
+        "options": ["lack of schools", "traffic congestion", "too many parks", "not enough food"],
+        "correct": 1,
+        "explanation": "Traffic congestion is one of the most serious city problems."
+      },
+      {
+        "type": "mcq",
+        "question": "What is London's famous underground system called?",
+        "options": ["The Metro", "The Tube", "The Subway", "The Rail"],
+        "correct": 1,
+        "explanation": "London's underground system is called the Tube."
+      },
+      {
+        "type": "mcq",
+        "question": "How much waste has San Francisco reduced?",
+        "options": ["50%", "60%", "80%", "90%"],
+        "correct": 2,
+        "explanation": "San Francisco reduced waste by 80%."
+      },
+      {
+        "type": "mcq",
+        "question": "What did Vienna do to reduce noise pollution?",
+        "options": ["closed factories", "built noise barriers and planted trees", "banned cars", "moved people out"],
+        "correct": 1,
+        "explanation": "Vienna built noise barriers and planted trees to absorb sound."
+      },
+      {
+        "type": "mcq",
+        "question": "The more people use public transport, the _____ there is.",
+        "options": ["more pollution", "less pollution", "more traffic", "more noise"],
+        "correct": 1,
+        "explanation": "The more people use public transport, the less pollution there is."
+      },
+      {
+        "type": "mcq",
+        "question": "What is a solution for traffic congestion mentioned in the reading?",
+        "options": ["build more private roads", "improve public transport", "ban all cars", "increase parking fees"],
+        "correct": 1,
+        "explanation": "Many cities improved public transport to reduce traffic congestion."
+      },
+      {
+        "type": "mcq",
+        "question": "In the speaking section, how should you structure your discussion?",
+        "options": ["problem → cause → solution → result", "solution → problem", "story → conclusion", "question → answer"],
+        "correct": 0,
+        "explanation": "Structure: Problem → Cause → Solution → Result."
+      },
+      {
+        "type": "mcq",
+        "question": "The reading mentions that Tokyo has _____.",
+        "options": ["the most cars", "an efficient train network", "the worst traffic", "no public transport"],
+        "correct": 1,
+        "explanation": "Tokyo has one of the most efficient train networks in the world."
+      },
+      {
+        "type": "mcq",
+        "question": "Waste management is a problem because _____.",
+        "options": ["cities produce too much rubbish", "there are no bins", "people don't buy things", "rubbish is useful"],
+        "correct": 0,
+        "explanation": "Big cities produce thousands of tons of rubbish every day."
+      },
+      {
+        "type": "mcq",
+        "question": "What language structure is recommended for the speaking task?",
+        "options": ["The more... the more...", "If I were you...", "I wish...", "Have you ever...?"],
+        "correct": 0,
+        "explanation": "The more... the more... (double comparative) is recommended."
+      }
+    ],
     "exercises": [
       {
         "id": "sk1-mcq1",

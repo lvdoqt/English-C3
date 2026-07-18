@@ -23,6 +23,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "What does 'achievement' mean?",
+        "options": ["Thất bại", "Thành tựu", "Khó khăn", "Thử thách"],
+        "correct": 1,
+        "explanation": "'Achievement' nghĩa là thành tựu, điều đạt được sau nỗ lực."
+      },
+      {
+        "type": "mcq",
+        "question": "Which word means 'người tiên phong'?",
+        "options": ["Follower", "Pioneer", "Observer", "Learner"],
+        "correct": 1,
+        "explanation": "'Pioneer' nghĩa là người tiên phong, người đi đầu trong lĩnh vực nào đó."
+      },
+      {
+        "type": "mcq",
+        "question": "Choose the correct synonym of 'devoted':",
+        "options": ["Lazy", "Dedicated", "Careless", "Indifferent"],
+        "correct": 1,
+        "explanation": "'Devoted' và 'dedicated' đều có nghĩa là tận tụy, hết lòng."
+      },
+      {
+        "type": "mcq",
+        "question": "What is a 'biography'?",
+        "options": ["Một cuốn tiểu thuyết", "Câu chuyện về cuộc đời ai đó", "Một bài báo khoa học", "Một cuốn sách dạy nấu ăn"],
+        "correct": 1,
+        "explanation": "'Biography' là tiểu sử, câu chuyện kể về cuộc đời của một người."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: 'His _____ to science earned him international recognition.'",
+        "options": ["contribute", "contribution", "contributor", "contributing"],
+        "correct": 1,
+        "explanation": "'Contribution' (danh từ) nghĩa là sự đóng góp, phù hợp trong câu này."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'influential' mean?",
+        "options": ["Yếu đuối", "Có ảnh hưởng lớn", "Không quan trọng", "Bình thường"],
+        "correct": 1,
+        "explanation": "'Influential' (tính từ) nghĩa là có ảnh hưởng, có sức ảnh hưởng lớn."
+      },
+      {
+        "type": "mcq",
+        "question": "Fill in: 'Steve Jobs was a _____ leader who changed the technology industry.'",
+        "options": ["vision", "visionary", "visible", "visit"],
+        "correct": 1,
+        "explanation": "'Visionary' (có tầm nhìn xa) là tính từ phù hợp mô tả Steve Jobs."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'legacy' refer to?",
+        "options": ["Tài sản để lại", "Di sản, những gì để lại cho đời sau", "Ngôi nhà", "Công việc hiện tại"],
+        "correct": 1,
+        "explanation": "'Legacy' là di sản, những thành tựu và ảnh hưởng để lại cho thế hệ sau."
+      },
+      {
+        "type": "mcq",
+        "question": "Choose the correct form: 'She was _____ to succeed despite many obstacles.'",
+        "options": ["determine", "determined", "determination", "determining"],
+        "correct": 1,
+        "explanation": "'Determined' (tính từ) nghĩa là quyết tâm, kiên định."
+      },
+      {
+        "type": "mcq",
+        "question": "Which word is an antonym of 'courageous'?",
+        "options": ["Brave", "Fearless", "Cowardly", "Bold"],
+        "correct": 2,
+        "explanation": "'Cowardly' (hèn nhát) là trái nghĩa với 'courageous' (dũng cảm)."
+      }
+    ],
     "exercises": [
       {
         "id": "p2-ex1",

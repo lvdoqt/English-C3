@@ -13,6 +13,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Which word has stress on the FIRST syllable?",
+        "options": ["explore", "discover", "travel", "enjoy"],
+        "correct": 2,
+        "explanation": "travel → TRA-vel, trọng âm rơi vào âm tiết thứ nhất."
+      },
+      {
+        "type": "mcq",
+        "question": "Which word has stress on the SECOND syllable?",
+        "options": ["trip", "journey", "visit", "explore"],
+        "correct": 3,
+        "explanation": "explore → ex-PLORE."
+      },
+      {
+        "type": "mcq",
+        "question": "A long trip to a distant place is called a _____.",
+        "options": ["trip", "journey", "travel", "visit"],
+        "correct": 1,
+        "explanation": "journey = hành trình dài."
+      },
+      {
+        "type": "mcq",
+        "question": "The word 'fantastic' has stress on which syllable?",
+        "options": ["First", "Second", "Third"],
+        "correct": 1,
+        "explanation": "fantastic → fan-TAS-tic."
+      },
+      {
+        "type": "mcq",
+        "question": "Which word means 'khám phá'?",
+        "options": ["enjoy", "explore", "taste", "climb"],
+        "correct": 1,
+        "explanation": "explore = khám phá."
+      },
+      {
+        "type": "mcq",
+        "question": "Nouns with 2 syllables usually have stress on the _____ syllable.",
+        "options": ["first", "second", "third", "last"],
+        "correct": 0,
+        "explanation": "Danh từ 2 âm tiết thường có trọng âm rơi vào âm tiết thứ nhất."
+      },
+      {
+        "type": "mcq",
+        "question": "Verbs with 2 syllables usually have stress on the _____ syllable.",
+        "options": ["first", "second", "third", "last"],
+        "correct": 1,
+        "explanation": "Động từ 2 âm tiết thường có trọng âm rơi vào âm tiết thứ hai."
+      },
+      {
+        "type": "mcq",
+        "question": "The word 'amazing' has stress on which syllable?",
+        "options": ["First", "Second", "Third"],
+        "correct": 1,
+        "explanation": "amazing → a-MA-zing."
+      },
+      {
+        "type": "mcq",
+        "question": "Which is a noun meaning 'phong cảnh'?",
+        "options": ["scenery", "activity", "journey", "adventure"],
+        "correct": 0,
+        "explanation": "scenery = phong cảnh."
+      },
+      {
+        "type": "mcq",
+        "question": "The word 'experience' has stress on which syllable?",
+        "options": ["First", "Second", "Third", "Fourth"],
+        "correct": 1,
+        "explanation": "experience → ex-PE-ri-ence."
+      }
+    ],
     "exercises": [
       {
         "id": "cl1-mcq1",

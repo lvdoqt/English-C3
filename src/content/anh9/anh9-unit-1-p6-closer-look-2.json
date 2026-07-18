@@ -13,6 +13,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Complete: 'I don't know _____ to do.'",
+        "options": ["what", "why", "which", "whose"],
+        "correct": 0,
+        "explanation": "what to do = làm gì."
+      },
+      {
+        "type": "mcq",
+        "question": "She asked me _____ to go.",
+        "options": ["what", "why", "where", "who"],
+        "correct": 2,
+        "explanation": "where to go = đi đâu."
+      },
+      {
+        "type": "mcq",
+        "question": "Which question word CANNOT be used with 'to-infinitive'?",
+        "options": ["what", "where", "why", "how"],
+        "correct": 2,
+        "explanation": "'why' không được dùng trong cấu trúc 'Wh-word + to-infinitive'."
+      },
+      {
+        "type": "mcq",
+        "question": "The phrasal verb 'look after' means _____.",
+        "options": ["tìm kiếm", "chăm sóc", "nhìn vào", "chờ đợi"],
+        "correct": 1,
+        "explanation": "look after = chăm sóc."
+      },
+      {
+        "type": "mcq",
+        "question": "They _____ a new community centre in our suburb last year.",
+        "options": ["set off", "set up", "set out", "set in"],
+        "correct": 1,
+        "explanation": "set up = thành lập."
+      },
+      {
+        "type": "mcq",
+        "question": "He showed me _____ to use this machine.",
+        "options": ["what", "how", "where", "when"],
+        "correct": 1,
+        "explanation": "how to use = cách sử dụng."
+      },
+      {
+        "type": "mcq",
+        "question": "The phrasal verb 'carry out' means _____.",
+        "options": ["thực hiện", "mang đi", "tiếp tục", "thành lập"],
+        "correct": 0,
+        "explanation": "carry out = thực hiện."
+      },
+      {
+        "type": "mcq",
+        "question": "I wonder _____ to ask for help.",
+        "options": ["when", "where", "who", "what"],
+        "correct": 2,
+        "explanation": "who to ask = hỏi ai."
+      },
+      {
+        "type": "mcq",
+        "question": "Traditional skills are _____ down from generation to generation.",
+        "options": ["handed", "turned", "cut", "broken"],
+        "correct": 0,
+        "explanation": "hand down = truyền lại (thế hệ này sang thế hệ khác)."
+      },
+      {
+        "type": "mcq",
+        "question": "Tell me _____ to start the project.",
+        "options": ["what", "why", "when", "which"],
+        "correct": 2,
+        "explanation": "when to start = khi nào bắt đầu."
+      }
+    ],
     "exercises": [
       {
         "id": "acl2-mcq1",

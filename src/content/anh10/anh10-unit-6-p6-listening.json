@@ -27,6 +27,128 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Steve Jobs sinh ngày tháng năm nào?",
+        "options": [
+          "24/2/1955",
+          "24/2/1965",
+          "1/4/1976",
+          "5/10/2011"
+        ],
+        "correct": 0,
+        "explanation": "Bài nghe nêu rõ: 'Steve Jobs was born on February 24, 1955, in San Francisco, California.'"
+      },
+      {
+        "type": "mcq",
+        "question": "Steve Jobs đồng sáng lập Apple với ai?",
+        "options": [
+          "Bill Gates",
+          "Steve Wozniak",
+          "Tim Cook",
+          "Elon Musk"
+        ],
+        "correct": 1,
+        "explanation": "Jobs đồng sáng lập Apple với Steve Wozniak trong gara nhà bố mẹ năm 1976."
+      },
+      {
+        "type": "mcq",
+        "question": "Tại sao Jobs rời Apple năm 1985?",
+        "options": [
+          "Vì ông muốn nghỉ hưu",
+          "Vì tranh chấp quyền lực với hội đồng quản trị",
+          "Vì công ty phá sản",
+          "Vì ông bị bệnh"
+        ],
+        "correct": 1,
+        "explanation": "Sau cuộc tranh chấp quyền lực, Jobs bị buộc phải rời khỏi Apple năm 1985."
+      },
+      {
+        "type": "mcq",
+        "question": "Bộ phim nổi tiếng nào do Pixar - công ty Jobs mua lại - sản xuất?",
+        "options": [
+          "Frozen",
+          "Toy Story",
+          "The Lion King",
+          "Finding Nemo"
+        ],
+        "correct": 1,
+        "explanation": "Pixar sản xuất Toy Story và nhiều bộ phim hoạt hình thành công khác."
+      },
+      {
+        "type": "mcq",
+        "question": "Jobs trở lại Apple vào năm nào?",
+        "options": [
+          "1985",
+          "1990",
+          "1997",
+          "2005"
+        ],
+        "correct": 2,
+        "explanation": "Năm 1997, Apple đang gặp khó khăn và mời Jobs trở lại để vực dậy công ty."
+      },
+      {
+        "type": "mcq",
+        "question": "Câu nói nổi tiếng của Jobs trong bài diễn văn tại Stanford là gì?",
+        "options": [
+          "Think different",
+          "Stay hungry, stay foolish",
+          "Just do it",
+          "The sky is the limit"
+        ],
+        "correct": 1,
+        "explanation": "'Stay hungry, stay foolish' là câu nói nổi tiếng trong bài phát biểu tại Stanford năm 2005."
+      },
+      {
+        "type": "mcq",
+        "question": "Jobs mất năm bao nhiêu tuổi?",
+        "options": [
+          "50",
+          "56",
+          "60",
+          "65"
+        ],
+        "correct": 1,
+        "explanation": "Steve Jobs qua đời ngày 5/10/2011 ở tuổi 56 sau thời gian chống chọi với ung thư tụy."
+      },
+      {
+        "type": "mcq",
+        "question": "Kỹ năng 'pre-listening' bao gồm việc gì?",
+        "options": [
+          "Kiểm tra đáp án sau khi nghe",
+          "Đọc câu hỏi trước và dự đoán nội dung",
+          "Nghe và ghi chú từ khóa",
+          "Nói lại nội dung đã nghe"
+        ],
+        "correct": 1,
+        "explanation": "Pre-listening là đọc trước câu hỏi và dự đoán nội dung sẽ nghe để chuẩn bị tốt hơn."
+      },
+      {
+        "type": "mcq",
+        "question": "Sản phẩm nào KHÔNG được đề cập trong bài nghe về Steve Jobs?",
+        "options": [
+          "iMac",
+          "iPhone",
+          "Apple Watch",
+          "iPad"
+        ],
+        "correct": 2,
+        "explanation": "Bài nghe đề cập iMac, iPod, iPhone và iPad nhưng không nhắc đến Apple Watch."
+      },
+      {
+        "type": "mcq",
+        "question": "Jobs được mô tả là người như thế nào?",
+        "options": [
+          "Cầu toàn và chú ý đến chi tiết",
+          "Lười biếng và dễ bỏ cuộc",
+          "Thiếu sáng tạo",
+          "Không quan tâm đến thiết kế"
+        ],
+        "correct": 0,
+        "explanation": "Bài nghe mô tả Jobs là người cầu toàn (perfectionist) và rất chú trọng đến chi tiết."
+      }
+    ],
     "exercises": [
       {
         "id": "p6-ex1",

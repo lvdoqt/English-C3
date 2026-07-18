@@ -21,6 +21,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Which is the correct structure after 'suggest'?",
+        "options": ["suggest + to V", "suggest + V-ing", "suggest + V", "suggest + V-ed"],
+        "correct": 1,
+        "explanation": "suggest + V-ing là cấu trúc đúng."
+      },
+      {
+        "type": "mcq",
+        "question": "I suggest (that) you ______ update your software.",
+        "options": ["can", "will", "should", "must"],
+        "correct": 2,
+        "explanation": "suggest + (that) + S + should + V."
+      },
+      {
+        "type": "mcq",
+        "question": "Which sentence is grammatically correct?",
+        "options": ["She advises to study hard.", "She advises studying hard.", "She advises study hard.", "She advises studied hard."],
+        "correct": 1,
+        "explanation": "advise + V-ing là cấu trúc đúng."
+      },
+      {
+        "type": "mcq",
+        "question": "Choose the correct sentence:",
+        "options": ["They recommend to visit the museum.", "They recommend visiting the museum.", "They recommend visit the museum.", "They recommend visited the museum."],
+        "correct": 1,
+        "explanation": "recommend + V-ing là đúng."
+      },
+      {
+        "type": "mcq",
+        "question": "The technician recommends (that) you ______ check the warranty.",
+        "options": ["should", "can", "will", "may"],
+        "correct": 0,
+        "explanation": "recommend + (that) + S + should + V."
+      },
+      {
+        "type": "mcq",
+        "question": "I advise ______ the battery before using the device.",
+        "options": ["charge", "to charge", "charging", "charged"],
+        "correct": 2,
+        "explanation": "advise + V-ing: charging."
+      },
+      {
+        "type": "mcq",
+        "question": "Which verb is the strongest in terms of recommendation?",
+        "options": ["Suggest", "Advise", "Recommend", "They are all the same"],
+        "correct": 2,
+        "explanation": "Recommend thường mang tính chuyên nghiệp và mạnh nhất trong ba từ."
+      },
+      {
+        "type": "mcq",
+        "question": "Choose the INCORRECT sentence:",
+        "options": ["I suggest buying a new phone.", "I suggest to buy a new phone.", "I suggest (that) you should buy a new phone.", "I suggest looking at this model."],
+        "correct": 1,
+        "explanation": "suggest + to V là SAI. suggest + V-ing hoặc suggest + (that) + S + should + V mới đúng."
+      },
+      {
+        "type": "mcq",
+        "question": "She advises me ______ the computer regularly.",
+        "options": ["restart", "restarting", "to restart", "restarted"],
+        "correct": 2,
+        "explanation": "advise + O + to V là cấu trúc riêng của advise."
+      },
+      {
+        "type": "mcq",
+        "question": "I suggest ______ a backup of your important files.",
+        "options": ["make", "making", "to make", "made"],
+        "correct": 1,
+        "explanation": "suggest + V-ing: making."
+      }
+    ],
     "exercises": [
       {
         "id": "gr-mcq1",

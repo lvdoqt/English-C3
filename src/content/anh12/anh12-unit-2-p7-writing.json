@@ -19,6 +19,18 @@
         }
       ]
     },
+    "practice": [
+      {"type":"mcq","question":"A biography should be written mainly in:","options":["Present Simple","Past tenses","Future Simple","Present Continuous"],"correct":1,"explanation":"Tiểu sử thường được viết ở thì quá khứ."},
+      {"type":"mcq","question":"Which linking word is used to show sequence?","options":["However","First","Although","Therefore"],"correct":1,"explanation":"'First' (đầu tiên) dùng để chỉ trình tự các sự kiện."},
+      {"type":"mcq","question":"The standard structure of a biography includes:","options":["Only introduction","Introduction, body paragraphs, and conclusion","Only body","Random order"],"correct":1,"explanation":"Tiểu sử có cấu trúc: mở bài, thân bài và kết luận."},
+      {"type":"mcq","question":"'Marie Curie _____ in Warsaw in 1867.'","options":["Is born","Was born","Has been born","Is being born"],"correct":1,"explanation":"Dùng 'was born' (Past Simple) để nói về sự kiện sinh ra trong quá khứ."},
+      {"type":"mcq","question":"Which tense describes completed actions in a person's life?","options":["Present Perfect","Past Simple","Past Perfect","Present Continuous"],"correct":1,"explanation":"Past Simple diễn tả hành động đã hoàn thành trong quá khứ."},
+      {"type":"mcq","question":"'_____, she conducted important research. _____, she won two Nobel Prizes.'","options":["Firstly / Finally","However / Although","Because / So","Or / But"],"correct":0,"explanation":"'Firstly' và 'Finally' dùng để chỉ trình tự thời gian."},
+      {"type":"mcq","question":"A good biography conclusion should:","options":["Introduce new information","Summarize the person's legacy","Change the topic","Ask questions"],"correct":1,"explanation":"Kết luận nên tóm tắt di sản và ảnh hưởng của nhân vật."},
+      {"type":"mcq","question":"The word 'legacy' in a biography refers to:","options":["The person's wealth","The lasting impact of a person's life","The person's mistakes","The person's appearance"],"correct":1,"explanation":"'Legacy' là di sản, ảnh hưởng lâu dài của một người."},
+      {"type":"mcq","question":"Which sentence is grammatically correct for a biography?","options":["She dies in 1934.","She died in 1934.","She has died in 1934.","She is dying in 1934."],"correct":1,"explanation":"Dùng Past Simple (died) cho sự kiện đã xảy ra và kết thúc trong quá khứ."},
+      {"type":"mcq","question":"Linking words like 'in addition' and 'furthermore' are used to:","options":["Show contrast","Add information","Show cause and effect","Conclude"],"correct":1,"explanation":"'In addition' và 'furthermore' dùng để thêm thông tin."}
+    ],
     "exercises": [
       {
         "id": "p7-test-mcq1",

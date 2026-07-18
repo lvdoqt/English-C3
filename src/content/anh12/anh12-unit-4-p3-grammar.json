@@ -22,6 +22,18 @@
         }
       ]
     },
+    "practice": [
+      {"type":"mcq","question":"Complete: 'Urbanisation _____ rapidly since 2000.'","options":["increased","has increased","is increasing","increases"],"correct":1,"explanation":"Present Perfect 'has increased' với 'since 2000'."},
+      {"type":"mcq","question":"Choose the correct sentence with double comparative:","options":["The city is big, more crowded.","The bigger the city, the more crowded it gets.","The big city, the crowd.","Bigger city, crowd more."],"correct":1,"explanation":"Cấu trúc so sánh kép: The + comparative..., the + comparative..."},
+      {"type":"mcq","question":"Complete: 'I _____ in this city for 10 years.'","options":["live","lived","have lived","am living"],"correct":2,"explanation":"Present Perfect 'have lived' với 'for 10 years' chỉ khoảng thời gian."},
+      {"type":"mcq","question":"Complete: 'The more people migrate, the _____ housing becomes.'","options":["expensive","more expensive","most expensive","expensiver"],"correct":1,"explanation":"So sánh kép với tính từ dài: the more expensive."},
+      {"type":"mcq","question":"Which signal word is commonly used with Present Perfect?","options":["Yesterday","Last week","Since","Ago"],"correct":2,"explanation":"'Since' là dấu hiệu của thì Present Perfect."},
+      {"type":"mcq","question":"Complete: 'They _____ the new metro line yet.'","options":["haven't opened","didn't open","don't open","aren't opening"],"correct":0,"explanation":"Present Perfect phủ định 'haven't opened' với 'yet'."},
+      {"type":"mcq","question":"Choose the correct form: 'The _____ the city grows, the _____ the problems become.'","options":["fast/bad","faster/worse","fastest/worst","fast/badder"],"correct":1,"explanation":"So sánh kép: The faster..., the worse..."},
+      {"type":"mcq","question":"Complete: '_____ you ever _____ to Ho Chi Minh City?'","options":["Did/go","Have/been","Do/go","Are/going"],"correct":1,"explanation":"Present Perfect 'Have you ever been' hỏi về kinh nghiệm."},
+      {"type":"mcq","question":"Complete: 'The more money we invest, the _____ infrastructure we have.'","options":["good","better","best","well"],"correct":1,"explanation":"So sánh kép với 'good → better': the better infrastructure."},
+      {"type":"mcq","question":"Which is correct?","options":["She has moved last year.","She moved last year.","She moves last year.","She is moving last year."],"correct":1,"explanation":"'Last year' là thời gian xác định trong quá khứ → dùng Past Simple."}
+    ],
     "exercises": [
       {
         "id": "grammar-ex1",

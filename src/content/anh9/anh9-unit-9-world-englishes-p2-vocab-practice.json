@@ -13,6 +13,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Which word means 'a regional variety of a language with its own words and grammar'?",
+        "options": ["dialect", "accent", "slang", "idiolect"],
+        "correct": 0,
+        "explanation": "dialect = phương ngữ, có từ vựng và ngữ pháp riêng."
+      },
+      {
+        "type": "mcq",
+        "question": "In American English, 'elevator' is the equivalent of British English _____.",
+        "options": ["lift", "lorry", "flat", "biscuit"],
+        "correct": 0,
+        "explanation": "BrE: lift = AmE: elevator (thang máy)."
+      },
+      {
+        "type": "mcq",
+        "question": "A person who can speak many languages is called _____.",
+        "options": ["bilingual", "multilingual", "trilingual", "monolingual"],
+        "correct": 1,
+        "explanation": "multilingual = đa ngữ (nói được nhiều thứ tiếng)."
+      },
+      {
+        "type": "mcq",
+        "question": "The word 'lorry' in British English means _____ in American English.",
+        "options": ["truck", "car", "bus", "van"],
+        "correct": 0,
+        "explanation": "BrE: lorry = AmE: truck (xe tải)."
+      },
+      {
+        "type": "mcq",
+        "question": "Which phrase means 'to become familiar with something through experience'?",
+        "options": ["get used to", "give up", "take up", "look for"],
+        "correct": 0,
+        "explanation": "get used to = quen với, thích nghi với."
+      },
+      {
+        "type": "mcq",
+        "question": "British English spells 'centre' while American English spells _____.",
+        "options": ["center", "centr", "centar", "centere"],
+        "correct": 0,
+        "explanation": "centre (BrE) vs center (AmE) – sự khác biệt về chính tả."
+      },
+      {
+        "type": "mcq",
+        "question": "Australia's unique English variety is called _____.",
+        "options": ["Australian English", "Aussie slang", "Outback English", "Kangaroo English"],
+        "correct": 0,
+        "explanation": "Australian English là biến thể tiếng Anh của Úc."
+      },
+      {
+        "type": "mcq",
+        "question": "The word 'rubbish' in British English means _____ in American English.",
+        "options": ["trash", "recycle", "waste", "litter"],
+        "correct": 0,
+        "explanation": "BrE: rubbish = AmE: trash/garbage (rác)."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'Singlish' refer to?",
+        "options": ["Singapore English", "Singing in English", "British slang", "American dialect"],
+        "correct": 0,
+        "explanation": "Singlish = Singaporean English, pha trộn tiếng Anh với tiếng Trung, Mã Lai và Tamil."
+      },
+      {
+        "type": "mcq",
+        "question": "The word 'petrol' in British English is _____ in American English.",
+        "options": ["gas", "oil", "diesel", "fuel"],
+        "correct": 0,
+        "explanation": "BrE: petrol = AmE: gas/gasoline (xăng)."
+      }
+    ],
     "exercises": [
       {
         "id": "vp-mcq1",

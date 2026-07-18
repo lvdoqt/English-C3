@@ -23,6 +23,138 @@
         }
       ]
     },
+    "practice": [
+      {
+        "id": "p2-practice-1",
+        "type": "mcq",
+        "question": "What does 'pioneer' mean?",
+        "options": [
+          "Người đi sau",
+          "Người tiên phong",
+          "Người thất bại",
+          "Người lười biếng"
+        ],
+        "correct": 1,
+        "explanation": "'Pioneer' nghĩa là người tiên phong, người đầu tiên làm một việc gì đó."
+      },
+      {
+        "id": "p2-practice-2",
+        "type": "mcq",
+        "question": "Which word is the noun form of 'determined'?",
+        "options": [
+          "Determination",
+          "Determine",
+          "Determinant",
+          "Determining"
+        ],
+        "correct": 0,
+        "explanation": "'Determination' (danh từ) là dạng danh từ của 'determined' (tính từ), nghĩa là sự quyết tâm."
+      },
+      {
+        "id": "p2-practice-3",
+        "type": "mcq",
+        "question": "'Legacy' most closely means:",
+        "options": [
+          "Di sản",
+          "Tiền bạc",
+          "Nhà cửa",
+          "Sách vở"
+        ],
+        "correct": 0,
+        "explanation": "'Legacy' nghĩa là di sản, những gì một người để lại cho thế hệ sau."
+      },
+      {
+        "id": "p2-practice-4",
+        "type": "mcq",
+        "question": "What does 'visionary' describe?",
+        "options": [
+          "Someone with poor eyesight",
+          "Someone with a clear vision for the future",
+          "Someone who is blind",
+          "Someone who cannot see clearly"
+        ],
+        "correct": 1,
+        "explanation": "'Visionary' (có tầm nhìn) mô tả người có khả năng nhìn xa trông rộng về tương lai."
+      },
+      {
+        "id": "p2-practice-5",
+        "type": "mcq",
+        "question": "Complete the collocation: 'make a _____'",
+        "options": [
+          "contribute",
+          "contribution",
+          "contributing",
+          "contributor"
+        ],
+        "correct": 1,
+        "explanation": "'Make a contribution' (đóng góp) là collocation đúng trong tiếng Anh."
+      },
+      {
+        "id": "p2-practice-6",
+        "type": "mcq",
+        "question": "A 'biography' is:",
+        "options": [
+          "A fictional story",
+          "A story about someone's life",
+          "A science textbook",
+          "A dictionary"
+        ],
+        "correct": 1,
+        "explanation": "'Biography' là tiểu sử, câu chuyện về cuộc đời của một người có thật."
+      },
+      {
+        "id": "p2-practice-7",
+        "type": "mcq",
+        "question": "Which word is a synonym of 'influential'?",
+        "options": [
+          "Weak",
+          "Powerful",
+          "Insignificant",
+          "Minor"
+        ],
+        "correct": 1,
+        "explanation": "'Influential' (có ảnh hưởng) đồng nghĩa với 'powerful' (mạnh mẽ, có quyền lực)."
+      },
+      {
+        "id": "p2-practice-8",
+        "type": "mcq",
+        "question": "'Struggle' is closest in meaning to:",
+        "options": [
+          "Sự dễ dàng",
+          "Sự đấu tranh",
+          "Sự thư giãn",
+          "Sự bỏ cuộc"
+        ],
+        "correct": 1,
+        "explanation": "'Struggle' nghĩa là sự đấu tranh, vật lộn để đạt được điều gì đó."
+      },
+      {
+        "id": "p2-practice-9",
+        "type": "mcq",
+        "question": "The adjective form of 'courage' is:",
+        "options": [
+          "Courageously",
+          "Courageous",
+          "Couraging",
+          "Encourage"
+        ],
+        "correct": 1,
+        "explanation": "'Courageous' (dũng cảm) là tính từ của 'courage' (lòng dũng cảm)."
+      },
+      {
+        "id": "p2-practice-10",
+        "type": "mcq",
+        "question": "What does 'devoted' mean?",
+        "options": [
+          "Tận tụy, hết lòng",
+          "Lười biếng",
+          "Vô tâm",
+          "Ích kỷ"
+        ],
+        "correct": 0,
+        "explanation": "'Devoted' nghĩa là tận tụy, hết lòng với ai đó hoặc việc gì đó."
+      }
+    ],
     "exercises": [
       {
         "id": "p2-ex1",

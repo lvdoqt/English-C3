@@ -23,6 +23,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "What does the word 'admire' mean?",
+        "options": ["ghét bỏ", "ngưỡng mộ", "thờ ơ", "phớt lờ"],
+        "correct": 1,
+        "explanation": "'Admire' nghĩa là ngưỡng mộ, tôn trọng và đánh giá cao ai đó."
+      },
+      {
+        "type": "mcq",
+        "question": "Which quality is NOT mentioned as a characteristic of admirable people?",
+        "options": ["Determination", "Perseverance", "Selfishness", "Courage"],
+        "correct": 2,
+        "explanation": "Selfishness (ích kỷ) không phải là phẩm chất đáng ngưỡng mộ."
+      },
+      {
+        "type": "mcq",
+        "question": "What challenge did Marie Curie face as a woman in science?",
+        "options": ["She was too young", "Discrimination", "Lack of intelligence", "Poor health"],
+        "correct": 1,
+        "explanation": "Marie Curie phải đối mặt với sự phân biệt đối xử vì là phụ nữ trong lĩnh vực khoa học."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete the sentence: 'Her story really _____ me to work hard.'",
+        "options": ["inspire", "inspires", "inspiring", "inspired"],
+        "correct": 1,
+        "explanation": "'Inspires' (hiện tại đơn, ngôi thứ 3 số ít) phù hợp với chủ ngữ 'Her story'."
+      },
+      {
+        "type": "mcq",
+        "question": "The word 'remarkable' means:",
+        "options": ["bình thường", "tệ hại", "xuất sắc, đáng chú ý", "nhàm chán"],
+        "correct": 2,
+        "explanation": "'Remarkable' nghĩa là xuất sắc, đáng chú ý, phi thường."
+      },
+      {
+        "type": "mcq",
+        "question": "What is the past tense of 'overcome'?",
+        "options": ["overcame", "overcomed", "overcome", "overcoming"],
+        "correct": 0,
+        "explanation": "'Overcame' là dạng quá khứ bất quy tắc của 'overcome'."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'dedication' mean?",
+        "options": ["sự lười biếng", "sự cống hiến", "sự thờ ơ", "sự lãng phí"],
+        "correct": 1,
+        "explanation": "'Dedication' (danh từ) nghĩa là sự cống hiến, tận tụy."
+      },
+      {
+        "type": "mcq",
+        "question": "The Vietnamese word meaning 'perseverance' is:",
+        "options": ["sự quyết tâm", "sự kiên trì", "lòng dũng cảm", "sự thông minh"],
+        "correct": 1,
+        "explanation": "'Perseverance' nghĩa là sự kiên trì, tiếp tục cố gắng bất chấp khó khăn."
+      },
+      {
+        "type": "mcq",
+        "question": "What lesson can we learn from Marie Curie's life?",
+        "options": ["Give up when facing difficulties", "Success comes without hard work", "Never give up on your dreams", "Money is the most important thing"],
+        "correct": 2,
+        "explanation": "Marie Curie dạy chúng ta không bao giờ từ bỏ ước mơ dù gặp khó khăn."
+      },
+      {
+        "type": "mcq",
+        "question": "Choose the correct word: 'She showed great _____ in achieving her goals.'",
+        "options": ["determined", "determine", "determination", "determining"],
+        "correct": 2,
+        "explanation": "'Determination' (danh từ - sự quyết tâm) là từ đúng trong câu này."
+      }
+    ],
     "exercises": [
       {
         "id": "p1-ex1",

@@ -23,6 +23,128 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Which expression is best for introducing the person you admire in a speaking task?",
+        "options": [
+          "I hate to say this but...",
+          "The person I admire most is...",
+          "I don't like anyone...",
+          "Maybe someone else..."
+        ],
+        "correct": 1,
+        "explanation": "'The person I admire most is...' là cách giới thiệu phù hợp và lịch sự nhất khi bắt đầu bài nói về người bạn ngưỡng mộ."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete the sentence: 'What I admire most about her is her _____.'",
+        "options": [
+          "laziness",
+          "determination",
+          "selfishness",
+          "boredom"
+        ],
+        "correct": 1,
+        "explanation": "'Determination' (sự quyết tâm) là phẩm chất tích cực đáng ngưỡng mộ, phù hợp với ngữ cảnh của câu."
+      },
+      {
+        "type": "mcq",
+        "question": "Which phrase correctly expresses admiration?",
+        "options": [
+          "I look down on him",
+          "I really look up to her",
+          "I ignore her",
+          "I dislike him"
+        ],
+        "correct": 1,
+        "explanation": "'Look up to someone' là cụm động từ nghĩa là ngưỡng mộ, tôn trọng ai đó. 'Look down on' là khinh thường."
+      },
+      {
+        "type": "mcq",
+        "question": "Choose the best way to describe achievements in a speech:",
+        "options": [
+          "She failed at everything",
+          "She achieved remarkable success in science",
+          "She avoided challenges",
+          "She refused to try"
+        ],
+        "correct": 1,
+        "explanation": "'Achieved remarkable success' là cách diễn đạt tích cực và phù hợp khi mô tả thành tựu của người mà bạn ngưỡng mộ."
+      },
+      {
+        "type": "mcq",
+        "question": "Which expression is used to give reasons in a speaking task?",
+        "options": [
+          "I don't know why",
+          "I admire her because",
+          "Maybe not",
+          "I'm not sure"
+        ],
+        "correct": 1,
+        "explanation": "'I admire her because...' là cấu trúc đơn giản và hiệu quả để đưa ra lý do tại sao bạn ngưỡng mộ ai đó."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: 'His story _____ me to work harder and never give up.'",
+        "options": [
+          "bores",
+          "inspires",
+          "discourages",
+          "confuses"
+        ],
+        "correct": 1,
+        "explanation": "'Inspires' (truyền cảm hứng) là từ phù hợp nhất trong ngữ cảnh tích cực này."
+      },
+      {
+        "type": "mcq",
+        "question": "Which phrase best describes overcoming challenges?",
+        "options": [
+          "She gave up easily",
+          "She avoided problems",
+          "She overcame many obstacles",
+          "She created difficulties"
+        ],
+        "correct": 2,
+        "explanation": "'Overcame many obstacles' (vượt qua nhiều trở ngại) là cách diễn đạt phổ biến khi nói về việc vượt qua thử thách."
+      },
+      {
+        "type": "mcq",
+        "question": "Choose the correct conclusion phrase for a speech:",
+        "options": [
+          "In conclusion",
+          "In the beginning",
+          "Never mind",
+          "I don't care"
+        ],
+        "correct": 0,
+        "explanation": "'In conclusion' (kết luận lại) là cụm từ chuyên dụng để kết thúc một bài nói một cách trang trọng và mạch lạc."
+      },
+      {
+        "type": "mcq",
+        "question": "Which linking word helps add more information in a speech?",
+        "options": [
+          "However",
+          "Moreover",
+          "Because",
+          "Although"
+        ],
+        "correct": 1,
+        "explanation": "'Moreover' (hơn nữa) được dùng để thêm thông tin bổ sung. 'However' chỉ sự tương phản, 'Because' chỉ nguyên nhân, 'Although' chỉ sự nhượng bộ."
+      },
+      {
+        "type": "mcq",
+        "question": "What is the correct order of a speaking outline about an admired person?",
+        "options": [
+          "Kết luận → Giới thiệu → Thành tựu → Lý do ngưỡng mộ",
+          "Giới thiệu → Thông tin cơ bản → Thành tựu → Phẩm chất → Ảnh hưởng → Kết luận",
+          "Thành tựu → Kết luận → Giới thiệu → Phẩm chất",
+          "Phẩm chất → Giới thiệu → Kết luận → Thành tựu"
+        ],
+        "correct": 1,
+        "explanation": "Thứ tự hợp lý: Giới thiệu → Thông tin cơ bản → Thành tựu → Phẩm chất → Ảnh hưởng đến bản thân → Kết luận."
+      }
+    ],
     "exercises": [
       {
         "id": "p5-ex1",

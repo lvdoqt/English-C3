@@ -17,6 +17,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "What does a guest say to book a hotel room?",
+        "options": ["I want to leave", "I'd like to make a reservation", "I need the bill", "I'm checking out"],
+        "correct": 1,
+        "explanation": "'I'd like to make a reservation' = Tôi muốn đặt phòng."
+      },
+      {
+        "type": "mcq",
+        "question": "How much is the hotel room per night in the dialogue?",
+        "options": ["$100", "$120", "$150", "$200"],
+        "correct": 1,
+        "explanation": "The receptionist says 'The rate is $120 per night'."
+      },
+      {
+        "type": "mcq",
+        "question": "What question do you ask to know the room price?",
+        "options": ["What time is check-in?", "How much does it cost per night?", "Does it have WiFi?", "Where is the hotel?"],
+        "correct": 1,
+        "explanation": "'How much does it cost per night?' hỏi về giá phòng."
+      },
+      {
+        "type": "mcq",
+        "question": "What does the travel agent say about the 2-day Ha Long Bay tour?",
+        "options": ["It's sold out", "It includes transport, meals, and a guide", "It's only on weekends", "It costs $300"],
+        "correct": 1,
+        "explanation": "The 2-day tour includes transport, accommodation, meals, and a guide."
+      },
+      {
+        "type": "mcq",
+        "question": "What discount do they offer for groups?",
+        "options": ["5%", "10%", "15%", "20%"],
+        "correct": 1,
+        "explanation": "They offer a 10% discount for groups of four or more."
+      },
+      {
+        "type": "mcq",
+        "question": "To ask about breakfast inclusion, you say: _____",
+        "options": ["What time is breakfast?", "Does it include breakfast?", "Is breakfast good?", "Where is breakfast?"],
+        "correct": 1,
+        "explanation": "'Does it include breakfast?' = Có bao gồm bữa sáng không?"
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'check in' mean?",
+        "options": ["thanh toán", "nhận phòng", "trả phòng", "đặt phòng"],
+        "correct": 1,
+        "explanation": "check in = làm thủ tục nhận phòng."
+      },
+      {
+        "type": "mcq",
+        "question": "When you decide to book, you say: _____",
+        "options": ["I'm not sure", "I'll take it", "Let me think", "Maybe later"],
+        "correct": 1,
+        "explanation": "'I'll take it' = Tôi sẽ lấy phòng / đặt tour này."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'a double room with a sea view' mean?",
+        "options": ["phòng đơn nhìn ra vườn", "phòng đôi nhìn ra biển", "phòng gia đình", "phòng suite"],
+        "correct": 1,
+        "explanation": "double room = phòng đôi, sea view = nhìn ra biển."
+      },
+      {
+        "type": "mcq",
+        "question": "Which expression is used to ask about availability?",
+        "options": ["How much?", "Do you have a room available?", "What time?", "Where is it?"],
+        "correct": 1,
+        "explanation": "'Do you have a room available?' = Còn phòng trống không?"
+      }
+    ],
     "exercises": [
       {
         "id": "comm-mcq1",

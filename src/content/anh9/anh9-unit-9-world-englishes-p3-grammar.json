@@ -9,6 +9,83 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "The girl _____ sits next to me is from Singapore.",
+        "options": ["who", "which", "whose", "where"],
+        "correct": 0,
+        "explanation": "who thay thế cho 'the girl' (người, chủ ngữ)."
+      },
+      {
+        "type": "mcq",
+        "question": "The country _____ English is an official language is India.",
+        "options": ["who", "which", "where", "when"],
+        "correct": 2,
+        "explanation": "where thay thế cho nơi chốn ('in which')."
+      },
+      {
+        "type": "mcq",
+        "question": "The student _____ parents are teachers speaks English very well.",
+        "options": ["who", "which", "whose", "whom"],
+        "correct": 2,
+        "explanation": "whose = sở hữu (parents của the student)."
+      },
+      {
+        "type": "mcq",
+        "question": "The book _____ I borrowed from the library is about World Englishes.",
+        "options": ["who", "which", "whose", "where"],
+        "correct": 1,
+        "explanation": "which thay thế cho 'the book' (vật, tân ngữ)."
+      },
+      {
+        "type": "mcq",
+        "question": "The year _____ I started learning English was 2015.",
+        "options": ["who", "which", "where", "when"],
+        "correct": 3,
+        "explanation": "when thay thế cho thời gian ('the year')."
+      },
+      {
+        "type": "mcq",
+        "question": "The woman _____ I met yesterday is a teacher from Australia.",
+        "options": ["who", "whom", "which", "whose"],
+        "correct": 1,
+        "explanation": "whom thay thế cho người (tân ngữ, có thể bỏ)."
+      },
+      {
+        "type": "mcq",
+        "question": "Which sentence is correct?",
+        "options": [
+          "The man which speaks English is my teacher.",
+          "The man who speaks English is my teacher.",
+          "The man whose speaks English is my teacher.",
+          "The man where speaks English is my teacher."
+        ],
+        "correct": 1,
+        "explanation": "who dùng cho người (chủ ngữ). 'Which' dùng cho vật."
+      },
+      {
+        "type": "mcq",
+        "question": "Reduce: 'The person who is talking to Mark' → 'The person _____ to Mark'.",
+        "options": ["talk", "talks", "talking", "talked"],
+        "correct": 2,
+        "explanation": "Rút gọn mệnh đề chủ động: who is talking → talking."
+      },
+      {
+        "type": "mcq",
+        "question": "Reduce: 'The book which was written by her' → 'The book _____ by her'.",
+        "options": ["write", "writes", "writing", "written"],
+        "correct": 3,
+        "explanation": "Rút gọn mệnh đề bị động: which was written → written."
+      },
+      {
+        "type": "mcq",
+        "question": "Reduce: 'The first student who came' → 'The first student _____'.",
+        "options": ["come", "came", "coming", "to come"],
+        "correct": 3,
+        "explanation": "Rút gọn: who came → to come (sau 'the first/the last/the only')."
+      }
+    ],
     "exercises": [
       {
         "id": "gr-mcq1",

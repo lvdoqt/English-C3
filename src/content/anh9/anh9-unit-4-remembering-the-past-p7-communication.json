@@ -21,6 +21,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Which expression shows nostalgia?",
+        "options": ["I'm happy now", "Those were the days!", "I don't care", "Let's move on"],
+        "correct": 1,
+        "explanation": "'Those were the days!' thể hiện hoài niệm."
+      },
+      {
+        "type": "mcq",
+        "question": "The phrase 'I remember + V-ing' is used to _____.",
+        "options": ["talk about a plan", "describe a memory", "give an order", "make a suggestion"],
+        "correct": 1,
+        "explanation": "'I remember + V-ing' = tôi nhớ đã làm gì."
+      },
+      {
+        "type": "mcq",
+        "question": "'It brings back memories' means _____.",
+        "options": ["nó tạo ký ức mới", "nó gợi lại ký ức", "nó xoá ký ức", "nó làm tôi buồn"],
+        "correct": 1,
+        "explanation": "'It brings back memories' = nó gợi lại ký ức."
+      },
+      {
+        "type": "mcq",
+        "question": "Which phrase means 'khi tôi còn nhỏ'?",
+        "options": ["in the future", "when I grow up", "when I was young", "next year"],
+        "correct": 2,
+        "explanation": "'when I was young' = khi tôi còn nhỏ."
+      },
+      {
+        "type": "mcq",
+        "question": "In the listening, what is Lan's memory about?",
+        "options": ["first day at primary school", "a trip to the beach", "her birthday", "a festival"],
+        "correct": 0,
+        "explanation": "Lan's memory is about her first day at primary school."
+      },
+      {
+        "type": "mcq",
+        "question": "Minh's memory is about fishing with his _____.",
+        "options": ["father", "grandfather", "brother", "friend"],
+        "correct": 1,
+        "explanation": "Minh's memory is about fishing with his grandfather."
+      },
+      {
+        "type": "mcq",
+        "question": "Hoa felt _____ when visiting Literature Temple.",
+        "options": ["nervous", "happy", "proud", "worried"],
+        "correct": 2,
+        "explanation": "Hoa felt proud."
+      },
+      {
+        "type": "mcq",
+        "question": "Which structure is used to express a wish about the past?",
+        "options": ["I wish + past simple", "I wish + present simple", "I wish + future", "I wish + V-ing"],
+        "correct": 0,
+        "explanation": "'I wish + past simple' diễn tả ước muốn không có thật ở hiện tại."
+      },
+      {
+        "type": "mcq",
+        "question": "In the speaking section, what should you include in your favourite memory?",
+        "options": ["only the date", "when, where, who, and why it's special", "only names", "only feelings"],
+        "correct": 1,
+        "explanation": "You should describe when, where, who was there, and why it's special."
+      },
+      {
+        "type": "mcq",
+        "question": "The sample speaking memory is about a trip to _____.",
+        "options": ["Ha Noi", "Da Lat", "Ha Long", "Sapa"],
+        "correct": 1,
+        "explanation": "The sample memory is about a family trip to Da Lat."
+      }
+    ],
     "exercises": [
       {
         "id": "comm-mcq1",

@@ -14,6 +14,79 @@
       "difficulty_level": "easy",
       "is_published": true,
       "thumbnail_url": "https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?q=80&w=2644&auto=format&fit=crop",
+      "has_sub_lessons": true,
+      "sub_lessons": [
+        {
+          "id": "anh6-unit-4-p1",
+          "name": "Part 1: Getting Started",
+          "slug": "p1-getting-started",
+          "description": "Introduction to neighbourhoods and places",
+          "duration_minutes": 45,
+          "difficulty_level": "easy",
+          "order": 1,
+          "file": "anh6-unit-4-p1-getting-started.json"
+        },
+        {
+          "id": "anh6-unit-4-p2",
+          "name": "Part 2: Vocabulary",
+          "slug": "p2-vocabulary",
+          "description": "Key words and phrases about neighbourhoods",
+          "duration_minutes": 45,
+          "difficulty_level": "easy",
+          "order": 2,
+          "file": "anh6-unit-4-p2-vocabulary.json"
+        },
+        {
+          "id": "anh6-unit-4-p3",
+          "name": "Part 3: Grammar",
+          "slug": "p3-grammar",
+          "description": "Language focus - comparative adjectives",
+          "duration_minutes": 60,
+          "difficulty_level": "medium",
+          "order": 3,
+          "file": "anh6-unit-4-p3-grammar.json"
+        },
+        {
+          "id": "anh6-unit-4-p4",
+          "name": "Part 4: Reading",
+          "slug": "p4-reading",
+          "description": "Reading comprehension about neighbourhoods",
+          "duration_minutes": 45,
+          "difficulty_level": "medium",
+          "order": 4,
+          "file": "anh6-unit-4-p4-reading.json"
+        },
+        {
+          "id": "anh6-unit-4-p5",
+          "name": "Part 5: Speaking",
+          "slug": "p5-speaking",
+          "description": "Communication skills about neighbourhoods",
+          "duration_minutes": 45,
+          "difficulty_level": "medium",
+          "order": 5,
+          "file": "anh6-unit-4-p5-speaking.json"
+        },
+        {
+          "id": "anh6-unit-4-p6",
+          "name": "Part 6: Listening",
+          "slug": "p6-listening",
+          "description": "Audio skills about neighbourhoods",
+          "duration_minutes": 45,
+          "difficulty_level": "medium",
+          "order": 6,
+          "file": "anh6-unit-4-p6-listening.json"
+        },
+        {
+          "id": "anh6-unit-4-p7",
+          "name": "Part 7: Writing",
+          "slug": "p7-writing",
+          "description": "Write about your neighbourhood",
+          "duration_minutes": 60,
+          "difficulty_level": "hard",
+          "order": 7,
+          "file": "anh6-unit-4-p7-writing.json"
+        }
+      ],
       "question_types": [
         {
           "id": "vocab-4",
@@ -151,7 +224,12 @@
             "id": "mcq1",
             "type": "mcq",
             "question": "My house is ______ than yours.",
-            "options": ["big", "bigger", "more big", "biggest"],
+            "options": [
+              "big",
+              "bigger",
+              "more big",
+              "biggest"
+            ],
             "correct": 1,
             "explanation": "Tính từ 'big' (1 âm tiết) gấp đôi phụ âm + er → bigger."
           },
@@ -159,7 +237,12 @@
             "id": "mcq2",
             "type": "mcq",
             "question": "The city is ______ than the countryside.",
-            "options": ["noisy", "noisier", "more noisy", "noisiest"],
+            "options": [
+              "noisy",
+              "noisier",
+              "more noisy",
+              "noisiest"
+            ],
             "correct": 1,
             "explanation": "Tính từ 'noisy' kết thúc bằng 'y' → đổi 'y' thành 'ier' → noisier."
           },
@@ -167,7 +250,12 @@
             "id": "mcq3",
             "type": "mcq",
             "question": "This building is ______ than that one.",
-            "options": ["modern", "moderner", "more modern", "most modern"],
+            "options": [
+              "modern",
+              "moderner",
+              "more modern",
+              "most modern"
+            ],
             "correct": 2,
             "explanation": "Tính từ 'modern' (2 âm tiết) dùng 'more' + adj + than."
           },
@@ -175,7 +263,12 @@
             "id": "mcq4",
             "type": "mcq",
             "question": "This restaurant is ______ than that one.",
-            "options": ["good", "gooder", "better", "best"],
+            "options": [
+              "good",
+              "gooder",
+              "better",
+              "best"
+            ],
             "correct": 2,
             "explanation": "Tính từ 'good' bất quy tắc → better."
           },
@@ -183,7 +276,12 @@
             "id": "mcq5",
             "type": "mcq",
             "question": "Excuse me, ______ is the bank?",
-            "options": ["what", "where", "when", "who"],
+            "options": [
+              "what",
+              "where",
+              "when",
+              "who"
+            ],
             "correct": 1,
             "explanation": "Hỏi về vị trí dùng 'where'."
           },
@@ -191,7 +289,12 @@
             "id": "mcq6",
             "type": "mcq",
             "question": "______ left at the traffic lights.",
-            "options": ["Go", "Turn", "Cross", "Take"],
+            "options": [
+              "Go",
+              "Turn",
+              "Cross",
+              "Take"
+            ],
             "correct": 1,
             "explanation": "Chỉ đường: Turn left/right (rẽ trái/phải)."
           },
@@ -199,7 +302,12 @@
             "id": "mcq7",
             "type": "mcq",
             "question": "The post office is ______ the cinema.",
-            "options": ["opposite", "between", "under", "on"],
+            "options": [
+              "opposite",
+              "between",
+              "under",
+              "on"
+            ],
             "correct": 0,
             "explanation": "Opposite: đối diện."
           },
@@ -207,7 +315,12 @@
             "id": "mcq8",
             "type": "mcq",
             "question": "My neighbourhood is ______ than the city centre.",
-            "options": ["quiet", "quieter", "more quiet", "quietest"],
+            "options": [
+              "quiet",
+              "quieter",
+              "more quiet",
+              "quietest"
+            ],
             "correct": 1,
             "explanation": "Tính từ 'quiet' có thể dùng 'quieter' hoặc 'more quiet', nhưng 'quieter' phổ biến hơn."
           },
@@ -215,7 +328,12 @@
             "id": "mcq9",
             "type": "mcq",
             "question": "This street is ______ than that one.",
-            "options": ["long", "longer", "more long", "longest"],
+            "options": [
+              "long",
+              "longer",
+              "more long",
+              "longest"
+            ],
             "correct": 1,
             "explanation": "Tính từ 'long' (1 âm tiết) thêm 'er' → longer."
           },
@@ -223,7 +341,12 @@
             "id": "mcq10",
             "type": "mcq",
             "question": "______ straight and you will see the museum.",
-            "options": ["Turn", "Go", "Cross", "Take"],
+            "options": [
+              "Turn",
+              "Go",
+              "Cross",
+              "Take"
+            ],
             "correct": 1,
             "explanation": "Chỉ đường: Go straight (đi thẳng)."
           }

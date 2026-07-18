@@ -23,6 +23,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Cách tốt nhất để bắt đầu bài nói về người bạn ngưỡng mộ là gì?",
+        "options": ["I hate to say", "The person I admire most is", "I don't like", "Maybe someone"],
+        "correct": 1,
+        "explanation": "'The person I admire most is...' là cách giới thiệu lịch sự và phù hợp."
+      },
+      {
+        "type": "mcq",
+        "question": "'I look up to her' có nghĩa là gì?",
+        "options": ["Tôi phớt lờ cô ấy", "Tôi ngưỡng mộ cô ấy", "Tôi ghét cô ấy", "Tôi nhìn lên cô ấy"],
+        "correct": 1,
+        "explanation": "'Look up to' nghĩa là ngưỡng mộ, tôn trọng ai đó."
+      },
+      {
+        "type": "mcq",
+        "question": "Hoàn thành: 'She _____ many obstacles to succeed.'",
+        "options": ["created", "avoided", "overcame", "ignored"],
+        "correct": 2,
+        "explanation": "'Overcame' (vượt qua) phù hợp với ngữ cảnh vượt qua trở ngại."
+      },
+      {
+        "type": "mcq",
+        "question": "Từ nối nào thể hiện sự tương phản?",
+        "options": ["Moreover", "However", "Additionally", "Furthermore"],
+        "correct": 1,
+        "explanation": "'However' được dùng để chỉ sự tương phản, đối lập."
+      },
+      {
+        "type": "mcq",
+        "question": "_____ her dedication, she never stopped working.'",
+        "options": ["Despite", "Because", "So", "And"],
+        "correct": 0,
+        "explanation": "'Despite' (mặc dù) là giới từ chỉ sự nhượng bộ."
+      },
+      {
+        "type": "mcq",
+        "question": "Phẩm chất nào đáng ngưỡng mộ nhất?",
+        "options": ["Laziness", "Selfishness", "Perseverance", "Arrogance"],
+        "correct": 2,
+        "explanation": "'Perseverance' (sự kiên trì) là phẩm chất tích cực đáng ngưỡng mộ."
+      },
+      {
+        "type": "mcq",
+        "question": "Hoàn thành: 'His story _____ me to work harder.'",
+        "options": ["bores", "discourages", "inspires", "confuses"],
+        "correct": 2,
+        "explanation": "'Inspires' (truyền cảm hứng) là từ phù hợp nhất."
+      },
+      {
+        "type": "mcq",
+        "question": "Cách tốt nhất để đưa ra lý do trong bài nói là gì?",
+        "options": ["I don't know", "I admire her because", "Maybe not", "I'm not sure"],
+        "correct": 1,
+        "explanation": "'I admire her because...' là cách đưa ra lý do rõ ràng và mạch lạc."
+      },
+      {
+        "type": "mcq",
+        "question": "'In conclusion' được dùng trong phần nào của bài nói?",
+        "options": ["Mở đầu", "Thân bài", "Kết luận", "Mở rộng"],
+        "correct": 2,
+        "explanation": "'In conclusion' dùng để kết luận, tóm tắt bài nói."
+      },
+      {
+        "type": "mcq",
+        "question": "Nên làm gì khi thực hiện bài nói?",
+        "options": ["Nói quá nhanh", "Trả lời một từ", "Đưa ra ví dụ cụ thể", "Nhìn xuống đất"],
+        "correct": 2,
+        "explanation": "Nên đưa ra ví dụ cụ thể để bài nói sinh động và thuyết phục."
+      }
+    ],
     "exercises": [
       {
         "id": "p5-ex1",

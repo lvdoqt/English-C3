@@ -27,6 +27,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Which tense is mainly used when writing a biography of a deceased person?",
+        "options": ["Present Simple", "Past Simple", "Future Simple", "Present Perfect"],
+        "correct": 1,
+        "explanation": "Past Simple được dùng chủ yếu khi viết tiểu sử về người đã qua đời."
+      },
+      {
+        "type": "mcq",
+        "question": "Which linking word shows contrast?",
+        "options": ["Moreover", "However", "Furthermore", "Additionally"],
+        "correct": 1,
+        "explanation": "'However' (tuy nhiên) được dùng để chỉ sự tương phản giữa hai ý."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: 'Marie Curie _____ in Poland in 1867.'",
+        "options": ["is born", "was born", "has born", "born"],
+        "correct": 1,
+        "explanation": "'Was born' là cấu trúc đúng ở thì quá khứ đơn cho động từ 'bear'."
+      },
+      {
+        "type": "mcq",
+        "question": "Which is the best opening sentence for a biography?",
+        "options": ["He was nice", "Nelson Mandela is widely regarded as one of the greatest leaders", "I like him", "This is about someone"],
+        "correct": 1,
+        "explanation": "Mở bài ấn tượng và rõ ràng giúp thu hút người đọc. Nên giới thiệu người đó và tầm quan trọng."
+      },
+      {
+        "type": "mcq",
+        "question": "What should a conclusion paragraph in a biography include?",
+        "options": ["New unrelated information", "Legacy and impact of the person", "Random personal opinions", "Introduction of a new person"],
+        "correct": 1,
+        "explanation": "Kết luận nên tóm tắt di sản và ảnh hưởng của người đó đối với thế giới."
+      },
+      {
+        "type": "mcq",
+        "question": "Choose the correct expression: 'She _____ significant contributions to science.'",
+        "options": ["made", "did", "took", "gave"],
+        "correct": 0,
+        "explanation": "'Made contributions' (đóng góp) là collocation đúng trong tiếng Anh."
+      },
+      {
+        "type": "mcq",
+        "question": "Which linking word is used to add information?",
+        "options": ["However", "Moreover", "Therefore", "Although"],
+        "correct": 1,
+        "explanation": "'Moreover' (hơn nữa) được dùng để thêm thông tin bổ sung, làm bài viết phong phú hơn."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: '_____ facing many difficulties, she never gave up.'",
+        "options": ["Because of", "Despite", "Because", "So"],
+        "correct": 1,
+        "explanation": "'Despite + V-ing' (mặc dù) là cấu trúc đúng để chỉ sự tương phản."
+      },
+      {
+        "type": "mcq",
+        "question": "Which time expression is grammatically correct?",
+        "options": ["In the age of 25", "At the age of 25", "On the age of 25", "By the age of 25"],
+        "correct": 1,
+        "explanation": "'At the age of 25' là cụm từ đúng để chỉ ở độ tuổi 25."
+      },
+      {
+        "type": "mcq",
+        "question": "Which descriptive word is most suitable for a biography?",
+        "options": ["Ordinary", "Remarkable", "Boring", "Forgettable"],
+        "correct": 1,
+        "explanation": "'Remarkable' (xuất sắc, đáng chú ý) là từ mô tả tích cực phù hợp cho tiểu sử."
+      }
+    ],
     "exercises": [
       {
         "id": "p7-ex1",

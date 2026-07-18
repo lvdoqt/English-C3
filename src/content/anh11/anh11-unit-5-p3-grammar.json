@@ -23,6 +23,128 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Which tense is used for completed actions in the past?",
+        "options": [
+          "Present Simple",
+          "Past Simple",
+          "Past Continuous",
+          "Present Perfect"
+        ],
+        "correct": 1,
+        "explanation": "Past Simple (quá khứ đơn) dùng cho hành động đã hoàn thành trong quá khứ."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: 'While I _____ (read), the phone rang.'",
+        "options": [
+          "read",
+          "was reading",
+          "am reading",
+          "have read"
+        ],
+        "correct": 1,
+        "explanation": "Dùng Past Continuous (was reading) vì hành động đang diễn ra thì có hành động khác xen vào."
+      },
+      {
+        "type": "mcq",
+        "question": "What is the correct structure of the Past Continuous tense?",
+        "options": [
+          "S + V2/V-ed",
+          "S + was/were + V-ing",
+          "S + have + V3",
+          "S + will + V"
+        ],
+        "correct": 1,
+        "explanation": "Past Continuous có cấu trúc: S + was/were + V-ing."
+      },
+      {
+        "type": "mcq",
+        "question": "Which signal word is typically used with Past Continuous?",
+        "options": [
+          "Yesterday",
+          "While",
+          "Last week",
+          "In 2020"
+        ],
+        "correct": 1,
+        "explanation": "'While' thường được dùng với Past Continuous để diễn tả hành động đang diễn ra."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: 'Marie Curie _____ (win) two Nobel Prizes.'",
+        "options": [
+          "wins",
+          "won",
+          "was winning",
+          "has won"
+        ],
+        "correct": 1,
+        "explanation": "Dùng Past Simple (won) vì đây là sự thật trong quá khứ."
+      },
+      {
+        "type": "mcq",
+        "question": "Choose the correct answer: 'What _____ at 8pm last night?'",
+        "options": [
+          "did you do",
+          "were you doing",
+          "do you do",
+          "are you doing"
+        ],
+        "correct": 1,
+        "explanation": "Dùng Past Continuous với thời điểm cụ thể trong quá khứ."
+      },
+      {
+        "type": "mcq",
+        "question": "Which sentence uses Past Simple correctly?",
+        "options": [
+          "She was going to school yesterday",
+          "She goes to school yesterday",
+          "She went to school yesterday",
+          "She is going to school yesterday"
+        ],
+        "correct": 2,
+        "explanation": "'She went to school yesterday' đúng thì quá khứ đơn với 'yesterday'."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: 'When I arrived, she _____ (cook) dinner.'",
+        "options": [
+          "cooks",
+          "cooked",
+          "was cooking",
+          "is cooking"
+        ],
+        "correct": 2,
+        "explanation": "Dùng Past Continuous (was cooking) cho hành động đang diễn ra khi có hành động khác đến."
+      },
+      {
+        "type": "mcq",
+        "question": "Which type of verb is NOT typically used in continuous tenses?",
+        "options": [
+          "Action verbs",
+          "Stative verbs",
+          "Dynamic verbs",
+          "Movement verbs"
+        ],
+        "correct": 1,
+        "explanation": "Stative verbs (động từ chỉ trạng thái) như know, believe, like thường không dùng ở thể tiếp diễn."
+      },
+      {
+        "type": "mcq",
+        "question": "Which sentence is correct?",
+        "options": [
+          "While he watched TV, I was cooking.",
+          "While he was watching TV, I was cooking.",
+          "While he watches TV, I was cooking.",
+          "While he watched TV, I cook."
+        ],
+        "correct": 1,
+        "explanation": "Cả hai hành động đang diễn ra song song trong quá khứ nên dùng Past Continuous."
+      }
+    ],
     "exercises": [
       {
         "id": "p3-ex1",

@@ -13,6 +13,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "The _____ the traffic, the more frustrated drivers become.",
+        "options": ["bad", "worse", "worst", "more bad"],
+        "correct": 1,
+        "explanation": "bad → worse (bất quy tắc)."
+      },
+      {
+        "type": "mcq",
+        "question": "Please _____ your work. (tiếp tục)",
+        "options": ["go on with", "go on at", "go on for", "go on about"],
+        "correct": 0,
+        "explanation": "go on with = tiếp tục."
+      },
+      {
+        "type": "mcq",
+        "question": "The more buses the city has, the _____ people drive cars.",
+        "options": ["more", "fewer", "less", "many"],
+        "correct": 1,
+        "explanation": "fewer people = ít người hơn (fewer + danh từ đếm được)."
+      },
+      {
+        "type": "mcq",
+        "question": "He _____ his shoes before entering the house. (cởi)",
+        "options": ["took off", "took in", "took on", "took up"],
+        "correct": 0,
+        "explanation": "take off = cởi (giày, áo)."
+      },
+      {
+        "type": "mcq",
+        "question": "The more you practise, the _____ you become.",
+        "options": ["good", "better", "best", "more good"],
+        "correct": 1,
+        "explanation": "good → better (bất quy tắc)."
+      },
+      {
+        "type": "mcq",
+        "question": "I can't _____ the new technology. (theo kịp)",
+        "options": ["keep up with", "keep on", "keep in", "keep at"],
+        "correct": 0,
+        "explanation": "keep up with = theo kịp."
+      },
+      {
+        "type": "mcq",
+        "question": "The _____ the salary, the harder people work.",
+        "options": ["high", "higher", "highest", "more high"],
+        "correct": 1,
+        "explanation": "high → higher."
+      },
+      {
+        "type": "mcq",
+        "question": "We have _____ milk. Please buy some more. (hết)",
+        "options": ["run out of", "run out", "run off", "run in"],
+        "correct": 0,
+        "explanation": "run out of = hết, cạn kiệt."
+      },
+      {
+        "type": "mcq",
+        "question": "The more trees we plant, the _____ the air becomes.",
+        "options": ["clean", "cleaner", "cleanest", "more clean"],
+        "correct": 1,
+        "explanation": "clean → cleaner (tính từ ngắn)."
+      },
+      {
+        "type": "mcq",
+        "question": "She wants to _____ a new hobby. (bắt đầu)",
+        "options": ["take up", "take off", "take in", "take on"],
+        "correct": 0,
+        "explanation": "take up = bắt đầu (một sở thích)."
+      }
+    ],
     "exercises": [
       {
         "id": "acl2-mcq1",

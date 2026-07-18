@@ -13,6 +13,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "What is the first step in the project?",
+        "options": ["Write the review", "Research the features", "Choose a device", "Present to the class"],
+        "correct": 2,
+        "explanation": "Step 1 is 'Choose a device'."
+      },
+      {
+        "type": "mcq",
+        "question": "Which section of a review describes the appearance and materials?",
+        "options": ["Introduction", "Design", "Features", "Recommendation"],
+        "correct": 1,
+        "explanation": "The Design section covers appearance, colour, weight, and materials."
+      },
+      {
+        "type": "mcq",
+        "question": "In the sample project, which phone is reviewed?",
+        "options": ["Samsung Galaxy S24", "iPhone 15", "Google Pixel 8", "OnePlus 12"],
+        "correct": 1,
+        "explanation": "The sample project reviews the iPhone 15."
+      },
+      {
+        "type": "mcq",
+        "question": "What is the main camera resolution of the iPhone 15 according to the sample?",
+        "options": ["12MP", "48MP", "64MP", "108MP"],
+        "correct": 1,
+        "explanation": "The iPhone 15 has a 48MP main camera."
+      },
+      {
+        "type": "mcq",
+        "question": "What chip does the iPhone 15 use?",
+        "options": ["A15 Bionic", "A16 Bionic", "Snapdragon 8 Gen 2", "Tensor G3"],
+        "correct": 1,
+        "explanation": "The iPhone 15 uses the A16 Bionic chip."
+      },
+      {
+        "type": "mcq",
+        "question": "What is a con (disadvantage) of the iPhone 15 mentioned in the sample?",
+        "options": ["Poor camera", "Short battery life", "Charger not included in the box", "Heavy weight"],
+        "correct": 2,
+        "explanation": "The sample mentions 'charger not included in the box' as a con."
+      },
+      {
+        "type": "mcq",
+        "question": "Which grammar structure should you use in the recommendation section?",
+        "options": ["suggest/advise/recommend", "used to", "passive voice", "reported speech"],
+        "correct": 0,
+        "explanation": "The project instructions say to use suggest/advise/recommend in the recommendation."
+      },
+      {
+        "type": "mcq",
+        "question": "What type of device does the project ask you to review?",
+        "options": ["Any electronic device", "Only smartphones", "Only laptops", "Only smartwatches"],
+        "correct": 0,
+        "explanation": "You can choose any electronic device: smartphone, tablet, laptop, smartwatch, etc."
+      },
+      {
+        "type": "mcq",
+        "question": "What should you include in the 'Features' section of a review?",
+        "options": ["Price and availability", "Key features and performance", "Colour and design", "Personal opinion"],
+        "correct": 1,
+        "explanation": "The Features section covers key features and performance."
+      },
+      {
+        "type": "mcq",
+        "question": "Who does the sample recommend the iPhone 15 for?",
+        "options": ["Gamers", "People who love photography and want a reliable smartphone", "Business professionals", "Children"],
+        "correct": 1,
+        "explanation": "The sample recommends the phone for people who love photography."
+      }
+    ],
     "exercises": []
   }
 }

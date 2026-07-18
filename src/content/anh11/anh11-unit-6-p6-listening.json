@@ -27,6 +27,128 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "What listening strategy involves reading questions carefully before listening?",
+        "options": [
+          "Post-listening",
+          "Pre-listening",
+          "While-listening",
+          "Note-taking"
+        ],
+        "correct": 1,
+        "explanation": "Pre-listening là giai đoạn đọc câu hỏi trước khi nghe để dự đoán nội dung."
+      },
+      {
+        "type": "mcq",
+        "question": "When was Steve Jobs born?",
+        "options": [
+          "1955",
+          "1965",
+          "1976",
+          "1985"
+        ],
+        "correct": 0,
+        "explanation": "Bài nghe nói rõ: 'Steve Jobs was born on February 24, 1955, in San Francisco, California.'"
+      },
+      {
+        "type": "mcq",
+        "question": "What was Jobs' first major company?",
+        "options": [
+          "NeXT",
+          "Pixar",
+          "Apple",
+          "Microsoft"
+        ],
+        "correct": 2,
+        "explanation": "Jobs đồng sáng lập Apple Computer vào năm 1976 với Steve Wozniak."
+      },
+      {
+        "type": "mcq",
+        "question": "Why did Jobs leave Apple in 1985?",
+        "options": [
+          "Ông muốn nghỉ hưu",
+          "Ông bị mất quyền lực sau cuộc đấu tranh với hội đồng quản trị",
+          "Ông bị sa thải vì làm việc kém",
+          "Ông chuyển đến nước khác"
+        ],
+        "correct": 1,
+        "explanation": "Bài nghe: 'In 1985, after a power struggle with Apple's board of directors, he was forced to leave.'"
+      },
+      {
+        "type": "mcq",
+        "question": "What animation studio did Jobs buy?",
+        "options": [
+          "Disney",
+          "Pixar",
+          "DreamWorks",
+          "Studio Ghibli"
+        ],
+        "correct": 1,
+        "explanation": "Jobs mua Pixar Animation Studios, nơi sản xuất các bộ phim như Toy Story."
+      },
+      {
+        "type": "mcq",
+        "question": "When did Jobs return to Apple?",
+        "options": [
+          "1985",
+          "1990",
+          "1997",
+          "2005"
+        ],
+        "correct": 2,
+        "explanation": "Năm 1997, Apple đang gặp khó khăn và đã mời Jobs quay trở lại."
+      },
+      {
+        "type": "mcq",
+        "question": "What is Jobs' famous quote from his Stanford speech?",
+        "options": [
+          "Think different",
+          "Stay hungry, stay foolish",
+          "Just do it",
+          "Be yourself"
+        ],
+        "correct": 1,
+        "explanation": "Câu nói nổi tiếng 'Stay hungry, stay foolish' được trích từ bài phát biểu tại Stanford năm 2005."
+      },
+      {
+        "type": "mcq",
+        "question": "How old was Steve Jobs when he died?",
+        "options": [
+          "50",
+          "56",
+          "60",
+          "65"
+        ],
+        "correct": 1,
+        "explanation": "Steve Jobs qua đời ngày 5/10/2011 ở tuổi 56 sau khi chiến đấu với ung thư tụy."
+      },
+      {
+        "type": "mcq",
+        "question": "What was Steve Jobs known for?",
+        "options": [
+          "Sự lười biếng",
+          "Chủ nghĩa hoàn hảo và chú ý đến chi tiết",
+          "Sự thô lỗ",
+          "Sự nhút nhát"
+        ],
+        "correct": 1,
+        "explanation": "Bài nghe mô tả Jobs nổi tiếng với 'perfectionism and attention to detail'."
+      },
+      {
+        "type": "mcq",
+        "question": "What lesson can we learn from Steve Jobs' life story?",
+        "options": [
+          "Thất bại là kết thúc",
+          "Kiên trì và đổi mới dẫn đến thành công",
+          "Tiền bạc là tất cả",
+          "Đừng chấp nhận rủi ro"
+        ],
+        "correct": 1,
+        "explanation": "Câu chuyện của Jobs dạy chúng ta rằng kiên trì và đổi mới có thể thay đổi thế giới."
+      }
+    ],
     "exercises": [
       {
         "id": "p6-ex1",

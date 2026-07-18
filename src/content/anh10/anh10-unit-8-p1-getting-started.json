@@ -23,6 +23,128 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "What is the main topic of the dialogue between Mai and Nam?",
+        "options": [
+          "A science experiment",
+          "Marie Curie's biography and her achievements",
+          "A school project about technology",
+          "Nam's homework"
+        ],
+        "correct": 1,
+        "explanation": "Đoạn hội thoại chủ yếu nói về cuốn tiểu sử Marie Curie mà Mai đang đọc cho dự án của mình."
+      },
+      {
+        "type": "mcq",
+        "question": "Which quality is NOT mentioned in the warm-up discussion?",
+        "options": [
+          "Determination",
+          "Perseverance",
+          "Wealth",
+          "Courage"
+        ],
+        "correct": 2,
+        "explanation": "Wealth (sự giàu có) không phải là phẩm chất được đề cập trong phần thảo luận về người đáng ngưỡng mộ."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'discrimination' mean in the context of the dialogue?",
+        "options": [
+          "Equal treatment for everyone",
+          "Unfair treatment based on gender or background",
+          "Special privileges for scientists",
+          "Financial support for education"
+        ],
+        "correct": 1,
+        "explanation": "'Discrimination' nghĩa là sự phân biệt đối xử, trong bài là phân biệt giới tính trong khoa học."
+      },
+      {
+        "type": "mcq",
+        "question": "How many Nobel Prizes did Marie Curie win in total?",
+        "options": [
+          "One",
+          "Two",
+          "Three",
+          "Four"
+        ],
+        "correct": 1,
+        "explanation": "Marie Curie giành hai giải Nobel: Vật lý (1903) và Hóa học (1911)."
+      },
+      {
+        "type": "mcq",
+        "question": "Choose the correct word: 'I really _____ her dedication to science.'",
+        "options": [
+          "admire",
+          "ignore",
+          "hate",
+          "forget"
+        ],
+        "correct": 0,
+        "explanation": "'Admire' (ngưỡng mộ) là từ đúng, thể hiện sự tôn trọng và ngưỡng vọng."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'perseverance' mean?",
+        "options": [
+          "Giving up when things get hard",
+          "Continuing despite difficulties",
+          "Avoiding all challenges",
+          "Waiting for others to help"
+        ],
+        "correct": 1,
+        "explanation": "'Perseverance' nghĩa là sự kiên trì, tiếp tục cố gắng bất chấp khó khăn."
+      },
+      {
+        "type": "mcq",
+        "question": "Who is the only person to win Nobel Prizes in two different sciences?",
+        "options": [
+          "Albert Einstein",
+          "Marie Curie",
+          "Nelson Mandela",
+          "Steve Jobs"
+        ],
+        "correct": 1,
+        "explanation": "Marie Curie là người duy nhất trong lịch sử giành giải Nobel ở hai lĩnh vực khoa học khác nhau."
+      },
+      {
+        "type": "mcq",
+        "question": "What challenge did Marie Curie face according to the dialogue?",
+        "options": [
+          "She was not intelligent enough",
+          "Discrimination as a woman in science",
+          "She had no family support",
+          "She lacked financial resources"
+        ],
+        "correct": 1,
+        "explanation": "Marie Curie phải đối mặt với sự phân biệt đối xử vì là phụ nữ trong lĩnh vực khoa học."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete the sentence: 'Her story really _____ me to work hard.'",
+        "options": [
+          "inspire",
+          "inspires",
+          "inspiring",
+          "inspired"
+        ],
+        "correct": 1,
+        "explanation": "'Inspires' là hiện tại đơn, ngôi thứ 3 số ít, phù hợp với chủ ngữ 'Her story'."
+      },
+      {
+        "type": "mcq",
+        "question": "Which Vietnamese translation matches 'dedication'?",
+        "options": [
+          "Sự ngưỡng mộ",
+          "Sự cống hiến",
+          "Sự phân biệt",
+          "Sự kiên trì"
+        ],
+        "correct": 1,
+        "explanation": "'Dedication' nghĩa là sự cống hiến, tận tụy với công việc."
+      }
+    ],
     "exercises": [
       {
         "id": "p1-ex1",

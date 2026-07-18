@@ -22,6 +22,128 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Trí tuệ nhân tạo (AI) là gì?",
+        "options": [
+          "Một loại robot",
+          "Khả năng máy tính thực hiện các nhiệm vụ đòi hỏi trí thông minh của con người",
+          "Một trò chơi điện tử",
+          "Một ứng dụng mạng xã hội"
+        ],
+        "correct": 1,
+        "explanation": "AI là khả năng máy tính thực hiện các nhiệm vụ đòi hỏi trí thông minh của con người như học hỏi, suy luận và giải quyết vấn đề."
+      },
+      {
+        "type": "mcq",
+        "question": "Thuật ngữ 'machine learning' có nghĩa là gì?",
+        "options": [
+          "Dạy máy móc biết đi",
+          "AI học từ dữ liệu và kinh nghiệm",
+          "Chế tạo máy móc",
+          "Sửa chữa máy tính"
+        ],
+        "correct": 1,
+        "explanation": "Machine learning (học máy) là khả năng AI tự học từ dữ liệu và kinh nghiệm mà không cần lập trình cụ thể cho từng nhiệm vụ."
+      },
+      {
+        "type": "mcq",
+        "question": "Ví dụ nào sau đây là trợ lý ảo (virtual assistant)?",
+        "options": [
+          "Microsoft Word",
+          "Siri",
+          "Máy tính",
+          "Máy ảnh"
+        ],
+        "correct": 1,
+        "explanation": "Siri, Alexa và Google Assistant là những trợ lý ảo phổ biến sử dụng AI để tương tác với người dùng."
+      },
+      {
+        "type": "mcq",
+        "question": "Công nghệ nhận dạng khuôn mặt (facial recognition) hoạt động như thế nào?",
+        "options": [
+          "Chụp ảnh người dùng",
+          "AI phân tích đặc điểm khuôn mặt và so sánh với dữ liệu đã lưu",
+          "Chỉnh sửa ảnh",
+          "Xóa ảnh"
+        ],
+        "correct": 1,
+        "explanation": "Facial recognition sử dụng AI để phân tích các đặc điểm khuôn mặt và so sánh với cơ sở dữ liệu để nhận dạng."
+      },
+      {
+        "type": "mcq",
+        "question": "Thuật toán (algorithm) là gì?",
+        "options": [
+          "Một loại máy tính",
+          "Tập hợp các quy tắc để giải quyết vấn đề",
+          "Một ngôn ngữ lập trình",
+          "Một trang web"
+        ],
+        "correct": 1,
+        "explanation": "Algorithm là tập hợp các quy tắc hoặc hướng dẫn từng bước để giải quyết một vấn đề cụ thể."
+      },
+      {
+        "type": "mcq",
+        "question": "Tự động hóa (automation) mang lại lợi ích gì?",
+        "options": [
+          "Làm việc thủ công",
+          "Sử dụng công nghệ để thực hiện công việc tự động, tăng hiệu quả",
+          "Ngừng làm việc",
+          "Làm chậm quy trình"
+        ],
+        "correct": 1,
+        "explanation": "Automation sử dụng công nghệ để thực hiện các tác vụ tự động, giúp tăng năng suất và giảm sai sót."
+      },
+      {
+        "type": "mcq",
+        "question": "Hệ thống gợi ý (recommendation system) được AI sử dụng để làm gì?",
+        "options": [
+          "Xóa tập tin",
+          "Gợi ý nội dung dựa trên sở thích người dùng",
+          "Sao lưu dữ liệu",
+          "Diệt virus"
+        ],
+        "correct": 1,
+        "explanation": "Recommendation system dùng AI để phân tích hành vi và sở thích người dùng, từ đó gợi ý nội dung phù hợp như trên YouTube, Netflix."
+      },
+      {
+        "type": "mcq",
+        "question": "AI hỗ trợ trong lĩnh vực y tế như thế nào?",
+        "options": [
+          "Thay thế hoàn toàn bác sĩ",
+          "Phân tích hình ảnh y tế và hỗ trợ chẩn đoán bệnh",
+          "Chỉ đặt lịch hẹn",
+          "Không có tác dụng"
+        ],
+        "correct": 1,
+        "explanation": "AI trong y tế giúp phân tích X-quang, CT scan và MRI để phát hiện bệnh chính xác và nhanh chóng."
+      },
+      {
+        "type": "mcq",
+        "question": "Dữ liệu (data) trong bối cảnh AI là gì?",
+        "options": [
+          "Phần cứng máy tính",
+          "Thông tin mà AI sử dụng để học tập và cải thiện",
+          "Một loại phần mềm",
+          "Kết nối Internet"
+        ],
+        "correct": 1,
+        "explanation": "Data là thông tin đầu vào mà AI sử dụng để phân tích, học hỏi và đưa ra quyết định."
+      },
+      {
+        "type": "mcq",
+        "question": "Thông điệp chính của bài học về AI là gì?",
+        "options": [
+          "AI hoàn hảo và không có vấn đề gì",
+          "AI đang thay đổi cuộc sống và cần được sử dụng có trách nhiệm",
+          "AI nên bị cấm hoàn toàn",
+          "AI chỉ dùng trong giải trí"
+        ],
+        "correct": 1,
+        "explanation": "Bài học nhấn mạnh AI mang lại nhiều lợi ích nhưng cũng cần được sử dụng có đạo đức và trách nhiệm."
+      }
+    ],
     "exercises": [
       {
         "id": "p1-ex1",

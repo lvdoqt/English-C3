@@ -27,6 +27,128 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Phần mở bài (Introduction) của một bài tiểu sử nên làm gì?",
+        "options": [
+          "Giới thiệu người đó là ai và tầm quan trọng của họ",
+          "Kể chi tiết về thời thơ ấu",
+          "Liệt kê tất cả giải thưởng",
+          "Đưa ra nhận xét cá nhân chủ quan"
+        ],
+        "correct": 0,
+        "explanation": "Mở bài cần giới thiệu rõ người được viết là ai và tại sao họ quan trọng, tạo ấn tượng đầu tiên cho người đọc."
+      },
+      {
+        "type": "mcq",
+        "question": "Thân bài (Body paragraphs) của bài viết tiểu sử thường bao gồm những nội dung gì?",
+        "options": [
+          "Chỉ có một đoạn duy nhất",
+          "Thời thơ ấu, sự nghiệp, thử thách và thành tựu",
+          "Chỉ có kết luận và nhận xét",
+          "Chỉ có mở bài mở rộng"
+        ],
+        "correct": 1,
+        "explanation": "Thân bài gồm nhiều đoạn: early life, career/achievements, challenges và qualities — mỗi đoạn tập trung một khía cạnh."
+      },
+      {
+        "type": "mcq",
+        "question": "Which tense should be used to describe the ongoing impact of a living person in a biography?",
+        "options": [
+          "Past Simple",
+          "Past Perfect",
+          "Future Simple",
+          "Present Perfect"
+        ],
+        "correct": 3,
+        "explanation": "Present Perfect (has/have + V3) được dùng để diễn tả tác động kéo dài đến hiện tại của người còn sống."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete the sentence: 'Nelson Mandela _____ the Nobel Peace Prize in 1993.'",
+        "options": [
+          "receive",
+          "received",
+          "has received",
+          "receiving"
+        ],
+        "correct": 1,
+        "explanation": "Sự kiện xảy ra và kết thúc trong quá khứ (1993) nên dùng Past Simple 'received'."
+      },
+      {
+        "type": "mcq",
+        "question": "Which linking word best fits: 'She faced discrimination. _____, she never gave up on her dreams.'",
+        "options": [
+          "Moreover",
+          "However",
+          "Finally",
+          "First"
+        ],
+        "correct": 1,
+        "explanation": "'However' chỉ sự tương phản: bị phân biệt đối xử nhưng không từ bỏ ước mơ."
+      },
+      {
+        "type": "mcq",
+        "question": "Choose the grammatically correct sentence:",
+        "options": [
+          "Despite she was tired, she kept working.",
+          "Despite being tired, she kept working.",
+          "Despite tired, she kept working.",
+          "Despite she tired, she kept working."
+        ],
+        "correct": 1,
+        "explanation": "'Despite + V-ing/Noun' là cấu trúc đúng. 'Despite being tired' = Mặc dù mệt mỏi."
+      },
+      {
+        "type": "mcq",
+        "question": "Từ nào sau đây KHÔNG phải là từ vựng mô tả tích cực khi viết tiểu sử?",
+        "options": [
+          "Remarkable",
+          "Outstanding",
+          "Ordinary",
+          "Influential"
+        ],
+        "correct": 2,
+        "explanation": "'Ordinary' (bình thường) mang sắc thái trung tính/tiêu cực, không phù hợp để ca ngợi nhân vật trong tiểu sử."
+      },
+      {
+        "type": "mcq",
+        "question": "Which descriptive word best completes: 'She was a(n) _____ leader who inspired millions around the world.'",
+        "options": [
+          "ordinary",
+          "forgettable",
+          "influential",
+          "unknown"
+        ],
+        "correct": 2,
+        "explanation": "'Influential' (có ảnh hưởng lớn) là từ mô tả phù hợp cho một nhà lãnh đạo truyền cảm hứng."
+      },
+      {
+        "type": "mcq",
+        "question": "Điều nào sau đây là một mẹo viết tiểu sử hiệu quả?",
+        "options": [
+          "Dùng câu đơn ngắn cho toàn bộ bài",
+          "Lập dàn ý (outline) trước khi viết",
+          "Tránh đề cập đến thử thách hoặc khó khăn",
+          "Chỉ dùng thì Present Simple cho toàn bài"
+        ],
+        "correct": 1,
+        "explanation": "Lập dàn ý trước khi viết giúp bài có cấu trúc rõ ràng, đảm bảo đủ các phần cần thiết."
+      },
+      {
+        "type": "mcq",
+        "question": "Khi viết kết bài (Conclusion) cho một bài tiểu sử, bạn nên:",
+        "options": [
+          "Giới thiệu thông tin mới chưa đề cập",
+          "Tóm tắt di sản và ảnh hưởng của người đó",
+          "Chỉ nói về cảm nhận của bản thân",
+          "Lặp lại nguyên văn câu mở bài"
+        ],
+        "correct": 1,
+        "explanation": "Kết bài nên tổng kết di sản, tác động của nhân vật và để lại ấn tượng sâu sắc cho người đọc."
+      }
+    ],
     "exercises": [
       {
         "id": "p7-ex1",

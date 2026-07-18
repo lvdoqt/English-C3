@@ -26,6 +26,18 @@
         }
       ]
     },
+    "practice": [
+      {"type":"mcq","question":"What does 'urbanisation' mean?","options":["Đô thị hóa","Nông thôn hóa","Công nghiệp hóa","Hiện đại hóa"],"correct":0,"explanation":"'Urbanisation' nghĩa là đô thị hóa."},
+      {"type":"mcq","question":"Which word is the opposite of 'urban'?","options":["Modern","Rural","Crowded","Busy"],"correct":1,"explanation":"'Rural' (nông thôn) là từ trái nghĩa với 'urban' (đô thị)."},
+      {"type":"mcq","question":"Choose the correct form: 'Many people _____ to cities for work.'","options":["migration","migrate","migrant","migratory"],"correct":1,"explanation":"'Migrate' (v) là động từ: di cư."},
+      {"type":"mcq","question":"What does 'overcrowding' mean?","options":["Quá vắng vẻ","Quá đông đúc","Quá sạch sẽ","Quá yên tĩnh"],"correct":1,"explanation":"'Overcrowding' nghĩa là sự quá đông đúc."},
+      {"type":"mcq","question":"What is a 'slum'?","options":["Biệt thự cao cấp","Khu ổ chuột","Trung tâm mua sắm","Công viên"],"correct":1,"explanation":"'Slum' là khu ổ chuột với điều kiện sống tồi tệ."},
+      {"type":"mcq","question":"Complete: 'Traffic _____ is a major issue in big cities.'","options":["congest","congestion","congested","congesting"],"correct":1,"explanation":"'Congestion' (n) nghĩa là sự tắc nghẽn."},
+      {"type":"mcq","question":"What does 'affordable housing' mean?","options":["Nhà ở xa xỉ","Nhà ở giá phải chăng","Nhà ở tạm bợ","Nhà ở miễn phí"],"correct":1,"explanation":"'Affordable housing' là nhà ở với giá phải chăng."},
+      {"type":"mcq","question":"Which word means 'cơ sở hạ tầng'?","options":["Infrastructure","Inflation","Influence","Information"],"correct":0,"explanation":"'Infrastructure' nghĩa là cơ sở hạ tầng."},
+      {"type":"mcq","question":"What does 'densely populated' mean?","options":["Dân cư thưa thớt","Dân cư đông đúc","Không có dân","Dân số già"],"correct":1,"explanation":"'Densely populated' nghĩa là dân cư đông đúc."},
+      {"type":"mcq","question":"Complete: 'Urban _____ helps cities grow in a sustainable way.'","options":["planning","planting","playing","plaining"],"correct":0,"explanation":"'Urban planning' là quy hoạch đô thị."}
+    ],
     "exercises": [
       {
         "id": "vocab-ex1",

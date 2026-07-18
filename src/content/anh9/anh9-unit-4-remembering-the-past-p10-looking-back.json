@@ -13,6 +13,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "I ______ when my mother came home.",
+        "options": ["watch", "am watching", "was watching", "watched"],
+        "correct": 2,
+        "explanation": "Past continuous + when + past simple."
+      },
+      {
+        "type": "mcq",
+        "question": "While my father ______ the car, I was helping him.",
+        "options": ["repaired", "was repairing", "repairs", "is repairing"],
+        "correct": 1,
+        "explanation": "While + past continuous (song song)."
+      },
+      {
+        "type": "mcq",
+        "question": "I wish I ______ more time for my hobbies.",
+        "options": ["have", "has", "had", "having"],
+        "correct": 2,
+        "explanation": "wish + had."
+      },
+      {
+        "type": "mcq",
+        "question": "The word 'heritage' means _____.",
+        "options": ["tương lai", "di sản", "hiện tại", "công nghệ"],
+        "correct": 1,
+        "explanation": "heritage = di sản."
+      },
+      {
+        "type": "mcq",
+        "question": "At 9 p.m. last night, I ______ for the exam.",
+        "options": ["study", "studied", "was studying", "am studying"],
+        "correct": 2,
+        "explanation": "At + thời điểm cụ thể → past continuous."
+      },
+      {
+        "type": "mcq",
+        "question": "We ______ dinner when the lights went out.",
+        "options": ["have", "had", "were having", "are having"],
+        "correct": 2,
+        "explanation": "Past continuous + when + past simple."
+      },
+      {
+        "type": "mcq",
+        "question": "I wish I ______ taller so I could play basketball.",
+        "options": ["am", "was", "were", "be"],
+        "correct": 2,
+        "explanation": "wish + were."
+      },
+      {
+        "type": "mcq",
+        "question": "The phrase 'back then' means _____.",
+        "options": ["trong tương lai", "hồi đó", "ngay bây giờ", "sau này"],
+        "correct": 1,
+        "explanation": "'back then' = hồi đó."
+      },
+      {
+        "type": "mcq",
+        "question": "Which sentence is correct?",
+        "options": ["I wish I have a dog.", "I wish I had a dog.", "I wish I has a dog.", "I wish I having a dog."],
+        "correct": 1,
+        "explanation": "wish + past simple (had)."
+      },
+      {
+        "type": "mcq",
+        "question": "She wishes she ______ at home yesterday.",
+        "options": ["stay", "stayed", "had stay", "was stay"],
+        "correct": 1,
+        "explanation": "wish + past simple (stayed)."
+      }
+    ],
     "exercises": [
       {
         "id": "lb-mcq1",

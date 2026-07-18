@@ -27,6 +27,18 @@
         }
       ]
     },
+    "practice": [
+      {"type":"mcq","question":"According to the reading text, where was Marie Curie born?","options":["Paris, Pháp","Warsaw, Ba Lan","Luân Đôn, Anh","Berlin, Đức"],"correct":1,"explanation":"Bài đọc nói rõ: 'Marie Curie was born Maria Sklodowska in Warsaw, Poland.'"},
+      {"type":"mcq","question":"What reading skill involves looking for specific information like dates and names?","options":["Skimming","Scanning","Inference","Summarizing"],"correct":1,"explanation":"Scanning là kỹ năng đọc để tìm thông tin cụ thể như ngày tháng, tên riêng, số liệu."},
+      {"type":"mcq","question":"What did Marie and Pierre Curie discover in 1898?","options":["X-rays","Polonium and radium","Uranium","Electricity"],"correct":1,"explanation":"Bài đọc nói: 'In 1898, the Curies discovered two new radioactive elements: polonium and radium.'"},
+      {"type":"mcq","question":"What happened to Pierre Curie in 1906?","options":["Ông giành giải Nobel","Ông nghỉ hưu","Ông qua đời trong một tai nạn","Ông chuyển đến nước khác"],"correct":2,"explanation":"'Tragedy struck in 1906 when Pierre was killed in a street accident.'"},
+      {"type":"mcq","question":"What is the main idea of the Steve Jobs passage?","options":["Cách xây dựng công ty","Cuộc đời và sự nghiệp của Steve Jobs","Lịch sử Apple","Cách phát minh iPhone"],"correct":1,"explanation":"Bài đọc chủ yếu kể về cuộc đời và sự nghiệp của Steve Jobs từ khi sinh ra đến khi qua đời."},
+      {"type":"mcq","question":"What does 'exceptional' mean in the context of the reading?","options":["Bình thường","Xuất sắc, đặc biệt","Tồi tệ","Trung bình"],"correct":1,"explanation":"'Exceptional' nghĩa là xuất sắc, đặc biệt, vượt trội so với bình thường."},
+      {"type":"mcq","question":"What is 'skimming' in reading?","options":["Đọc chi tiết từng câu","Đọc lướt để nắm ý chính","Đọc để tìm thông tin cụ thể","Đọc để suy luận"],"correct":1,"explanation":"Skimming là kỹ năng đọc lướt để nắm ý chính của bài đọc một cách nhanh chóng."},
+      {"type":"mcq","question":"How long was Nelson Mandela imprisoned?","options":["17 năm","20 năm","27 năm","30 năm"],"correct":2,"explanation":"Theo bài đọc, Mandela bị tù 27 năm trên đảo Robben Island."},
+      {"type":"mcq","question":"What can be inferred about Marie Curie's life in Paris as a student?","options":["Cô ấy sống thoải mái","Cô ấy gặp khó khăn về tài chính","Cô ấy có nhiều bạn","Cô ấy không học hành chăm chỉ"],"correct":1,"explanation":"Bài đọc nói cô ấy sống trong căn phòng nhỏ lạnh lẽo và thường xuyên nhịn đói để tiết kiệm tiền."},
+      {"type":"mcq","question":"What is the main purpose of the reading text about Marie Curie?","options":["Dạy về phóng xạ","Mô tả cuộc đời và thành tựu của Marie Curie","Giải thích cách giành giải Nobel","Thảo luận về Thế chiến I"],"correct":1,"explanation":"Mục đích chính của bài đọc là mô tả cuộc đời, sự nghiệp và thành tựu của Marie Curie."}
+    ],
     "exercises": [
       {
         "id": "p4-ex1",

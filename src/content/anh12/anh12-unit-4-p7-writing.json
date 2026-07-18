@@ -26,6 +26,18 @@
         }
       ]
     },
+    "practice": [
+      {"type":"mcq","question":"What should the introduction of an essay include?","options":["Chỉ ví dụ","Câu mở đầu, giới thiệu và luận điểm","Chỉ kết luận","Ý tưởng ngẫu nhiên"],"correct":1,"explanation":"Mở bài cần có hook, background và thesis statement."},
+      {"type":"mcq","question":"Which linking word shows contrast?","options":["Moreover","However","Therefore","Furthermore"],"correct":1,"explanation":"'However' (tuy nhiên) thể hiện sự tương phản."},
+      {"type":"mcq","question":"What is a 'topic sentence'?","options":["Câu cuối cùng","Ý chính của một đoạn văn","Một ví dụ","Câu ngẫu nhiên"],"correct":1,"explanation":"Topic sentence là câu chủ đề, nêu ý chính của đoạn."},
+      {"type":"mcq","question":"Which phrase introduces an example?","options":["However","For example","Therefore","In conclusion"],"correct":1,"explanation":"'For example' dùng để đưa ra ví dụ."},
+      {"type":"mcq","question":"How should you start a conclusion paragraph?","options":["Với chủ đề mới","Với 'In conclusion' hoặc 'To sum up'","Với câu hỏi","Với 'First'"],"correct":1,"explanation":"Kết bài nên bắt đầu bằng 'In conclusion' hoặc 'To sum up'."},
+      {"type":"mcq","question":"Which sentence suggests a solution correctly?","options":["The government should invest in infrastructure.","The government should to invest.","The government should investing.","The government should invested."],"correct":0,"explanation":"'Should + V nguyên thể' là cấu trúc đúng."},
+      {"type":"mcq","question":"What does 'thesis statement' mean?","options":["Một ví dụ","Luận điểm chính của bài luận","Kết luận","Một câu hỏi"],"correct":1,"explanation":"Thesis statement là câu luận điểm chính của bài viết."},
+      {"type":"mcq","question":"Which linking word shows result?","options":["Although","However","Therefore","Moreover"],"correct":2,"explanation":"'Therefore' (do đó) thể hiện kết quả."},
+      {"type":"mcq","question":"How many main parts does an essay have?","options":["Hai","Ba (Mở bài, Thân bài, Kết bài)","Bốn","Năm"],"correct":1,"explanation":"Bài luận có 3 phần chính: Introduction, Body, Conclusion."},
+      {"type":"mcq","question":"What should a good essay conclusion do?","options":["Giới thiệu chủ đề mới","Tóm tắt ý chính và nhắc lại luận điểm","Chỉ viết ví dụ","Đặt nhiều câu hỏi"],"correct":1,"explanation":"Kết luận nên tóm tắt và nhắc lại luận điểm chính."}
+    ],
     "exercises": [
       {
         "id": "writing-ex1",

@@ -23,6 +23,138 @@
         }
       ]
     },
+    "practice": [
+      {
+        "id": "p5-practice-1",
+        "type": "mcq",
+        "question": "Which expression is used to show admiration?",
+        "options": [
+          "I look down on",
+          "I really look up to",
+          "I don't care about",
+          "I ignore"
+        ],
+        "correct": 1,
+        "explanation": "'Look up to' nghĩa là ngưỡng mộ, tôn trọng ai đó."
+      },
+      {
+        "id": "p5-practice-2",
+        "type": "mcq",
+        "question": "Which is NOT a part of a good speaking structure?",
+        "options": [
+          "Introduction",
+          "Body with achievements and qualities",
+          "Random unrelated stories",
+          "Conclusion with impact"
+        ],
+        "correct": 2,
+        "explanation": "Những câu chuyện không liên quan làm mất tập trung và không chuyên nghiệp."
+      },
+      {
+        "id": "p5-practice-3",
+        "type": "mcq",
+        "question": "'Moreover' is used to:",
+        "options": [
+          "Show contrast",
+          "Add more information",
+          "Show result",
+          "Give examples"
+        ],
+        "correct": 1,
+        "explanation": "'Moreover' (hơn nữa) được dùng để thêm thông tin bổ sung."
+      },
+      {
+        "id": "p5-practice-4",
+        "type": "mcq",
+        "question": "'I look up to someone' means:",
+        "options": [
+          "I admire and respect them",
+          "I am taller than them",
+          "I search for them",
+          "I ignore them"
+        ],
+        "correct": 0,
+        "explanation": "'Look up to someone' nghĩa là ngưỡng mộ và tôn trọng ai đó."
+      },
+      {
+        "id": "p5-practice-5",
+        "type": "mcq",
+        "question": "Complete: 'I admire her _____ she never gives up.'",
+        "options": [
+          "because",
+          "but",
+          "although",
+          "so"
+        ],
+        "correct": 0,
+        "explanation": "'Because' (bởi vì) dùng để đưa ra lý do cho sự ngưỡng mộ."
+      },
+      {
+        "id": "p5-practice-6",
+        "type": "mcq",
+        "question": "Which is a good way to conclude a speech?",
+        "options": [
+          "That's all. Bye.",
+          "In conclusion, she has made a significant impact on my life.",
+          "I don't know what else to say.",
+          "So yeah, that's it."
+        ],
+        "correct": 1,
+        "explanation": "Kết luận tốt nên tóm tắt ý chính và nêu ảnh hưởng của người đó."
+      },
+      {
+        "id": "p5-practice-7",
+        "type": "mcq",
+        "question": "What should you NOT do during a speaking presentation?",
+        "options": [
+          "Speak clearly",
+          "Use gestures",
+          "Read word by word from notes",
+          "Make eye contact"
+        ],
+        "correct": 2,
+        "explanation": "Đọc từng chữ từ giấy ghi chú khiến bài nói thiếu tự nhiên."
+      },
+      {
+        "id": "p5-practice-8",
+        "type": "mcq",
+        "question": "Which expression is used to introduce the person you admire?",
+        "options": [
+          "The person I admire most is...",
+          "I hate to talk about...",
+          "Never mind about...",
+          "I forget the name..."
+        ],
+        "correct": 0,
+        "explanation": "'The person I admire most is...' là cách giới thiệu phù hợp và lịch sự."
+      },
+      {
+        "id": "p5-practice-9",
+        "type": "mcq",
+        "question": "What phrase describes overcoming difficulties?",
+        "options": [
+          "She gave up easily",
+          "She avoided challenges",
+          "She overcame many obstacles",
+          "She ignored problems"
+        ],
+        "correct": 2,
+        "explanation": "'Overcome many obstacles' nghĩa là vượt qua nhiều trở ngại."
+      },
+      {
+        "id": "p5-practice-10",
+        "type": "mcq",
+        "question": "Why is giving examples important in a speech?",
+        "options": [
+          "It makes the speech longer",
+          "It helps make your points clearer and more convincing",
+          "It shows you know many words",
+          "It is not important"
+        ],
+        "correct": 1,
+        "explanation": "Ví dụ cụ thể giúp bài nói rõ ràng, thuyết phục và sinh động hơn."
+      }
+    ],
     "exercises": [
       {
         "id": "p5-ex1",

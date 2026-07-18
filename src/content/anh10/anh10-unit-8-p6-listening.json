@@ -27,6 +27,128 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "When was Steve Jobs born according to the listening script?",
+        "options": [
+          "1955",
+          "1965",
+          "1976",
+          "1985"
+        ],
+        "correct": 0,
+        "explanation": "Bài nghe: 'Steve Jobs was born on February 24, 1955, in San Francisco, California.'"
+      },
+      {
+        "type": "mcq",
+        "question": "Who co-founded Apple Computer with Steve Jobs?",
+        "options": [
+          "Bill Gates",
+          "Steve Wozniak",
+          "Tim Cook",
+          "Mark Zuckerberg"
+        ],
+        "correct": 1,
+        "explanation": "Bài nghe: 'he co-founded Apple Computer with his friend Steve Wozniak in his parents' garage.'"
+      },
+      {
+        "type": "mcq",
+        "question": "What happened to Steve Jobs in 1985?",
+        "options": [
+          "He became a millionaire",
+          "He was forced to leave Apple",
+          "He invented the iPod",
+          "He retired from business"
+        ],
+        "correct": 1,
+        "explanation": "Bài nghe: 'In 1985, after a power struggle... he was forced to leave the company he had created.'"
+      },
+      {
+        "type": "mcq",
+        "question": "Which animation studio did Steve Jobs buy?",
+        "options": [
+          "Disney",
+          "Pixar",
+          "DreamWorks",
+          "Nickelodeon"
+        ],
+        "correct": 1,
+        "explanation": "Bài nghe: 'He... bought Pixar Animation Studios, which later produced hit movies like Toy Story.'"
+      },
+      {
+        "type": "mcq",
+        "question": "When did Steve Jobs return to Apple?",
+        "options": [
+          "1985",
+          "1990",
+          "1997",
+          "2005"
+        ],
+        "correct": 2,
+        "explanation": "Bài nghe: 'In 1997, Apple was struggling and asked Jobs to return.'"
+      },
+      {
+        "type": "mcq",
+        "question": "What was Steve Jobs known for according to the listening?",
+        "options": [
+          "His laziness and carelessness",
+          "His perfectionism and attention to detail",
+          "His lack of creativity",
+          "His poor leadership skills"
+        ],
+        "correct": 1,
+        "explanation": "Bài nghe: 'Jobs was known for his perfectionism and attention to detail.'"
+      },
+      {
+        "type": "mcq",
+        "question": "What is Steve Jobs' most famous quote from the listening?",
+        "options": [
+          "Think different",
+          "Stay hungry, stay foolish",
+          "Just do it",
+          "Be yourself"
+        ],
+        "correct": 1,
+        "explanation": "Bài nghe: 'His famous quote, Stay hungry, stay foolish, from his 2005 Stanford commencement speech.'"
+      },
+      {
+        "type": "mcq",
+        "question": "What did Jobs believe about technology?",
+        "options": [
+          "It should be complicated and difficult",
+          "It should be beautiful and easy to use",
+          "It should only be for experts",
+          "It should be very expensive"
+        ],
+        "correct": 1,
+        "explanation": "Bài nghe: 'He believed that technology should be beautiful and easy to use.'"
+      },
+      {
+        "type": "mcq",
+        "question": "How old was Steve Jobs when he passed away?",
+        "options": [
+          "50 years old",
+          "56 years old",
+          "60 years old",
+          "65 years old"
+        ],
+        "correct": 1,
+        "explanation": "Bài nghe: 'Steve Jobs died on October 5, 2011, at the age of 56.'"
+      },
+      {
+        "type": "mcq",
+        "question": "Which is a useful pre-listening strategy?",
+        "options": [
+          "Closing your eyes and relaxing completely",
+          "Reading the questions and predicting the content",
+          "Writing down everything you hear immediately",
+          "Talking to your classmates during the recording"
+        ],
+        "correct": 1,
+        "explanation": "Đọc câu hỏi trước và dự đoán nội dung giúp bạn nghe hiệu quả hơn."
+      }
+    ],
     "exercises": [
       {
         "id": "p6-ex1",

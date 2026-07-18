@@ -13,6 +13,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "What is the main purpose of a memory book?",
+        "options": ["plan for the future", "preserve memories from the past", "learn vocabulary", "practice grammar"],
+        "correct": 1,
+        "explanation": "A memory book is for preserving memories from the past."
+      },
+      {
+        "type": "mcq",
+        "question": "Which tense should be used on Page 1 of the memory book?",
+        "options": ["present simple", "past continuous", "future simple", "present perfect"],
+        "correct": 1,
+        "explanation": "Page 1 describes a childhood memory using past continuous."
+      },
+      {
+        "type": "mcq",
+        "question": "Which page should include 'wish + past simple'?",
+        "options": ["Cover", "Page 1", "Page 2", "Page 4 (wishes for the future)"],
+        "correct": 3,
+        "explanation": "Page 4 is for wishes about the future."
+      },
+      {
+        "type": "mcq",
+        "question": "In the sample entry, what was the grandmother doing?",
+        "options": ["reading books", "cooking and telling stories", "watching TV", "sleeping"],
+        "correct": 1,
+        "explanation": "Grandmother was cooking and telling stories about her youth."
+      },
+      {
+        "type": "mcq",
+        "question": "The sample entry's title is _____.",
+        "options": ["My Summer Holiday", "My Grandmother's Kitchen", "My School Days", "My Best Friend"],
+        "correct": 1,
+        "explanation": "The sample entry is called 'My Grandmother's Kitchen'."
+      },
+      {
+        "type": "mcq",
+        "question": "What materials should you collect for the memory book?",
+        "options": ["only photos", "old photos, drawings, or illustrations", "only text", "only videos"],
+        "correct": 1,
+        "explanation": "You should collect old photos, drawings, or create new illustrations."
+      },
+      {
+        "type": "mcq",
+        "question": "Step 1 of the project is to _____.",
+        "options": ["collect materials", "brainstorm memories", "create the book", "present"],
+        "correct": 1,
+        "explanation": "Step 1: Brainstorm memories."
+      },
+      {
+        "type": "mcq",
+        "question": "The memory book should include short _____ for each memory.",
+        "options": ["poems", "descriptions", "songs", "drawings"],
+        "correct": 1,
+        "explanation": "Each memory should have a short description."
+      },
+      {
+        "type": "mcq",
+        "question": "What was the writer doing in the sample entry?",
+        "options": ["playing outside", "helping make spring rolls", "watching TV", "reading comics"],
+        "correct": 1,
+        "explanation": "The writer was helping grandmother make spring rolls."
+      },
+      {
+        "type": "mcq",
+        "question": "The writer wishes to go back to those _____.",
+        "options": ["cold winter days", "warm summer days", "rainy afternoons", "busy mornings"],
+        "correct": 1,
+        "explanation": "The writer wishes to go back to those warm summer days."
+      }
+    ],
     "exercises": [
       {
         "id": "proj-mcq1",

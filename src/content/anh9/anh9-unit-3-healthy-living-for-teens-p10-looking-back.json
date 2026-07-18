@@ -13,6 +13,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "What does 'vegetarian' mean?",
+        "options": ["người ăn chay", "người ăn thịt", "vận động viên", "đầu bếp"],
+        "correct": 0,
+        "explanation": "vegetarian = người ăn chay."
+      },
+      {
+        "type": "mcq",
+        "question": "If you feel tired, you _____ take a nap.",
+        "options": ["can", "may", "should", "might"],
+        "correct": 2,
+        "explanation": "should = nên."
+      },
+      {
+        "type": "mcq",
+        "question": "Which is a sign of good mental health?",
+        "options": ["constant worry", "staying positive", "feeling anxious", "feeling depressed"],
+        "correct": 1,
+        "explanation": "Staying positive is a sign of good mental health."
+      },
+      {
+        "type": "mcq",
+        "question": "Unless you eat well, you _____ have enough energy.",
+        "options": ["can", "will", "won't", "should"],
+        "correct": 2,
+        "explanation": "Unless = If not; won't = will not."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'pressure' mean?",
+        "options": ["áp lực", "thư giãn", "niềm vui", "sức mạnh"],
+        "correct": 0,
+        "explanation": "pressure = áp lực."
+      },
+      {
+        "type": "mcq",
+        "question": "If you want to relax, you _____ listen to music.",
+        "options": ["can", "may", "should", "must"],
+        "correct": 0,
+        "explanation": "can = có thể."
+      },
+      {
+        "type": "mcq",
+        "question": "Which is NOT a healthy habit?",
+        "options": ["drinking 2 litres of water", "skipping meals", "exercising daily", "getting enough sleep"],
+        "correct": 1,
+        "explanation": "Skipping meals is unhealthy."
+      },
+      {
+        "type": "mcq",
+        "question": "The word 'depression' means _____.",
+        "options": ["hạnh phúc", "trầm cảm", "phấn khích", "bình tĩnh"],
+        "correct": 1,
+        "explanation": "depression = trầm cảm."
+      },
+      {
+        "type": "mcq",
+        "question": "If you have a balanced diet, you _____ get all the nutrients you need.",
+        "options": ["can", "may", "should", "must"],
+        "correct": 0,
+        "explanation": "can = có thể."
+      },
+      {
+        "type": "mcq",
+        "question": "The idiom 'A healthy mind leads to a healthy body' means _____.",
+        "options": ["tinh thần khỏe dẫn đến cơ thể khỏe", "cơ thể khỏe quan trọng hơn", "chỉ cần tập thể dục", "ăn nhiều là tốt"],
+        "correct": 0,
+        "explanation": "A healthy mind leads to a healthy body = tinh thần khỏe mạnh dẫn đến cơ thể khỏe mạnh."
+      }
+    ],
     "exercises": [
       {
         "id": "lb-mcq1",

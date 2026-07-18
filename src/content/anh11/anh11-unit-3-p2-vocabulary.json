@@ -23,6 +23,128 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Which word means 'người tiên phong'?",
+        "options": [
+          "Achievement",
+          "Pioneer",
+          "Legacy",
+          "Contribution"
+        ],
+        "correct": 1,
+        "explanation": "'Pioneer' nghĩa là người tiên phong, người đầu tiên làm điều gì đó."
+      },
+      {
+        "type": "mcq",
+        "question": "What is the synonym of 'devoted'?",
+        "options": [
+          "Lazy",
+          "Dedicated",
+          "Careless",
+          "Indifferent"
+        ],
+        "correct": 1,
+        "explanation": "'Devoted' và 'dedicated' đều có nghĩa là tận tụy, hết lòng."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: 'She made a significant _____ to the field of medicine.'",
+        "options": [
+          "contribute",
+          "contribution",
+          "contributing",
+          "contributor"
+        ],
+        "correct": 1,
+        "explanation": "'Contribution' (danh từ) nghĩa là sự đóng góp."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'legacy' mean?",
+        "options": [
+          "Something lost",
+          "Something left for future generations",
+          "A legal document",
+          "A type of story"
+        ],
+        "correct": 1,
+        "explanation": "'Legacy' nghĩa là di sản, những gì để lại cho thế hệ sau."
+      },
+      {
+        "type": "mcq",
+        "question": "Choose the correct form: 'She is a _____ person who always finishes what she starts.'",
+        "options": [
+          "determine",
+          "determined",
+          "determination",
+          "determining"
+        ],
+        "correct": 1,
+        "explanation": "'Determined' (tính từ) nghĩa là quyết tâm, kiên định."
+      },
+      {
+        "type": "mcq",
+        "question": "Steve Jobs was a _____ leader who changed the technology industry forever.",
+        "options": [
+          "vision",
+          "visionary",
+          "visible",
+          "visit"
+        ],
+        "correct": 1,
+        "explanation": "'Visionary' (tính từ) nghĩa là có tầm nhìn xa, nhìn thấy trước tương lai."
+      },
+      {
+        "type": "mcq",
+        "question": "A _____ is a written account of someone's life written by another person.",
+        "options": [
+          "biography",
+          "autobiography",
+          "biology",
+          "geography"
+        ],
+        "correct": 0,
+        "explanation": "'Biography' là tiểu sử do người khác viết về cuộc đời của ai đó."
+      },
+      {
+        "type": "mcq",
+        "question": "Which word means 'having great influence'?",
+        "options": [
+          "Influential",
+          "Influence",
+          "Influencing",
+          "Influenced"
+        ],
+        "correct": 0,
+        "explanation": "'Influential' (tính từ) nghĩa là có ảnh hưởng lớn."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: 'They _____ many difficulties but never gave up.'",
+        "options": [
+          "struggled with",
+          "enjoyed",
+          "avoided",
+          "ignored"
+        ],
+        "correct": 0,
+        "explanation": "'Struggled with' nghĩa là đấu tranh, vật lộn với khó khăn."
+      },
+      {
+        "type": "mcq",
+        "question": "Which word best describes someone who shows courage?",
+        "options": [
+          "Fearful",
+          "Courageous",
+          "Timid",
+          "Hesitant"
+        ],
+        "correct": 1,
+        "explanation": "'Courageous' (tính từ) nghĩa là dũng cảm, can đảm."
+      }
+    ],
     "exercises": [
       {
         "id": "p2-ex1",

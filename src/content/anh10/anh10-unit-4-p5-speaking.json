@@ -23,6 +23,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Which expression is best for starting a speech about someone you admire?",
+        "options": ["I hate", "The person I admire most is", "I don't know", "Maybe"],
+        "correct": 1,
+        "explanation": "'The person I admire most is...' là cách mở đầu phù hợp nhất."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'look up to' mean?",
+        "options": ["Nhìn xuống", "Ngưỡng mộ, tôn trọng", "Phớt lờ", "Chỉ trích"],
+        "correct": 1,
+        "explanation": "'Look up to' nghĩa là ngưỡng mộ và tôn trọng ai đó."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: 'I admire her _____ she never gives up.'",
+        "options": ["although", "because", "but", "so"],
+        "correct": 1,
+        "explanation": "'Because' được dùng để giải thích lý do ngưỡng mộ."
+      },
+      {
+        "type": "mcq",
+        "question": "Which word best concludes a speech?",
+        "options": ["Firstly", "In conclusion", "Next", "Then"],
+        "correct": 1,
+        "explanation": "'In conclusion' là cách kết luận bài nói phù hợp."
+      },
+      {
+        "type": "mcq",
+        "question": "She _____ remarkable success in her field.",
+        "options": ["failed", "achieved", "avoided", "lost"],
+        "correct": 1,
+        "explanation": "'Achieved success' (đạt được thành công) là cụm từ đúng."
+      },
+      {
+        "type": "mcq",
+        "question": "His story _____ me to work harder.",
+        "options": ["bores", "inspires", "discourages", "confuses"],
+        "correct": 1,
+        "explanation": "'Inspires' (truyền cảm hứng) phù hợp với ngữ cảnh tích cực."
+      },
+      {
+        "type": "mcq",
+        "question": "Which quality is most admirable in a person?",
+        "options": ["Selfishness", "Perseverance", "Laziness", "Arrogance"],
+        "correct": 1,
+        "explanation": "Perseverance (sự kiên trì) là phẩm chất đáng ngưỡng mộ."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'overcame many obstacles' mean?",
+        "options": ["Gave up easily", "Vượt qua nhiều trở ngại", "Created problems", "Ignored difficulties"],
+        "correct": 1,
+        "explanation": "'Overcame many obstacles' nghĩa là vượt qua nhiều trở ngại."
+      },
+      {
+        "type": "mcq",
+        "question": "She is _____ for her contributions to education.",
+        "options": ["unknown", "famous", "forgotten", "ignored"],
+        "correct": 1,
+        "explanation": "'Famous for' nghĩa là nổi tiếng về."
+      },
+      {
+        "type": "mcq",
+        "question": "What should a good speech include?",
+        "options": ["Only opinions", "Clear structure and examples", "Random facts", "No conclusion"],
+        "correct": 1,
+        "explanation": "Bài nói tốt cần có cấu trúc rõ ràng và ví dụ cụ thể."
+      }
+    ],
     "exercises": [
       {
         "id": "p5-ex1",

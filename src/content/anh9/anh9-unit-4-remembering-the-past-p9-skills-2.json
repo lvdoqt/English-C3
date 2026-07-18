@@ -17,6 +17,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "How old was the writer when they first went to the beach?",
+        "options": ["six", "seven", "eight", "ten"],
+        "correct": 2,
+        "explanation": "The writer was about eight years old."
+      },
+      {
+        "type": "mcq",
+        "question": "What was the father teaching the writer?",
+        "options": ["how to fish", "how to swim", "how to surf", "how to build sandcastles"],
+        "correct": 1,
+        "explanation": "The father was teaching the writer how to swim."
+      },
+      {
+        "type": "mcq",
+        "question": "What was the mother doing at the beach?",
+        "options": ["swimming", "sitting on the sand watching", "reading a book", "sleeping"],
+        "correct": 1,
+        "explanation": "The mother was sitting on the sand watching and smiling."
+      },
+      {
+        "type": "mcq",
+        "question": "What happened when a big wave came?",
+        "options": ["the writer laughed", "the writer fell into the water", "the writer swam away", "the writer caught a fish"],
+        "correct": 1,
+        "explanation": "The writer fell into the water when a big wave came."
+      },
+      {
+        "type": "mcq",
+        "question": "What does the writer wish at the end?",
+        "options": ["to go to the beach again", "to go back to that beautiful day", "to learn swimming", "to forget that day"],
+        "correct": 1,
+        "explanation": "The writer wishes to go back to that beautiful day."
+      },
+      {
+        "type": "mcq",
+        "question": "What tense should be used in the body of the writing?",
+        "options": ["present simple", "past continuous", "future simple", "present perfect"],
+        "correct": 1,
+        "explanation": "Past continuous should be used to describe what was happening."
+      },
+      {
+        "type": "mcq",
+        "question": "The sample writing is about a memory of _____.",
+        "options": ["summer beach holiday", "Tet holiday", "birthday party", "school trip"],
+        "correct": 1,
+        "explanation": "The sample is about Tet holiday when the speaker was seven."
+      },
+      {
+        "type": "mcq",
+        "question": "After the big wave, the writer's father _____.",
+        "options": ["was angry", "picked him/her up and said 'Don't worry'", "ran away", "called for help"],
+        "correct": 1,
+        "explanation": "The father picked the writer up and said 'Don't worry, I'm here.'"
+      },
+      {
+        "type": "mcq",
+        "question": "The concluding sentence should include _____.",
+        "options": ["a new topic", "your feelings and a wish", "a question", "a list of activities"],
+        "correct": 1,
+        "explanation": "The conclusion includes your feelings and a wish using 'wish + past simple'."
+      },
+      {
+        "type": "mcq",
+        "question": "What does the writer remember about the beach?",
+        "options": ["the cold water", "the warm sand and parents' laughter", "the rain", "the noise"],
+        "correct": 1,
+        "explanation": "The writer remembers the warm sand, the sound of waves, and parents' laughter."
+      }
+    ],
     "exercises": [
       {
         "id": "sk2-mcq1",

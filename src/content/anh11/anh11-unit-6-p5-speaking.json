@@ -23,6 +23,128 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Which expression is best for starting a talk about a person you admire?",
+        "options": [
+          "I hate to say...",
+          "The person I admire most is...",
+          "I don't know...",
+          "Forget about..."
+        ],
+        "correct": 1,
+        "explanation": "'The person I admire most is...' là cách giới thiệu phù hợp và lịch sự để bắt đầu bài nói."
+      },
+      {
+        "type": "mcq",
+        "question": "What phrase means 'ngưỡng mộ' in English?",
+        "options": [
+          "Look down on",
+          "Look up to",
+          "Look after",
+          "Look for"
+        ],
+        "correct": 1,
+        "explanation": "'Look up to' nghĩa là ngưỡng mộ, tôn trọng ai đó."
+      },
+      {
+        "type": "mcq",
+        "question": "Which linking word is used to add more information?",
+        "options": [
+          "However",
+          "Moreover",
+          "Therefore",
+          "Because"
+        ],
+        "correct": 1,
+        "explanation": "'Moreover' (hơn nữa) được dùng để bổ sung thêm thông tin."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: 'I admire her _____ she never gives up.'",
+        "options": [
+          "because",
+          "although",
+          "however",
+          "but"
+        ],
+        "correct": 0,
+        "explanation": "'Because' (bởi vì) được dùng để đưa ra lý do cho sự ngưỡng mộ."
+      },
+      {
+        "type": "mcq",
+        "question": "What should a speaking conclusion include?",
+        "options": [
+          "Một chủ đề mới",
+          "Tóm tắt các điểm chính",
+          "Một câu hỏi cho khán giả",
+          "Lời xin lỗi"
+        ],
+        "correct": 1,
+        "explanation": "Kết luận nên tóm tắt lại các điểm chính đã trình bày."
+      },
+      {
+        "type": "mcq",
+        "question": "Which phrase describes overcoming challenges?",
+        "options": [
+          "She gave up easily",
+          "She overcame many obstacles",
+          "She avoided problems",
+          "She created difficulties"
+        ],
+        "correct": 1,
+        "explanation": "'Overcame many obstacles' nghĩa là vượt qua nhiều trở ngại."
+      },
+      {
+        "type": "mcq",
+        "question": "Which expression is used to describe someone's qualities?",
+        "options": [
+          "He is incredibly determined",
+          "He lives somewhere",
+          "He eats food",
+          "He sleeps"
+        ],
+        "correct": 0,
+        "explanation": "'Incredibly determined' là cách mô tả phẩm chất (sự quyết tâm) của một người."
+      },
+      {
+        "type": "mcq",
+        "question": "What is the first step in a speaking outline about a person?",
+        "options": [
+          "Kết luận",
+          "Giới thiệu người đó",
+          "Liệt kê thành tựu",
+          "Mô tả thử thách"
+        ],
+        "correct": 1,
+        "explanation": "Bước đầu tiên là giới thiệu người mà bạn sẽ nói đến."
+      },
+      {
+        "type": "mcq",
+        "question": "Choose the correct expression: 'She _____ remarkable success in her field.'",
+        "options": [
+          "failed",
+          "achieved",
+          "avoided",
+          "ignored"
+        ],
+        "correct": 1,
+        "explanation": "'Achieved success' (đạt được thành công) là cụm từ phù hợp."
+      },
+      {
+        "type": "mcq",
+        "question": "Which quality is most appropriate to describe an admirable person?",
+        "options": [
+          "Ích kỷ",
+          "Lười biếng",
+          "Kiên trì",
+          "Kiêu ngạo"
+        ],
+        "correct": 2,
+        "explanation": "Perseverance (sự kiên trì) là phẩm chất đáng ngưỡng mộ."
+      }
+    ],
     "exercises": [
       {
         "id": "p5-ex1",

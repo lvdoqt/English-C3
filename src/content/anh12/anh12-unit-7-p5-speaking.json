@@ -22,6 +22,138 @@
         }
       ]
     },
+    "practice": [
+      {
+        "id": "p5-practice-1",
+        "type": "mcq",
+        "question": "Which expression is used to give a personal opinion?",
+        "options": [
+          "In my opinion",
+          "Good morning",
+          "How are you?",
+          "I like pizza"
+        ],
+        "correct": 0,
+        "explanation": "'In my opinion' (theo ý kiến của tôi) dùng để bày tỏ quan điểm cá nhân."
+      },
+      {
+        "id": "p5-practice-2",
+        "type": "mcq",
+        "question": "Complete: 'Media influences people _____ much _____ it shapes opinions.'",
+        "options": [
+          "such / that",
+          "so / that",
+          "as / that",
+          "too / that"
+        ],
+        "correct": 1,
+        "explanation": "So + adv + that - mệnh đề kết quả."
+      },
+      {
+        "id": "p5-practice-3",
+        "type": "mcq",
+        "question": "Which phrase expresses concern about fake news?",
+        "options": [
+          "Fake news is great",
+          "I'm worried that fake news misleads people",
+          "Fake news has no effect",
+          "Everything is fine"
+        ],
+        "correct": 1,
+        "explanation": "'I'm worried that...' thể hiện sự lo ngại."
+      },
+      {
+        "id": "p5-practice-4",
+        "type": "mcq",
+        "question": "Complete: 'People share information _____ it _____ true.'",
+        "options": [
+          "as if / is",
+          "as if / were",
+          "so / that",
+          "such / that"
+        ],
+        "correct": 1,
+        "explanation": "As if + Past Simple (were) - diễn tả tình huống không có thật."
+      },
+      {
+        "id": "p5-practice-5",
+        "type": "mcq",
+        "question": "Which is a social media platform you can discuss?",
+        "options": [
+          "Newspaper",
+          "Instagram",
+          "Radio",
+          "Magazine"
+        ],
+        "correct": 1,
+        "explanation": "Instagram là nền tảng mạng xã hội."
+      },
+      {
+        "id": "p5-practice-6",
+        "type": "mcq",
+        "question": "Complete: 'We should verify news _____ journalists do.'",
+        "options": [
+          "as if",
+          "the way",
+          "so that",
+          "such that"
+        ],
+        "correct": 1,
+        "explanation": "'The way' dùng để diễn tả cách thức thực tế."
+      },
+      {
+        "id": "p5-practice-7",
+        "type": "mcq",
+        "question": "Which adjective best describes media influence?",
+        "options": [
+          "Weak",
+          "Insignificant",
+          "Powerful",
+          "Useless"
+        ],
+        "correct": 2,
+        "explanation": "'Powerful' (mạnh mẽ) mô tả ảnh hưởng của truyền thông."
+      },
+      {
+        "id": "p5-practice-8",
+        "type": "mcq",
+        "question": "Complete: '_____ my perspective, media literacy is essential.'",
+        "options": [
+          "From",
+          "In",
+          "At",
+          "On"
+        ],
+        "correct": 0,
+        "explanation": "'From my perspective' nghĩa là theo quan điểm của tôi."
+      },
+      {
+        "id": "p5-practice-9",
+        "type": "mcq",
+        "question": "Which phrase shows agreement?",
+        "options": [
+          "I disagree",
+          "I think you are right",
+          "That is wrong",
+          "No way"
+        ],
+        "correct": 1,
+        "explanation": "'I think you are right' thể hiện sự đồng ý."
+      },
+      {
+        "id": "p5-practice-10",
+        "type": "mcq",
+        "question": "Complete: 'We need to be careful _____ fake news.'",
+        "options": [
+          "at",
+          "in",
+          "about",
+          "for"
+        ],
+        "correct": 2,
+        "explanation": "'Be careful about' là cụm từ đúng, nghĩa là cẩn thận về."
+      }
+    ],
     "exercises": [
       {
         "id": "speaking-ex1",

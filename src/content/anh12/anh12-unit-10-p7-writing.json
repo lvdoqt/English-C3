@@ -26,6 +26,18 @@
         }
       ]
     },
+    "practice": [
+      {"type":"mcq","question":"What should the introduction of a learning experience essay include?","options":["Only the conclusion","The importance of learning and your experience","Unrelated personal stories","Only problems faced"],"correct":1,"explanation":"Mở bài nên có tầm quan trọng của học tập và kinh nghiệm cá nhân."},
+      {"type":"mcq","question":"Which tense is commonly used in a biography?","options":["Future tense","Past tense","Present continuous","Present perfect"],"correct":1,"explanation":"Thì quá khứ thường được dùng trong bài viết về kinh nghiệm học tập."},
+      {"type":"mcq","question":"What should Body Paragraph 1 describe?","options":["Discuss unrelated topics","What you learned and advice received","Skip details","Only state problems"],"correct":1,"explanation":"Thân bài 1 mô tả những gì bạn học và lời khuyên nhận được."},
+      {"type":"mcq","question":"Which linking word is used to add information?","options":["However","Moreover","Therefore","Nevertheless"],"correct":1,"explanation":"'Moreover' dùng để thêm thông tin trong bài viết."},
+      {"type":"mcq","question":"What should Body Paragraph 2 focus on?","options":["Introduction","Challenges and support","Conclusion","Title"],"correct":1,"explanation":"Thân bài 2 tập trung vào thách thức và sự hỗ trợ."},
+      {"type":"mcq","question":"Which linking word shows contrast?","options":["And","But","So","Because"],"correct":1,"explanation":"'But' diễn tả sự tương phản giữa các ý."},
+      {"type":"mcq","question":"What should the conclusion include?","options":["New ideas","Summary and advice to others","More challenges","Unrelated information"],"correct":1,"explanation":"Kết bài nên tóm tắt và đưa ra lời khuyên cho người khác."},
+      {"type":"mcq","question":"In the sample essay, what platform did the writer use?","options":["edX","Coursera","Udemy","Udacity"],"correct":1,"explanation":"Người viết sử dụng Coursera cho khóa học digital marketing."},
+      {"type":"mcq","question":"What challenge did the writer face in the sample essay?","options":["Financial problems","Time management","Language barriers","Lack of internet"],"correct":1,"explanation":"Người viết gặp khó khăn về quản lý thời gian ban đầu."},
+      {"type":"mcq","question":"Which linking word is used to show result?","options":["And","Therefore","But","Or"],"correct":1,"explanation":"'Therefore' dùng để chỉ kết quả hoặc kết luận."}
+    ],
     "exercises": [
       {
         "id": "writing-ex1",

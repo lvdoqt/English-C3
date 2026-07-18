@@ -27,6 +27,18 @@
         }
       ]
     },
+    "practice": [
+      {"type":"mcq","question":"Thì nào được dùng chủ yếu khi viết tiểu sử người đã mất?","options":["Present Simple","Past Simple","Present Perfect","Future Simple"],"correct":1,"explanation":"Past Simple là thì chính khi viết về người đã qua đời vì các sự kiện đã hoàn thành trong quá khứ."},
+      {"type":"mcq","question":"Từ nối nào thể hiện sự tương phản?","options":["Moreover","However","Furthermore","In addition"],"correct":1,"explanation":"'However' (tuy nhiên) chỉ sự tương phản, đối lập giữa hai ý trong câu hoặc đoạn văn."},
+      {"type":"mcq","question":"Hoàn thành: 'Marie Curie _____ in Poland in 1867.'","options":["is born","was born","has born","born"],"correct":1,"explanation":"'Was born' (được sinh ra) là cấu trúc đúng ở thì quá khứ đơn cho cả nam và nữ."},
+      {"type":"mcq","question":"Phần mở bài của tiểu sử nên bao gồm điều gì?","options":["Chỉ ý kiến cá nhân","Giới thiệu người đó là ai và tầm quan trọng","Thông tin không liên quan","Chỉ ngày tháng và số liệu"],"correct":1,"explanation":"Mở bài nên giới thiệu rõ người được viết và lý do họ đáng được biết đến."},
+      {"type":"mcq","question":"Cụm từ nào phù hợp để mô tả phẩm chất của một người?","options":["Anh ấy bình thường","Anh ấy sở hữu kỹ năng lãnh đạo xuất sắc","Anh ấy chỉ là một người","Anh ấy không làm gì đặc biệt"],"correct":1,"explanation":"'Possessed remarkable leadership skills' mô tả phẩm chất cụ thể, ấn tượng và tích cực."},
+      {"type":"mcq","question":"'Despite' có nghĩa là gì?","options":["mặc dù","bởi vì","tuy nhiên","hơn nữa"],"correct":0,"explanation":"'Despite' + N/V-ing nghĩa là mặc dù, dùng để chỉ sự nhượng bộ, tương phản."},
+      {"type":"mcq","question":"Câu nào sử dụng 'However' đúng cách?","options":["However she was tired, she continued.","She was tired. However, she continued working.","She was tired however she continued.","However she continued, she was tired."],"correct":1,"explanation":"'However' đứng đầu câu, sau đó là dấu phẩy, thể hiện sự tương phản với câu trước."},
+      {"type":"mcq","question":"Kết luận của bài tiểu sử nên tập trung vào điều gì?","options":["Thông tin mới","Di sản và ảnh hưởng","Chi tiết ngẫu nhiên","Chỉ cảm xúc người viết"],"correct":1,"explanation":"Kết luận nên tóm tắt di sản, ảnh hưởng và đánh giá chung về người đó."},
+      {"type":"mcq","question":"Cụm từ thời gian nào đúng?","options":["In the age of 30","At the age of 30","On the age of 30","By age of 30"],"correct":1,"explanation":"'At the age of' là cụm từ đúng để chỉ một độ tuổi cụ thể."},
+      {"type":"mcq","question":"Điều gì làm bài tiểu sử thú vị hơn?","options":["Chỉ liệt kê sự kiện và ngày tháng","Bao gồm ví dụ cụ thể và câu chuyện cá nhân","Dùng câu rất ngắn","Tránh dùng từ miêu tả"],"correct":1,"explanation":"Ví dụ cụ thể và câu chuyện cá nhân làm bài viết sinh động, hấp dẫn và giàu cảm xúc hơn."}
+    ],
     "exercises": [
       {
         "id": "p7-ex1",

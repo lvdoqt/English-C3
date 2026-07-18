@@ -27,6 +27,128 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "According to the reading text, where was Marie Curie born?",
+        "options": [
+          "Paris, France",
+          "Warsaw, Poland",
+          "London, England",
+          "Berlin, Germany"
+        ],
+        "correct": 1,
+        "explanation": "Bài đọc nói rõ: 'Marie Curie was born Maria Sklodowska in Warsaw, Poland, on November 7, 1867.'"
+      },
+      {
+        "type": "mcq",
+        "question": "Why did Marie Curie move to Paris in 1891?",
+        "options": [
+          "Để thăm gia đình",
+          "Để đi làm giáo viên",
+          "Để học đại học tại Sorbonne",
+          "Để kết hôn"
+        ],
+        "correct": 2,
+        "explanation": "Bài đọc nói: 'In 1891, at the age of 24, Marie moved to Paris to study physics and mathematics at the Sorbonne University.'"
+      },
+      {
+        "type": "mcq",
+        "question": "What elements did Marie and Pierre Curie discover in 1898?",
+        "options": [
+          "X-rays và uranium",
+          "Polonium và radium",
+          "Hydrogen và oxygen",
+          "Carbon và nitrogen"
+        ],
+        "correct": 1,
+        "explanation": "Bài đọc nói: 'In 1898, the Curies discovered two new radioactive elements: polonium (named after Poland) and radium.'"
+      },
+      {
+        "type": "mcq",
+        "question": "What does the word 'exceptional' mean in the context of the text?",
+        "options": [
+          "Bình thường",
+          "Trung bình",
+          "Xuất sắc, đặc biệt",
+          "Khó khăn"
+        ],
+        "correct": 2,
+        "explanation": "Trong câu 'she showed exceptional intelligence', 'exceptional' (adj) /ɪkˈsepʃənl/ nghĩa là xuất sắc, vượt trội."
+      },
+      {
+        "type": "mcq",
+        "question": "What can be inferred about Marie's life as a student in Paris?",
+        "options": [
+          "Cô sống rất thoải mái",
+          "Cô gặp khó khăn về tài chính",
+          "Cô có nhiều bạn bè",
+          "Cô không học hành chăm chỉ"
+        ],
+        "correct": 1,
+        "explanation": "Bài đọc nói: 'She lived in a tiny, cold attic room and often went hungry to save money for books and tuition.' → Cô gặp khó khăn về tài chính."
+      },
+      {
+        "type": "mcq",
+        "question": "What happened to Pierre Curie in 1906?",
+        "options": [
+          "Ông giành giải Nobel",
+          "Ông nghỉ hưu",
+          "Ông qua đời trong một tai nạn đường phố",
+          "Ông chuyển đến nước khác"
+        ],
+        "correct": 2,
+        "explanation": "Bài đọc nói: 'Tragedy struck in 1906 when Pierre was killed in a street accident.'"
+      },
+      {
+        "type": "mcq",
+        "question": "What reading skill is used when you look for specific information like dates and numbers?",
+        "options": [
+          "Skimming (đọc lướt)",
+          "Scanning (đọc tìm thông tin cụ thể)",
+          "Inferring (suy luận)",
+          "Summarizing (tóm tắt)"
+        ],
+        "correct": 1,
+        "explanation": "Scanning là kỹ năng đọc tìm thông tin cụ thể như ngày tháng, số liệu, tên riêng. Skimming là đọc lướt để nắm ý chính."
+      },
+      {
+        "type": "mcq",
+        "question": "What was the likely cause of Marie Curie's death?",
+        "options": [
+          "Tuổi già",
+          "Tai nạn xe hơi",
+          "Tiếp xúc với phóng xạ trong thời gian dài",
+          "Bệnh tim"
+        ],
+        "correct": 2,
+        "explanation": "Bài đọc nói: 'Marie Curie died from aplastic anemia, likely caused by prolonged exposure to radiation during her research.'"
+      },
+      {
+        "type": "mcq",
+        "question": "According to the passage about Steve Jobs, what subject did he audit that influenced Apple's typography?",
+        "options": [
+          "Kỹ thuật",
+          "Kinh doanh",
+          "Thư pháp (Calligraphy)",
+          "Toán học"
+        ],
+        "correct": 2,
+        "explanation": "Bài đọc nói: 'He dropped out of college but continued to audit classes that interested him, including calligraphy, which later influenced Apple's typography.'"
+      },
+      {
+        "type": "mcq",
+        "question": "What is the main purpose of the reading text about Marie Curie?",
+        "options": [
+          "Dạy về phóng xạ",
+          "Mô tả cuộc đời và thành tựu của Marie Curie",
+          "Giải thích cách giành giải Nobel",
+          "Thảo luận về Thế chiến thứ nhất"
+        ],
+        "correct": 1,
+        "explanation": "Bài đọc là một tiểu sử, mục đích chính là mô tả cuộc đời, những khó khăn và thành tựu của Marie Curie."
+      }
+    ],
     "exercises": [
       {
         "id": "p4-ex1",

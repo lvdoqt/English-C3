@@ -18,6 +18,128 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "What is the most important skill for listening comprehension?",
+        "options": [
+          "Đọc trước transcript",
+          "Xác định từ khóa (key words)",
+          "Viết lại mọi từ nghe được",
+          "Nói to khi nghe"
+        ],
+        "correct": 1,
+        "explanation": "Xác định từ khóa giúp người học nắm bắt nội dung chính khi nghe."
+      },
+      {
+        "type": "mcq",
+        "question": "What should you do before listening to a passage?",
+        "options": [
+          "Bỏ qua phần hướng dẫn",
+          "Đọc câu hỏi trước",
+          "Nhắm mắt lại",
+          "Nói chuyện với bạn"
+        ],
+        "correct": 1,
+        "explanation": "Đọc câu hỏi trước khi nghe giúp định hướng nội dung cần tập trung."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'energy conservation' mean?",
+        "options": [
+          "Lãng phí năng lượng",
+          "Tiết kiệm năng lượng",
+          "Sản xuất năng lượng",
+          "Mua bán năng lượng"
+        ],
+        "correct": 1,
+        "explanation": "'Energy conservation' (bảo tồn năng lượng) là việc sử dụng năng lượng hiệu quả, tránh lãng phí."
+      },
+      {
+        "type": "mcq",
+        "question": "According to green living tips, what should we do with single-use plastics?",
+        "options": [
+          "Sử dụng nhiều hơn",
+          "Tránh sử dụng",
+          "Thu gom lại",
+          "Đốt bỏ"
+        ],
+        "correct": 1,
+        "explanation": "Chúng ta nên tránh (avoid) đồ nhựa dùng một lần để bảo vệ môi trường."
+      },
+      {
+        "type": "mcq",
+        "question": "What is a benefit of recycling mentioned in the listening?",
+        "options": [
+          "Tạo ra nhiều rác hơn",
+          "Tiết kiệm tài nguyên thiên nhiên",
+          "Gia tăng ô nhiễm",
+          "Tốn nhiều tiền hơn"
+        ],
+        "correct": 1,
+        "explanation": "Tái chế giúp tiết kiệm tài nguyên thiên nhiên và giảm lượng rác thải."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: '______ the tap when brushing your teeth to save water.'",
+        "options": [
+          "Turn on",
+          "Turn off",
+          "Turn up",
+          "Turn down"
+        ],
+        "correct": 1,
+        "explanation": "'Turn off the tap' (tắt vòi nước) khi đánh răng để tiết kiệm nước."
+      },
+      {
+        "type": "mcq",
+        "question": "Which is a tip for reducing waste at home?",
+        "options": [
+          "Mua thực phẩm đóng gói nhiều",
+          "Sử dụng hộp đựng tái sử dụng",
+          "Vứt bỏ mọi thứ",
+          "Dùng bát đĩa giấy"
+        ],
+        "correct": 1,
+        "explanation": "Sử dụng hộp đựng tái sử dụng (reusable containers) giúp giảm rác thải nhựa."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'switch to renewable energy' mean?",
+        "options": [
+          "Tiếp tục dùng năng lượng hóa thạch",
+          "Chuyển sang sử dụng năng lượng tái tạo",
+          "Tăng cường dùng than đá",
+          "Bỏ qua năng lượng sạch"
+        ],
+        "correct": 1,
+        "explanation": "'Switch to renewable energy' nghĩa là chuyển từ năng lượng hóa thạch sang năng lượng tái tạo."
+      },
+      {
+        "type": "mcq",
+        "question": "While listening, you should focus on ______.",
+        "options": [
+          "Chỉ câu đầu tiên",
+          "Thông tin chính và ý chính",
+          "Mọi từ ngữ riêng lẻ",
+          "Giọng đọc của người nói"
+        ],
+        "correct": 1,
+        "explanation": "Tập trung vào thông tin chính (key information) và ý chính (main ideas) khi nghe."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'make a difference' in the context of green living mean?",
+        "options": [
+          "Tạo ra sự khác biệt tích cực",
+          "Làm cho mọi thứ khác đi",
+          "Không thay đổi gì",
+          "Gây rắc rối"
+        ],
+        "correct": 0,
+        "explanation": "'Make a difference' (tạo sự khác biệt) - những hành động nhỏ có thể tạo ra thay đổi tích cực."
+      }
+    ],
     "exercises": []
   }
 }

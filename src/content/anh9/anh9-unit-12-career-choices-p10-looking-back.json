@@ -13,6 +13,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "A person who writes computer programs is a _____.",
+        "options": ["designer", "programmer", "manager", "accountant"],
+        "correct": 1,
+        "explanation": "programmer = lập trình viên."
+      },
+      {
+        "type": "mcq",
+        "question": "_____ he was tired, he finished his work.",
+        "options": ["Although", "Despite", "Because", "So"],
+        "correct": 0,
+        "explanation": "although + clause (concession): mặc dù anh ấy mệt."
+      },
+      {
+        "type": "mcq",
+        "question": "The exam was _____ difficult that many students failed.",
+        "options": ["so", "such", "very", "too"],
+        "correct": 0,
+        "explanation": "so + adj + that: so difficult that = khó đến nỗi."
+      },
+      {
+        "type": "mcq",
+        "question": "He got the job _____ his impressive interview.",
+        "options": ["because", "because of", "although", "despite"],
+        "correct": 1,
+        "explanation": "because of + N: because of his impressive interview = nhờ buổi phỏng vấn ấn tượng."
+      },
+      {
+        "type": "mcq",
+        "question": "A moving to a higher position with more pay is a _____.",
+        "options": ["salary", "promotion", "degree", "certificate"],
+        "correct": 1,
+        "explanation": "promotion = thăng chức."
+      },
+      {
+        "type": "mcq",
+        "question": "Which skill means 'sáng tạo' in English?",
+        "options": ["Creativity", "Teamwork", "Leadership", "Punctuality"],
+        "correct": 0,
+        "explanation": "Creativity = sáng tạo."
+      },
+      {
+        "type": "mcq",
+        "question": "_____ he was talented, he didn't get the job.",
+        "options": ["Although", "Despite", "Because", "So"],
+        "correct": 0,
+        "explanation": "Although + clause: Although he was talented = mặc dù anh ấy tài năng."
+      },
+      {
+        "type": "mcq",
+        "question": "Which word is NOT a job title?",
+        "options": ["Doctor", "Engineer", "Teamwork", "Pilot"],
+        "correct": 2,
+        "explanation": "Teamwork is a skill, not a job (teamwork là kỹ năng, không phải nghề nghiệp)."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'internship' mean?",
+        "options": ["Thực tập", "Lương", "Bằng cấp", "Phỏng vấn"],
+        "correct": 0,
+        "explanation": "internship = thực tập."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: 'I chose this career _____ I love working with children.'",
+        "options": ["although", "because", "despite", "so"],
+        "correct": 1,
+        "explanation": "because + clause (reason): because I love working with children."
+      }
+    ],
     "exercises": [
       {
         "id": "lb-mcq1",

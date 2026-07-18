@@ -14,6 +14,79 @@
       "difficulty_level": "easy",
       "is_published": true,
       "thumbnail_url": "https://images.unsplash.com/photo-1509062522246-3755977927d7?q=80&w=2664&auto=format&fit=crop",
+      "has_sub_lessons": true,
+      "sub_lessons": [
+        {
+          "id": "anh6-unit-1-p1",
+          "name": "Part 1: Getting Started",
+          "slug": "p1-getting-started",
+          "description": "Introduction to a new school year",
+          "duration_minutes": 45,
+          "difficulty_level": "easy",
+          "order": 1,
+          "file": "anh6-unit-1-p1-getting-started.json"
+        },
+        {
+          "id": "anh6-unit-1-p2",
+          "name": "Part 2: Vocabulary",
+          "slug": "p2-vocabulary",
+          "description": "Key words and phrases about school",
+          "duration_minutes": 45,
+          "difficulty_level": "easy",
+          "order": 2,
+          "file": "anh6-unit-1-p2-vocabulary.json"
+        },
+        {
+          "id": "anh6-unit-1-p3",
+          "name": "Part 3: Grammar",
+          "slug": "p3-grammar",
+          "description": "Language focus - present simple tense",
+          "duration_minutes": 60,
+          "difficulty_level": "medium",
+          "order": 3,
+          "file": "anh6-unit-1-p3-grammar.json"
+        },
+        {
+          "id": "anh6-unit-1-p4",
+          "name": "Part 4: Reading",
+          "slug": "p4-reading",
+          "description": "Reading comprehension about school",
+          "duration_minutes": 45,
+          "difficulty_level": "medium",
+          "order": 4,
+          "file": "anh6-unit-1-p4-reading.json"
+        },
+        {
+          "id": "anh6-unit-1-p5",
+          "name": "Part 5: Speaking",
+          "slug": "p5-speaking",
+          "description": "Communication skills about school",
+          "duration_minutes": 45,
+          "difficulty_level": "medium",
+          "order": 5,
+          "file": "anh6-unit-1-p5-speaking.json"
+        },
+        {
+          "id": "anh6-unit-1-p6",
+          "name": "Part 6: Listening",
+          "slug": "p6-listening",
+          "description": "Audio skills about school",
+          "duration_minutes": 45,
+          "difficulty_level": "medium",
+          "order": 6,
+          "file": "anh6-unit-1-p6-listening.json"
+        },
+        {
+          "id": "anh6-unit-1-p7",
+          "name": "Part 7: Writing",
+          "slug": "p7-writing",
+          "description": "Write about your school",
+          "duration_minutes": 60,
+          "difficulty_level": "hard",
+          "order": 7,
+          "file": "anh6-unit-1-p7-writing.json"
+        }
+      ],
       "question_types": [
         {
           "id": "vocab-1",
@@ -151,7 +224,12 @@
             "id": "mcq1",
             "type": "mcq",
             "question": "I ______ to school every day.",
-            "options": ["go", "goes", "going", "to go"],
+            "options": [
+              "go",
+              "goes",
+              "going",
+              "to go"
+            ],
             "correct": 0,
             "explanation": "Chủ ngữ 'I' dùng động từ nguyên mẫu 'go' trong thì hiện tại đơn."
           },
@@ -159,7 +237,12 @@
             "id": "mcq2",
             "type": "mcq",
             "question": "She ______ English and Maths.",
-            "options": ["study", "studies", "studying", "to study"],
+            "options": [
+              "study",
+              "studies",
+              "studying",
+              "to study"
+            ],
             "correct": 1,
             "explanation": "Chủ ngữ 'She' (ngôi thứ 3 số ít) thêm 'es' vào động từ 'study' → studies."
           },
@@ -167,7 +250,12 @@
             "id": "mcq3",
             "type": "mcq",
             "question": "______ you like your new school?",
-            "options": ["Do", "Does", "Are", "Is"],
+            "options": [
+              "Do",
+              "Does",
+              "Are",
+              "Is"
+            ],
             "correct": 0,
             "explanation": "Câu hỏi với 'you' dùng 'Do' trong thì hiện tại đơn."
           },
@@ -175,7 +263,12 @@
             "id": "mcq4",
             "type": "mcq",
             "question": "My brother ______ football at break time.",
-            "options": ["play", "plays", "playing", "to play"],
+            "options": [
+              "play",
+              "plays",
+              "playing",
+              "to play"
+            ],
             "correct": 1,
             "explanation": "Chủ ngữ 'My brother' (ngôi thứ 3 số ít) thêm 's' vào động từ 'play' → plays."
           },
@@ -183,7 +276,12 @@
             "id": "mcq5",
             "type": "mcq",
             "question": "We ______ have lessons on Sunday.",
-            "options": ["doesn't", "don't", "isn't", "aren't"],
+            "options": [
+              "doesn't",
+              "don't",
+              "isn't",
+              "aren't"
+            ],
             "correct": 1,
             "explanation": "Chủ ngữ 'We' dùng 'don't' (do not) trong câu phủ định."
           },
@@ -191,7 +289,12 @@
             "id": "mcq6",
             "type": "mcq",
             "question": "______ she ______ her homework every evening?",
-            "options": ["Do / do", "Does / does", "Does / do", "Do / does"],
+            "options": [
+              "Do / do",
+              "Does / does",
+              "Does / do",
+              "Do / does"
+            ],
             "correct": 2,
             "explanation": "Câu hỏi với 'she' dùng 'Does', động từ chính giữ nguyên 'do'."
           },
@@ -199,7 +302,12 @@
             "id": "mcq7",
             "type": "mcq",
             "question": "I ______ excited about my new school.",
-            "options": ["am", "is", "are", "be"],
+            "options": [
+              "am",
+              "is",
+              "are",
+              "be"
+            ],
             "correct": 0,
             "explanation": "Chủ ngữ 'I' dùng 'am' với động từ 'to be'."
           },
@@ -207,7 +315,12 @@
             "id": "mcq8",
             "type": "mcq",
             "question": "My favourite subject ______ English.",
-            "options": ["am", "is", "are", "be"],
+            "options": [
+              "am",
+              "is",
+              "are",
+              "be"
+            ],
             "correct": 1,
             "explanation": "Chủ ngữ 'My favourite subject' (số ít) dùng 'is'."
           },
@@ -215,7 +328,12 @@
             "id": "mcq9",
             "type": "mcq",
             "question": "They ______ wear uniforms to school.",
-            "options": ["always", "are always", "always are", "be always"],
+            "options": [
+              "always",
+              "are always",
+              "always are",
+              "be always"
+            ],
             "correct": 0,
             "explanation": "Trạng từ 'always' đứng trước động từ thường 'wear'."
           },
@@ -223,7 +341,12 @@
             "id": "mcq10",
             "type": "mcq",
             "question": "She is ______ late for school.",
-            "options": ["never", "doesn't", "don't", "not"],
+            "options": [
+              "never",
+              "doesn't",
+              "don't",
+              "not"
+            ],
             "correct": 0,
             "explanation": "Trạng từ 'never' đứng sau động từ 'to be' (is)."
           }

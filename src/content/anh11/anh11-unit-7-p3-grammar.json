@@ -23,6 +23,128 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Which tense do we use for an action that was in progress at a specific time in the past?",
+        "options": [
+          "Past Simple",
+          "Past Continuous",
+          "Present Perfect",
+          "Future Simple"
+        ],
+        "correct": 1,
+        "explanation": "Past Continuous (was/were + V-ing) diễn tả hành động đang diễn ra tại một thời điểm cụ thể trong quá khứ."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: 'While I _____ (study), my brother _____ (play) games.'",
+        "options": [
+          "studied / played",
+          "was studying / was playing",
+          "study / play",
+          "have studied / have played"
+        ],
+        "correct": 1,
+        "explanation": "While thường đi với Past Continuous cho cả hai hành động song song."
+      },
+      {
+        "type": "mcq",
+        "question": "Which time expression is typically used with Past Simple?",
+        "options": [
+          "At 8pm last night",
+          "While",
+          "Yesterday",
+          "At this time yesterday"
+        ],
+        "correct": 2,
+        "explanation": "'Yesterday' là dấu hiệu điển hình của Past Simple."
+      },
+      {
+        "type": "mcq",
+        "question": "Choose the correct form: 'She _____ dinner when the phone rang.'",
+        "options": [
+          "cooked",
+          "was cooking",
+          "cooks",
+          "is cooking"
+        ],
+        "correct": 1,
+        "explanation": "Past Continuous (was cooking) cho hành động đang diễn ra thì bị gián đoạn bởi hành động khác."
+      },
+      {
+        "type": "mcq",
+        "question": "What tense is used in 'Marie Curie won the Nobel Prize in 1903'?",
+        "options": [
+          "Past Continuous",
+          "Past Simple",
+          "Present Perfect",
+          "Past Perfect"
+        ],
+        "correct": 1,
+        "explanation": "Past Simple (won) diễn tả hành động đã hoàn thành trong quá khứ với thời gian xác định."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: 'What _____ at 8pm yesterday?'",
+        "options": [
+          "did you do",
+          "were you doing",
+          "do you do",
+          "are you doing"
+        ],
+        "correct": 1,
+        "explanation": "Dùng Past Continuous khi hỏi về hành động đang diễn ra tại thời điểm cụ thể trong quá khứ."
+      },
+      {
+        "type": "mcq",
+        "question": "When do we use 'while' in past tense sentences?",
+        "options": [
+          "To connect two completed actions",
+          "To connect a longer action with a shorter one",
+          "To talk about habits",
+          "To talk about future plans"
+        ],
+        "correct": 1,
+        "explanation": "'While' thường nối một hành động dài (Past Continuous) với một hành động ngắn (Past Simple)."
+      },
+      {
+        "type": "mcq",
+        "question": "Choose: 'When I _____ home, my family _____ dinner.'",
+        "options": [
+          "arrived / had",
+          "arrived / were having",
+          "was arriving / had",
+          "was arriving / were having"
+        ],
+        "correct": 1,
+        "explanation": "When + Past Simple (arrived), Past Continuous (were having) - hành động ngắn xen vào hành động dài."
+      },
+      {
+        "type": "mcq",
+        "question": "Which verb is usually NOT used in Past Continuous?",
+        "options": [
+          "Read",
+          "Know",
+          "Sleep",
+          "Walk"
+        ],
+        "correct": 1,
+        "explanation": "'Know' là stative verb (động từ chỉ trạng thái), thường không dùng ở thể tiếp diễn."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: 'At this time yesterday, we _____ for our exam.'",
+        "options": [
+          "studied",
+          "were studying",
+          "study",
+          "are studying"
+        ],
+        "correct": 1,
+        "explanation": "Past Continuous với 'at this time yesterday' - thời điểm cụ thể trong quá khứ."
+      }
+    ],
     "exercises": [
       {
         "id": "p3-ex1",

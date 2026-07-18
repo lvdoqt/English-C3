@@ -22,6 +22,18 @@
         }
       ]
     },
+    "practice": [
+      {"type":"mcq","question":"What should you do BEFORE listening to a talk?","options":["Ngủ","Đọc câu hỏi trước","Nhắm mắt","Nói chuyện với bạn"],"correct":1,"explanation":"Nên đọc câu hỏi trước để biết cần nghe thông tin gì."},
+      {"type":"mcq","question":"If you hear 'by 2050', what does it mean?","options":["Trước năm 2050","Vào năm 2050","Sau năm 2050","Khoảng năm 2050"],"correct":1,"explanation":"'By 2050' nghĩa là vào năm 2050."},
+      {"type":"mcq","question":"What does 'about 30%' mean in a listening passage?","options":["Chính xác 30%","Hơn 50%","Khoảng 30%","Ít hơn 10%"],"correct":2,"explanation":"'About' nghĩa là khoảng, xấp xỉ."},
+      {"type":"mcq","question":"Which word indicates an INCREASE in numbers?","options":["Decline","Fall","Rise","Decrease"],"correct":2,"explanation":"'Rise' (tăng lên) chỉ sự gia tăng."},
+      {"type":"mcq","question":"What does 'urban population' refer to?","options":["Người sống ở nông thôn","Người sống ở thành phố","Động vật trong thành phố","Các tòa nhà"],"correct":1,"explanation":"'Urban population' là dân số đô thị."},
+      {"type":"mcq","question":"What is a 'signal word' for listing points?","options":["However","First","Therefore","Although"],"correct":1,"explanation":"'First' là từ tín hiệu dùng để liệt kê các ý."},
+      {"type":"mcq","question":"What does 'infrastructure projects' refer to?","options":["Triển lãm nghệ thuật","Xây đường, cầu, giao thông công cộng","Hòa nhạc","Thể thao"],"correct":1,"explanation":"Infrastructure projects là các dự án cơ sở hạ tầng."},
+      {"type":"mcq","question":"What should you do if you miss an answer while listening?","options":["Dừng lại và bỏ cuộc","Tiếp tục nghe để tìm câu trả lời tiếp theo","Yêu cầu giáo viên lặp lại","Rời khỏi phòng thi"],"correct":1,"explanation":"Nên tiếp tục nghe thay vì dừng lại."},
+      {"type":"mcq","question":"What does 'over the past 20 years' mean?","options":["Trong tương lai","Trong 20 năm qua","Năm sau","Hôm qua"],"correct":1,"explanation":"'Over the past 20 years' nghĩa là trong 20 năm qua."},
+      {"type":"mcq","question":"What is a good note-taking strategy while listening?","options":["Viết mọi từ","Ghi chú từ khóa và số liệu","Không ghi gì","Chỉ vẽ hình"],"correct":1,"explanation":"Nên ghi chú từ khóa và số liệu quan trọng."}
+    ],
     "exercises": [
       {
         "id": "listening-ex1",

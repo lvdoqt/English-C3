@@ -17,6 +17,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Which expression is used to talk about a past habit?",
+        "options": ["In the future", "People used to", "Nowadays", "Today"],
+        "correct": 1,
+        "explanation": "'People used to + V' diễn tả thói quen trong quá khứ."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'In the past' mean?",
+        "options": ["ngày xưa", "ngày nay", "trong tương lai", "hiện tại"],
+        "correct": 0,
+        "explanation": "In the past = ngày xưa."
+      },
+      {
+        "type": "mcq",
+        "question": "Which expression introduces a comparison?",
+        "options": ["In the past", "is different from", "Nowadays", "People used to"],
+        "correct": 1,
+        "explanation": "'... is different from ...' = khác với."
+      },
+      {
+        "type": "mcq",
+        "question": "In the past, people used to _____ letters.",
+        "options": ["write", "wrote", "writing", "written"],
+        "correct": 0,
+        "explanation": "used to + V (infinitive)."
+      },
+      {
+        "type": "mcq",
+        "question": "Nowadays, young people _____ a lot of time on social media.",
+        "options": ["spend", "spent", "spending", "spends"],
+        "correct": 0,
+        "explanation": "Nowadays dùng thì hiện tại đơn."
+      },
+      {
+        "type": "mcq",
+        "question": "What transportation did people use in the past?",
+        "options": ["cars", "bicycles and walking", "motorbikes", "airplanes"],
+        "correct": 1,
+        "explanation": "People used to ride bicycles or walk."
+      },
+      {
+        "type": "mcq",
+        "question": "In the past, children played _____.",
+        "options": ["video games", "folk games", "online games", "mobile games"],
+        "correct": 1,
+        "explanation": "Children played folk games in the past."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'used to' express?",
+        "options": ["a future plan", "a past habit", "a present action", "a possibility"],
+        "correct": 1,
+        "explanation": "'used to' diễn tả thói quen trong quá khứ."
+      },
+      {
+        "type": "mcq",
+        "question": "The phrase 'Life is more convenient now' shows a _____ comparison.",
+        "options": ["positive", "negative", "neutral", "question"],
+        "correct": 0,
+        "explanation": "Đây là so sánh tích cực."
+      },
+      {
+        "type": "mcq",
+        "question": "Which question asks about preserving traditions?",
+        "options": ["What's your name?", "What traditions should we keep?", "Where do you live?", "How old are you?"],
+        "correct": 1,
+        "explanation": "'What traditions should we keep?' hỏi về bảo tồn truyền thống."
+      }
+    ],
     "exercises": [
       {
         "id": "comm-mcq1",

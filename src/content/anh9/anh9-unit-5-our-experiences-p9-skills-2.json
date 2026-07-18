@@ -17,6 +17,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Where did Linh go?",
+        "options": ["Ha Long Bay", "Phong Nha Cave", "Sapa", "Da Nang"],
+        "correct": 1,
+        "explanation": "Linh went to Phong Nha Cave."
+      },
+      {
+        "type": "mcq",
+        "question": "How did Linh enter the cave?",
+        "options": ["by bus", "by boat", "on foot", "by bike"],
+        "correct": 1,
+        "explanation": "Linh took a boat to enter the cave."
+      },
+      {
+        "type": "mcq",
+        "question": "What did Linh think of the stalactites?",
+        "options": ["boring", "incredible", "scary", "small"],
+        "correct": 1,
+        "explanation": "Linh said the stalactites were incredible."
+      },
+      {
+        "type": "mcq",
+        "question": "What did Linh do in the cave?",
+        "options": ["climbed rocks", "swam in the underground river", "took photos only", "slept there"],
+        "correct": 1,
+        "explanation": "Linh went swimming in the underground river."
+      },
+      {
+        "type": "mcq",
+        "question": "What does Linh think of exploring Phong Nha Cave?",
+        "options": ["scary", "the most memorable experience", "boring", "too difficult"],
+        "correct": 1,
+        "explanation": "It was the most memorable experience."
+      },
+      {
+        "type": "mcq",
+        "question": "Linh says she has _____ come back from the trip.",
+        "options": ["just", "never", "already", "ever"],
+        "correct": 0,
+        "explanation": "Linh said: 'I have just come back.'"
+      },
+      {
+        "type": "mcq",
+        "question": "What is the first part of the writing guide?",
+        "options": ["conclusion", "introduction", "details", "feelings"],
+        "correct": 1,
+        "explanation": "Introduction: What was the experience?"
+      },
+      {
+        "type": "mcq",
+        "question": "What tense should be used in the writing?",
+        "options": ["past simple", "present perfect", "future simple", "present continuous"],
+        "correct": 1,
+        "explanation": "Use the present perfect tense."
+      },
+      {
+        "type": "mcq",
+        "question": "The underground river water was _____.",
+        "options": ["warm", "cold but refreshing", "hot", "salty"],
+        "correct": 1,
+        "explanation": "Linh said it was a bit cold but very refreshing."
+      },
+      {
+        "type": "mcq",
+        "question": "The conclusion should mention _____.",
+        "options": ["a new place", "why it was special", "a recipe", "a schedule"],
+        "correct": 1,
+        "explanation": "The conclusion explains why the experience was special."
+      }
+    ],
     "exercises": [
       {
         "id": "sk2-mcq1",

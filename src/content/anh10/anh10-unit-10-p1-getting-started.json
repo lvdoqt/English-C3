@@ -23,6 +23,18 @@
         }
       ]
     },
+    "practice": [
+      {"type":"mcq","question":"In the dialogue, what is Mai reading for her project?","options":["A novel about science","Marie Curie's biography","A history textbook","A newspaper article"],"correct":1,"explanation":"Mai nói cô ấy đang đọc tiểu sử của Marie Curie cho bài tập dự án."},
+      {"type":"mcq","question":"Which quality is NOT listed as a key quality of admirable people?","options":["Determination","Perseverance","Jealousy","Compassion"],"correct":2,"explanation":"Ghen tị (jealousy) không phải là phẩm chất đáng ngưỡng mộ."},
+      {"type":"mcq","question":"The word 'admire' in the dialogue means to _____ someone.","options":["hate","respect and look up to","ignore","forget"],"correct":1,"explanation":"'Admire' nghĩa là ngưỡng mộ, tôn trọng ai đó."},
+      {"type":"mcq","question":"What does 'discrimination' mean in the context of the dialogue?","options":["Equal treatment","Unfair treatment based on gender","Encouragement","Financial support"],"correct":1,"explanation":"'Discrimination' nghĩa là phân biệt đối xử, đối xử bất công dựa trên giới tính."},
+      {"type":"mcq","question":"How many Nobel Prizes did Marie Curie win according to the dialogue?","options":["One","Two","Three","Four"],"correct":1,"explanation":"Marie Curie giành hai giải Nobel, là người duy nhất giành giải Nobel ở hai lĩnh vực khoa học khác nhau."},
+      {"type":"mcq","question":"The word 'perseverance' means _____.","options":["giving up easily","continuing despite difficulties","being lazy","avoiding work"],"correct":1,"explanation":"'Perseverance' (sự kiên trì) là tiếp tục cố gắng bất chấp khó khăn."},
+      {"type":"mcq","question":"What does 'remarkable' mean?","options":["Ordinary","Boring","Extraordinary and impressive","Difficult"],"correct":2,"explanation":"'Remarkable' nghĩa là xuất sắc, đáng chú ý."},
+      {"type":"mcq","question":"Which word in the dialogue means 'to give someone the motivation to do something'?","options":["Admire","Inspire","Dedicate","Overcome"],"correct":1,"explanation":"'Inspire' (truyền cảm hứng) là động viên ai đó làm điều gì."},
+      {"type":"mcq","question":"What challenge did Marie Curie face according to the dialogue?","options":["Lack of intelligence","Discrimination as a woman in science","No access to books","No laboratory"],"correct":1,"explanation":"Marie Curie phải đối mặt với sự phân biệt đối xử vì là phụ nữ trong khoa học."},
+      {"type":"mcq","question":"The word 'dedication' is a noun meaning _____.","options":["sự lười biếng","sự cống hiến","sự thất bại","sự nghi ngờ"],"correct":1,"explanation":"'Dedication' (sự cống hiến) là danh từ chỉ sự tận tụy với công việc."}
+    ],
     "exercises": [
       {
         "id": "p1-ex1",

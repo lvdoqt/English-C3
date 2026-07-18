@@ -9,39 +9,36 @@
         },
         {
           "heading": "Grammar Review",
-          "content": "<div class='bg-blue-50 dark:bg-blue-900/20 p-4 rounded-lg'><p><strong>Defining Relative Clauses:</strong></p><ul class='list-disc pl-5 space-y-2'><li><strong>who/that:</strong> người (chủ ngữ)</li><li><strong>whom/that:</strong> người (tân ngữ, có thể bỏ)</li><li><strong>which/that:</strong> vật (chủ ngữ hoặc tân ngữ)</li><li><strong>whose:</strong> sở hữu</li><li><strong>where:</strong> nơi chốn</li><li><strong>when:</strong> thời gian</li></ul><p><strong>Reduced relative clauses:</strong> V-ing (chủ động), V3/ed (bị động), to-infinitive (first/only/last)</p></div>"
+          "content": "<div class='bg-blue-50 dark:bg-blue-900/20 p-4 rounded-lg'><p><strong>Defining Relative Clauses:</strong></p><ul class='list-disc pl-5 space-y-2'><li><strong>who/that:</strong> ngÆ°á»i (chá»§ ngá»¯)</li><li><strong>whom/that:</strong> ngÆ°á»i (tÃ¢n ngá»¯, cÃ³ thá»ƒ bá»)</li><li><strong>which/that:</strong> váº­t (chá»§ ngá»¯ hoáº·c tÃ¢n ngá»¯)</li><li><strong>whose:</strong> sá»Ÿ há»¯u</li><li><strong>where:</strong> nÆ¡i chá»‘n</li><li><strong>when:</strong> thá»i gian</li></ul><p><strong>Reduced relative clauses:</strong> V-ing (chá»§ Ä‘á»™ng), V3/ed (bá»‹ Ä‘á»™ng), to-infinitive (first/only/last)</p></div>"
         }
       ]
     },
-    "exercises": [
+    "practice": [
       {
-        "id": "lb-mcq1",
         "type": "mcq",
-        "question": "Which is NOT an English variety?",
+        "question": "Which is a recognized variety of English?",
         "options": [
-          "Australian English",
-          "British English",
           "Vietnamese English",
-          "Singapore English"
+          "Japanese English",
+          "Australian English",
+          "Korean English"
         ],
         "correct": 2,
-        "explanation": "'Vietnamese English' không phải là một biến thể tiếng Anh được công nhận."
+        "explanation": "Australian English là biến thể tiếng Anh được công nhận."
       },
       {
-        "id": "lb-mcq2",
         "type": "mcq",
-        "question": "A person who can speak three languages is called _____.",
+        "question": "A person who speaks two languages is called _____.",
         "options": [
           "bilingual",
           "trilingual",
           "multilingual",
-          "fluent"
+          "monolingual"
         ],
-        "correct": 2,
-        "explanation": "multilingual = đa ngữ (nói nhiều thứ tiếng). Trilingual = ba thứ tiếng, nhưng multilingual là thuật ngữ chung hơn."
+        "correct": 0,
+        "explanation": "bilingual = song ngữ (nói được hai thứ tiếng)."
       },
       {
-        "id": "lb-mcq3",
         "type": "mcq",
         "question": "Which relative pronoun is used for places?",
         "options": [
@@ -54,9 +51,8 @@
         "explanation": "where được dùng cho nơi chốn."
       },
       {
-        "id": "lb-mcq4",
         "type": "mcq",
-        "question": "The man ______ car was stolen called the police.",
+        "question": "The man _____ car was stolen called the police.",
         "options": [
           "who",
           "whose",
@@ -67,9 +63,8 @@
         "explanation": "whose = sở hữu (car của the man)."
       },
       {
-        "id": "lb-mcq5",
         "type": "mcq",
-        "question": "In the sentence 'The book (which) I read was good', the pronoun 'which' can be _____.",
+        "question": "In 'The book (which) I read was good', the pronoun 'which' can be _____.",
         "options": [
           "omitted",
           "replaced",
@@ -80,7 +75,6 @@
         "explanation": "which làm tân ngữ → có thể bỏ (omitted)."
       },
       {
-        "id": "lb-mcq6",
         "type": "mcq",
         "question": "Reduce: 'The person who is standing there' → 'The person _____ there'.",
         "options": [
@@ -93,6 +87,134 @@
         "explanation": "Rút gọn: who is standing → standing."
       },
       {
+        "type": "mcq",
+        "question": "English is used as an _____ language in many countries.",
+        "options": [
+          "official",
+          "informal",
+          "local",
+          "traditional"
+        ],
+        "correct": 0,
+        "explanation": "official language = ngôn ngữ chính thức."
+      },
+      {
+        "type": "mcq",
+        "question": "The time _____ we learn English is very important.",
+        "options": [
+          "who",
+          "which",
+          "where",
+          "when"
+        ],
+        "correct": 3,
+        "explanation": "when = thời gian."
+      },
+      {
+        "type": "mcq",
+        "question": "BrE 'colour' vs AmE _____ is an example of spelling difference.",
+        "options": [
+          "color",
+          "colur",
+          "culor",
+          "coler"
+        ],
+        "correct": 0,
+        "explanation": "colour (BrE) vs color (AmE)."
+      },
+      {
+        "type": "mcq",
+        "question": "Which word means 'a common language used by speakers of different languages'?",
+        "options": [
+          "dialect",
+          "accent",
+          "lingua franca",
+          "slang"
+        ],
+        "correct": 2,
+        "explanation": "lingua franca = ngôn ngữ chung giữa những người nói các ngôn ngữ khác nhau."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "lb-mcq1",
+        "type": "mcq",
+        "question": "Which is NOT an English variety?",
+        "options": [
+          "Australian English",
+          "British English",
+          "Vietnamese English",
+          "Singapore English"
+        ],
+        "correct": 2,
+        "explanation": "'Vietnamese English' khÃ´ng pháº£i lÃ  má»™t biáº¿n thá»ƒ tiáº¿ng Anh Ä‘Æ°á»£c cÃ´ng nháº­n."
+      },
+      {
+        "id": "lb-mcq2",
+        "type": "mcq",
+        "question": "A person who can speak three languages is called _____.",
+        "options": [
+          "bilingual",
+          "trilingual",
+          "multilingual",
+          "fluent"
+        ],
+        "correct": 2,
+        "explanation": "multilingual = Ä‘a ngá»¯ (nÃ³i nhiá»u thá»© tiáº¿ng). Trilingual = ba thá»© tiáº¿ng, nhÆ°ng multilingual lÃ  thuáº­t ngá»¯ chung hÆ¡n."
+      },
+      {
+        "id": "lb-mcq3",
+        "type": "mcq",
+        "question": "Which relative pronoun is used for places?",
+        "options": [
+          "who",
+          "which",
+          "where",
+          "when"
+        ],
+        "correct": 2,
+        "explanation": "where Ä‘Æ°á»£c dÃ¹ng cho nÆ¡i chá»‘n."
+      },
+      {
+        "id": "lb-mcq4",
+        "type": "mcq",
+        "question": "The man ______ car was stolen called the police.",
+        "options": [
+          "who",
+          "whose",
+          "which",
+          "whom"
+        ],
+        "correct": 1,
+        "explanation": "whose = sá»Ÿ há»¯u (car cá»§a the man)."
+      },
+      {
+        "id": "lb-mcq5",
+        "type": "mcq",
+        "question": "In the sentence 'The book (which) I read was good', the pronoun 'which' can be _____.",
+        "options": [
+          "omitted",
+          "replaced",
+          "moved",
+          "doubled"
+        ],
+        "correct": 0,
+        "explanation": "which lÃ m tÃ¢n ngá»¯ â†’ cÃ³ thá»ƒ bá» (omitted)."
+      },
+      {
+        "id": "lb-mcq6",
+        "type": "mcq",
+        "question": "Reduce: 'The person who is standing there' â†’ 'The person _____ there'.",
+        "options": [
+          "stand",
+          "stands",
+          "standing",
+          "stood"
+        ],
+        "correct": 2,
+        "explanation": "RÃºt gá»n: who is standing â†’ standing."
+      },
+      {
         "id": "lb-mcq7",
         "type": "mcq",
         "question": "English is used as an _____ language in many countries.",
@@ -103,7 +225,7 @@
           "dialect"
         ],
         "correct": 0,
-        "explanation": "official language = ngôn ngữ chính thức."
+        "explanation": "official language = ngÃ´n ngá»¯ chÃ­nh thá»©c."
       },
       {
         "id": "lb-mcq8",
@@ -116,7 +238,7 @@
           "when"
         ],
         "correct": 3,
-        "explanation": "when = thời gian."
+        "explanation": "when = thá»i gian."
       }
     ]
   }

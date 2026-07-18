@@ -13,6 +13,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "What is the Vietnamese meaning of 'immense'?",
+        "options": ["nhỏ bé", "rộng lớn, mênh mông", "hẹp", "ngắn"],
+        "correct": 1,
+        "explanation": "Immense = rộng lớn, mênh mông, rất lớn."
+      },
+      {
+        "type": "mcq",
+        "question": "Ha Long Bay was recognised as a UNESCO World Heritage Site in _____.",
+        "options": ["1984", "1994", "2004", "2014"],
+        "correct": 1,
+        "explanation": "Ha Long Bay was recognised as a UNESCO World Heritage Site in 1994."
+      },
+      {
+        "type": "mcq",
+        "question": "Which action helps protect natural wonders?",
+        "options": ["Littering", "Preserving", "Destroying", "Ignoring"],
+        "correct": 1,
+        "explanation": "Preserving (bảo tồn) helps protect natural wonders."
+      },
+      {
+        "type": "mcq",
+        "question": "The correct reported speech of 'Do you live here?' is _____.",
+        "options": ["He asked if I lived there.", "He asked if do I live here.", "He asked if I live here.", "He asked that I lived there."],
+        "correct": 0,
+        "explanation": "Do you live → if I lived; here → there."
+      },
+      {
+        "type": "mcq",
+        "question": "Which is NOT an adjective to describe natural wonders?",
+        "options": ["spectacular", "breathtaking", "write", "majestic"],
+        "correct": 2,
+        "explanation": "Write (viết) là động từ, không phải tính từ miêu tả."
+      },
+      {
+        "type": "mcq",
+        "question": "Direct: 'Will you join the tour?' → He asked if I _____ join the tour.",
+        "options": ["will", "would", "can", "shall"],
+        "correct": 1,
+        "explanation": "Will → Would trong câu tường thuật."
+      },
+      {
+        "type": "mcq",
+        "question": "A _____ is a large area of sand where it is very hot and dry.",
+        "options": ["forest", "desert", "cave", "mountain"],
+        "correct": 1,
+        "explanation": "Desert = sa mạc, vùng cát nóng và khô."
+      },
+      {
+        "type": "mcq",
+        "question": "What is a synonym of 'beautiful' used for natural scenery?",
+        "options": ["ugly", "stunning", "boring", "ordinary"],
+        "correct": 1,
+        "explanation": "Stunning = rất đẹp, ấn tượng (thường dùng cho cảnh thiên nhiên)."
+      },
+      {
+        "type": "mcq",
+        "question": "The word 'conservation' is related to _____.",
+        "options": ["destroying nature", "protecting nature", "building cities", "polluting rivers"],
+        "correct": 1,
+        "explanation": "Conservation = sự bảo tồn, bảo vệ thiên nhiên."
+      },
+      {
+        "type": "mcq",
+        "question": "Direct: 'Did they explore the cave?' → He asked if they _____ the cave.",
+        "options": ["explore", "explored", "had explored", "have explored"],
+        "correct": 2,
+        "explanation": "Past Simple → Past Perfect: Did explore → had explored."
+      }
+    ],
     "exercises": [
       {
         "id": "lb-mcq1",

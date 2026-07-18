@@ -18,6 +18,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Which expression is used to discuss threats to wildlife?",
+        "options": ["I like animals", "If we don't protect habitats, animals will die", "Good morning", "How are you?"],
+        "correct": 1,
+        "explanation": "Câu 'If we don't protect habitats, animals will die' thảo luận về mối đe dọa với mệnh đề điều kiện."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: '_____ we stop poaching, species will disappear.'",
+        "options": ["If", "Unless", "When", "Because"],
+        "correct": 1,
+        "explanation": "Unless - trừ khi: trừ khi chúng ta ngăn săn bắt trái phép, các loài sẽ biến mất."
+      },
+      {
+        "type": "mcq",
+        "question": "Which phrase suggests a solution for conservation?",
+        "options": ["Animals are dying", "We should protect endangered species", "It's too late", "Nothing works"],
+        "correct": 1,
+        "explanation": "'We should...' đề xuất giải pháp: Chúng ta nên bảo vệ các loài có nguy cơ tuyệt chủng."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: 'Tigers are _____ endangered _____ rhinos.'",
+        "options": ["as / as", "more / than", "as / than", "more / as"],
+        "correct": 0,
+        "explanation": "As...as - so sánh bằng: hổ có nguy cơ tuyệt chủng ngang với tê giác."
+      },
+      {
+        "type": "mcq",
+        "question": "Which expression is used to give an opinion?",
+        "options": ["Hello", "In my opinion, we should protect wildlife", "Goodbye", "Thank you"],
+        "correct": 1,
+        "explanation": "'In my opinion...' là cách bày tỏ ý kiến cá nhân về bảo tồn động vật."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: '_____ more we protect, _____ more species survive.'",
+        "options": ["The / the", "A / a", "The / a", "A / the"],
+        "correct": 0,
+        "explanation": "The...the - so sánh kép: càng bảo vệ nhiều, càng nhiều loài sống sót."
+      },
+      {
+        "type": "mcq",
+        "question": "Which sentence discusses the benefits of conservation?",
+        "options": ["Conservation doesn't work", "If we create sanctuaries, we can save animals", "Animals will die anyway", "It's hopeless"],
+        "correct": 1,
+        "explanation": "Câu này thảo luận về lợi ích: nếu tạo khu bảo tồn, chúng ta có thể cứu động vật."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: 'Conservation is _____ important _____ ever.'",
+        "options": ["as / as", "more / than", "as / than", "more / as"],
+        "correct": 1,
+        "explanation": "More...than - so sánh hơn: bảo tồn quan trọng hơn bao giờ hết."
+      },
+      {
+        "type": "mcq",
+        "question": "What should we do to protect wildlife?",
+        "options": ["Phớt lờ chúng", "Bảo vệ môi trường sống và ngăn săn bắt trái phép", "Săn bắt nhiều hơn", "Không làm gì"],
+        "correct": 1,
+        "explanation": "Chúng ta nên bảo vệ môi trường sống và ngăn chặn săn bắt trái phép."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: '_____ long as we work together, there is hope.'",
+        "options": ["If", "As", "Unless", "Because"],
+        "correct": 1,
+        "explanation": "As long as - miễn là: miễn là chúng ta làm việc cùng nhau, vẫn còn hy vọng."
+      }
+    ],
     "exercises": [
       {
         "id": "speaking-ex1",

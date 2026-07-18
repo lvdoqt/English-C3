@@ -78,6 +78,71 @@
         ],
         "correct": 3,
         "explanation": "\"why\" KHÔNG được dùng trong cấu trúc Wh-word + to V. Câu đúng phải là: \"They wondered why they should leave early.\" (giữ nguyên mệnh đề đầy đủ)."
+      },
+      {
+        "id": "prac6",
+        "type": "mcq",
+        "question": "We learned ______ to swim when we were very young.",
+        "options": [
+          "what",
+          "how",
+          "why",
+          "which"
+        ],
+        "correct": 1,
+        "explanation": "how to swim = cách bơi (how + to V)."
+      },
+      {
+        "id": "prac7",
+        "type": "mcq",
+        "question": "Please ______ the lights when you leave the room to save energy.",
+        "options": [
+          "turn on",
+          "turn off",
+          "turn down",
+          "turn up"
+        ],
+        "correct": 1,
+        "explanation": "turn off = tắt (đèn). turn on = bật, turn down = giảm, turn up = tăng."
+      },
+      {
+        "id": "prac8",
+        "type": "mcq",
+        "question": "We should ______ the amount of plastic we use every day.",
+        "options": [
+          "cut down on",
+          "look after",
+          "find out",
+          "get on with"
+        ],
+        "correct": 0,
+        "explanation": "cut down on = giảm bớt (lượng nhựa)."
+      },
+      {
+        "id": "prac9",
+        "type": "mcq",
+        "question": "She ______ her neighbour when he was sick last week.",
+        "options": [
+          "took care of",
+          "set up",
+          "handed down",
+          "turned down"
+        ],
+        "correct": 0,
+        "explanation": "take care of = chăm sóc (hàng xóm)."
+      },
+      {
+        "id": "prac10",
+        "type": "mcq",
+        "question": "I'm ______ a good restaurant near here for dinner.",
+        "options": [
+          "looking for",
+          "looking after",
+          "passing down",
+          "turning up"
+        ],
+        "correct": 0,
+        "explanation": "look for = tìm kiếm (một nhà hàng)."
       }
     ],
     "exercises": [

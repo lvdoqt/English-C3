@@ -27,6 +27,18 @@
         }
       ]
     },
+    "practice": [
+      {"type":"mcq","question":"Which reading skill involves reading quickly to get the main idea?","options":["Scanning","Skimming","Inferring","Translating"],"correct":1,"explanation":"Skimming (đọc lướt) giúp nắm ý chính nhanh chóng."},
+      {"type":"mcq","question":"Where was Marie Curie born according to the reading text?","options":["Paris, France","Warsaw, Poland","Berlin, Germany","London, England"],"correct":1,"explanation":"Marie Curie sinh ra ở Warsaw, Ba Lan."},
+      {"type":"mcq","question":"What did Marie Curie develop during World War I?","options":["New weapons","Mobile X-ray units","Airplanes","Medicines"],"correct":1,"explanation":"Bà phát triển các đơn vị X-quang di động gọi là 'petites Curies'."},
+      {"type":"mcq","question":"According to the Steve Jobs passage, when did he return to Apple?","options":["1985","1997","2005","2011"],"correct":1,"explanation":"Steve Jobs trở lại Apple năm 1997."},
+      {"type":"mcq","question":"What is the main idea of the reading text about Nelson Mandela?","options":["Mandela was a doctor","Mandela fought apartheid and became president","Mandela was a businessman","Mandela never went to prison"],"correct":1,"explanation":"Bài đọc kể về cuộc đấu tranh chống apartheid của Mandela."},
+      {"type":"mcq","question":"What can be inferred about Marie Curie's life from the reading text?","options":["She had an easy life","She faced many challenges but persevered","She didn't like science","She gave up after Pierre's death"],"correct":1,"explanation":"Có thể suy luận bà đối mặt nhiều khó khăn nhưng vẫn kiên trì."},
+      {"type":"mcq","question":"What does the word 'exceptional' in the Marie Curie passage mean?","options":["Average","Outstanding","Ordinary","Poor"],"correct":1,"explanation":"'Exceptional' (xuất sắc) đồng nghĩa với 'outstanding'."},
+      {"type":"mcq","question":"How many years was Nelson Mandela imprisoned?","options":["17","20","27","30"],"correct":2,"explanation":"Mandela bị tù 27 năm theo bài đọc."},
+      {"type":"mcq","question":"What product did Steve Jobs NOT create according to the reading?","options":["Macintosh","iPhone","iPad","Android"],"correct":3,"explanation":"Android là hệ điều hành của Google, không phải sản phẩm của Steve Jobs."},
+      {"type":"mcq","question":"Which reading strategy helps you find specific information like dates and numbers?","options":["Skimming","Scanning","Inferring","Summarizing"],"correct":1,"explanation":"Scanning (đọc quét) giúp tìm thông tin cụ thể như ngày tháng."}
+    ],
     "exercises": [
       {
         "id": "p4-ex1",

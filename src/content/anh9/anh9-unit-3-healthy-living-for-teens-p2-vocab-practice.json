@@ -17,6 +17,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "A person who doesn't eat meat is called a _____.",
+        "options": ["vegetarian", "athlete", "doctor", "chef"],
+        "correct": 0,
+        "explanation": "vegetarian = người ăn chay."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'obesity' mean?",
+        "options": ["căng thẳng", "béo phì", "suy dinh dưỡng", "mất ngủ"],
+        "correct": 1,
+        "explanation": "obesity = béo phì."
+      },
+      {
+        "type": "mcq",
+        "question": "The word 'nutrition' has stress on which syllable?",
+        "options": ["First", "Second", "Third"],
+        "correct": 1,
+        "explanation": "nutrition → nu-TRI-tion, trọng âm rơi vào âm tiết thứ hai."
+      },
+      {
+        "type": "mcq",
+        "question": "Which activity helps reduce stress?",
+        "options": ["playing video games all night", "meditation", "eating junk food", "skipping meals"],
+        "correct": 1,
+        "explanation": "Meditation helps reduce stress."
+      },
+      {
+        "type": "mcq",
+        "question": "A _____ is a session of physical exercise.",
+        "options": ["workout", "disease", "pressure", "illness"],
+        "correct": 0,
+        "explanation": "workout = buổi tập luyện."
+      },
+      {
+        "type": "mcq",
+        "question": "The word 'energetic' has stress on which syllable?",
+        "options": ["First", "Second", "Third", "Fourth"],
+        "correct": 2,
+        "explanation": "energetic → e-ner-GET-ic, trọng âm rơi vào âm tiết thứ ba."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'whole grains' mean?",
+        "options": ["ngũ cốc nguyên hạt", "thịt nạc", "rau xanh", "hoa quả"],
+        "correct": 0,
+        "explanation": "whole grains = ngũ cốc nguyên hạt."
+      },
+      {
+        "type": "mcq",
+        "question": "Which word is a synonym of 'tired'?",
+        "options": ["energetic", "exhausted", "healthy", "strong"],
+        "correct": 1,
+        "explanation": "Exhausted means very tired."
+      },
+      {
+        "type": "mcq",
+        "question": "The word 'activity' has stress on which syllable?",
+        "options": ["First", "Second", "Third", "Fourth"],
+        "correct": 2,
+        "explanation": "activity → ac-TIV-i-ty, trọng âm rơi vào âm tiết thứ ba."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'anxiety' mean?",
+        "options": ["sự lo lắng", "sự vui vẻ", "sự bình tĩnh", "sự phấn khích"],
+        "correct": 0,
+        "explanation": "anxiety = sự lo lắng."
+      }
+    ],
     "exercises": [
       {
         "id": "vp-mcq1",

@@ -27,6 +27,128 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "What reading skill is used to find specific information like dates and names?",
+        "options": [
+          "Skimming",
+          "Scanning",
+          "Inferring",
+          "Summarizing"
+        ],
+        "correct": 1,
+        "explanation": "Scanning là kỹ năng đọc lướt để tìm thông tin cụ thể như ngày tháng, tên riêng, số liệu."
+      },
+      {
+        "type": "mcq",
+        "question": "According to the Marie Curie text, what did she face as a woman in 19th-century Poland?",
+        "options": [
+          "Many job opportunities",
+          "Significant barriers to education",
+          "Full support from universities",
+          "Easy access to research"
+        ],
+        "correct": 1,
+        "explanation": "Bài đọc nói: 'she faced significant barriers to higher education' vì phụ nữ không được nhận vào đại học ở Ba Lan thời đó."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'exceptional' mean in the context of the reading?",
+        "options": [
+          "Average",
+          "Ordinary",
+          "Outstanding",
+          "Poor"
+        ],
+        "correct": 2,
+        "explanation": "'Exceptional' nghĩa là xuất sắc, đặc biệt, vượt trội."
+      },
+      {
+        "type": "mcq",
+        "question": "What is the main idea of the Marie Curie text?",
+        "options": [
+          "Marie Curie was a Polish immigrant",
+          "Marie Curie overcame obstacles to make groundbreaking scientific discoveries",
+          "Marie Curie had a difficult childhood",
+          "Marie Curie invented X-ray machines"
+        ],
+        "correct": 1,
+        "explanation": "Ý chính của bài là Marie Curie đã vượt qua nhiều trở ngại để đạt được những khám phá khoa học đột phá."
+      },
+      {
+        "type": "mcq",
+        "question": "What reading strategy involves reading quickly to understand the general idea?",
+        "options": [
+          "Scanning",
+          "Skimming",
+          "Inferring",
+          "Analyzing"
+        ],
+        "correct": 1,
+        "explanation": "Skimming là đọc lướt để nắm ý chính, nội dung tổng quát của bài."
+      },
+      {
+        "type": "mcq",
+        "question": "According to the Steve Jobs passage, what did he audit in college that influenced Apple?",
+        "options": [
+          "Engineering",
+          "Business",
+          "Calligraphy",
+          "Computer science"
+        ],
+        "correct": 2,
+        "explanation": "Jobs tham dự các lớp thư pháp (calligraphy), sau này ảnh hưởng đến kiểu chữ của Apple."
+      },
+      {
+        "type": "mcq",
+        "question": "In the Nelson Mandela passage, what did he establish as president?",
+        "options": [
+          "A new prison system",
+          "The Truth and Reconciliation Commission",
+          "A military force",
+          "A new constitution"
+        ],
+        "correct": 1,
+        "explanation": "Mandela thành lập Ủy ban Sự thật và Hòa giải (Truth and Reconciliation Commission) để giải quyết các bất công trong quá khứ."
+      },
+      {
+        "type": "mcq",
+        "question": "What can be inferred about Marie Curie's working conditions?",
+        "options": [
+          "She had a state-of-the-art laboratory",
+          "She worked in dangerous conditions with poor equipment",
+          "She had many assistants",
+          "She worked only during the day"
+        ],
+        "correct": 1,
+        "explanation": "Bài đọc nói họ làm việc trong phòng thí nghiệm thiếu thốn, thường xuyên tiếp xúc với chất phóng xạ mà không có bảo vệ."
+      },
+      {
+        "type": "mcq",
+        "question": "What is the purpose of making inferences while reading?",
+        "options": [
+          "To memorize the text",
+          "To understand information not explicitly stated",
+          "To find dictionary definitions",
+          "To count the number of words"
+        ],
+        "correct": 1,
+        "explanation": "Inference (suy luận) giúp hiểu thông tin không được nói rõ trong bài dựa trên ngữ cảnh."
+      },
+      {
+        "type": "mcq",
+        "question": "According to the texts, what quality did Marie Curie, Steve Jobs, and Nelson Mandela all share?",
+        "options": [
+          "Wealth",
+          "Determination and perseverance",
+          "Political power",
+          "Athletic ability"
+        ],
+        "correct": 1,
+        "explanation": "Cả ba người đều thể hiện sự quyết tâm và kiên trì phi thường trong cuộc sống và sự nghiệp."
+      }
+    ],
     "exercises": [
       {
         "id": "p4-ex1",

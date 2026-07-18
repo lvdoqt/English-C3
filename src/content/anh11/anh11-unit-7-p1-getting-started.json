@@ -23,6 +23,128 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "What does the word 'admire' mean in the dialogue?",
+        "options": [
+          "To hate or dislike someone",
+          "To respect and look up to someone",
+          "To be indifferent to someone",
+          "To compete with someone"
+        ],
+        "correct": 1,
+        "explanation": "'Admire' nghĩa là ngưỡng mộ, tôn trọng ai đó, phù hợp với ngữ cảnh trong bài."
+      },
+      {
+        "type": "mcq",
+        "question": "Which Vietnamese phrase means 'determination'?",
+        "options": [
+          "Sự lười biếng",
+          "Sự quyết tâm",
+          "Sự thờ ơ",
+          "Sự thất bại"
+        ],
+        "correct": 1,
+        "explanation": "'Determination' là sự quyết tâm, một phẩm chất quan trọng của người thành công."
+      },
+      {
+        "type": "mcq",
+        "question": "What challenge did Marie Curie face according to the dialogue?",
+        "options": [
+          "She was too young to study",
+          "She faced discrimination as a woman in science",
+          "She didn't have enough intelligence",
+          "She lacked passion for science"
+        ],
+        "correct": 1,
+        "explanation": "Marie Curie phải đối mặt với sự phân biệt đối xử vì là phụ nữ trong lĩnh vực khoa học."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: 'Her story really _____ me to work hard.'",
+        "options": [
+          "discourages",
+          "inspires",
+          "bores",
+          "confuses"
+        ],
+        "correct": 1,
+        "explanation": "'Inspires' (truyền cảm hứng) là từ phù hợp nhất trong ngữ cảnh tích cực này."
+      },
+      {
+        "type": "mcq",
+        "question": "What does the word 'remarkable' mean?",
+        "options": [
+          "Ordinary and common",
+          "Extraordinary and impressive",
+          "Boring and dull",
+          "Difficult and hard"
+        ],
+        "correct": 1,
+        "explanation": "'Remarkable' nghĩa là xuất sắc, đáng chú ý, phi thường."
+      },
+      {
+        "type": "mcq",
+        "question": "According to the dialogue, how many Nobel Prizes did Marie Curie win?",
+        "options": [
+          "One",
+          "Two",
+          "Three",
+          "Four"
+        ],
+        "correct": 1,
+        "explanation": "Marie Curie giành 2 giải Nobel: Vật lý (1903) và Hóa học (1911)."
+      },
+      {
+        "type": "mcq",
+        "question": "Which quality means 'sự kiên trì' in Vietnamese?",
+        "options": [
+          "Perseverance",
+          "Arrogance",
+          "Laziness",
+          "Selfishness"
+        ],
+        "correct": 0,
+        "explanation": "'Perseverance' là sự kiên trì, tiếp tục cố gắng bất chấp khó khăn."
+      },
+      {
+        "type": "mcq",
+        "question": "Which word is NOT a positive quality of admirable people?",
+        "options": [
+          "Determination",
+          "Courage",
+          "Arrogance",
+          "Compassion"
+        ],
+        "correct": 2,
+        "explanation": "Arrogance (sự kiêu ngạo) là phẩm chất tiêu cực, không đáng ngưỡng mộ."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete the sentence: 'She _____ many obstacles to achieve her dreams.'",
+        "options": [
+          "overcame",
+          "gave up",
+          "avoided",
+          "ignored"
+        ],
+        "correct": 0,
+        "explanation": "'Overcame' (vượt qua) là thì quá khứ của 'overcome', phù hợp với ngữ cảnh."
+      },
+      {
+        "type": "mcq",
+        "question": "What is Mai doing in the dialogue?",
+        "options": [
+          "Writing a science report",
+          "Reading Marie Curie's biography for a project",
+          "Watching a documentary about scientists",
+          "Teaching a class about Nobel Prize winners"
+        ],
+        "correct": 1,
+        "explanation": "Mai nói: 'I'm reading her biography for my project.'"
+      }
+    ],
     "exercises": [
       {
         "id": "p1-ex1",

@@ -27,6 +27,128 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "What is the first step in a good listening strategy?",
+        "options": [
+          "Write everything you hear",
+          "Read the questions before listening",
+          "Listen without preparation",
+          "Skip difficult parts"
+        ],
+        "correct": 1,
+        "explanation": "Đọc câu hỏi trước khi nghe (pre-listening) giúp bạn biết cần tập trung vào thông tin gì."
+      },
+      {
+        "type": "mcq",
+        "question": "Where was Steve Jobs born according to the listening script?",
+        "options": [
+          "New York",
+          "San Francisco",
+          "Los Angeles",
+          "Chicago"
+        ],
+        "correct": 1,
+        "explanation": "Bài nghe nói: 'Steve Jobs was born on February 24, 1955, in San Francisco, California.'"
+      },
+      {
+        "type": "mcq",
+        "question": "What company did Steve Jobs co-found with Steve Wozniak?",
+        "options": [
+          "Microsoft",
+          "Apple",
+          "Google",
+          "Amazon"
+        ],
+        "correct": 1,
+        "explanation": "Bài nghe nói: 'he co-founded Apple Computer with his friend Steve Wozniak in his parents' garage.'"
+      },
+      {
+        "type": "mcq",
+        "question": "What should you do while listening to a recording?",
+        "options": [
+          "Only listen without writing",
+          "Take notes of keywords",
+          "Translate every word",
+          "Close your eyes"
+        ],
+        "correct": 1,
+        "explanation": "Ghi chú từ khóa (keywords) giúp bạn nhớ thông tin quan trọng khi nghe."
+      },
+      {
+        "type": "mcq",
+        "question": "Why did Steve Jobs leave Apple in 1985?",
+        "options": [
+          "He wanted to retire",
+          "After a power struggle with the board",
+          "He was sick",
+          "He moved to another country"
+        ],
+        "correct": 1,
+        "explanation": "Bài nghe: 'after a power struggle with Apple's board of directors, he was forced to leave.'"
+      },
+      {
+        "type": "mcq",
+        "question": "What was Steve Jobs' famous quote from his Stanford speech?",
+        "options": [
+          "Think different",
+          "Stay hungry, stay foolish",
+          "Just do it",
+          "The sky is the limit"
+        ],
+        "correct": 1,
+        "explanation": "Bài nghe nhắc đến câu nói nổi tiếng: 'Stay hungry, stay foolish.'"
+      },
+      {
+        "type": "mcq",
+        "question": "How old was Steve Jobs when he died?",
+        "options": [
+          "50",
+          "56",
+          "60",
+          "65"
+        ],
+        "correct": 1,
+        "explanation": "Bài nghe nói: 'Steve Jobs died on October 5, 2011, at the age of 56.'"
+      },
+      {
+        "type": "mcq",
+        "question": "What animation studio did Jobs buy that produced Toy Story?",
+        "options": [
+          "Disney",
+          "Pixar",
+          "DreamWorks",
+          "Studio Ghibli"
+        ],
+        "correct": 1,
+        "explanation": "Bài nghe nói: 'He bought Pixar Animation Studios, which later produced hit movies like Toy Story.'"
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'entrepreneur' mean in the listening context?",
+        "options": [
+          "An employee",
+          "A business founder or innovator",
+          "A teacher",
+          "A scientist"
+        ],
+        "correct": 1,
+        "explanation": "'Entrepreneur' nghĩa là doanh nhân, người sáng lập và điều hành doanh nghiệp."
+      },
+      {
+        "type": "mcq",
+        "question": "What is a good post-listening strategy?",
+        "options": [
+          "Ignore your answers",
+          "Check and review your answers",
+          "Start a new topic",
+          "Forget what you heard"
+        ],
+        "correct": 1,
+        "explanation": "Sau khi nghe, nên kiểm tra lại câu trả lời để đảm bảo độ chính xác."
+      }
+    ],
     "exercises": [
       {
         "id": "p6-ex1",

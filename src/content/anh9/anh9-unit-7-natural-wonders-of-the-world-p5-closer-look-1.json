@@ -17,6 +17,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "A _____ is a low area of land between hills or mountains.",
+        "options": ["peak", "valley", "cliff", "bay"],
+        "correct": 1,
+        "explanation": "Valley = thung lũng, vùng đất thấp giữa đồi núi."
+      },
+      {
+        "type": "mcq",
+        "question": "Which word has stress on the THIRD syllable?",
+        "options": ["volcano", "geographical", "waterfall", "mountain"],
+        "correct": 1,
+        "explanation": "geographical → geo<strong>GRA</strong>phical, trọng âm rơi vào âm tiết thứ ba."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'bay' mean in Vietnamese?",
+        "options": ["Đỉnh núi", "Vịnh", "Thác nước", "Hang động"],
+        "correct": 1,
+        "explanation": "Bay = vịnh, một phần biển ăn sâu vào đất liền."
+      },
+      {
+        "type": "mcq",
+        "question": "Words ending in '-tion' usually have stress on which syllable?",
+        "options": ["The first", "The one before -tion", "The last", "The second"],
+        "correct": 1,
+        "explanation": "Words ending in -tion have stress on the syllable before -tion (e.g., at<strong>TRAC</strong>tion)."
+      },
+      {
+        "type": "mcq",
+        "question": "The correct stress pattern of 'spectacular' is _____.",
+        "options": ["SPECtacular", "specTACular", "spectaCUlr", "spectacuLAR"],
+        "correct": 1,
+        "explanation": "spectacular → spec<strong>TAC</strong>ular, trọng âm rơi vào âm tiết thứ hai."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'cliff' mean?",
+        "options": ["Vách đá dựng đứng", "Bãi biển", "Hòn đảo", "Dòng sông"],
+        "correct": 0,
+        "explanation": "Cliff = vách đá dựng đứng, thường ở bờ biển."
+      },
+      {
+        "type": "mcq",
+        "question": "Which of the following is a body of water?",
+        "options": ["peak", "valley", "bay", "cliff"],
+        "correct": 2,
+        "explanation": "Bay (vịnh) là một vùng nước, ba từ còn lại là địa hình đất liền."
+      },
+      {
+        "type": "mcq",
+        "question": "Mount Fuji is a famous _____ in Japan.",
+        "options": ["volcano", "canyon", "waterfall", "desert"],
+        "correct": 0,
+        "explanation": "Mount Fuji is a dormant volcano in Japan."
+      },
+      {
+        "type": "mcq",
+        "question": "The word 'peak' refers to _____.",
+        "options": ["the bottom of a mountain", "the top of a mountain", "the side of a mountain", "the inside of a mountain"],
+        "correct": 1,
+        "explanation": "Peak = the top of a mountain = đỉnh núi."
+      },
+      {
+        "type": "mcq",
+        "question": "How many syllables does the word 'spectacular' have?",
+        "options": ["Two", "Three", "Four", "Five"],
+        "correct": 2,
+        "explanation": "Spectacular có 4 âm tiết: spec-tac-u-lar."
+      }
+    ],
     "exercises": [
       {
         "id": "acl1-mcq1",

@@ -13,6 +13,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "A person who takes care of patients in a hospital is a _____.",
+        "options": ["doctor", "nurse", "lawyer", "engineer"],
+        "correct": 1,
+        "explanation": "nurse = y tá, takes care of patients (chăm sóc bệnh nhân)."
+      },
+      {
+        "type": "mcq",
+        "question": "What is the English word for 'kỹ sư'?",
+        "options": ["Engineer", "Doctor", "Teacher", "Accountant"],
+        "correct": 0,
+        "explanation": "engineer = kỹ sư."
+      },
+      {
+        "type": "mcq",
+        "question": "A _____ defends clients in a court of law.",
+        "options": ["lawyer", "nurse", "chef", "pilot"],
+        "correct": 0,
+        "explanation": "lawyer = luật sư, defends clients in court."
+      },
+      {
+        "type": "mcq",
+        "question": "She earned a _____ in Computer Science from a top university.",
+        "options": ["salary", "degree", "promotion", "certificate"],
+        "correct": 1,
+        "explanation": "degree = bằng cấp, earned from a university."
+      },
+      {
+        "type": "mcq",
+        "question": "Moving to a higher position in a company is called a _____.",
+        "options": ["salary", "diploma", "promotion", "internship"],
+        "correct": 2,
+        "explanation": "promotion = thăng chức, moving to a higher position."
+      },
+      {
+        "type": "mcq",
+        "question": "A short period of work experience at a company is called an _____.",
+        "options": ["internship", "interview", "exam", "meeting"],
+        "correct": 0,
+        "explanation": "internship = thực tập, short work experience."
+      },
+      {
+        "type": "mcq",
+        "question": "Good _____ helps people work well together in a group.",
+        "options": ["teamwork", "leadership", "creativity", "communication"],
+        "correct": 0,
+        "explanation": "teamwork = làm việc nhóm."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'salary' mean in Vietnamese?",
+        "options": ["Lương", "Bằng cấp", "Thăng chức", "Chứng chỉ"],
+        "correct": 0,
+        "explanation": "salary = tiền lương."
+      },
+      {
+        "type": "mcq",
+        "question": "A _____ operates an aircraft and transports passengers or goods.",
+        "options": ["pilot", "driver", "captain", "engineer"],
+        "correct": 0,
+        "explanation": "pilot = phi công, operates an aircraft."
+      },
+      {
+        "type": "mcq",
+        "question": "What is the Vietnamese meaning of 'certificate'?",
+        "options": ["Chứng chỉ", "Bằng đại học", "Lương", "Công việc"],
+        "correct": 0,
+        "explanation": "certificate = chứng chỉ."
+      }
+    ],
     "exercises": [
       {
         "id": "vp-mcq1",

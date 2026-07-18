@@ -13,6 +13,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Which word means 'a person who repairs electrical equipment'?",
+        "options": ["plumber", "electrician", "mechanic", "carpenter"],
+        "correct": 1,
+        "explanation": "electrician = thợ điện."
+      },
+      {
+        "type": "mcq",
+        "question": "The phrase 'look for' means _____.",
+        "options": ["chăm sóc", "tìm kiếm", "chờ đợi", "lo lắng"],
+        "correct": 1,
+        "explanation": "look for = tìm kiếm."
+      },
+      {
+        "type": "mcq",
+        "question": "A _____ is a person who delivers goods to people's houses.",
+        "options": ["delivery person", "postman", "shop assistant", "cashier"],
+        "correct": 0,
+        "explanation": "delivery person = người giao hàng."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'handicraft' mean?",
+        "options": ["đồ thủ công", "đồ gốm", "đồ điện tử", "đồ nhựa"],
+        "correct": 0,
+        "explanation": "handicraft = đồ thủ công mỹ nghệ."
+      },
+      {
+        "type": "mcq",
+        "question": "A craft _____ is a place where traditional products are made.",
+        "options": ["shop", "market", "village", "centre"],
+        "correct": 2,
+        "explanation": "craft village = làng nghề."
+      },
+      {
+        "type": "mcq",
+        "question": "We should _____ down on using plastic bags to protect the environment.",
+        "options": ["cut", "turn", "go", "come"],
+        "correct": 0,
+        "explanation": "cut down on = cắt giảm."
+      },
+      {
+        "type": "mcq",
+        "question": "'Pottery' is made from _____.",
+        "options": ["wood", "clay", "silk", "paper"],
+        "correct": 1,
+        "explanation": "Pottery = đồ gốm, làm từ đất sét (clay)."
+      },
+      {
+        "type": "mcq",
+        "question": "A _____ keeps the community safe and makes people obey the law.",
+        "options": ["firefighter", "garbage collector", "police officer", "nurse"],
+        "correct": 2,
+        "explanation": "police officer = cảnh sát, giữ an ninh trật tự."
+      },
+      {
+        "type": "mcq",
+        "question": "The word 'suburb' means _____.",
+        "options": ["trung tâm", "nông thôn", "ngoại ô", "thành phố"],
+        "correct": 2,
+        "explanation": "suburb = ngoại ô."
+      },
+      {
+        "type": "mcq",
+        "question": "Traditional skills are _____ down from generation to generation.",
+        "options": ["passed", "cut", "turned", "broken"],
+        "correct": 0,
+        "explanation": "pass down = truyền lại."
+      }
+    ],
     "exercises": [
       {
         "id": "v-mcq1",

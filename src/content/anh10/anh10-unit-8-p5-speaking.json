@@ -23,6 +23,128 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Which expression is best for introducing the person you admire in a speech?",
+        "options": [
+          "I don't like talking about...",
+          "The person I admire most is...",
+          "Maybe someone else can talk...",
+          "I have no idea who to choose..."
+        ],
+        "correct": 1,
+        "explanation": "'The person I admire most is...' là cách giới thiệu trang trọng và phù hợp nhất."
+      },
+      {
+        "type": "mcq",
+        "question": "What does the phrase 'look up to' mean?",
+        "options": [
+          "To raise one's eyes upward",
+          "To admire and respect someone greatly",
+          "To search for information in a book",
+          "To physically stand taller than someone"
+        ],
+        "correct": 1,
+        "explanation": "'Look up to' nghĩa là ngưỡng mộ, tôn trọng ai đó."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: 'What I admire most about her is her _____ to help others.'",
+        "options": [
+          "laziness",
+          "selfishness",
+          "dedication",
+          "carelessness"
+        ],
+        "correct": 2,
+        "explanation": "'Dedication' (sự tận tụy) là phẩm chất tích cực và đáng ngưỡng mộ."
+      },
+      {
+        "type": "mcq",
+        "question": "Which linking word is used to add more information?",
+        "options": [
+          "However",
+          "Therefore",
+          "Moreover",
+          "Although"
+        ],
+        "correct": 2,
+        "explanation": "'Moreover' (hơn nữa) được dùng để bổ sung thêm thông tin."
+      },
+      {
+        "type": "mcq",
+        "question": "Choose the best way to conclude a speaking task:",
+        "options": [
+          "In conclusion, she has made a significant impact on society",
+          "That's all, I guess",
+          "I don't have anything else to say",
+          "Maybe someone else can continue"
+        ],
+        "correct": 0,
+        "explanation": "'In conclusion' là cách kết thúc trang trọng và chuyên nghiệp cho bài nói."
+      },
+      {
+        "type": "mcq",
+        "question": "Which expression is used to give a reason for admiring someone?",
+        "options": [
+          "I admire her because she never gives up",
+          "I think maybe she is okay",
+          "She might be a good person",
+          "I'm not sure why"
+        ],
+        "correct": 0,
+        "explanation": "'I admire her because...' là cách trực tiếp đưa ra lý do ngưỡng mộ."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: 'Her story _____ me to pursue my dreams.'",
+        "options": [
+          "discourages",
+          "inspires",
+          "bores",
+          "confuses"
+        ],
+        "correct": 1,
+        "explanation": "'Inspires' (truyền cảm hứng) phù hợp với ngữ cảnh tích cực."
+      },
+      {
+        "type": "mcq",
+        "question": "Which phrase shows that someone overcame difficulties?",
+        "options": [
+          "She gave up at the first obstacle",
+          "She avoided all challenging situations",
+          "She overcame many obstacles in her life",
+          "She created problems for others"
+        ],
+        "correct": 2,
+        "explanation": "'Overcame many obstacles' nghĩa là vượt qua nhiều trở ngại."
+      },
+      {
+        "type": "mcq",
+        "question": "What should the introduction of a speaking task include?",
+        "options": [
+          "Only the speaker's personal feelings",
+          "The person's name and who they are",
+          "A long list of complaints",
+          "Unrelated stories about other people"
+        ],
+        "correct": 1,
+        "explanation": "Phần mở đầu cần giới thiệu rõ người đó là ai."
+      },
+      {
+        "type": "mcq",
+        "question": "Which expression is appropriate for describing someone's qualities?",
+        "options": [
+          "He is incredibly lazy and careless",
+          "He possesses remarkable leadership and determination",
+          "He doesn't care about anything at all",
+          "He is always late and unprepared"
+        ],
+        "correct": 1,
+        "explanation": "'Possesses remarkable leadership' là cách mô tả phẩm chất tích cực và phù hợp."
+      }
+    ],
     "exercises": [
       {
         "id": "p5-ex1",

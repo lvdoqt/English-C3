@@ -23,6 +23,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "What does 'achievement' mean?",
+        "options": ["Thất bại", "Thành tựu", "Khó khăn", "Sự lười biếng"],
+        "correct": 1,
+        "explanation": "'Achievement' nghĩa là thành tựu, điều đạt được sau quá trình nỗ lực."
+      },
+      {
+        "type": "mcq",
+        "question": "Which word means 'người tiên phong'?",
+        "options": ["Follower", "Pioneer", "Loser", "Beginner"],
+        "correct": 1,
+        "explanation": "'Pioneer' nghĩa là người tiên phong, người đầu tiên làm điều gì đó."
+      },
+      {
+        "type": "mcq",
+        "question": "Choose the synonym of 'determined':",
+        "options": ["Hesitant", "Resolute", "Careless", "Indifferent"],
+        "correct": 1,
+        "explanation": "'Determined' (quyết tâm) đồng nghĩa với 'resolute' (kiên quyết)."
+      },
+      {
+        "type": "mcq",
+        "question": "What is a 'biography'?",
+        "options": ["Một câu chuyện viễn tưởng", "Tiểu sử của một người", "Một bài thơ", "Một bài báo khoa học"],
+        "correct": 1,
+        "explanation": "'Biography' là tiểu sử, câu chuyện về cuộc đời của ai đó."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: 'Her _____ to science earned her international recognition.'",
+        "options": ["contribution", "contribute", "contributing", "contributor"],
+        "correct": 0,
+        "explanation": "'Contribution' (danh từ) nghĩa là sự đóng góp, phù hợp trong câu này."
+      },
+      {
+        "type": "mcq",
+        "question": "Which word means 'có tầm nhìn xa'?",
+        "options": ["Visual", "Visionary", "Visible", "Visitor"],
+        "correct": 1,
+        "explanation": "'Visionary' (có tầm nhìn xa) thường dùng để mô tả các nhà lãnh đạo như Steve Jobs."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'legacy' mean?",
+        "options": ["Di sản", "Quà tặng", "Món nợ", "Công việc"],
+        "correct": 0,
+        "explanation": "'Legacy' là di sản, những gì để lại cho thế hệ sau."
+      },
+      {
+        "type": "mcq",
+        "question": "Choose the correct form: 'Steve Jobs was an _____ leader in technology.'",
+        "options": ["influence", "influential", "influencing", "influenced"],
+        "correct": 1,
+        "explanation": "'Influential' (tính từ) nghĩa là có ảnh hưởng lớn."
+      },
+      {
+        "type": "mcq",
+        "question": "Which word is closest to 'courageous'?",
+        "options": ["Brave", "Afraid", "Weak", "Timid"],
+        "correct": 0,
+        "explanation": "'Courageous' (dũng cảm) đồng nghĩa với 'brave'."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: 'She _____ herself to helping the poor throughout her life.'",
+        "options": ["devoted", "devote", "devoting", "devotion"],
+        "correct": 0,
+        "explanation": "'Devoted' (quá khứ của devote) nghĩa là cống hiến, tận tụy."
+      }
+    ],
     "exercises": [
       {
         "id": "p2-ex1",

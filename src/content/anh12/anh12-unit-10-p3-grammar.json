@@ -30,6 +30,18 @@
         }
       ]
     },
+    "practice": [
+      {"type":"mcq","question":"Which structure is correct for reported commands?","options":["S + said + O + to V","S + told + O + to V","S + spoke + O + to V","S + talked + O + to V"],"correct":1,"explanation":"Cấu trúc đúng: S + told + O + to V cho mệnh lệnh."},
+      {"type":"mcq","question":"How do you report a request?","options":["S + asked + O + to V","S + ordered + O + to V","S + offered + O + to V","S + advised + O + to V"],"correct":0,"explanation":"Cấu trúc: S + asked/requested + O + to V cho yêu cầu."},
+      {"type":"mcq","question":"What verb form follows 'offered'?","options":["V-ing","to V","V-ed","V-s"],"correct":1,"explanation":"Sau 'offered' dùng 'to V'."},
+      {"type":"mcq","question":"Which sentence correctly reports advice?","options":["She advised me to study","She advised me study","She advised to study","She advised studying me"],"correct":0,"explanation":"Advised + O + to V là cấu trúc đúng cho lời khuyên."},
+      {"type":"mcq","question":"What is the negative form of reported commands?","options":["told + O + don't V","told + O + not to V","told + O + no V","told + O + V not"],"correct":1,"explanation":"Phủ định của mệnh lệnh: told + O + not to V."},
+      {"type":"mcq","question":"Which verb is used for suggestions?","options":["Told","Suggested","Ordered","Commanded"],"correct":1,"explanation":"'Suggested' được dùng cho lời gợi ý."},
+      {"type":"mcq","question":"What follows 'suggested'?","options":["to V","V-ing","V-ed","V-s"],"correct":1,"explanation":"Sau 'suggested' dùng V-ing."},
+      {"type":"mcq","question":"Choose the correct reported speech: 'I'll help you' -> He _____ to help me.","options":["said","told","offered","asked"],"correct":2,"explanation":"'Offered + to V' cho lời đề nghị giúp đỡ."},
+      {"type":"mcq","question":"Choose the correct form: 'Don't be late' -> She told me _____ late.","options":["to not be","not to be","don't be","be not"],"correct":1,"explanation":"Mệnh lệnh phủ định dùng 'not to V'."},
+      {"type":"mcq","question":"What verb can replace 'told' in commands to make it stronger?","options":["Said","Ordered","Asked","Requested"],"correct":1,"explanation":"'Ordered' mang tính mệnh lệnh mạnh hơn 'told'."}
+    ],
     "exercises": [
       {
         "id": "grammar-ex1",

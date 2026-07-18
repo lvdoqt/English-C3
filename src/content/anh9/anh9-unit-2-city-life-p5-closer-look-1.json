@@ -21,6 +21,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "A _____ is a system of buses, trains, etc. for public travel.",
+        "options": ["traffic jam", "public transport", "skyscraper", "suburb"],
+        "correct": 1,
+        "explanation": "public transport = phương tiện công cộng."
+      },
+      {
+        "type": "mcq",
+        "question": "Which is NOT a city problem?",
+        "options": ["air pollution", "overcrowding", "good healthcare", "traffic jam"],
+        "correct": 2,
+        "explanation": "Good healthcare is an advantage, not a problem."
+      },
+      {
+        "type": "mcq",
+        "question": "The word 'opportunity' has stress on which syllable?",
+        "options": ["First", "Second", "Third", "Fourth"],
+        "correct": 2,
+        "explanation": "opportunity → op-por-TUN-i-ty, trọng âm rơi vào âm tiết thứ ba."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'modern' mean?",
+        "options": ["cổ điển", "hiện đại", "thuận tiện", "đông đúc"],
+        "correct": 1,
+        "explanation": "modern = hiện đại."
+      },
+      {
+        "type": "mcq",
+        "question": "Which infrastructure helps people travel underground?",
+        "options": ["highway", "metro", "bridge", "tunnel"],
+        "correct": 1,
+        "explanation": "Metro / subway is an underground train system."
+      },
+      {
+        "type": "mcq",
+        "question": "The word 'crime' means _____.",
+        "options": ["tội phạm", "tai nạn", "ô nhiễm", "bệnh tật"],
+        "correct": 0,
+        "explanation": "crime = tội phạm."
+      },
+      {
+        "type": "mcq",
+        "question": "What is the stress rule for words ending in '-ion'?",
+        "options": ["stress on first syllable", "stress on syllable before '-ion'", "stress on last syllable", "stress on second syllable"],
+        "correct": 1,
+        "explanation": "Từ kết thúc bằng -ion thường có trọng âm rơi vào âm tiết liền trước -ion."
+      },
+      {
+        "type": "mcq",
+        "question": "Which word is a city advantage?",
+        "options": ["traffic jam", "crime", "job opportunities", "noise pollution"],
+        "correct": 2,
+        "explanation": "Job opportunities (cơ hội việc làm) is an advantage."
+      },
+      {
+        "type": "mcq",
+        "question": "The word 'infrastructure' has stress on which syllable?",
+        "options": ["First", "Second", "Third", "Fourth"],
+        "correct": 0,
+        "explanation": "infrastructure → IN-fra-struc-ture, trọng âm rơi vào âm tiết thứ nhất."
+      },
+      {
+        "type": "mcq",
+        "question": "Healthcare in the city is usually _____.",
+        "options": ["poor", "excellent", "limited", "expensive but low quality"],
+        "correct": 1,
+        "explanation": "Healthcare services in cities are usually excellent."
+      }
+    ],
     "exercises": [
       {
         "id": "acl1-mcq1",

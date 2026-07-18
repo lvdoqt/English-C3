@@ -19,6 +19,18 @@
         }
       ]
     },
+    "practice": [
+      {"type":"mcq","question":"'I _____ dinner when the phone rang.'","options":["Had","Was having","Have","Am having"],"correct":1,"explanation":"Dùng Past Continuous (was having) cho hành động đang xảy ra thì có hành động khác xen vào."},
+      {"type":"mcq","question":"Which signal word is commonly used with the Past Simple?","options":["While","Yesterday","At the moment","Already"],"correct":1,"explanation":"'Yesterday' là dấu hiệu nhận biết thì Past Simple."},
+      {"type":"mcq","question":"'She _____ her homework when I arrived.'","options":["Finishes","Finished","Was finishing","Has finished"],"correct":2,"explanation":"Dùng Past Continuous cho hành động đang diễn ra khi có hành động khác xen vào."},
+      {"type":"mcq","question":"Which verb is a stative verb?","options":["Run","Believe","Eat","Jump"],"correct":1,"explanation":"'Believe' là động từ trạng thái (stative verb), không dùng ở thể tiếp diễn."},
+      {"type":"mcq","question":"'They _____ in Paris for five years before moving to London.'","options":["Live","Are living","Lived","Were living"],"correct":2,"explanation":"Dùng Past Simple (lived) cho hành động hoàn thành trong quá khứ."},
+      {"type":"mcq","question":"The Past Continuous is used to describe:","options":["Completed actions in the past","Actions in progress at a specific past time","Future plans","General truths"],"correct":1,"explanation":"Past Continuous diễn tả hành động đang xảy ra tại một thời điểm cụ thể trong quá khứ."},
+      {"type":"mcq","question":"'He _____ to school yesterday because he was sick.'","options":["Didn't go","Wasn't going","Doesn't go","Hasn't gone"],"correct":0,"explanation":"Dùng Past Simple (didn't go) cho hành động đã hoàn thành trong quá khứ."},
+      {"type":"mcq","question":"Stative verbs are usually NOT used in:","options":["Past Simple","Present Simple","Continuous tenses","Future Simple"],"correct":2,"explanation":"Động từ trạng thái thường không dùng ở thể tiếp diễn (Continuous)."},
+      {"type":"mcq","question":"'While I _____ to school, I saw an accident.'","options":["Walked","Was walking","Walk","Have walked"],"correct":1,"explanation":"Dùng Past Continuous (was walking) với 'while' cho hành động đang diễn ra."},
+      {"type":"mcq","question":"'She _____ the answer to the question.'","options":["Was knowing","Knew","Is knowing","Has been knowing"],"correct":1,"explanation":"'Know' là stative verb, không dùng ở thể tiếp diễn, dùng 'knew' ở Past Simple."}
+    ],
     "exercises": [
       {
         "id": "p3-ex1",

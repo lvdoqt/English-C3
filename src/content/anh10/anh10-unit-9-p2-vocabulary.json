@@ -23,6 +23,128 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "What does 'achievement' mean?",
+        "options": [
+          "A failure",
+          "Something done successfully",
+          "A dream",
+          "A problem"
+        ],
+        "correct": 1,
+        "explanation": "'Achievement' (thành tựu) là điều đạt được thành công sau nỗ lực."
+      },
+      {
+        "type": "mcq",
+        "question": "Which word means 'người tiên phong' in English?",
+        "options": [
+          "Follower",
+          "Pioneer",
+          "Observer",
+          "Beginner"
+        ],
+        "correct": 1,
+        "explanation": "'Pioneer' (người tiên phong) là người đầu tiên làm một việc gì đó."
+      },
+      {
+        "type": "mcq",
+        "question": "Choose the correct word: 'Her _____ to science earned her international recognition.'",
+        "options": [
+          "achieve",
+          "contribution",
+          "struggle",
+          "legacy"
+        ],
+        "correct": 1,
+        "explanation": "'Contribution' (sự đóng góp) là từ đúng trong ngữ cảnh này."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'legacy' mean?",
+        "options": [
+          "Something left behind by a person",
+          "A type of food",
+          "A building",
+          "A holiday"
+        ],
+        "correct": 0,
+        "explanation": "'Legacy' (di sản) là những gì một người để lại cho thế hệ sau."
+      },
+      {
+        "type": "mcq",
+        "question": "Which word is a synonym for 'determined'?",
+        "options": [
+          "Weak-willed",
+          "Resolute",
+          "Hesitant",
+          "Indifferent"
+        ],
+        "correct": 1,
+        "explanation": "'Determined' (quyết tâm) đồng nghĩa với 'resolute' (kiên quyết)."
+      },
+      {
+        "type": "mcq",
+        "question": "What is the Vietnamese meaning of 'influential'?",
+        "options": [
+          "Có ảnh hưởng",
+          "Bình thường",
+          "Yếu đuối",
+          "Vô dụng"
+        ],
+        "correct": 0,
+        "explanation": "'Influential' (có ảnh hưởng) chỉ người có tác động lớn đến người khác."
+      },
+      {
+        "type": "mcq",
+        "question": "Choose the correct word form: 'She showed great _____ in achieving her goals.'",
+        "options": [
+          "determine",
+          "determined",
+          "determination",
+          "determining"
+        ],
+        "correct": 2,
+        "explanation": "'Determination' (danh từ) là dạng từ đúng, nghĩa là sự quyết tâm."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'devoted' mean?",
+        "options": [
+          "Lazy and careless",
+          "Very loyal and dedicated",
+          "Selfish and greedy",
+          "Angry and aggressive"
+        ],
+        "correct": 1,
+        "explanation": "'Devoted' (tận tụy) có nghĩa là rất trung thành và cống hiến."
+      },
+      {
+        "type": "mcq",
+        "question": "Which word means 'cuộc đấu tranh' in English?",
+        "options": [
+          "Victory",
+          "Struggle",
+          "Peace",
+          "Success"
+        ],
+        "correct": 1,
+        "explanation": "'Struggle' (cuộc đấu tranh) là sự nỗ lực vượt qua khó khăn."
+      },
+      {
+        "type": "mcq",
+        "question": "Find the antonym of 'courageous'.",
+        "options": [
+          "Brave",
+          "Cowardly",
+          "Bold",
+          "Fearless"
+        ],
+        "correct": 1,
+        "explanation": "'Courageous' (dũng cảm) có trái nghĩa là 'cowardly' (hèn nhát)."
+      }
+    ],
     "exercises": [
       {
         "id": "p2-ex1",

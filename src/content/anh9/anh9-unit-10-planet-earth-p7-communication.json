@@ -13,6 +13,128 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Which expression is used to state a problem about the environment?",
+        "options": [
+          "Absolutely",
+          "I'm worried about",
+          "You're right",
+          "I see your point"
+        ],
+        "correct": 1,
+        "explanation": "'I'm worried about' được dùng để nêu vấn đề (I'm worried about plastic pollution)."
+      },
+      {
+        "type": "mcq",
+        "question": "'I see your point, but...' is used to _____ politely.",
+        "options": [
+          "agree",
+          "disagree",
+          "suggest",
+          "thank"
+        ],
+        "correct": 1,
+        "explanation": "'I see your point, but...' dùng để phản đối/phản bác một cách lịch sự."
+      },
+      {
+        "type": "mcq",
+        "question": "What is Mai worried about in the sample dialogue?",
+        "options": [
+          "air pollution",
+          "plastic pollution in oceans",
+          "noise pollution",
+          "light pollution"
+        ],
+        "correct": 1,
+        "explanation": "Mai says: 'I'm really worried about plastic pollution in our oceans.'"
+      },
+      {
+        "type": "mcq",
+        "question": "Which expression shows strong agreement?",
+        "options": [
+          "I see your point",
+          "That's one way to look at it",
+          "Absolutely",
+          "I'm not sure"
+        ],
+        "correct": 2,
+        "explanation": "'Absolutely' diễn tả sự đồng tình mạnh mẽ."
+      },
+      {
+        "type": "mcq",
+        "question": "'One solution is to...' is used to _____.",
+        "options": [
+          "state a problem",
+          "suggest a solution",
+          "disagree politely",
+          "ask a question"
+        ],
+        "correct": 1,
+        "explanation": "'One solution is to...' dùng để đề xuất giải pháp (One solution is to use fewer plastic products)."
+      },
+      {
+        "type": "mcq",
+        "question": "What does Nam's school encourage students to bring?",
+        "options": [
+          "plastic bags",
+          "reusable bottles",
+          "disposable cups",
+          "paper towels"
+        ],
+        "correct": 1,
+        "explanation": "Nam says: 'My school encourages students to bring reusable bottles.'"
+      },
+      {
+        "type": "mcq",
+        "question": "'That's one way to look at it, but...' expresses _____.",
+        "options": [
+          "strong agreement",
+          "polite disagreement",
+          "enthusiasm",
+          "confusion"
+        ],
+        "correct": 1,
+        "explanation": "Cụm từ này dùng để phản đối một cách lịch sự, không đồng ý hoàn toàn."
+      },
+      {
+        "type": "mcq",
+        "question": "What does Mai's family do to reduce waste?",
+        "options": [
+          "They throw everything away",
+          "They recycle everything",
+          "They burn trash",
+          "They buy more plastic"
+        ],
+        "correct": 1,
+        "explanation": "Mai says: 'My family, which recycles everything, produces very little waste.'"
+      },
+      {
+        "type": "mcq",
+        "question": "Which expression would you use to suggest reducing plastic use?",
+        "options": [
+          "We should",
+          "I'm worried about",
+          "That's true",
+          "I see"
+        ],
+        "correct": 0,
+        "explanation": "'We should' dùng để đề xuất hành động (We should reduce plastic use)."
+      },
+      {
+        "type": "mcq",
+        "question": "The sample dialogue uses the non-defining clause 'where we have a recycling program' to describe _____.",
+        "options": [
+          "Mai's house",
+          "Nam's school",
+          "the ocean",
+          "the park"
+        ],
+        "correct": 1,
+        "explanation": "'My school, where we have a recycling program...' mô tả trường của Nam."
+      }
+    ],
     "exercises": [
       {
         "id": "p7-mcq1",

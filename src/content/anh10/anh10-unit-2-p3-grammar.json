@@ -23,6 +23,128 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Choose the correct sentence: 'My family _____ to Da Nang last summer.'",
+        "options": [
+          "go",
+          "went",
+          "was going",
+          "were going"
+        ],
+        "correct": 1,
+        "explanation": "Dùng Past Simple (went) vì 'last summer' là thời gian xác định trong quá khứ, hành động đã hoàn thành."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: 'At 8pm last night, I _____ a movie on Netflix.'",
+        "options": [
+          "watch",
+          "watched",
+          "was watching",
+          "am watching"
+        ],
+        "correct": 2,
+        "explanation": "Dùng Past Continuous (was watching) vì 'at 8pm last night' chỉ thời điểm cụ thể trong quá khứ, hành động đang diễn ra."
+      },
+      {
+        "type": "mcq",
+        "question": "Choose the correct answer: 'While the teacher _____ the lesson, the fire alarm rang.'",
+        "options": [
+          "explains",
+          "explained",
+          "was explaining",
+          "is explaining"
+        ],
+        "correct": 2,
+        "explanation": "'While' thường đi với Past Continuous (was explaining) để diễn tả hành động đang diễn ra thì có hành động khác xen vào."
+      },
+      {
+        "type": "mcq",
+        "question": "Select the correct form: 'I _____ that she was a famous singer until she told me.'",
+        "options": [
+          "wasn't knowing",
+          "didn't know",
+          "weren't knowing",
+          "don't know"
+        ],
+        "correct": 1,
+        "explanation": "'Know' là stative verb (động từ trạng thái), không dùng ở thể tiếp diễn. Dùng Past Simple: didn't know."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: 'They _____ chess when I entered the room.'",
+        "options": [
+          "played",
+          "were playing",
+          "have played",
+          "are playing"
+        ],
+        "correct": 1,
+        "explanation": "Dùng Past Continuous (were playing) vì hành động đang diễn ra (chơi cờ) thì có hành động khác xen vào (entered)."
+      },
+      {
+        "type": "mcq",
+        "question": "Choose: 'She _____ her grandmother two days ago.'",
+        "options": [
+          "visits",
+          "visited",
+          "was visiting",
+          "has visited"
+        ],
+        "correct": 1,
+        "explanation": "'Two days ago' là dấu hiệu của Past Simple. Dùng visited (V-ed) cho hành động đã hoàn thành."
+      },
+      {
+        "type": "mcq",
+        "question": "Select: 'While my mom _____ dinner, my dad _____ the newspaper.'",
+        "options": [
+          "cooked / read",
+          "was cooking / was reading",
+          "cooks / reads",
+          "is cooking / is reading"
+        ],
+        "correct": 1,
+        "explanation": "Hai hành động song song trong quá khứ với 'While' dùng Past Continuous: was cooking / was reading."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: 'He _____ his keys and couldn't get into the house.'",
+        "options": [
+          "loses",
+          "lost",
+          "was losing",
+          "is losing"
+        ],
+        "correct": 1,
+        "explanation": "Dùng Past Simple (lost) vì đây là hành động hoàn thành trong quá khứ, không phải hành động đang diễn ra."
+      },
+      {
+        "type": "mcq",
+        "question": "Choose: 'When I _____ the station, the train _____.'",
+        "options": [
+          "reached / was leaving",
+          "was reaching / left",
+          "reach / leaves",
+          "was reaching / was leaving"
+        ],
+        "correct": 0,
+        "explanation": "When + Past Simple (reached - hành động ngắn), Past Continuous (was leaving - hành động đang diễn ra khi đến)."
+      },
+      {
+        "type": "mcq",
+        "question": "Select the correct sentence: 'At this time yesterday, they _____ for the final exam.'",
+        "options": [
+          "study",
+          "studied",
+          "were studying",
+          "are studying"
+        ],
+        "correct": 2,
+        "explanation": "'At this time yesterday' chỉ thời điểm cụ thể trong quá khứ, dùng Past Continuous (were studying)."
+      }
+    ],
     "exercises": [
       {
         "id": "p3-ex1",

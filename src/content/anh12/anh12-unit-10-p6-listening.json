@@ -18,6 +18,18 @@
         }
       ]
     },
+    "practice": [
+      {"type":"mcq","question":"What is the speaker's main message?","options":["Online learning is impossible","Success in online learning requires discipline","Online learning is a waste of time","Only traditional learning works"],"correct":1,"explanation":"Thông điệp chính là học trực tuyến thành công đòi hỏi kỷ luật."},
+      {"type":"mcq","question":"What did the mentor advise about choosing courses?","options":["Choose the cheapest","Read reviews and check credentials","Pick random courses","Only choose free courses"],"correct":1,"explanation":"Người cố vấn khuyên đọc đánh giá và kiểm tra thông tin giảng viên."},
+      {"type":"mcq","question":"What did the first instructor tell students to create?","options":["A budget","A study schedule","A website","A business plan"],"correct":1,"explanation":"Giảng viên bảo tạo lịch học và tuân thủ nó."},
+      {"type":"mcq","question":"What did the instructor suggest for staying motivated?","options":["Study alone","Join study groups","Avoid others","Skip classes"],"correct":1,"explanation":"Giảng viên gợi ý tham gia nhóm học tập để duy trì động lực."},
+      {"type":"mcq","question":"What did the career counselor warn about?","options":["Learning too little","Taking too many courses at once","Studying too hard","Using too many platforms"],"correct":1,"explanation":"Cố vấn cảnh báo không nên đăng ký quá nhiều khóa học cùng lúc."},
+      {"type":"mcq","question":"What should learners do with what they learn?","options":["Never apply it","Apply it in real projects","Forget it quickly","Keep it theoretical"],"correct":1,"explanation":"Người học nên áp dụng kiến thức vào các dự án thực tế."},
+      {"type":"mcq","question":"What did platform administrators ask students to do?","options":["Stay silent","Participate in discussion forums","Leave the platform","Never ask questions"],"correct":1,"explanation":"Quản trị viên yêu cầu tham gia tích cực vào diễn đàn thảo luận."},
+      {"type":"mcq","question":"What did the manager offer to cover?","options":["Travel expenses","Course fees","Food costs","Housing"],"correct":1,"explanation":"Quản lý đề nghị chi trả học phí khóa học."},
+      {"type":"mcq","question":"What did the manager volunteer to give the speaker?","options":["More work","Time during work hours for learning","A promotion","A bonus"],"correct":1,"explanation":"Quản lý tự nguyện cho thời gian trong giờ làm để học tập."},
+      {"type":"mcq","question":"What is the speaker's final advice?","options":["Give up now","Start today and stay consistent","Wait for the right time","Only learn at school"],"correct":1,"explanation":"Lời khuyên cuối cùng: bắt đầu ngay hôm nay và duy trì nhất quán."}
+    ],
     "exercises": [
       {
         "id": "listening-ex1",

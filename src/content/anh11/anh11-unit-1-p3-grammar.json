@@ -23,6 +23,138 @@
         }
       ]
     },
+    "practice": [
+      {
+        "id": "p3-practice-1",
+        "type": "mcq",
+        "question": "Which signal word is commonly used with Past Continuous tense?",
+        "options": [
+          "yesterday",
+          "ago",
+          "while",
+          "last week"
+        ],
+        "correct": 2,
+        "explanation": "'While' thường được dùng với Past Continuous để diễn tả hành động đang diễn ra."
+      },
+      {
+        "id": "p3-practice-2",
+        "type": "mcq",
+        "question": "Complete: 'She _____ (cook) dinner when the phone rang.'",
+        "options": [
+          "cooks",
+          "cooked",
+          "was cooking",
+          "is cooking"
+        ],
+        "correct": 2,
+        "explanation": "Dùng Past Continuous (was cooking) vì hành động đang diễn ra thì có hành động khác xen vào (rang)."
+      },
+      {
+        "id": "p3-practice-3",
+        "type": "mcq",
+        "question": "Which tense is used for a completed action in the past?",
+        "options": [
+          "Past Continuous",
+          "Past Simple",
+          "Present Simple",
+          "Future Simple"
+        ],
+        "correct": 1,
+        "explanation": "Past Simple được dùng cho hành động đã hoàn thành trong quá khứ."
+      },
+      {
+        "id": "p3-practice-4",
+        "type": "mcq",
+        "question": "What is the correct structure of Past Continuous?",
+        "options": [
+          "S + V2/V-ed",
+          "S + was/were + V-ing",
+          "S + have/has + V3",
+          "S + will + V"
+        ],
+        "correct": 1,
+        "explanation": "Past Continuous có cấu trúc: S + was/were + V-ing."
+      },
+      {
+        "id": "p3-practice-5",
+        "type": "mcq",
+        "question": "Choose the correct answer: 'At 8pm last night, I _____ a movie.'",
+        "options": [
+          "watched",
+          "was watching",
+          "watch",
+          "am watching"
+        ],
+        "correct": 1,
+        "explanation": "Dùng Past Continuous với 'at 8pm last night' - thời điểm cụ thể trong quá khứ."
+      },
+      {
+        "id": "p3-practice-6",
+        "type": "mcq",
+        "question": "Complete: 'When I _____ (arrive), she was leaving.'",
+        "options": [
+          "arrive",
+          "arrived",
+          "was arriving",
+          "am arriving"
+        ],
+        "correct": 1,
+        "explanation": "Dùng Past Simple (arrived) với 'When' cho hành động ngắn xen vào."
+      },
+      {
+        "id": "p3-practice-7",
+        "type": "mcq",
+        "question": "Which of these is a stative verb and NOT used in continuous form?",
+        "options": [
+          "Know",
+          "Play",
+          "Run",
+          "Cook"
+        ],
+        "correct": 0,
+        "explanation": "'Know' là stative verb (động từ trạng thái), không dùng ở thể tiếp diễn."
+      },
+      {
+        "id": "p3-practice-8",
+        "type": "mcq",
+        "question": "Choose: 'They _____ (play) football when it started to rain.'",
+        "options": [
+          "played",
+          "were playing",
+          "play",
+          "are playing"
+        ],
+        "correct": 1,
+        "explanation": "Dùng Past Continuous (were playing) cho hành động đang diễn ra thì có sự việc khác xảy đến."
+      },
+      {
+        "id": "p3-practice-9",
+        "type": "mcq",
+        "question": "'Yesterday' is a signal word for:",
+        "options": [
+          "Past Continuous",
+          "Past Simple",
+          "Present Perfect",
+          "Future Simple"
+        ],
+        "correct": 1,
+        "explanation": "'Yesterday' là dấu hiệu của Past Simple (quá khứ đơn)."
+      },
+      {
+        "id": "p3-practice-10",
+        "type": "mcq",
+        "question": "Complete: 'While I _____ (study), my brother _____ (play) games.'",
+        "options": [
+          "studied / played",
+          "was studying / was playing",
+          "study / play",
+          "am studying / am playing"
+        ],
+        "correct": 1,
+        "explanation": "Cả hai hành động song song đều dùng Past Continuous với 'While'."
+      }
+    ],
     "exercises": [
       {
         "id": "p3-ex1",

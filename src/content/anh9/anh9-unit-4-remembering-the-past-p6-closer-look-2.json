@@ -17,6 +17,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "At 8 p.m. last night, I ______ a movie.",
+        "options": ["watch", "watched", "was watching", "am watching"],
+        "correct": 2,
+        "explanation": "At + thời điểm cụ thể → past continuous."
+      },
+      {
+        "type": "mcq",
+        "question": "While my sister ______, I was reading.",
+        "options": ["sings", "sang", "was singing", "is singing"],
+        "correct": 2,
+        "explanation": "While + past continuous (song song)."
+      },
+      {
+        "type": "mcq",
+        "question": "I ______ when the phone rang.",
+        "options": ["sleep", "slept", "was sleeping", "am sleeping"],
+        "correct": 2,
+        "explanation": "Past continuous + when + past simple."
+      },
+      {
+        "type": "mcq",
+        "question": "They wish they ______ in the countryside.",
+        "options": ["live", "lives", "lived", "living"],
+        "correct": 2,
+        "explanation": "wish + past simple (lived)."
+      },
+      {
+        "type": "mcq",
+        "question": "He wishes he ______ a doctor.",
+        "options": ["is", "was", "were", "be"],
+        "correct": 2,
+        "explanation": "wish + were."
+      },
+      {
+        "type": "mcq",
+        "question": "When the bell ______, the students were writing.",
+        "options": ["rings", "rang", "was ringing", "ring"],
+        "correct": 1,
+        "explanation": "When + past simple (hành động xen vào)."
+      },
+      {
+        "type": "mcq",
+        "question": "I wish I ______ play the guitar.",
+        "options": ["can", "could", "will", "would"],
+        "correct": 1,
+        "explanation": "wish + could."
+      },
+      {
+        "type": "mcq",
+        "question": "While I ______ to school, I met an old friend.",
+        "options": ["walk", "walked", "was walking", "am walking"],
+        "correct": 2,
+        "explanation": "While + past continuous."
+      },
+      {
+        "type": "mcq",
+        "question": "She wishes she ______ more about history.",
+        "options": ["know", "knows", "knew", "knowing"],
+        "correct": 2,
+        "explanation": "wish + past simple (knew)."
+      },
+      {
+        "type": "mcq",
+        "question": "When I arrived, they ______ dinner.",
+        "options": ["have", "had", "were having", "are having"],
+        "correct": 2,
+        "explanation": "Past continuous + when + past simple."
+      }
+    ],
     "exercises": [
       {
         "id": "acl2-mcq1",

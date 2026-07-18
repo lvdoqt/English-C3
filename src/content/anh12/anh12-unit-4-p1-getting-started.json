@@ -22,6 +22,18 @@
         }
       ]
     },
+    "practice": [
+      {"type":"mcq","question":"What is 'urbanisation'?","options":["Xây nhà cao tầng","Quá trình dân số di chuyển đến thành phố","Trồng cây trong thành phố","Giảm quy mô thành phố"],"correct":1,"explanation":"Urbanisation là quá trình dân số di chuyển từ nông thôn đến thành phố."},
+      {"type":"mcq","question":"Which is NOT a reason people move to cities?","options":["Tìm việc làm tốt hơn","Tiếp cận giáo dục chất lượng","Sống yên tĩnh hơn","Mức lương cao hơn"],"correct":2,"explanation":"Cuộc sống yên tĩnh hơn không phải lý do di cư đến thành phố."},
+      {"type":"mcq","question":"What does 'rural area' mean?","options":["Khu vực đô thị","Khu vực nông thôn","Khu công nghiệp","Trung tâm mua sắm"],"correct":1,"explanation":"'Rural area' nghĩa là khu vực nông thôn."},
+      {"type":"mcq","question":"What is a key feature of an 'urban area'?","options":["Mật độ dân cư thấp","Nhiều cánh đồng lúa","Mật độ dân cư cao","Chỉ có nhà thấp tầng"],"correct":2,"explanation":"Urban area (khu đô thị) có mật độ dân cư cao."},
+      {"type":"mcq","question":"What is 'infrastructure'?","options":["Chỉ có tòa nhà cao tầng","Hệ thống cơ bản như đường xá, điện nước","Trung tâm thương mại","Công viên giải trí"],"correct":1,"explanation":"Infrastructure là cơ sở hạ tầng gồm đường xá, điện, nước, giao thông."},
+      {"type":"mcq","question":"Which problem is associated with rapid urbanisation?","options":["Không khí trong lành","Đường phố vắng vẻ","Quá tải dân số","Quá nhiều cây xanh"],"correct":2,"explanation":"Quá tải dân số (overcrowding) là vấn đề của đô thị hóa nhanh."},
+      {"type":"mcq","question":"What does 'migrate' mean in the context of urbanisation?","options":["Ở lại một nơi","Di chuyển từ nơi này sang nơi khác","Xây nhà","Nghỉ ngơi"],"correct":1,"explanation":"'Migrate' nghĩa là di cư, di chuyển từ nơi này đến nơi khác."},
+      {"type":"mcq","question":"Which is an example of infrastructure development?","options":["Đóng cửa trường học","Mở tuyến metro mới","Phá bỏ đường sá","Giảm xe buýt"],"correct":1,"explanation":"Mở tuyến metro mới là phát triển cơ sở hạ tầng giao thông."},
+      {"type":"mcq","question":"What does 'rush hour' mean?","options":["Giờ đi ngủ","Giờ cao điểm giao thông","Giờ ăn trưa","Giờ mua sắm"],"correct":1,"explanation":"'Rush hour' là giờ cao điểm khi giao thông đông đúc nhất."},
+      {"type":"mcq","question":"What does 'the bigger the city, the more crowded it becomes' express?","options":["So sánh thông thường","So sánh kép","So sánh hơn","So sánh nhất"],"correct":1,"explanation":"Đây là cấu trúc so sánh kép (double comparative): càng... càng..."}
+    ],
     "exercises": [
       {
         "id": "p1-ex1",

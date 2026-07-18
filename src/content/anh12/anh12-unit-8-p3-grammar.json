@@ -22,6 +22,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Choose: '_____ we protect habitats, animals will survive.'",
+        "options": ["If", "Unless", "Because", "Although"],
+        "correct": 0,
+        "explanation": "If - mệnh đề điều kiện loại 1: If + Present Simple, will + V (nếu...thì...)."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: '_____ we act now, species will become extinct.'",
+        "options": ["If", "Unless", "When", "Because"],
+        "correct": 1,
+        "explanation": "Unless = If not - trừ khi chúng ta hành động ngay, các loài sẽ tuyệt chủng."
+      },
+      {
+        "type": "mcq",
+        "question": "Choose: 'Tigers are _____ endangered _____ rhinos.'",
+        "options": ["as / as", "more / than", "as / than", "more / as"],
+        "correct": 0,
+        "explanation": "As...as - so sánh bằng: hổ có nguy cơ tuyệt chủng ngang với tê giác."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: '_____ more we protect, _____ better it is.'",
+        "options": ["The / the", "A / a", "The / a", "A / the"],
+        "correct": 0,
+        "explanation": "The...the - so sánh kép (càng...càng): càng bảo vệ nhiều, càng tốt."
+      },
+      {
+        "type": "mcq",
+        "question": "Choose: 'Animals will be safe _____ we protect them.'",
+        "options": ["if", "as long as", "unless", "because"],
+        "correct": 1,
+        "explanation": "As long as - miễn là: động vật sẽ an toàn miễn là chúng ta bảo vệ chúng."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: 'Tigers are _____ endangered _____ lions.'",
+        "options": ["as / as", "more / than", "as / than", "more / as"],
+        "correct": 1,
+        "explanation": "More...than - so sánh hơn: hổ có nguy cơ tuyệt chủng cao hơn sư tử."
+      },
+      {
+        "type": "mcq",
+        "question": "Choose: 'If we _____ more sanctuaries, we _____ save more animals.'",
+        "options": ["have / will", "had / would", "has / will", "have / would"],
+        "correct": 1,
+        "explanation": "Câu điều kiện loại 2: If + Past Simple (had), would + V (would save) - giả định không có thật."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: 'We can save species _____ we act quickly.'",
+        "options": ["if", "provided that", "unless", "because"],
+        "correct": 1,
+        "explanation": "Provided that - với điều kiện là: chúng ta có thể cứu các loài với điều kiện hành động nhanh."
+      },
+      {
+        "type": "mcq",
+        "question": "Choose: '_____ faster we act, _____ better the results.'",
+        "options": ["The / the", "A / a", "The / a", "A / the"],
+        "correct": 0,
+        "explanation": "The...the - so sánh kép: càng hành động nhanh, kết quả càng tốt."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: 'Animals will die _____ we protect them.'",
+        "options": ["if", "unless", "when", "because"],
+        "correct": 1,
+        "explanation": "Unless - trừ khi: động vật sẽ chết trừ khi chúng ta bảo vệ chúng (unless = if not)."
+      }
+    ],
     "exercises": [
       {
         "id": "grammar-ex1",

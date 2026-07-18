@@ -23,6 +23,128 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "What is the main topic of the dialogue between Mai and Nam?",
+        "options": [
+          "The history of Nobel Prizes",
+          "Marie Curie's life and achievements",
+          "How to become a scientist",
+          "Vietnamese education system"
+        ],
+        "correct": 1,
+        "explanation": "Đoạn hội thoại tập trung vào cuộc đời và thành tựu của Marie Curie - nhà khoa học nữ nổi tiếng."
+      },
+      {
+        "type": "mcq",
+        "question": "Which quality is NOT mentioned as a key quality of admirable people in the warm-up discussion?",
+        "options": [
+          "Determination",
+          "Perseverance",
+          "Arrogance",
+          "Courage"
+        ],
+        "correct": 2,
+        "explanation": "Arrogance (sự kiêu ngạo) không phải là phẩm chất đáng ngưỡng mộ và không được đề cập trong phần thảo luận."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'discrimination' mean in the dialogue?",
+        "options": [
+          "Sự ủng hộ",
+          "Sự phân biệt đối xử",
+          "Sự khuyến khích",
+          "Sự giúp đỡ"
+        ],
+        "correct": 1,
+        "explanation": "'Discrimination' nghĩa là sự phân biệt đối xử, Marie Curie phải đối mặt với điều này vì là phụ nữ trong khoa học."
+      },
+      {
+        "type": "mcq",
+        "question": "How many Nobel Prizes did Marie Curie win according to the dialogue?",
+        "options": [
+          "One",
+          "Two",
+          "Three",
+          "Four"
+        ],
+        "correct": 1,
+        "explanation": "Marie Curie giành 2 giải Nobel: Vật lý (1903) và Hóa học (1911), là người duy nhất giành giải Nobel ở hai lĩnh vực khoa học khác nhau."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: 'Despite facing _____ as a woman in science, she never gave up on her dreams.'",
+        "options": [
+          "admiration",
+          "discrimination",
+          "dedication",
+          "inspiration"
+        ],
+        "correct": 1,
+        "explanation": "'Discrimination' (sự phân biệt đối xử) là từ đúng trong ngữ cảnh này."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'remarkable' mean?",
+        "options": [
+          "Bình thường",
+          "Xuất sắc, đáng chú ý",
+          "Tồi tệ",
+          "Nhàm chán"
+        ],
+        "correct": 1,
+        "explanation": "'Remarkable' nghĩa là xuất sắc, đáng chú ý, phi thường."
+      },
+      {
+        "type": "mcq",
+        "question": "What did Marie Curie's story inspire Mai to do?",
+        "options": [
+          "Become a scientist",
+          "Work hard and overcome obstacles",
+          "Travel to Poland",
+          "Write a biography"
+        ],
+        "correct": 1,
+        "explanation": "Mai nói: 'Her story really inspires me to work hard and overcome any obstacles in my life.'"
+      },
+      {
+        "type": "mcq",
+        "question": "Which word means 'tiếp tục cố gắng bất chấp khó khăn'?",
+        "options": [
+          "Perseverance",
+          "Discrimination",
+          "Remarkable",
+          "Inspire"
+        ],
+        "correct": 0,
+        "explanation": "'Perseverance' nghĩa là sự kiên trì, tiếp tục cố gắng mặc dù gặp khó khăn."
+      },
+      {
+        "type": "mcq",
+        "question": "Choose the correct word: 'She _____ me to work harder with her inspiring story.'",
+        "options": [
+          "admires",
+          "inspires",
+          "dedicates",
+          "overcomes"
+        ],
+        "correct": 1,
+        "explanation": "'Inspires' (truyền cảm hứng) là từ phù hợp nhất trong câu này."
+      },
+      {
+        "type": "mcq",
+        "question": "According to Nam, what changed the world of science forever?",
+        "options": [
+          "Marie Curie's perseverance and passion for knowledge",
+          "The Nobel Prize committee",
+          "Modern technology",
+          "Vietnamese education"
+        ],
+        "correct": 0,
+        "explanation": "Nam nói: 'Her perseverance and passion for knowledge changed the world of science forever.'"
+      }
+    ],
     "exercises": [
       {
         "id": "p1-ex1",

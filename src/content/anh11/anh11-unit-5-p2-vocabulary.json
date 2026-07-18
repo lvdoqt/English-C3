@@ -23,6 +23,128 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "What does 'legacy' mean?",
+        "options": [
+          "Tài sản",
+          "Di sản",
+          "Danh tiếng",
+          "Quyền lực"
+        ],
+        "correct": 1,
+        "explanation": "'Legacy' nghĩa là di sản, những gì để lại cho thế hệ sau."
+      },
+      {
+        "type": "mcq",
+        "question": "Which word means 'có tầm nhìn xa'?",
+        "options": [
+          "Visionary",
+          "Visible",
+          "Visual",
+          "Visitor"
+        ],
+        "correct": 0,
+        "explanation": "'Visionary' (tính từ) nghĩa là có tầm nhìn xa trông rộng."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: 'She made significant _____ to science.'",
+        "options": [
+          "contributions",
+          "contribute",
+          "contributing",
+          "contributor"
+        ],
+        "correct": 0,
+        "explanation": "'Contributions' (danh từ số nhiều) nghĩa là những đóng góp."
+      },
+      {
+        "type": "mcq",
+        "question": "What is a synonym of 'courageous'?",
+        "options": [
+          "Cowardly",
+          "Brave",
+          "Lazy",
+          "Weak"
+        ],
+        "correct": 1,
+        "explanation": "'Brave' là từ đồng nghĩa với 'courageous', nghĩa là dũng cảm."
+      },
+      {
+        "type": "mcq",
+        "question": "Which word describes a person who is first to do something?",
+        "options": [
+          "Follower",
+          "Pioneer",
+          "Beginner",
+          "Amateur"
+        ],
+        "correct": 1,
+        "explanation": "'Pioneer' nghĩa là người tiên phong, người đầu tiên làm điều gì đó."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: 'He was _____ to succeed despite many obstacles.'",
+        "options": [
+          "determined",
+          "determine",
+          "determination",
+          "determining"
+        ],
+        "correct": 0,
+        "explanation": "'Determined' (tính từ) nghĩa là quyết tâm."
+      },
+      {
+        "type": "mcq",
+        "question": "What is a 'biography'?",
+        "options": [
+          "A science textbook",
+          "A story of someone's life",
+          "A fictional novel",
+          "A dictionary"
+        ],
+        "correct": 1,
+        "explanation": "'Biography' là tiểu sử, câu chuyện về cuộc đời của một người."
+      },
+      {
+        "type": "mcq",
+        "question": "Which word is the opposite of 'influential'?",
+        "options": [
+          "Powerful",
+          "Unimportant",
+          "Famous",
+          "Popular"
+        ],
+        "correct": 1,
+        "explanation": "Trái nghĩa với 'influential' (có ảnh hưởng) là 'unimportant' (không quan trọng)."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: 'Her scientific _____ changed the world.'",
+        "options": [
+          "achievement",
+          "achieve",
+          "achieving",
+          "achieved"
+        ],
+        "correct": 0,
+        "explanation": "'Achievement' (danh từ) nghĩa là thành tựu, thành tích."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'struggle' mean as a noun?",
+        "options": [
+          "Sự dễ dàng",
+          "Sự đấu tranh, vật lộn",
+          "Sự thư giãn",
+          "Sự thành công"
+        ],
+        "correct": 1,
+        "explanation": "'Struggle' (danh từ) nghĩa là sự đấu tranh, cuộc chiến đấu."
+      }
+    ],
     "exercises": [
       {
         "id": "p2-ex1",

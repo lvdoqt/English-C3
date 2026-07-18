@@ -13,6 +13,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Which grammar structure should you use when talking about challenges in your presentation?",
+        "options": ["although/despite", "so...that", "because/since/as", "but/or"],
+        "correct": 0,
+        "explanation": "Use although/despite (concession) to talk about challenges (thử thách)."
+      },
+      {
+        "type": "mcq",
+        "question": "Which grammar structure should you use to explain reasons for your career choice?",
+        "options": ["although/despite", "so...that", "because/since/as", "but/or"],
+        "correct": 2,
+        "explanation": "Use because/since/as (reason) to explain why you chose this career."
+      },
+      {
+        "type": "mcq",
+        "question": "What is NOT a good presentation tip?",
+        "options": ["Speak clearly and confidently", "Avoid eye contact", "Use visuals", "Practice beforehand"],
+        "correct": 1,
+        "explanation": "Avoiding eye contact is not a good tip (tránh giao tiếp bằng mắt là không tốt)."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: '_____ I need to study hard, I'm determined to become a doctor.'",
+        "options": ["Although", "Despite", "Because", "So"],
+        "correct": 0,
+        "explanation": "Although + clause shows concession."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: 'I want to be a teacher _____ I love sharing knowledge.'",
+        "options": ["although", "despite", "because", "so"],
+        "correct": 2,
+        "explanation": "because + clause gives the reason (lý do)."
+      },
+      {
+        "type": "mcq",
+        "question": "What should your presentation include according to the lesson?",
+        "options": ["Introduction, reasons, requirements, challenges, and conclusion", "Only salary information", "Only job title", "Only personal hobbies"],
+        "correct": 0,
+        "explanation": "The presentation should include all five parts listed."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'make eye contact with the audience' mean?",
+        "options": ["Nhìn vào mắt khán giả", "Nói to", "Đứng im", "Cười"],
+        "correct": 0,
+        "explanation": "Make eye contact = giao tiếp bằng mắt với khán giả."
+      },
+      {
+        "type": "mcq",
+        "question": "Why should you practice your presentation beforehand?",
+        "options": ["To speak more confidently", "To make it longer", "To forget the content", "To confuse the audience"],
+        "correct": 0,
+        "explanation": "Practicing helps you speak clearly and confidently."
+      },
+      {
+        "type": "mcq",
+        "question": "What should you use to make your presentation more engaging?",
+        "options": ["Visuals like posters or slides", "Only text", "No materials", "Just your voice"],
+        "correct": 0,
+        "explanation": "Using visuals (hình ảnh trực quan) makes presentations more engaging."
+      },
+      {
+        "type": "mcq",
+        "question": "In the conclusion of your presentation, what should you talk about?",
+        "options": ["Why this career is your dream job", "How to apply for a job", "The salary details", "The company location"],
+        "correct": 0,
+        "explanation": "The conclusion should explain why this career is your dream job."
+      }
+    ],
     "exercises": [
       {
         "id": "proj-mcq1",

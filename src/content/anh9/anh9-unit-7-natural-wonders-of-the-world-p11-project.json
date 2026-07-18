@@ -13,6 +13,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "What should be on the front cover of a travel brochure?",
+        "options": ["A long paragraph", "The name of the wonder and a picture", "A list of hotels", "A map"],
+        "correct": 1,
+        "explanation": "Front cover should have the name and a picture to attract attention."
+      },
+      {
+        "type": "mcq",
+        "question": "Which section of a brochure describes what tourists can do?",
+        "options": ["Front cover", "Activities", "Travel tips", "Conclusion"],
+        "correct": 1,
+        "explanation": "The Activities section describes what tourists can do there."
+      },
+      {
+        "type": "mcq",
+        "question": "What is the purpose of the Travel Tips section?",
+        "options": ["To tell prices", "To suggest best time to visit and how to get there", "To describe food", "To show pictures"],
+        "correct": 1,
+        "explanation": "Travel tips include best time to visit and how to get there."
+      },
+      {
+        "type": "mcq",
+        "question": "Which of these is NOT a suitable section for a travel brochure?",
+        "options": ["Introduction", "Activities", "Personal diary", "Travel tips"],
+        "correct": 2,
+        "explanation": "A personal diary is not appropriate for a travel brochure."
+      },
+      {
+        "type": "mcq",
+        "question": "What should the Introduction section of a brochure include?",
+        "options": ["Location and why it's special", "A list of restaurants", "Hotel prices", "The writer's hobbies"],
+        "correct": 0,
+        "explanation": "The Introduction includes location, size, and why it's special."
+      },
+      {
+        "type": "mcq",
+        "question": "How many limestone islands does Ha Long Bay have in the sample brochure?",
+        "options": ["About 500", "Over 1,600", "About 3,000", "Exactly 2,000"],
+        "correct": 1,
+        "explanation": "Ha Long Bay has over 1,600 limestone islands and caves."
+      },
+      {
+        "type": "mcq",
+        "question": "What should the Conclusion of a brochure do?",
+        "options": ["List all activities", "Tell readers why they should visit", "Describe the weather", "Show the price"],
+        "correct": 1,
+        "explanation": "The Conclusion should explain why people should visit."
+      },
+      {
+        "type": "mcq",
+        "question": "When is the best time to visit Ha Long Bay?",
+        "options": ["Summer and winter", "Spring and autumn", "Only summer", "Only winter"],
+        "correct": 1,
+        "explanation": "Spring (March-May) and Autumn (September-November) are the best times."
+      },
+      {
+        "type": "mcq",
+        "question": "Which activity is NOT mentioned for Ha Long Bay in the sample brochure?",
+        "options": ["Boat cruise", "Skiing", "Exploring caves", "Enjoying seafood"],
+        "correct": 1,
+        "explanation": "Skiing is not possible in Ha Long Bay."
+      },
+      {
+        "type": "mcq",
+        "question": "What is the first step in creating a travel brochure according to the project?",
+        "options": ["Design the cover", "Choose a natural wonder", "Write the conclusion", "Take photos"],
+        "correct": 1,
+        "explanation": "Step 1 is to choose a natural wonder."
+      }
+    ],
     "exercises": [
       {
         "id": "proj-mcq1",

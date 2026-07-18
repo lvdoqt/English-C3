@@ -17,6 +17,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Which question is correct for asking about experiences?",
+        "options": ["Do you ever go to Paris?", "Have you ever been to Paris?", "Did you ever go to Paris?", "Will you ever go to Paris?"],
+        "correct": 1,
+        "explanation": "'Have you ever been to...?' là câu hỏi đúng về kinh nghiệm."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: 'I have never _____ Thai food.'",
+        "options": ["try", "tried", "trying", "tries"],
+        "correct": 1,
+        "explanation": "Sau 'have never' dùng V3/ed (tried)."
+      },
+      {
+        "type": "mcq",
+        "question": "Which response is correct for 'Have you ever been to Da Lat?'",
+        "options": ["Yes, I do.", "Yes, I have. It was wonderful!", "Yes, I was.", "Yes, I did."],
+        "correct": 1,
+        "explanation": "Câu trả lời đúng cho 'Have you ever...?' là 'Yes, I have.'"
+      },
+      {
+        "type": "mcq",
+        "question": "Which expression recommends something?",
+        "options": ["I have never...", "You should try it!", "Have you ever...?", "What was it like?"],
+        "correct": 1,
+        "explanation": "'You should try it!' được dùng để khuyên ai đó thử."
+      },
+      {
+        "type": "mcq",
+        "question": "What is the correct response to 'What was your trip like?'",
+        "options": ["It was amazing!", "I go there.", "I will go.", "I am going."],
+        "correct": 0,
+        "explanation": "'It was amazing!' là câu trả lời phù hợp."
+      },
+      {
+        "type": "mcq",
+        "question": "In the practice dialogue, Student B visited _____.",
+        "options": ["Vietnam", "Thailand", "Japan", "Korea"],
+        "correct": 1,
+        "explanation": "Student B has been to Thailand."
+      },
+      {
+        "type": "mcq",
+        "question": "Student B tried _____ in Thailand.",
+        "options": ["sushi", "Tom Yum soup and Pad Thai", "pho", "pizza"],
+        "correct": 1,
+        "explanation": "Student B ate Tom Yum soup and Pad Thai."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'What was it like?' ask about?",
+        "options": ["time", "description of an experience", "price", "location"],
+        "correct": 1,
+        "explanation": "'What was it like?' hỏi về mô tả trải nghiệm."
+      },
+      {
+        "type": "mcq",
+        "question": "I have never been to Thailand, but I'd _____ to go.",
+        "options": ["love", "hate", "refuse", "forget"],
+        "correct": 0,
+        "explanation": "'I'd love to go' = tôi rất muốn đi."
+      },
+      {
+        "type": "mcq",
+        "question": "Which expression shares an experience?",
+        "options": ["I have just come back from...", "I will go tomorrow", "I am studying", "I like pizza"],
+        "correct": 0,
+        "explanation": "'I have just come back from...' chia sẻ về trải nghiệm vừa qua."
+      }
+    ],
     "exercises": [
       {
         "id": "comm-mcq1",

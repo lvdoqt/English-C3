@@ -17,6 +17,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "The word 'destination' has stress on which syllable?",
+        "options": ["First", "Second", "Third", "Fourth"],
+        "correct": 2,
+        "explanation": "destination → des.ti.NA.tion, trọng âm rơi vào âm tiết thứ ba."
+      },
+      {
+        "type": "mcq",
+        "question": "Which word means 'đặt trước'?",
+        "options": ["reservation", "destination", "itinerary", "attraction"],
+        "correct": 0,
+        "explanation": "reservation = đặt trước (phòng, vé...)."
+      },
+      {
+        "type": "mcq",
+        "question": "Which of these words has the stress on the second syllable?",
+        "options": ["destination", "attraction", "photography", "itinerary"],
+        "correct": 1,
+        "explanation": "attraction → at.TRAC.tion, trọng âm rơi vào âm tiết thứ hai."
+      },
+      {
+        "type": "mcq",
+        "question": "A 'guide' is a person who _____.",
+        "options": ["drives a taxi", "shows tourists around", "cooks food", "sells tickets"],
+        "correct": 1,
+        "explanation": "guide = hướng dẫn viên du lịch."
+      },
+      {
+        "type": "mcq",
+        "question": "What does 'transfer' mean in tourism?",
+        "options": ["xe đưa đón", "chuyến bay", "phòng nghỉ", "vé tham quan"],
+        "correct": 0,
+        "explanation": "transfer = dịch vụ đưa đón (sân bay ↔ khách sạn)."
+      },
+      {
+        "type": "mcq",
+        "question": "Words ending with '-tion' usually have stress on the _____ syllable from the end.",
+        "options": ["first", "second", "third", "last"],
+        "correct": 1,
+        "explanation": "Hậu tố -tion: trọng âm rơi vào âm tiết liền trước nó (second from the end)."
+      },
+      {
+        "type": "mcq",
+        "question": "Which word means 'khởi hành'?",
+        "options": ["departure", "arrival", "transfer", "booking"],
+        "correct": 0,
+        "explanation": "departure = khởi hành (departure lounge, departure time)."
+      },
+      {
+        "type": "mcq",
+        "question": "Which word has the stress pattern oOo (weak-STRONG-weak)?",
+        "options": ["tourist", "hotel", "travel", "cruise"],
+        "correct": 1,
+        "explanation": "hotel → ho.TEL, trọng âm rơi vào âm tiết thứ hai."
+      },
+      {
+        "type": "mcq",
+        "question": "'Check-in' is the process of _____.",
+        "options": ["paying the bill", "registering at a hotel", "leaving the hotel", "booking a tour"],
+        "correct": 1,
+        "explanation": "check-in = làm thủ tục nhận phòng (khách sạn) / làm thủ tục (sân bay)."
+      },
+      {
+        "type": "mcq",
+        "question": "The word 'photography' has stress on which syllable?",
+        "options": ["First", "Second", "Third", "Fourth"],
+        "correct": 1,
+        "explanation": "photography → pho.TOG.ra.phy, trọng âm rơi vào âm tiết thứ hai."
+      }
+    ],
     "exercises": [
       {
         "id": "vp-mcq1",

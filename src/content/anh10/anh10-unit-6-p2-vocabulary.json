@@ -23,6 +23,128 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Từ 'achievement' có nghĩa là gì?",
+        "options": [
+          "Thất bại",
+          "Thành tựu",
+          "Khởi đầu",
+          "Khó khăn"
+        ],
+        "correct": 1,
+        "explanation": "'Achievement' là thành tựu, điều đạt được sau quá trình nỗ lực."
+      },
+      {
+        "type": "mcq",
+        "question": "Người 'pioneer' trong một lĩnh vực là người như thế nào?",
+        "options": [
+          "Người đi sau",
+          "Người tiên phong",
+          "Người bắt chước",
+          "Người thất bại"
+        ],
+        "correct": 1,
+        "explanation": "'Pioneer' là người tiên phong, người đầu tiên khám phá hoặc tiến hành điều gì đó."
+      },
+      {
+        "type": "mcq",
+        "question": "Từ nào đồng nghĩa với 'determined'?",
+        "options": [
+          "Hesitant",
+          "Resolute",
+          "Careless",
+          "Indifferent"
+        ],
+        "correct": 1,
+        "explanation": "'Determined' (quyết tâm) đồng nghĩa với 'resolute' (kiên quyết)."
+      },
+      {
+        "type": "mcq",
+        "question": "Từ 'legacy' chỉ điều gì?",
+        "options": [
+          "Tài sản hiện tại",
+          "Di sản để lại",
+          "Kế hoạch tương lai",
+          "Công việc hàng ngày"
+        ],
+        "correct": 1,
+        "explanation": "'Legacy' là di sản, những gì một người để lại cho thế hệ sau."
+      },
+      {
+        "type": "mcq",
+        "question": "Hoàn thành câu: 'She _____ her life to helping the poor.'",
+        "options": [
+          "devoted",
+          "devote",
+          "devoting",
+          "devotes"
+        ],
+        "correct": 0,
+        "explanation": "'Devoted' (quá khứ của devote) có nghĩa là cống hiến, tận tụy. Câu đúng: 'She devoted her life to helping the poor.'"
+      },
+      {
+        "type": "mcq",
+        "question": "Từ 'visionary' mô tả người có đặc điểm gì?",
+        "options": [
+          "Thiếu tầm nhìn",
+          "Có tầm nhìn xa",
+          "Bảo thủ",
+          "Lười biếng"
+        ],
+        "correct": 1,
+        "explanation": "'Visionary' là người có tầm nhìn xa, có khả năng dự đoán và hoạch định tương lai."
+      },
+      {
+        "type": "mcq",
+        "question": "Từ nào sau đây trái nghĩa với 'courageous'?",
+        "options": [
+          "Brave",
+          "Cowardly",
+          "Bold",
+          "Fearless"
+        ],
+        "correct": 1,
+        "explanation": "'Courageous' (dũng cảm) trái nghĩa với 'cowardly' (hèn nhát)."
+      },
+      {
+        "type": "mcq",
+        "question": "Hoàn thành câu: 'He made significant _____ to the field of education.'",
+        "options": [
+          "contribute",
+          "contributions",
+          "contributing",
+          "contributor"
+        ],
+        "correct": 1,
+        "explanation": "'Contributions' (danh từ số nhiều) - những đóng góp. Make contributions to = đóng góp cho."
+      },
+      {
+        "type": "mcq",
+        "question": "Từ 'biography' dùng để chỉ điều gì?",
+        "options": [
+          "Tự truyện",
+          "Tiểu sử",
+          "Sách giáo khoa",
+          "Từ điển"
+        ],
+        "correct": 1,
+        "explanation": "'Biography' là tiểu sử, câu chuyện về cuộc đời của một người do người khác viết."
+      },
+      {
+        "type": "mcq",
+        "question": "Từ nào sau đây chỉ người có ảnh hưởng lớn đến người khác?",
+        "options": [
+          "influence",
+          "influential",
+          "influenza",
+          "inflowing"
+        ],
+        "correct": 1,
+        "explanation": "'Influential' (tính từ) có nghĩa là có ảnh hưởng lớn, tác động mạnh đến người khác."
+      }
+    ],
     "exercises": [
       {
         "id": "p2-ex1",

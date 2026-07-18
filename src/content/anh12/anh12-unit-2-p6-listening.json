@@ -15,6 +15,18 @@
         }
       ]
     },
+    "practice": [
+      {"type":"mcq","question":"Steve Jobs was the co-founder of:","options":["Microsoft","Apple Inc.","Amazon","Facebook"],"correct":1,"explanation":"Steve Jobs là đồng sáng lập của Apple Inc."},
+      {"type":"mcq","question":"Which listening strategy involves predicting what you will hear?","options":["Taking notes","Predicting content","Ignoring difficult words","Translating everything"],"correct":1,"explanation":"Dự đoán nội dung (predicting content) giúp cải thiện kỹ năng nghe."},
+      {"type":"mcq","question":"Steve Jobs was adopted by:","options":["A wealthy family","Paul and Clara Jobs","His grandparents","A school teacher"],"correct":1,"explanation":"Steve Jobs được Paul và Clara Jobs nhận nuôi."},
+      {"type":"mcq","question":"What should you do actively while listening to a lecture?","options":["Sleep","Take notes","Talk to friends","Look at your phone"],"correct":1,"explanation":"Ghi chú (note-taking) là chiến lược nghe hiệu quả."},
+      {"type":"mcq","question":"Steve Jobs dropped out of:","options":["High school","Reed College","Stanford University","MIT"],"correct":1,"explanation":"Steve Jobs bỏ học tại Reed College."},
+      {"type":"mcq","question":"Which is an effective listening strategy?","options":["Listening for every single word","Listening for main ideas and key details","Only listening to the beginning","Ignoring the speaker"],"correct":1,"explanation":"Nghe ý chính và chi tiết quan trọng là chiến lược hiệu quả."},
+      {"type":"mcq","question":"What company did Steve Jobs found after leaving Apple?","options":["Microsoft","NeXT","Google","Tesla"],"correct":1,"explanation":"Steve Jobs thành lập NeXT sau khi rời Apple."},
+      {"type":"mcq","question":"'Listening for specific information' is also known as:","options":["Skimming","Scanning (in listening)","Translating","Summarizing"],"correct":1,"explanation":"Nghe thông tin cụ thể tương tự scanning trong đọc hiểu."},
+      {"type":"mcq","question":"Steve Jobs' famous 'Stay Hungry, Stay Foolish' speech was at:","options":["Harvard","Stanford","Oxford","Cambridge"],"correct":1,"explanation":"Bài phát biểu nổi tiếng của Steve Jobs tại Stanford năm 2005."},
+      {"type":"mcq","question":"The best way to improve listening skills is:","options":["Only reading books","Regular practice with various materials","Watching only subtitled videos","Avoiding difficult content"],"correct":1,"explanation":"Luyện tập thường xuyên với nhiều tài liệu khác nhau là cách tốt nhất."}
+    ],
     "exercises": [
       {
         "id": "p6-ex1",

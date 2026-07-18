@@ -13,6 +13,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "Direct: 'Do you know the way to the cave?' → He asked me _____ I knew the way to the cave.",
+        "options": ["that", "if", "what", "where"],
+        "correct": 1,
+        "explanation": "Yes/No questions use 'if' or 'whether' in reported speech."
+      },
+      {
+        "type": "mcq",
+        "question": "Direct: 'Is it far from here?' → She asked if it _____ far from _____.",
+        "options": ["is / here", "was / there", "were / here", "has been / there"],
+        "correct": 1,
+        "explanation": "is → was; here → there trong câu tường thuật."
+      },
+      {
+        "type": "mcq",
+        "question": "Direct: 'Have you ever been to a national park?' → He asked if I _____ ever _____ to a national park.",
+        "options": ["have / been", "had / been", "was / going", "did / go"],
+        "correct": 1,
+        "explanation": "Present Perfect → Past Perfect: have been → had been."
+      },
+      {
+        "type": "mcq",
+        "question": "In reported speech, 'these' changes to _____.",
+        "options": ["those", "this", "them", "that"],
+        "correct": 0,
+        "explanation": "these → those trong câu tường thuật."
+      },
+      {
+        "type": "mcq",
+        "question": "Direct: 'Are you tired after the hike?' → She asked me if I _____ tired after the hike.",
+        "options": ["am", "was", "were", "have been"],
+        "correct": 1,
+        "explanation": "Present Simple → Past Simple: Are you → I was."
+      },
+      {
+        "type": "mcq",
+        "question": "Which is the correct reported version of: 'Do you like camping?'",
+        "options": ["He asked if I liked camping.", "He asked if do you like camping.", "He asked that I liked camping.", "He asked if did I like camping."],
+        "correct": 0,
+        "explanation": "Không đảo ngữ: if + S + liked (không phải if did I like)."
+      },
+      {
+        "type": "mcq",
+        "question": "Direct: 'Does the tour include meals?' → He asked if the tour _____ meals.",
+        "options": ["includes", "included", "including", "has included"],
+        "correct": 1,
+        "explanation": "Present Simple → Past Simple: Does include → included."
+      },
+      {
+        "type": "mcq",
+        "question": "In reported speech, 'tomorrow' changes to _____.",
+        "options": ["the day before", "the next day", "that day", "today"],
+        "correct": 1,
+        "explanation": "tomorrow → the next day / the following day."
+      },
+      {
+        "type": "mcq",
+        "question": "Direct: 'Can we take photos inside the cave?' → He asked if they _____ take photos inside the cave.",
+        "options": ["can", "could", "will", "would"],
+        "correct": 1,
+        "explanation": "Can → Could trong câu tường thuật."
+      },
+      {
+        "type": "mcq",
+        "question": "Which part is WRONG in: 'She asked if was I going to Ha Long Bay'?",
+        "options": ["asked", "if", "was I", "going"],
+        "correct": 2,
+        "explanation": "Sai trật tự từ: Phải là 'if I was going', không đảo 'was' lên trước chủ ngữ."
+      }
+    ],
     "exercises": [
       {
         "id": "acl2-mcq1",

@@ -17,6 +17,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "A _____ treats patients and prescribes medicine.",
+        "options": ["doctor", "engineer", "lawyer", "pilot"],
+        "correct": 0,
+        "explanation": "doctor = bác sĩ, treats patients và kê đơn thuốc."
+      },
+      {
+        "type": "mcq",
+        "question": "_____ means working well with others to achieve a common goal.",
+        "options": ["Teamwork", "Leadership", "Creativity", "Punctuality"],
+        "correct": 0,
+        "explanation": "Teamwork = làm việc nhóm, working well with others."
+      },
+      {
+        "type": "mcq",
+        "question": "The money you receive for your work every month is your _____.",
+        "options": ["salary", "price", "degree", "promotion"],
+        "correct": 0,
+        "explanation": "salary = tiền lương, money you receive for your work."
+      },
+      {
+        "type": "mcq",
+        "question": "A person who designs buildings and supervises construction is an _____.",
+        "options": ["architect", "engineer", "designer", "manager"],
+        "correct": 0,
+        "explanation": "architect = kiến trúc sư, designs buildings."
+      },
+      {
+        "type": "mcq",
+        "question": "_____ is the ability to guide and direct a group of people.",
+        "options": ["Leadership", "Teamwork", "Communication", "Problem-solving"],
+        "correct": 0,
+        "explanation": "Leadership = khả năng lãnh đạo, ability to guide others."
+      },
+      {
+        "type": "mcq",
+        "question": "A _____ is a qualification awarded by a university after completing a course of study.",
+        "options": ["degree", "diploma", "certificate", "salary"],
+        "correct": 0,
+        "explanation": "degree = bằng cấp đại học, awarded by a university."
+      },
+      {
+        "type": "mcq",
+        "question": "A _____ designs, builds, or maintains engines, machines, or structures.",
+        "options": ["engineer", "doctor", "teacher", "chef"],
+        "correct": 0,
+        "explanation": "engineer = kỹ sư, designs and builds systems."
+      },
+      {
+        "type": "mcq",
+        "question": "_____ is the exchange of information, ideas, or feelings between people.",
+        "options": ["Communication", "Transportation", "Competition", "Construction"],
+        "correct": 0,
+        "explanation": "Communication = giao tiếp, exchange of information."
+      },
+      {
+        "type": "mcq",
+        "question": "A _____ is an official document showing that you have completed a course or training.",
+        "options": ["diploma", "degree", "salary", "promotion"],
+        "correct": 0,
+        "explanation": "diploma = văn bằng/chứng chỉ, official document of completion."
+      },
+      {
+        "type": "mcq",
+        "question": "_____ is the skill of finding solutions to difficult or complex issues.",
+        "options": ["Problem-solving", "Teamwork", "Leadership", "Creativity"],
+        "correct": 0,
+        "explanation": "Problem-solving = giải quyết vấn đề, finding solutions to issues."
+      }
+    ],
     "exercises": [
       {
         "id": "v-mcq1",

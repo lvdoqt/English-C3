@@ -30,6 +30,78 @@
         }
       ]
     },
+    "practice": [
+      {
+        "type": "mcq",
+        "question": "What tense is most commonly used in writing a biography?",
+        "options": ["Present Simple", "Past Simple", "Future Simple", "Present Perfect"],
+        "correct": 1,
+        "explanation": "Past Simple (thì quá khứ đơn) thường dùng để viết tiểu sử vì kể về sự kiện đã xảy ra."
+      },
+      {
+        "type": "mcq",
+        "question": "How should a biography be structured?",
+        "options": ["Random order", "Chronological order", "Reverse order", "Alphabetical order"],
+        "correct": 1,
+        "explanation": "Tiểu sử nên được viết theo trình tự thời gian (chronological order)."
+      },
+      {
+        "type": "mcq",
+        "question": "Which linking word is used to show time sequence?",
+        "options": ["however", "after that", "therefore", "but"],
+        "correct": 1,
+        "explanation": "'After that' (sau đó) là linking word chỉ trình tự thời gian."
+      },
+      {
+        "type": "mcq",
+        "question": "Choose the correct sentence: 'Marie Curie _____ (born) in 1867.'",
+        "options": ["is born", "was born", "has been born", "had been born"],
+        "correct": 1,
+        "explanation": "'Was born' (Past Simple, thể bị động) đúng khi nói về năm sinh."
+      },
+      {
+        "type": "mcq",
+        "question": "What should the introduction of a biography include?",
+        "options": ["Conclusion", "Basic information about the person", "Detailed events", "Future predictions"],
+        "correct": 1,
+        "explanation": "Mở bài tiểu sử nên giới thiệu thông tin cơ bản về người đó."
+      },
+      {
+        "type": "mcq",
+        "question": "Which linking word shows contrast in a biography?",
+        "options": ["and", "also", "however", "then"],
+        "correct": 2,
+        "explanation": "'However' (tuy nhiên) dùng để chỉ sự tương phản trong bài viết."
+      },
+      {
+        "type": "mcq",
+        "question": "Complete: 'Steve Jobs _____ (co-found) Apple in 1976.'",
+        "options": ["co-founded", "co-founds", "co-founding", "will co-found"],
+        "correct": 0,
+        "explanation": "'Co-founded' (Past Simple) đúng vì sự kiện đã xảy ra trong quá khứ."
+      },
+      {
+        "type": "mcq",
+        "question": "What is NOT typically included in a biography?",
+        "options": ["Birth date", "Major achievements", "Fictional stories", "Death date"],
+        "correct": 2,
+        "explanation": "Tiểu sử là câu chuyện có thật, không bao gồm các câu chuyện hư cấu."
+      },
+      {
+        "type": "mcq",
+        "question": "Which linking word is used to add information?",
+        "options": ["however", "in addition", "therefore", "because"],
+        "correct": 1,
+        "explanation": "'In addition' (thêm vào đó) dùng để bổ sung thông tin."
+      },
+      {
+        "type": "mcq",
+        "question": "Choose the correct sentence: 'Nelson Mandela _____ (spend) 27 years in prison.'",
+        "options": ["spends", "spent", "was spending", "has spent"],
+        "correct": 1,
+        "explanation": "'Spent' (Past Simple) đúng vì sự kiện đã kết thúc trong quá khứ."
+      }
+    ],
     "exercises": [
       {
         "id": "writing-ex1",
