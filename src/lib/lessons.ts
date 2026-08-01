@@ -123,6 +123,40 @@ export interface Grade {
 
 const CONTENT_DIR = path.join(process.cwd(), 'src', 'content');
 
+// --- Build/read cache -------------------------------------------------------
+// getAllLessons() is called once per generated page (1400+ pages). Without a
+// cache it re-reads and re-parses every JSON file on each call, making builds
+// very slow. We cache the parsed result and only reload when any content file
+// mtime changes (safe for dev hot-reload too).
+let cachedLessons: { version: string; data: Lesson[] } | null = null;
+
+function computeContentVersion(): string {
+  let maxMtime = 0;
+  const walk = (dir: string) => {
+    let list: string[] = [];
+    try {
+      list = fs.readdirSync(dir);
+    } catch {
+      return;
+    }
+    for (const file of list) {
+      const filePath = path.join(dir, file);
+      try {
+        const stat = fs.statSync(filePath);
+        if (stat.isDirectory()) {
+          walk(filePath);
+        } else if (stat.mtimeMs > maxMtime) {
+          maxMtime = stat.mtimeMs;
+        }
+      } catch {
+        // ignore unreadable files
+      }
+    }
+  };
+  walk(CONTENT_DIR);
+  return String(maxMtime);
+}
+
 export function getSubjects(): Subject[] {
   try {
     const data = fs.readFileSync(path.join(CONTENT_DIR, 'subjects.json'), 'utf-8');
@@ -165,6 +199,17 @@ function getFilesRecursively(dir: string): string[] {
 }
 
 export function getAllLessons(): Lesson[] {
+  const version = computeContentVersion();
+  if (cachedLessons && cachedLessons.version === version) {
+    // Return a shallow copy so callers that re-sort (e.g. getLatestLessons)
+    // cannot mutate the cached ordering.
+    return cachedLessons.data.map(l => ({ ...l }));
+  }
+  cachedLessons = { version, data: loadAllLessons() };
+  return cachedLessons.data.map(l => ({ ...l }));
+}
+
+function loadAllLessons(): Lesson[] {
   const files = getFilesRecursively(CONTENT_DIR);
   const allLessons: Lesson[] = [];
   const subjects = getSubjects();

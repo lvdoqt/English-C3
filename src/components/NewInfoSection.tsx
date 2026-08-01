@@ -35,7 +35,7 @@ export default function NewInfoSection({ latestLessons }: NewInfoSectionProps) {
                             </h3>
                         </div>
                         <a
-                            href="/lessons"
+                            href={`${import.meta.env.BASE_URL}lessons`}
                             className="flex items-center gap-1 text-sm font-semibold text-violet-600 dark:text-violet-400 hover:text-violet-700 dark:hover:text-violet-300 transition-colors group"
                         >
                             Xem tất cả bài học
@@ -49,7 +49,7 @@ export default function NewInfoSection({ latestLessons }: NewInfoSectionProps) {
                         {latestLessons.map((lesson, idx) => (
                             <a
                                 key={lesson.id}
-                                href={`/lessons/${lesson.id}`}
+                                href={`${import.meta.env.BASE_URL}lessons/${lesson.subject_slug}-${lesson.conf_grade}/${lesson.id}`}
                                 className="group flex gap-4 items-start p-4 bg-white dark:bg-gray-800 hover:bg-violet-50 dark:hover:bg-violet-900/20 rounded-2xl border border-gray-100 dark:border-gray-700 hover:border-violet-200 dark:hover:border-violet-700 shadow-sm hover:shadow-md transition-all duration-200"
                             >
                                 {lesson.thumbnail_url ? (

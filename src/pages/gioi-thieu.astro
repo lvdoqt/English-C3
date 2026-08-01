@@ -1,5 +1,6 @@
 ---
 import Layout from '@/layouts/Layout.astro';
+const base = import.meta.env.BASE_URL;
 ---
 
 <Layout title="Giới thiệu - Học Tiếng Anh">
@@ -87,7 +88,7 @@ import Layout from '@/layouts/Layout.astro';
         <div class="bg-gradient-to-r from-blue-600 to-indigo-600 text-white p-8 rounded-2xl mt-8">
           <h3 class="text-2xl font-bold mb-4">Hãy bắt đầu hành trình học tập cùng chúng tôi!</h3>
           <p class="mb-6">Khám phá hàng trăm bài học chất lượng cao, được thiết kế đặc biệt cho học sinh Việt Nam.</p>
-          <a href="/lessons/tieng-anh-12" class="inline-block bg-white text-blue-600 font-bold px-6 py-3 rounded-lg hover:bg-gray-100 transition-colors">
+          <a href={`${base}lessons/tieng-anh-12`} class="inline-block bg-white text-blue-600 font-bold px-6 py-3 rounded-lg hover:bg-gray-100 transition-colors">
             Bắt đầu học ngay →
           </a>
         </div>

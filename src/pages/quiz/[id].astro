@@ -11,6 +11,7 @@ export async function getStaticPaths() {
 }
 
 const { lesson } = Astro.props;
+const base = import.meta.env.BASE_URL;
 
 // Check if lesson has exercises
 const hasExercises = lesson.content?.exercises && lesson.content.exercises.length > 0;
@@ -20,7 +21,7 @@ const hasExercises = lesson.content?.exercises && lesson.content.exercises.lengt
   <div class="bg-gradient-to-r from-green-500 to-teal-600 text-white py-12">
     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex items-center mb-4">
-        <a href={`/lessons/${lesson.id}`} class="text-white hover:underline flex items-center">
+        <a href={`${base}lessons/${lesson.subject_slug}-${lesson.conf_grade}/${lesson.id}`} class="text-white hover:underline flex items-center">
           ← Quay lại bài học
         </a>
       </div>
@@ -81,7 +82,7 @@ const hasExercises = lesson.content?.exercises && lesson.content.exercises.lengt
                 🔄 Làm lại
               </button>
               <a
-                href={`/lessons/${lesson.id}`}
+                href={`${base}lessons/${lesson.subject_slug}-${lesson.conf_grade}/${lesson.id}`}
                 class="bg-gray-600 hover:bg-gray-700 text-white font-bold py-3 px-8 rounded-lg shadow-lg transition-all transform hover:scale-105 inline-block"
               >
                 📚 Học lại
