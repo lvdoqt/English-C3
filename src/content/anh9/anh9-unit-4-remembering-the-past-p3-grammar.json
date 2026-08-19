@@ -1,220 +1,59 @@
 {
   "content": {
+    "practice_heading": "Thực hành ngữ pháp Unit 4",
+    "exercises_heading": "Tự luyện",
     "theory": {
-      "title": "Ngữ pháp Unit 4: Remembering the Past",
+      "title": "Ngữ pháp & Phát âm Unit 4: Remembering the Past",
       "sections": [
         {
-          "heading": "A. Past Continuous (Quá khứ tiếp diễn)",
-          "content": "<div class='bg-blue-50 dark:bg-blue-900/20 p-4 rounded-lg'><p><strong>1. Cấu trúc:</strong></p><ul class='list-disc pl-5 space-y-2'><li><strong>Khẳng định:</strong> S + was/were + V-ing</li><li>Ex: I <strong>was studying</strong> at 8 p.m. yesterday.</li><li><strong>Phủ định:</strong> S + was/were + not + V-ing</li><li>Ex: She <strong>wasn't watching</strong> TV.</li><li><strong>Nghi vấn:</strong> Was/Were + S + V-ing?</li><li>Ex: <strong>Were you sleeping</strong> at that time?</li></ul></div><div class='bg-blue-50 dark:bg-blue-900/20 p-4 rounded-lg mt-3'><p><strong>2. Cách dùng:</strong></p><ul class='list-disc pl-5 space-y-2'><li><strong>Hành động đang xảy ra tại thời điểm cụ thể trong quá khứ</strong></li><li>Ex: At 9 p.m. last night, I <strong>was doing</strong> homework.</li><li><strong>Hai hành động đang xảy ra song song</strong></li><li>Ex: While I <strong>was cooking</strong>, she <strong>was cleaning</strong>.</li><li><strong>Hành động đang xảy ra thì bị hành động khác xen vào</strong></li><li>Ex: I <strong>was watching</strong> TV when he <strong>called</strong>.</li></ul></div><div class='bg-green-50 dark:bg-green-900/20 p-4 rounded-lg mt-3'><p><strong>3. Dấu hiệu nhận biết:</strong></p><ul class='list-disc pl-5 space-y-2'><li>at + giờ + thời gian quá khứ (at 8 p.m. yesterday)</li><li>at this time last + thời gian</li><li>when, while, as</li></ul></div>"
+          "heading": "1. Past Continuous Tense (Thì quá khứ tiếp diễn)",
+          "content": "<p class='mb-2'>Diễn tả hành động đang diễn ra tại một thời điểm xác định trong quá khứ hoặc một hành động đang diễn ra thì hành động khác chen vào (kết hợp với <em>When / While</em>).</p><div class='bg-blue-50 dark:bg-blue-900/20 border border-blue-200 dark:border-blue-700 p-4 rounded-xl my-3 text-sm space-y-2'><p><strong>Cấu trúc:</strong> <code>S + was / were + V-ing</code></p><p><em>Ex: At 8 p.m. yesterday, I <strong>was listening</strong> to my grandmother's folk tales.</em></p><p><em>Ex: When we <strong>were walking</strong> home, it <strong>started</strong> to rain.</em> (Hành động đang xảy ra dùng Quá khứ tiếp diễn, hành động chen vào dùng Quá khứ đơn).</p></div>"
         },
         {
-          "heading": "B. Wish + Past Simple (Ước trong hiện tại)",
-          "content": "<div class='bg-purple-50 dark:bg-purple-900/20 p-4 rounded-lg'><p><strong>1. Cấu trúc:</strong></p><ul class='list-disc pl-5 space-y-2'><li>S + wish(es) + S + V (past simple)</li><li>S + wish(es) + S + were (not) + ...</li></ul><p><strong>2. Cách dùng:</strong></p><ul class='list-disc pl-5 space-y-2'><li><strong>Ước điều không có thật ở hiện tại</strong></li><li>Ex: I <strong>wish</strong> I <strong>had</strong> a car. (Thực tế: I don't have a car.)</li><li>Ex: She <strong>wishes</strong> she <strong>were</strong> taller. (Thực tế: She isn't tall.)</li><li>Ex: I <strong>wish</strong> I <strong>could</strong> fly. (Thực tế: I can't fly.)</li></ul></div>"
+          "heading": "2. Wish + Past Simple (Câu ước ở hiện tại)",
+          "content": "<p class='mb-2'>Dùng để diễn tả một mong ước trái ngược với thực tế ở hiện tại.</p><div class='bg-amber-50 dark:bg-amber-900/20 border border-amber-200 dark:border-amber-700 p-4 rounded-xl my-3 text-sm space-y-2'><p><strong>Cấu trúc:</strong> <code>S + wish(es) + (that) + S + V2 / V-ed (dạng quá khứ)</code></p><p><em>Lưu ý: Động từ 'be' dùng <strong>were</strong> cho tất cả các ngôi chủ ngữ.</em></p><p><em>Ex: I <strong>wish</strong> I <strong>lived</strong> near an ancient craft village.</em> (Thực tế: I don't live near a craft village).</p><p><em>Ex: He <strong>wishes</strong> he <strong>were</strong> taller.</em></p></div>"
+        },
+        {
+          "heading": "3. Pronunciation: Stress in words ending in -ion, -ic, -ity",
+          "content": "<div class='bg-emerald-50 dark:bg-emerald-900/20 p-4 rounded-xl text-sm space-y-1'><p>Trọng âm luôn rơi vào âm tiết <strong>ngay trước</strong> các đuôi này:</p><ul><li><code>-ion</code>: tra.di.<strong>ti.on</strong> ➜ traˈdi.tion, e.du.<strong>ca.ti.on</strong> ➜ ed.uˈca.tion</li><li><code>-ic</code>: his.to.<strong>ric</strong> ➜ hisˈto.ric</li><li><code>-ity</code>: a.bi.li.<strong>ty</strong> ➜ aˈbi.li.ty, e.qua.li.<strong>ty</strong> ➜ eˈqua.li.ty</li></ul></div>"
         }
       ]
     },
     "practice": [
       {
         "type": "mcq",
-        "question": "I ______ dinner when you called.",
-        "options": ["have", "had", "was having", "am having"],
-        "correct": 2,
-        "explanation": "Past continuous + when + past simple."
+        "question": "While my grandfather _____ old stories, we were sitting around the fireplace.",
+        "options": ["was telling", "is telling", "tells", "has told"],
+        "correct": 0,
+        "explanation": "Thì quá khứ tiếp diễn với 'while': 'was telling'."
       },
       {
         "type": "mcq",
-        "question": "While I ______, my brother was playing games.",
-        "options": ["study", "studied", "was studying", "am studying"],
-        "correct": 2,
-        "explanation": "While + past continuous (song song)."
+        "question": "When the teacher walked into the classroom yesterday, the students _____ about past traditions.",
+        "options": ["were discussing", "discussed", "are discussing", "discuss"],
+        "correct": 0,
+        "explanation": "Hành động đang diễn ra trong quá khứ khi hành động khác chen vào: 'were discussing'."
       },
       {
         "type": "mcq",
-        "question": "At 7 p.m. yesterday, they ______ football.",
-        "options": ["play", "played", "were playing", "are playing"],
-        "correct": 2,
-        "explanation": "At + thời điểm cụ thể → past continuous."
+        "question": "I wish my village _____ more historic buildings to visit.",
+        "options": ["had", "has", "will have", "have"],
+        "correct": 0,
+        "explanation": "Câu ước ở hiện tại 'Wish + S + V2/ed' ➜ 'had'."
       },
       {
         "type": "mcq",
-        "question": "She wishes she ______ taller.",
-        "options": ["is", "was", "were", "be"],
-        "correct": 2,
-        "explanation": "wish + were (tất cả ngôi)."
+        "question": "Phong wishes he _____ lived in the 19th century.",
+        "options": ["were", "is", "was", "be"],
+        "correct": 0,
+        "explanation": "Với động từ to be trong câu ước hiện tại, chuẩn dùng 'were' cho tất cả chủ ngữ."
       },
       {
         "type": "mcq",
-        "question": "I wish I ______ fly.",
-        "options": ["can", "could", "will", "would"],
-        "correct": 1,
-        "explanation": "wish + could (can → could)."
-      },
-      {
-        "type": "mcq",
-        "question": "When the teacher ______, the students were talking.",
-        "options": ["arrives", "arrived", "was arriving", "arrive"],
-        "correct": 1,
-        "explanation": "When + past simple (hành động xen vào)."
-      },
-      {
-        "type": "mcq",
-        "question": "I wish I ______ more free time.",
-        "options": ["have", "has", "had", "having"],
-        "correct": 2,
-        "explanation": "wish + past simple (had)."
-      },
-      {
-        "type": "mcq",
-        "question": "They ______ when it started to rain.",
-        "options": ["play", "were playing", "are playing", "will play"],
-        "correct": 1,
-        "explanation": "Past continuous + when + past simple."
-      },
-      {
-        "type": "mcq",
-        "question": "He wishes he ______ speak English well.",
-        "options": ["can", "could", "will", "would"],
-        "correct": 1,
-        "explanation": "wish + could."
-      },
-      {
-        "type": "mcq",
-        "question": "While my mum ______, my dad was reading.",
-        "options": ["cooks", "cooked", "was cooking", "is cooking"],
-        "correct": 2,
-        "explanation": "While + past continuous (song song)."
-      }
-    ],
-    "exercises": [
-      {
-        "id": "gr-mcq1",
-        "type": "mcq",
-        "question": "I ______ at 8 p.m. yesterday.",
-        "options": [
-          "study",
-          "studied",
-          "was studying",
-          "am studying"
-        ],
-        "correct": 2,
-        "explanation": "Thời điểm cụ thể trong quá khứ → past continuous."
-      },
-      {
-        "id": "gr-mcq2",
-        "type": "mcq",
-        "question": "While I ______, she was cleaning.",
-        "options": [
-          "cook",
-          "cooked",
-          "was cooking",
-          "am cooking"
-        ],
-        "correct": 2,
-        "explanation": "While + past continuous (song song)."
-      },
-      {
-        "id": "gr-mcq3",
-        "type": "mcq",
-        "question": "I ______ TV when he called.",
-        "options": [
-          "watch",
-          "watched",
-          "was watching",
-          "am watching"
-        ],
-        "correct": 2,
-        "explanation": "Past continuous + when + past simple."
-      },
-      {
-        "id": "gr-mcq4",
-        "type": "mcq",
-        "question": "I wish I ______ a car.",
-        "options": [
-          "have",
-          "has",
-          "had",
-          "having"
-        ],
-        "correct": 2,
-        "explanation": "wish + past simple (had)."
-      },
-      {
-        "id": "gr-mcq5",
-        "type": "mcq",
-        "question": "She wishes she ______ taller.",
-        "options": [
-          "is",
-          "was",
-          "were",
-          "be"
-        ],
-        "correct": 2,
-        "explanation": "wish + were (tất cả các ngôi)."
-      },
-      {
-        "id": "gr-mcq6",
-        "type": "mcq",
-        "question": "I wish I ______ fly.",
-        "options": [
-          "can",
-          "could",
-          "will",
-          "would"
-        ],
-        "correct": 1,
-        "explanation": "wish + could (can → could)."
-      },
-      {
-        "id": "gr-mcq7",
-        "type": "mcq",
-        "question": "They ______ football at this time last week.",
-        "options": [
-          "play",
-          "played",
-          "were playing",
-          "are playing"
-        ],
-        "correct": 2,
-        "explanation": "at this time last week → past continuous."
-      },
-      {
-        "id": "gr-mcq8",
-        "type": "mcq",
-        "question": "When I arrived, they ______ dinner.",
-        "options": [
-          "have",
-          "had",
-          "were having",
-          "are having"
-        ],
-        "correct": 2,
-        "explanation": "When + past simple, past continuous."
-      },
-      {
-        "id": "gr-mcq9",
-        "type": "mcq",
-        "question": "He wishes he ______ speak English well.",
-        "options": [
-          "can",
-          "could",
-          "will",
-          "would"
-        ],
-        "correct": 1,
-        "explanation": "wish + could."
-      },
-      {
-        "id": "gr-mcq10",
-        "type": "mcq",
-        "question": "I wish I ______ more free time.",
-        "options": [
-          "have",
-          "has",
-          "had",
-          "having"
-        ],
-        "correct": 2,
-        "explanation": "wish + had."
+        "question": "Trong từ 'historic', trọng âm rơi vào âm tiết nào?",
+        "options": ["Âm tiết thứ 2 (sto)", "Âm tiết thứ 1 (his)", "Âm tiết thứ 3 (ric)", "Không có trọng âm"],
+        "correct": 0,
+        "explanation": "historic /hɪˈstɒrɪk/ có trọng âm ở âm tiết thứ 2 (ngay trước đuôi -ic)."
       }
     ]
   }

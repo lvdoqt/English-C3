@@ -1,5 +1,7 @@
 {
   "content": {
+    "practice_heading": "Thực hành trắc nghiệm",
+    "exercises_heading": "Tự luyện",
     "theory": {
       "title": "Project: What is good about your community?",
       "sections": [
@@ -83,6 +85,33 @@
         "options": ["sad", "angry", "proud", "bored"],
         "correct": 2,
         "explanation": "The writer says 'I am proud to live here.'"
+      },
+      {
+        "type": "matching",
+        "question": "Ghép phần trình bày dự án (bên trái) với nội dung tương ứng (bên phải):",
+        "pairs": [
+          {
+            "left": "Introduction",
+            "right": "name of your community and where it is"
+          },
+          {
+            "left": "Facilities",
+            "right": "parks, schools, markets, hospitals"
+          },
+          {
+            "left": "People",
+            "right": "community helpers and their roles"
+          },
+          {
+            "left": "Specialities",
+            "right": "local food, handicrafts, traditional products"
+          },
+          {
+            "left": "Conclusion",
+            "right": "your feelings about the community"
+          }
+        ],
+        "explanation": "Ghép đúng cấu trúc bài trình bày dự án về cộng đồng."
       }
     ],
     "exercises": [
@@ -92,6 +121,55 @@
         "question": "Write a paragraph (80-100 words) about what is good about your community. Include: facilities, people (community helpers), traditional products/specialities, and your feelings.",
         "sample_answer": "I live in a suburb of Ha Noi. Our community has a big park and a modern sports centre. The police officer keeps our neighbourhood safe. The garbage collectors come every morning to keep the streets clean. My town is famous for making beautiful wooden furniture. The artisans are very skilled. They have handed down their craft for many years. I love my community because it is peaceful and the people are friendly and helpful.",
         "explanation": "Học sinh viết đoạn văn giới thiệu về cộng đồng của mình, bao gồm cơ sở vật chất, con người và đặc sản địa phương."
+      },
+      {
+        "id": "proj-match1",
+        "type": "matching",
+        "question": "Ghép câu hỏi phỏng vấn (bên trái) với mục đích tương ứng (bên phải):",
+        "pairs": [
+          {
+            "left": "What do you like about our community?",
+            "right": "tìm hiểu ý kiến chung"
+          },
+          {
+            "left": "What facilities are there in our community?",
+            "right": "cơ sở vật chất"
+          },
+          {
+            "left": "Who are the community helpers?",
+            "right": "người phục vụ cộng đồng"
+          },
+          {
+            "left": "What traditional products does our area have?",
+            "right": "đặc sản, sản phẩm truyền thống"
+          },
+          {
+            "left": "What can we do to improve our community?",
+            "right": "cách cải thiện cộng đồng"
+          }
+        ],
+        "explanation": "Ghép đúng câu hỏi phỏng vấn với mục đích của từng câu hỏi."
+      },
+      {
+        "id": "proj-fib1",
+        "type": "fib",
+        "mode": "hard",
+        "question_text": "Tự điền từ thích hợp vào chỗ trống về nội dung dự án (không có từ gợi ý):",
+        "sentences": [
+          "Our community has a park, a {0} pool, and a library.",
+          "The police officer keeps our streets {1}.",
+          "The garbage collectors keep the town {2}.",
+          "My town is famous for traditional {3}.",
+          "The skills have been {4} down for many generations."
+        ],
+        "blanks": [
+          "swimming",
+          "safe",
+          "clean",
+          "pottery",
+          "handed"
+        ],
+        "explanation": "swimming pool = hồ bơi, keep streets safe = giữ đường phố an toàn, keep town clean = giữ thị trấn sạch, pottery = đồ gốm, hand down = truyền lại."
       }
     ]
   }

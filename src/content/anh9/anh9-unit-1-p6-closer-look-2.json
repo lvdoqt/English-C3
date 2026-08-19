@@ -1,5 +1,7 @@
 {
   "content": {
+    "practice_heading": "Thực hành trắc nghiệm",
+    "exercises_heading": "Tự luyện",
     "theory": {
       "title": "A Closer Look 2 - Grammar",
       "sections": [
@@ -83,6 +85,37 @@
         "options": ["what", "why", "when", "which"],
         "correct": 2,
         "explanation": "when to start = khi nào bắt đầu."
+      },
+      {
+        "type": "matching",
+        "question": "Ghép cấu trúc 'Wh-word + to V' với nghĩa tiếng Việt tương ứng (bên phải):",
+        "pairs": [
+          {
+            "left": "what to do",
+            "right": "làm gì"
+          },
+          {
+            "left": "where to go",
+            "right": "đi đâu"
+          },
+          {
+            "left": "when to start",
+            "right": "khi nào bắt đầu"
+          },
+          {
+            "left": "how to use",
+            "right": "cách sử dụng"
+          },
+          {
+            "left": "who to ask",
+            "right": "hỏi ai"
+          },
+          {
+            "left": "which to choose",
+            "right": "chọn cái nào"
+          }
+        ],
+        "explanation": "Ghép đúng nghĩa của cấu trúc từ để hỏi + động từ nguyên mẫu có to."
       }
     ],
     "exercises": [
@@ -215,6 +248,80 @@
         ],
         "correct": 1,
         "explanation": "when to move = khi nào chuyển đi"
+      },
+      {
+        "id": "acl2-match1",
+        "type": "matching",
+        "question": "Ghép phrasal verb (bên trái) với nghĩa tiếng Việt tương ứng (bên phải):",
+        "pairs": [
+          {
+            "left": "look after",
+            "right": "chăm sóc"
+          },
+          {
+            "left": "look for",
+            "right": "tìm kiếm"
+          },
+          {
+            "left": "get on with",
+            "right": "hòa thuận với"
+          },
+          {
+            "left": "hand down",
+            "right": "truyền lại"
+          },
+          {
+            "left": "set up",
+            "right": "thành lập"
+          },
+          {
+            "left": "carry out",
+            "right": "thực hiện"
+          }
+        ],
+        "explanation": "Ghép đúng nghĩa của từng cụm động từ (phrasal verb)."
+      },
+      {
+        "id": "acl2-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Kéo từ trong ngân hàng từ vào chỗ trống để hoàn thành câu (Chế độ dễ):",
+        "sentences": [
+          "I don't know {0} to do.",
+          "She asked me {1} to go.",
+          "Tell me {2} to start.",
+          "He showed me {3} to use it.",
+          "I wonder {4} to ask."
+        ],
+        "blanks": [
+          "what",
+          "where",
+          "when",
+          "how",
+          "who"
+        ],
+        "explanation": "what = làm gì, where = đi đâu, when = khi nào, how = cách, who = hỏi ai."
+      },
+      {
+        "id": "acl2-fib2",
+        "type": "fib",
+        "mode": "hard",
+        "question_text": "Tự điền phrasal verb thích hợp vào chỗ trống (không có từ gợi ý):",
+        "sentences": [
+          "She {0} after her elderly parents.",
+          "I'm {1} for my keys.",
+          "They {2} up a new business last year.",
+          "Skills are {3} down through generations.",
+          "Please {4} out the plan carefully."
+        ],
+        "blanks": [
+          "looks",
+          "looking",
+          "set",
+          "handed",
+          "carry"
+        ],
+        "explanation": "look after = chăm sóc, look for = tìm kiếm, set up = thành lập, hand down = truyền lại, carry out = thực hiện."
       }
     ]
   }

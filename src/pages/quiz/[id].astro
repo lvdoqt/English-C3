@@ -106,9 +106,15 @@ const hasExercises = lesson.content?.exercises && lesson.content.exercises.lengt
         let userAnswers = {};
         let currentExercises = [];
 
-        // Simple text renderer (KaTeX removed)
+        // Quiz content comes from JSON; escape it before inserting into markup.
+        function escapeHTML(value) {
+          return String(value ?? '').replace(/[&<>"']/g, (char) => ({
+            '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+          })[char]);
+        }
+
         function renderLatex(text) {
-          return text || '';
+          return escapeHTML(text);
         }
 
         function shuffleArray(array) {
@@ -124,21 +130,20 @@ const hasExercises = lesson.content?.exercises && lesson.content.exercises.lengt
           // Separate question types
           const mcqQuestions = exercises.filter(ex => ex.type === 'mcq' || !ex.type);
           const msqQuestions = exercises.filter(ex => ex.type === 'msq');
-          const saQuestions = exercises.filter(ex => ex.type === 'sa');
+          const saQuestions = exercises.filter(ex => ex.type === 'sa' || ex.type === 'fill_in_blank' || ex.type === 'fib');
           const essayQuestions = exercises.filter(ex => ex.type === 'essay');
           const readingQuestions = exercises.filter(ex => ex.type === 'reading');
+          const matchingQuestions = exercises.filter(ex => ex.type === 'matching');
 
           // Shuffle MCQ questions
           const shuffledMCQ = shuffleArray(mcqQuestions).map(exercise => {
-            // Create array of objects with original index to track correct answer
+            if (!Array.isArray(exercise.options)) return exercise;
             const optionsWithIndex = exercise.options.map((opt, index) => ({
               text: opt,
               originalIndex: index
             }));
 
             const shuffledOptions = shuffleArray(optionsWithIndex);
-
-            // Find new index of the correct answer
             const newCorrectIndex = shuffledOptions.findIndex(opt => opt.originalIndex === exercise.correct);
 
             return {
@@ -148,23 +153,18 @@ const hasExercises = lesson.content?.exercises && lesson.content.exercises.lengt
             };
           });
 
-          // Prepare MSQ questions - keep correct[] array as-is, no option shuffling
+          // Prepare MSQ questions
           const preparedMSQ = shuffleArray(msqQuestions).map(exercise => ({
             ...exercise
-            // exercise.correct is already the array of correct indices — do NOT overwrite
           }));
 
-          // Shuffle SA questions
           const shuffledSA = shuffleArray(saQuestions);
-
-          // Shuffle essay questions
           const shuffledEssay = shuffleArray(essayQuestions);
-
-          // Shuffle reading passages (but keep questions in order within each passage)
           const shuffledReading = shuffleArray(readingQuestions);
+          const shuffledMatching = shuffleArray(matchingQuestions);
 
-          // Combine: MCQ -> MSQ -> SA -> Reading -> Essay
-          currentExercises = [...shuffledMCQ, ...preparedMSQ, ...shuffledSA, ...shuffledReading, ...shuffledEssay];
+          // Combine: MCQ -> MSQ -> SA -> Reading -> Matching -> Essay
+          currentExercises = [...shuffledMCQ, ...preparedMSQ, ...shuffledSA, ...shuffledReading, ...shuffledMatching, ...shuffledEssay];
         }
 
         function renderQuiz() {
@@ -308,15 +308,14 @@ const hasExercises = lesson.content?.exercises && lesson.content.exercises.lengt
                   </div>
                 </div>
               `;
-            } else if (exercise.type === 'sa') {
-              // Short Answer Question
+            } else if (exercise.type === 'sa' || exercise.type === 'fill_in_blank' || exercise.type === 'fib') {
+              // Short Answer / Fill-in-the-blank Question
               questionDiv.className = 'bg-gradient-to-br from-green-50 to-emerald-50 rounded-2xl shadow-lg p-8 transition-all hover:shadow-xl border-2 border-green-200';
               questionDiv.dataset.id = exercise.id;
               questionDiv.dataset.type = 'sa';
 
-              // Allow both number and text input for all subjects
               const inputType = 'text';
-              const inputPlaceholder = 'Nhập số hoặc từ...';
+              const inputPlaceholder = 'Nhập từ hoặc cụm từ...';
               const inputAttrs = 'autocomplete="off"';
 
               questionDiv.innerHTML = `
@@ -327,7 +326,7 @@ const hasExercises = lesson.content?.exercises && lesson.content.exercises.lengt
                   <div class="flex-1">
                     <div class="flex items-center mb-4">
                       <span class="inline-block px-4 py-2 bg-gradient-to-r from-green-600 to-emerald-600 text-white text-sm font-bold rounded-full shadow-md">
-                        ✏️ Trả lời ngắn
+                        ✏️ Điền từ vào chỗ trống
                       </span>
                     </div>
                     <div class="text-lg font-bold text-gray-900 mb-6 leading-relaxed">${renderLatex(exercise.question_text || exercise.question)}</div>
@@ -356,6 +355,47 @@ const hasExercises = lesson.content?.exercises && lesson.content.exercises.lengt
               input.addEventListener('input', (e) => {
                  userAnswers[exercise.id] = e.target.value;
               });
+
+            } else if (exercise.type === 'matching') {
+              questionDiv.className = 'bg-gradient-to-br from-pink-50 to-rose-50 rounded-2xl shadow-lg p-8 transition-all hover:shadow-xl border-2 border-pink-200';
+              questionDiv.dataset.id = exercise.id;
+              questionDiv.dataset.type = 'matching';
+
+              const pairs = exercise.pairs || [];
+              questionDiv.innerHTML = `
+                <div class="flex items-start mb-6">
+                  <span class="flex-shrink-0 w-10 h-10 bg-gradient-to-br from-pink-600 to-rose-600 text-white rounded-xl flex items-center justify-center font-bold mr-4 shadow-lg">
+                    ${index + 1}
+                  </span>
+                  <div class="flex-1">
+                    <div class="flex items-center mb-4">
+                      <span class="inline-block px-4 py-2 bg-gradient-to-r from-pink-600 to-rose-600 text-white text-sm font-bold rounded-full shadow-md">
+                        🔗 Ghép nối
+                      </span>
+                    </div>
+                    <div class="text-base font-bold text-gray-900 mb-5 leading-relaxed">${renderLatex(exercise.question)}</div>
+
+                    <div class="overflow-x-auto rounded-xl border border-pink-200 bg-white p-4">
+                      <table class="w-full text-sm border-collapse">
+                        <thead>
+                          <tr class="bg-pink-100 text-pink-900 font-bold">
+                            <th class="p-2.5 text-left border border-pink-200">Cột A</th>
+                            <th class="p-2.5 text-left border border-pink-200">Cột B</th>
+                          </tr>
+                        </thead>
+                        <tbody>
+                          ${pairs.map(p => `
+                            <tr class="border-b border-pink-100">
+                              <td class="p-2.5 font-semibold text-pink-800 border border-pink-200">${renderLatex(p.left)}</td>
+                              <td class="p-2.5 text-gray-700 border border-pink-200">${renderLatex(p.right)}</td>
+                            </tr>
+                          `).join('')}
+                        </tbody>
+                      </table>
+                    </div>
+                  </div>
+                </div>
+              `;
 
             } else if (exercise.type === 'msq') {
                // True/False per statement Question
@@ -583,10 +623,10 @@ const hasExercises = lesson.content?.exercises && lesson.content.exercises.lengt
             return;
           }
 
-          // ── SA: 0.5pt per correct answer ──
-          if (exercise.type === 'sa') {
+          // ── SA / Fill in blank: 0.5pt per correct answer ──
+          if (exercise.type === 'sa' || exercise.type === 'fill_in_blank' || exercise.type === 'fib') {
             const rawUser = (userAnswers[exercise.id] || '').toString().trim();
-            const rawCorrect = (exercise.correct || '').toString().trim();  // field is 'correct' in JSON
+            const rawCorrect = (exercise.correct || exercise.answer || '').toString().trim();
             let saCorrect = false;
 
             // Try numeric comparison first, fallback to case-insensitive string
@@ -624,7 +664,7 @@ const hasExercises = lesson.content?.exercises && lesson.content.exercises.lengt
                   <span class="font-bold">Chưa chính xác</span>
                 </div>
                 <div class="p-3 bg-green-100 text-green-800 rounded-lg">
-                  <span class="font-bold">Đáp án đúng:</span> ${rawCorrect}
+                  <span class="font-bold">Đáp án đúng:</span> ${renderLatex(rawCorrect)}
                 </div>
               `;
             }
@@ -640,6 +680,24 @@ const hasExercises = lesson.content?.exercises && lesson.content.exercises.lengt
                   <span class="ml-auto px-3 py-1 rounded-full text-sm font-bold ${
                     saCorrect ? 'bg-green-100 text-green-800' : 'bg-red-100 text-red-800'
                   }">${saCorrect ? '+0.5' : '0'} điểm</span>
+                </div>
+                <div class="text-gray-800 leading-relaxed">${renderLatex(exercise.explanation)}</div>
+              `;
+              const contentArea = questionDiv.querySelector('.flex-1');
+              if (contentArea) contentArea.appendChild(explanationDiv);
+            }
+            return;
+          }
+
+          // ── MATCHING ──
+          if (exercise.type === 'matching') {
+            if (exercise.explanation) {
+              const explanationDiv = document.createElement('div');
+              explanationDiv.className = 'mt-4 p-5 bg-gradient-to-r from-pink-50 to-rose-50 border-l-4 border-pink-500 rounded-xl shadow-md';
+              explanationDiv.innerHTML = `
+                <div class="flex items-center mb-2">
+                  <span class="text-xl mr-2">💡</span>
+                  <span class="font-bold text-pink-900">Giải thích</span>
                 </div>
                 <div class="text-gray-800 leading-relaxed">${renderLatex(exercise.explanation)}</div>
               `;

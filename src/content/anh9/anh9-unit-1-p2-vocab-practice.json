@@ -1,5 +1,7 @@
 {
   "content": {
+    "practice_heading": "Thực hành trắc nghiệm",
+    "exercises_heading": "Tự luyện",
     "theory": {
       "title": "Luyện tập từ vựng Unit 1",
       "sections": [
@@ -87,6 +89,45 @@
         "options": ["garbage collector", "delivery person", "cleaner", "gardener"],
         "correct": 0,
         "explanation": "garbage collector = người thu gom rác."
+      },
+      {
+        "type": "matching",
+        "question": "Ghép nghĩa tiếng Việt (bên trái) với từ vựng tiếng Anh tương ứng (bên phải):",
+        "pairs": [
+          {
+            "left": "nghệ nhân",
+            "right": "artisan"
+          },
+          {
+            "left": "cộng đồng",
+            "right": "community"
+          },
+          {
+            "left": "đặc sản",
+            "right": "speciality"
+          },
+          {
+            "left": "làng nghề",
+            "right": "craft village"
+          },
+          {
+            "left": "dệt vải",
+            "right": "weaving"
+          },
+          {
+            "left": "đồ gốm",
+            "right": "pottery"
+          },
+          {
+            "left": "cơ sở vật chất",
+            "right": "facility"
+          },
+          {
+            "left": "hòa thuận với",
+            "right": "get on with"
+          }
+        ],
+        "explanation": "Ghép đúng nghĩa giữa từ vựng tiếng Anh và nghĩa tiếng Việt."
       }
     ],
     "exercises": [
@@ -156,6 +197,46 @@
         "explanation": "Weaving = dệt vải."
       },
       {
+        "id": "vp-match1",
+        "type": "matching",
+        "question": "Nối nghĩa tiếng Việt (bên trái) với từ vựng tiếng Anh tương ứng (bên phải):",
+        "pairs": [
+          {
+            "left": "thợ thủ công - nghệ nhân",
+            "right": "artisan"
+          },
+          {
+            "left": "người thu gom rác",
+            "right": "garbage collector"
+          },
+          {
+            "left": "đồ gốm",
+            "right": "pottery"
+          },
+          {
+            "left": "dệt vải",
+            "right": "weaving"
+          },
+          {
+            "left": "thợ điện",
+            "right": "electrician"
+          },
+          {
+            "left": "người giao hàng",
+            "right": "delivery person"
+          },
+          {
+            "left": "chăm sóc",
+            "right": "take care of"
+          },
+          {
+            "left": "tìm kiếm",
+            "right": "look for"
+          }
+        ],
+        "explanation": "Ghép đúng nghĩa của từng từ vựng Unit 1."
+      },
+      {
         "id": "vp-fib1",
         "type": "fib",
         "question_text": "Điền từ thích hợp vào chỗ trống:",
@@ -177,6 +258,27 @@
           "down"
         ],
         "explanation": "suburb = ngoại ô, facilities = tiện ích, get on with = hòa thuận, remind...of = gợi nhớ, hand down = truyền lại."
+      },
+      {
+        "id": "vp-fib2",
+        "type": "fib",
+        "mode": "hard",
+        "question_text": "Tự điền từ vựng thích hợp vào chỗ trống (không có từ gợi ý):",
+        "sentences": [
+          "A {0} protects people and property, and makes people obey the law.",
+          "Traditional {1} such as pottery and weaving are made by local artisans.",
+          "Bat Trang village is famous for making {2} from clay.",
+          "We should {3} our traditional crafts for future generations.",
+          "I {4} my new neighbours because they are very friendly."
+        ],
+        "blanks": [
+          "police officer",
+          "handicrafts",
+          "pottery",
+          "preserve",
+          "get on with"
+        ],
+        "explanation": "police officer = cảnh sát, handicrafts = đồ thủ công, pottery = đồ gốm, preserve = gìn giữ, get on with = hòa thuận."
       }
     ]
   }

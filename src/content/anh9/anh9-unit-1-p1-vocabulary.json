@@ -1,5 +1,7 @@
 {
   "content": {
+    "practice_heading": "Thực hành trắc nghiệm",
+    "exercises_heading": "Tự luyện",
     "theory": {
       "title": "Từ vựng Unit 1: Local Community (Global Success)",
       "sections": [
@@ -83,6 +85,45 @@
         "options": ["passed", "cut", "turned", "broken"],
         "correct": 0,
         "explanation": "pass down = truyền lại."
+      },
+      {
+        "type": "matching",
+        "question": "Ghép nghĩa tiếng Việt (bên trái) với từ vựng tiếng Anh tương ứng (bên phải):",
+        "pairs": [
+          {
+            "left": "cảnh sát",
+            "right": "police officer"
+          },
+          {
+            "left": "lính cứu hoả",
+            "right": "firefighter"
+          },
+          {
+            "left": "người thu gom rác",
+            "right": "garbage collector"
+          },
+          {
+            "left": "thợ điện",
+            "right": "electrician"
+          },
+          {
+            "left": "người giao hàng",
+            "right": "delivery person"
+          },
+          {
+            "left": "ngoại ô",
+            "right": "suburb"
+          },
+          {
+            "left": "đồ thủ công",
+            "right": "handicraft"
+          },
+          {
+            "left": "đồ gốm",
+            "right": "pottery"
+          }
+        ],
+        "explanation": "Ghép đúng nghĩa giữa từ vựng tiếng Anh và nghĩa tiếng Việt."
       }
     ],
     "exercises": [
@@ -219,31 +260,31 @@
       {
         "id": "v-match1",
         "type": "matching",
-        "question": "Nối từ vựng với nghĩa tiếng Việt tương ứng:",
+        "question": "Nối nghĩa tiếng Việt (bên trái) với từ vựng tiếng Anh tương ứng (bên phải):",
         "pairs": [
           {
-            "left": "community",
-            "right": "cộng đồng"
+            "left": "cộng đồng",
+            "right": "community"
           },
           {
-            "left": "artisan",
-            "right": "thợ thủ công / nghệ nhân"
+            "left": "thợ thủ công - nghệ nhân",
+            "right": "artisan"
           },
           {
-            "left": "lantern",
-            "right": "đèn lồng"
+            "left": "đèn lồng",
+            "right": "lantern"
           },
           {
-            "left": "handicraft",
-            "right": "đồ thủ công"
+            "left": "đồ thủ công",
+            "right": "handicraft"
           },
           {
-            "left": "speciality food",
-            "right": "đặc sản địa phương"
+            "left": "đặc sản địa phương",
+            "right": "speciality food"
           },
           {
-            "left": "advice",
-            "right": "lời khuyên"
+            "left": "lời khuyên",
+            "right": "advice"
           }
         ],
         "explanation": "Ghép đúng nghĩa của từng từ vựng Unit 1."
@@ -251,7 +292,8 @@
       {
         "id": "v-fib1",
         "type": "fib",
-        "question_text": "Điền cụm từ thích hợp vào chỗ trống:",
+        "mode": "easy",
+        "question_text": "Kéo từ trong ngân hàng từ vào các ô trống (Chế độ dễ):",
         "sentences": [
           "I don't live in the city centre but in a {0}.",
           "Our {1} has a park, a library and a swimming {2}.",
@@ -272,6 +314,27 @@
           "the"
         ],
         "explanation": "suburb = ngoại ô, community = cộng đồng, get on with = hòa thuận, pass down = truyền lại, sort out the rubbish = phân loại rác."
+      },
+      {
+        "id": "v-fib2",
+        "type": "fib",
+        "mode": "hard",
+        "question_text": "Tự điền từ vựng thích hợp vào chỗ trống (không có từ gợi ý):",
+        "sentences": [
+          "A {0} keeps the streets clean and removes household waste.",
+          "My uncle is an {1}; he repairs electrical devices and wiring.",
+          "They live in a quiet {2} outside the city centre.",
+          "Bat Trang village is famous for making {3} from clay.",
+          "We should {4} our traditional crafts for future generations."
+        ],
+        "blanks": [
+          "garbage collector",
+          "electrician",
+          "suburb",
+          "pottery",
+          "preserve"
+        ],
+        "explanation": "garbage collector = người thu gom rác, electrician = thợ điện, suburb = ngoại ô, pottery = đồ gốm, preserve = gìn giữ, bảo tồn."
       }
     ]
   }

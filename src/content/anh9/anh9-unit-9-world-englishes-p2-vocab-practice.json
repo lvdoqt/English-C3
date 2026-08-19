@@ -1,155 +1,198 @@
 {
   "content": {
+    "practice_heading": "Thực hành bài tập tổng hợp",
+    "exercises_heading": "Tự luyện",
     "theory": {
-      "title": "Luyện tập từ vựng Unit 9",
+      "title": "Luyện tập từ vựng - Unit 9: World Englishes",
       "sections": [
         {
-          "heading": "Practice 1: Match the words with their meanings",
-          "content": "<p>Nối từ vựng với nghĩa tiếng Việt tương ứng.</p><div class='bg-yellow-50 dark:bg-yellow-900/20 border-l-4 border-yellow-400 p-4 rounded'><p class='text-sm'><strong>British English</strong> - tiếng Anh-Anh<br><strong>American English</strong> - tiếng Anh-Mỹ<br><strong>accent</strong> - giọng điệu<br><strong>dialect</strong> - phương ngữ<br><strong>fluent</strong> - thông thạo<br><strong>native speaker</strong> - người bản ngữ<br><strong>bilingual</strong> - song ngữ<br><strong>lingua franca</strong> - ngôn ngữ chung</p></div>"
-        },
-        {
-          "heading": "Practice 2: Complete the sentences",
-          "content": "<p>Điền từ thích hợp vào chỗ trống.</p><ol class='list-decimal pl-5 space-y-2'><li>British English and __________ have different spellings for some words.</li><li>She speaks with a strong Scottish __________.</li><li>English is used as a __________ in international business.</li><li>She is __________ in three languages: English, French and Spanish.</li><li>Most people in Singapore are __________, speaking English and their mother tongue.</li></ol><p><strong>Đáp án:</strong> (1) American English, (2) accent, (3) lingua franca, (4) fluent, (5) bilingual</p>"
+          "heading": "Tóm tắt bài học Luyện tập từ vựng",
+          "content": "\n      <div class='bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700 p-4 rounded-xl mb-4 text-sm leading-relaxed'>\n        <p class='font-bold text-emerald-800 dark:text-emerald-300 mb-1'>📌 Tổng quan bài học Luyện tập từ vựng - Unit 9: World Englishes</p>\n        <p>Học sinh ôn luyện kiến thức trọng tâm về từ vựng, ngữ pháp và kỹ năng bám sát Sách giáo khoa Tiếng Anh 9 Global Success.</p>\n      </div>\n    \n    <div class='fib-block mt-6 bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700 rounded-xl p-5'>\n      <p class='font-bold text-emerald-800 dark:text-emerald-300 mb-3'>📝 Luyện tập trong khung xanh: Điền từ vào chỗ trống</p>\n      <div class='space-y-2 text-sm'>\n        <p>1. English is spoken as an <input class='fib-input w-36 px-2 py-1 border-2 border-gray-300 dark:border-gray-600 rounded text-center mx-1 font-medium' data-ans='official language'> in many international countries.</p><p>2. People who can speak two languages fluently are <input class='fib-input w-28 px-2 py-1 border-2 border-gray-300 dark:border-gray-600 rounded text-center mx-1 font-medium' data-ans='bilingual'>.</p>\n      </div>\n      <button class='fib-check mt-4 bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-2 px-5 rounded-lg shadow transition-all'>Kiểm tra đáp án</button>\n      <div class='fib-feedback mt-3'></div>\n    </div>\n  "
         }
       ]
     },
     "practice": [
       {
-        "type": "mcq",
-        "question": "Which word means 'a regional variety of a language with its own words and grammar'?",
-        "options": ["dialect", "accent", "slang", "idiolect"],
-        "correct": 0,
-        "explanation": "dialect = phương ngữ, có từ vựng và ngữ pháp riêng."
+        "type": "reading",
+        "title": "Reading Comprehension Task",
+        "text": "English has become the most widely spoken language in the world. Today, more than 1.5 billion people speak English either as a first, second, or official language. In countries like Singapore, India, and Nigeria, English serves as a bridge for business and education. Different varieties of English have developed over time, including American English, British English, Australian English, and Singlish. Learning World Englishes helps students appreciate cultural diversity and communicate effectively across international borders."
       },
       {
-        "type": "mcq",
-        "question": "In American English, 'elevator' is the equivalent of British English _____.",
-        "options": ["lift", "lorry", "flat", "biscuit"],
-        "correct": 0,
-        "explanation": "BrE: lift = AmE: elevator (thang máy)."
-      },
-      {
-        "type": "mcq",
-        "question": "A person who can speak many languages is called _____.",
-        "options": ["bilingual", "multilingual", "trilingual", "monolingual"],
-        "correct": 1,
-        "explanation": "multilingual = đa ngữ (nói được nhiều thứ tiếng)."
-      },
-      {
-        "type": "mcq",
-        "question": "The word 'lorry' in British English means _____ in American English.",
-        "options": ["truck", "car", "bus", "van"],
-        "correct": 0,
-        "explanation": "BrE: lorry = AmE: truck (xe tải)."
-      },
-      {
-        "type": "mcq",
-        "question": "Which phrase means 'to become familiar with something through experience'?",
-        "options": ["get used to", "give up", "take up", "look for"],
-        "correct": 0,
-        "explanation": "get used to = quen với, thích nghi với."
-      },
-      {
-        "type": "mcq",
-        "question": "British English spells 'centre' while American English spells _____.",
-        "options": ["center", "centr", "centar", "centere"],
-        "correct": 0,
-        "explanation": "centre (BrE) vs center (AmE) – sự khác biệt về chính tả."
-      },
-      {
-        "type": "mcq",
-        "question": "Australia's unique English variety is called _____.",
-        "options": ["Australian English", "Aussie slang", "Outback English", "Kangaroo English"],
-        "correct": 0,
-        "explanation": "Australian English là biến thể tiếng Anh của Úc."
-      },
-      {
-        "type": "mcq",
-        "question": "The word 'rubbish' in British English means _____ in American English.",
-        "options": ["trash", "recycle", "waste", "litter"],
-        "correct": 0,
-        "explanation": "BrE: rubbish = AmE: trash/garbage (rác)."
-      },
-      {
-        "type": "mcq",
-        "question": "What does 'Singlish' refer to?",
-        "options": ["Singapore English", "Singing in English", "British slang", "American dialect"],
-        "correct": 0,
-        "explanation": "Singlish = Singaporean English, pha trộn tiếng Anh với tiếng Trung, Mã Lai và Tamil."
-      },
-      {
-        "type": "mcq",
-        "question": "The word 'petrol' in British English is _____ in American English.",
-        "options": ["gas", "oil", "diesel", "fuel"],
-        "correct": 0,
-        "explanation": "BrE: petrol = AmE: gas/gasoline (xăng)."
-      }
-    ],
-    "exercises": [
-      {
-        "id": "vp-mcq1",
-        "type": "mcq",
-        "question": "A person's _____ shows which region they come from when speaking.",
-        "options": [
-          "vocabulary",
-          "accent",
-          "spelling",
-          "grammar"
+        "q": "What is a language spoken as a native language by a person called?",
+        "opts": [
+          "second language",
+          "mother tongue",
+          "foreign language",
+          "accent"
         ],
-        "correct": 1,
-        "explanation": "accent = giọng điệu, thể hiện vùng miền của người nói."
+        "c": 1,
+        "exp": "mother tongue = tiếng mẹ đẻ."
       },
       {
-        "id": "vp-mcq2",
-        "type": "mcq",
-        "question": "_____ is a regional variety of a language with distinct words and grammar.",
-        "options": [
-          "Dialect",
-          "Accent",
-          "Spelling",
-          "Pronunciation"
-        ],
-        "correct": 0,
-        "explanation": "dialect = phương ngữ, có từ vựng và ngữ pháp riêng."
-      },
-      {
-        "id": "vp-mcq3",
-        "type": "mcq",
-        "question": "A person who speaks two languages fluently is called _____.",
-        "options": [
-          "multilingual",
+        "q": "A person who can speak two languages fluently is _____.",
+        "opts": [
+          "monolingual",
           "bilingual",
-          "fluent",
-          "native"
+          "trilingual",
+          "accented"
         ],
-        "correct": 1,
-        "explanation": "bilingual = song ngữ (nói được hai thứ tiếng)."
+        "c": 1,
+        "exp": "bilingual = song ngữ."
       },
       {
-        "id": "vp-mcq4",
-        "type": "mcq",
-        "question": "English is used as a _____ — a common language among speakers of different languages.",
-        "options": [
-          "dialect",
+        "q": "The accent _____ he speaks with sounds like Australian English.",
+        "opts": [
+          "which",
+          "who",
+          "whom",
+          "whose"
+        ],
+        "c": 0,
+        "exp": "Mệnh đề quan hệ chỉ vật (accent) ➜ dùng 'which'."
+      },
+      {
+        "q": "Children often _____ new words naturally while playing with foreign friends.",
+        "opts": [
+          "pick up",
+          "look for",
+          "stay up",
+          "break down"
+        ],
+        "c": 0,
+        "exp": "pick up = học lỏm, tiếp thu tự nhiên."
+      },
+      {
+        "q": "English is an _____ language in India and Singapore.",
+        "opts": [
+          "official",
+          "informal",
+          "unofficial",
+          "ancient"
+        ],
+        "c": 0,
+        "exp": "official language = ngôn ngữ chính thức."
+      },
+      {
+        "q": "She has a very clear American _____.",
+        "opts": [
           "accent",
-          "lingua franca",
-          "second language"
+          "canyon",
+          "thatched",
+          "counsellor"
         ],
-        "correct": 2,
-        "explanation": "lingua franca = ngôn ngữ chung giữa những người nói các ngôn ngữ khác nhau."
+        "c": 0,
+        "exp": "accent = giọng điệu."
       },
       {
-        "id": "vp-mcq5",
-        "type": "mcq",
-        "question": "British English spells 'colour' while American English spells _____.",
-        "options": [
-          "colur",
-          "color",
-          "culor",
-          "coler"
+        "q": "The country _____ English is spoken as a first language includes the UK.",
+        "opts": [
+          "where",
+          "who",
+          "which",
+          "whose"
         ],
-        "correct": 1,
-        "explanation": "colour (BrE) vs color (AmE) – sự khác biệt về chính tả."
+        "c": 0,
+        "exp": "Trạng từ quan hệ chỉ nơi chốn (The country) ➜ dùng 'where'."
+      },
+      {
+        "q": "He speaks English so _____ that everyone thinks he is a native speaker.",
+        "opts": [
+          "fluently",
+          "badly",
+          "slowly",
+          "hardly"
+        ],
+        "c": 0,
+        "exp": "fluently = trôi chảy."
+      },
+      {
+        "q": "There are many different _____ of English around the world.",
+        "opts": [
+          "varieties",
+          "obstacles",
+          "priorities",
+          "trams"
+        ],
+        "c": 0,
+        "exp": "varieties = các biến thể."
+      },
+      {
+        "q": "The teacher _____ teaches us English is from Canada.",
+        "opts": [
+          "who",
+          "which",
+          "where",
+          "whose"
+        ],
+        "c": 0,
+        "exp": "who thay cho người làm chủ ngữ (The teacher)."
+      },
+      {
+        "q": "Which of the following are varieties of English? (Select 2 correct answers)",
+        "opts": [
+          "British English",
+          "Spanish",
+          "American English",
+          "Japanese"
+        ],
+        "c": [
+          0,
+          2
+        ],
+        "exp": "British English và American English là 2 biến thể tiếng Anh."
+      },
+      {
+        "q": "Which relative pronouns can be used for people? (Select 2 correct answers)",
+        "opts": [
+          "who",
+          "which",
+          "that",
+          "where"
+        ],
+        "c": [
+          0,
+          2
+        ],
+        "exp": "Who và That có thể dùng thay thế cho người."
+      },
+      {
+        "type": "matching",
+        "question": "Ghép từ vựng tiếng Anh (bên trái) với nghĩa tiếng Việt tương ứng (bên phải):",
+        "pairs": [
+          {
+            "left": "mother tongue",
+            "right": "tiếng mẹ đẻ"
+          },
+          {
+            "left": "official language",
+            "right": "ngôn ngữ chính thức"
+          },
+          {
+            "left": "bilingual",
+            "right": "song ngữ"
+          },
+          {
+            "left": "accent",
+            "right": "giọng điệu"
+          },
+          {
+            "left": "pick up",
+            "right": "học lỏm tự nhiên"
+          }
+        ],
+        "explanation": "Ghép đúng cặp từ vựng theo chủ đề bài học."
+      },
+      {
+        "type": "fill_in_blank",
+        "question": "She speaks English with an Australian _____. (accent/mother)",
+        "answer": "accent",
+        "explanation": "Australian accent = giọng Anh-Úc."
+      },
+      {
+        "type": "fill_in_blank",
+        "question": "Vietnamese is my _____ tongue. (mother/official)",
+        "answer": "mother",
+        "explanation": "mother tongue = tiếng mẹ đẻ."
       }
     ]
   }

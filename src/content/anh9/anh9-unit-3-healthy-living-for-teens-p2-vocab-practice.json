@@ -1,159 +1,208 @@
 {
   "content": {
+    "practice_heading": "Luyện tập từ vựng Unit 3",
+    "exercises_heading": "Bài tập tự luyện",
     "theory": {
-      "title": "Luyện tập từ vựng Unit 3",
+      "title": "Luyện tập Từ vựng - Healthy Living for Teens",
       "sections": [
         {
-          "heading": "Practice 1: Match the words with their meanings",
-          "content": "<p>Nối từ vựng với nghĩa tiếng Việt tương ứng.</p><div class='bg-yellow-50 dark:bg-yellow-900/20 border-l-4 border-yellow-400 p-4 rounded'><p class='text-sm'><strong>balanced diet</strong> - chế độ ăn cân bằng<br><strong>nutrition</strong> - dinh dưỡng<br><strong>meditation</strong> - thiền<br><strong>obesity</strong> - béo phì<br><strong>energetic</strong> - tràn đầy năng lượng<br><strong>anxiety</strong> - lo lắng<br><strong>yoga</strong> - yoga<br><strong>junk food</strong> - đồ ăn vặt</p></div>"
-        },
-        {
-          "heading": "Practice 2: Complete the sentences",
-          "content": "<p>Điền từ thích hợp vào chỗ trống.</p><ol class='list-decimal pl-5 space-y-2'><li>A __________ provides all the nutrients your body needs.</li><li>__________ is a practice that helps you relax and focus your mind.</li><li>Eating too much __________ can make you gain weight.</li><li>If you feel __________, you should take a break and rest.</li><li>__________ like swimming and jogging keep you active.</li></ol><p><strong>Đáp án:</strong> (1) balanced diet, (2) Meditation, (3) junk food, (4) stressed, (5) Exercises</p>"
-        },
-        {
-          "heading": "Practice 3: Word stress",
-          "content": "<p><strong>Quy tắc:</strong> Các từ kết thúc bằng <strong>-tion, -ic, -ity, -ial</strong> thường có trọng âm rơi vào âm tiết liền trước hậu tố.</p><table class='w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-gray-100 dark:bg-gray-800'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Word</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Stress</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>nutrition</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>nu<strong>TRI</strong>tion</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>meditation</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>me<strong>DI</strong>tation</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>activity</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>ac<strong>TIV</strong>ity</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>energetic</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>e<strong>ner</strong>GETic</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>obesity</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>o<strong>BE</strong>sity</td></tr></tbody></table>"
+          "heading": "💡 Ôn tập nhanh từ vựng quan trọng",
+          "content": "<div class='bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700 p-4 rounded-xl mb-4'><p class='text-sm text-emerald-800 dark:text-emerald-300'><strong>Các cụm từ trọng tâm:</strong> stay up late (thức khuya), well-balanced diet (chế độ ăn cân bằng), stress out (căng thẳng), manage time (quản lý thời gian), physical health (sức khỏe thể chất), optimistic (lạc quan), counsellor (người tư vấn), priority (sự ưu tiên).</p></div>"
         }
       ]
     },
     "practice": [
       {
         "type": "mcq",
-        "question": "A person who doesn't eat meat is called a _____.",
-        "options": ["vegetarian", "athlete", "doctor", "chef"],
+        "question": "If you _____ breakfast, you won't have enough energy for the morning.",
+        "options": ["skip", "eat", "cook", "prepare"],
         "correct": 0,
-        "explanation": "vegetarian = người ăn chay."
+        "explanation": "skip breakfast = bỏ bữa sáng."
       },
       {
         "type": "mcq",
-        "question": "What does 'obesity' mean?",
-        "options": ["căng thẳng", "béo phì", "suy dinh dưỡng", "mất ngủ"],
+        "question": "Doing regular physical exercises helps improve your _____ health.",
+        "options": ["mental", "physical", "social", "financial"],
         "correct": 1,
-        "explanation": "obesity = béo phì."
+        "explanation": "physical health = sức khỏe thể chất."
       },
       {
         "type": "mcq",
-        "question": "The word 'nutrition' has stress on which syllable?",
-        "options": ["First", "Second", "Third"],
-        "correct": 1,
-        "explanation": "nutrition → nu-TRI-tion, trọng âm rơi vào âm tiết thứ hai."
-      },
-      {
-        "type": "mcq",
-        "question": "Which activity helps reduce stress?",
-        "options": ["playing video games all night", "meditation", "eating junk food", "skipping meals"],
-        "correct": 1,
-        "explanation": "Meditation helps reduce stress."
-      },
-      {
-        "type": "mcq",
-        "question": "A _____ is a session of physical exercise.",
-        "options": ["workout", "disease", "pressure", "illness"],
+        "question": "Don't _____ about exams. Just do your best and stay calm.",
+        "options": ["stress out", "keep up", "give up", "look for"],
         "correct": 0,
-        "explanation": "workout = buổi tập luyện."
+        "explanation": "stress out = bị căng thẳng."
       },
       {
         "type": "mcq",
-        "question": "The word 'energetic' has stress on which syllable?",
-        "options": ["First", "Second", "Third", "Fourth"],
-        "correct": 2,
-        "explanation": "energetic → e-ner-GET-ic, trọng âm rơi vào âm tiết thứ ba."
-      },
-      {
-        "type": "mcq",
-        "question": "What does 'whole grains' mean?",
-        "options": ["ngũ cốc nguyên hạt", "thịt nạc", "rau xanh", "hoa quả"],
-        "correct": 0,
-        "explanation": "whole grains = ngũ cốc nguyên hạt."
-      },
-      {
-        "type": "mcq",
-        "question": "Which word is a synonym of 'tired'?",
-        "options": ["energetic", "exhausted", "healthy", "strong"],
+        "question": "She feels very _____ after sleeping 8 hours last night.",
+        "options": ["tired", "energetic", "stressed", "anxious"],
         "correct": 1,
-        "explanation": "Exhausted means very tired."
+        "explanation": "energetic = tràn đầy năng lượng."
       },
       {
         "type": "mcq",
-        "question": "The word 'activity' has stress on which syllable?",
-        "options": ["First", "Second", "Third", "Fourth"],
-        "correct": 2,
-        "explanation": "activity → ac-TIV-i-ty, trọng âm rơi vào âm tiết thứ ba."
+        "question": "Students should learn how to _____ their time effectively to balance study and play.",
+        "options": ["delay", "manage", "waste", "lose"],
+        "correct": 1,
+        "explanation": "manage time = quản lý thời gian."
       },
       {
         "type": "mcq",
-        "question": "What does 'anxiety' mean?",
-        "options": ["sự lo lắng", "sự vui vẻ", "sự bình tĩnh", "sự phấn khích"],
+        "question": "Eating too much fast food and drinking soft drinks is bad for your _____.",
+        "options": ["nutrition", "counsellor", "priority", "schedule"],
         "correct": 0,
-        "explanation": "anxiety = sự lo lắng."
+        "explanation": "nutrition = dinh dưỡng."
+      },
+      {
+        "type": "mcq",
+        "question": "An _____ attitude can help you overcome difficult challenges in life.",
+        "options": ["optimistic", "anxious", "angry", "upset"],
+        "correct": 0,
+        "explanation": "optimistic = lạc quan."
+      },
+      {
+        "type": "mcq",
+        "question": "If you have personal problems, you can talk to a professional _____.",
+        "options": ["counsellor", "artisan", "electrician", "collector"],
+        "correct": 0,
+        "explanation": "counsellor = chuyên gia tư vấn."
+      },
+      {
+        "type": "mcq",
+        "question": "Drinking plenty of water and getting enough sleep will help you stay _____ throughout the day.",
+        "options": ["energetic", "anxious", "tired", "stressed"],
+        "correct": 0,
+        "explanation": "energetic = tràn đầy năng lượng."
+      },
+      {
+        "type": "mcq",
+        "question": "You should not _____ your tasks until late at night, as it causes unnecessary stress.",
+        "options": ["delay", "manage", "improve", "prioritize"],
+        "correct": 0,
+        "explanation": "delay = trì hoãn."
       }
     ],
     "exercises": [
       {
-        "id": "vp-mcq1",
+        "id": "u3p2-mcq1",
         "type": "mcq",
-        "question": "A _____ diet includes all the essential nutrients your body needs.",
-        "options": [
-          "balanced",
-          "junk",
-          "fast",
-          "strict"
-        ],
+        "question": "A _____ routine usually includes going to bed early, eating healthy food, and exercising daily.",
+        "options": ["healthy", "harmful", "boring", "stressful"],
         "correct": 0,
-        "explanation": "balanced diet = chế độ ăn cân bằng."
+        "explanation": "healthy routine = thói quen lành mạnh."
       },
       {
-        "id": "vp-mcq2",
+        "id": "u3p2-mcq2",
         "type": "mcq",
-        "question": "_____ is a practice that involves focusing your mind to relax.",
-        "options": [
-          "Yoga",
-          "Meditation",
-          "Exercise",
-          "Workout"
-        ],
-        "correct": 1,
-        "explanation": "Meditation = thiền."
+        "question": "Drinking at least 2 litres of water daily is good for your _____.",
+        "options": ["digestion", "anxiety", "delay", "counsellor"],
+        "correct": 0,
+        "explanation": "digestion = sự tiêu hóa."
       },
       {
-        "id": "vp-mcq3",
+        "id": "u3p2-mcq3",
         "type": "mcq",
-        "question": "The word 'nutrition' has stress on which syllable?",
-        "options": [
-          "First",
-          "Second",
-          "Third",
-          "Fourth"
-        ],
-        "correct": 1,
-        "explanation": "nutrition → nu<strong>TRI</strong>tion, trọng âm rơi vào âm tiết thứ hai."
+        "question": "She feels _____ before the English speaking test because she hasn't prepared well.",
+        "options": ["anxious", "optimistic", "energetic", "relaxed"],
+        "correct": 0,
+        "explanation": "anxious = lo lắng, hồi hộp."
       },
       {
-        "id": "vp-mcq4",
+        "id": "u3p2-mcq4",
         "type": "mcq",
-        "question": "A condition of being very overweight is called _____.",
-        "options": [
-          "stress",
-          "anxiety",
-          "obesity",
-          "depression"
-        ],
-        "correct": 2,
-        "explanation": "Obesity = béo phì."
+        "question": "To avoid fatigue, you should not _____ up late watching TV.",
+        "options": ["stay", "wake", "get", "stand"],
+        "correct": 0,
+        "explanation": "stay up late = thức khuya."
       },
       {
-        "id": "vp-mcq5",
+        "id": "u3p2-mcq5",
         "type": "mcq",
-        "question": "Feeling full of energy means you are _____.",
-        "options": [
-          "tired",
-          "energetic",
-          "stressed",
-          "depressed"
+        "question": "Fast food contains high amounts of fat and salt, which is bad for your _____.",
+        "options": ["health", "counsellor", "priority", "schedule"],
+        "correct": 0,
+        "explanation": "health = sức khỏe."
+      },
+      {
+        "id": "u3p2-mcq6",
+        "type": "mcq",
+        "question": "Good time management skills can help students reduce exam _____.",
+        "options": ["stress", "workout", "priority", "nutrition"],
+        "correct": 0,
+        "explanation": "reduce exam stress = giảm căng thẳng thi cử."
+      },
+      {
+        "id": "u3p2-mcq7",
+        "type": "mcq",
+        "question": "He does a 45-minute _____ at the gym three times a week.",
+        "options": ["workout", "anxiety", "delay", "priority"],
+        "correct": 0,
+        "explanation": "workout = buổi tập thể thao/thể hình."
+      },
+      {
+        "id": "u3p2-mcq8",
+        "type": "mcq",
+        "question": "Fresh fruits and vegetables provide essential _____ for growing teens.",
+        "options": ["vitamins", "stress", "anxiety", "delays"],
+        "correct": 0,
+        "explanation": "vitamins = các vitamin."
+      },
+      {
+        "id": "u3p2-match1",
+        "type": "matching",
+        "question": "Nối từ / cụm từ tiếng Anh (bên trái) với định nghĩa tiếng Việt (bên phải):",
+        "pairs": [
+          { "left": "skip breakfast", "right": "bỏ bữa sáng" },
+          { "left": "physical health", "right": "sức khỏe thể chất" },
+          { "left": "stress out", "right": "bị căng thẳng" },
+          { "left": "manage time", "right": "quản lý thời gian" },
+          { "left": "nutrition", "right": "dinh dưỡng" },
+          { "left": "workout", "right": "buổi tập thể dục" }
         ],
-        "correct": 1,
-        "explanation": "Energetic = tràn đầy năng lượng."
+        "explanation": "Ghép đúng từ vựng về chủ đề chăm sóc sức khỏe và thói quen sinh hoạt."
+      },
+      {
+        "id": "u3p2-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Kéo từ thích hợp từ ngân hàng từ vào chỗ trống (Chế độ dễ):",
+        "sentences": [
+          "Regular physical exercise helps improve your {0} health.",
+          "If you feel stressed, talk to your school {1}.",
+          "You should eat more fresh fruits and vegetables to get enough {2}.",
+          "Don't {3} your tasks until the deadline.",
+          "Sleep at least 8 hours a night to stay {4}."
+        ],
+        "blanks": [
+          "physical",
+          "counsellor",
+          "vitamins",
+          "delay",
+          "energetic"
+        ],
+        "explanation": "physical = thể chất, counsellor = chuyên gia tư vấn, vitamins = vitamin, delay = trì hoãn, energetic = tràn đầy năng lượng."
+      },
+      {
+        "id": "u3p2-fib2",
+        "type": "fib",
+        "mode": "hard",
+        "question_text": "Tự điền từ thích hợp vào chỗ trống (không có từ gợi ý):",
+        "sentences": [
+          "If you {0} breakfast, you will feel tired during morning classes.",
+          "Eating a {1} diet helps teenagers stay healthy.",
+          "Try to maintain an {2} attitude when facing difficult tasks.",
+          "Doing a daily {3} keeps your body fit and strong.",
+          "Make sure to make your health your top {4}."
+        ],
+        "blanks": [
+          "skip",
+          "well-balanced",
+          "optimistic",
+          "workout",
+          "priority"
+        ],
+        "explanation": "skip = bỏ bữa, well-balanced = cân bằng, optimistic = lạc quan, workout = bài tập, priority = sự ưu tiên."
       }
     ]
   }

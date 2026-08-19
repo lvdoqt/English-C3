@@ -1,231 +1,198 @@
 {
   "content": {
+    "practice_heading": "Thực hành bài tập tổng hợp",
+    "exercises_heading": "Tự luyện",
     "theory": {
-      "title": "A Closer Look 2 - Grammar: Defining Relative Clauses",
+      "title": "A Closer Look 2 - Unit 9: World Englishes",
       "sections": [
         {
-          "heading": "Defining Relative Clauses with Who, Which, That",
-          "content": "<div class='bg-blue-50 dark:bg-blue-900/20 p-4 rounded-lg'><p><strong>Cáº¥u trÃºc:</strong></p><p><strong>Danh tá»« (ngÆ°á»i) + who/that + V + O</strong></p><p><strong>Danh tá»« (váº­t) + which/that + V + O</strong></p></div><p><strong>1. Who/That cho ngÆ°á»i (chá»§ ngá»¯):</strong></p><ul class='list-disc pl-5 space-y-2'><li>Ex: The student <strong>who/that</strong> speaks English fluently will win the contest.</li></ul><p><strong>2. Which/That cho váº­t (chá»§ ngá»¯):</strong></p><ul class='list-disc pl-5 space-y-2'><li>Ex: The language <strong>which/that</strong> is spoken worldwide is English.</li></ul><p><strong>3. Whom/That cho ngÆ°á»i (tÃ¢n ngá»¯) - cÃ³ thá»ƒ bá»:</strong></p><ul class='list-disc pl-5 space-y-2'><li>Ex: The woman (whom/that) I met yesterday is a teacher.</li></ul><p><strong>4. Which/That cho váº­t (tÃ¢n ngá»¯) - cÃ³ thá»ƒ bá»:</strong></p><ul class='list-disc pl-5 space-y-2'><li>Ex: The book (which/that) I borrowed is about World Englishes.</li></ul><p><strong>5. Whose chá»‰ sá»Ÿ há»¯u:</strong></p><ul class='list-disc pl-5 space-y-2'><li>Ex: The student <strong>whose</strong> essay won the prize is very talented.</li></ul><p><strong>6. Where chá»‰ nÆ¡i chá»‘n:</strong></p><ul class='list-disc pl-5 space-y-2'><li>Ex: The country <strong>where</strong> English is an official language is India.</li></ul>"
-        },
-        {
-          "heading": "Reduced Relative Clauses",
-          "content": "<p><strong>RÃºt gá»n má»‡nh Ä‘á» quan há»‡:</strong></p><ul class='list-disc pl-5 space-y-2'><li><strong>Chá»§ Ä‘á»™ng (V-ing):</strong> The man <strong>speaking</strong> English is from Australia.</li><li><strong>Bá»‹ Ä‘á»™ng (V3/ed):</strong> The book <strong>written</strong> in English is a bestseller.</li><li><strong>To-infinitive:</strong> The first person <strong>to arrive</strong> was Mark.</li></ul>"
+          "heading": "Tóm tắt bài học A Closer Look 2",
+          "content": "\n      <div class='bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700 p-4 rounded-xl mb-4 text-sm leading-relaxed'>\n        <p class='font-bold text-emerald-800 dark:text-emerald-300 mb-1'>📌 Tổng quan bài học A Closer Look 2 - Unit 9: World Englishes</p>\n        <p>Học sinh ôn luyện kiến thức trọng tâm về từ vựng, ngữ pháp và kỹ năng bám sát Sách giáo khoa Tiếng Anh 9 Global Success.</p>\n      </div>\n    \n    <div class='fib-block mt-6 bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700 rounded-xl p-5'>\n      <p class='font-bold text-emerald-800 dark:text-emerald-300 mb-3'>📝 Luyện tập trong khung xanh: Điền từ vào chỗ trống</p>\n      <div class='space-y-2 text-sm'>\n        <p>1. English is spoken as an <input class='fib-input w-36 px-2 py-1 border-2 border-gray-300 dark:border-gray-600 rounded text-center mx-1 font-medium' data-ans='official language'> in many international countries.</p><p>2. People who can speak two languages fluently are <input class='fib-input w-28 px-2 py-1 border-2 border-gray-300 dark:border-gray-600 rounded text-center mx-1 font-medium' data-ans='bilingual'>.</p>\n      </div>\n      <button class='fib-check mt-4 bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-2 px-5 rounded-lg shadow transition-all'>Kiểm tra đáp án</button>\n      <div class='fib-feedback mt-3'></div>\n    </div>\n  "
         }
       ]
     },
     "practice": [
       {
-        "type": "mcq",
-        "question": "The language _____ is spoken in Australia is English.",
-        "options": [
-          "who",
-          "which",
-          "whose",
-          "where"
-        ],
-        "correct": 1,
-        "explanation": "which thay thế cho 'the language' (vật, chủ ngữ)."
+        "type": "reading",
+        "title": "Reading Comprehension Task",
+        "text": "English has become the most widely spoken language in the world. Today, more than 1.5 billion people speak English either as a first, second, or official language. In countries like Singapore, India, and Nigeria, English serves as a bridge for business and education. Different varieties of English have developed over time, including American English, British English, Australian English, and Singlish. Learning World Englishes helps students appreciate cultural diversity and communicate effectively across international borders."
       },
       {
-        "type": "mcq",
-        "question": "The man _____ car was stolen reported it to the police.",
-        "options": [
+        "q": "What is a language spoken as a native language by a person called?",
+        "opts": [
+          "second language",
+          "mother tongue",
+          "foreign language",
+          "accent"
+        ],
+        "c": 1,
+        "exp": "mother tongue = tiếng mẹ đẻ."
+      },
+      {
+        "q": "A person who can speak two languages fluently is _____.",
+        "opts": [
+          "monolingual",
+          "bilingual",
+          "trilingual",
+          "accented"
+        ],
+        "c": 1,
+        "exp": "bilingual = song ngữ."
+      },
+      {
+        "q": "The accent _____ he speaks with sounds like Australian English.",
+        "opts": [
+          "which",
           "who",
           "whom",
-          "whose",
-          "which"
+          "whose"
         ],
-        "correct": 2,
-        "explanation": "whose = sở hữu (car của the man)."
+        "c": 0,
+        "exp": "Mệnh đề quan hệ chỉ vật (accent) ➜ dùng 'which'."
       },
       {
-        "type": "mcq",
-        "question": "The year _____ English became a global language is hard to determine.",
-        "options": [
-          "who",
-          "which",
+        "q": "Children often _____ new words naturally while playing with foreign friends.",
+        "opts": [
+          "pick up",
+          "look for",
+          "stay up",
+          "break down"
+        ],
+        "c": 0,
+        "exp": "pick up = học lỏm, tiếp thu tự nhiên."
+      },
+      {
+        "q": "English is an _____ language in India and Singapore.",
+        "opts": [
+          "official",
+          "informal",
+          "unofficial",
+          "ancient"
+        ],
+        "c": 0,
+        "exp": "official language = ngôn ngữ chính thức."
+      },
+      {
+        "q": "She has a very clear American _____.",
+        "opts": [
+          "accent",
+          "canyon",
+          "thatched",
+          "counsellor"
+        ],
+        "c": 0,
+        "exp": "accent = giọng điệu."
+      },
+      {
+        "q": "The country _____ English is spoken as a first language includes the UK.",
+        "opts": [
           "where",
-          "when"
-        ],
-        "correct": 3,
-        "explanation": "when thay thế cho 'the year' (thời gian)."
-      },
-      {
-        "type": "mcq",
-        "question": "Reduce: 'The students who are studying English' → 'The students _____ English'.",
-        "options": [
-          "study",
-          "studies",
-          "studying",
-          "studied"
-        ],
-        "correct": 2,
-        "explanation": "Rút gọn: who are studying → studying."
-      },
-      {
-        "type": "mcq",
-        "question": "Reduce: 'The letter which was sent yesterday' → 'The letter _____ yesterday'.",
-        "options": [
-          "send",
-          "sends",
-          "sending",
-          "sent"
-        ],
-        "correct": 3,
-        "explanation": "Rút gọn bị động: which was sent → sent."
-      },
-      {
-        "type": "mcq",
-        "question": "The only student _____ passed the exam was Mark.",
-        "options": [
           "who",
-          "whom",
-          "to pass",
-          "passing"
-        ],
-        "correct": 0,
-        "explanation": "who thay thế cho người (chủ ngữ). Cũng có thể rút gọn thành 'to pass'."
-      },
-      {
-        "type": "mcq",
-        "question": "Which relative pronoun can replace 'that' for people as subject?",
-        "options": [
-          "who",
-          "which",
-          "where",
-          "when"
-        ],
-        "correct": 0,
-        "explanation": "who và that đều có thể dùng cho người (chủ ngữ)."
-      },
-      {
-        "type": "mcq",
-        "question": "The book _____ cover is red is mine.",
-        "options": [
-          "who",
-          "which",
-          "whose",
-          "that"
-        ],
-        "correct": 2,
-        "explanation": "whose chỉ sở hữu: cover của the book."
-      },
-      {
-        "type": "mcq",
-        "question": "The school _____ I study English is very good.",
-        "options": [
-          "who",
-          "which",
-          "whose",
-          "where"
-        ],
-        "correct": 3,
-        "explanation": "where thay thế cho 'the school' (nơi chốn)."
-      },
-      {
-        "type": "mcq",
-        "question": "In defining relative clauses, we use _____ instead of 'who' for objects (people as object).",
-        "options": [
-          "whom",
-          "which",
-          "whose",
-          "where"
-        ],
-        "correct": 0,
-        "explanation": "whom dùng cho người làm tân ngữ (có thể thay bằng that hoặc bỏ)."
-      }
-    ],
-    "exercises": [
-      {
-        "id": "acl2-mcq1",
-        "type": "mcq",
-        "question": "The teacher ______ teaches English is from Australia.",
-        "options": [
-          "who",
-          "which",
-          "whose",
-          "where"
-        ],
-        "correct": 0,
-        "explanation": "who thay tháº¿ cho 'the teacher' (ngÆ°á»i, chá»§ ngá»¯)."
-      },
-      {
-        "id": "acl2-mcq2",
-        "type": "mcq",
-        "question": "English is a language ______ is spoken all over the world.",
-        "options": [
-          "who",
-          "which",
-          "whom",
-          "where"
-        ],
-        "correct": 1,
-        "explanation": "which thay tháº¿ cho 'a language' (váº­t, chá»§ ngá»¯)."
-      },
-      {
-        "id": "acl2-mcq3",
-        "type": "mcq",
-        "question": "The girl ______ I met at the English club is from Singapore.",
-        "options": [
-          "who",
-          "whom",
           "which",
           "whose"
         ],
-        "correct": 1,
-        "explanation": "whom thay tháº¿ cho ngÆ°á»i (tÃ¢n ngá»¯)."
+        "c": 0,
+        "exp": "Trạng từ quan hệ chỉ nơi chốn (The country) ➜ dùng 'where'."
       },
       {
-        "id": "acl2-mcq4",
-        "type": "mcq",
-        "question": "The country ______ English is the official language is Australia.",
-        "options": [
+        "q": "He speaks English so _____ that everyone thinks he is a native speaker.",
+        "opts": [
+          "fluently",
+          "badly",
+          "slowly",
+          "hardly"
+        ],
+        "c": 0,
+        "exp": "fluently = trôi chảy."
+      },
+      {
+        "q": "There are many different _____ of English around the world.",
+        "opts": [
+          "varieties",
+          "obstacles",
+          "priorities",
+          "trams"
+        ],
+        "c": 0,
+        "exp": "varieties = các biến thể."
+      },
+      {
+        "q": "The teacher _____ teaches us English is from Canada.",
+        "opts": [
           "who",
           "which",
-          "whose",
+          "where",
+          "whose"
+        ],
+        "c": 0,
+        "exp": "who thay cho người làm chủ ngữ (The teacher)."
+      },
+      {
+        "q": "Which of the following are varieties of English? (Select 2 correct answers)",
+        "opts": [
+          "British English",
+          "Spanish",
+          "American English",
+          "Japanese"
+        ],
+        "c": [
+          0,
+          2
+        ],
+        "exp": "British English và American English là 2 biến thể tiếng Anh."
+      },
+      {
+        "q": "Which relative pronouns can be used for people? (Select 2 correct answers)",
+        "opts": [
+          "who",
+          "which",
+          "that",
           "where"
         ],
-        "correct": 3,
-        "explanation": "where = nÆ¡i chá»‘n (in which)."
+        "c": [
+          0,
+          2
+        ],
+        "exp": "Who và That có thể dùng thay thế cho người."
       },
       {
-        "id": "acl2-mcq5",
-        "type": "mcq",
-        "question": "The student ______ father is a teacher speaks English very well.",
-        "options": [
-          "who",
-          "whom",
-          "whose",
-          "which"
+        "type": "matching",
+        "question": "Ghép từ vựng tiếng Anh (bên trái) với nghĩa tiếng Việt tương ứng (bên phải):",
+        "pairs": [
+          {
+            "left": "mother tongue",
+            "right": "tiếng mẹ đẻ"
+          },
+          {
+            "left": "official language",
+            "right": "ngôn ngữ chính thức"
+          },
+          {
+            "left": "bilingual",
+            "right": "song ngữ"
+          },
+          {
+            "left": "accent",
+            "right": "giọng điệu"
+          },
+          {
+            "left": "pick up",
+            "right": "học lỏm tự nhiên"
+          }
         ],
-        "correct": 2,
-        "explanation": "whose = sá»Ÿ há»¯u (father cá»§a the student)."
+        "explanation": "Ghép đúng cặp từ vựng theo chủ đề bài học."
       },
       {
-        "id": "acl2-mcq6",
-        "type": "mcq",
-        "question": "The woman who is speaking English â†’ The woman ______ English.",
-        "options": [
-          "speak",
-          "speaks",
-          "speaking",
-          "spoken"
-        ],
-        "correct": 2,
-        "explanation": "RÃºt gá»n: who is speaking â†’ speaking."
+        "type": "fill_in_blank",
+        "question": "She speaks English with an Australian _____. (accent/mother)",
+        "answer": "accent",
+        "explanation": "Australian accent = giọng Anh-Úc."
       },
       {
-        "id": "acl2-mcq7",
-        "type": "mcq",
-        "question": "The book which was published last year â†’ The book ______ last year.",
-        "options": [
-          "publish",
-          "publishes",
-          "publishing",
-          "published"
-        ],
-        "correct": 3,
-        "explanation": "RÃºt gá»n: which was published â†’ published."
+        "type": "fill_in_blank",
+        "question": "Vietnamese is my _____ tongue. (mother/official)",
+        "answer": "mother",
+        "explanation": "mother tongue = tiếng mẹ đẻ."
       }
     ]
   }

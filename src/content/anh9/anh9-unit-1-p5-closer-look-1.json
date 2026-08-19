@@ -1,5 +1,7 @@
 {
   "content": {
+    "practice_heading": "Thực hành trắc nghiệm",
+    "exercises_heading": "Tự luyện",
     "theory": {
       "title": "A Closer Look 1 - Vocabulary & Pronunciation",
       "sections": [
@@ -87,6 +89,37 @@
         "options": ["pack - park", "chat - cattle", "kettle - chart", "marry - merry"],
         "correct": 1,
         "explanation": "'chat' /tʃæt/ và 'cattle' /ˈkæt.əl/ đều có âm /æ/."
+      },
+      {
+        "type": "matching",
+        "question": "Ghép người phục vụ cộng đồng (bên trái) với trách nhiệm tương ứng (bên phải):",
+        "pairs": [
+          {
+            "left": "police officer",
+            "right": "protects people and property"
+          },
+          {
+            "left": "garbage collector",
+            "right": "takes people's rubbish away"
+          },
+          {
+            "left": "firefighter",
+            "right": "puts out fires and saves people"
+          },
+          {
+            "left": "electrician",
+            "right": "repairs electrical wires and equipment"
+          },
+          {
+            "left": "delivery person",
+            "right": "delivers goods to people's houses"
+          },
+          {
+            "left": "artisan",
+            "right": "makes traditional products by hand"
+          }
+        ],
+        "explanation": "Ghép đúng người phục vụ cộng đồng với trách nhiệm của họ."
       }
     ],
     "exercises": [
@@ -301,6 +334,48 @@
         ],
         "correct": 2,
         "explanation": "cattle /ˈkæt.əl/ có âm /æ/."
+      },
+      {
+        "id": "acl1-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Kéo từ trong ngân hàng từ vào chỗ trống để hoàn thành câu (Chế độ dễ):",
+        "sentences": [
+          "A {0} keeps law and order in the community.",
+          "A {1} takes people's rubbish away.",
+          "An {2} repairs electrical wires and equipment.",
+          "A {3} puts out fires and saves people.",
+          "Objects made out of clay are known as {4}."
+        ],
+        "blanks": [
+          "police officer",
+          "garbage collector",
+          "electrician",
+          "firefighter",
+          "pottery"
+        ],
+        "explanation": "police officer = cảnh sát, garbage collector = người thu gom rác, electrician = thợ điện, firefighter = lính cứu hỏa, pottery = đồ gốm."
+      },
+      {
+        "id": "acl1-fib2",
+        "type": "fib",
+        "mode": "hard",
+        "question_text": "Tự điền từ thích hợp vào chỗ trống (không có từ gợi ý):",
+        "sentences": [
+          "A skilled {0} makes beautiful flower vases from clay.",
+          "Tourists to Hoi An usually buy traditional {1} such as lanterns.",
+          "Bun cha and pho are examples of famous Vietnamese {2}.",
+          "Making fabric by crossing threads is called {3}.",
+          "The word 'garbage' has the vowel sound {4}."
+        ],
+        "blanks": [
+          "artisan",
+          "handicrafts",
+          "speciality food",
+          "weaving",
+          "/ɑ:/"
+        ],
+        "explanation": "artisan = nghệ nhân, handicrafts = đồ thủ công, speciality food = đặc sản ẩm thực, weaving = dệt vải, garbage = /ˈɡɑː.bɪdʒ/ có âm /ɑ:/."
       }
     ]
   }

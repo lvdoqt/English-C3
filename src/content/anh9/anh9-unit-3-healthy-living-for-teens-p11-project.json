@@ -1,97 +1,219 @@
 {
   "content": {
+    "practice_heading": "Dự án học tập",
+    "exercises_heading": "Hướng dẫn thực hiện",
     "theory": {
-      "title": "Project: Design a Healthy Living Campaign",
+      "title": "Project: Design a Healthy Living Campaign for Your School",
       "sections": [
         {
-          "heading": "Project Instructions",
-          "content": "<p><strong>Work in groups. Design a healthy living campaign for your school.</strong></p><p><strong>Step 1: Choose your campaign focus</strong></p><ul class='list-disc pl-5 space-y-2'><li>Healthy eating (say no to junk food)</li><li>Physical activity (get moving!)</li><li>Mental health (stress management)</li><li>Sleep hygiene (sleep well, live well)</li></ul><p><strong>Step 2: Plan your campaign</strong></p><ul class='list-disc pl-5 space-y-2'><li>Campaign name and slogan</li><li>Target audience (who do you want to reach?)</li><li>Key message (what do you want to say?)</li><li>Activities (posters, events, challenges, talks, etc.)</li></ul><p><strong>Step 3: Prepare your presentation</strong></p><table class='w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-gray-100 dark:bg-gray-800'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Part</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Content</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Introduction</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Campaign name, slogan, and focus</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Problem</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Why is this issue important for teens?</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Activities</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>What will you do? When? Where?</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Expected results</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>What changes do you hope to see?</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Conclusion</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Why everyone should join your campaign</td></tr></tbody></table>"
+          "heading": "🎯 Mục tiêu dự án Unit 3",
+          "content": "<div class='bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700 p-5 rounded-2xl text-sm leading-relaxed space-y-3'><p class='font-bold text-emerald-800 dark:text-emerald-300'>Thiết kế áp phích / chiến dịch truyền thông về lối sống lành mạnh cho học sinh trường bạn (Healthy Living Campaign).</p><p><strong>Các bước thực hiện:</strong></p><ol class='list-decimal pl-5 space-y-1.5'><li>Làm việc theo nhóm (3 - 5 học sinh). Chọn một chủ đề cụ thể: <em>Dinh dưỡng hợp lý, Quản lý thời gian & Căng thẳng, Thói quen ngủ đủ giấc, Hoạt động thể chất...</em></li><li>Thiết kế áp phích (poster) có khẩu hiệu (slogan) ấn tượng, hình ảnh minh họa và 3 - 4 lời khuyên thiết thực.</li><li>Thuyết trình sản phẩm trước lớp (2 - 3 phút), giải thích lý do lựa chọn thông điệp và cách áp dụng vào thực tế.</li></ol></div>"
         },
         {
-          "heading": "Sample Campaign: 'Eat Smart, Live Strong'",
-          "content": "<div class='bg-gray-50 dark:bg-gray-800 p-4 rounded-xl border border-gray-200 dark:border-gray-700 my-3'><p><strong>Campaign Name:</strong> Eat Smart, Live Strong</p><p><strong>Slogan:</strong> You are what you eat!</p><p><strong>Focus:</strong> Healthy eating habits for teens</p><p><strong>Why it's important:</strong> Many students in our school eat junk food and skip meals. If they continue this habit, they may face health problems like obesity and lack of energy.</p><p><strong>Activities:</strong></p><ul class='list-disc pl-5 space-y-1'><li>Poster competition: Design posters about healthy food</li><li>Healthy lunch day: Bring healthy food to school and share</li><li>Nutrition workshop: Invite a nutritionist to talk to students</li><li>Water challenge: Drink 2 litres of water every day for a week</li></ul><p><strong>Expected results:</strong> If students join our campaign, they can learn about nutrition and develop healthier eating habits. We hope to reduce junk food consumption in our school by 30% in one month.</p><p><strong>Join us!</strong> If you care about your health, you should join 'Eat Smart, Live Strong' today!</p></div>"
+          "heading": "💡 Bài thuyết trình mẫu (Sample Presentation)",
+          "content": "<div class='bg-gray-50 dark:bg-gray-800 p-4 rounded-xl text-sm border border-gray-200 dark:border-gray-700 leading-relaxed space-y-2'><p><em>\"Hello everyone! Welcome to our group's presentation. Today, we are excited to share our campaign poster titled: <strong>'Stay Active, Stress Less!'</strong></em></p><p><em>Our campaign focuses on physical health and stress management for 9th graders. As you know, school exams can make us feel stressed out. Therefore, we suggest three key tips: First, make health your priority by sleeping at least 8 hours. Second, do a 30-minute workout daily. Third, talk to our school counsellor whenever you feel anxious.</em></p><p><em>Remember: If you take care of your body today, you will enjoy a brighter tomorrow! Thank you for listening!\"</em></p></div>"
         }
       ]
     },
     "practice": [
       {
         "type": "mcq",
-        "question": "What is the first step of the project?",
-        "options": ["make a poster", "choose your campaign focus", "present", "write a report"],
-        "correct": 1,
-        "explanation": "Step 1: Choose your campaign focus."
-      },
-      {
-        "type": "mcq",
-        "question": "Which is NOT a suggested campaign focus?",
-        "options": ["healthy eating", "physical activity", "learning English", "mental health"],
-        "correct": 2,
-        "explanation": "Learning English is not a suggested campaign focus."
-      },
-      {
-        "type": "mcq",
-        "question": "What should your campaign have besides a name?",
-        "options": ["a logo", "a slogan", "a mascot", "a song"],
-        "correct": 1,
-        "explanation": "The campaign should have a name and a slogan."
-      },
-      {
-        "type": "mcq",
-        "question": "The sample campaign 'Eat Smart, Live Strong' focuses on _____.",
-        "options": ["physical activity", "healthy eating habits", "mental health", "sleep hygiene"],
-        "correct": 1,
-        "explanation": "'Eat Smart, Live Strong' focuses on healthy eating habits."
-      },
-      {
-        "type": "mcq",
-        "question": "What is the slogan of the sample campaign?",
-        "options": ["Move more, stress less", "You are what you eat", "Sleep well, live well", "Get moving"],
-        "correct": 1,
-        "explanation": "The slogan is 'You are what you eat!'"
-      },
-      {
-        "type": "mcq",
-        "question": "What activity is suggested in the sample campaign?",
-        "options": ["marathon", "poster competition", "swimming contest", "cooking class"],
-        "correct": 1,
-        "explanation": "A poster competition about healthy food is suggested."
-      },
-      {
-        "type": "mcq",
-        "question": "What result does the sample campaign hope to achieve?",
-        "options": ["reduce junk food by 30%", "increase test scores", "build a new gym", "hire more teachers"],
+        "question": "What is the primary goal of the Unit 3 Project?",
+        "options": [
+          "To design a poster and presentation about a healthy living campaign for students.",
+          "To write a history essay about ancient doctors.",
+          "To construct a model of a school building.",
+          "To test physical fitness on a running track."
+        ],
         "correct": 0,
-        "explanation": "They hope to reduce junk food consumption by 30% in one month."
+        "explanation": "Dự án yêu cầu thiết kế áp phích và thuyết trình về chiến dịch lối sống lành mạnh."
       },
       {
         "type": "mcq",
-        "question": "The project presentation should include: Introduction, Problem, Activities, Expected results, and _____.",
-        "options": ["Budget", "Conclusion", "Timeline", "Q&A"],
-        "correct": 1,
-        "explanation": "The presentation ends with a conclusion and call for action."
+        "question": "What is a catchy slogan for a school Healthy Living Campaign poster?",
+        "options": [
+          "Stay Active, Eat Well, Stress Less!",
+          "Play games all night long!",
+          "Skip breakfast every day!",
+          "Eat more candy!"
+        ],
+        "correct": 0,
+        "explanation": "Khẩu hiệu 'Stay Active, Eat Well, Stress Less!' vừa ngắn gọn, ấn tượng và đúng chủ đề."
       },
       {
         "type": "mcq",
-        "question": "The essay asks students to write about their campaign including name, focus, activities, and _____.",
-        "options": ["budget", "expected results", "timeline", "team members"],
-        "correct": 1,
-        "explanation": "The essay should include expected results."
+        "question": "What information should be included in your group's campaign poster?",
+        "options": [
+          "Healthy habits tips, clear images, and a catchy slogan",
+          "Rules of playing online games",
+          "Computer game cheat codes",
+          "Weather forecast of last week"
+        ],
+        "correct": 0,
+        "explanation": "Áp phích cần có hình ảnh, slogan và các thông điệp lời khuyên sức khỏe."
       },
       {
         "type": "mcq",
-        "question": "The sample campaign invites students to join by saying: 'If you care about your health, you _____ join.'",
-        "options": ["can", "may", "should", "must"],
-        "correct": 2,
-        "explanation": "'You should join' is used to encourage participation."
+        "question": "How long should your group presentation be when presenting in class?",
+        "options": ["2 - 3 minutes", "30 minutes", "1 hour", "10 seconds"],
+        "correct": 0,
+        "explanation": "Thời lượng thuyết trình tiêu chuẩn từ 2 - 3 phút."
+      },
+      {
+        "type": "mcq",
+        "question": "How many members are recommended for each project group?",
+        "options": ["3 - 5 students", "50 students", "100 students", "Only 1 student"],
+        "correct": 0,
+        "explanation": "Nhóm dự án nên có từ 3 - 5 học sinh."
+      },
+      {
+        "type": "mcq",
+        "question": "What is the main topic of the sample poster in the project guide?",
+        "options": [
+          "Physical health and stress management for 9th graders",
+          "Buying computer parts",
+          "Travelling abroad",
+          "Making pottery"
+        ],
+        "correct": 0,
+        "explanation": "Áp phích mẫu tập trung vào sức khỏe thể chất và quản lý căng thẳng."
+      },
+      {
+        "type": "mcq",
+        "question": "Which advice is included in the sample presentation script?",
+        "options": [
+          "Make health your priority by sleeping at least 8 hours",
+          "Stay up late playing games",
+          "Drink more soft drinks",
+          "Skip breakfast"
+        ],
+        "correct": 0,
+        "explanation": "Bài mẫu khuyên ngủ đủ 8 tiếng và tập luyện 30 phút mỗi ngày."
+      },
+      {
+        "type": "mcq",
+        "question": "Why is designing a campaign poster useful for students?",
+        "options": [
+          "It raises awareness about healthy routines and teamwork",
+          "It helps students play games better",
+          "It replaces all final exams",
+          "It gives students free food"
+        ],
+        "correct": 0,
+        "explanation": "Nâng cao nhận thức về lối sống lành mạnh và rèn luyện kỹ năng làm việc nhóm."
+      },
+      {
+        "type": "mcq",
+        "question": "Which section of the presentation introduces the main tips?",
+        "options": [
+          "Main body / key presentation tips",
+          "Opening greetings only",
+          "Thank you slide",
+          "Title slide"
+        ],
+        "correct": 0,
+        "explanation": "Phần thân bài thuyết trình dùng để trình bày các lời khuyên chính."
+      },
+      {
+        "type": "mcq",
+        "question": "How should you finish your group presentation?",
+        "options": [
+          "Thank the teacher and classmates for listening",
+          "Run out of the classroom immediately",
+          "Stop talking without saying goodbye",
+          "Complain about the task"
+        ],
+        "correct": 0,
+        "explanation": "Cảm ơn thầy cô và các bạn đã chú ý theo dõi bài thuyết trình."
       }
     ],
     "exercises": [
       {
-        "id": "proj-essay1",
+        "id": "u3p11-essay1",
         "type": "essay",
-        "question": "Write a paragraph (80-100 words) describing your healthy living campaign for school. Include: campaign name, focus, activities, and expected results.",
-        "sample_answer": "Our campaign is called 'Move More, Stress Less'. It focuses on physical activity and mental health. Many students spend too much time on screens and feel stressed about exams. We will organize a morning yoga session every Tuesday and a football tournament on Friday afternoons. We will also set up a 'stress-free zone' in the library where students can meditate and relax. If students join our activities, they can reduce stress and improve their physical health. I believe this campaign will help create a healthier and happier school environment.",
-        "explanation": "Học sinh viết đoạn văn mô tả chiến dịch sống khỏe của mình, bao gồm tên chiến dịch, trọng tâm, hoạt động và kết quả mong đợi."
+        "question": "Write a short presentation script (80-100 words) introducing your group's poster for the 'Healthy Living Campaign' at your school.",
+        "sample_answer": "Good morning everyone! Welcome to our group presentation. Today, we are proud to present our campaign poster titled 'Eat Well, Move Daily, Stress Less!'. Our project aims to raise awareness about physical and mental health for 9th graders. First, we encourage students to eat a well-balanced diet rich in whole grains and fresh fruits instead of junk food. Second, we recommend doing at least 30 minutes of physical workouts like yoga or badminton every day. Finally, if you feel stressed about exams, don't hesitate to talk to our school counsellor. Thank you for listening!",
+        "explanation": "Học sinh thực hành viết kịch bản thuyết trình giới thiệu sản phẩm áp phích dự án lối sống lành mạnh."
+      },
+      {
+        "id": "u3p11-mcq1",
+        "type": "mcq",
+        "question": "What is a good catchy slogan for a school Healthy Living Campaign poster?",
+        "options": [
+          "Stay Active, Eat Well, Stress Less!",
+          "Play games all night long!",
+          "Skip breakfast and sleep in class!",
+          "Eat more candy every day!"
+        ],
+        "correct": 0,
+        "explanation": "Khẩu hiệu 'Stay Active, Eat Well, Stress Less!' vừa ngắn gọn, ấn tượng và đúng chủ đề."
+      },
+      {
+        "id": "u3p11-mcq2",
+        "type": "mcq",
+        "question": "When presenting your poster to the class, what should you include?",
+        "options": [
+          "Campaign title, main health tips, and reasons why teens should care",
+          "Only your favorite movie characters",
+          "Rules of playing online games",
+          "Shopping prices of clothes"
+        ],
+        "correct": 0,
+        "explanation": "Bài thuyết trình cần có tiêu đề chiến dịch, các lời khuyên chính và lý do áp dụng."
+      },
+      {
+        "id": "u3p11-match1",
+        "type": "matching",
+        "question": "Nối khẩu hiệu truyền thông (bên trái) với chủ đề sức khỏe tương ứng (bên phải):",
+        "pairs": [
+          { "left": "Fuel Your Body with Whole Grains!", "right": "Chủ đề Dinh dưỡng & Khẩu phần ăn" },
+          { "left": "30 Minutes a Day Keeps the Doctor Away!", "right": "Chủ đề Rèn luyện Thể chất" },
+          { "left": "Breathe Deep & Talk to a Counsellor!", "right": "Chủ đề Quản lý Căng thẳng & Tinh thần" },
+          { "left": "Sleep 8 Hours for Maximum Energy!", "right": "Chủ đề Giấc ngủ & Thời gian biểu" }
+        ],
+        "explanation": "Ghép đúng từng khẩu hiệu poster với chủ đề chiến dịch tương ứng."
+      },
+      {
+        "id": "u3p11-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Kéo từ thích hợp từ ngân hàng từ vào chỗ trống về dự án truyền thông (Chế độ dễ):",
+        "sentences": [
+          "Our campaign poster is titled '{0} Active, Stress Less!'.",
+          "We want to encourage students to eat a {1} diet.",
+          "Teenagers should do daily {2} workouts.",
+          "If you feel anxious, visit the school {3}.",
+          "Make your health your number one {4}!"
+        ],
+        "blanks": [
+          "Stay",
+          "well-balanced",
+          "physical",
+          "counsellor",
+          "priority"
+        ],
+        "explanation": "Stay = hãy giữ, well-balanced = cân bằng, physical = thể chất, counsellor = người tư vấn, priority = sự ưu tiên."
+      },
+      {
+        "id": "u3p11-fib2",
+        "type": "fib",
+        "mode": "hard",
+        "question_text": "Tự điền từ thích hợp vào chỗ trống hoàn thành báo cáo dự án (không có từ gợi ý):",
+        "sentences": [
+          "The main goal of our campaign is to raise health {0} among teens.",
+          "Students should avoid eating too much {1} food and drinking soft drinks.",
+          "It is important to manage your time and not {2} your homework.",
+          "Doing 30 minutes of {3} daily boosts your physical strength.",
+          "Thank you for listening to our group {4}!"
+        ],
+        "blanks": [
+          "awareness",
+          "junk",
+          "delay",
+          "workout",
+          "presentation"
+        ],
+        "explanation": "awareness = nhận thức, junk = đồ ăn vặt, delay = trì hoãn, workout = tập thể lực, presentation = bài thuyết trình."
       }
     ]
   }

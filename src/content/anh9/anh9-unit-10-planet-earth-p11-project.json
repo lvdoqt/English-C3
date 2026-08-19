@@ -1,205 +1,198 @@
 {
   "content": {
+    "practice_heading": "Thực hành bài tập tổng hợp",
+    "exercises_heading": "Tự luyện",
     "theory": {
-      "title": "Project: Environmental Campaign",
+      "title": "Project - Unit 10: Planet Earth",
       "sections": [
         {
-          "heading": "Project Task: Create an Environmental Campaign",
-          "content": "<div class='bg-green-50 dark:bg-green-900/20 p-6 rounded-xl'><p class='font-semibold text-lg mb-3'>🌍 Project: Design a campaign to protect Planet Earth</p><p><strong>Instructions:</strong> Work in groups to create a campaign that raises awareness about an environmental issue. Your campaign should include:</p><ol class='list-decimal pl-5 space-y-3 mt-3'><li><strong>Choose an issue:</strong> Pick one environmental problem (plastic pollution, global warming, deforestation, etc.)</li><li><strong>Campaign name:</strong> Create a catchy name and slogan for your campaign</li><li><strong>Actions:</strong> List 3-5 specific actions people can take</li><li><strong>Poster:</strong> Design a poster with images and key messages</li><li><strong>Presentation:</strong> Present your campaign to the class using non-defining relative clauses</li></ol></div>"
-        },
-        {
-          "heading": "Useful Language for Presentations",
-          "content": "<div class='bg-blue-50 dark:bg-blue-900/20 p-4 rounded-lg'><p><strong>Example presentation using non-defining clauses:</strong></p><p>'Our campaign, which is called <strong>Clean Ocean</strong>, focuses on reducing plastic waste. Plastic pollution, which harms marine life, is a serious problem. Our school, where we spend most of our time, is the perfect place to start. We encourage everyone, who can make a difference, to join us.'</p></div>"
+          "heading": "Tóm tắt bài học Project",
+          "content": "\n      <div class='bg-blue-50 dark:bg-blue-900/20 border border-blue-200 dark:border-blue-700 p-4 rounded-xl mb-4 text-sm leading-relaxed'>\n        <p class='font-bold text-blue-800 dark:text-blue-300 mb-1'>📌 Tổng quan bài học Project - Unit 10: Planet Earth</p>\n        <p>Học sinh ôn luyện kiến thức trọng tâm về từ vựng, ngữ pháp và kỹ năng bám sát Sách giáo khoa Tiếng Anh 9 Global Success.</p>\n      </div>\n    \n    <div class='fib-block mt-6 bg-blue-50 dark:bg-blue-900/20 border border-blue-200 dark:border-blue-700 rounded-xl p-5'>\n      <p class='font-bold text-blue-800 dark:text-blue-300 mb-3'>📝 Luyện tập trong khung xanh: Điền từ vào chỗ trống</p>\n      <div class='space-y-2 text-sm'>\n        <p>1. The destruction of forests leads to severe loss of <input class='fib-input w-36 px-2 py-1 border-2 border-gray-300 dark:border-gray-600 rounded text-center mx-1 font-medium' data-ans='biodiversity'>.</p><p>2. Tigers and pandas are protected because they are <input class='fib-input w-44 px-2 py-1 border-2 border-gray-300 dark:border-gray-600 rounded text-center mx-1 font-medium' data-ans='endangered species'>.</p>\n      </div>\n      <button class='fib-check mt-4 bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-2 px-5 rounded-lg shadow transition-all'>Kiểm tra đáp án</button>\n      <div class='fib-feedback mt-3'></div>\n    </div>\n  "
         }
       ]
     },
     "practice": [
       {
-        "type": "mcq",
-        "question": "What is the project about?",
-        "options": [
-          "creating a music video",
-          "designing an environmental campaign",
-          "writing a novel",
-          "building a robot"
-        ],
-        "correct": 1,
-        "explanation": "The project is to design a campaign to protect Planet Earth (bảo vệ Trái Đất)."
+        "type": "reading",
+        "title": "Reading Comprehension Task",
+        "text": "Planet Earth is home to millions of plant and animal species living in balanced ecosystems. Forests, oceans, and wetlands provide essential clean air, fresh water, and natural resources. However, human activities such as deforestation, industrial pollution, and over-hunting threaten global biodiversity. Severe consequences like climate change and extreme weather events are becoming more frequent. Protecting endangered species and establishing national conservation parks are vital steps to safeguard our planet for future generations."
       },
       {
-        "type": "mcq",
-        "question": "What is the first step in creating the campaign?",
-        "options": [
-          "design a poster",
-          "choose an environmental issue",
-          "make a presentation",
-          "find a sponsor"
+        "q": "What is the natural environment in which an animal lives called?",
+        "opts": [
+          "habitat",
+          "accent",
+          "itinerary",
+          "counsellor"
         ],
-        "correct": 1,
-        "explanation": "Bước đầu tiên là chọn một vấn đề môi trường (pick one environmental problem)."
+        "c": 0,
+        "exp": "habitat = môi trường sống tự nhiên."
       },
       {
-        "type": "mcq",
-        "question": "How many specific actions should the campaign list?",
-        "options": [
-          "1-2",
-          "3-5",
-          "6-10",
-          "as many as possible"
+        "q": "Species that are at risk of disappearing forever are _____ species.",
+        "opts": [
+          "endangered",
+          "official",
+          "bilingual",
+          "bare"
         ],
-        "correct": 1,
-        "explanation": "The instructions say: 'List 3-5 specific actions people can take.'"
+        "c": 0,
+        "exp": "endangered species = loài có nguy cơ tuyệt chủng."
       },
       {
-        "type": "mcq",
-        "question": "What grammar structure must be used in the presentation?",
-        "options": [
-          "defining relative clauses",
-          "non-defining relative clauses",
-          "simple present tense",
-          "conditional type 2"
-        ],
-        "correct": 1,
-        "explanation": "The project requires using non-defining relative clauses in the presentation."
-      },
-      {
-        "type": "mcq",
-        "question": "'Our campaign, which is called Clean Ocean, focuses on plastic waste.' This is an example of _____.",
-        "options": [
-          "a defining relative clause",
-          "a non-defining relative clause",
-          "a simple sentence",
-          "a question"
-        ],
-        "correct": 1,
-        "explanation": "Đây là mệnh đề quan hệ không xác định (non-defining), có dấu phẩy."
-      },
-      {
-        "type": "mcq",
-        "question": "What should the campaign poster include?",
-        "options": [
-          "only text",
-          "images and key messages",
-          "a song",
-          "a video link"
-        ],
-        "correct": 1,
-        "explanation": "The poster should include images and key messages (hình ảnh và thông điệp chính)."
-      },
-      {
-        "type": "mcq",
-        "question": "What is an example campaign name mentioned in the sample?",
-        "options": [
-          "Green Earth",
-          "Clean Ocean",
-          "Save the Forest",
-          "Blue Sky"
-        ],
-        "correct": 1,
-        "explanation": "The sample campaign is called 'Clean Ocean' (Đại dương sạch)."
-      },
-      {
-        "type": "mcq",
-        "question": "In the sample, what problem does 'Clean Ocean' focus on?",
-        "options": [
-          "air pollution",
-          "plastic waste",
-          "deforestation",
-          "noise pollution"
-        ],
-        "correct": 1,
-        "explanation": "'Clean Ocean' focuses on reducing plastic waste (rác thải nhựa)."
-      },
-      {
-        "type": "mcq",
-        "question": "According to the sample, where is the perfect place to start?",
-        "options": [
-          "the government office",
-          "our school",
-          "the ocean",
-          "the forest"
-        ],
-        "correct": 1,
-        "explanation": "'Our school, where we spend most of our time, is the perfect place to start.'"
-      },
-      {
-        "type": "mcq",
-        "question": "What is the ultimate goal of the project?",
-        "options": [
-          "to win a prize",
-          "to raise awareness and protect the environment",
-          "to get good grades",
-          "to impress the teacher"
-        ],
-        "correct": 1,
-        "explanation": "The goal is to raise awareness about an environmental issue and protect Planet Earth."
-      }
-    ],
-    "exercises": [
-      {
-        "id": "p11-mcq1",
-        "type": "mcq",
-        "question": "What is the first step in creating an environmental campaign?",
-        "options": [
-          "design a poster",
-          "choose an issue",
-          "make a slogan",
-          "present to class"
-        ],
-        "correct": 1,
-        "explanation": "Bước đầu tiên là chọn một vấn đề môi trường."
-      },
-      {
-        "id": "p11-mcq2",
-        "type": "mcq",
-        "question": "Complete: 'Our campaign, ______ is called Clean Ocean, focuses on plastic waste.'",
-        "options": [
-          "who",
+        "q": "The Earth is the planet on _____ we live.",
+        "opts": [
           "which",
-          "whose",
-          "where"
+          "where",
+          "whom",
+          "whose"
         ],
-        "correct": 1,
-        "explanation": "Non-defining: which cho vật (our campaign)."
+        "c": 0,
+        "exp": "Giới từ + which: 'on which we live'."
       },
       {
-        "id": "p11-mcq3",
-        "type": "mcq",
-        "question": "What should your campaign include according to the instructions?",
-        "options": [
-          "a song",
-          "a poster",
-          "a video",
-          "a website"
+        "q": "Reforestation helps stop _____ and soil erosion.",
+        "opts": [
+          "deforestation",
+          "bilingualism",
+          "accent",
+          "itinerary"
         ],
-        "correct": 1,
-        "explanation": "The campaign should include a poster with images and key messages."
+        "c": 0,
+        "exp": "deforestation = nạn phá rừng."
       },
       {
-        "id": "p11-mcq4",
-        "type": "mcq",
-        "question": "How many specific actions should your campaign list?",
-        "options": [
-          "1-2",
-          "3-5",
-          "6-10",
-          "as many as possible"
+        "q": "The scientist for _____ I worked is an environmental expert.",
+        "opts": [
+          "whom",
+          "which",
+          "where",
+          "whose"
         ],
-        "correct": 1,
-        "explanation": "The instruction says to list 3-5 specific actions."
+        "c": 0,
+        "exp": "Giới từ 'for' + whom (chỉ người)."
       },
       {
-        "id": "p11-mcq5",
-        "type": "mcq",
-        "question": "What grammar structure should you use in your presentation?",
-        "options": [
-          "defining relative clauses",
-          "non-defining relative clauses",
-          "passive voice",
-          "conditional sentences"
+        "q": "Rationing water and electricity helps reduce our carbon _____.",
+        "opts": [
+          "footprint",
+          "habitat",
+          "priority",
+          "eco-tour"
         ],
-        "correct": 1,
-        "explanation": "The project requires using non-defining relative clauses in the presentation."
+        "c": 0,
+        "exp": "carbon footprint = dấu chân cacbon."
+      },
+      {
+        "q": "Marine _____ are severely polluted by plastic waste.",
+        "opts": [
+          "ecosystems",
+          "thatched houses",
+          "trams",
+          "suburbs"
+        ],
+        "c": 0,
+        "exp": "ecosystems = các hệ sinh thái."
+      },
+      {
+        "q": "We must increase efforts for wildlife _____.",
+        "opts": [
+          "conservation",
+          "anxiety",
+          "delay",
+          "gap"
+        ],
+        "c": 0,
+        "exp": "conservation = sự bảo tồn."
+      },
+      {
+        "q": "Global _____ is causing sea levels to rise.",
+        "opts": [
+          "warming",
+          "feet",
+          "tongue",
+          "canyon"
+        ],
+        "c": 0,
+        "exp": "Global warming = sự nóng lên toàn cầu."
+      },
+      {
+        "q": "The national park in _____ rare birds live is strictly protected.",
+        "opts": [
+          "which",
+          "where",
+          "who",
+          "whose"
+        ],
+        "c": 0,
+        "exp": "in which = nơi mà."
+      },
+      {
+        "q": "Which of the following cause environmental pollution? (Select 2 correct answers)",
+        "opts": [
+          "Industrial emissions",
+          "Reforestation",
+          "Plastic waste",
+          "Using solar energy"
+        ],
+        "c": [
+          0,
+          2
+        ],
+        "exp": "Khí thải công nghiệp và rác thải nhựa gây ô nhiễm môi trường."
+      },
+      {
+        "q": "Which prepositions can go directly before 'which' in relative clauses? (Select 2 correct answers)",
+        "opts": [
+          "in",
+          "that",
+          "on",
+          "who"
+        ],
+        "c": [
+          0,
+          2
+        ],
+        "exp": "in which, on which là dạng giới từ + đại từ quan hệ hợp lệ."
+      },
+      {
+        "type": "matching",
+        "question": "Ghép từ vựng tiếng Anh (bên trái) với nghĩa tiếng Việt tương ứng (bên phải):",
+        "pairs": [
+          {
+            "left": "biodiversity",
+            "right": "đa dạng sinh học"
+          },
+          {
+            "left": "ecosystem",
+            "right": "hệ sinh thái"
+          },
+          {
+            "left": "habitat",
+            "right": "môi trường sống"
+          },
+          {
+            "left": "endangered species",
+            "right": "loài bị đe dọa tuyệt chủng"
+          },
+          {
+            "left": "global warming",
+            "right": "sự nóng lên toàn cầu"
+          }
+        ],
+        "explanation": "Ghép đúng cặp từ vựng theo chủ đề bài học."
+      },
+      {
+        "type": "fill_in_blank",
+        "question": "Cutting down trees destroys natural _____. (habitats/accents)",
+        "answer": "habitats",
+        "explanation": "habitats = môi trường sống."
+      },
+      {
+        "type": "fill_in_blank",
+        "question": "We need forest _____ to save wild animals. (conservation/priority)",
+        "answer": "conservation",
+        "explanation": "conservation = bảo tồn."
       }
     ]
   }

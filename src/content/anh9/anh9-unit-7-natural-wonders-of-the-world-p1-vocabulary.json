@@ -1,163 +1,30 @@
 {
   "content": {
+    "practice_heading": "Thực hành trắc nghiệm",
+    "exercises_heading": "Tự luyện",
     "theory": {
-      "title": "Từ vựng Unit 7: Natural Wonders of the World",
+      "title": "Từ vựng Unit 7: Natural Wonders of the World (Global Success)",
       "sections": [
         {
-          "heading": "Natural Wonders (Kỳ quan thiên nhiên)",
-          "content": "<table class='w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-blue-100 dark:bg-blue-900/30'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Word</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>IPA</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Nghĩa</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Ví dụ</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>mountain</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˈmaʊntɪn/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>ngọn núi</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Mount Everest is the highest <strong>mountain</strong> in the world.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>volcano</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/vɒlˈkeɪnəʊ/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>núi lửa</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>The <strong>volcano</strong> erupted last year.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>waterfall</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˈwɔːtəfɔːl/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>thác nước</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Angel Falls is the highest <strong>waterfall</strong> in the world.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>canyon</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˈkænjən/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>hẻm núi</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>The Grand <strong>Canyon</strong> is in Arizona, USA.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>cave</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/keɪv/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>hang động</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Son Doong <strong>cave</strong> is the largest in the world.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>desert</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˈdezət/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>sa mạc</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>The Sahara is the largest hot <strong>desert</strong>.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>forest</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˈfɒrɪst/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>rừng</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>The Amazon <strong>forest</strong> is home to many species.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>glacier</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˈɡlæsiə(r)/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>sông băng</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>The <strong>glacier</strong> is melting due to climate change.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>iceberg</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˈaɪsbɜːɡ/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>tảng băng trôi</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>The Titanic hit an <strong>iceberg</strong>.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>coral reef</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˈkɒrəl riːf/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>rạn san hô</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>The Great Barrier Reef is a famous <strong>coral reef</strong>.</td></tr></tbody></table>"
-        },
-        {
-          "heading": "Geographical Features (Đặc điểm địa lý)",
-          "content": "<table class='w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-green-100 dark:bg-green-900/30'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Word</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>IPA</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Nghĩa</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Ví dụ</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>peak</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/piːk/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>đỉnh núi</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>We reached the <strong>peak</strong> at sunrise.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>cliff</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/klɪf/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>vách đá</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>The <strong>cliff</strong> is 200 meters high.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>valley</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˈvæli/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>thung lũng</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>The river flows through the <strong>valley</strong>.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>island</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˈaɪlənd/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>hòn đảo</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Phu Quoc is a beautiful <strong>island</strong>.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>bay</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/beɪ/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>vịnh</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Ha Long <strong>Bay</strong> is a UNESCO site.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>coast</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/kəʊst/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>bờ biển</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>The <strong>coast</strong> is lined with beautiful beaches.</td></tr></tbody></table>"
-        },
-        {
-          "heading": "Adjectives to Describe Natural Wonders (Tính từ miêu tả)",
-          "content": "<table class='w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-purple-100 dark:bg-purple-900/30'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Adjective</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Nghĩa</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Ví dụ</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>magnificent</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>tráng lệ</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>The view was <strong>magnificent</strong>.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>spectacular</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>ngoan mục</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>The sunset was <strong>spectacular</strong>.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>breathtaking</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>ngoạn mục</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>The scenery was <strong>breathtaking</strong>.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>majestic</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>hùng vĩ</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>The <strong>majestic</strong> mountains.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>enormous</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>khổng lồ</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>The canyon is <strong>enormous</strong>.</td></tr></tbody></table>"
-        },
-        {
-          "heading": "Actions (Hành động)",
-          "content": "<table class='w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-orange-100 dark:bg-orange-900/30'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Verb</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Nghĩa</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Ví dụ</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>explore</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>khám phá</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>We want to <strong>explore</strong> the cave.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>hike</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>đi bộ đường dài</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>They <strong>hiked</strong> through the forest.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>preserve</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>bảo tồn</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>We must <strong>preserve</strong> nature.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>admire</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>chiêm ngưỡng</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Tourists <strong>admire</strong> the view.</td></tr></tbody></table>"
+          "heading": "📚 Tổng hợp từ vựng Unit 7 (Kỳ quan thiên nhiên)",
+          "content": "<div class='bg-gradient-to-br from-blue-50 to-cyan-50 dark:from-blue-900/20 dark:to-cyan-900/20 border border-blue-200 dark:border-blue-700 rounded-2xl p-5 mb-4'><p class='text-gray-700 dark:text-gray-300 leading-relaxed'>Danh sách từ vựng trọn bộ Unit 7: <strong class='text-cyan-700 dark:text-cyan-300'>Natural Wonders of the World</strong> (Tiếng Anh 9 – Global Success), bao gồm từ vựng về địa danh thiên nhiên, đặc điểm địa lý và các tính từ miêu tả cảnh quan.</p><ul class='list-disc pl-5 mt-2 text-sm text-gray-600 dark:text-gray-400 space-y-1'><li><strong>Natural Wonders:</strong> volcano, waterfall, canyon, cave, glacier, coral reef, bay, valley...</li><li><strong>Descriptive Adjectives:</strong> spectacular, breathtaking, majestic, stunning, vast, deep, impressive...</li></ul></div><div class='mb-2 mt-4'><h4 class='text-lg font-bold text-gray-800 dark:text-gray-100 flex items-center gap-2'><span class='w-2.5 h-2.5 rounded-full' style='background:#0284c7'></span>I. Natural Features & Wonders (Kỳ quan & Đặc điểm địa lý)</h4></div><div class='overflow-x-auto rounded-xl border border-gray-200 dark:border-gray-700'><table class='w-full border-collapse text-sm'><thead class='bg-gradient-to-r from-blue-100 to-cyan-100 dark:from-blue-900/40 dark:to-cyan-900/40'><tr><th class='border border-gray-300 dark:border-gray-600 px-3 py-2 text-left'>Từ vựng</th><th class='border border-gray-300 dark:border-gray-600 px-2 py-2 text-center'>Loại</th><th class='border border-gray-300 dark:border-gray-600 px-2 py-2 text-left'>Phiên âm</th><th class='border border-gray-300 dark:border-gray-600 px-3 py-2 text-left'>Nghĩa</th><th class='border border-gray-300 dark:border-gray-600 px-3 py-2 text-left'>Ví dụ</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-3 py-2 font-semibold text-cyan-700 dark:text-cyan-300'>canyon</td><td class='border border-gray-300 dark:border-gray-600 px-2 py-2 text-center text-xs text-gray-500'>n</td><td class='border border-gray-300 dark:border-gray-600 px-2 py-2 font-mono text-xs'>/ˈkænjən/</td><td class='border border-gray-300 dark:border-gray-600 px-3 py-2'>hẻm núi lớn</td><td class='border border-gray-300 dark:border-gray-600 px-3 py-2'>The Grand <b>Canyon</b> is one of the deepest canyons in the world.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-3 py-2 font-semibold text-cyan-700 dark:text-cyan-300'>breathtaking</td><td class='border border-gray-300 dark:border-gray-600 px-2 py-2 text-center text-xs text-gray-500'>adj</td><td class='border border-gray-300 dark:border-gray-600 px-2 py-2 font-mono text-xs'>/ˈbreθteɪkɪŋ/</td><td class='border border-gray-300 dark:border-gray-600 px-3 py-2'>ngạt thở, đẹp mê hồn</td><td class='border border-gray-300 dark:border-gray-600 px-3 py-2'>The view from the top of the cliff was <b>breathtaking</b>.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-3 py-2 font-semibold text-cyan-700 dark:text-cyan-300'>coral reef</td><td class='border border-gray-300 dark:border-gray-600 px-2 py-2 text-center text-xs text-gray-500'>np</td><td class='border border-gray-300 dark:border-gray-600 px-2 py-2 font-mono text-xs'>/ˈkɒrəl riːf/</td><td class='border border-gray-300 dark:border-gray-600 px-3 py-2'>rạn san hô</td><td class='border border-gray-300 dark:border-gray-600 px-3 py-2'>The Great Barrier Reef is the world's largest <b>coral reef</b> system.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-3 py-2 font-semibold text-cyan-700 dark:text-cyan-300'>majestic</td><td class='border border-gray-300 dark:border-gray-600 px-2 py-2 text-center text-xs text-gray-500'>adj</td><td class='border border-gray-300 dark:border-gray-600 px-2 py-2 font-mono text-xs'>/məˈdʒestɪk/</td><td class='border border-gray-300 dark:border-gray-600 px-3 py-2'>hùng vĩ, uy nghi</td><td class='border border-gray-300 dark:border-gray-600 px-3 py-2'>Mount Everest is a <b>majestic</b> mountain peak.</td></tr></tbody></table></div>"
         }
       ]
     },
     "practice": [
       {
         "type": "mcq",
-        "question": "What is the English word for 'núi lửa'?",
-        "options": ["mountain", "volcano", "waterfall", "canyon"],
-        "correct": 1,
-        "explanation": "Volcano = núi lửa, một kỳ quan thiên nhiên phun trào dung nham."
-      },
-      {
-        "type": "mcq",
-        "question": "Which word means 'a steep rock face, especially at the edge of the sea'?",
-        "options": ["valley", "peak", "cliff", "bay"],
-        "correct": 2,
-        "explanation": "Cliff = vách đá dựng đứng, thường ở bờ biển."
-      },
-      {
-        "type": "mcq",
-        "question": "Which adjective means 'extremely beautiful, impressive'?",
-        "options": ["breathtaking", "ordinary", "tiny", "ugly"],
+        "question": "The Great Barrier Reef in Australia is a famous _____ system.",
+        "options": ["coral reef", "canyon", "volcano", "thatched house"],
         "correct": 0,
-        "explanation": "Breathtaking = ngoạn mục, đẹp đến nghẹt thở."
+        "explanation": "coral reef = rạn san hô."
       },
       {
         "type": "mcq",
-        "question": "The word 'preserve' means _____.",
-        "options": ["phá hủy", "bảo tồn", "khám phá", "leo núi"],
-        "correct": 1,
-        "explanation": "Preserve = bảo tồn, giữ gìn cho thế hệ mai sau."
-      },
-      {
-        "type": "mcq",
-        "question": "Which natural wonder is the highest mountain in the world?",
-        "options": ["Mount Fuji", "Mount Everest", "Mount Kilimanjaro", "Mount Vesuvius"],
-        "correct": 1,
-        "explanation": "Mount Everest is the highest mountain in the world at 8,848m."
-      },
-      {
-        "type": "mcq",
-        "question": "A _____ is a large crack in the Earth's surface, often with a river flowing through it.",
-        "options": ["canyon", "volcano", "glacier", "peak"],
+        "question": "The scenery from the peak was so _____ that everyone stopped to take photos.",
+        "options": ["breathtaking", "bare", "stressed", "delayed"],
         "correct": 0,
-        "explanation": "Canyon = hẻm núi lớn, thường có sông chảy qua."
-      },
-      {
-        "type": "mcq",
-        "question": "The Great Wall is not a natural wonder; it is a _____ wonder.",
-        "options": ["man-made", "natural", "geographical", "marine"],
-        "correct": 0,
-        "explanation": "Man-made wonder = kỳ quan nhân tạo (do con người tạo ra)."
-      },
-      {
-        "type": "mcq",
-        "question": "Which word has the stress pattern 'oOo' (second syllable stressed)?",
-        "options": ["waterfall", "volcano", "mountain", "island"],
-        "correct": 1,
-        "explanation": "volcano → vol<strong>CA</strong>no, trọng âm rơi vào âm tiết thứ hai."
-      },
-      {
-        "type": "mcq",
-        "question": "What is the meaning of 'majestic'?",
-        "options": ["nhỏ bé", "hùng vĩ", "xấu xí", "bình thường"],
-        "correct": 1,
-        "explanation": "Majestic = hùng vĩ, thường dùng để miêu tả núi non."
-      },
-      {
-        "type": "mcq",
-        "question": "Which activity involves walking for long distances in nature?",
-        "options": ["hike", "admire", "explore", "preserve"],
-        "correct": 0,
-        "explanation": "Hike = đi bộ đường dài trong tự nhiên."
-      }
-    ],
-    "exercises": [
-      {
-        "id": "v-mcq1",
-        "type": "mcq",
-        "question": "Son Doong in Vietnam is the largest _____ in the world.",
-        "options": [
-          "mountain",
-          "cave",
-          "desert",
-          "waterfall"
-        ],
-        "correct": 1,
-        "explanation": "Son Doong cave (hang Sơn Đoòng) là hang động lớn nhất thế giới."
-      },
-      {
-        "id": "v-mcq2",
-        "type": "mcq",
-        "question": "Which word means 'thác nước' in English?",
-        "options": [
-          "volcano",
-          "canyon",
-          "waterfall",
-          "glacier"
-        ],
-        "correct": 2,
-        "explanation": "Waterfall = thác nước."
-      },
-      {
-        "id": "v-mcq3",
-        "type": "mcq",
-        "question": "The Sahara is the largest hot _____ on Earth.",
-        "options": [
-          "forest",
-          "desert",
-          "island",
-          "coral reef"
-        ],
-        "correct": 1,
-        "explanation": "Sa mạc Sahara là sa mạc nóng lớn nhất Trái Đất."
-      },
-      {
-        "id": "v-mcq4",
-        "type": "mcq",
-        "question": "Which adjective best describes the Grand Canyon?",
-        "options": [
-          "small",
-          "enormous",
-          "tiny",
-          "narrow"
-        ],
-        "correct": 1,
-        "explanation": "Grand Canyon rất lớn → enormous (khổng lồ)."
-      },
-      {
-        "id": "v-mcq5",
-        "type": "mcq",
-        "question": "The Amazon _____ is home to millions of species.",
-        "options": [
-          "desert",
-          "rainforest",
-          "glacier",
-          "canyon"
-        ],
-        "correct": 1,
-        "explanation": "Amazon rainforest = rừng mưa Amazon."
+        "explanation": "breathtaking = đẹp mê hồn, ngạt thở."
       }
     ]
   }

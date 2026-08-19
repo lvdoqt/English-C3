@@ -111,9 +111,34 @@ const lessonHref = `${base}lessons/${lesson.subject_slug}-${lesson.conf_grade}/$
       let userAnswers = {};
       let currentExercises = [];
 
-      // Simple text renderer (KaTeX removed)
+      // Shared matching helpers (pair colors + base classes)
+      const MATCH_COLORS = [
+        { border: 'border-blue-500', bg: 'bg-blue-100', ring: 'ring-blue-400', darkBg: 'dark:bg-blue-900/40' },
+        { border: 'border-emerald-500', bg: 'bg-emerald-100', ring: 'ring-emerald-400', darkBg: 'dark:bg-emerald-900/40' },
+        { border: 'border-purple-500', bg: 'bg-purple-100', ring: 'ring-purple-400', darkBg: 'dark:bg-purple-900/40' },
+        { border: 'border-amber-500', bg: 'bg-amber-100', ring: 'ring-amber-400', darkBg: 'dark:bg-amber-900/40' },
+        { border: 'border-pink-500', bg: 'bg-pink-100', ring: 'ring-pink-400', darkBg: 'dark:bg-pink-900/40' },
+        { border: 'border-cyan-500', bg: 'bg-cyan-100', ring: 'ring-cyan-400', darkBg: 'dark:bg-cyan-900/40' },
+        { border: 'border-indigo-500', bg: 'bg-indigo-100', ring: 'ring-indigo-400', darkBg: 'dark:bg-indigo-900/40' },
+        { border: 'border-rose-500', bg: 'bg-rose-100', ring: 'ring-rose-400', darkBg: 'dark:bg-rose-900/40' },
+        { border: 'border-teal-500', bg: 'bg-teal-100', ring: 'ring-teal-400', darkBg: 'dark:bg-teal-900/40' },
+        { border: 'border-orange-500', bg: 'bg-orange-100', ring: 'ring-orange-400', darkBg: 'dark:bg-orange-900/40' }
+      ];
+      const matchColorFor = (i) => MATCH_COLORS[((parseInt(i, 10) || 0) % MATCH_COLORS.length + MATCH_COLORS.length) % MATCH_COLORS.length];
+      const MATCH_LEFT_BASE = ['matching-left-item', 'cursor-pointer', 'p-4', 'rounded-xl', 'border-2', 'bg-white', 'dark:bg-gray-800', 'text-center', 'font-bold', 'text-gray-800', 'dark:text-gray-200', 'transition-all'];
+      const MATCH_RIGHT_BASE = ['matching-right-item', 'cursor-pointer', 'p-4', 'rounded-xl', 'border-2', 'bg-white', 'dark:bg-gray-800', 'text-center', 'font-bold', 'text-gray-800', 'dark:text-gray-200', 'transition-all'];
+      const MATCH_LEFT_UN = ['border-pink-200', 'dark:border-pink-700', 'hover:border-pink-400', 'hover:bg-pink-50', 'dark:hover:bg-pink-900/30'];
+      const MATCH_RIGHT_UN = ['border-rose-200', 'dark:border-rose-700', 'hover:border-rose-400', 'hover:bg-rose-50', 'dark:hover:bg-rose-900/30'];
+
+      // Quiz content comes from JSON; escape it before inserting into markup.
+      function escapeHTML(value) {
+        return String(value ?? '').replace(/[&<>"']/g, (char) => ({
+          '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+        })[char]);
+      }
+
       function renderLatex(text) {
-        return text || '';
+        return escapeHTML(text);
       }
 
       function shuffleArray(array) {
@@ -219,8 +244,8 @@ const lessonHref = `${base}lessons/${lesson.subject_slug}-${lesson.conf_grade}/$
             questionDiv.className = 'bg-gradient-to-br from-pink-50 to-rose-50 dark:from-pink-900/20 dark:to-rose-900/20 rounded-2xl shadow-lg p-8 border-2 border-pink-200 dark:border-pink-700';
             const pairs = exercise.pairs || [];
             const leftItems = pairs.map((p, i) => ({ text: p.left, index: i }));
-            const rightItems = shuffleArray(pairs.map((p, i) => ({ text: p.right, index: i, originalIndex: i })));
-
+            const rightItems = shuffleArray(pairs.map((p, i) => ({ text: p.right, originalIndex: i })));
+            const matches = {};
             userAnswers[exercise.id] = {};
 
             questionDiv.innerHTML = `
@@ -231,123 +256,98 @@ const lessonHref = `${base}lessons/${lesson.subject_slug}-${lesson.conf_grade}/$
                     <span class="inline-block px-4 py-2 bg-gradient-to-r from-pink-600 to-rose-600 text-white text-sm font-bold rounded-full shadow-md">🔗 Ghép nối</span>
                   </div>
                   <div class="text-lg font-bold text-gray-900 dark:text-gray-100 mb-5">${renderLatex(exercise.question)}</div>
-                  <div class="matching-area">
-                    <div class="flex flex-col md:flex-row gap-6">
-                      <div class="flex-1">
-                         <h4 class="text-sm font-semibold text-blue-800 dark:text-blue-300 mb-3 text-center uppercase tracking-wider">Từ vựng</h4>
-                        <div class="space-y-3">
-                          ${leftItems.map((item) => `
-                            <div class="matching-left-item cursor-pointer p-4 rounded-xl border-2 border-pink-200 dark:border-pink-700 bg-white dark:bg-gray-800 text-center font-bold text-gray-800 dark:text-gray-200 transition-all hover:border-pink-400 hover:shadow-md hover:bg-pink-50 dark:hover:bg-pink-900/20"
-                                 draggable="true"
-                                 data-left-index="${item.index}"
-                                 data-text="${item.text}">
-                              ${item.text}
-                            </div>
-                          `).join('')}
-                        </div>
-                      </div>
-                      <div class="flex-1">
-                         <h4 class="text-sm font-semibold text-orange-800 dark:text-orange-300 mb-3 text-center uppercase tracking-wider">Định nghĩa</h4>
-                        <div class="space-y-3">
-                           ${rightItems.map((item) => `
-                            <div class="matching-right-item p-4 rounded-xl border-2 border-orange-200 dark:border-orange-700 bg-white dark:bg-gray-800 text-center text-gray-700 dark:text-gray-300 transition-all hover:border-orange-400 hover:shadow-md hover:bg-orange-50 dark:hover:bg-orange-900/20"
-                                 data-right-original-index="${item.originalIndex}"
-                                 data-text="${item.text}">
-                              ${item.text}
-                            </div>
-                          `).join('')}
-                        </div>
+                  <div class="flex flex-col md:flex-row gap-6">
+                    <div class="flex-1">
+                      <h4 class="text-sm font-semibold text-blue-800 dark:text-blue-300 mb-3 text-center uppercase tracking-wider">Nghĩa tiếng Việt</h4>
+                      <div class="space-y-3">
+                        ${leftItems.map(item => `
+                          <div class="${[...MATCH_LEFT_BASE, ...MATCH_LEFT_UN].join(' ')}" data-left-index="${item.index}">${item.text}</div>
+                        `).join('')}
                       </div>
                     </div>
-                    <div id="matching-status-${exercise.id}" class="mt-4 text-center text-sm text-gray-500 dark:text-gray-400">
-                      💡 Nhấp vào từ vựng bên trái, sau đó nhấp vào định nghĩa bên phải để ghép cặp. Cũng có thể kéo-thả.
+                    <div class="flex-1">
+                      <h4 class="text-sm font-semibold text-emerald-800 dark:text-emerald-300 mb-3 text-center uppercase tracking-wider">Từ vựng tiếng Anh</h4>
+                      <div class="space-y-3">
+                        ${rightItems.map(item => `
+                          <div class="${[...MATCH_RIGHT_BASE, ...MATCH_RIGHT_UN].join(' ')}" data-right-original-index="${item.originalIndex}">${item.text}</div>
+                        `).join('')}
+                      </div>
                     </div>
+                  </div>
+                  <div id="matching-status-${exercise.id}" class="mt-4 text-center text-sm text-gray-500 dark:text-gray-400">
+                    💡 Nhấp vào một từ bên trái, sau đó nhấp vào từ tương ứng bên phải để ghép cặp. Mỗi cặp được đánh dấu cùng một màu.
                   </div>
                 </div>
               </div>
             `;
 
-            // Setup matching interaction
-            (function() {
-              let selectedLeft = null;
-              const leftEls = questionDiv.querySelectorAll('.matching-left-item');
-              const rightEls = questionDiv.querySelectorAll('.matching-right-item');
-              const matches = {};
+            const leftEls = questionDiv.querySelectorAll('.matching-left-item');
+            const rightEls = questionDiv.querySelectorAll('.matching-right-item');
+            let selectedLeft = null;
 
-              function clearSelection() {
-                selectedLeft = null;
-                leftEls.forEach(el => el.classList.remove('ring-2', 'ring-blue-500', 'bg-blue-100'));
-              }
-
-              function updateUI() {
-                leftEls.forEach(el => {
-                  el.classList.remove('border-blue-500', 'bg-blue-100', 'ring-2', 'ring-blue-300');
-                  const li = el.dataset.leftIndex;
-                  if (matches[li] !== undefined) {
-                    el.classList.add('border-blue-500', 'bg-blue-100', 'ring-2', 'ring-blue-300');
-                    el.classList.remove('hover:border-pink-400', 'hover:shadow-md', 'hover:bg-pink-50');
-                  }
-                });
-                rightEls.forEach(el => {
-                  el.classList.remove('border-orange-500', 'bg-orange-100', 'ring-2', 'ring-orange-300', 'border-yellow-500', 'bg-yellow-100');
-                  const ri = el.dataset.rightOriginalIndex;
-                  const isMatched = Object.values(matches).includes(ri);
-                  el.style.opacity = isMatched ? '1' : '0.7';
-                  if (isMatched) {
-                    el.classList.add('border-orange-500', 'bg-orange-100', 'ring-2', 'ring-orange-300');
-                    el.classList.remove('hover:border-rose-400', 'hover:shadow-md', 'hover:bg-rose-50');
-                  }
-                });
-                userAnswers[exercise.id] = { ...matches };
-              }
-
-              leftEls.forEach(el => {
-                el.addEventListener('click', () => {
-                  const li = el.dataset.leftIndex;
-                  if (matches[li] !== undefined) { delete matches[li]; clearSelection(); updateUI(); return; }
-                  clearSelection();
-                  selectedLeft = li;
-                  el.classList.add('ring-2', 'ring-blue-500', 'bg-blue-100');
-                });
-                el.addEventListener('dragstart', (e) => { e.dataTransfer.setData('text/plain', el.dataset.leftIndex); el.classList.add('opacity-50'); });
-                el.addEventListener('dragend', () => { el.classList.remove('opacity-50'); });
-              });
-
+            function mLClass(li) {
+              const ri = matches[li];
+              const c = ri !== undefined ? matchColorFor(li) : null;
+              return [...MATCH_LEFT_BASE, ...(c ? [c.border, c.bg, c.ring, c.darkBg] : MATCH_LEFT_UN)].join(' ');
+            }
+            function mRClass(ri) {
+              const left = Object.keys(matches).find(li => matches[li] === ri);
+              const c = left !== undefined ? matchColorFor(left) : null;
+              return [...MATCH_RIGHT_BASE, ...(c ? [c.border, c.bg, c.ring, c.darkBg] : MATCH_RIGHT_UN)].join(' ');
+            }
+            function paintMatching() {
+              leftEls.forEach(el => { el.className = mLClass(el.dataset.leftIndex); });
               rightEls.forEach(el => {
-                el.addEventListener('click', () => {
-                  const ri = el.dataset.rightOriginalIndex;
-                  const existingLeft = Object.keys(matches).find(li => matches[li] === ri);
-                  if (existingLeft !== undefined) { delete matches[existingLeft]; clearSelection(); updateUI(); return; }
-                  if (selectedLeft === null) return;
-                  Object.keys(matches).forEach(k => { if (matches[k] === ri) delete matches[k]; });
-                  if (matches[selectedLeft] !== undefined) delete matches[selectedLeft];
-                  matches[selectedLeft] = ri;
-                  clearSelection();
-                  updateUI();
-                });
-                el.addEventListener('dragover', (e) => { e.preventDefault(); el.classList.add('border-orange-500', 'bg-orange-100'); });
-                el.addEventListener('dragleave', () => { el.classList.remove('border-orange-500', 'bg-orange-100'); });
-                el.addEventListener('drop', (e) => {
-                  e.preventDefault();
-                  el.classList.remove('border-orange-500', 'bg-orange-100');
-                  const li = e.dataTransfer.getData('text/plain');
-                  const ri = el.dataset.rightOriginalIndex;
-                  Object.keys(matches).forEach(k => { if (matches[k] === ri) delete matches[k]; });
-                  if (matches[li] !== undefined) delete matches[li];
-                  matches[li] = ri;
-                  clearSelection();
-                  updateUI();
-                });
+                const ri = el.dataset.rightOriginalIndex;
+                el.className = mRClass(ri);
+                el.style.opacity = Object.keys(matches).find(li => matches[li] === ri) !== undefined ? '1' : '0.7';
               });
+              userAnswers[exercise.id] = { ...matches };
+            }
 
-              updateUI();
-            })();
+            leftEls.forEach(el => {
+              el.addEventListener('click', () => {
+                const li = el.dataset.leftIndex;
+                if (matches[li] !== undefined) {
+                  delete matches[li];
+                  selectedLeft = null;
+                  paintMatching();
+                  return;
+                }
+                selectedLeft = li;
+                leftEls.forEach(x => x.classList.remove('ring-2', 'ring-blue-500', 'bg-blue-200', 'dark:bg-blue-900/50'));
+                el.classList.add('ring-2', 'ring-blue-500', 'bg-blue-200', 'dark:bg-blue-900/50');
+              });
+            });
+
+            rightEls.forEach(el => {
+              el.addEventListener('click', () => {
+                const ri = el.dataset.rightOriginalIndex;
+                if (selectedLeft === null) {
+                  const existingLeft = Object.keys(matches).find(li => matches[li] === ri);
+                  if (existingLeft !== undefined) {
+                    delete matches[existingLeft];
+                    paintMatching();
+                  }
+                  return;
+                }
+                Object.keys(matches).forEach(k => { if (matches[k] === ri) delete matches[k]; });
+                if (matches[selectedLeft] !== undefined) delete matches[selectedLeft];
+                matches[selectedLeft] = ri;
+                selectedLeft = null;
+                paintMatching();
+              });
+            });
+
+            paintMatching();
 
           // ────────── FILL IN BLANK ──────────
           } else if (exercise.type === 'fib') {
             questionDiv.className = 'bg-gradient-to-br from-teal-50 to-cyan-50 dark:from-teal-900/20 dark:to-cyan-900/20 rounded-2xl shadow-lg p-8 border-2 border-teal-200 dark:border-teal-700';
             const sentences = exercise.sentences || [];
             const blanks = exercise.blanks || [];
+            const fibMode = exercise.mode || 'hard';
+            const wordBank = fibMode === 'easy' ? shuffleArray([...new Set(blanks.map(w => String(w).trim()))]) : [];
 
             const sentencesHTML = sentences.map((s, si) => {
               const parts = s.split(/\{(\d+)\}/);
@@ -358,12 +358,22 @@ const lessonHref = `${base}lessons/${lesson.subject_slug}-${lesson.conf_grade}/$
                   html += `<span class="text-gray-800 dark:text-gray-200">${part}</span>`;
                 } else {
                   const blankIdx = parseInt(part);
-                  html += `<input type="text" class="fib-input inline-block w-28 px-3 py-1.5 border-2 border-teal-300 dark:border-teal-600 rounded-lg focus:border-teal-500 focus:ring-2 focus:ring-teal-200 transition-all text-center font-medium text-gray-800 dark:text-gray-200 dark:bg-gray-700" data-exercise-id="${exercise.id}" data-sentence-index="${si}" data-blank-index="${blankIdx}" placeholder="..." autocomplete="off" />`;
+                  html += `<input type="text" ${fibMode === 'easy' ? 'readonly' : ''} class="fib-input ${fibMode === 'easy' ? 'fib-drop cursor-pointer text-center font-bold' : 'inline-block'} w-28 px-3 py-1.5 border-2 border-teal-300 dark:border-teal-600 rounded-lg ${fibMode === 'easy' ? '' : 'focus:border-teal-500 focus:ring-2 focus:ring-teal-200'} transition-all text-center font-medium text-gray-800 dark:text-gray-200 dark:bg-gray-700" data-exercise-id="${exercise.id}" data-sentence-index="${si}" data-blank-index="${blankIdx}" placeholder="${fibMode === 'easy' ? 'chọn/kéo từ' : '...'}" autocomplete="off" />`;
                 }
               });
               html += '</div>';
               return html;
             }).join('');
+
+            const wordBankHTML = fibMode === 'easy' ? `
+              <div class="mb-4 p-3 bg-amber-50 dark:bg-amber-900/20 border-2 border-dashed border-amber-300 dark:border-amber-700 rounded-xl">
+                <p class="text-sm font-semibold text-amber-800 dark:text-amber-300 mb-2">🔤 Ngân hàng từ — nhấp chọn ô trống rồi nhấp vào từ, hoặc kéo từ vào ô trống:</p>
+                <div class="flex flex-wrap gap-2">
+                  ${wordBank.map(w => `
+                    <div class="fib-chip cursor-pointer px-3 py-1.5 bg-white dark:bg-gray-800 border-2 border-amber-300 dark:border-amber-700 rounded-lg text-sm font-bold text-gray-800 dark:text-gray-200 hover:border-amber-500 hover:bg-amber-50 dark:hover:bg-amber-900/20 transition-all" draggable="true" data-text="${w}">${w}</div>
+                  `).join('')}
+                </div>
+              </div>` : '';
 
             questionDiv.innerHTML = `
               <div class="flex items-start mb-6">
@@ -373,18 +383,79 @@ const lessonHref = `${base}lessons/${lesson.subject_slug}-${lesson.conf_grade}/$
                     <span class="inline-block px-4 py-2 bg-gradient-to-r from-teal-600 to-cyan-600 text-white text-sm font-bold rounded-full shadow-md">✏️ Điền vào chỗ trống</span>
                   </div>
                   <div class="text-lg font-bold text-gray-900 dark:text-gray-100 mb-5">${renderLatex(exercise.question_text)}</div>
-                  <div class="fib-container">${sentencesHTML}</div>
+                  ${fibMode === 'easy' ? '<p class="text-xs text-gray-400 dark:text-gray-500 mb-3">⭐ Chế độ dễ: kéo hoặc chọn từ trong ngân hàng từ để điền vào ô trống.</p>' : '<p class="text-xs text-gray-400 dark:text-gray-500 mb-3">🏫 Chế độ tự luyện: tự điền từ vào ô trống (không có từ gợi ý).</p>'}
+                  <div class="fib-container">${wordBankHTML}${sentencesHTML}</div>
                 </div>
               </div>
             `;
 
             userAnswers[exercise.id] = {};
-            questionDiv.querySelectorAll('.fib-input').forEach(inp => {
-              inp.addEventListener('input', (e) => {
-                const blankIdx = e.target.dataset.blankIndex;
-                userAnswers[exercise.id][blankIdx] = e.target.value.trim();
+
+            if (fibMode === 'easy') {
+              const chips = questionDiv.querySelectorAll('.fib-chip');
+              const dropInputs = questionDiv.querySelectorAll('.fib-drop');
+              let selectedBlank = null;
+
+              function findChip(word) {
+                let found = null;
+                chips.forEach(c => { if (c.dataset.text === word && !found) found = c; });
+                return found;
+              }
+              function placeWord(inp, word) {
+                if (!inp || !word) return;
+                const chip = findChip(word);
+                if (chip && chip.classList.contains('opacity-30')) return;
+                if (inp.value) {
+                  const prevChip = findChip(inp.value);
+                  if (prevChip) prevChip.classList.remove('opacity-30', 'pointer-events-none');
+                }
+                inp.value = word;
+                inp.classList.remove('border-amber-500', 'ring-2', 'ring-amber-300');
+                userAnswers[exercise.id][inp.dataset.blankIndex] = word;
+                if (chip) chip.classList.add('opacity-30', 'pointer-events-none');
+                selectedBlank = null;
+                dropInputs.forEach(x => x.classList.remove('border-amber-500', 'ring-2', 'ring-amber-300'));
+              }
+
+              dropInputs.forEach(inp => {
+                inp.addEventListener('click', () => {
+                  const bi = inp.dataset.blankIndex;
+                  if (inp.value) {
+                    const chip = findChip(inp.value);
+                    if (chip) chip.classList.remove('opacity-30', 'pointer-events-none');
+                    inp.value = '';
+                    delete userAnswers[exercise.id][bi];
+                    inp.classList.remove('border-amber-500', 'ring-2', 'ring-amber-300');
+                    selectedBlank = null;
+                    return;
+                  }
+                  selectedBlank = inp;
+                  dropInputs.forEach(x => x.classList.remove('border-amber-500', 'ring-2', 'ring-amber-300'));
+                  inp.classList.add('border-amber-500', 'ring-2', 'ring-amber-300');
+                });
+                inp.addEventListener('dragover', (e) => { e.preventDefault(); });
+                inp.addEventListener('drop', (e) => {
+                  e.preventDefault();
+                  placeWord(inp, e.dataTransfer.getData('text/plain'));
+                });
               });
-            });
+
+              chips.forEach(chip => {
+                chip.addEventListener('click', () => {
+                  if (selectedBlank) placeWord(selectedBlank, chip.dataset.text);
+                });
+                chip.addEventListener('dragstart', (e) => {
+                  e.dataTransfer.setData('text/plain', chip.dataset.text);
+                });
+              });
+            } else {
+              questionDiv.querySelectorAll('.fib-input').forEach(inp => {
+                inp.addEventListener('input', (e) => {
+                  const blankIdx = e.target.dataset.blankIndex;
+                  userAnswers[exercise.id][blankIdx] = e.target.value.trim();
+                });
+              });
+            }
 
           // ────────── ESSAY / TL ──────────
           } else if (exercise.type === 'essay' || exercise.type === 'tl') {
@@ -612,34 +683,30 @@ const lessonHref = `${base}lessons/${lesson.subject_slug}-${lesson.conf_grade}/$
 
             pairs.forEach((pair, li) => {
               const matchedRi = ua[li];
-              const ok = matchedRi !== undefined && parseInt(matchedRi) === li;
-
+              const ok = matchedRi !== undefined && parseInt(matchedRi, 10) === li;
               if (ok) { correct++; totalScore += 0.2; }
-
+              const c = matchedRi !== undefined ? matchColorFor(li) : null;
               const leftEl = questionDiv.querySelector(`.matching-left-item[data-left-index="${li}"]`);
-              const rightEl = questionDiv.querySelector(`.matching-right-item[data-right-original-index="${matchedRi}"]`);
-
               if (leftEl) {
-                leftEl.classList.remove('border-green-500', 'bg-green-100', 'ring-2', 'ring-green-300', 'border-red-500', 'bg-red-100', 'ring-red-300');
-                leftEl.classList.add(ok ? 'border-green-500' : 'border-red-500', ok ? 'bg-green-100' : 'bg-red-100', 'ring-2', ok ? 'ring-green-300' : 'ring-red-300');
-                leftEl.style.pointerEvents = 'none';
-                leftEl.style.cursor = 'default';
+                leftEl.className = [...MATCH_LEFT_BASE, ...(c ? [c.border, c.bg, c.ring, c.darkBg] : MATCH_LEFT_UN), 'pointer-events-none'].join(' ');
+                leftEl.innerHTML = `${leftEl.textContent} <span class="${ok ? 'text-green-600' : 'text-red-500'} font-bold">${ok ? '✅' : '❌'}</span>`;
               }
-              if (rightEl) {
-                rightEl.style.pointerEvents = 'none';
-                rightEl.style.cursor = 'default';
-              }
-              if (!ok && matchedRi !== undefined) {
-                const correctRightEl = questionDiv.querySelector(`.matching-right-item[data-right-original-index="${li}"]`);
-                if (correctRightEl) {
-                  correctRightEl.classList.add('border-green-500', 'bg-green-100', 'ring-2', 'ring-green-300');
-                  const ct = correctRightEl.textContent;
-                  correctRightEl.innerHTML = ct + ' <span class="text-green-600 font-bold">✅</span>';
+              if (matchedRi !== undefined) {
+                const rightEl = questionDiv.querySelector(`.matching-right-item[data-right-original-index="${matchedRi}"]`);
+                if (rightEl && !rightEl.dataset.graded) {
+                  rightEl.dataset.graded = '1';
+                  rightEl.className = [...MATCH_RIGHT_BASE, ...(c ? [c.border, c.bg, c.ring, c.darkBg] : MATCH_RIGHT_UN), 'pointer-events-none'].join(' ');
+                  rightEl.style.opacity = '1';
+                  rightEl.innerHTML = `${rightEl.textContent} <span class="${ok ? 'text-green-600' : 'text-red-500'} font-bold">${ok ? '✅' : '❌'}</span>`;
                 }
-                if (rightEl) {
-                  rightEl.classList.add('border-red-400', 'bg-red-50');
-                  const rt = rightEl.textContent;
-                  rightEl.innerHTML = rt + ' <span class="text-red-500 font-bold">❌</span>';
+              }
+              if (!ok) {
+                const correctRightEl = questionDiv.querySelector(`.matching-right-item[data-right-original-index="${li}"]`);
+                if (correctRightEl && !correctRightEl.dataset.graded) {
+                  correctRightEl.dataset.graded = '1';
+                  correctRightEl.className = [...MATCH_RIGHT_BASE, 'border-green-500', 'bg-green-100', 'ring-2', 'ring-green-300', 'dark:bg-green-900/40', 'pointer-events-none'].join(' ');
+                  correctRightEl.style.opacity = '1';
+                  correctRightEl.innerHTML = `${correctRightEl.textContent} <span class="text-green-600 font-bold">✅</span>`;
                 }
               }
             });
@@ -745,7 +812,7 @@ const lessonHref = `${base}lessons/${lesson.subject_slug}-${lesson.conf_grade}/$
                 res.innerHTML = `<div class="p-3 bg-green-100 dark:bg-green-900/30 text-green-800 dark:text-green-300 rounded-lg flex items-center"><svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg><span class="font-bold">Chính xác! +0.5 điểm</span></div>`;
               } else {
                 if (inp) inp.classList.add('border-red-500', 'bg-red-50', 'text-red-900');
-                res.innerHTML = `<div class="p-3 bg-red-100 dark:bg-red-900/30 text-red-800 dark:text-red-300 rounded-lg mb-2 flex items-center"><svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg><span class="font-bold">Chưa chính xác</span></div><div class="p-3 bg-green-100 dark:bg-green-900/30 text-green-800 dark:text-green-300 rounded-lg"><span class="font-bold">Đáp án đúng:</span> ${rawCorrect}</div>`;
+                res.innerHTML = `<div class="p-3 bg-red-100 dark:bg-red-900/30 text-red-800 dark:text-red-300 rounded-lg mb-2 flex items-center"><svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg><span class="font-bold">Chưa chính xác</span></div><div class="p-3 bg-green-100 dark:bg-green-900/30 text-green-800 dark:text-green-300 rounded-lg"><span class="font-bold">Đáp án đúng:</span> ${renderLatex(rawCorrect)}</div>`;
               }
             }
             if (exercise.explanation) {

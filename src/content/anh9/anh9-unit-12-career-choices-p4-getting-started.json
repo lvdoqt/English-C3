@@ -1,159 +1,198 @@
 {
   "content": {
+    "practice_heading": "Thực hành bài tập tổng hợp",
+    "exercises_heading": "Tự luyện",
     "theory": {
-      "title": "Getting Started - Career Choices",
+      "title": "Getting Started - Unit 12: Career Choices",
       "sections": [
         {
-          "heading": "1. Listen and Read",
-          "content": "<p><strong>Dialogue:</strong></p><p><em>Mai: What do you want to be when you grow up, Nam?</em></p><p><em>Nam: I want to become a software engineer. I love computers and programming.</em></p><p><em>Mai: That sounds great! Although it's a challenging field, it offers many opportunities.</em></p><p><em>Nam: Yes. So I'm studying hard that I can get into a good university.</em></p><p><em>Mai: I'm still thinking about my career. I enjoy helping people, so I'm considering becoming a doctor or a nurse.</em></p><p><em>Nam: Those are noble professions. Since you're good at Science, you should consider medicine.</em></p><p><em>Mai: That's true. But I also love art and design. I'm so confused that I can't decide yet.</em></p><p><em>Nam: You should do some career tests. Despite being unsure now, you'll find your path!</em></p>"
-        },
-        {
-          "heading": "2. Vocabulary from the dialogue",
-          "content": "<div class='overflow-x-auto'><table class='min-w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-blue-100 dark:bg-blue-900/30'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Word / Phrase</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Phiên âm</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Nghĩa</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Ví dụ</th></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>software engineer</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˈsɒftweər ˌendʒɪˈnɪə(r)/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>kỹ sư phần mềm</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>I want to be a <strong>software engineer</strong>.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>challenging</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˈtʃælɪndʒɪŋ/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>đầy thử thách</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>It's a <strong>challenging</strong> but rewarding career.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>opportunity</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˌɒpəˈtjuːnəti/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>cơ hội</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>This job offers many <strong>opportunities</strong>.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>profession</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/prəˈfeʃn/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>nghề nghiệp</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Teaching is a noble <strong>profession</strong>.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>career test</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/kəˈrɪə test/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>bài trắc nghiệm nghề nghiệp</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Take a <strong>career test</strong> to find your path.</td></tr></tbody></table>"
-        },
-        {
-          "heading": "3. THIS UNIT INCLUDES",
-          "content": "<ul class='list-disc pl-5 space-y-2'><li><strong>Vocabulary:</strong> Careers, skills, education, work</li><li><strong>Grammar:</strong> Adverb clauses of concession (although/despite), result (so...that/such...that), reason (because/since/as)</li><li><strong>Skills:</strong> Reading about career choices, Talking about career aspirations, Listening about future career, Writing about future career</li></ul>"
+          "heading": "Tóm tắt bài học Getting Started",
+          "content": "\n      <div class='bg-amber-50 dark:bg-amber-900/20 border border-amber-200 dark:border-amber-700 p-4 rounded-xl mb-4 text-sm leading-relaxed'>\n        <p class='font-bold text-amber-800 dark:text-amber-300 mb-1'>📌 Tổng quan bài học Getting Started - Unit 12: Career Choices</p>\n        <p>Học sinh ôn luyện kiến thức trọng tâm về từ vựng, ngữ pháp và kỹ năng bám sát Sách giáo khoa Tiếng Anh 9 Global Success.</p>\n      </div>\n    \n    <div class='fib-block mt-6 bg-amber-50 dark:bg-amber-900/20 border border-amber-200 dark:border-amber-700 rounded-xl p-5'>\n      <p class='font-bold text-amber-800 dark:text-amber-300 mb-3'>📝 Luyện tập trong khung xanh: Điền từ vào chỗ trống</p>\n      <div class='space-y-2 text-sm'>\n        <p>1. Students should seek professional <input class='fib-input w-36 px-2 py-1 border-2 border-gray-300 dark:border-gray-600 rounded text-center mx-1 font-medium' data-ans='career guidance'> before applying to universities.</p><p>2. Following your personal <input class='fib-input w-28 px-2 py-1 border-2 border-gray-300 dark:border-gray-600 rounded text-center mx-1 font-medium' data-ans='passion'> makes work enjoyable.</p>\n      </div>\n      <button class='fib-check mt-4 bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-2 px-5 rounded-lg shadow transition-all'>Kiểm tra đáp án</button>\n      <div class='fib-feedback mt-3'></div>\n    </div>\n  "
         }
       ]
     },
     "practice": [
       {
-        "type": "mcq",
-        "question": "What does Nam want to become?",
-        "options": ["A doctor", "A software engineer", "A teacher", "A nurse"],
-        "correct": 1,
-        "explanation": "Nam said: 'I want to become a software engineer.'"
+        "type": "reading",
+        "title": "Reading Comprehension Task",
+        "text": "Choosing a future career is one of the most important decisions for high school students. Career advisors suggest that students should analyze their personal interests, strengths, and passions before choosing a university or vocational training program. In the modern job market, technical qualifications alone are not enough; soft skills like teamwork, problem-solving, and adaptability are highly valued by employers."
       },
       {
-        "type": "mcq",
-        "question": "Mai is considering becoming a _____ or a _____.",
-        "options": ["pilot; chef", "doctor; nurse", "lawyer; teacher", "artist; musician"],
-        "correct": 1,
-        "explanation": "Mai said she is considering becoming a doctor or a nurse."
-      },
-      {
-        "type": "mcq",
-        "question": "Which word in the dialogue means 'đầy thử thách'?",
-        "options": ["Challenging", "Noble", "Confused", "Unsure"],
-        "correct": 0,
-        "explanation": "challenging = đầy thử thách."
-      },
-      {
-        "type": "mcq",
-        "question": "Nam uses 'Although it's a challenging field...' What grammar point is this?",
-        "options": ["Concession", "Result", "Reason", "Condition"],
-        "correct": 0,
-        "explanation": "'Although' is used for concession (nhượng bộ)."
-      },
-      {
-        "type": "mcq",
-        "question": "Mai says: 'I'm so confused that I can't decide yet.' This expresses _____.",
-        "options": ["concession", "result", "reason", "comparison"],
-        "correct": 1,
-        "explanation": "'so...that' expresses result (kết quả)."
-      },
-      {
-        "type": "mcq",
-        "question": "What does Nam say he is doing to get into a good university?",
-        "options": ["Playing sports", "Studying hard", "Working part-time", "Traveling"],
-        "correct": 1,
-        "explanation": "Nam said: 'I'm studying hard so that I can get into a good university.'"
-      },
-      {
-        "type": "mcq",
-        "question": "The word 'opportunity' in the dialogue means _____.",
-        "options": ["cơ hội", "thử thách", "nghề nghiệp", "bằng cấp"],
-        "correct": 0,
-        "explanation": "opportunity = cơ hội."
-      },
-      {
-        "type": "mcq",
-        "question": "What does Mai love that makes her confused about career choice?",
-        "options": ["Science and math", "Art and design", "Sports and music", "History and literature"],
-        "correct": 1,
-        "explanation": "Mai said: 'I also love art and design.'"
-      },
-      {
-        "type": "mcq",
-        "question": "Nam says 'Since you're good at Science, you should consider medicine.' 'Since' expresses _____.",
-        "options": ["concession", "result", "reason", "time"],
-        "correct": 2,
-        "explanation": "'Since' here means 'bởi vì' — expressing reason."
-      },
-      {
-        "type": "mcq",
-        "question": "What does Nam advise Mai to do to find her path?",
-        "options": ["Give up", "Do career tests", "Ignore her feelings", "Ask her parents"],
-        "correct": 1,
-        "explanation": "Nam said: 'You should do some career tests.'"
-      }
-    ],
-    "exercises": [
-      {
-        "id": "gs-mcq1",
-        "type": "mcq",
-        "question": "What does Nam want to become?",
-        "options": [
-          "A doctor",
-          "A software engineer",
-          "A teacher",
-          "A nurse"
+        "q": "What is another word for job or profession?",
+        "opts": [
+          "occupation",
+          "accent",
+          "itinerary",
+          "habitat"
         ],
-        "correct": 1,
-        "explanation": "Nam said: 'I want to become a software engineer.'"
+        "c": 0,
+        "exp": "occupation = nghề nghiệp."
       },
       {
-        "id": "gs-mcq2",
-        "type": "mcq",
-        "question": "What is Mai considering becoming?",
-        "options": [
-          "A pilot or a chef",
-          "A doctor or a nurse",
-          "A lawyer or a teacher",
-          "An artist or a musician"
+        "q": "My father told me _____ hard to achieve my career goals.",
+        "opts": [
+          "to work",
+          "working",
+          "work",
+          "worked"
         ],
-        "correct": 1,
-        "explanation": "Mai is considering becoming a doctor or a nurse."
+        "c": 0,
+        "exp": "Reported command: 'told me to work'."
       },
       {
-        "id": "gs-mcq3",
-        "type": "mcq",
-        "question": "Which grammar structure does Nam use when he says 'Although it's a challenging field, it offers many opportunities'?",
-        "options": [
-          "Concession",
-          "Result",
-          "Reason",
-          "Comparison"
+        "q": "The teacher asked us _____ our homework on time.",
+        "opts": [
+          "to submit",
+          "submitting",
+          "submit",
+          "submitted"
         ],
-        "correct": 0,
-        "explanation": "'Although' is used for concession (nhượng bộ)."
+        "c": 0,
+        "exp": "Reported request: 'asked us to submit'."
       },
       {
-        "id": "gs-mcq4",
-        "type": "mcq",
-        "question": "Mai says 'I'm so confused that I can't decide yet.' This is an example of _____.",
-        "options": [
-          "concession",
-          "result",
-          "reason",
-          "condition"
+        "q": "A document detailing a job applicant's work history is a _____.",
+        "opts": [
+          "resume",
+          "canyon",
+          "thatched house",
+          "glacier"
         ],
-        "correct": 1,
-        "explanation": "'so...that' is used to express result (kết quả)."
+        "c": 0,
+        "exp": "resume / CV = sơ yếu lý lịch."
       },
       {
-        "id": "gs-mcq5",
-        "type": "mcq",
-        "question": "A _____ is a test that helps you find suitable jobs.",
-        "options": [
-          "school test",
-          "career test",
-          "driving test",
-          "fitness test"
+        "q": "She said that she _____ to become a computer programmer.",
+        "opts": [
+          "wanted",
+          "wants",
+          "wanting",
+          "will want"
         ],
-        "correct": 1,
-        "explanation": "A career test helps you find suitable career paths."
+        "c": 0,
+        "exp": "Reported statement: lùi 'wants' thành 'wanted'."
+      },
+      {
+        "q": "High academic _____ help you apply for competitive jobs.",
+        "opts": [
+          "qualifications",
+          "delays",
+          "obstacles",
+          "anxieties"
+        ],
+        "c": 0,
+        "exp": "qualifications = bằng cấp, trình độ."
+      },
+      {
+        "q": "The hiring manager asked the _____ about his work experience.",
+        "opts": [
+          "interviewee",
+          "counsellor",
+          "artisan",
+          "collector"
+        ],
+        "c": 0,
+        "exp": "interviewee = người dự phỏng vấn xin việc."
+      },
+      {
+        "q": "He said, 'I am preparing my resume.' ➜ He said that he _____ his resume.",
+        "opts": [
+          "was preparing",
+          "is preparing",
+          "prepares",
+          "has prepared"
+        ],
+        "c": 0,
+        "exp": "Lùi 'am preparing' ➜ 'was preparing'."
+      },
+      {
+        "q": "Working with enthusiasm comes from having a strong _____ for your job.",
+        "opts": [
+          "passion",
+          "delay",
+          "bare feet",
+          "accent"
+        ],
+        "c": 0,
+        "exp": "passion = niềm đam mê."
+      },
+      {
+        "q": "The advisor told the students _____ their time effectively.",
+        "opts": [
+          "to manage",
+          "managing",
+          "manage",
+          "managed"
+        ],
+        "c": 0,
+        "exp": "told someone to V."
+      },
+      {
+        "q": "Which of the following are job-related terms? (Select 2 correct answers)",
+        "opts": [
+          "Resume",
+          "Glacier",
+          "Qualification",
+          "Thatched roof"
+        ],
+        "c": [
+          0,
+          2
+        ],
+        "exp": "Resume (CV) và Qualification (trình độ) là các từ liên quan đến nghề nghiệp."
+      },
+      {
+        "q": "Which reporting verbs are commonly used for reported commands? (Select 2 correct answers)",
+        "opts": [
+          "tell / told",
+          "ask / asked",
+          "sing / sang",
+          "cook / cooked"
+        ],
+        "c": [
+          0,
+          1
+        ],
+        "exp": "Tường thuật câu mệnh lệnh dùng 'told someone to V' hoặc 'asked someone to V'."
+      },
+      {
+        "type": "matching",
+        "question": "Ghép từ vựng tiếng Anh (bên trái) với nghĩa tiếng Việt tương ứng (bên phải):",
+        "pairs": [
+          {
+            "left": "occupation",
+            "right": "nghề nghiệp"
+          },
+          {
+            "left": "career guidance",
+            "right": "tư vấn hướng nghiệp"
+          },
+          {
+            "left": "qualification",
+            "right": "bằng cấp, trình độ"
+          },
+          {
+            "left": "interviewee",
+            "right": "người được phỏng vấn"
+          },
+          {
+            "left": "resume",
+            "right": "sơ yếu lý lịch (CV)"
+          }
+        ],
+        "explanation": "Ghép đúng cặp từ vựng theo chủ đề bài học."
+      },
+      {
+        "type": "fill_in_blank",
+        "question": "Submit your _____ to the HR department. (resume/accent)",
+        "answer": "resume",
+        "explanation": "resume = hồ sơ xin việc."
+      },
+      {
+        "type": "fill_in_blank",
+        "question": "Choose an _____ that matches your interest. (occupation/canyon)",
+        "answer": "occupation",
+        "explanation": "occupation = nghề nghiệp."
       }
     ]
   }

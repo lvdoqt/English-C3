@@ -1,159 +1,43 @@
 {
   "content": {
+    "practice_heading": "Thực hành ngay",
+    "exercises_heading": "Tự luyện",
     "theory": {
       "title": "Getting Started - Remembering the Past",
       "sections": [
         {
           "heading": "1. Listen and Read",
-          "content": "<p><strong>Dialogue:</strong></p><p><em>Mai: Hi, Nam. You look thoughtful. What are you thinking about?</em></p><p><em>Nam: I was just looking at this old photo. It reminds me of our childhood.</em></p><p><em>Mai: Let me see. Oh, this is the treehouse your dad built for us!</em></p><p><em>Nam: Yes! We were playing in it every summer. I remember we were spending hours up there, reading comics and telling stories.</em></p><p><em>Mai: Those were the days. I recall that you were always the one telling scary stories.</em></p><p><em>Nam: Ha ha, yes! And you were hiding under the blanket while I was talking.</em></p><p><em>Mai: I wish we could go back to those simple times.</em></p><p><em>Nam: Me too. I miss those days so much. Back then, we didn't worry about anything.</em></p><p><em>Mai: We should visit the old neighbourhood this weekend.</em></p><p><em>Nam: Great idea! I'm sure it will bring back many more memories.</em></p>"
+          "content": "<p><strong>Dialogue: Memories of childhood</strong></p><p><em>Nick: Hi Phong. What are you doing with those old black-and-white photos?</em></p><p><em>Phong: Hi Nick. My grandfather was showing me pictures of our village 50 years ago.</em></p><p><em>Nick: Wow! The village looked so different. There were no paved roads or concrete houses!</em></p><p><em>Phong: That's right. People used to walk with bare feet or ride bicycles. Life was tough, but people had a strong community bond.</em></p><p><em>Nick: I wish I could experience living in a traditional village like that.</em></p><p><em>Phong: Yes. My grandfather told me that while they were working in the fields, children were playing folk games in the village courtyard.</em></p><p><em>Nick: It's important to preserve those historic memories and cultural heritage!</em></p>"
         },
         {
           "heading": "2. Vocabulary from the dialogue",
-          "content": "<div class='overflow-x-auto'><table class='min-w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-blue-100 dark:bg-blue-900/30'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Word / Phrase</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Phiên âm</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Nghĩa</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Ví dụ</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>thoughtful</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˈθɔːtfl/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>trầm ngâm, suy tư</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>You look <strong>thoughtful</strong> today.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>treehouse</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˈtriːhaʊs/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>nhà trên cây</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>We built a <strong>treehouse</strong> in the garden.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>bring back</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/brɪŋ bæk/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>gợi lại (ký ức)</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>This song <strong>brings back</strong> memories.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>simple times</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˈsɪmpl taɪmz/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>thời gian giản dị</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>I miss the <strong>simple times</strong> of my childhood.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>those were the days</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ðəʊz wə(r) ðə deɪz/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>thời đó thật tuyệt</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>Those were the days</strong>!</td></tr></tbody></table></div>"
+          "content": "<div class='overflow-x-auto'><table class='min-w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-amber-100 dark:bg-amber-900/30'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Word / Phrase</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Phiên âm</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Nghĩa</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>bare feet</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/beə fiːt/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>chân trần</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>preserve</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/prɪˈzɜːv/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>gìn giữ, bảo tồn</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>cultural heritage</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˈkʌltʃərəl ˈherɪtɪdʒ/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>di sản văn hóa</td></tr></tbody></table></div>"
         },
         {
           "heading": "3. THIS UNIT INCLUDES",
-          "content": "<ul class='list-disc pl-5 space-y-2'><li><strong>Vocabulary:</strong> Past events, memories, history, emotions</li><li><strong>Grammar:</strong> Past continuous, Wish + past simple</li><li><strong>Skills:</strong> Reading about past events, Speaking about memories, Listening about the past, Writing about childhood memories</li></ul>"
+          "content": "<ul class='list-disc pl-5 space-y-2'><li><strong>Vocabulary:</strong> Life in the past, historical events, cultural heritage</li><li><strong>Grammar:</strong> Past continuous tense (was/were + V-ing), Wish + past simple</li><li><strong>Skills:</strong> Reading about village life in the past, Speaking about childhood memories, Listening to stories from elders, Writing about a past memory</li></ul>"
         }
       ]
     },
     "practice": [
       {
         "type": "mcq",
-        "question": "What was Nam looking at when Mai saw him?",
-        "options": ["a book", "an old photo", "a letter", "a phone"],
-        "correct": 1,
-        "explanation": "Nam was looking at an old photo."
-      },
-      {
-        "type": "mcq",
-        "question": "What did Nam and Mai do in the treehouse?",
-        "options": ["play games", "read comics and tell stories", "sleep", "study"],
-        "correct": 1,
-        "explanation": "They read comics and told stories in the treehouse."
-      },
-      {
-        "type": "mcq",
-        "question": "Who told scary stories in the treehouse?",
-        "options": ["Mai", "Nam", "both", "Nam's dad"],
-        "correct": 1,
-        "explanation": "Nam was the one telling scary stories."
-      },
-      {
-        "type": "mcq",
-        "question": "What does 'bring back memories' mean?",
-        "options": ["tạo ký ức mới", "gợi lại ký ức cũ", "xoá ký ức", "ghi lại ký ức"],
-        "correct": 1,
-        "explanation": "bring back memories = gợi lại ký ức."
-      },
-      {
-        "type": "mcq",
-        "question": "What do Mai and Nam plan to do this weekend?",
-        "options": ["build a treehouse", "visit the old neighbourhood", "read comics", "take photos"],
-        "correct": 1,
-        "explanation": "They plan to visit the old neighbourhood."
-      },
-      {
-        "type": "mcq",
-        "question": "The word 'treehouse' means _____.",
-        "options": ["nhà trên cây", "nhà tranh", "nhà gạch", "nhà cao tầng"],
+        "question": "What was Phong's grandfather doing when Nick came?",
+        "options": [
+          "He was showing Phong old black-and-white photos of their village.",
+          "He was building a new house.",
+          "He was playing video games.",
+          "He was watching TV."
+        ],
         "correct": 0,
-        "explanation": "treehouse = nhà trên cây."
+        "explanation": "Phong says: 'My grandfather was showing me pictures of our village 50 years ago.'"
       },
       {
         "type": "mcq",
-        "question": "Why does Nam look thoughtful?",
-        "options": ["he's worried about exams", "he's remembering the past", "he's angry", "he's hungry"],
-        "correct": 1,
-        "explanation": "Nam was looking at an old photo and remembering childhood."
-      },
-      {
-        "type": "mcq",
-        "question": "What does 'those were the days' express?",
-        "options": ["tức giận", "hoài niệm về quá khứ", "lo lắng", "thất vọng"],
-        "correct": 1,
-        "explanation": "'Those were the days' = thời đó thật tuyệt (hoài niệm)."
-      },
-      {
-        "type": "mcq",
-        "question": "I wish we could go back to those _____ times.",
-        "options": ["difficult", "simple", "boring", "terrible"],
-        "correct": 1,
-        "explanation": "Nam and Mai miss the simple times of childhood."
-      },
-      {
-        "type": "mcq",
-        "question": "Back then, we didn't _____ about anything.",
-        "options": ["worry", "care", "think", "know"],
+        "question": "Nick says: 'I wish I _____ experience living in a traditional village like that.'",
+        "options": ["could", "can", "will", "do"],
         "correct": 0,
-        "explanation": "Nam said: 'Back then, we didn't worry about anything.'"
-      }
-    ],
-    "exercises": [
-      {
-        "id": "gs-mcq1",
-        "type": "mcq",
-        "question": "What was Nam looking at when Mai saw him?",
-        "options": [
-          "A book",
-          "An old photo",
-          "A letter",
-          "A phone"
-        ],
-        "correct": 1,
-        "explanation": "Nam said: 'I was just looking at this old photo.'"
-      },
-      {
-        "id": "gs-mcq2",
-        "type": "mcq",
-        "question": "What did Nam and Mai use to do in the treehouse?",
-        "options": [
-          "Play games",
-          "Read comics and tell stories",
-          "Sleep",
-          "Study"
-        ],
-        "correct": 1,
-        "explanation": "Nam said: 'We were spending hours up there, reading comics and telling stories.'"
-      },
-      {
-        "id": "gs-mcq3",
-        "type": "mcq",
-        "question": "Who was telling scary stories in the treehouse?",
-        "options": [
-          "Mai",
-          "Nam",
-          "Both",
-          "Nam's dad"
-        ],
-        "correct": 1,
-        "explanation": "Nam said: 'I recall that you were always the one telling scary stories' and Mai replied 'you were hiding under the blanket while I was talking.' — So Nam was telling scary stories."
-      },
-      {
-        "id": "gs-mcq4",
-        "type": "mcq",
-        "question": "The phrase 'bring back memories' means _____.",
-        "options": [
-          "tạo ra ký ức mới",
-          "gợi lại ký ức cũ",
-          "xoá ký ức",
-          "ghi lại ký ức"
-        ],
-        "correct": 1,
-        "explanation": "bring back memories = gợi lại ký ức."
-      },
-      {
-        "id": "gs-mcq5",
-        "type": "mcq",
-        "question": "What do Mai and Nam plan to do this weekend?",
-        "options": [
-          "Build a treehouse",
-          "Visit the old neighbourhood",
-          "Read comics",
-          "Take photos"
-        ],
-        "correct": 1,
-        "explanation": "Mai said: 'We should visit the old neighbourhood this weekend.'"
+        "explanation": "Câu ước cho hiện tại/tương lai dùng 'could + V-inf'."
       }
     ]
   }

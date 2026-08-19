@@ -1,220 +1,198 @@
 {
   "content": {
+    "practice_heading": "Thực hành bài tập tổng hợp",
+    "exercises_heading": "Tự luyện",
     "theory": {
-      "title": "Looking Back - Review",
+      "title": "Looking Back - Unit 11: Electronic Devices",
       "sections": [
         {
-          "heading": "1. Vocabulary Review",
-          "content": "<p><strong>Electronic devices:</strong> smartphone, tablet, laptop, computer, desktop, smartwatch, e-reader, headphones, earphones, speaker, camera, drone</p><p><strong>Features & parts:</strong> screen, battery, charger, keyboard, mouse, touchscreen, wireless, Bluetooth, Wi-Fi, USB, memory, storage, processor</p><p><strong>Actions:</strong> charge, download, upload, install, delete, update, connect, disconnect, turn on, turn off, restart, reset</p><p><strong>Problems:</strong> broken, damaged, crashed, frozen, slow, virus, malware, bug, error, glitch</p>"
-        },
-        {
-          "heading": "2. Grammar Review",
-          "content": "<p><strong>Suggest / Advise / Recommend + V-ing:</strong></p><ul class='list-disc pl-5 space-y-2'><li>I <strong>suggest buying</strong> a new phone.</li><li>She <strong>advises studying</strong> hard.</li><li>They <strong>recommend visiting</strong> the museum.</li></ul><p><strong>Suggest / Advise / Recommend + (that) + S + should + V:</strong></p><ul class='list-disc pl-5 space-y-2'><li>I suggest (that) you <strong>should buy</strong> a new phone.</li><li>She advises (that) we <strong>should study</strong> hard.</li><li>They recommend (that) he <strong>should visit</strong> the museum.</li></ul><p><strong>Lưu ý:</strong> Không dùng suggest/advise/recommend + to V.</p>"
+          "heading": "Tóm tắt bài học Looking Back",
+          "content": "\n      <div class='bg-purple-50 dark:bg-purple-900/20 border border-purple-200 dark:border-purple-700 p-4 rounded-xl mb-4 text-sm leading-relaxed'>\n        <p class='font-bold text-purple-800 dark:text-purple-300 mb-1'>📌 Tổng quan bài học Looking Back - Unit 11: Electronic Devices</p>\n        <p>Học sinh ôn luyện kiến thức trọng tâm về từ vựng, ngữ pháp và kỹ năng bám sát Sách giáo khoa Tiếng Anh 9 Global Success.</p>\n      </div>\n    \n    <div class='fib-block mt-6 bg-purple-50 dark:bg-purple-900/20 border border-purple-200 dark:border-purple-700 rounded-xl p-5'>\n      <p class='font-bold text-purple-800 dark:text-purple-300 mb-3'>📝 Luyện tập trong khung xanh: Điền từ vào chỗ trống</p>\n      <div class='space-y-2 text-sm'>\n        <p>1. Smartphones and laptops are popular <input class='fib-input w-36 px-2 py-1 border-2 border-gray-300 dark:border-gray-600 rounded text-center mx-1 font-medium' data-ans='smart devices'> used by students.</p><p>2. Voice assistants use <input class='fib-input w-44 px-2 py-1 border-2 border-gray-300 dark:border-gray-600 rounded text-center mx-1 font-medium' data-ans='artificial intelligence'> to answer questions.</p>\n      </div>\n      <button class='fib-check mt-4 bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-2 px-5 rounded-lg shadow transition-all'>Kiểm tra đáp án</button>\n      <div class='fib-feedback mt-3'></div>\n    </div>\n  "
         }
       ]
     },
     "practice": [
       {
-        "type": "mcq",
-        "question": "Which sentence is correct?",
-        "options": ["I suggest to buy a laptop.", "I suggest buying a laptop.", "I suggest buy a laptop.", "I suggest bought a laptop."],
-        "correct": 1,
-        "explanation": "suggest + V-ing là đúng."
+        "type": "reading",
+        "title": "Reading Comprehension Task",
+        "text": "Electronic devices such as laptops, tablets, and smartphones have transformed education. Today, lessons are interactive and personalized learning applications powered by Artificial Intelligence (AI) are used worldwide. Students can access online libraries, submit assignments digitally, and attend virtual classrooms from anywhere. However, experts remind students that screen time should be managed properly to prevent eye strain and maintain physical health."
       },
       {
-        "type": "mcq",
-        "question": "A _____ is a device used for listening to music without disturbing others.",
-        "options": ["speaker", "headphones", "microphone", "camera"],
-        "correct": 1,
-        "explanation": "Headphones = tai nghe."
-      },
-      {
-        "type": "mcq",
-        "question": "She recommends (that) you ______ update the operating system.",
-        "options": ["can", "will", "should", "must"],
-        "correct": 2,
-        "explanation": "recommend + (that) + S + should + V."
-      },
-      {
-        "type": "mcq",
-        "question": "What do you call the part of a phone that stores data?",
-        "options": ["battery", "screen", "memory", "charger"],
-        "correct": 2,
-        "explanation": "Memory = bộ nhớ."
-      },
-      {
-        "type": "mcq",
-        "question": "Which verb means 'to set up software on a device'?",
-        "options": ["delete", "install", "charge", "disconnect"],
-        "correct": 1,
-        "explanation": "Install = cài đặt."
-      },
-      {
-        "type": "mcq",
-        "question": "The technician advises ______ the battery regularly.",
-        "options": ["charge", "to charge", "charging", "charged"],
-        "correct": 2,
-        "explanation": "advise + V-ing: charging."
-      },
-      {
-        "type": "mcq",
-        "question": "My phone's screen is _____. I dropped it this morning.",
-        "options": ["updated", "broken", "connected", "wireless"],
-        "correct": 1,
-        "explanation": "Broken = bị vỡ."
-      },
-      {
-        "type": "mcq",
-        "question": "I suggest (that) we ______ buy a new printer.",
-        "options": ["should", "can", "will", "may"],
-        "correct": 0,
-        "explanation": "suggest + (that) + S + should + V."
-      },
-      {
-        "type": "mcq",
-        "question": "Which word means 'to send files from the internet to your device'?",
-        "options": ["upload", "download", "update", "delete"],
-        "correct": 1,
-        "explanation": "Download = tải xuống."
-      },
-      {
-        "type": "mcq",
-        "question": "Choose the correct sentence:",
-        "options": ["They recommend to visit the museum.", "They recommend visiting the museum.", "They recommend visit the museum.", "They recommend visited the museum."],
-        "correct": 1,
-        "explanation": "recommend + V-ing."
-      }
-    ],
-    "exercises": [
-      {
-        "id": "lb-mcq1",
-        "type": "mcq",
-        "question": "Which sentence is correct?",
-        "options": [
-          "I suggest to buy a laptop.",
-          "I suggest buying a laptop.",
-          "I suggest buy a laptop.",
-          "I suggest bought a laptop."
+        "q": "A software program designed for mobile phones is an _____.",
+        "opts": [
+          "application",
+          "accent",
+          "itinerary",
+          "habitat"
         ],
-        "correct": 1,
-        "explanation": "suggest + V-ing"
+        "c": 0,
+        "exp": "application (app) = ứng dụng."
       },
       {
-        "id": "lb-mcq2",
-        "type": "mcq",
-        "question": "A _____ is a device used for listening to music without disturbing others.",
-        "options": [
-          "speaker",
-          "headphones",
-          "microphone",
-          "camera"
+        "q": "Smartphones _____ by millions of people every day.",
+        "opts": [
+          "are used",
+          "use",
+          "were using",
+          "used"
         ],
-        "correct": 1,
-        "explanation": "Headphones = tai nghe."
+        "c": 0,
+        "exp": "Thì Hiện tại đơn bị động: 'are used'."
       },
       {
-        "id": "lb-mcq3",
-        "type": "mcq",
-        "question": "She recommends (that) you ______ update the operating system.",
-        "options": [
-          "can",
-          "will",
-          "should",
-          "must"
+        "q": "Artificial _____ (AI) helps robots perform complex tasks.",
+        "opts": [
+          "Intelligence",
+          "Accent",
+          "Glacier",
+          "Priority"
         ],
-        "correct": 2,
-        "explanation": "recommend + (that) + S + should + V"
+        "c": 0,
+        "exp": "Artificial Intelligence = trí tuệ nhân tạo."
       },
       {
-        "id": "lb-mcq4",
-        "type": "mcq",
-        "question": "What do you call the part of a phone that stores data?",
-        "options": [
-          "battery",
-          "screen",
-          "memory",
-          "charger"
+        "q": "The new laptop model _____ last month in Hanoi.",
+        "opts": [
+          "was launched",
+          "launched",
+          "is launching",
+          "was launching"
         ],
-        "correct": 2,
-        "explanation": "Memory = bộ nhớ."
+        "c": 0,
+        "exp": "Thì Quá khứ đơn bị động: 'was launched'."
       },
       {
-        "id": "lb-mcq5",
-        "type": "mcq",
-        "question": "Which verb means 'to set up software on a device'?",
-        "options": [
-          "delete",
-          "install",
-          "charge",
-          "disconnect"
+        "q": "You should _____ the battery before going on a long journey.",
+        "opts": [
+          "recharge",
+          "destroy",
+          "skip",
+          "delay"
         ],
-        "correct": 1,
-        "explanation": "Install = cài đặt."
+        "c": 0,
+        "exp": "recharge = sạc lại pin."
       },
       {
-        "id": "lb-mcq6",
-        "type": "mcq",
-        "question": "The technician advises ______ the battery regularly.",
-        "options": [
-          "charge",
-          "to charge",
-          "charging",
-          "charged"
+        "q": "This smart watch can _____ your heart rate during workouts.",
+        "opts": [
+          "monitor",
+          "delay",
+          "skip",
+          "bare"
         ],
-        "correct": 2,
-        "explanation": "advise + V-ing"
+        "c": 0,
+        "exp": "monitor = theo dõi."
       },
       {
-        "id": "lb-mcq7",
-        "type": "mcq",
-        "question": "My phone's screen is _____. I dropped it this morning.",
-        "options": [
-          "updated",
-          "broken",
-          "connected",
-          "wireless"
+        "q": "Many new technological devices _____ next year.",
+        "opts": [
+          "will be invented",
+          "invent",
+          "invented",
+          "are inventing"
         ],
-        "correct": 1,
-        "explanation": "Broken = bị vỡ."
+        "c": 0,
+        "exp": "Tương lai đơn bị động: 'will be invented'."
       },
       {
-        "id": "lb-mcq8",
-        "type": "mcq",
-        "question": "I suggest (that) we ______ buy a new printer.",
-        "options": [
-          "should",
-          "can",
-          "will",
-          "may"
+        "q": "Which feature allows you to unlock your phone using your face?",
+        "opts": [
+          "face recognition",
+          "bare feet",
+          "thatched house",
+          "counsellor"
         ],
-        "correct": 0,
-        "explanation": "suggest + (that) + S + should + V"
+        "c": 0,
+        "exp": "face recognition = nhận diện khuôn mặt."
       },
       {
-        "id": "lb-mcq9",
-        "type": "mcq",
-        "question": "Which word means 'to send files from the internet to your device'?",
-        "options": [
-          "upload",
-          "download",
-          "update",
-          "delete"
+        "q": "These exercises _____ by all students before 5 p.m.",
+        "opts": [
+          "must be completed",
+          "must complete",
+          "completed",
+          "complete"
         ],
-        "correct": 1,
-        "explanation": "Download = tải xuống."
+        "c": 0,
+        "exp": "Động từ khuyết thiếu bị động: 'must be completed'."
       },
       {
-        "id": "lb-mcq10",
-        "type": "mcq",
-        "question": "Choose the correct sentence:",
-        "options": [
-          "They recommend to visit the museum.",
-          "They recommend visiting the museum.",
-          "They recommend visit the museum.",
-          "They recommend visited the museum."
+        "q": "The touch screen is very responsive and easy to _____.",
+        "opts": [
+          "operate",
+          "delay",
+          "skip",
+          "anxious"
         ],
-        "correct": 1,
-        "explanation": "recommend + V-ing"
+        "c": 0,
+        "exp": "operate = thao tác, vận hành."
+      },
+      {
+        "q": "Which of the following are electronic devices? (Select 2 correct answers)",
+        "opts": [
+          "Laptop",
+          "Thatched roof",
+          "Tablet",
+          "Bare feet"
+        ],
+        "c": [
+          0,
+          2
+        ],
+        "exp": "Laptop và Tablet là các thiết bị điện tử."
+      },
+      {
+        "q": "Which verb forms are used in Passive Voice? (Select 2 correct answers)",
+        "opts": [
+          "be + V3/ed",
+          "V-ing alone",
+          "modal + be + V3/ed",
+          "do + V-inf"
+        ],
+        "c": [
+          0,
+          2
+        ],
+        "exp": "Câu bị động có dạng be + V3/ed hoặc modal + be + V3/ed."
+      },
+      {
+        "type": "matching",
+        "question": "Ghép từ vựng tiếng Anh (bên trái) với nghĩa tiếng Việt tương ứng (bên phải):",
+        "pairs": [
+          {
+            "left": "smart device",
+            "right": "thiết bị thông minh"
+          },
+          {
+            "left": "artificial intelligence",
+            "right": "trí tuệ nhân tạo (AI)"
+          },
+          {
+            "left": "application",
+            "right": "ứng dụng phần mềm"
+          },
+          {
+            "left": "recharge",
+            "right": "sạc lại pin"
+          },
+          {
+            "left": "feature",
+            "right": "tính năng"
+          }
+        ],
+        "explanation": "Ghép đúng cặp từ vựng theo chủ đề bài học."
+      },
+      {
+        "type": "fill_in_blank",
+        "question": "Don't forget to _____ your phone battery. (recharge/skip)",
+        "answer": "recharge",
+        "explanation": "recharge = sạc pin."
+      },
+      {
+        "type": "fill_in_blank",
+        "question": "This educational _____ helps me learn vocabulary. (app/accent)",
+        "answer": "app",
+        "explanation": "app = ứng dụng."
       }
     ]
   }

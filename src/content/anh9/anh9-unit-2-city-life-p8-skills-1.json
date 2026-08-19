@@ -1,5 +1,7 @@
 {
   "content": {
+    "practice_heading": "Thực hành đọc hiểu",
+    "exercises_heading": "Tự luyện",
     "theory": {
       "title": "Skills 1 - Reading & Speaking",
       "sections": [
@@ -18,6 +20,11 @@
       ]
     },
     "practice": [
+      {
+        "type": "reading",
+        "title": "CITY PROBLEMS AND SOLUTIONS",
+        "text": "Big cities around the world face many problems. One of the most serious is traffic congestion. Every day, millions of people travel to work, causing long traffic jams. This wastes time and increases air pollution.\nTo solve this, many cities have improved their public transport systems. London has a famous underground train system called the Tube. Tokyo has one of the most efficient train networks in the world. People are encouraged to leave their cars at home and use public transport. The more people use public transport, the less pollution there is.\nAnother problem is waste management. Big cities produce thousands of tons of rubbish every day. If waste is not handled properly, it causes pollution and health problems. Many cities have started recycling programmes. In San Francisco, residents sort their rubbish into different bins for recycling, composting, and landfill. The city has successfully reduced waste by 80%.\nNoise pollution is also a concern. Construction, traffic, and industrial activities create constant noise. Cities like Vienna have built noise barriers along highways and planted trees to absorb sound."
+      },
       {
         "type": "mcq",
         "question": "According to the reading, what is one of the most serious city problems?",
@@ -87,6 +94,29 @@
         "options": ["The more... the more...", "If I were you...", "I wish...", "Have you ever...?"],
         "correct": 0,
         "explanation": "The more... the more... (double comparative) is recommended."
+      },
+      {
+        "type": "matching",
+        "question": "Ghép thành phố (bên trái) với giải pháp tương ứng (bên phải):",
+        "pairs": [
+          {
+            "left": "London",
+            "right": "famous underground system called the Tube"
+          },
+          {
+            "left": "Tokyo",
+            "right": "one of the most efficient train networks"
+          },
+          {
+            "left": "San Francisco",
+            "right": "recycling programmes, reduced waste by 80%"
+          },
+          {
+            "left": "Vienna",
+            "right": "noise barriers and trees to absorb sound"
+          }
+        ],
+        "explanation": "Ghép đúng thành phố với giải pháp được nêu trong bài đọc."
       }
     ],
     "exercises": [
@@ -154,6 +184,123 @@
         ],
         "correct": 1,
         "explanation": "The more people use public transport, the less pollution there is."
+      },
+      {
+        "id": "sk1-match1",
+        "type": "matching",
+        "question": "Nối vấn đề (bên trái) với giải pháp phù hợp (bên phải):",
+        "pairs": [
+          {
+            "left": "Traffic congestion",
+            "right": "Improve public transport systems"
+          },
+          {
+            "left": "Waste management",
+            "right": "Start recycling programmes"
+          },
+          {
+            "left": "Noise pollution",
+            "right": "Build noise barriers and plant trees"
+          },
+          {
+            "left": "Air pollution",
+            "right": "Encourage people to use public transport"
+          }
+        ],
+        "explanation": "Ghép đúng vấn đề đô thị với giải pháp trong bài đọc."
+      },
+      {
+        "id": "sk1-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Kéo từ trong ngân hàng từ vào các ô trống theo nội dung bài đọc (Chế độ dễ):",
+        "sentences": [
+          "One of the most serious city problems is traffic {0}.",
+          "London has a famous underground system called the {1}.",
+          "The more people use public transport, the less {2} there is.",
+          "Big cities produce thousands of tons of {3} every day.",
+          "San Francisco reduced {4} by 80%."
+        ],
+        "blanks": [
+          "congestion",
+          "Tube",
+          "pollution",
+          "rubbish",
+          "waste"
+        ],
+        "explanation": "traffic congestion = kẹt xe, the Tube = hệ thống tàu điện ngầm London, pollution = ô nhiễm, rubbish = rác, waste = chất thải."
+      },
+      {
+        "id": "sk1-fib2",
+        "type": "fib",
+        "mode": "hard",
+        "question_text": "Tự điền từ thích hợp vào chỗ trống theo nội dung bài đọc (không có từ gợi ý):",
+        "sentences": [
+          "Cities like Vienna built noise {0} along highways to reduce noise pollution.",
+          "In San Francisco, residents {1} their rubbish into different bins.",
+          "Tokyo has one of the most efficient train {2} in the world.",
+          "The more people use public transport, the {3} pollution there is.",
+          "If waste is not handled properly, it causes {4} and health problems."
+        ],
+        "blanks": [
+          "barriers",
+          "sort",
+          "networks",
+          "less",
+          "pollution"
+        ],
+        "explanation": "noise barriers = rào chắn tiếng ồn, sort = phân loại, train networks = mạng lưới tàu, less = ít hơn, pollution = ô nhiễm."
+      },
+      {
+        "id": "sk1-reading1",
+        "type": "reading",
+        "passage": "Big cities around the world face many problems. One of the most serious is traffic congestion. Every day, millions of people travel to work, causing long traffic jams. This wastes time and increases air pollution.\nTo solve this, many cities have improved their public transport systems. London has a famous underground train system called the Tube. Tokyo has one of the most efficient train networks in the world. People are encouraged to leave their cars at home and use public transport. The more people use public transport, the less pollution there is.\nAnother problem is waste management. Big cities produce thousands of tons of rubbish every day. If waste is not handled properly, it causes pollution and health problems. Many cities have started recycling programmes. In San Francisco, residents sort their rubbish into different bins for recycling, composting, and landfill. The city has successfully reduced waste by 80%.\nNoise pollution is also a concern. Construction, traffic, and industrial activities create constant noise. Cities like Vienna have built noise barriers along highways and planted trees to absorb sound.",
+        "questions": [
+          {
+            "question": "Which city uses recycling programmes to reduce waste?",
+            "options": [
+              "London",
+              "Tokyo",
+              "San Francisco",
+              "Vienna"
+            ],
+            "correct": 2,
+            "explanation": "San Francisco has started recycling programmes and reduced waste by 80%."
+          },
+          {
+            "question": "What did Vienna build to reduce noise pollution?",
+            "options": [
+              "New highways",
+              "Noise barriers and trees",
+              "More factories",
+              "Underground tunnels"
+            ],
+            "correct": 1,
+            "explanation": "Vienna built noise barriers along highways and planted trees to absorb sound."
+          },
+          {
+            "question": "According to the passage, what happens if more people leave their cars at home?",
+            "options": [
+              "There is more pollution",
+              "Traffic jams get longer",
+              "There is less pollution",
+              "Public transport gets worse"
+            ],
+            "correct": 2,
+            "explanation": "The more people use public transport, the less pollution there is."
+          },
+          {
+            "question": "Why is waste management a problem in big cities?",
+            "options": [
+              "Cities produce too much rubbish every day",
+              "People don't want bins",
+              "Recycling is dangerous",
+              "Rubbish is useful"
+            ],
+            "correct": 0,
+            "explanation": "Big cities produce thousands of tons of rubbish every day."
+          }
+        ]
       }
     ]
   }

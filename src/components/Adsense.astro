@@ -25,6 +25,18 @@ const formatAttrs = {
     {...formatAttrs}
   ></ins>
   <script is:inline>
-    (adsbygoogle = window.adsbygoogle || []).push({});
+    (() => {
+      const loadAds = () => {
+        window.adsbygoogle = window.adsbygoogle || [];
+        window.adsbygoogle.push({});
+      };
+      if (window.adsbygoogle) return loadAds();
+      const script = document.createElement('script');
+      script.async = true;
+      script.src = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4789233598401236';
+      script.crossOrigin = 'anonymous';
+      script.onload = loadAds;
+      document.head.appendChild(script);
+    })();
   </script>
 </div>

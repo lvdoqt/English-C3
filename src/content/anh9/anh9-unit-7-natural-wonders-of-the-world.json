@@ -9,271 +9,18 @@
       "chapter": "Unit 7: Natural Wonders of the World",
       "chapter_id": "A9",
       "lesson_id": 7,
-      "description": "Learn about natural wonders with reported Yes/No questions.",
+      "description": "Learn about natural wonders of the world, geographical features, reported Yes/No questions, and environmental protection.",
       "duration_minutes": 45,
       "difficulty_level": "medium",
       "is_published": true,
       "thumbnail_url": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?q=80&w=2670&auto=format&fit=crop",
-      "question_types": [
-        {
-          "id": "vocab-7",
-          "name": "Natural Wonders Vocabulary",
-          "slug": "natural-wonders-vocabulary",
-          "difficulty": "medium"
-        }
-      ],
-      "content": {
-        "theory": {
-          "title": "Unit 7: Natural Wonders of the World",
-          "sections": [
-            {
-              "heading": "1. Từ vựng (Vocabulary)",
-              "content": "<p><strong>Natural wonders:</strong> mountain, volcano, waterfall, canyon, cave, desert, forest, rainforest, glacier, iceberg, coral reef, hot spring</p><p><strong>Geographical features:</strong> peak, summit, cliff, valley, river, lake, ocean, sea, island, peninsula, bay, coast</p><p><strong>Adjectives:</strong> magnificent, spectacular, breathtaking, stunning, impressive, majestic, beautiful, amazing, incredible, enormous, vast, deep</p><p><strong>Actions:</strong> explore, discover, climb, hike, trek, visit, admire, protect, preserve, conserve</p>"
-            },
-            {
-              "heading": "2. Luyện tập từ vựng",
-              "content": "<p>Practice using vocabulary in context about natural wonders, geographical features, and environmental protection.</p>"
-            },
-            {
-              "heading": "3. Ngữ pháp (Grammar)",
-              "content": "<h3>Reported Yes/No Questions (Tường thuật câu hỏi Yes/No)</h3><p><strong>A. Cấu trúc:</strong></p><ul class='list-disc pl-5 space-y-2'><li>S + asked (+ O) + if/whether + S + V (lùi thì)</li><li>Ex: \"Do you like mountains?\" → He asked me <strong>if/whether I liked</strong> mountains.</li></ul><p><strong>B. Quy tắc lùi thì:</strong></p><ul class='list-disc pl-5 space-y-2'><li><strong>Present Simple → Past Simple</strong></li><li>Ex: \"Do you like it?\" → He asked if I <strong>liked</strong> it.</li><li><strong>Present Continuous → Past Continuous</strong></li><li>Ex: \"Are you studying?\" → She asked if I <strong>was studying</strong>.</li><li><strong>Past Simple → Past Perfect</strong></li><li>Ex: \"Did you go?\" → He asked if I <strong>had gone</strong>.</li><li><strong>Will → Would</strong></li><li>Ex: \"Will you come?\" → She asked if I <strong>would</strong> come.</li><li><strong>Can → Could</strong></li><li>Ex: \"Can you help?\" → He asked if I <strong>could</strong> help.</li><li><strong>May → Might</strong></li><li>Ex: \"May I go?\" → She asked if she <strong>might</strong> go.</li></ul><p><strong>C. Thay đổi đại từ và trạng từ:</strong></p><ul class='list-disc pl-5 space-y-2'><li>I → he/she</li><li>you → I/he/she (tùy ngữ cảnh)</li><li>we → they</li><li>my → his/her</li><li>your → my/his/her</li><li>here → there</li><li>now → then</li><li>today → that day</li><li>tomorrow → the next day/the following day</li><li>yesterday → the day before/the previous day</li><li>this → that</li><li>these → those</li></ul><p><strong>D. Lưu ý quan trọng:</strong></p><ul class='list-disc pl-5 space-y-2'><li><strong>Không đảo trợ động từ</strong> trong câu tường thuật</li><li>Direct: \"<strong>Do you</strong> like it?\"</li><li>Reported: He asked if <strong>I liked</strong> it. (không phải \"if did I like\")</li><li><strong>If và Whether:</strong> có thể dùng thay thế cho nhau</li><li>Ex: He asked <strong>if</strong> I liked it. = He asked <strong>whether</strong> I liked it.</li></ul>"
-            },
-            {
-              "heading": "4-11. Các phần còn lại",
-              "content": "<p>Getting Started, A Closer Look 1-2, Communication, Skills 1-2, Looking Back, Project</p>"
-            }
-          ]
-        },
-        "problemTypes": [
-          {
-            "id": "dang1",
-            "name": "Dạng 1: Lùi thì Present → Past",
-            "method": "<p><strong>Phương pháp:</strong></p><ul class='list-disc pl-5 space-y-2'><li>S + asked + if/whether + S + V (past)</li><li>Present Simple → Past Simple</li><li>Present Continuous → Past Continuous</li></ul>",
-            "examples": [
-              {
-                "question": "\"Do you like mountains?\" → He asked me ______.",
-                "solution": "He asked me <strong>if/whether I liked</strong> mountains.",
-                "explanation": "Do you like → if/whether I liked (lùi thì, không đảo)"
-              },
-              {
-                "question": "\"Are you visiting Ha Long Bay?\" → She asked me ______.",
-                "solution": "She asked me <strong>if/whether I was visiting</strong> Ha Long Bay.",
-                "explanation": "Are you visiting → if/whether I was visiting"
-              },
-              {
-                "question": "\"Does she live here?\" → He asked ______.",
-                "solution": "He asked <strong>if/whether she lived</strong> there.",
-                "explanation": "Does she live here → if/whether she lived there (here → there)"
-              }
-            ]
-          },
-          {
-            "id": "dang2",
-            "name": "Dạng 2: Lùi thì với Will/Can/May",
-            "method": "<p><strong>Phương pháp:</strong></p><ul class='list-disc pl-5 space-y-2'><li>Will → Would</li><li>Can → Could</li><li>May → Might</li></ul>",
-            "examples": [
-              {
-                "question": "\"Will you go there?\" → She asked me ______.",
-                "solution": "She asked me <strong>if/whether I would go</strong> there.",
-                "explanation": "Will you go → if/whether I would go"
-              },
-              {
-                "question": "\"Can you see the waterfall?\" → He asked me ______.",
-                "solution": "He asked me <strong>if/whether I could see</strong> the waterfall.",
-                "explanation": "Can you see → if/whether I could see"
-              },
-              {
-                "question": "\"May I take a photo?\" → She asked ______.",
-                "solution": "She asked <strong>if/whether she might take</strong> a photo.",
-                "explanation": "May I → if/whether she might (I → she)"
-              }
-            ]
-          },
-          {
-            "id": "dang3",
-            "name": "Dạng 3: Lùi thì Past Simple → Past Perfect",
-            "method": "<p><strong>Phương pháp:</strong></p><ul class='list-disc pl-5 space-y-2'><li>Did + V → if/whether + S + had + V3</li><li>Past Simple → Past Perfect</li></ul>",
-            "examples": [
-              {
-                "question": "\"Did you climb the mountain?\" → He asked me ______.",
-                "solution": "He asked me <strong>if/whether I had climbed</strong> the mountain.",
-                "explanation": "Did you climb → if/whether I had climbed"
-              },
-              {
-                "question": "\"Did she visit the cave?\" → He asked ______.",
-                "solution": "He asked <strong>if/whether she had visited</strong> the cave.",
-                "explanation": "Did she visit → if/whether she had visited"
-              },
-              {
-                "question": "\"Did they see the waterfall?\" → She asked ______.",
-                "solution": "She asked <strong>if/whether they had seen</strong> the waterfall.",
-                "explanation": "Did they see → if/whether they had seen"
-              }
-            ]
-          },
-          {
-            "id": "dang4",
-            "name": "Dạng 4: Thay đổi đại từ và trạng từ",
-            "method": "<p><strong>Phương pháp:</strong></p><ul class='list-disc pl-5 space-y-2'><li>you → I/he/she</li><li>here → there</li><li>now → then</li><li>today → that day</li><li>tomorrow → the next day</li></ul>",
-            "examples": [
-              {
-                "question": "\"Are you here now?\" → He asked me ______.",
-                "solution": "He asked me <strong>if/whether I was there then</strong>.",
-                "explanation": "you → I; here → there; now → then"
-              },
-              {
-                "question": "\"Will you visit this place tomorrow?\" → She asked me ______.",
-                "solution": "She asked me <strong>if/whether I would visit that place the next day</strong>.",
-                "explanation": "you → I; this → that; tomorrow → the next day"
-              },
-              {
-                "question": "\"Did you go there yesterday?\" → He asked me ______.",
-                "solution": "He asked me <strong>if/whether I had gone there the day before</strong>.",
-                "explanation": "Did you go → if/whether I had gone; yesterday → the day before"
-              }
-            ]
-          }
-        ],
-        "exercises": [
-          {
-            "id": "mcq1",
-            "type": "mcq",
-            "question": "\"Do you like mountains?\" → He asked me ______ I liked mountains.",
-            "options": [
-              "that",
-              "if",
-              "what",
-              "where"
-            ],
-            "correct": 1,
-            "explanation": "Yes/No question → if/whether"
-          },
-          {
-            "id": "mcq2",
-            "type": "mcq",
-            "question": "\"Are you visiting Ha Long Bay?\" → She asked me if I ______ Ha Long Bay.",
-            "options": [
-              "am visiting",
-              "was visiting",
-              "visit",
-              "visited"
-            ],
-            "correct": 1,
-            "explanation": "Are you visiting → I was visiting"
-          },
-          {
-            "id": "mcq3",
-            "type": "mcq",
-            "question": "\"Will you go there?\" → She asked me if I ______ there.",
-            "options": [
-              "will go",
-              "would go",
-              "go",
-              "went"
-            ],
-            "correct": 1,
-            "explanation": "Will you go → I would go"
-          },
-          {
-            "id": "mcq4",
-            "type": "mcq",
-            "question": "\"Can you see the waterfall?\" → He asked me if I ______ the waterfall.",
-            "options": [
-              "can see",
-              "could see",
-              "see",
-              "saw"
-            ],
-            "correct": 1,
-            "explanation": "Can you see → I could see"
-          },
-          {
-            "id": "mcq5",
-            "type": "mcq",
-            "question": "\"Did you climb the mountain?\" → He asked me if I ______ the mountain.",
-            "options": [
-              "climb",
-              "climbed",
-              "had climbed",
-              "have climbed"
-            ],
-            "correct": 2,
-            "explanation": "Did you climb → I had climbed"
-          },
-          {
-            "id": "mcq6",
-            "type": "mcq",
-            "question": "\"Are you here now?\" → He asked me if I was ______ ______.",
-            "options": [
-              "here now",
-              "there then",
-              "here then",
-              "there now"
-            ],
-            "correct": 1,
-            "explanation": "here → there; now → then"
-          },
-          {
-            "id": "mcq7",
-            "type": "mcq",
-            "question": "\"Does she live here?\" → He asked if she ______ there.",
-            "options": [
-              "live",
-              "lives",
-              "lived",
-              "living"
-            ],
-            "correct": 2,
-            "explanation": "Does she live → she lived"
-          },
-          {
-            "id": "mcq8",
-            "type": "mcq",
-            "question": "\"May I take a photo?\" → She asked if she ______ take a photo.",
-            "options": [
-              "may",
-              "might",
-              "can",
-              "could"
-            ],
-            "correct": 1,
-            "explanation": "May I → she might"
-          },
-          {
-            "id": "mcq9",
-            "type": "mcq",
-            "question": "\"Did they see the waterfall?\" → She asked if they ______ the waterfall.",
-            "options": [
-              "see",
-              "saw",
-              "had seen",
-              "have seen"
-            ],
-            "correct": 2,
-            "explanation": "Did they see → they had seen"
-          },
-          {
-            "id": "mcq10",
-            "type": "mcq",
-            "question": "\"Will you visit this place tomorrow?\" → She asked me if I would visit ______ place ______.",
-            "options": [
-              "this, tomorrow",
-              "that, the next day",
-              "this, the next day",
-              "that, tomorrow"
-            ],
-            "correct": 1,
-            "explanation": "this → that; tomorrow → the next day"
-          }
-        ]
-      },
       "has_sub_lessons": true,
       "sub_lessons": [
         {
           "id": "p1-vocabulary",
           "name": "Từ vựng",
           "slug": "p1-vocabulary",
-          "description": "Danh sách từ vựng Unit 7 về các kỳ quan thiên nhiên thế giới.",
+          "description": "Danh sách từ vựng Unit 7 về các kỳ quan thiên nhiên, đặc điểm địa lý và tính từ miêu tả cảnh quan.",
           "duration_minutes": 30,
           "difficulty_level": "easy",
           "order": 1,
@@ -283,7 +30,7 @@
           "id": "p2-vocab-practice",
           "name": "Luyện tập từ vựng",
           "slug": "p2-vocab-practice",
-          "description": "Bài tập luyện từ vựng về chủ đề kỳ quan thiên nhiên thế giới.",
+          "description": "Bài tập luyện từ vựng về chủ đề các kỳ quan thiên nhiên và bảo vệ môi trường.",
           "duration_minutes": 30,
           "difficulty_level": "medium",
           "order": 2,
@@ -293,7 +40,7 @@
           "id": "p3-grammar",
           "name": "Ngữ pháp",
           "slug": "p3-grammar",
-          "description": "Tổng hợp ngữ pháp Unit 7: Reported Yes/No Questions.",
+          "description": "Tổng hợp ngữ pháp Unit 7: Câu gián tiếp tường thuật dạng câu hỏi Yes/No (Reported Yes/No Questions).",
           "duration_minutes": 30,
           "difficulty_level": "medium",
           "order": 3,
@@ -303,7 +50,7 @@
           "id": "p4-getting-started",
           "name": "Getting Started",
           "slug": "p4-getting-started",
-          "description": "Khởi động - Làm quen với chủ đề Natural Wonders qua hội thoại và từ vựng.",
+          "description": "Khởi động - Làm quen với chủ đề Natural Wonders qua cuộc hội thoại về các danh thắng thiên nhiên thế giới.",
           "duration_minutes": 45,
           "difficulty_level": "easy",
           "order": 4,
@@ -313,7 +60,7 @@
           "id": "p5-closer-look-1",
           "name": "A Closer Look 1",
           "slug": "p5-closer-look-1",
-          "description": "Nhìn sâu 1 - Từ vựng về kỳ quan thiên nhiên và phát âm trọng âm.",
+          "description": "Nhìn sâu 1 - Từ vựng về danh thắng thiên nhiên và luyện trọng âm câu tường thuật.",
           "duration_minutes": 45,
           "difficulty_level": "medium",
           "order": 5,
@@ -323,7 +70,7 @@
           "id": "p6-closer-look-2",
           "name": "A Closer Look 2",
           "slug": "p6-closer-look-2",
-          "description": "Nhìn sâu 2 - Ngữ pháp: Reported Yes/No questions.",
+          "description": "Nhìn sâu 2 - Ngữ pháp chuyên sâu: Chuyển đổi câu hỏi Yes/No trực tiếp sang gián tiếp (lùi thì, đổi đại từ, dùng if/whether).",
           "duration_minutes": 45,
           "difficulty_level": "medium",
           "order": 6,
@@ -333,7 +80,7 @@
           "id": "p7-communication",
           "name": "Communication",
           "slug": "p7-communication",
-          "description": "Giao tiếp - Everyday English: Asking about places and natural wonders.",
+          "description": "Giao tiếp - Everyday English: Asking for and giving clarification about natural sites.",
           "duration_minutes": 45,
           "difficulty_level": "medium",
           "order": 7,
@@ -343,7 +90,7 @@
           "id": "p8-skills-1",
           "name": "Skills 1",
           "slug": "p8-skills-1",
-          "description": "Kỹ năng 1 - Đọc hiểu về các kỳ quan thiên nhiên và nói về một kỳ quan thiên nhiên.",
+          "description": "Kỹ năng 1 - Đọc hiểu về kỳ quan thiên nhiên thế giới và nói bài thuyết trình về một địa danh thiên nhiên.",
           "duration_minutes": 45,
           "difficulty_level": "hard",
           "order": 8,
@@ -353,7 +100,7 @@
           "id": "p9-skills-2",
           "name": "Skills 2",
           "slug": "p9-skills-2",
-          "description": "Kỹ năng 2 - Nghe về một kỳ quan thiên nhiên và viết đoạn văn về một kỳ quan thiên nhiên.",
+          "description": "Kỹ năng 2 - Nghe bài giới thiệu tour tham quan kỳ quan thiên nhiên và viết bài báo quảng bá danh thắng.",
           "duration_minutes": 45,
           "difficulty_level": "hard",
           "order": 9,
@@ -363,7 +110,7 @@
           "id": "p10-looking-back",
           "name": "Looking Back",
           "slug": "p10-looking-back",
-          "description": "Ôn tập từ vựng và ngữ pháp toàn bộ Unit 7: Natural Wonders of the World.",
+          "description": "Ôn tập tổng hợp từ vựng, ngữ pháp và giao tiếp toàn bộ Unit 7: Natural Wonders of the World.",
           "duration_minutes": 45,
           "difficulty_level": "medium",
           "order": 10,
@@ -373,7 +120,7 @@
           "id": "p11-project",
           "name": "Project",
           "slug": "p11-project",
-          "description": "Dự án: Design a travel brochure about a natural wonder.",
+          "description": "Dự án: Thiết kế tờ rơi / áp phích giới thiệu một kỳ quan thiên nhiên thế giới.",
           "duration_minutes": 45,
           "difficulty_level": "hard",
           "order": 11,

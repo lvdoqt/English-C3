@@ -1,172 +1,27 @@
 {
   "content": {
+    "practice_heading": "Luyện tập A Closer Look 1",
+    "exercises_heading": "Tự luyện",
     "theory": {
-      "title": "A Closer Look 1 - Vocabulary & Pronunciation",
+      "title": "A Closer Look 1 - Vietnamese Lifestyles: Then and Now",
       "sections": [
         {
-          "heading": "1. Lifestyle Vocabulary",
-          "content": "<table class='w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-gray-100 dark:bg-gray-800'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Word</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Meaning</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Description</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>traditional</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>truyền thống</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>following customs from the past</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>rural</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>nông thôn</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>relating to the countryside</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>urban</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>đô thị</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>relating to towns or cities</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>agricultural</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>nông nghiệp</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>relating to farming</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>industrial</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>công nghiệp</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>relating to industry</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>technological</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>công nghệ</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>relating to technology</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>convenient</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>tiện lợi</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>suitable and easy to use</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>stressful</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>căng thẳng</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>causing worry or pressure</td></tr></tbody></table>"
+          "heading": "1. Vocabulary Focus: Family structure & Lifestyle terms",
+          "content": "<ul class='list-disc pl-5 space-y-1 text-sm'><li><strong>extended family:</strong> đại gia đình (nhiều thế hệ)</li><li><strong>nuclear family:</strong> gia đình hạt nhân</li><li><strong>generation gap:</strong> khoảng cách thế hệ</li><li><strong>traditional values:</strong> giá trị truyền thống</li></ul>"
         },
         {
-          "heading": "2. Activities: Then vs Now",
-          "content": "<table class='w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-gray-100 dark:bg-gray-800'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Then (Ngày xưa)</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Now (Ngày nay)</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>farming (làm nông)</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>shopping mall (trung tâm thương mại)</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>weaving (dệt vải)</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>cinema (rạp chiếu phim)</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>pottery (làm gốm)</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>internet (mạng internet)</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>folk games (trò chơi dân gian)</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>video games (trò chơi điện tử)</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>traditional market (chợ truyền thống)</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>online shopping (mua sắm trực tuyến)</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>fishing (câu cá)</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>social media (mạng xã hội)</td></tr></tbody></table>"
-        },
-        {
-          "heading": "3. Pronunciation: Word Stress in multi-syllable words",
-          "content": "<p><strong>Quy tắc:</strong></p><ul class='list-disc pl-5 space-y-2'><li>Các từ kết thúc bằng <strong>-tion, -ic, -ity, -ial</strong> thường có trọng âm rơi vào âm tiết liền trước hậu tố.</li><li>Các từ kết thúc bằng <strong>-ent, -ant</strong> thường có trọng âm rơi vào âm tiết thứ nhất.</li></ul><table class='w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-gray-100 dark:bg-gray-800'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Word</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Stress Pattern</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>traditional</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>tra<strong>DI</strong>tional</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>agricultural</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>agri<strong>CUL</strong>tural</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>technological</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>techno<strong>LO</strong>gical</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>industrial</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>in<strong>DUS</strong>trial</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>convenient</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>con<strong>VE</strong>nient</td></tr></tbody></table>"
+          "heading": "2. Pronunciation: Stress in multisyllabic words",
+          "content": "<div class='bg-teal-50 dark:bg-teal-900/20 p-4 rounded-xl text-sm space-y-1'><p>ge.ne.<strong>ra</strong>.tion (âm 3)</p><p>tra.<strong>di</strong>.tion-al (âm 2)</p><p>com.mu.ni.<strong>ca</strong>.tion (âm 4)</p></div>"
         }
       ]
     },
     "practice": [
       {
         "type": "mcq",
-        "question": "_____ means 'thuộc nông thôn'.",
-        "options": ["Urban", "Rural", "Industrial", "Modern"],
-        "correct": 1,
-        "explanation": "rural = thuộc nông thôn."
-      },
-      {
-        "type": "mcq",
-        "question": "The word 'traditional' has stress on which syllable?",
-        "options": ["First", "Second", "Third"],
-        "correct": 1,
-        "explanation": "traditional → tra-DI-tion-al."
-      },
-      {
-        "type": "mcq",
-        "question": "Which is a past activity?",
-        "options": ["shopping online", "farming", "using smartphones", "playing video games"],
-        "correct": 1,
-        "explanation": "Farming was a common past activity."
-      },
-      {
-        "type": "mcq",
-        "question": "The word 'technological' has stress on which syllable?",
-        "options": ["First", "Second", "Third", "Fourth"],
-        "correct": 2,
-        "explanation": "technological → tech-no-LO-gi-cal."
-      },
-      {
-        "type": "mcq",
-        "question": "People in the past played _____ for entertainment.",
-        "options": ["video games", "folk games", "online games", "mobile games"],
-        "correct": 1,
-        "explanation": "Folk games were popular in the past."
-      },
-      {
-        "type": "mcq",
-        "question": "What does 'industrial' mean?",
-        "options": ["thuộc nông nghiệp", "thuộc công nghiệp", "thuộc giáo dục", "thuộc y tế"],
-        "correct": 1,
-        "explanation": "industrial = thuộc công nghiệp."
-      },
-      {
-        "type": "mcq",
-        "question": "Which modern activity replaces traditional shopping?",
-        "options": ["bartering", "online shopping", "farming", "weaving"],
-        "correct": 1,
-        "explanation": "Online shopping replaces traditional shopping."
-      },
-      {
-        "type": "mcq",
-        "question": "Words ending in '-ial' usually have stress on the syllable _____.",
-        "options": ["first", "before '-ial'", "last", "second"],
-        "correct": 1,
-        "explanation": "Từ kết thúc bằng -ial có trọng âm rơi vào âm tiết liền trước."
-      },
-      {
-        "type": "mcq",
-        "question": "What does 'preserve' mean?",
-        "options": ["bảo tồn", "phá hủy", "thay đổi", "quên"],
+        "question": "Which word has stress on the THIRD syllable?",
+        "options": ["generation", "traditional", "family", "nuclear"],
         "correct": 0,
-        "explanation": "preserve = bảo tồn."
-      },
-      {
-        "type": "mcq",
-        "question": "The word 'agricultural' has stress on which syllable?",
-        "options": ["First", "Second", "Third", "Fourth"],
-        "correct": 2,
-        "explanation": "agricultural → a-gri-CUL-tur-al."
-      }
-    ],
-    "exercises": [
-      {
-        "id": "acl1-mcq1",
-        "type": "mcq",
-        "question": "_____ means 'thuộc nông thôn'.",
-        "options": [
-          "Urban",
-          "Rural",
-          "Industrial",
-          "Modern"
-        ],
-        "correct": 1,
-        "explanation": "Rural = thuộc nông thôn."
-      },
-      {
-        "id": "acl1-mcq2",
-        "type": "mcq",
-        "question": "Which word describes something that causes worry or pressure?",
-        "options": [
-          "peaceful",
-          "convenient",
-          "stressful",
-          "traditional"
-        ],
-        "correct": 2,
-        "explanation": "stressful = căng thẳng."
-      },
-      {
-        "id": "acl1-mcq3",
-        "type": "mcq",
-        "question": "In the past, people went to _____ to buy food and goods.",
-        "options": [
-          "shopping malls",
-          "traditional markets",
-          "online shops",
-          "supermarkets"
-        ],
-        "correct": 1,
-        "explanation": "In the past, people went to traditional markets."
-      },
-      {
-        "id": "acl1-mcq4",
-        "type": "mcq",
-        "question": "The word 'traditional' has stress on which syllable?",
-        "options": [
-          "First",
-          "Second",
-          "Third",
-          "Fourth"
-        ],
-        "correct": 1,
-        "explanation": "traditional → tra<strong>DI</strong>tional."
-      },
-      {
-        "id": "acl1-mcq5",
-        "type": "mcq",
-        "question": "Nowadays, people use _____ to connect with friends.",
-        "options": [
-          "folk games",
-          "social media",
-          "pottery",
-          "farming"
-        ],
-        "correct": 1,
-        "explanation": "Social media is popular in modern life."
-      },
-      {
-        "id": "acl1-mcq6",
-        "type": "mcq",
-        "question": "Which word means 'thuộc công nghiệp'?",
-        "options": [
-          "agricultural",
-          "industrial",
-          "traditional",
-          "technological"
-        ],
-        "correct": 1,
-        "explanation": "industrial = thuộc công nghiệp."
+        "explanation": "generation /ˌdʒenəˈreɪʃn/ có trọng âm ở âm 3."
       }
     ]
   }

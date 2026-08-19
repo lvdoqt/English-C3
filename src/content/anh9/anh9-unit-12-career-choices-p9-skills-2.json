@@ -1,155 +1,198 @@
 {
   "content": {
+    "practice_heading": "Thực hành bài tập tổng hợp",
+    "exercises_heading": "Tự luyện",
     "theory": {
-      "title": "Skills 2 - Listening & Writing",
+      "title": "Skills 2 - Unit 12: Career Choices",
       "sections": [
         {
-          "heading": "1. Listening: A talk about future career",
-          "content": "<p>Listen to a talk about career choices. Fill in each blank with no more than TWO words.</p><table class='w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-gray-100 dark:bg-gray-800'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Speaker</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Career Choice</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Reason</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Skill Needed</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Minh</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Software (1) _____</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Loves (2) _____</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Problem-(3) _____</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Lan</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>(4) _____</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Loves helping (5) _____</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Communication</td></tr></tbody></table><p><strong>Answers:</strong> (1) Engineer/Developer, (2) computers/technology, (3) solving, (4) Doctor/Nurse, (5) people</p>"
-        },
-        {
-          "heading": "2. Writing: Write about your future career",
-          "content": "<p><strong>Write a short paragraph (80-100 words) about your future career. Include:</strong></p><ul class='list-disc pl-5 space-y-2'><li>What career you want to pursue</li><li>Why you chose this career (using because/since/as)</li><li>What skills/qualifications you need</li><li>What challenges you might face (using although/despite)</li></ul><p><strong>Sample:</strong></p><p><em>I want to become a graphic designer because I love art and creativity. Since I was a child, I have enjoyed drawing and designing. I need to develop my creativity and learn design software. Although the field is competitive, I believe I can succeed with hard work.</em></p>"
+          "heading": "Tóm tắt bài học Skills 2",
+          "content": "\n      <div class='bg-amber-50 dark:bg-amber-900/20 border border-amber-200 dark:border-amber-700 p-4 rounded-xl mb-4 text-sm leading-relaxed'>\n        <p class='font-bold text-amber-800 dark:text-amber-300 mb-1'>📌 Tổng quan bài học Skills 2 - Unit 12: Career Choices</p>\n        <p>Học sinh ôn luyện kiến thức trọng tâm về từ vựng, ngữ pháp và kỹ năng bám sát Sách giáo khoa Tiếng Anh 9 Global Success.</p>\n      </div>\n    \n    <div class='fib-block mt-6 bg-amber-50 dark:bg-amber-900/20 border border-amber-200 dark:border-amber-700 rounded-xl p-5'>\n      <p class='font-bold text-amber-800 dark:text-amber-300 mb-3'>📝 Luyện tập trong khung xanh: Điền từ vào chỗ trống</p>\n      <div class='space-y-2 text-sm'>\n        <p>1. Students should seek professional <input class='fib-input w-36 px-2 py-1 border-2 border-gray-300 dark:border-gray-600 rounded text-center mx-1 font-medium' data-ans='career guidance'> before applying to universities.</p><p>2. Following your personal <input class='fib-input w-28 px-2 py-1 border-2 border-gray-300 dark:border-gray-600 rounded text-center mx-1 font-medium' data-ans='passion'> makes work enjoyable.</p>\n      </div>\n      <button class='fib-check mt-4 bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-2 px-5 rounded-lg shadow transition-all'>Kiểm tra đáp án</button>\n      <div class='fib-feedback mt-3'></div>\n    </div>\n  "
         }
       ]
     },
     "practice": [
       {
-        "type": "mcq",
-        "question": "What career does Minh want to pursue according to the listening?",
-        "options": ["Software developer", "Doctor", "Teacher", "Pilot"],
-        "correct": 0,
-        "explanation": "Minh wants to become a software engineer/developer."
+        "type": "reading",
+        "title": "Reading Comprehension Task",
+        "text": "Choosing a future career is one of the most important decisions for high school students. Career advisors suggest that students should analyze their personal interests, strengths, and passions before choosing a university or vocational training program. In the modern job market, technical qualifications alone are not enough; soft skills like teamwork, problem-solving, and adaptability are highly valued by employers."
       },
       {
-        "type": "mcq",
-        "question": "What skill does Minh need for his career?",
-        "options": ["Cooking", "Problem-solving", "Driving", "Singing"],
-        "correct": 1,
-        "explanation": "Minh needs problem-solving skills (kỹ năng giải quyết vấn đề)."
-      },
-      {
-        "type": "mcq",
-        "question": "Why does Lan choose a career in medicine?",
-        "options": ["Because of high salary", "Because she loves helping people", "Because it's easy", "Because her parents forced her"],
-        "correct": 1,
-        "explanation": "Lan loves helping people, so she chose medicine."
-      },
-      {
-        "type": "mcq",
-        "question": "Complete: 'I want to become a designer _____ I love creativity.'",
-        "options": ["although", "despite", "because", "so"],
-        "correct": 2,
-        "explanation": "because + clause gives the reason (lý do)."
-      },
-      {
-        "type": "mcq",
-        "question": "Complete: '_____ the field is competitive, I believe I can succeed.'",
-        "options": ["Although", "Despite", "Because", "So"],
-        "correct": 0,
-        "explanation": "Although + clause indicates concession (nhượng bộ)."
-      },
-      {
-        "type": "mcq",
-        "question": "What should you include in your writing about your future career?",
-        "options": ["Career choice, reasons, skills, and challenges", "Only the job title", "Only the salary", "Only the location"],
-        "correct": 0,
-        "explanation": "Include career choice, reasons (because/since/as), skills, and challenges (although/despite)."
-      },
-      {
-        "type": "mcq",
-        "question": "In the sample writing, why does the writer want to become a graphic designer?",
-        "options": ["Because of high salary", "Because of love for art and creativity", "Because it's easy", "Because of family pressure"],
-        "correct": 1,
-        "explanation": "The writer says 'because I love art and creativity.'"
-      },
-      {
-        "type": "mcq",
-        "question": "What grammar structure does the sample use to talk about challenges?",
-        "options": ["Although", "Because", "So...that", "Such...that"],
-        "correct": 0,
-        "explanation": "The sample uses 'Although the field is competitive...'"
-      },
-      {
-        "type": "mcq",
-        "question": "What does Lan need for her career?",
-        "options": ["Cooking skills", "Communication skills", "Driving skills", "Flying skills"],
-        "correct": 1,
-        "explanation": "Lan needs communication skills (kỹ năng giao tiếp)."
-      },
-      {
-        "type": "mcq",
-        "question": "In the writing section, how many words should your paragraph be?",
-        "options": ["20-30 words", "80-100 words", "200-300 words", "500-600 words"],
-        "correct": 1,
-        "explanation": "The instruction says '80-100 words' (từ 80 đến 100 từ)."
-      }
-    ],
-    "exercises": [
-      {
-        "id": "sk2-mcq1",
-        "type": "mcq",
-        "question": "What career does Minh want to pursue according to the listening?",
-        "options": [
-          "Software developer",
-          "Doctor",
-          "Teacher",
-          "Pilot"
+        "q": "What is another word for job or profession?",
+        "opts": [
+          "occupation",
+          "accent",
+          "itinerary",
+          "habitat"
         ],
-        "correct": 0,
-        "explanation": "Minh wants to become a software engineer/developer."
+        "c": 0,
+        "exp": "occupation = nghề nghiệp."
       },
       {
-        "id": "sk2-mcq2",
-        "type": "mcq",
-        "question": "What skill does Minh need for his career?",
-        "options": [
-          "Cooking",
-          "Problem-solving",
-          "Driving",
-          "Singing"
+        "q": "My father told me _____ hard to achieve my career goals.",
+        "opts": [
+          "to work",
+          "working",
+          "work",
+          "worked"
         ],
-        "correct": 1,
-        "explanation": "Minh needs problem-solving skills."
+        "c": 0,
+        "exp": "Reported command: 'told me to work'."
       },
       {
-        "id": "sk2-mcq3",
-        "type": "mcq",
-        "question": "Why does Lan choose a career in medicine?",
-        "options": [
-          "Because of high salary",
-          "Because she loves helping people",
-          "Because it's easy",
-          "Because her parents forced her"
+        "q": "The teacher asked us _____ our homework on time.",
+        "opts": [
+          "to submit",
+          "submitting",
+          "submit",
+          "submitted"
         ],
-        "correct": 1,
-        "explanation": "Lan chose medicine because she loves helping people."
+        "c": 0,
+        "exp": "Reported request: 'asked us to submit'."
       },
       {
-        "id": "sk2-mcq4",
-        "type": "mcq",
-        "question": "Complete: 'I want to become a designer _____ I love creativity.'",
-        "options": [
-          "although",
-          "despite",
-          "because",
-          "so"
+        "q": "A document detailing a job applicant's work history is a _____.",
+        "opts": [
+          "resume",
+          "canyon",
+          "thatched house",
+          "glacier"
         ],
-        "correct": 2,
-        "explanation": "because + clause gives the reason."
+        "c": 0,
+        "exp": "resume / CV = sơ yếu lý lịch."
       },
       {
-        "id": "sk2-mcq5",
-        "type": "mcq",
-        "question": "Complete: '_____ the field is competitive, I believe I can succeed.'",
-        "options": [
-          "Although",
-          "Despite",
-          "Because",
-          "So"
+        "q": "She said that she _____ to become a computer programmer.",
+        "opts": [
+          "wanted",
+          "wants",
+          "wanting",
+          "will want"
         ],
-        "correct": 0,
-        "explanation": "Although + clause indicates concession."
+        "c": 0,
+        "exp": "Reported statement: lùi 'wants' thành 'wanted'."
+      },
+      {
+        "q": "High academic _____ help you apply for competitive jobs.",
+        "opts": [
+          "qualifications",
+          "delays",
+          "obstacles",
+          "anxieties"
+        ],
+        "c": 0,
+        "exp": "qualifications = bằng cấp, trình độ."
+      },
+      {
+        "q": "The hiring manager asked the _____ about his work experience.",
+        "opts": [
+          "interviewee",
+          "counsellor",
+          "artisan",
+          "collector"
+        ],
+        "c": 0,
+        "exp": "interviewee = người dự phỏng vấn xin việc."
+      },
+      {
+        "q": "He said, 'I am preparing my resume.' ➜ He said that he _____ his resume.",
+        "opts": [
+          "was preparing",
+          "is preparing",
+          "prepares",
+          "has prepared"
+        ],
+        "c": 0,
+        "exp": "Lùi 'am preparing' ➜ 'was preparing'."
+      },
+      {
+        "q": "Working with enthusiasm comes from having a strong _____ for your job.",
+        "opts": [
+          "passion",
+          "delay",
+          "bare feet",
+          "accent"
+        ],
+        "c": 0,
+        "exp": "passion = niềm đam mê."
+      },
+      {
+        "q": "The advisor told the students _____ their time effectively.",
+        "opts": [
+          "to manage",
+          "managing",
+          "manage",
+          "managed"
+        ],
+        "c": 0,
+        "exp": "told someone to V."
+      },
+      {
+        "q": "Which of the following are job-related terms? (Select 2 correct answers)",
+        "opts": [
+          "Resume",
+          "Glacier",
+          "Qualification",
+          "Thatched roof"
+        ],
+        "c": [
+          0,
+          2
+        ],
+        "exp": "Resume (CV) và Qualification (trình độ) là các từ liên quan đến nghề nghiệp."
+      },
+      {
+        "q": "Which reporting verbs are commonly used for reported commands? (Select 2 correct answers)",
+        "opts": [
+          "tell / told",
+          "ask / asked",
+          "sing / sang",
+          "cook / cooked"
+        ],
+        "c": [
+          0,
+          1
+        ],
+        "exp": "Tường thuật câu mệnh lệnh dùng 'told someone to V' hoặc 'asked someone to V'."
+      },
+      {
+        "type": "matching",
+        "question": "Ghép từ vựng tiếng Anh (bên trái) với nghĩa tiếng Việt tương ứng (bên phải):",
+        "pairs": [
+          {
+            "left": "occupation",
+            "right": "nghề nghiệp"
+          },
+          {
+            "left": "career guidance",
+            "right": "tư vấn hướng nghiệp"
+          },
+          {
+            "left": "qualification",
+            "right": "bằng cấp, trình độ"
+          },
+          {
+            "left": "interviewee",
+            "right": "người được phỏng vấn"
+          },
+          {
+            "left": "resume",
+            "right": "sơ yếu lý lịch (CV)"
+          }
+        ],
+        "explanation": "Ghép đúng cặp từ vựng theo chủ đề bài học."
+      },
+      {
+        "type": "fill_in_blank",
+        "question": "Submit your _____ to the HR department. (resume/accent)",
+        "answer": "resume",
+        "explanation": "resume = hồ sơ xin việc."
+      },
+      {
+        "type": "fill_in_blank",
+        "question": "Choose an _____ that matches your interest. (occupation/canyon)",
+        "answer": "occupation",
+        "explanation": "occupation = nghề nghiệp."
       }
     ]
   }

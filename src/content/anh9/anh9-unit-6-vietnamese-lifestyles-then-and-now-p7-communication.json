@@ -1,146 +1,28 @@
 {
   "content": {
+    "practice_heading": "Luyện tập Giao tiếp",
+    "exercises_heading": "Tự luyện",
     "theory": {
-      "title": "Communication - Everyday English",
+      "title": "Communication - Comparing Past and Present Lifestyles",
       "sections": [
         {
-          "heading": "1. Everyday English: Comparing Past and Present",
-          "content": "<p><strong>Useful expressions for comparing lifestyles:</strong></p><table class='w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-gray-100 dark:bg-gray-800'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Expression</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Meaning</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Example</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>In the past, ...</strong></td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Ngày xưa, ...</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>In the past</strong>, people lived in rural areas.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>Nowadays, ...</strong></td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Ngày nay, ...</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>Nowadays</strong>, many people live in cities.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>People used to + V</strong></td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Từng thường làm</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>People <strong>used to</strong> walk to school.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>Today, ...</strong></td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Ngày nay, ...</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>Today</strong>, children ride bikes or take buses.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>... is different from ...</strong></td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>khác với</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Life today <strong>is different from</strong> life in the past.</td></tr></tbody></table>"
-        },
-        {
-          "heading": "2. Practice: Pair work",
-          "content": "<p><strong>Situation 1:</strong> Talk about how people communicated in the past vs now.</p><p><em>You: How did people communicate in the past?</em></p><p><em>Friend: In the past, people used to write letters. Nowadays, they use smartphones and social media.</em></p><p class='mt-2'><strong>Situation 2:</strong> Discuss transportation differences.</p><p><em>You: What transportation did people use in the past?</em></p><p><em>Friend: People used to ride bicycles or walk. Today, many people own motorbikes and cars.</em></p><p class='mt-2'><strong>Situation 3:</strong> Talk about entertainment.</p><p><em>You: How did people entertain themselves in the past?</em></p><p><em>Friend: In the past, children played folk games. Now they play video games and watch YouTube.</em></p>"
-        },
-        {
-          "heading": "3. Speaking: Group discussion",
-          "content": "<p>Work in groups of 3-4. Discuss the following questions:</p><ol class='list-decimal pl-5 space-y-2'><li>What are the biggest changes in Vietnamese lifestyles over the last 50 years?</li><li>Do you think life is better now or in the past? Why?</li><li>What traditional customs should we keep?</li><li>What modern conveniences can't you live without?</li></ol>"
+          "heading": "Everyday English: Comparing Past and Present",
+          "content": "<div class='bg-teal-50 dark:bg-teal-900/20 border border-teal-200 dark:border-teal-700 p-4 rounded-xl text-sm space-y-2'><p><strong>Cụm từ so sánh quá khứ & hiện tại:</strong></p><ul class='list-disc pl-5 space-y-1'><li><em>In the past, people used to...</em> (Trong quá khứ, người ta đã từng...)</li><li><em>Unlike in the past, nowadays people prefer...</em> (Khác với quá khứ, ngày nay mọi người thích...)</li><li><em>While life in the past was..., modern life is...</em></li></ul></div>"
         }
       ]
     },
     "practice": [
       {
         "type": "mcq",
-        "question": "Which expression is used to talk about a past habit?",
-        "options": ["In the future", "People used to", "Nowadays", "Today"],
-        "correct": 1,
-        "explanation": "'People used to + V' diễn tả thói quen trong quá khứ."
-      },
-      {
-        "type": "mcq",
-        "question": "What does 'In the past' mean?",
-        "options": ["ngày xưa", "ngày nay", "trong tương lai", "hiện tại"],
-        "correct": 0,
-        "explanation": "In the past = ngày xưa."
-      },
-      {
-        "type": "mcq",
-        "question": "Which expression introduces a comparison?",
-        "options": ["In the past", "is different from", "Nowadays", "People used to"],
-        "correct": 1,
-        "explanation": "'... is different from ...' = khác với."
-      },
-      {
-        "type": "mcq",
-        "question": "In the past, people used to _____ letters.",
-        "options": ["write", "wrote", "writing", "written"],
-        "correct": 0,
-        "explanation": "used to + V (infinitive)."
-      },
-      {
-        "type": "mcq",
-        "question": "Nowadays, young people _____ a lot of time on social media.",
-        "options": ["spend", "spent", "spending", "spends"],
-        "correct": 0,
-        "explanation": "Nowadays dùng thì hiện tại đơn."
-      },
-      {
-        "type": "mcq",
-        "question": "What transportation did people use in the past?",
-        "options": ["cars", "bicycles and walking", "motorbikes", "airplanes"],
-        "correct": 1,
-        "explanation": "People used to ride bicycles or walk."
-      },
-      {
-        "type": "mcq",
-        "question": "In the past, children played _____.",
-        "options": ["video games", "folk games", "online games", "mobile games"],
-        "correct": 1,
-        "explanation": "Children played folk games in the past."
-      },
-      {
-        "type": "mcq",
-        "question": "What does 'used to' express?",
-        "options": ["a future plan", "a past habit", "a present action", "a possibility"],
-        "correct": 1,
-        "explanation": "'used to' diễn tả thói quen trong quá khứ."
-      },
-      {
-        "type": "mcq",
-        "question": "The phrase 'Life is more convenient now' shows a _____ comparison.",
-        "options": ["positive", "negative", "neutral", "question"],
-        "correct": 0,
-        "explanation": "Đây là so sánh tích cực."
-      },
-      {
-        "type": "mcq",
-        "question": "Which question asks about preserving traditions?",
-        "options": ["What's your name?", "What traditions should we keep?", "Where do you live?", "How old are you?"],
-        "correct": 1,
-        "explanation": "'What traditions should we keep?' hỏi về bảo tồn truyền thống."
-      }
-    ],
-    "exercises": [
-      {
-        "id": "comm-mcq1",
-        "type": "mcq",
-        "question": "Which expression is used to talk about a past habit?",
+        "question": "A: 'How did people in Viet Nam use to communicate before the internet?' - B: '_____'",
         "options": [
-          "In the future",
-          "People used to",
-          "Nowadays",
-          "Today"
+          "In the past, people used to write handwritten letters or visit each other in person.",
+          "They sent emails via smartphones.",
+          "Internet was fast back then.",
+          "I prefer social media."
         ],
-        "correct": 1,
-        "explanation": "'People used to + V' diễn tả thói quen trong quá khứ."
-      },
-      {
-        "id": "comm-mcq2",
-        "type": "mcq",
-        "question": "How did people communicate in the past?",
-        "options": [
-          "By social media",
-          "By writing letters",
-          "By video calls",
-          "By texting"
-        ],
-        "correct": 1,
-        "explanation": "In the past, people used to write letters."
-      },
-      {
-        "id": "comm-mcq3",
-        "type": "mcq",
-        "question": "What did children play in the past?",
-        "options": [
-          "Video games",
-          "Folk games",
-          "Online games",
-          "Mobile games"
-        ],
-        "correct": 1,
-        "explanation": "Children used to play folk games in the past."
-      },
-      {
-        "id": "comm-mcq4",
-        "type": "mcq",
-        "question": "The phrase 'is different from' means _____.",
-        "options": [
-          "giống với",
-          "khác với",
-          "tương tự",
-          "bằng với"
-        ],
-        "correct": 1,
-        "explanation": "is different from = khác với."
+        "correct": 0,
+        "explanation": "Câu trả lời đúng thực tế quá khứ: 'In the past, people used to write handwritten letters...'"
       }
     ]
   }

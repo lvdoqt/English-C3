@@ -1,172 +1,198 @@
 {
   "content": {
+    "practice_heading": "Thực hành bài tập tổng hợp",
+    "exercises_heading": "Tự luyện",
     "theory": {
-      "title": "Skills 2 - Listening & Writing",
+      "title": "Skills 2 - Unit 11: Electronic Devices",
       "sections": [
         {
-          "heading": "1. Listening: A product review",
-          "content": "<p><strong>Pre-listening:</strong> Look at the picture of a smartwatch. What features do you think it has?</p><p>Listen to a review of a smartwatch and answer the questions.</p><div class='bg-gray-50 dark:bg-gray-800 p-4 rounded-xl border border-gray-200 dark:border-gray-700 my-3'><p><strong>Listening passage:</strong></p><p>Today I'm reviewing the <strong>Galaxy Watch 6</strong>. This smartwatch has a beautiful AMOLED display and a comfortable silicone band. The battery lasts up to 40 hours on a single charge. It tracks your heart rate, steps, and sleep quality. You can also receive calls and messages directly on your wrist. One feature I really like is the built-in GPS, which is great for runners. The watch is water-resistant up to 50 metres, so you can wear it while swimming. It's compatible with both Android and iOS devices. I recommend this smartwatch for anyone who wants to track their fitness and stay connected. The price is reasonable at around $300. I suggest buying it if you're looking for a reliable fitness tracker.</p></div>"
-        },
-        {
-          "heading": "2. Comprehension Questions",
-          "content": "<ol class='list-decimal pl-5 space-y-2'><li>What product is being reviewed? → <strong>Galaxy Watch 6 (a smartwatch)</strong></li><li>How long does the battery last? → <strong>Up to 40 hours</strong></li><li>What health features does it track? → <strong>Heart rate, steps, sleep quality</strong></li><li>What is special about the GPS feature? → <strong>It's built-in, great for runners</strong></li><li>How much does it cost? → <strong>Around $300</strong></li></ol>"
-        },
-        {
-          "heading": "3. Writing: A device review",
-          "content": "<p><strong>Structure for writing:</strong></p><table class='w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-gray-100 dark:bg-gray-800'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Part</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Content</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>Introduction</strong></td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Name the device and what it is</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>Features</strong></td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Describe key features (screen, battery, functions)</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>Pros and Cons</strong></td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>What you like and dislike about it</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>Recommendation</strong></td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Who should buy it and why</td></tr></tbody></table><p class='mt-3'><strong>Sample paragraph:</strong></p><div class='bg-gray-50 dark:bg-gray-800 p-4 rounded-xl border border-gray-200 dark:border-gray-700'><p><em>I would like to review my <strong>Samsung Galaxy Tab S9</strong>. It is a tablet with a 11-inch Dynamic AMOLED display. The screen is bright and perfect for watching movies. It comes with an S Pen, which is great for taking notes. The battery lasts about 12 hours, which is enough for a full day of classes. One downside is that the charger is sold separately. I recommend this tablet for students who need a device for both studying and entertainment.</em></p></div>"
+          "heading": "Tóm tắt bài học Skills 2",
+          "content": "\n      <div class='bg-purple-50 dark:bg-purple-900/20 border border-purple-200 dark:border-purple-700 p-4 rounded-xl mb-4 text-sm leading-relaxed'>\n        <p class='font-bold text-purple-800 dark:text-purple-300 mb-1'>📌 Tổng quan bài học Skills 2 - Unit 11: Electronic Devices</p>\n        <p>Học sinh ôn luyện kiến thức trọng tâm về từ vựng, ngữ pháp và kỹ năng bám sát Sách giáo khoa Tiếng Anh 9 Global Success.</p>\n      </div>\n    \n    <div class='fib-block mt-6 bg-purple-50 dark:bg-purple-900/20 border border-purple-200 dark:border-purple-700 rounded-xl p-5'>\n      <p class='font-bold text-purple-800 dark:text-purple-300 mb-3'>📝 Luyện tập trong khung xanh: Điền từ vào chỗ trống</p>\n      <div class='space-y-2 text-sm'>\n        <p>1. Smartphones and laptops are popular <input class='fib-input w-36 px-2 py-1 border-2 border-gray-300 dark:border-gray-600 rounded text-center mx-1 font-medium' data-ans='smart devices'> used by students.</p><p>2. Voice assistants use <input class='fib-input w-44 px-2 py-1 border-2 border-gray-300 dark:border-gray-600 rounded text-center mx-1 font-medium' data-ans='artificial intelligence'> to answer questions.</p>\n      </div>\n      <button class='fib-check mt-4 bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-2 px-5 rounded-lg shadow transition-all'>Kiểm tra đáp án</button>\n      <div class='fib-feedback mt-3'></div>\n    </div>\n  "
         }
       ]
     },
     "practice": [
       {
-        "type": "mcq",
-        "question": "What product is being reviewed in the listening passage?",
-        "options": ["iPhone 15", "Galaxy Watch 6", "iPad Air", "MacBook Pro"],
-        "correct": 1,
-        "explanation": "The listening passage reviews the Galaxy Watch 6 smartwatch."
+        "type": "reading",
+        "title": "Reading Comprehension Task",
+        "text": "Electronic devices such as laptops, tablets, and smartphones have transformed education. Today, lessons are interactive and personalized learning applications powered by Artificial Intelligence (AI) are used worldwide. Students can access online libraries, submit assignments digitally, and attend virtual classrooms from anywhere. However, experts remind students that screen time should be managed properly to prevent eye strain and maintain physical health."
       },
       {
-        "type": "mcq",
-        "question": "How long does the Galaxy Watch 6 battery last?",
-        "options": ["24 hours", "30 hours", "40 hours", "50 hours"],
-        "correct": 2,
-        "explanation": "The battery lasts up to 40 hours on a single charge."
-      },
-      {
-        "type": "mcq",
-        "question": "What health tracking feature does the watch have?",
-        "options": ["Blood pressure", "Heart rate tracking", "Blood sugar", "Cholesterol"],
-        "correct": 1,
-        "explanation": "It tracks your heart rate, steps, and sleep quality."
-      },
-      {
-        "type": "mcq",
-        "question": "Which feature is great for runners?",
-        "options": ["AMOLED display", "Built-in GPS", "Silicone band", "Water resistance"],
-        "correct": 1,
-        "explanation": "The built-in GPS is great for runners."
-      },
-      {
-        "type": "mcq",
-        "question": "How much does the Galaxy Watch 6 cost?",
-        "options": ["$200", "$250", "$300", "$400"],
-        "correct": 2,
-        "explanation": "The price is around $300."
-      },
-      {
-        "type": "mcq",
-        "question": "Is the watch suitable for swimming?",
-        "options": ["Yes, it's water-resistant up to 50 metres", "No, it's not water-resistant", "Only in shallow water", "Not mentioned"],
-        "correct": 0,
-        "explanation": "The watch is water-resistant up to 50 metres."
-      },
-      {
-        "type": "mcq",
-        "question": "What type of display does the Galaxy Watch 6 have?",
-        "options": ["LCD", "AMOLED", "OLED", "LED"],
-        "correct": 1,
-        "explanation": "It has a beautiful AMOLED display."
-      },
-      {
-        "type": "mcq",
-        "question": "Which devices is the watch compatible with?",
-        "options": ["Android only", "iOS only", "Both Android and iOS", "Neither"],
-        "correct": 2,
-        "explanation": "It's compatible with both Android and iOS devices."
-      },
-      {
-        "type": "mcq",
-        "question": "In the writing section, what is the first part of a device review?",
-        "options": ["Features", "Pros and Cons", "Introduction", "Recommendation"],
-        "correct": 2,
-        "explanation": "The introduction names the device and what it is."
-      },
-      {
-        "type": "mcq",
-        "question": "What is the sample review in the writing section about?",
-        "options": ["iPhone 15", "Samsung Galaxy Tab S9", "iPad Air", "Galaxy Watch 6"],
-        "correct": 1,
-        "explanation": "The sample paragraph reviews the Samsung Galaxy Tab S9."
-      }
-    ],
-    "exercises": [
-      {
-        "id": "sk2-mcq1",
-        "type": "mcq",
-        "question": "What product is being reviewed in the listening passage?",
-        "options": [
-          "iPhone 15",
-          "Galaxy Watch 6",
-          "iPad Air",
-          "MacBook Pro"
+        "q": "A software program designed for mobile phones is an _____.",
+        "opts": [
+          "application",
+          "accent",
+          "itinerary",
+          "habitat"
         ],
-        "correct": 1,
-        "explanation": "The listening passage reviews the Galaxy Watch 6 smartwatch."
+        "c": 0,
+        "exp": "application (app) = ứng dụng."
       },
       {
-        "id": "sk2-mcq2",
-        "type": "mcq",
-        "question": "How long does the Galaxy Watch 6 battery last?",
-        "options": [
-          "24 hours",
-          "30 hours",
-          "40 hours",
-          "50 hours"
+        "q": "Smartphones _____ by millions of people every day.",
+        "opts": [
+          "are used",
+          "use",
+          "were using",
+          "used"
         ],
-        "correct": 2,
-        "explanation": "The battery lasts up to 40 hours on a single charge."
+        "c": 0,
+        "exp": "Thì Hiện tại đơn bị động: 'are used'."
       },
       {
-        "id": "sk2-mcq3",
-        "type": "mcq",
-        "question": "What health tracking feature does the watch have?",
-        "options": [
-          "Blood pressure",
-          "Heart rate tracking",
-          "Blood sugar",
-          "Cholesterol"
+        "q": "Artificial _____ (AI) helps robots perform complex tasks.",
+        "opts": [
+          "Intelligence",
+          "Accent",
+          "Glacier",
+          "Priority"
         ],
-        "correct": 1,
-        "explanation": "It tracks your heart rate, steps, and sleep quality."
+        "c": 0,
+        "exp": "Artificial Intelligence = trí tuệ nhân tạo."
       },
       {
-        "id": "sk2-mcq4",
-        "type": "mcq",
-        "question": "Which feature is great for runners?",
-        "options": [
-          "AMOLED display",
-          "Built-in GPS",
-          "Silicone band",
-          "Water resistance"
+        "q": "The new laptop model _____ last month in Hanoi.",
+        "opts": [
+          "was launched",
+          "launched",
+          "is launching",
+          "was launching"
         ],
-        "correct": 1,
-        "explanation": "The built-in GPS is great for runners."
+        "c": 0,
+        "exp": "Thì Quá khứ đơn bị động: 'was launched'."
       },
       {
-        "id": "sk2-mcq5",
-        "type": "mcq",
-        "question": "How much does the Galaxy Watch 6 cost?",
-        "options": [
-          "$200",
-          "$250",
-          "$300",
-          "$400"
+        "q": "You should _____ the battery before going on a long journey.",
+        "opts": [
+          "recharge",
+          "destroy",
+          "skip",
+          "delay"
         ],
-        "correct": 2,
-        "explanation": "The price is around $300."
+        "c": 0,
+        "exp": "recharge = sạc lại pin."
       },
       {
-        "id": "sk2-mcq6",
-        "type": "mcq",
-        "question": "Is the watch suitable for swimming?",
-        "options": [
-          "Yes, it's water-resistant up to 50 metres",
-          "No, it's not water-resistant",
-          "Only in shallow water",
-          "Not mentioned"
+        "q": "This smart watch can _____ your heart rate during workouts.",
+        "opts": [
+          "monitor",
+          "delay",
+          "skip",
+          "bare"
         ],
-        "correct": 0,
-        "explanation": "The watch is water-resistant up to 50 metres."
+        "c": 0,
+        "exp": "monitor = theo dõi."
+      },
+      {
+        "q": "Many new technological devices _____ next year.",
+        "opts": [
+          "will be invented",
+          "invent",
+          "invented",
+          "are inventing"
+        ],
+        "c": 0,
+        "exp": "Tương lai đơn bị động: 'will be invented'."
+      },
+      {
+        "q": "Which feature allows you to unlock your phone using your face?",
+        "opts": [
+          "face recognition",
+          "bare feet",
+          "thatched house",
+          "counsellor"
+        ],
+        "c": 0,
+        "exp": "face recognition = nhận diện khuôn mặt."
+      },
+      {
+        "q": "These exercises _____ by all students before 5 p.m.",
+        "opts": [
+          "must be completed",
+          "must complete",
+          "completed",
+          "complete"
+        ],
+        "c": 0,
+        "exp": "Động từ khuyết thiếu bị động: 'must be completed'."
+      },
+      {
+        "q": "The touch screen is very responsive and easy to _____.",
+        "opts": [
+          "operate",
+          "delay",
+          "skip",
+          "anxious"
+        ],
+        "c": 0,
+        "exp": "operate = thao tác, vận hành."
+      },
+      {
+        "q": "Which of the following are electronic devices? (Select 2 correct answers)",
+        "opts": [
+          "Laptop",
+          "Thatched roof",
+          "Tablet",
+          "Bare feet"
+        ],
+        "c": [
+          0,
+          2
+        ],
+        "exp": "Laptop và Tablet là các thiết bị điện tử."
+      },
+      {
+        "q": "Which verb forms are used in Passive Voice? (Select 2 correct answers)",
+        "opts": [
+          "be + V3/ed",
+          "V-ing alone",
+          "modal + be + V3/ed",
+          "do + V-inf"
+        ],
+        "c": [
+          0,
+          2
+        ],
+        "exp": "Câu bị động có dạng be + V3/ed hoặc modal + be + V3/ed."
+      },
+      {
+        "type": "matching",
+        "question": "Ghép từ vựng tiếng Anh (bên trái) với nghĩa tiếng Việt tương ứng (bên phải):",
+        "pairs": [
+          {
+            "left": "smart device",
+            "right": "thiết bị thông minh"
+          },
+          {
+            "left": "artificial intelligence",
+            "right": "trí tuệ nhân tạo (AI)"
+          },
+          {
+            "left": "application",
+            "right": "ứng dụng phần mềm"
+          },
+          {
+            "left": "recharge",
+            "right": "sạc lại pin"
+          },
+          {
+            "left": "feature",
+            "right": "tính năng"
+          }
+        ],
+        "explanation": "Ghép đúng cặp từ vựng theo chủ đề bài học."
+      },
+      {
+        "type": "fill_in_blank",
+        "question": "Don't forget to _____ your phone battery. (recharge/skip)",
+        "answer": "recharge",
+        "explanation": "recharge = sạc pin."
+      },
+      {
+        "type": "fill_in_blank",
+        "question": "This educational _____ helps me learn vocabulary. (app/accent)",
+        "answer": "app",
+        "explanation": "app = ứng dụng."
       }
     ]
   }

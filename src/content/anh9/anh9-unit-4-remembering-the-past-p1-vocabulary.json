@@ -1,159 +1,37 @@
 {
   "content": {
+    "practice_heading": "Thực hành trắc nghiệm",
+    "exercises_heading": "Tự luyện",
     "theory": {
-      "title": "Từ vựng Unit 4: Remembering the Past",
+      "title": "Từ vựng Unit 4: Remembering the Past (Global Success)",
       "sections": [
         {
-          "heading": "Past Events (Sự kiện trong quá khứ)",
-          "content": "<table class='w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-blue-100 dark:bg-blue-900/30'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Word</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>IPA</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Nghĩa</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Ví dụ</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>memory</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˈmeməri/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>ký ức, trí nhớ</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>I have happy <strong>memories</strong> of my childhood.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>remember</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/rɪˈmembə(r)/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>nhớ</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>I <strong>remember</strong> visiting my grandmother.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>recall</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/rɪˈkɔːl/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>gợi lại, nhớ lại</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>She tried to <strong>recall</strong> what happened.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>forget</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/fəˈɡet/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>quên</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Don't <strong>forget</strong> the good old days.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>remind</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/rɪˈmaɪnd/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>nhắc nhở, gợi nhớ</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>This photo <strong>reminds</strong> me of my trip.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>nostalgia</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/nɒˈstældʒə/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>nỗi nhớ, hoài niệm</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>She felt <strong>nostalgia</strong> for her hometown.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>childhood</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˈtʃaɪldhʊd/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>tuổi thơ</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>We spent our <strong>childhood</strong> in the countryside.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>youth</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/juːθ/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>tuổi trẻ, thanh niên</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>In my <strong>youth</strong>, I was very active.</td></tr></tbody></table>"
-        },
-        {
-          "heading": "Historical Events (Sự kiện lịch sử)",
-          "content": "<table class='w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-amber-100 dark:bg-amber-900/30'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Word</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>IPA</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Nghĩa</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Ví dụ</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>history</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˈhɪstri/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>lịch sử</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Viet Nam has a long <strong>history</strong>.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>historical</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/hɪˈstɒrɪkl/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>thuộc lịch sử</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>This is a <strong>historical</strong> building.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>ancient</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˈeɪnʃənt/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>cổ đại</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>They visited an <strong>ancient</strong> temple.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>heritage</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˈherɪtɪdʒ/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>di sản</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>We must protect our cultural <strong>heritage</strong>.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>tradition</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/trəˈdɪʃn/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>truyền thống</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>We keep the <strong>tradition</strong> of Tet alive.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>generation</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˌdʒenəˈreɪʃn/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>thế hệ</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>This story has been passed down for <strong>generations</strong>.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>ancestor</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˈænsestə(r)/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>tổ tiên</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>We remember our <strong>ancestors</strong> on Death Anniversary.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>independence</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˌɪndɪˈpendəns/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>độc lập</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Viet Nam gained <strong>independence</strong> in 1945.</td></tr></tbody></table>"
-        },
-        {
-          "heading": "Feelings & Time Expressions (Cảm xúc & Cụm từ thời gian)",
-          "content": "<table class='w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-green-100 dark:bg-green-900/30'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Word / Phrase</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>IPA</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Nghĩa</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Ví dụ</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>miss</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/mɪs/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>nhớ</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>I <strong>miss</strong> my old school friends.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>regret</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/rɪˈɡret/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>hối tiếc</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>She <strong>regrets</strong> not studying harder.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>proud</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/praʊd/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>tự hào</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>I am <strong>proud</strong> of my heritage.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>grateful</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˈɡreɪtfl/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>biết ơn</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>We are <strong>grateful</strong> to our teachers.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>in the past</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ɪn ðə pɑːst/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>trong quá khứ</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>In the past</strong>, people wrote letters by hand.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>long ago</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/lɒŋ əˈɡəʊ/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>cách đây rất lâu</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>Long ago</strong>, this was a forest.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>back then</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/bæk ðen/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>hồi đó</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>Back then</strong>, we didn't have smartphones.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>once upon a time</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/wʌns əˈpɒn ə taɪm/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>ngày xửa ngày xưa</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>Once upon a time</strong>, there was a brave prince.</td></tr></tbody></table>"
+          "heading": "📚 Tổng hợp từ vựng Unit 4 (Ký ức & Lịch sử)",
+          "content": "<div class='bg-gradient-to-br from-amber-50 to-orange-50 dark:from-amber-900/20 dark:to-orange-900/20 border border-amber-200 dark:border-amber-700 rounded-2xl p-5 mb-4'><p class='text-gray-700 dark:text-gray-300 leading-relaxed'>Danh sách từ vựng trọn bộ Unit 4: <strong class='text-amber-700 dark:text-amber-300'>Remembering the Past</strong> (Tiếng Anh 9 – Global Success), chia theo chủ đề cuộc sống thời xưa, truyền thống dân tộc và di sản văn hóa.</p><ul class='list-disc pl-5 mt-2 text-sm text-gray-600 dark:text-gray-400 space-y-1'><li><strong>Past Life & Traditions:</strong> bare feet, physical work, deep-seated habit, literacy, preserve, structure...</li><li><strong>Memories & History:</strong> memory, heritage, historic event, souvenir, post, artifact...</li></ul></div><div class='mb-2 mt-4'><h4 class='text-lg font-bold text-gray-800 dark:text-gray-100 flex items-center gap-2'><span class='w-2.5 h-2.5 rounded-full' style='background:#d97706'></span>I. Life in the Past (Cuộc sống xưa & Truyền thống)</h4></div><div class='overflow-x-auto rounded-xl border border-gray-200 dark:border-gray-700'><table class='w-full border-collapse text-sm'><thead class='bg-gradient-to-r from-amber-100 to-orange-100 dark:from-amber-900/40 dark:to-orange-900/40'><tr><th class='border border-gray-300 dark:border-gray-600 px-3 py-2 text-left'>Từ vựng</th><th class='border border-gray-300 dark:border-gray-600 px-2 py-2 text-center'>Loại</th><th class='border border-gray-300 dark:border-gray-600 px-2 py-2 text-left'>Phiên âm</th><th class='border border-gray-300 dark:border-gray-600 px-3 py-2 text-left'>Nghĩa</th><th class='border border-gray-300 dark:border-gray-600 px-3 py-2 text-left'>Ví dụ</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-3 py-2 font-semibold text-amber-700 dark:text-amber-300'>bare feet</td><td class='border border-gray-300 dark:border-gray-600 px-2 py-2 text-center text-xs text-gray-500'>np</td><td class='border border-gray-300 dark:border-gray-600 px-2 py-2 font-mono text-xs'>/beə fiːt/</td><td class='border border-gray-300 dark:border-gray-600 px-3 py-2'>chân trần</td><td class='border border-gray-300 dark:border-gray-600 px-3 py-2'>Children in the past often walked with <b>bare feet</b>.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-3 py-2 font-semibold text-amber-700 dark:text-amber-300'>preserve</td><td class='border border-gray-300 dark:border-gray-600 px-2 py-2 text-center text-xs text-gray-500'>v</td><td class='border border-gray-300 dark:border-gray-600 px-2 py-2 font-mono text-xs'>/prɪˈzɜːv/</td><td class='border border-gray-300 dark:border-gray-600 px-3 py-2'>bảo tồn, gìn giữ</td><td class='border border-gray-300 dark:border-gray-600 px-3 py-2'>We must <b>preserve</b> our historical traditions.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-3 py-2 font-semibold text-amber-700 dark:text-amber-300'>physical work</td><td class='border border-gray-300 dark:border-gray-600 px-2 py-2 text-center text-xs text-gray-500'>np</td><td class='border border-gray-300 dark:border-gray-600 px-2 py-2 font-mono text-xs'>/ˈfɪzɪkl wɜːk/</td><td class='border border-gray-300 dark:border-gray-600 px-3 py-2'>lao động chân tay</td><td class='border border-gray-300 dark:border-gray-600 px-3 py-2'>Farmers in the past relied on <b>physical work</b>.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-3 py-2 font-semibold text-amber-700 dark:text-amber-300'>deep-seated habit</td><td class='border border-gray-300 dark:border-gray-600 px-2 py-2 text-center text-xs text-gray-500'>np</td><td class='border border-gray-300 dark:border-gray-600 px-2 py-2 font-mono text-xs'>/ˌdiːp ˈsiːtɪd ˈhæbɪt/</td><td class='border border-gray-300 dark:border-gray-600 px-3 py-2'>thói quen ăn sâu bám rễ</td><td class='border border-gray-300 dark:border-gray-600 px-3 py-2'>Worshiping ancestors is a <b>deep-seated habit</b> in Viet Nam.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-3 py-2 font-semibold text-amber-700 dark:text-amber-300'>literacy</td><td class='border border-gray-300 dark:border-gray-600 px-2 py-2 text-center text-xs text-gray-500'>n</td><td class='border border-gray-300 dark:border-gray-600 px-2 py-2 font-mono text-xs'>/ˈlɪtərəsi/</td><td class='border border-gray-300 dark:border-gray-600 px-3 py-2'>sự biết đọc biết viết</td><td class='border border-gray-300 dark:border-gray-600 px-3 py-2'>The government improved <b>literacy</b> rates in rural areas.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-3 py-2 font-semibold text-amber-700 dark:text-amber-300'>heritage</td><td class='border border-gray-300 dark:border-gray-600 px-2 py-2 text-center text-xs text-gray-500'>n</td><td class='border border-gray-300 dark:border-gray-600 px-2 py-2 font-mono text-xs'>/ˈherɪtɪdʒ/</td><td class='border border-gray-300 dark:border-gray-600 px-3 py-2'>di sản</td><td class='border border-gray-300 dark:border-gray-600 px-3 py-2'>Hoi An Ancient Town is a world cultural <b>heritage</b> site.</td></tr></tbody></table></div>"
         }
       ]
     },
     "practice": [
       {
         "type": "mcq",
-        "question": "The word 'memory' means _____.",
-        "options": ["ký ức", "tương lai", "cảm xúc", "suy nghĩ"],
+        "question": "Walking with _____ was common among children in mountain villages long ago.",
+        "options": ["bare feet", "high heels", "leather boots", "sports shoes"],
         "correct": 0,
-        "explanation": "memory = ký ức, trí nhớ."
+        "explanation": "bare feet = chân trần."
       },
       {
         "type": "mcq",
-        "question": "What does 'recall' mean?",
-        "options": ["quên", "nhớ lại", "hối tiếc", "nhắc nhở"],
+        "question": "Young generations should help _____ traditional cultural values.",
+        "options": ["destroy", "preserve", "ignore", "forget"],
         "correct": 1,
-        "explanation": "recall = nhớ lại, gợi lại."
+        "explanation": "preserve = bảo tồn, gìn giữ."
       },
       {
         "type": "mcq",
-        "question": "Our _____ are our family members from long ago.",
-        "options": ["ancestors", "descendants", "neighbours", "colleagues"],
+        "question": "The rate of _____ increased significantly after new primary schools were built.",
+        "options": ["literacy", "anxiety", "counsellor", "workout"],
         "correct": 0,
-        "explanation": "ancestors = tổ tiên."
-      },
-      {
-        "type": "mcq",
-        "question": "The word 'nostalgia' means _____.",
-        "options": ["tức giận", "hoài niệm", "sợ hãi", "vui mừng"],
-        "correct": 1,
-        "explanation": "nostalgia = nỗi nhớ, hoài niệm."
-      },
-      {
-        "type": "mcq",
-        "question": "What does 'heritage' mean?",
-        "options": ["di sản", "truyền thống", "văn hóa", "lịch sử"],
-        "correct": 0,
-        "explanation": "heritage = di sản."
-      },
-      {
-        "type": "mcq",
-        "question": "A person's early years are called their _____.",
-        "options": ["youth", "elderly", "middle age", "infant"],
-        "correct": 0,
-        "explanation": "youth = tuổi trẻ."
-      },
-      {
-        "type": "mcq",
-        "question": "The phrase 'back then' refers to _____.",
-        "options": ["tương lai", "một thời gian trong quá khứ", "hiện tại", "ngay bây giờ"],
-        "correct": 1,
-        "explanation": "back then = hồi đó, chỉ quá khứ."
-      },
-      {
-        "type": "mcq",
-        "question": "If you 'miss' something, you _____.",
-        "options": ["ghét nó", "nhớ nó", "quên nó", "phá hủy nó"],
-        "correct": 1,
-        "explanation": "miss = nhớ, nhung nhớ."
-      },
-      {
-        "type": "mcq",
-        "question": "To 'remind' someone means to _____.",
-        "options": ["làm ai đó nhớ", "làm ai đó quên", "làm ai đó buồn", "làm ai đó vui"],
-        "correct": 0,
-        "explanation": "remind = nhắc nhở, gợi nhớ."
-      },
-      {
-        "type": "mcq",
-        "question": "The word 'regret' means _____.",
-        "options": ["vui mừng", "hối tiếc", "ngạc nhiên", "tự hào"],
-        "correct": 1,
-        "explanation": "regret = hối tiếc."
-      }
-    ],
-    "exercises": [
-      {
-        "id": "v-mcq1",
-        "type": "mcq",
-        "question": "The word 'nostalgia' means _____.",
-        "options": [
-          "sự tức giận",
-          "nỗi nhớ, hoài niệm",
-          "sự sợ hãi",
-          "niềm vui"
-        ],
-        "correct": 1,
-        "explanation": "nostalgia = nỗi nhớ, hoài niệm về quá khứ."
-      },
-      {
-        "id": "v-mcq2",
-        "type": "mcq",
-        "question": "A person's early years are called their _____.",
-        "options": [
-          "youth",
-          "adult",
-          "elderly",
-          "middle age"
-        ],
-        "correct": 0,
-        "explanation": "youth = tuổi trẻ."
-      },
-      {
-        "id": "v-mcq3",
-        "type": "mcq",
-        "question": "Our _____ are our family members from long ago.",
-        "options": [
-          "ancestors",
-          "descendants",
-          "neighbours",
-          "colleagues"
-        ],
-        "correct": 0,
-        "explanation": "ancestors = tổ tiên."
-      },
-      {
-        "id": "v-mcq4",
-        "type": "mcq",
-        "question": "The phrase 'back then' refers to _____.",
-        "options": [
-          "the future",
-          "the present",
-          "a time in the past",
-          "a time next week"
-        ],
-        "correct": 2,
-        "explanation": "back then = hồi đó, chỉ thời gian trong quá khứ."
-      },
-      {
-        "id": "v-mcq5",
-        "type": "mcq",
-        "question": "Which word means 'to make someone remember something'?",
-        "options": [
-          "forget",
-          "remind",
-          "regret",
-          "miss"
-        ],
-        "correct": 1,
-        "explanation": "remind = nhắc nhở, gợi nhớ."
+        "explanation": "literacy = sự biết chữ (đọc, viết)."
       }
     ]
   }

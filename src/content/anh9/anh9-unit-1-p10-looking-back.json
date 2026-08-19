@@ -1,5 +1,7 @@
 {
   "content": {
+    "practice_heading": "Thực hành trắc nghiệm",
+    "exercises_heading": "Tự luyện",
     "theory": {
       "title": "Looking Back - Review",
       "sections": [
@@ -83,6 +85,41 @@
         "options": ["smartphone", "embroidery", "computer", "television"],
         "correct": 1,
         "explanation": "embroidery = thêu (một nghề thủ công truyền thống)."
+      },
+      {
+        "type": "matching",
+        "question": "Ghép từ vựng (bên trái) với nghĩa tiếng Việt tương ứng (bên phải):",
+        "pairs": [
+          {
+            "left": "mong đợi",
+            "right": "look forward to"
+          },
+          {
+            "left": "từ chối",
+            "right": "turn down"
+          },
+          {
+            "left": "cắt giảm",
+            "right": "cut down on"
+          },
+          {
+            "left": "bảo tồn",
+            "right": "preserve"
+          },
+          {
+            "left": "đặc sản",
+            "right": "speciality"
+          },
+          {
+            "left": "thợ mộc",
+            "right": "carpenter"
+          },
+          {
+            "left": "thêu",
+            "right": "embroidery"
+          }
+        ],
+        "explanation": "Ghép đúng nghĩa của từng từ vựng ôn tập Unit 1."
       }
     ],
     "exercises": [
@@ -211,6 +248,84 @@
         ],
         "correct": 1,
         "explanation": "when to move = khi nào chuyển đi"
+      },
+      {
+        "id": "lb-match1",
+        "type": "matching",
+        "question": "Ghép phrasal verb / từ vựng (bên trái) với nghĩa tiếng Việt tương ứng (bên phải):",
+        "pairs": [
+          {
+            "left": "turn up",
+            "right": "xuất hiện, đến"
+          },
+          {
+            "left": "turn down",
+            "right": "từ chối"
+          },
+          {
+            "left": "get over",
+            "right": "vượt qua"
+          },
+          {
+            "left": "look forward to",
+            "right": "mong đợi"
+          },
+          {
+            "left": "carry out",
+            "right": "thực hiện"
+          },
+          {
+            "left": "find out",
+            "right": "tìm ra"
+          },
+          {
+            "left": "hand down",
+            "right": "truyền lại"
+          }
+        ],
+        "explanation": "Ghép đúng nghĩa của từng cụm động từ và từ vựng ôn tập."
+      },
+      {
+        "id": "lb-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Kéo từ trong ngân hàng từ vào chỗ trống để hoàn thành câu (Chế độ dễ):",
+        "sentences": [
+          "I {0} forward to meeting my new neighbours.",
+          "She {1} down his invitation to the party.",
+          "We should {2} down on using plastic bags.",
+          "Conical hat making is a traditional {3} in Viet Nam.",
+          "Do you know {4} to sort rubbish?"
+        ],
+        "blanks": [
+          "look",
+          "turned",
+          "cut",
+          "handicraft",
+          "how"
+        ],
+        "explanation": "look forward to = mong đợi, turn down = từ chối, cut down on = cắt giảm, handicraft = đồ thủ công, how to sort = cách phân loại."
+      },
+      {
+        "id": "lb-fib2",
+        "type": "fib",
+        "mode": "hard",
+        "question_text": "Tự điền từ thích hợp vào chỗ trống (không có từ gợi ý):",
+        "sentences": [
+          "A {0} is a person who makes or mends wooden objects.",
+          "Bun cha is the {1} I like best in Ha Noi.",
+          "People make pottery out of {2}.",
+          "This person stops fires from burning; he is a {3}.",
+          "The villagers {4} their traditional weaving techniques."
+        ],
+        "blanks": [
+          "carpenter",
+          "speciality",
+          "clay",
+          "firefighter",
+          "preserve"
+        ],
+        "explanation": "carpenter = thợ mộc, speciality = đặc sản, pottery làm từ đất sét (clay), firefighter = lính cứu hỏa, preserve = bảo tồn."
       }
     ]
   }

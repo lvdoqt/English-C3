@@ -1,155 +1,40 @@
 {
   "content": {
+    "practice_heading": "Luyện tập A Closer Look 2",
+    "exercises_heading": "Tự luyện Ngữ pháp",
     "theory": {
-      "title": "A Closer Look 2 - Grammar",
+      "title": "A Closer Look 2 - Reported Yes/No Questions Practice",
       "sections": [
         {
-          "heading": "1. Reported Yes/No Questions",
-          "content": "<p><strong>Cấu trúc:</strong> S + asked (+ O) + if/whether + S + V (lùi thì)</p><table class='w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-blue-100 dark:bg-blue-900/30'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Direct Question</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Reported Question</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>\"Do you like mountains?\"</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>He asked if I liked mountains.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>\"Is it a volcano?\"</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>She asked if it was a volcano.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>\"Can you swim?\"</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>He asked if I could swim.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>\"Will you go there?\"</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>She asked if I would go there.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>\"Did you visit the cave?\"</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>He asked if I had visited the cave.</td></tr></tbody></table>"
-        },
-        {
-          "heading": "2. Important Notes",
-          "content": "<ul class='list-disc pl-5 space-y-2'><li><strong>Không đảo ngữ:</strong> Direct: \"Do you like it?\" → Reported: He asked if I liked it. (KHÔNG: if did I like)</li><li><strong>If và Whether:</strong> có thể dùng thay thế cho nhau</li><li><strong>Lùi thì:</strong> Hiện tại → Quá khứ, Quá khứ → Quá khứ hoàn thành</li><li><strong>Thay đổi đại từ & trạng từ:</strong> you → I/he/she, here → there, now → then</li></ul>"
+          "heading": "Chuyên sâu: Tường thuật câu hỏi Yes/No",
+          "content": "<div class='bg-blue-50 dark:bg-blue-900/20 border border-blue-200 dark:border-blue-700 p-4 rounded-xl text-sm space-y-2'><p><strong>Công thức:</strong> <code>S + asked (+ O) + IF / WHETHER + S + V(lùi thì) + (trạng từ lùi)</code></p></div>"
         }
       ]
     },
     "practice": [
       {
         "type": "mcq",
-        "question": "Direct: 'Do you know the way to the cave?' → He asked me _____ I knew the way to the cave.",
-        "options": ["that", "if", "what", "where"],
-        "correct": 1,
-        "explanation": "Yes/No questions use 'if' or 'whether' in reported speech."
-      },
-      {
-        "type": "mcq",
-        "question": "Direct: 'Is it far from here?' → She asked if it _____ far from _____.",
-        "options": ["is / here", "was / there", "were / here", "has been / there"],
-        "correct": 1,
-        "explanation": "is → was; here → there trong câu tường thuật."
-      },
-      {
-        "type": "mcq",
-        "question": "Direct: 'Have you ever been to a national park?' → He asked if I _____ ever _____ to a national park.",
-        "options": ["have / been", "had / been", "was / going", "did / go"],
-        "correct": 1,
-        "explanation": "Present Perfect → Past Perfect: have been → had been."
-      },
-      {
-        "type": "mcq",
-        "question": "In reported speech, 'these' changes to _____.",
-        "options": ["those", "this", "them", "that"],
+        "question": "\"Are there many rare animals in this national park?\" ➜ The tourist asked the ranger _____.",
+        "options": [
+          "if there were many rare animals in that national park",
+          "are there many rare animals in this park",
+          "whether were there many rare animals in that park",
+          "if there are many rare animals in this park"
+        ],
         "correct": 0,
-        "explanation": "these → those trong câu tường thuật."
+        "explanation": "Are there ➜ if there were; this ➜ that."
       },
       {
         "type": "mcq",
-        "question": "Direct: 'Are you tired after the hike?' → She asked me if I _____ tired after the hike.",
-        "options": ["am", "was", "were", "have been"],
-        "correct": 1,
-        "explanation": "Present Simple → Past Simple: Are you → I was."
-      },
-      {
-        "type": "mcq",
-        "question": "Which is the correct reported version of: 'Do you like camping?'",
-        "options": ["He asked if I liked camping.", "He asked if do you like camping.", "He asked that I liked camping.", "He asked if did I like camping."],
+        "question": "\"Will we reach the mountain summit tomorrow?\" ➜ We asked our tour guide _____.",
+        "options": [
+          "whether we would reach the mountain summit the following day",
+          "will we reach the mountain summit tomorrow",
+          "if we will reach the mountain summit the next day",
+          "if would we reach the mountain summit tomorrow"
+        ],
         "correct": 0,
-        "explanation": "Không đảo ngữ: if + S + liked (không phải if did I like)."
-      },
-      {
-        "type": "mcq",
-        "question": "Direct: 'Does the tour include meals?' → He asked if the tour _____ meals.",
-        "options": ["includes", "included", "including", "has included"],
-        "correct": 1,
-        "explanation": "Present Simple → Past Simple: Does include → included."
-      },
-      {
-        "type": "mcq",
-        "question": "In reported speech, 'tomorrow' changes to _____.",
-        "options": ["the day before", "the next day", "that day", "today"],
-        "correct": 1,
-        "explanation": "tomorrow → the next day / the following day."
-      },
-      {
-        "type": "mcq",
-        "question": "Direct: 'Can we take photos inside the cave?' → He asked if they _____ take photos inside the cave.",
-        "options": ["can", "could", "will", "would"],
-        "correct": 1,
-        "explanation": "Can → Could trong câu tường thuật."
-      },
-      {
-        "type": "mcq",
-        "question": "Which part is WRONG in: 'She asked if was I going to Ha Long Bay'?",
-        "options": ["asked", "if", "was I", "going"],
-        "correct": 2,
-        "explanation": "Sai trật tự từ: Phải là 'if I was going', không đảo 'was' lên trước chủ ngữ."
-      }
-    ],
-    "exercises": [
-      {
-        "id": "acl2-mcq1",
-        "type": "mcq",
-        "question": "\"Is it a volcano?\" → She asked _____ it was a volcano.",
-        "options": [
-          "that",
-          "if",
-          "what",
-          "where"
-        ],
-        "correct": 1,
-        "explanation": "Yes/No question → if/whether."
-      },
-      {
-        "id": "acl2-mcq2",
-        "type": "mcq",
-        "question": "\"Can you swim?\" → He asked me _____ I could swim.",
-        "options": [
-          "that",
-          "if",
-          "what",
-          "why"
-        ],
-        "correct": 1,
-        "explanation": "Yes/No questions dùng 'if' hoặc 'whether'."
-      },
-      {
-        "id": "acl2-mcq3",
-        "type": "mcq",
-        "question": "\"Did you visit Son Doong cave?\" → He asked if I _____ Son Doong cave.",
-        "options": [
-          "visit",
-          "visited",
-          "had visited",
-          "have visited"
-        ],
-        "correct": 2,
-        "explanation": "Past Simple → Past Perfect: did visit → had visited."
-      },
-      {
-        "id": "acl2-mcq4",
-        "type": "mcq",
-        "question": "\"Will you go to Ha Long Bay?\" → She asked if I _____ go to Ha Long Bay.",
-        "options": [
-          "will",
-          "would",
-          "can",
-          "could"
-        ],
-        "correct": 1,
-        "explanation": "Will → Would trong câu tường thuật."
-      },
-      {
-        "id": "acl2-mcq5",
-        "type": "mcq",
-        "question": "Which sentence is grammatically CORRECT?",
-        "options": [
-          "He asked if did I like mountains.",
-          "He asked if I liked mountains.",
-          "He asked that I liked mountains.",
-          "He asked what I liked mountains."
-        ],
-        "correct": 1,
-        "explanation": "Câu tường thuật Yes/No không đảo ngữ: if + S + V."
+        "explanation": "Will ➜ would; tomorrow ➜ the following day/the next day."
       }
     ]
   }

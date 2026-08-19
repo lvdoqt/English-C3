@@ -1,159 +1,27 @@
 {
   "content": {
+    "practice_heading": "Luyện tập A Closer Look 1",
+    "exercises_heading": "Tự luyện",
     "theory": {
-      "title": "A Closer Look 1 - Vocabulary & Pronunciation",
+      "title": "A Closer Look 1 - Natural Wonders of the World",
       "sections": [
         {
-          "heading": "1. Natural Wonders Vocabulary",
-          "content": "<table class='w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-gray-100 dark:bg-gray-800'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Word</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Meaning</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Example</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>mountain</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>ngọn núi</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Mount Everest is the highest mountain.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>volcano</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>núi lửa</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Mount Fuji is a dormant volcano.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>waterfall</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>thác nước</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Ban Gioc waterfall is in Vietnam.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>cave</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>hang động</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Son Doong cave is the world's largest.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>desert</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>sa mạc</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Camels live in the desert.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>coral reef</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>rạn san hô</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Coral reefs are home to many fish.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>glacier</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>sông băng</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Glaciers are melting due to global warming.</td></tr></tbody></table>"
+          "heading": "1. Vocabulary Focus: Geographical features & Adjectives",
+          "content": "<ul class='list-disc pl-5 space-y-1 text-sm'><li><strong>waterfall:</strong> thác nước</li><li><strong>glacier:</strong> sông băng</li><li><strong>spectacular:</strong> ngoạn mục, hùng vĩ</li><li><strong>immense / vast:</strong> bao la, rộng lớn</li></ul>"
         },
         {
-          "heading": "2. Geographical Features",
-          "content": "<table class='w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-gray-100 dark:bg-gray-800'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Word</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Meaning</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Description</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>peak</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>đỉnh núi</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>the top of a mountain</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>cliff</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>vách đá</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>a steep rock face</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>valley</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>thung lũng</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>low land between mountains</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>island</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>đảo</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>land surrounded by water</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>bay</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>vịnh</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>a part of the sea with a curve in the coast</td></tr></tbody></table>"
-        },
-        {
-          "heading": "3. Pronunciation: Word Stress",
-          "content": "<p><strong>Quy tắc:</strong> Các từ kết thúc bằng <strong>-tion, -ic, -ity, -ial</strong> thường có trọng âm rơi vào âm tiết liền trước hậu tố.</p><table class='w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-gray-100 dark:bg-gray-800'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Word</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Stress</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>volcano</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>vol<strong>CA</strong>no</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>magnificent</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>mag<strong>NI</strong>ficent</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>spectacular</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>spec<strong>TAC</strong>ular</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>geographical</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>geo<strong>GRA</strong>phical</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>waterfall</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>WA</strong>terfall</td></tr></tbody></table>"
+          "heading": "2. Pronunciation: Intonation in Reported Questions",
+          "content": "<div class='bg-blue-50 dark:bg-blue-900/20 p-4 rounded-xl text-sm space-y-1'><p>Trong câu gián tiếp tường thuật câu hỏi Yes/No, ngữ điệu giọng ở cuối câu thường <strong>đi xuống (falling intonation)</strong> thay vì đi lên như câu hỏi trực tiếp.</p></div>"
         }
       ]
     },
     "practice": [
       {
         "type": "mcq",
-        "question": "A _____ is a low area of land between hills or mountains.",
-        "options": ["peak", "valley", "cliff", "bay"],
-        "correct": 1,
-        "explanation": "Valley = thung lũng, vùng đất thấp giữa đồi núi."
-      },
-      {
-        "type": "mcq",
-        "question": "Which word has stress on the THIRD syllable?",
-        "options": ["volcano", "geographical", "waterfall", "mountain"],
-        "correct": 1,
-        "explanation": "geographical → geo<strong>GRA</strong>phical, trọng âm rơi vào âm tiết thứ ba."
-      },
-      {
-        "type": "mcq",
-        "question": "What does 'bay' mean in Vietnamese?",
-        "options": ["Đỉnh núi", "Vịnh", "Thác nước", "Hang động"],
-        "correct": 1,
-        "explanation": "Bay = vịnh, một phần biển ăn sâu vào đất liền."
-      },
-      {
-        "type": "mcq",
-        "question": "Words ending in '-tion' usually have stress on which syllable?",
-        "options": ["The first", "The one before -tion", "The last", "The second"],
-        "correct": 1,
-        "explanation": "Words ending in -tion have stress on the syllable before -tion (e.g., at<strong>TRAC</strong>tion)."
-      },
-      {
-        "type": "mcq",
-        "question": "The correct stress pattern of 'spectacular' is _____.",
-        "options": ["SPECtacular", "specTACular", "spectaCUlr", "spectacuLAR"],
-        "correct": 1,
-        "explanation": "spectacular → spec<strong>TAC</strong>ular, trọng âm rơi vào âm tiết thứ hai."
-      },
-      {
-        "type": "mcq",
-        "question": "What does 'cliff' mean?",
-        "options": ["Vách đá dựng đứng", "Bãi biển", "Hòn đảo", "Dòng sông"],
+        "question": "A massive slow-moving mass of ice is called a _____.",
+        "options": ["glacier", "canyon", "volcano", "thatched house"],
         "correct": 0,
-        "explanation": "Cliff = vách đá dựng đứng, thường ở bờ biển."
-      },
-      {
-        "type": "mcq",
-        "question": "Which of the following is a body of water?",
-        "options": ["peak", "valley", "bay", "cliff"],
-        "correct": 2,
-        "explanation": "Bay (vịnh) là một vùng nước, ba từ còn lại là địa hình đất liền."
-      },
-      {
-        "type": "mcq",
-        "question": "Mount Fuji is a famous _____ in Japan.",
-        "options": ["volcano", "canyon", "waterfall", "desert"],
-        "correct": 0,
-        "explanation": "Mount Fuji is a dormant volcano in Japan."
-      },
-      {
-        "type": "mcq",
-        "question": "The word 'peak' refers to _____.",
-        "options": ["the bottom of a mountain", "the top of a mountain", "the side of a mountain", "the inside of a mountain"],
-        "correct": 1,
-        "explanation": "Peak = the top of a mountain = đỉnh núi."
-      },
-      {
-        "type": "mcq",
-        "question": "How many syllables does the word 'spectacular' have?",
-        "options": ["Two", "Three", "Four", "Five"],
-        "correct": 2,
-        "explanation": "Spectacular có 4 âm tiết: spec-tac-u-lar."
-      }
-    ],
-    "exercises": [
-      {
-        "id": "acl1-mcq1",
-        "type": "mcq",
-        "question": "A _____ is a large hole in the side of a mountain or underground.",
-        "options": [
-          "valley",
-          "cave",
-          "cliff",
-          "peak"
-        ],
-        "correct": 1,
-        "explanation": "Cave = hang động."
-      },
-      {
-        "id": "acl1-mcq2",
-        "type": "mcq",
-        "question": "Ban Gioc is the most famous _____ in Vietnam.",
-        "options": [
-          "waterfall",
-          "volcano",
-          "cave",
-          "desert"
-        ],
-        "correct": 0,
-        "explanation": "Thác Bản Giốc là thác nước nổi tiếng nhất Việt Nam."
-      },
-      {
-        "id": "acl1-mcq3",
-        "type": "mcq",
-        "question": "The word 'volcano' has stress on which syllable?",
-        "options": [
-          "First",
-          "Second",
-          "Third",
-          "Fourth"
-        ],
-        "correct": 1,
-        "explanation": "volcano → vol<strong>CA</strong>no, trọng âm rơi vào âm tiết thứ hai."
-      },
-      {
-        "id": "acl1-mcq4",
-        "type": "mcq",
-        "question": "A _____ is land that is completely surrounded by water.",
-        "options": [
-          "bay",
-          "coast",
-          "island",
-          "valley"
-        ],
-        "correct": 2,
-        "explanation": "Island = hòn đảo."
-      },
-      {
-        "id": "acl1-mcq5",
-        "type": "mcq",
-        "question": "The Amazon _____ is the largest rainforest in the world.",
-        "options": [
-          "desert",
-          "rainforest",
-          "glacier",
-          "canyon"
-        ],
-        "correct": 1,
-        "explanation": "Amazon rainforest = rừng mưa Amazon."
+        "explanation": "glacier = sông băng."
       }
     ]
   }

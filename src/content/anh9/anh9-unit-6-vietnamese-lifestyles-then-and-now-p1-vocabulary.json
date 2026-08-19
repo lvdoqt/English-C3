@@ -1,159 +1,30 @@
 {
   "content": {
+    "practice_heading": "Thực hành trắc nghiệm",
+    "exercises_heading": "Tự luyện",
     "theory": {
-      "title": "Từ vựng Unit 6: Vietnamese Lifestyles: Then and Now",
+      "title": "Từ vựng Unit 6: Vietnamese Lifestyles: Then and Now (Global Success)",
       "sections": [
         {
-          "heading": "Past Lifestyle (Lối sống xưa)",
-          "content": "<table class='w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-amber-100 dark:bg-amber-900/30'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Word</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>IPA</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Nghĩa</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Ví dụ</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>traditional</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/trəˈdɪʃənl/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>truyền thống</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Vietnamese people have <strong>traditional</strong> customs.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>rural</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˈrʊərəl/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>thuộc nông thôn</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>My grandparents live in a <strong>rural</strong> area.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>agricultural</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˌæɡrɪˈkʌltʃərəl/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>thuộc nông nghiệp</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Viet Nam was an <strong>agricultural</strong> country.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>handmade</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˌhændˈmeɪd/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>làm bằng tay</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>They used <strong>handmade</strong> tools.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>peaceful</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˈpiːsfl/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>yên bình</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Life in the past was <strong>peaceful</strong>.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>slow-paced</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/sləʊ peɪst/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>nhịp sống chậm</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>The countryside has a <strong>slow-paced</strong> lifestyle.</td></tr></tbody></table>"
-        },
-        {
-          "heading": "Modern Lifestyle (Lối sống nay)",
-          "content": "<table class='w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-blue-100 dark:bg-blue-900/30'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Word</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>IPA</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Nghĩa</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Ví dụ</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>modern</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˈmɒdən/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>hiện đại</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Cities have <strong>modern</strong> facilities.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>urban</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˈɜːbən/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>thuộc đô thị</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>More people move to <strong>urban</strong> areas.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>industrial</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ɪnˈdʌstriəl/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>thuộc công nghiệp</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Viet Nam is becoming an <strong>industrial</strong> nation.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>technological</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˌteknəˈlɒdʒɪkl/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>thuộc công nghệ</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>Technological</strong> advances change our lives.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>convenient</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/kənˈviːniənt/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>tiện lợi</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Online shopping is very <strong>convenient</strong>.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>fast-paced</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/fɑːst peɪst/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>nhịp sống nhanh</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>City life is <strong>fast-paced</strong> and busy.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>stressful</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˈstresfl/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>căng thẳng</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Modern life can be <strong>stressful</strong>.</td></tr></tbody></table>"
-        },
-        {
-          "heading": "Changes & Activities (Thay đổi & Hoạt động)",
-          "content": "<table class='w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-green-100 dark:bg-green-900/30'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Word</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>IPA</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Nghĩa</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Ví dụ</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>change</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/tʃeɪndʒ/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>thay đổi</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Lifestyles <strong>change</strong> over time.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>develop</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/dɪˈveləp/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>phát triển</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>The country has <strong>developed</strong> quickly.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>modernize</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˈmɒdənaɪz/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>hiện đại hóa</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>We need to <strong>modernize</strong> our infrastructure.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>transform</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/trænsˈfɔːm/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>biến đổi</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Technology <strong>transforms</strong> our daily lives.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>farming</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˈfɑːmɪŋ/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>làm nông</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>Farming</strong> was the main job in the past.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>weaving</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˈwiːvɪŋ/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>dệt vải</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Women often did <strong>weaving</strong> at home.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>social media</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˈsəʊʃl ˈmiːdiə/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>mạng xã hội</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>People spend hours on <strong>social media</strong>.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>online shopping</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˌɒnlaɪn ˈʃɒpɪŋ/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>mua sắm trực tuyến</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>Online shopping</strong> is very popular now.</td></tr></tbody></table>"
+          "heading": "📚 Tổng hợp từ vựng Unit 6 (Lối sống Việt Nam xưa và nay)",
+          "content": "<div class='bg-gradient-to-br from-teal-50 to-cyan-50 dark:from-teal-900/20 dark:to-cyan-900/20 border border-teal-200 dark:border-teal-700 rounded-2xl p-5 mb-4'><p class='text-gray-700 dark:text-gray-300 leading-relaxed'>Danh sách từ vựng trọn bộ Unit 6: <strong class='text-teal-700 dark:text-teal-300'>Vietnamese Lifestyles: Then and Now</strong> (Tiếng Anh 9 – Global Success), chia theo các chủ đề nhà ở, gia đình, phương tiện đi lại và giải trí xưa và nay.</p><ul class='list-disc pl-5 mt-2 text-sm text-gray-600 dark:text-gray-400 space-y-1'><li><strong>Housing & Family:</strong> extended family, nuclear family, thatched house, high-rise building, generation gap...</li><li><strong>Transportation & Communication:</strong> tram, rickshaw, bicycle, private car, social media, face-to-face...</li><li><strong>Verbs of Preference:</strong> decide, plan, fancy, avoid, consider, promise...</li></ul></div><div class='mb-2 mt-4'><h4 class='text-lg font-bold text-gray-800 dark:text-gray-100 flex items-center gap-2'><span class='w-2.5 h-2.5 rounded-full' style='background:#0d9488'></span>I. Family & Housing (Gia đình & Nhà ở xưa và nay)</h4></div><div class='overflow-x-auto rounded-xl border border-gray-200 dark:border-gray-700'><table class='w-full border-collapse text-sm'><thead class='bg-gradient-to-r from-teal-100 to-cyan-100 dark:from-teal-900/40 dark:to-cyan-900/40'><tr><th class='border border-gray-300 dark:border-gray-600 px-3 py-2 text-left'>Từ vựng</th><th class='border border-gray-300 dark:border-gray-600 px-2 py-2 text-center'>Loại</th><th class='border border-gray-300 dark:border-gray-600 px-2 py-2 text-left'>Phiên âm</th><th class='border border-gray-300 dark:border-gray-600 px-3 py-2 text-left'>Nghĩa</th><th class='border border-gray-300 dark:border-gray-600 px-3 py-2 text-left'>Ví dụ</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-3 py-2 font-semibold text-teal-700 dark:text-teal-300'>extended family</td><td class='border border-gray-300 dark:border-gray-600 px-2 py-2 text-center text-xs text-gray-500'>np</td><td class='border border-gray-300 dark:border-gray-600 px-2 py-2 font-mono text-xs'>/ɪkˌstendɪd ˈfæməli/</td><td class='border border-gray-300 dark:border-gray-600 px-3 py-2'>gia đình nhiều thế hệ</td><td class='border border-gray-300 dark:border-gray-600 px-3 py-2'>In the past, most Vietnamese lived in an <b>extended family</b>.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-3 py-2 font-semibold text-teal-700 dark:text-teal-300'>nuclear family</td><td class='border border-gray-300 dark:border-gray-600 px-2 py-2 text-center text-xs text-gray-500'>np</td><td class='border border-gray-300 dark:border-gray-600 px-2 py-2 font-mono text-xs'>/ˌnjuːkliə ˈfæməli/</td><td class='border border-gray-300 dark:border-gray-600 px-3 py-2'>gia đình 2 thế hệ (bố mẹ & con)</td><td class='border border-gray-300 dark:border-gray-600 px-3 py-2'>Nowadays, more people choose to live in a <b>nuclear family</b>.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-3 py-2 font-semibold text-teal-700 dark:text-teal-300'>thatched house</td><td class='border border-gray-300 dark:border-gray-600 px-2 py-2 text-center text-xs text-gray-500'>np</td><td class='border border-gray-300 dark:border-gray-600 px-2 py-2 font-mono text-xs'>/θætʃt haʊs/</td><td class='border border-gray-300 dark:border-gray-600 px-3 py-2'>nhà mái tranh</td><td class='border border-gray-300 dark:border-gray-600 px-3 py-2'>Many villagers used to live in <b>thatched houses</b> in the 1970s.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-3 py-2 font-semibold text-teal-700 dark:text-teal-300'>generation gap</td><td class='border border-gray-300 dark:border-gray-600 px-2 py-2 text-center text-xs text-gray-500'>np</td><td class='border border-gray-300 dark:border-gray-600 px-2 py-2 font-mono text-xs'>/ˌdʒenəˈreɪʃn ɡæp/</td><td class='border border-gray-300 dark:border-gray-600 px-3 py-2'>khoảng cách thế hệ</td><td class='border border-gray-300 dark:border-gray-600 px-3 py-2'>Open communication helps bridge the <b>generation gap</b>.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-3 py-2 font-semibold text-teal-700 dark:text-teal-300'>tram</td><td class='border border-gray-300 dark:border-gray-600 px-2 py-2 text-center text-xs text-gray-500'>n</td><td class='border border-gray-300 dark:border-gray-600 px-2 py-2 font-mono text-xs'>/træm/</td><td class='border border-gray-300 dark:border-gray-600 px-3 py-2'>xe điện (mặt đất)</td><td class='border border-gray-300 dark:border-gray-600 px-3 py-2'>Old Hanoi used to have a famous <b>tram</b> network.</td></tr></tbody></table></div>"
         }
       ]
     },
     "practice": [
       {
         "type": "mcq",
-        "question": "The word 'traditional' means _____.",
-        "options": ["truyền thống", "hiện đại", "nông thôn", "đô thị"],
+        "question": "An _____ usually includes grandparents, parents, children, and aunts living together.",
+        "options": ["extended family", "nuclear family", "single family", "small household"],
         "correct": 0,
-        "explanation": "traditional = truyền thống."
+        "explanation": "extended family = gia đình nhiều thế hệ."
       },
       {
         "type": "mcq",
-        "question": "A _____ area is related to the countryside.",
-        "options": ["urban", "rural", "modern", "industrial"],
-        "correct": 1,
-        "explanation": "rural = nông thôn."
-      },
-      {
-        "type": "mcq",
-        "question": "What does 'modernize' mean?",
-        "options": ["hiện đại hóa", "truyền thống", "phát triển", "thay đổi"],
+        "question": "In the 20th century, Hanoi residents used to travel around the city by _____, a loud electric street vehicle.",
+        "options": ["tram", "airplane", "subway", "rocket"],
         "correct": 0,
-        "explanation": "modernize = hiện đại hóa."
-      },
-      {
-        "type": "mcq",
-        "question": "Life in the past was _____ and slow-paced.",
-        "options": ["stressful", "peaceful", "modern", "urban"],
-        "correct": 1,
-        "explanation": "peaceful = yên bình."
-      },
-      {
-        "type": "mcq",
-        "question": "What does 'technological' mean?",
-        "options": ["thuộc công nghệ", "thuộc nông nghiệp", "thuộc công nghiệp", "thuộc giáo dục"],
-        "correct": 0,
-        "explanation": "technological = thuộc công nghệ."
-      },
-      {
-        "type": "mcq",
-        "question": "A _____ is a belief or custom passed down through generations.",
-        "options": ["tradition", "invention", "machine", "problem"],
-        "correct": 0,
-        "explanation": "tradition = truyền thống."
-      },
-      {
-        "type": "mcq",
-        "question": "What does 'handmade' mean?",
-        "options": ["làm bằng máy", "làm bằng tay", "mua ở cửa hàng", "nhập khẩu"],
-        "correct": 1,
-        "explanation": "handmade = làm bằng tay."
-      },
-      {
-        "type": "mcq",
-        "question": "An _____ country focuses on farming.",
-        "options": ["industrial", "agricultural", "technological", "urban"],
-        "correct": 1,
-        "explanation": "agricultural = thuộc nông nghiệp."
-      },
-      {
-        "type": "mcq",
-        "question": "The word 'convenient' means _____.",
-        "options": ["tiện lợi", "bất tiện", "đắt đỏ", "rẻ"],
-        "correct": 0,
-        "explanation": "convenient = tiện lợi."
-      },
-      {
-        "type": "mcq",
-        "question": "Many people move to _____ areas for better jobs.",
-        "options": ["rural", "urban", "agricultural", "remote"],
-        "correct": 1,
-        "explanation": "urban = đô thị."
-      }
-    ],
-    "exercises": [
-      {
-        "id": "v-mcq1",
-        "type": "mcq",
-        "question": "A _____ is a belief passed down through generations.",
-        "options": [
-          "tradition",
-          "invention",
-          "machine",
-          "problem"
-        ],
-        "correct": 0,
-        "explanation": "tradition = truyen thong."
-      },
-      {
-        "id": "v-mcq2",
-        "type": "mcq",
-        "question": "In the past, people often wore _____ clothing.",
-        "options": [
-          "modern",
-          "traditional",
-          "western",
-          "sports"
-        ],
-        "correct": 1,
-        "explanation": "traditional clothing = trang phuc truyen thong."
-      },
-      {
-        "id": "v-mcq3",
-        "type": "mcq",
-        "question": "Many families _____ down their customs.",
-        "options": [
-          "hand",
-          "throw",
-          "cut",
-          "break"
-        ],
-        "correct": 0,
-        "explanation": "hand down = truyen lai."
-      },
-      {
-        "id": "v-mcq4",
-        "type": "mcq",
-        "question": "Nowadays young people prefer a more _____ lifestyle.",
-        "options": [
-          "modern",
-          "ancient",
-          "old",
-          "traditional"
-        ],
-        "correct": 0,
-        "explanation": "modern = hien dai."
-      },
-      {
-        "id": "v-mcq5",
-        "type": "mcq",
-        "question": "Tet is the most important _____ in Viet Nam.",
-        "options": [
-          "festival",
-          "meeting",
-          "party",
-          "game"
-        ],
-        "correct": 0,
-        "explanation": "festival = le hoi."
+        "explanation": "tram = xe điện mặt đất cũ ở Hà Nội."
       }
     ]
   }

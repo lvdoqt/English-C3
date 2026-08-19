@@ -16,331 +16,602 @@
       "thumbnail_url": "https://images.unsplash.com/photo-1511632765486-a01980e01a18?q=80&w=2670&auto=format&fit=crop",
       "question_types": [
         {
-          "id": "review-1",
-          "name": "Review 1 Comprehensive",
-          "slug": "review-1-comprehensive",
+          "id": "anh9-review-1",
+          "name": "Review 1 (Units 1 - 2 - 3) Comprehensive",
+          "slug": "review-1-units-1-2-3-comprehensive",
           "difficulty": "medium"
         }
       ],
       "content": {
+        "practice_heading": "Thực hành bài tập tổng hợp - Review 1 (Units 1 - 2 - 3)",
+        "exercises_heading": "Bài tập tự luyện",
         "theory": {
-          "title": "Review 1 (Units 1 - 2 - 3)",
+          "title": "Review 1 (Units 1 - 2 - 3): Local Community, City Life, Healthy Living",
           "sections": [
             {
-              "heading": "1. Language - Vocabulary",
-              "content": "<h3>Unit 1: Local Community</h3><p><strong>Key vocabulary:</strong> community center, library, craft village, pottery, weaving, embroidery, volunteer, donate, preserve, traditional, cultural, historical</p><h3>Unit 2: City Life</h3><p><strong>Key vocabulary:</strong> skyscraper, traffic, public transport, metro, pollution, crowded, convenient, modern, opportunity, infrastructure</p><h3>Unit 3: Healthy Living for Teens</h3><p><strong>Key vocabulary:</strong> healthy, fit, exercise, balanced diet, nutrition, stress, pressure, anxiety, junk food, sleep, relax</p>"
-            },
-            {
-              "heading": "2. Language - Grammar",
-              "content": "<h3>Unit 1: Question Words + to-infinitive & Phrasal Verbs</h3><p><strong>Structure:</strong> Wh-word + to-infinitive (what to do, where to go, how to use)</p><p><strong>Phrasal verbs:</strong> look after, look for, set up, find out, carry out</p><h3>Unit 2: Double Comparatives & Phrasal Verbs</h3><p><strong>Structure:</strong> The + comparative + S + V, the + comparative + S + V</p><p><strong>Phrasal verbs:</strong> get around, grow up, deal with, run out of, keep up with</p><h3>Unit 3: Modal Verbs in Conditional Type 1</h3><p><strong>Structure:</strong> If + S + V (present), S + modal verb + V</p><p><strong>Modal verbs:</strong> can, may, might, should, must</p><p><strong>Unless:</strong> Unless = If not</p>"
-            },
-            {
-              "heading": "3. Skills - Reading Passages",
-              "content": "<p><strong>Passage 1: Community and City Life</strong></p><p>I grew up in a small village with a traditional craft community. People made pottery and embroidery. I didn't know what to do after school, so I learned how to make pottery. My teacher showed me where to find clay and how to use the wheel.</p><p>Now I live in a big city. The bigger the city is, the more opportunities there are. However, the more crowded it becomes, the more difficult it is to get around. I often look for quiet places to relax. It's hard to keep up with the fast pace of city life.</p><p><strong>Passage 2: Healthy Living</strong></p><p>If you want to stay healthy, you should exercise regularly and eat a balanced diet. If you don't sleep enough, you may feel tired and stressed. The more you exercise, the stronger you become.</p><p>Unless you take care of your health, you can't enjoy life. If you feel stressed, you should find out ways to relax. Many teens don't know how to deal with pressure. They should learn what to do when they feel anxious.</p>"
-            },
-            {
-              "heading": "4. Skills - Practice",
-              "content": "<p><strong>Comprehension Questions:</strong></p><ol class='list-decimal pl-5 space-y-2'><li>What did the writer learn in the village?</li><li>What happens when the city becomes more crowded?</li><li>What should you do if you want to stay healthy?</li><li>What happens if you don't sleep enough?</li></ol>"
+              "heading": "1. Language Focus - Key Grammar & Vocabulary Review",
+              "content": "\n  <div class='bg-blue-50 dark:bg-blue-900/20 border border-blue-200 dark:border-blue-700 p-5 rounded-2xl mb-4 text-sm leading-relaxed space-y-3'>\n    <p class='font-bold text-blue-800 dark:text-blue-300'>📚 Tóm tắt kiến thức Units 1 - 2 - 3:</p>\n    <ul class='list-disc pl-5 space-y-1.5'>\n      <li><strong>Unit 1 (Local Community):</strong> Question Words + to-infinitive (what to do, where to go, how to use), Phrasal Verbs (look for, get on with, hand down, set up, find out).</li>\n      <li><strong>Unit 2 (City Life):</strong> Double Comparatives (The + comparative, the + comparative), Phrasal Verbs (cut down on, run out of, keep up with, deal with).</li>\n      <li><strong>Unit 3 (Healthy Living for Teens):</strong> Modal verbs in Conditional Type 1 (can, should, must, may, might).</li>\n    </ul>\n  </div>\n  <div class='fib-block mt-6 bg-blue-50 dark:bg-blue-900/20 border border-blue-200 dark:border-blue-700 rounded-xl p-5'>\n    <p class='font-bold text-blue-800 dark:text-blue-300 mb-3'>📝 Luyện tập trong khung xanh: Điền từ vào chỗ trống</p>\n    <div class='space-y-2 text-sm'>\n      <p>1. I don't know <input class='fib-input w-28 px-2 py-1 border-2 border-gray-300 dark:border-gray-600 rounded text-center mx-1 font-medium' data-ans='what to do'> to solve this problem.</p>\n      <p>2. The more exercise you do, the <input class='fib-input w-28 px-2 py-1 border-2 border-gray-300 dark:border-gray-600 rounded text-center mx-1 font-medium' data-ans='healthier'> you will feel.</p>\n      <p>3. Teenagers should <input class='fib-input w-28 px-2 py-1 border-2 border-gray-300 dark:border-gray-600 rounded text-center mx-1 font-medium' data-ans='cut down on'> fast food.</p>\n    </div>\n    <button class='fib-check mt-4 bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-2 px-5 rounded-lg shadow transition-all'>Kiểm tra đáp án</button>\n    <div class='fib-feedback mt-3'></div>\n  </div>\n"
             }
           ]
         },
         "problemTypes": [
           {
             "id": "dang1",
-            "name": "Dạng 1: Question Words + to-infinitive",
-            "method": "<p><strong>Phương pháp:</strong> Wh-word + to + V</p>",
+            "name": "Dạng 1: Question Words + to-infinitive (Wh-word + to-V)",
+            "method": "<p><strong>Phương pháp:</strong> Wh-word + to + V (what to do, where to go, how to use...)</p>",
             "examples": [
               {
-                "question": "I don't know ______ (what / do).",
-                "solution": "I don't know <strong>what to do</strong>.",
-                "explanation": "what + to + do"
+                "question": "I don't know ______ (what / I should do) next.",
+                "solution": "I don't know <strong>what to do</strong> next.",
+                "explanation": "what + to V ➜ what to do."
+              },
+              {
+                "question": "She asked me ______ (where / go) for the weekend.",
+                "solution": "She asked me <strong>where to go</strong> for the weekend.",
+                "explanation": "where + to V ➜ where to go."
+              },
+              {
+                "question": "Could you tell me ______ (how / use) this machine?",
+                "solution": "Could you tell me <strong>how to use</strong> this machine?",
+                "explanation": "how + to V ➜ how to use."
+              },
+              {
+                "question": "They haven't decided ______ (which / buy): the red or blue shirt.",
+                "solution": "They haven't decided <strong>which to buy</strong>: the red or blue shirt.",
+                "explanation": "which + to V ➜ which to buy."
+              },
+              {
+                "question": "We need to find out ______ (who / contact) for support.",
+                "solution": "We need to find out <strong>who to contact</strong> for support.",
+                "explanation": "who + to V ➜ who to contact."
               }
             ]
           },
           {
             "id": "dang2",
-            "name": "Dạng 2: Double Comparatives",
-            "method": "<p><strong>Phương pháp:</strong> The + comparative, the + comparative</p>",
+            "name": "Dạng 2: Double Comparatives (So sánh kép)",
+            "method": "<p><strong>Phương pháp:</strong> The + comparative + S + V, the + comparative + S + V</p>",
             "examples": [
               {
-                "question": "The bigger the city, the ______ (crowded) it is.",
-                "solution": "The bigger the city, the <strong>more crowded</strong> it is.",
-                "explanation": "crowded → more crowded"
+                "question": "The ______ (big) the city is, the ______ (crowded) it becomes.",
+                "solution": "The <strong>bigger</strong> the city is, the <strong>more crowded</strong> it becomes.",
+                "explanation": "big ➜ bigger; crowded ➜ more crowded."
+              },
+              {
+                "question": "The ______ (much) you study, the ______ (good) your results will be.",
+                "solution": "The <strong>more</strong> you study, the <strong>better</strong> your results will be.",
+                "explanation": "much ➜ more; good ➜ better."
+              },
+              {
+                "question": "The ______ (early) we leave, the ______ (soon) we arrive.",
+                "solution": "The <strong>earlier</strong> we leave, the <strong>sooner</strong> we arrive.",
+                "explanation": "early ➜ earlier; soon ➜ sooner."
+              },
+              {
+                "question": "The ______ (expensive) the hotel, the ______ (comfortable) the rooms.",
+                "solution": "The <strong>more expensive</strong> the hotel, the <strong>more comfortable</strong> the rooms.",
+                "explanation": "more expensive... more comfortable."
+              },
+              {
+                "question": "The ______ (old) he gets, the ______ (wise) he becomes.",
+                "solution": "The <strong>older</strong> he gets, the <strong>wiser</strong> he becomes.",
+                "explanation": "old ➜ older; wise ➜ wiser."
               }
             ]
           },
           {
             "id": "dang3",
             "name": "Dạng 3: Modal Verbs in Conditional Type 1",
-            "method": "<p><strong>Phương pháp:</strong> If + S + V, S + modal + V</p>",
+            "method": "<p><strong>Phương pháp:</strong> If + S + V(hiện tại), S + can / should / must / may / might + V-inf</p>",
             "examples": [
               {
-                "question": "If you exercise, you ______ (can / stay) fit.",
-                "solution": "If you exercise, you <strong>can stay</strong> fit.",
-                "explanation": "can + V"
+                "question": "If you feel tired, you ______ (should / take) a rest.",
+                "solution": "If you feel tired, you <strong>should take</strong> a rest.",
+                "explanation": "Lời khuyên ➜ should take."
+              },
+              {
+                "question": "If you study hard, you ______ (can / pass) the exam.",
+                "solution": "If you study hard, you <strong>can pass</strong> the exam.",
+                "explanation": "Khả năng ➜ can pass."
+              },
+              {
+                "question": "If it rains tomorrow, we ______ (might / cancel) the trip.",
+                "solution": "If it rains tomorrow, we <strong>might cancel</strong> the trip.",
+                "explanation": "Dự đoán ➜ might cancel."
+              },
+              {
+                "question": "If you want to stay fit, you ______ (must / avoid) junk food.",
+                "solution": "If you want to stay fit, you <strong>must avoid</strong> junk food.",
+                "explanation": "Bắt buộc ➜ must avoid."
+              },
+              {
+                "question": "If he finishes early, he ______ (may / join) us.",
+                "solution": "If he finishes early, he <strong>may join</strong> us.",
+                "explanation": "Có thể ➜ may join."
               }
             ]
           },
           {
             "id": "dang4",
-            "name": "Dạng 4: Phrasal Verbs",
-            "method": "<p><strong>Phương pháp:</strong> Học thuộc nghĩa phrasal verbs</p>",
+            "name": "Dạng 4: Phrasal Verbs (Units 1 - 3)",
+            "method": "<p><strong>Phương pháp:</strong> Cụm động từ: get on with, look after, cut down on, run out of, find out...</p>",
             "examples": [
               {
-                "question": "She ______ (chăm sóc) her brother.",
-                "solution": "She <strong>looks after</strong> her brother.",
-                "explanation": "look after = chăm sóc"
+                "question": "I get on well with my neighbours. (Nghĩa là gì?)",
+                "solution": "I have a good relationship with them.",
+                "explanation": "get on with = hòa thuận với."
+              },
+              {
+                "question": "We should ______ (cắt giảm) plastic waste.",
+                "solution": "We should <strong>cut down on</strong> plastic waste.",
+                "explanation": "cut down on = cắt giảm."
+              },
+              {
+                "question": "Please ______ (chăm sóc) my cat while I am away.",
+                "solution": "Please <strong>look after</strong> my cat while I am away.",
+                "explanation": "look after = chăm sóc."
+              },
+              {
+                "question": "We have ______ (hết) milk; buy some at the shop.",
+                "solution": "We have <strong>run out of</strong> milk; buy some at the shop.",
+                "explanation": "run out of = hết."
+              },
+              {
+                "question": "Can you help me ______ (tìm ra) the schedule?",
+                "solution": "Can you help me <strong>find out</strong> the schedule?",
+                "explanation": "find out = tìm ra."
               }
             ]
           }
         ],
+        "practice": [
+          {
+            "id": "anh9-review-1-rd",
+            "type": "reading",
+            "passage": "Living in a modern city offers many advantages, such as convenient public transport, modern sports facilities, and high-quality education. However, fast-paced city life can also cause high stress levels among teenagers. The more pressure students face from exams, the more exhausted they feel. To maintain a healthy lifestyle, experts recommend that teens should learn how to manage their time and prioritize physical exercise. If teenagers eat a well-balanced diet and get enough sleep, they can improve both their physical and mental health.",
+            "questions": [
+              {
+                "question": "What is the main idea of the reading passage?",
+                "options": [
+                  "Living in a city has advantages and challenges for teens",
+                  "How to become a professional athlete",
+                  "Building new craft villages in suburbs",
+                  "The history of public transportation"
+                ],
+                "correct": 0,
+                "explanation": "Đoạn văn nói về ưu điểm và áp lực của cuộc sống thành thị đối với giới trẻ."
+              },
+              {
+                "question": "According to the passage, what happens when students face more exam pressure?",
+                "options": [
+                  "They feel more exhausted",
+                  "They sleep better",
+                  "They eat more junk food",
+                  "They move to the countryside"
+                ],
+                "correct": 0,
+                "explanation": "Đoạn văn ghi: 'The more pressure students face from exams, the more exhausted they feel.'"
+              }
+            ]
+          },
+          {
+            "question": "She asked me _____ to get to the nearest bus station.",
+            "options": [
+              "how",
+              "what",
+              "which",
+              "why"
+            ],
+            "correct": 0,
+            "explanation": "how to get to = cách đi đến đâu.",
+            "id": "anh9-review-1-mcq-1"
+          },
+          {
+            "question": "The busier the streets are, the _____ it takes to travel home.",
+            "options": [
+              "longer",
+              "long",
+              "more long",
+              "longest"
+            ],
+            "correct": 0,
+            "explanation": "Double comparative: the longer.",
+            "id": "anh9-review-1-mcq-2"
+          },
+          {
+            "question": "If you feel overwhelmed, you _____ talk to your teacher for guidance.",
+            "options": [
+              "should",
+              "would",
+              "did",
+              "were"
+            ],
+            "correct": 0,
+            "explanation": "Lời khuyên ➜ should.",
+            "id": "anh9-review-1-mcq-3"
+          },
+          {
+            "question": "Our family has decided to _____ plastic packaging to protect the environment.",
+            "options": [
+              "cut down on",
+              "look for",
+              "run out of",
+              "get on with"
+            ],
+            "correct": 0,
+            "explanation": "cut down on = cắt giảm.",
+            "id": "anh9-review-1-mcq-4"
+          },
+          {
+            "question": "I don't know _____ to choose between the red t-shirt and the blue one.",
+            "options": [
+              "which",
+              "who",
+              "where",
+              "why"
+            ],
+            "correct": 0,
+            "explanation": "which to choose = lựa chọn cái nào.",
+            "id": "anh9-review-1-mcq-5"
+          },
+          {
+            "question": "The higher you climb up the mountain, the _____ cold it gets.",
+            "options": [
+              "more",
+              "most",
+              "many",
+              "much"
+            ],
+            "correct": 0,
+            "explanation": "the more cold / colder.",
+            "id": "anh9-review-1-mcq-6"
+          },
+          {
+            "question": "If teenagers manage their time effectively, they _____ avoid staying up late.",
+            "options": [
+              "can",
+              "would",
+              "did",
+              "were"
+            ],
+            "correct": 0,
+            "explanation": "If 1 + modal verb: can avoid.",
+            "id": "anh9-review-1-mcq-7"
+          },
+          {
+            "question": "She _____ her younger brother when their parents are at work.",
+            "options": [
+              "looks after",
+              "cuts down on",
+              "runs out of",
+              "finds out"
+            ],
+            "correct": 0,
+            "explanation": "looks after = chăm sóc.",
+            "id": "anh9-review-1-mcq-8"
+          },
+          {
+            "question": "My mother told me _____ to cook traditional bean soup.",
+            "options": [
+              "how",
+              "what",
+              "why",
+              "which"
+            ],
+            "correct": 0,
+            "explanation": "how to cook = cách nấu.",
+            "id": "anh9-review-1-mcq-9"
+          },
+          {
+            "question": "The more balanced your diet is, the _____ energetic you will feel.",
+            "options": [
+              "more",
+              "most",
+              "much",
+              "many"
+            ],
+            "correct": 0,
+            "explanation": "the more energetic.",
+            "id": "anh9-review-1-mcq-10"
+          },
+          {
+            "type": "msq",
+            "question": "Which of the following are phrasal verbs learned in Units 1-3?",
+            "options": [
+              "get on with",
+              "thatched house",
+              "cut down on",
+              "suburb"
+            ],
+            "correct": [
+              0,
+              2
+            ],
+            "explanation": "get on with và cut down on là phrasal verbs.",
+            "id": "anh9-review-1-msq-1"
+          },
+          {
+            "type": "msq",
+            "question": "Which modal verbs can be used in Conditional Type 1 result clauses?",
+            "options": [
+              "should",
+              "could have",
+              "can",
+              "would have"
+            ],
+            "correct": [
+              0,
+              2
+            ],
+            "explanation": "Should và Can dùng trong câu điều kiện loại 1.",
+            "id": "anh9-review-1-msq-2"
+          },
+          {
+            "id": "anh9-review-1-match",
+            "type": "matching",
+            "question": "Ghép cụm từ / cấu trúc tiếng Anh (cột A) với nghĩa tiếng Việt tương ứng (cột B):",
+            "pairs": [
+              {
+                "left": "look after",
+                "right": "chăm sóc"
+              },
+              {
+                "left": "cut down on",
+                "right": "cắt giảm"
+              },
+              {
+                "left": "run out of",
+                "right": "hết, cạn kiệt"
+              },
+              {
+                "left": "get on with",
+                "right": "hòa thuận với"
+              },
+              {
+                "left": "find out",
+                "right": "tìm ra, phát hiện"
+              }
+            ],
+            "explanation": "Ghép đúng cặp từ vựng và cấu trúc theo bài đã học."
+          },
+          {
+            "type": "sa",
+            "question": "I don't know _____ to buy for my mother's birthday. (what/why)",
+            "correct": "what",
+            "explanation": "what to buy = mua cái gì.",
+            "id": "anh9-review-1-sa-1"
+          },
+          {
+            "type": "sa",
+            "question": "The more you practice, the more _____ you become. (fluent/fluently)",
+            "correct": "fluent",
+            "explanation": "Sau become dùng tính từ fluent.",
+            "id": "anh9-review-1-sa-2"
+          }
+        ],
         "exercises": [
           {
-            "id": "mcq1",
-            "type": "mcq",
-            "question": "I don't know ______ to do.",
-            "options": ["what", "why", "which", "whose"],
+            "id": "anh9-review-1-rd",
+            "type": "reading",
+            "passage": "Living in a modern city offers many advantages, such as convenient public transport, modern sports facilities, and high-quality education. However, fast-paced city life can also cause high stress levels among teenagers. The more pressure students face from exams, the more exhausted they feel. To maintain a healthy lifestyle, experts recommend that teens should learn how to manage their time and prioritize physical exercise. If teenagers eat a well-balanced diet and get enough sleep, they can improve both their physical and mental health.",
+            "questions": [
+              {
+                "question": "What is the main idea of the reading passage?",
+                "options": [
+                  "Living in a city has advantages and challenges for teens",
+                  "How to become a professional athlete",
+                  "Building new craft villages in suburbs",
+                  "The history of public transportation"
+                ],
+                "correct": 0,
+                "explanation": "Đoạn văn nói về ưu điểm và áp lực của cuộc sống thành thị đối với giới trẻ."
+              },
+              {
+                "question": "According to the passage, what happens when students face more exam pressure?",
+                "options": [
+                  "They feel more exhausted",
+                  "They sleep better",
+                  "They eat more junk food",
+                  "They move to the countryside"
+                ],
+                "correct": 0,
+                "explanation": "Đoạn văn ghi: 'The more pressure students face from exams, the more exhausted they feel.'"
+              }
+            ]
+          },
+          {
+            "question": "She asked me _____ to get to the nearest bus station.",
+            "options": [
+              "how",
+              "what",
+              "which",
+              "why"
+            ],
             "correct": 0,
-            "explanation": "what to do = làm gì"
+            "explanation": "how to get to = cách đi đến đâu.",
+            "id": "anh9-review-1-mcq-1"
           },
           {
-            "id": "mcq2",
-            "type": "mcq",
-            "question": "She asked me ______ to go.",
-            "options": ["what", "where", "why", "whose"],
-            "correct": 1,
-            "explanation": "where to go = đi đâu"
-          },
-          {
-            "id": "mcq3",
-            "type": "mcq",
-            "question": "He showed me ______ to use it.",
-            "options": ["what", "how", "why", "whose"],
-            "correct": 1,
-            "explanation": "how to use = cách sử dụng"
-          },
-          {
-            "id": "mcq4",
-            "type": "mcq",
-            "question": "The bigger the city is, the ______ it is.",
-            "options": ["crowded", "more crowded", "most crowded", "crowdeder"],
-            "correct": 1,
-            "explanation": "crowded → more crowded"
-          },
-          {
-            "id": "mcq5",
-            "type": "mcq",
-            "question": "The ______ you drive, the more dangerous it is.",
-            "options": ["fast", "faster", "fastest", "more fast"],
-            "correct": 1,
-            "explanation": "fast → faster"
-          },
-          {
-            "id": "mcq6",
-            "type": "mcq",
-            "question": "The more expensive the city is, the ______ life is.",
-            "options": ["difficult", "more difficult", "most difficult", "difficulter"],
-            "correct": 1,
-            "explanation": "difficult → more difficult"
-          },
-          {
-            "id": "mcq7",
-            "type": "mcq",
-            "question": "If you exercise regularly, you ______ stay fit.",
-            "options": ["can", "will can", "could", "cans"],
+            "question": "The busier the streets are, the _____ it takes to travel home.",
+            "options": [
+              "longer",
+              "long",
+              "more long",
+              "longest"
+            ],
             "correct": 0,
-            "explanation": "can + V"
+            "explanation": "Double comparative: the longer.",
+            "id": "anh9-review-1-mcq-2"
           },
           {
-            "id": "mcq8",
-            "type": "mcq",
-            "question": "If you don't sleep enough, you ______ feel tired.",
-            "options": ["can", "may", "will", "must"],
-            "correct": 1,
-            "explanation": "may = có thể"
-          },
-          {
-            "id": "mcq9",
-            "type": "mcq",
-            "question": "If you feel stressed, you ______ relax.",
-            "options": ["can", "may", "should", "might"],
-            "correct": 2,
-            "explanation": "should = nên"
-          },
-          {
-            "id": "mcq10",
-            "type": "mcq",
-            "question": "Unless you exercise, you ______ stay fit.",
-            "options": ["can", "can't", "should", "must"],
-            "correct": 1,
-            "explanation": "Unless = If not; can't"
-          },
-          {
-            "id": "mcq11",
-            "type": "mcq",
-            "question": "She ______ her younger brother.",
-            "options": ["looks after", "looks for", "looks at", "looks up"],
+            "question": "If you feel overwhelmed, you _____ talk to your teacher for guidance.",
+            "options": [
+              "should",
+              "would",
+              "did",
+              "were"
+            ],
             "correct": 0,
-            "explanation": "look after = chăm sóc"
+            "explanation": "Lời khuyên ➜ should.",
+            "id": "anh9-review-1-mcq-3"
           },
           {
-            "id": "mcq12",
-            "type": "mcq",
-            "question": "I'm ______ my keys.",
-            "options": ["looking after", "looking for", "looking at", "looking up"],
-            "correct": 1,
-            "explanation": "look for = tìm kiếm"
-          },
-          {
-            "id": "mcq13",
-            "type": "mcq",
-            "question": "I ______ in Hanoi.",
-            "options": ["grew up", "grew down", "grow up", "growing up"],
+            "question": "Our family has decided to _____ plastic packaging to protect the environment.",
+            "options": [
+              "cut down on",
+              "look for",
+              "run out of",
+              "get on with"
+            ],
             "correct": 0,
-            "explanation": "grow up = lớn lên (quá khứ)"
+            "explanation": "cut down on = cắt giảm.",
+            "id": "anh9-review-1-mcq-4"
           },
           {
-            "id": "mcq14",
-            "type": "mcq",
-            "question": "It's easy to ______ in this city.",
-            "options": ["get around", "get up", "get on", "get off"],
+            "question": "I don't know _____ to choose between the red t-shirt and the blue one.",
+            "options": [
+              "which",
+              "who",
+              "where",
+              "why"
+            ],
             "correct": 0,
-            "explanation": "get around = đi lại"
+            "explanation": "which to choose = lựa chọn cái nào.",
+            "id": "anh9-review-1-mcq-5"
           },
           {
-            "id": "mcq15",
-            "type": "mcq",
-            "question": "We need to ______ this problem.",
-            "options": ["deal with", "deal in", "deal on", "deal at"],
+            "question": "The higher you climb up the mountain, the _____ cold it gets.",
+            "options": [
+              "more",
+              "most",
+              "many",
+              "much"
+            ],
             "correct": 0,
-            "explanation": "deal with = giải quyết"
+            "explanation": "the more cold / colder.",
+            "id": "anh9-review-1-mcq-6"
           },
           {
-            "id": "mcq16",
-            "type": "mcq",
-            "question": "They ______ a new business.",
-            "options": ["set up", "set off", "set out", "set down"],
+            "question": "If teenagers manage their time effectively, they _____ avoid staying up late.",
+            "options": [
+              "can",
+              "would",
+              "did",
+              "were"
+            ],
             "correct": 0,
-            "explanation": "set up = thành lập"
+            "explanation": "If 1 + modal verb: can avoid.",
+            "id": "anh9-review-1-mcq-7"
           },
           {
-            "id": "mcq17",
-            "type": "mcq",
-            "question": "I can't decide ______ to choose.",
-            "options": ["what", "which", "why", "whose"],
-            "correct": 1,
-            "explanation": "which to choose = chọn cái nào"
-          },
-          {
-            "id": "mcq18",
-            "type": "mcq",
-            "question": "The older I get, the ______ I become.",
-            "options": ["experience", "experienced", "more experienced", "most experienced"],
-            "correct": 2,
-            "explanation": "experienced → more experienced"
-          },
-          {
-            "id": "mcq19",
-            "type": "mcq",
-            "question": "If you are sick, you ______ see a doctor.",
-            "options": ["can", "may", "should", "must"],
-            "correct": 3,
-            "explanation": "must = phải"
-          },
-          {
-            "id": "mcq20",
-            "type": "mcq",
-            "question": "We need to ______ the truth.",
-            "options": ["find out", "find in", "find at", "find on"],
+            "question": "She _____ her younger brother when their parents are at work.",
+            "options": [
+              "looks after",
+              "cuts down on",
+              "runs out of",
+              "finds out"
+            ],
             "correct": 0,
-            "explanation": "find out = tìm ra"
+            "explanation": "looks after = chăm sóc.",
+            "id": "anh9-review-1-mcq-8"
           },
           {
-            "id": "msq1",
+            "question": "My mother told me _____ to cook traditional bean soup.",
+            "options": [
+              "how",
+              "what",
+              "why",
+              "which"
+            ],
+            "correct": 0,
+            "explanation": "how to cook = cách nấu.",
+            "id": "anh9-review-1-mcq-9"
+          },
+          {
+            "question": "The more balanced your diet is, the _____ energetic you will feel.",
+            "options": [
+              "more",
+              "most",
+              "much",
+              "many"
+            ],
+            "correct": 0,
+            "explanation": "the more energetic.",
+            "id": "anh9-review-1-mcq-10"
+          },
+          {
             "type": "msq",
-            "question": "Which are correct question words + to-infinitive? (Select all that apply)",
-            "options": ["what to do", "where to go", "why to come", "how to use"],
-            "correct": [0, 1, 3],
-            "explanation": "Đúng: what to do, where to go, how to use. Sai: why to come"
+            "question": "Which of the following are phrasal verbs learned in Units 1-3?",
+            "options": [
+              "get on with",
+              "thatched house",
+              "cut down on",
+              "suburb"
+            ],
+            "correct": [
+              0,
+              2
+            ],
+            "explanation": "get on with và cut down on là phrasal verbs.",
+            "id": "anh9-review-1-msq-1"
           },
           {
-            "id": "msq2",
             "type": "msq",
-            "question": "Which are correct double comparatives? (Select all that apply)",
-            "options": ["The bigger, the better.", "The more expensive, the more difficult.", "The faster, the dangerouser.", "The hotter, the more tired."],
-            "correct": [0, 1, 3],
-            "explanation": "Đúng: bigger/better, more expensive/more difficult, hotter/more tired. Sai: dangerouser"
+            "question": "Which modal verbs can be used in Conditional Type 1 result clauses?",
+            "options": [
+              "should",
+              "could have",
+              "can",
+              "would have"
+            ],
+            "correct": [
+              0,
+              2
+            ],
+            "explanation": "Should và Can dùng trong câu điều kiện loại 1.",
+            "id": "anh9-review-1-msq-2"
           },
           {
-            "id": "msq3",
-            "type": "msq",
-            "question": "Which modal verbs express advice? (Select all that apply)",
-            "options": ["should", "must", "can", "ought to"],
-            "correct": [0, 3],
-            "explanation": "should và ought to = nên (lời khuyên)"
+            "id": "anh9-review-1-match",
+            "type": "matching",
+            "question": "Ghép cụm từ / cấu trúc tiếng Anh (cột A) với nghĩa tiếng Việt tương ứng (cột B):",
+            "pairs": [
+              {
+                "left": "look after",
+                "right": "chăm sóc"
+              },
+              {
+                "left": "cut down on",
+                "right": "cắt giảm"
+              },
+              {
+                "left": "run out of",
+                "right": "hết, cạn kiệt"
+              },
+              {
+                "left": "get on with",
+                "right": "hòa thuận với"
+              },
+              {
+                "left": "find out",
+                "right": "tìm ra, phát hiện"
+              }
+            ],
+            "explanation": "Ghép đúng cặp từ vựng và cấu trúc theo bài đã học."
           },
           {
-            "id": "sa1",
             "type": "sa",
-            "question": "Fill in: I don't know ______ (what / do).",
-            "correct": "what to do",
-            "explanation": "what + to + do"
+            "question": "I don't know _____ to buy for my mother's birthday. (what/why)",
+            "correct": "what",
+            "explanation": "what to buy = mua cái gì.",
+            "id": "anh9-review-1-sa-1"
           },
           {
-            "id": "sa2",
             "type": "sa",
-            "question": "Fill in: The ______ (big) the city, the ______ (crowded) it is.",
-            "correct": "bigger, more crowded",
-            "explanation": "big → bigger; crowded → more crowded"
-          },
-          {
-            "id": "sa3",
-            "type": "sa",
-            "question": "Fill in: If you exercise, you ______ (can / stay) fit.",
-            "correct": "can stay",
-            "explanation": "can + V"
-          },
-          {
-            "id": "sa4",
-            "type": "sa",
-            "question": "Fill in phrasal verb: She ______ (chăm sóc) her brother.",
-            "correct": "looks after",
-            "explanation": "look after = chăm sóc"
-          },
-          {
-            "id": "essay1",
-            "type": "essay",
-            "question": "Rearrange: know / I / don't / what / do / to / . / bigger / The / city / the / is / , / more / the / crowded / is / it / .",
-            "sample_answer": "I don't know what to do. The bigger the city is, the more crowded it is.",
-            "explanation": "Sắp xếp: question word + to V; double comparative"
-          },
-          {
-            "id": "essay2",
-            "type": "essay",
-            "question": "Transform: I don't know. What should I do? → I don't know ______.",
-            "sample_answer": "I don't know what to do.",
-            "explanation": "Biến đổi: What should I do? → what to do"
-          },
-          {
-            "id": "essay3",
-            "type": "essay",
-            "question": "Transform: The city is big. It is crowded. → The ______, the ______.",
-            "sample_answer": "The bigger the city is, the more crowded it is.",
-            "explanation": "Biến đổi: big → bigger; crowded → more crowded"
-          },
-          {
-            "id": "essay4",
-            "type": "essay",
-            "question": "Transform: If you don't exercise, you can't stay fit. → Unless ______.",
-            "sample_answer": "Unless you exercise, you can't stay fit.",
-            "explanation": "Biến đổi: If not = Unless (bỏ 'don't')"
-          },
-          {
-            "id": "essay5",
-            "type": "essay",
-            "question": "Combine all grammar: I don't know how to get around. The bigger the city, the harder it is. If you exercise, you can stay fit. (Keep all three sentences)",
-            "sample_answer": "I don't know how to get around. The bigger the city, the harder it is. If you exercise, you can stay fit.",
-            "explanation": "Kết hợp: question word + to V, double comparative, conditional type 1 với modal verb"
+            "question": "The more you practice, the more _____ you become. (fluent/fluently)",
+            "correct": "fluent",
+            "explanation": "Sau become dùng tính từ fluent.",
+            "id": "anh9-review-1-sa-2"
           }
         ]
       }

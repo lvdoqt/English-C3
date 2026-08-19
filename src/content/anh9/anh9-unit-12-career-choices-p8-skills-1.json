@@ -1,159 +1,198 @@
 {
   "content": {
+    "practice_heading": "Thực hành bài tập tổng hợp",
+    "exercises_heading": "Tự luyện",
     "theory": {
-      "title": "Skills 1 - Reading & Speaking",
+      "title": "Skills 1 - Unit 12: Career Choices",
       "sections": [
         {
-          "heading": "1. Reading: Choosing the Right Career",
-          "content": "<div class='bg-gray-50 dark:bg-gray-800 p-5 rounded-lg'><p class='font-bold text-lg mb-3'>How to Choose the Right Career</p><p>Choosing a career is one of the most important decisions in life. Many people spend more than 80,000 hours working during their lifetime. So it's important to choose a career that makes you happy.</p><p class='mt-2'>Although salary is important, it shouldn't be the only factor. Many people choose jobs with high salaries but feel unhappy because they don't enjoy the work. Despite having good income, they may suffer from stress and boredom.</p><p class='mt-2'>So what should you consider? First, think about your interests. If you love what you do, you'll be so motivated that you will succeed. Second, consider your skills and strengths. Your career should match your abilities. Third, think about job opportunities. Some fields have so many candidates that competition is fierce, while others need more workers.</p><p class='mt-2'>Since career choices affect your whole life, take time to explore different options. Talk to people in various professions, do internships, and learn from their experiences. As you gain more knowledge about different careers, you will make a better decision.</p></div>"
-        },
-        {
-          "heading": "2. Comprehension Questions",
-          "content": "<div class='bg-yellow-50 dark:bg-yellow-900/20 p-4 rounded-lg'><ol class='list-decimal pl-5 space-y-2'><li>How many hours do many people spend working during their lifetime?</li><li>Why shouldn't salary be the only factor when choosing a career?</li><li>What are three things to consider when choosing a career?</li><li>Why is it important to explore different career options?</li></ol><p class='mt-3'><strong>Answers:</strong> (1) More than 80,000 hours. (2) Because many people with high salaries feel unhappy. (3) Interests, skills/strengths, and job opportunities. (4) Because career choices affect your whole life.</p></div>"
-        },
-        {
-          "heading": "3. Speaking: Talk about your future career",
-          "content": "<p><strong>Work in pairs. Ask and answer about your future career.</strong></p><ul class='list-disc pl-5 space-y-2'><li>What career are you interested in?</li><li>Why did you choose this career?</li><li>What skills do you need for this career?</li><li>What are the challenges of this job?</li></ul><p><strong>Example:</strong></p><p><em>I'm interested in becoming a graphic designer. I chose this career because I love art and design. I need creativity, attention to detail, and good communication skills. The challenge is that the field is competitive, so I need to constantly improve my skills.</em></p>"
+          "heading": "Tóm tắt bài học Skills 1",
+          "content": "\n      <div class='bg-amber-50 dark:bg-amber-900/20 border border-amber-200 dark:border-amber-700 p-4 rounded-xl mb-4 text-sm leading-relaxed'>\n        <p class='font-bold text-amber-800 dark:text-amber-300 mb-1'>📌 Tổng quan bài học Skills 1 - Unit 12: Career Choices</p>\n        <p>Học sinh ôn luyện kiến thức trọng tâm về từ vựng, ngữ pháp và kỹ năng bám sát Sách giáo khoa Tiếng Anh 9 Global Success.</p>\n      </div>\n    \n    <div class='fib-block mt-6 bg-amber-50 dark:bg-amber-900/20 border border-amber-200 dark:border-amber-700 rounded-xl p-5'>\n      <p class='font-bold text-amber-800 dark:text-amber-300 mb-3'>📝 Luyện tập trong khung xanh: Điền từ vào chỗ trống</p>\n      <div class='space-y-2 text-sm'>\n        <p>1. Students should seek professional <input class='fib-input w-36 px-2 py-1 border-2 border-gray-300 dark:border-gray-600 rounded text-center mx-1 font-medium' data-ans='career guidance'> before applying to universities.</p><p>2. Following your personal <input class='fib-input w-28 px-2 py-1 border-2 border-gray-300 dark:border-gray-600 rounded text-center mx-1 font-medium' data-ans='passion'> makes work enjoyable.</p>\n      </div>\n      <button class='fib-check mt-4 bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-2 px-5 rounded-lg shadow transition-all'>Kiểm tra đáp án</button>\n      <div class='fib-feedback mt-3'></div>\n    </div>\n  "
         }
       ]
     },
     "practice": [
       {
-        "type": "mcq",
-        "question": "How many hours do many people spend working during their lifetime?",
-        "options": ["More than 40,000 hours", "More than 80,000 hours", "More than 100,000 hours", "More than 200,000 hours"],
-        "correct": 1,
-        "explanation": "The passage says more than 80,000 hours."
+        "type": "reading",
+        "title": "Reading Comprehension Task",
+        "text": "Choosing a future career is one of the most important decisions for high school students. Career advisors suggest that students should analyze their personal interests, strengths, and passions before choosing a university or vocational training program. In the modern job market, technical qualifications alone are not enough; soft skills like teamwork, problem-solving, and adaptability are highly valued by employers."
       },
       {
-        "type": "mcq",
-        "question": "According to the passage, which should NOT be the only factor when choosing a career?",
-        "options": ["Interest", "Skills", "Salary", "Opportunities"],
-        "correct": 2,
-        "explanation": "Salary shouldn't be the only factor when choosing a career."
-      },
-      {
-        "type": "mcq",
-        "question": "If you love what you do, you'll be _____ motivated that you will succeed.",
-        "options": ["so", "such", "very", "too"],
-        "correct": 0,
-        "explanation": "so + adj + that: 'so motivated that'."
-      },
-      {
-        "type": "mcq",
-        "question": "What are the three things to consider when choosing a career?",
-        "options": ["Interests, skills, and job opportunities", "Salary, location, and hours", "Friends, family, and hobbies", "Age, height, and weight"],
-        "correct": 0,
-        "explanation": "The passage mentions interests, skills/strengths, and job opportunities."
-      },
-      {
-        "type": "mcq",
-        "question": "Complete: 'Some fields have so many candidates _____ competition is fierce.'",
-        "options": ["that", "which", "who", "what"],
-        "correct": 0,
-        "explanation": "so + many + N + that: so many candidates that."
-      },
-      {
-        "type": "mcq",
-        "question": "People with high salaries may suffer from _____ if they don't enjoy their work.",
-        "options": ["stress and boredom", "happiness", "excitement", "success"],
-        "correct": 0,
-        "explanation": "The passage says they may suffer from stress and boredom."
-      },
-      {
-        "type": "mcq",
-        "question": "According to the passage, career choices _____ your whole life.",
-        "options": ["affect", "ignore", "avoid", "forget"],
-        "correct": 0,
-        "explanation": "Career choices affect your whole life."
-      },
-      {
-        "type": "mcq",
-        "question": "What does the passage suggest you do to learn about different careers?",
-        "options": ["Ignore other professions", "Talk to people in various professions", "Only focus on salary", "Choose randomly"],
-        "correct": 1,
-        "explanation": "The passage advises talking to people in various professions."
-      },
-      {
-        "type": "mcq",
-        "question": "What skill does a graphic designer need according to the speaking section?",
-        "options": ["Creativity and attention to detail", "Cooking", "Driving", "Flying"],
-        "correct": 0,
-        "explanation": "A graphic designer needs creativity, attention to detail, and communication."
-      },
-      {
-        "type": "mcq",
-        "question": "What is the main idea of the reading passage?",
-        "options": ["How to choose the right career", "How to earn more money", "How to apply for a job", "How to write a resume"],
-        "correct": 0,
-        "explanation": "The passage is about 'How to Choose the Right Career' (chọn nghề nghiệp phù hợp)."
-      }
-    ],
-    "exercises": [
-      {
-        "id": "sk1-mcq1",
-        "type": "mcq",
-        "question": "How many hours do many people spend working during their lifetime?",
-        "options": [
-          "More than 40,000 hours",
-          "More than 80,000 hours",
-          "More than 100,000 hours",
-          "More than 200,000 hours"
+        "q": "What is another word for job or profession?",
+        "opts": [
+          "occupation",
+          "accent",
+          "itinerary",
+          "habitat"
         ],
-        "correct": 1,
-        "explanation": "The passage says: 'more than 80,000 hours working during their lifetime.'"
+        "c": 0,
+        "exp": "occupation = nghề nghiệp."
       },
       {
-        "id": "sk1-mcq2",
-        "type": "mcq",
-        "question": "According to the passage, which shouldn't be the only factor when choosing a career?",
-        "options": [
-          "Interest",
-          "Skills",
-          "Salary",
-          "Opportunities"
+        "q": "My father told me _____ hard to achieve my career goals.",
+        "opts": [
+          "to work",
+          "working",
+          "work",
+          "worked"
         ],
-        "correct": 2,
-        "explanation": "Although salary is important, it shouldn't be the only factor."
+        "c": 0,
+        "exp": "Reported command: 'told me to work'."
       },
       {
-        "id": "sk1-mcq3",
-        "type": "mcq",
-        "question": "If you love what you do, you'll be _____ motivated that you will succeed.",
-        "options": [
-          "so",
-          "such",
-          "very",
-          "too"
+        "q": "The teacher asked us _____ our homework on time.",
+        "opts": [
+          "to submit",
+          "submitting",
+          "submit",
+          "submitted"
         ],
-        "correct": 0,
-        "explanation": "so + adj + that: 'so motivated that...'"
+        "c": 0,
+        "exp": "Reported request: 'asked us to submit'."
       },
       {
-        "id": "sk1-mcq4",
-        "type": "mcq",
-        "question": "Some fields have so many candidates _____ competition is fierce.",
-        "options": [
-          "that",
-          "which",
-          "who",
-          "what"
+        "q": "A document detailing a job applicant's work history is a _____.",
+        "opts": [
+          "resume",
+          "canyon",
+          "thatched house",
+          "glacier"
         ],
-        "correct": 0,
-        "explanation": "so + many + N + that: 'so many candidates that competition is fierce.'"
+        "c": 0,
+        "exp": "resume / CV = sơ yếu lý lịch."
       },
       {
-        "id": "sk1-mcq5",
-        "type": "mcq",
-        "question": "What should you do to learn about different careers?",
-        "options": [
-          "Ignore other professions",
-          "Talk to people in various professions",
-          "Only focus on salary",
-          "Choose randomly"
+        "q": "She said that she _____ to become a computer programmer.",
+        "opts": [
+          "wanted",
+          "wants",
+          "wanting",
+          "will want"
         ],
-        "correct": 1,
-        "explanation": "The passage advises talking to people in various professions."
+        "c": 0,
+        "exp": "Reported statement: lùi 'wants' thành 'wanted'."
+      },
+      {
+        "q": "High academic _____ help you apply for competitive jobs.",
+        "opts": [
+          "qualifications",
+          "delays",
+          "obstacles",
+          "anxieties"
+        ],
+        "c": 0,
+        "exp": "qualifications = bằng cấp, trình độ."
+      },
+      {
+        "q": "The hiring manager asked the _____ about his work experience.",
+        "opts": [
+          "interviewee",
+          "counsellor",
+          "artisan",
+          "collector"
+        ],
+        "c": 0,
+        "exp": "interviewee = người dự phỏng vấn xin việc."
+      },
+      {
+        "q": "He said, 'I am preparing my resume.' ➜ He said that he _____ his resume.",
+        "opts": [
+          "was preparing",
+          "is preparing",
+          "prepares",
+          "has prepared"
+        ],
+        "c": 0,
+        "exp": "Lùi 'am preparing' ➜ 'was preparing'."
+      },
+      {
+        "q": "Working with enthusiasm comes from having a strong _____ for your job.",
+        "opts": [
+          "passion",
+          "delay",
+          "bare feet",
+          "accent"
+        ],
+        "c": 0,
+        "exp": "passion = niềm đam mê."
+      },
+      {
+        "q": "The advisor told the students _____ their time effectively.",
+        "opts": [
+          "to manage",
+          "managing",
+          "manage",
+          "managed"
+        ],
+        "c": 0,
+        "exp": "told someone to V."
+      },
+      {
+        "q": "Which of the following are job-related terms? (Select 2 correct answers)",
+        "opts": [
+          "Resume",
+          "Glacier",
+          "Qualification",
+          "Thatched roof"
+        ],
+        "c": [
+          0,
+          2
+        ],
+        "exp": "Resume (CV) và Qualification (trình độ) là các từ liên quan đến nghề nghiệp."
+      },
+      {
+        "q": "Which reporting verbs are commonly used for reported commands? (Select 2 correct answers)",
+        "opts": [
+          "tell / told",
+          "ask / asked",
+          "sing / sang",
+          "cook / cooked"
+        ],
+        "c": [
+          0,
+          1
+        ],
+        "exp": "Tường thuật câu mệnh lệnh dùng 'told someone to V' hoặc 'asked someone to V'."
+      },
+      {
+        "type": "matching",
+        "question": "Ghép từ vựng tiếng Anh (bên trái) với nghĩa tiếng Việt tương ứng (bên phải):",
+        "pairs": [
+          {
+            "left": "occupation",
+            "right": "nghề nghiệp"
+          },
+          {
+            "left": "career guidance",
+            "right": "tư vấn hướng nghiệp"
+          },
+          {
+            "left": "qualification",
+            "right": "bằng cấp, trình độ"
+          },
+          {
+            "left": "interviewee",
+            "right": "người được phỏng vấn"
+          },
+          {
+            "left": "resume",
+            "right": "sơ yếu lý lịch (CV)"
+          }
+        ],
+        "explanation": "Ghép đúng cặp từ vựng theo chủ đề bài học."
+      },
+      {
+        "type": "fill_in_blank",
+        "question": "Submit your _____ to the HR department. (resume/accent)",
+        "answer": "resume",
+        "explanation": "resume = hồ sơ xin việc."
+      },
+      {
+        "type": "fill_in_blank",
+        "question": "Choose an _____ that matches your interest. (occupation/canyon)",
+        "answer": "occupation",
+        "explanation": "occupation = nghề nghiệp."
       }
     ]
   }

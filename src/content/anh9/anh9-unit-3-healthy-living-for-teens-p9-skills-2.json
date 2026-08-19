@@ -1,146 +1,205 @@
 {
   "content": {
+    "practice_heading": "Luyện tập Listening & Writing",
+    "exercises_heading": "Tự luyện Kỹ năng 2",
     "theory": {
-      "title": "Skills 2 - Listening & Writing",
+      "title": "Skills 2 - Listening & Writing: Healthy Habits Tips",
       "sections": [
         {
-          "heading": "1. Listening: A Teen's Health Journey",
-          "content": "<p><strong>Pre-listening:</strong> What challenges do teenagers face with their health? Have you ever tried to change a bad habit?</p><p>Listen to a passage about Minh's health journey and answer the questions.</p><div class='bg-gray-50 dark:bg-gray-800 p-4 rounded-xl border border-gray-200 dark:border-gray-700 my-3'><p><strong>Listening passage:</strong></p><p>Minh is a 15-year-old student. Last year, he used to eat a lot of junk food and spend hours playing video games. He never did exercise and often stayed up late. As a result, he felt tired all the time and gained 10 kilograms.</p><p>One day, his mother took him to see a doctor. The doctor said: 'If you continue this lifestyle, you may develop serious health problems. You should change your habits now.'</p><p>Minh decided to make a change. He started eating more fruits and vegetables. He joined a football club and played sports every afternoon. He also went to bed before 10 p.m. After three months, Minh lost 8 kilograms and felt much healthier. He says: 'If you try your best, you can achieve anything. A healthy lifestyle is the best gift you can give yourself.'</p></div>"
+          "heading": "1. Listening: Advice from a Teen Health Counsellor",
+          "content": "<div class='bg-blue-50 dark:bg-blue-900/20 p-4 rounded-xl text-sm leading-relaxed mb-3'><p><strong>Listening Script Summary:</strong> Dr. Mark, a school counsellor, talks about 3 steps to build a healthy lifestyle for students: 1) Stop staying up late, 2) Avoid junk food and soft drinks, 3) Do at least 30 minutes of physical workout daily.</p></div>"
         },
         {
-          "heading": "2. Comprehension Questions",
-          "content": "<ol class='list-decimal pl-5 space-y-2'><li>What did Minh use to eat before changing his lifestyle? → <strong>A lot of junk food.</strong></li><li>How much weight did Minh gain? → <strong>10 kilograms.</strong></li><li>What did the doctor advise Minh? → <strong>To change his habits.</strong></li><li>What did Minh do to become healthier? → <strong>Ate more fruits and vegetables, joined a football club, went to bed early.</strong></li><li>How much weight did Minh lose after three months? → <strong>8 kilograms.</strong></li></ol>"
-        },
-        {
-          "heading": "3. Writing: A paragraph about healthy habits",
-          "content": "<p><strong>Structure for writing:</strong></p><table class='w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-gray-100 dark:bg-gray-800'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Part</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Content</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>Topic sentence</strong></td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Introduce your healthy habits and why they matter</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>Body 1</strong></td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Describe your eating habits (what you eat/drink)</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>Body 2</strong></td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Describe your exercise routine and sleep schedule</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>Concluding sentence</strong></td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Explain how these habits benefit your life</td></tr></tbody></table><p class='mt-3'><strong>Sample paragraph:</strong></p><div class='bg-gray-50 dark:bg-gray-800 p-4 rounded-xl border border-gray-200 dark:border-gray-700'><p><em>I try to maintain healthy habits every day. For breakfast, I eat oatmeal with fruits and drink a glass of milk. I avoid junk food and always drink at least two litres of water. After school, I play basketball with my friends for about an hour. I make sure to go to bed before 10 p.m. so I can get enough sleep. These habits help me feel energetic and focus better in class. If you want to be healthy, you should start with small changes like eating well and exercising regularly.</em></p></div>"
+          "heading": "2. Writing Guide: A paragraph giving healthy lifestyle tips",
+          "content": "<div class='bg-emerald-50 dark:bg-emerald-900/20 p-4 rounded-xl text-sm leading-relaxed space-y-2'><p><strong>Dàn bài đoạn văn (100 - 120 từ):</strong></p><ul class='list-disc pl-5 space-y-1'><li><strong>Topic Sentence:</strong> There are several ways teenagers can build a healthy lifestyle.</li><li><strong>Tip 1:</strong> First, you should maintain a well-balanced diet rich in vegetables and whole grains...</li><li><strong>Tip 2:</strong> Second, it is essential to exercise regularly and avoid staying up late...</li><li><strong>Tip 3:</strong> Finally, if you feel stressed, you can talk to a counsellor or practice yoga...</li><li><strong>Conclusion:</strong> In conclusion, making health your priority will bring long-term happiness.</li></ul></div>"
         }
       ]
     },
     "practice": [
       {
         "type": "mcq",
-        "question": "How old is Minh in the listening passage?",
-        "options": ["14", "15", "16", "17"],
+        "question": "What is the recommended duration for daily physical workout according to Dr. Mark?",
+        "options": ["10 minutes", "at least 30 minutes", "2 hours", "1 hour"],
         "correct": 1,
-        "explanation": "Minh is a 15-year-old student."
+        "explanation": "Dr. Mark recommends doing at least 30 minutes of physical workout daily."
       },
       {
         "type": "mcq",
-        "question": "What did Minh use to do before changing his lifestyle?",
-        "options": ["exercise daily", "eat junk food and play video games", "eat healthy food", "sleep early"],
+        "question": "Which of the following is a good topic sentence for a paragraph about healthy living tips?",
+        "options": [
+          "Teenagers face many difficulties in modern life.",
+          "Building a healthy lifestyle requires good habits in diet, exercise, and time management.",
+          "Fast food is sold everywhere in big cities.",
+          "My school has a very large playground."
+        ],
         "correct": 1,
-        "explanation": "Minh used to eat junk food and spend hours playing video games."
+        "explanation": "Câu nêu rõ chủ đề về cách xây dựng lối sống lành mạnh."
       },
       {
         "type": "mcq",
-        "question": "How much weight did Minh gain?",
-        "options": ["5 kg", "8 kg", "10 kg", "12 kg"],
-        "correct": 2,
-        "explanation": "He gained 10 kilograms."
+        "question": "What is Dr. Mark's first recommendation to build a healthy lifestyle in the listening section?",
+        "options": [
+          "Stop staying up late",
+          "Eat more junk food",
+          "Drink soft drinks",
+          "Play video games all night"
+        ],
+        "correct": 0,
+        "explanation": "Lời khuyên thứ 1 của Dr. Mark: Stop staying up late."
       },
       {
         "type": "mcq",
-        "question": "Who took Minh to see the doctor?",
-        "options": ["his father", "his mother", "his teacher", "his friend"],
-        "correct": 1,
-        "explanation": "His mother took him to see a doctor."
+        "question": "What foods should teenagers avoid according to Dr. Mark?",
+        "options": [
+          "Junk food and soft drinks",
+          "Fresh fruits and vegetables",
+          "Whole grains and oats",
+          "Boiled eggs and salad"
+        ],
+        "correct": 0,
+        "explanation": "Dr. Mark khuyên nên tránh junk food và soft drinks."
       },
       {
         "type": "mcq",
-        "question": "What sport did Minh start playing?",
-        "options": ["basketball", "football", "swimming", "tennis"],
-        "correct": 1,
-        "explanation": "He joined a football club."
+        "question": "Which linking word is commonly used to introduce the first point in a paragraph?",
+        "options": ["First of all", "In conclusion", "Finally", "However"],
+        "correct": 0,
+        "explanation": "'First of all' dùng để mở đầu ý đầu tiên."
       },
       {
         "type": "mcq",
-        "question": "How much weight did Minh lose after three months?",
-        "options": ["5 kg", "8 kg", "10 kg", "15 kg"],
-        "correct": 1,
-        "explanation": "Minh lost 8 kilograms after three months."
+        "question": "Which word introduces the concluding sentence of a paragraph?",
+        "options": ["In conclusion", "First", "Second", "For example"],
+        "correct": 0,
+        "explanation": "'In conclusion' dùng để tổng kết đoạn văn."
       },
       {
         "type": "mcq",
-        "question": "What does Minh say about a healthy lifestyle?",
-        "options": ["it's boring", "it's the best gift you can give yourself", "it's too hard", "it's expensive"],
-        "correct": 1,
-        "explanation": "Minh says: 'A healthy lifestyle is the best gift you can give yourself.'"
+        "question": "What should you do if you feel anxious before exams according to the writing guide?",
+        "options": [
+          "Talk to a school counsellor or practice yoga",
+          "Stay up all night studying",
+          "Skip meals",
+          "Play video games non-stop"
+        ],
+        "correct": 0,
+        "explanation": "Nói chuyện với chuyên gia tư vấn hoặc tập yoga để giảm lo âu."
       },
       {
         "type": "mcq",
-        "question": "What is the first part of the writing structure?",
-        "options": ["body", "topic sentence", "conclusion", "examples"],
-        "correct": 1,
-        "explanation": "The topic sentence introduces your healthy habits and why they matter."
+        "question": "How many words should a short paragraph on healthy habits typically be?",
+        "options": ["100 - 120 words", "10 - 20 words", "500 words", "1000 words"],
+        "correct": 0,
+        "explanation": "Đoạn văn tiêu chuẩn cho học sinh THCS từ 100 - 120 từ."
       },
       {
         "type": "mcq",
-        "question": "The sample paragraph suggests going to bed before _____.",
-        "options": ["9 p.m.", "10 p.m.", "11 p.m.", "midnight"],
-        "correct": 1,
-        "explanation": "The sample says: 'I make sure to go to bed before 10 p.m.'"
+        "question": "Why is getting at least 8 hours of sleep important?",
+        "options": [
+          "To avoid fatigue and restore physical energy",
+          "To waste morning time",
+          "To skip breakfast",
+          "To gain weight rapidly"
+        ],
+        "correct": 0,
+        "explanation": "Giúp tránh mệt mỏi và khôi phục năng lượng thể chất."
       },
       {
         "type": "mcq",
-        "question": "The concluding sentence should explain _____.",
-        "options": ["a new habit", "how these habits benefit your life", "a recipe", "a schedule"],
-        "correct": 1,
-        "explanation": "The conclusion explains how these habits benefit your life."
+        "question": "Making health your top priority will bring _____.",
+        "options": [
+          "long-term happiness and success",
+          "more exam stress",
+          "fatigue",
+          "financial loss"
+        ],
+        "correct": 0,
+        "explanation": "Coi trọng sức khỏe mang lại hạnh phúc dài lâu."
       }
     ],
     "exercises": [
       {
-        "id": "sk2-mcq1",
-        "type": "mcq",
-        "question": "What did Minh use to eat before changing his lifestyle?",
-        "options": [
-          "Fruits and vegetables",
-          "A lot of junk food",
-          "Healthy food",
-          "Home-cooked meals"
-        ],
-        "correct": 1,
-        "explanation": "Minh used to eat a lot of junk food."
+        "id": "u3p9-essay1",
+        "type": "essay",
+        "question": "Write a paragraph (100-120 words) giving tips on how teenagers can maintain a healthy lifestyle. Include advice on diet, exercise, and stress management.",
+        "sample_answer": "Maintaining a healthy lifestyle is very important for teenagers. First of all, you should keep a well-balanced diet by eating plenty of fresh fruits, vegetables, and whole grains while avoiding junk food and sugary drinks. Second, doing regular physical exercise like yoga or jogging for at least 30 minutes every day keeps your body energetic and strong. Furthermore, getting 8 hours of sleep each night is essential to avoid fatigue. Finally, if you suffer from exam stress or anxiety, you ought to manage your time wisely and talk to your school counsellor for advice. In conclusion, making health your top priority will help you live a happy and productive life.",
+        "explanation": "Học sinh luyện tập viết đoạn văn đưa ra các lời khuyên về lối sống lành mạnh (chế độ ăn, tập luyện, quản lý stress)."
       },
       {
-        "id": "sk2-mcq2",
+        "id": "u3p9-mcq1",
         "type": "mcq",
-        "question": "How much weight did Minh gain?",
+        "question": "What is Dr. Mark's first recommendation for building a healthy lifestyle in the listening summary?",
         "options": [
-          "5 kg",
-          "8 kg",
-          "10 kg",
-          "12 kg"
+          "Stop staying up late",
+          "Eat more junk food",
+          "Drink soft drinks",
+          "Play video games all night"
         ],
-        "correct": 2,
-        "explanation": "He gained 10 kilograms."
+        "correct": 0,
+        "explanation": "Lời khuyên thứ 1 của Dr. Mark: Stop staying up late."
       },
       {
-        "id": "sk2-mcq3",
+        "id": "u3p9-mcq2",
         "type": "mcq",
-        "question": "What sport did Minh start playing?",
-        "options": [
-          "Basketball",
-          "Football",
-          "Swimming",
-          "Tennis"
-        ],
-        "correct": 1,
-        "explanation": "He joined a football club."
+        "question": "Which transition word is used to introduce the concluding sentence of a paragraph?",
+        "options": ["In conclusion", "First", "Second", "For example"],
+        "correct": 0,
+        "explanation": "'In conclusion' dùng để kết bài / kết đoạn văn."
       },
       {
-        "id": "sk2-mcq4",
-        "type": "mcq",
-        "question": "What is the best gift according to Minh?",
-        "options": [
-          "Video games",
-          "A healthy lifestyle",
-          "Money",
-          "A new phone"
+        "id": "u3p9-match1",
+        "type": "matching",
+        "question": "Nối các phần của dàn bài (bên trái) với nội dung minh họa tương ứng (bên phải):",
+        "pairs": [
+          { "left": "Topic Sentence", "right": "There are several simple ways teenagers can maintain a healthy lifestyle." },
+          { "left": "Diet Tip", "right": "First, you should eat more fruits, vegetables, and whole grains." },
+          { "left": "Exercise Tip", "right": "Second, it is essential to do at least 30 minutes of physical workout daily." },
+          { "left": "Stress Tip", "right": "Third, talk to your school counsellor if you feel anxious before exams." },
+          { "left": "Concluding Sentence", "right": "In conclusion, making health your priority will make your life happier." }
         ],
-        "correct": 1,
-        "explanation": "Minh says 'A healthy lifestyle is the best gift you can give yourself.'"
+        "explanation": "Ghép đúng các thành phần cấu trúc đoạn văn với câu ví dụ minh họa."
+      },
+      {
+        "id": "u3p9-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Kéo từ nối thích hợp từ ngân hàng từ vào chỗ trống để hoàn thành đoạn văn (Chế độ dễ):",
+        "sentences": [
+          "{0}, maintaining a healthy lifestyle is very important.",
+          "{1}, you should eat a well-balanced diet with fresh fruits.",
+          "{2}, doing a daily 30-minute workout keeps you fit.",
+          "{3}, you can talk to a counsellor if you feel stressed.",
+          "{4}, health should always be your top priority."
+        ],
+        "blanks": [
+          "First of all",
+          "Secondly",
+          "Thirdly",
+          "Furthermore",
+          "In conclusion"
+        ],
+        "explanation": "Các từ liên kết đoạn văn theo thứ tự logic: First of all, Secondly, Thirdly, Furthermore, In conclusion."
+      },
+      {
+        "id": "u3p9-fib2",
+        "type": "fib",
+        "mode": "hard",
+        "question_text": "Tự điền từ thích hợp vào chỗ trống hoàn thành câu hướng dẫn viết (không có từ gợi ý):",
+        "sentences": [
+          "A good topic sentence states the main {0} of the paragraph.",
+          "You can use transition words like 'First', 'Second', and '{1}' to connect ideas.",
+          "Teenagers should avoid eating too much {2} food.",
+          "Getting at least 8 hours of sleep helps prevent {3}.",
+          "In conclusion, make health your top {4} for a happy life."
+        ],
+        "blanks": [
+          "idea",
+          "Finally",
+          "junk",
+          "fatigue",
+          "priority"
+        ],
+        "explanation": "idea = ý tưởng chính, Finally = cuối cùng, junk = đồ ăn vặt, fatigue = sự mệt mỏi, priority = sự ưu tiên."
       }
     ]
   }

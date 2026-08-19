@@ -1,159 +1,198 @@
 {
   "content": {
+    "practice_heading": "Thực hành bài tập tổng hợp",
+    "exercises_heading": "Tự luyện",
     "theory": {
-      "title": "Getting Started - World Englishes",
+      "title": "Getting Started - Unit 9: World Englishes",
       "sections": [
         {
-          "heading": "1. Listen and Read",
-          "content": "<p><strong>Dialogue:</strong></p><p><em>Nam: Hi, Mark. I heard you've just come back from Singapore.</em></p><p><em>Mark: Yes, I had a great time there. People speak Singlish – Singaporean English.</em></p><p><em>Nam: Really? Can you understand them?</em></p><p><em>Mark: At first it was a bit difficult because they mix English with Chinese and Malay words. But after a few days, I got used to it.</em></p><p><em>Nam: That's interesting. I know that English varies across countries. British English, American English, Australian English...</em></p><p><em>Mark: Exactly! There are many varieties, which we call World Englishes. Each has its own accent, vocabulary, and sometimes grammar.</em></p><p><em>Nam: Do you think it matters which variety we learn?</em></p><p><em>Mark: Not really. The most important thing is that we can communicate with other English speakers around the world. English is a global lingua franca now.</em></p>"
-        },
-        {
-          "heading": "2. Vocabulary from the dialogue",
-          "content": "<div class='overflow-x-auto'><table class='min-w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-blue-100 dark:bg-blue-900/30'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Word / Phrase</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Phiên âm</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Nghĩa</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Ví dụ</th></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>Singlish</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˈsɪŋɡlɪʃ/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>tiếng Anh-Singapore</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>People in Singapore speak <strong>Singlish</strong>.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>variety</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/vəˈraɪəti/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>biến thể, loại</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>There are many <strong>varieties</strong> of English.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>get used to</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ɡet juːst tuː/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>quen với</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>I <strong>got used to</strong> the accent quickly.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>communicate</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/kəˈmjuːnɪkeɪt/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>giao tiếp</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>English helps people <strong>communicate</strong>.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>global</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˈɡləʊbl/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>toàn cầu</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>English is a <strong>global</strong> language.</td></tr></tbody></table></div>"
-        },
-        {
-          "heading": "3. THIS UNIT INCLUDES",
-          "content": "<ul class='list-disc pl-5 space-y-2'><li><strong>Vocabulary:</strong> English varieties, language learning, global English</li><li><strong>Grammar:</strong> Defining relative clauses (who, which, that, whose, where, when)</li><li><strong>Skills:</strong> Reading about English around the world, Speaking about language learning, Listening about English varieties, Writing about learning English</li></ul>"
+          "heading": "Tóm tắt bài học Getting Started",
+          "content": "\n      <div class='bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700 p-4 rounded-xl mb-4 text-sm leading-relaxed'>\n        <p class='font-bold text-emerald-800 dark:text-emerald-300 mb-1'>📌 Tổng quan bài học Getting Started - Unit 9: World Englishes</p>\n        <p>Học sinh ôn luyện kiến thức trọng tâm về từ vựng, ngữ pháp và kỹ năng bám sát Sách giáo khoa Tiếng Anh 9 Global Success.</p>\n      </div>\n    \n    <div class='fib-block mt-6 bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700 rounded-xl p-5'>\n      <p class='font-bold text-emerald-800 dark:text-emerald-300 mb-3'>📝 Luyện tập trong khung xanh: Điền từ vào chỗ trống</p>\n      <div class='space-y-2 text-sm'>\n        <p>1. English is spoken as an <input class='fib-input w-36 px-2 py-1 border-2 border-gray-300 dark:border-gray-600 rounded text-center mx-1 font-medium' data-ans='official language'> in many international countries.</p><p>2. People who can speak two languages fluently are <input class='fib-input w-28 px-2 py-1 border-2 border-gray-300 dark:border-gray-600 rounded text-center mx-1 font-medium' data-ans='bilingual'>.</p>\n      </div>\n      <button class='fib-check mt-4 bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-2 px-5 rounded-lg shadow transition-all'>Kiểm tra đáp án</button>\n      <div class='fib-feedback mt-3'></div>\n    </div>\n  "
         }
       ]
     },
     "practice": [
       {
-        "type": "mcq",
-        "question": "According to the dialogue, which country did Mark just come back from?",
-        "options": ["Malaysia", "Singapore", "Thailand", "India"],
-        "correct": 1,
-        "explanation": "Mark said: 'I've just come back from Singapore.'"
+        "type": "reading",
+        "title": "Reading Comprehension Task",
+        "text": "English has become the most widely spoken language in the world. Today, more than 1.5 billion people speak English either as a first, second, or official language. In countries like Singapore, India, and Nigeria, English serves as a bridge for business and education. Different varieties of English have developed over time, including American English, British English, Australian English, and Singlish. Learning World Englishes helps students appreciate cultural diversity and communicate effectively across international borders."
       },
       {
-        "type": "mcq",
-        "question": "What languages does Singlish mix with English?",
-        "options": ["Chinese and Malay", "Hindi and Tamil", "Japanese and Korean", "French and Spanish"],
-        "correct": 0,
-        "explanation": "Singlish mixes English with Chinese and Malay (and Tamil)."
-      },
-      {
-        "type": "mcq",
-        "question": "What does Mark say is the most important thing about learning English?",
-        "options": ["Speaking like a native", "Being able to communicate", "Knowing all grammar", "Writing perfectly"],
-        "correct": 1,
-        "explanation": "Mark said: 'The most important thing is that we can communicate with other English speakers.'"
-      },
-      {
-        "type": "mcq",
-        "question": "What does Nam say about English across countries?",
-        "options": ["It is the same everywhere", "It varies across countries", "Only British English is correct", "American English is easiest"],
-        "correct": 1,
-        "explanation": "Nam said: 'English varies across countries. British English, American English, Australian English...'"
-      },
-      {
-        "type": "mcq",
-        "question": "The term 'World Englishes' refers to _____.",
-        "options": ["only British English", "only American English", "different varieties of English worldwide", "English dictionaries"],
-        "correct": 2,
-        "explanation": "World Englishes = các biến thể tiếng Anh trên thế giới."
-      },
-      {
-        "type": "mcq",
-        "question": "At first, Mark found Singlish _____.",
-        "options": ["easy to understand", "a bit difficult", "impossible", "boring"],
-        "correct": 1,
-        "explanation": "Mark said: 'At first it was a bit difficult because they mix English with Chinese and Malay words.'"
-      },
-      {
-        "type": "mcq",
-        "question": "What does 'get used to' mean in the dialogue?",
-        "options": ["stop doing", "become familiar with", "start hating", "forget about"],
-        "correct": 1,
-        "explanation": "Mark said: 'after a few days, I got used to it' → quen với."
-      },
-      {
-        "type": "mcq",
-        "question": "According to Mark, which variety we learn _____.",
-        "options": ["matters a lot", "doesn't really matter", "is the most important", "should be British English"],
-        "correct": 1,
-        "explanation": "Mark said: 'Not really. The most important thing is that we can communicate.'"
-      },
-      {
-        "type": "mcq",
-        "question": "English is described as a global _____ in the dialogue.",
-        "options": ["language", "lingua franca", "dialect", "accent"],
-        "correct": 1,
-        "explanation": "Mark said: 'English is a global lingua franca now.'"
-      },
-      {
-        "type": "mcq",
-        "question": "How did Mark feel about Singlish after a few days?",
-        "options": ["He still found it difficult", "He got used to it", "He gave up", "He moved to another country"],
-        "correct": 1,
-        "explanation": "Mark said: 'After a few days, I got used to it.'"
-      }
-    ],
-    "exercises": [
-      {
-        "id": "gs-mcq1",
-        "type": "mcq",
-        "question": "Mark just came back from which country?",
-        "options": [
-          "Malaysia",
-          "Singapore",
-          "Australia",
-          "India"
+        "q": "What is a language spoken as a native language by a person called?",
+        "opts": [
+          "second language",
+          "mother tongue",
+          "foreign language",
+          "accent"
         ],
-        "correct": 1,
-        "explanation": "Mark said: 'I've just come back from Singapore.'"
+        "c": 1,
+        "exp": "mother tongue = tiếng mẹ đẻ."
       },
       {
-        "id": "gs-mcq2",
-        "type": "mcq",
-        "question": "What is Singlish?",
-        "options": [
+        "q": "A person who can speak two languages fluently is _____.",
+        "opts": [
+          "monolingual",
+          "bilingual",
+          "trilingual",
+          "accented"
+        ],
+        "c": 1,
+        "exp": "bilingual = song ngữ."
+      },
+      {
+        "q": "The accent _____ he speaks with sounds like Australian English.",
+        "opts": [
+          "which",
+          "who",
+          "whom",
+          "whose"
+        ],
+        "c": 0,
+        "exp": "Mệnh đề quan hệ chỉ vật (accent) ➜ dùng 'which'."
+      },
+      {
+        "q": "Children often _____ new words naturally while playing with foreign friends.",
+        "opts": [
+          "pick up",
+          "look for",
+          "stay up",
+          "break down"
+        ],
+        "c": 0,
+        "exp": "pick up = học lỏm, tiếp thu tự nhiên."
+      },
+      {
+        "q": "English is an _____ language in India and Singapore.",
+        "opts": [
+          "official",
+          "informal",
+          "unofficial",
+          "ancient"
+        ],
+        "c": 0,
+        "exp": "official language = ngôn ngữ chính thức."
+      },
+      {
+        "q": "She has a very clear American _____.",
+        "opts": [
+          "accent",
+          "canyon",
+          "thatched",
+          "counsellor"
+        ],
+        "c": 0,
+        "exp": "accent = giọng điệu."
+      },
+      {
+        "q": "The country _____ English is spoken as a first language includes the UK.",
+        "opts": [
+          "where",
+          "who",
+          "which",
+          "whose"
+        ],
+        "c": 0,
+        "exp": "Trạng từ quan hệ chỉ nơi chốn (The country) ➜ dùng 'where'."
+      },
+      {
+        "q": "He speaks English so _____ that everyone thinks he is a native speaker.",
+        "opts": [
+          "fluently",
+          "badly",
+          "slowly",
+          "hardly"
+        ],
+        "c": 0,
+        "exp": "fluently = trôi chảy."
+      },
+      {
+        "q": "There are many different _____ of English around the world.",
+        "opts": [
+          "varieties",
+          "obstacles",
+          "priorities",
+          "trams"
+        ],
+        "c": 0,
+        "exp": "varieties = các biến thể."
+      },
+      {
+        "q": "The teacher _____ teaches us English is from Canada.",
+        "opts": [
+          "who",
+          "which",
+          "where",
+          "whose"
+        ],
+        "c": 0,
+        "exp": "who thay cho người làm chủ ngữ (The teacher)."
+      },
+      {
+        "q": "Which of the following are varieties of English? (Select 2 correct answers)",
+        "opts": [
           "British English",
-          "Singaporean English",
-          "American slang",
-          "A Chinese dialect"
+          "Spanish",
+          "American English",
+          "Japanese"
         ],
-        "correct": 1,
-        "explanation": "Singlish = Singaporean English, which mixes English with Chinese and Malay."
+        "c": [
+          0,
+          2
+        ],
+        "exp": "British English và American English là 2 biến thể tiếng Anh."
       },
       {
-        "id": "gs-mcq3",
-        "type": "mcq",
-        "question": "What does 'get used to' mean in Vietnamese?",
-        "options": [
-          "không thích",
-          "quen với",
-          "bắt đầu",
-          "cố gắng"
+        "q": "Which relative pronouns can be used for people? (Select 2 correct answers)",
+        "opts": [
+          "who",
+          "which",
+          "that",
+          "where"
         ],
-        "correct": 1,
-        "explanation": "get used to = quen với."
+        "c": [
+          0,
+          2
+        ],
+        "exp": "Who và That có thể dùng thay thế cho người."
       },
       {
-        "id": "gs-mcq4",
-        "type": "mcq",
-        "question": "According to Mark, what is the most important thing about learning English?",
-        "options": [
-          "Speaking like a native",
-          "Knowing all grammar rules",
-          "Being able to communicate",
-          "Learning British English"
+        "type": "matching",
+        "question": "Ghép từ vựng tiếng Anh (bên trái) với nghĩa tiếng Việt tương ứng (bên phải):",
+        "pairs": [
+          {
+            "left": "mother tongue",
+            "right": "tiếng mẹ đẻ"
+          },
+          {
+            "left": "official language",
+            "right": "ngôn ngữ chính thức"
+          },
+          {
+            "left": "bilingual",
+            "right": "song ngữ"
+          },
+          {
+            "left": "accent",
+            "right": "giọng điệu"
+          },
+          {
+            "left": "pick up",
+            "right": "học lỏm tự nhiên"
+          }
         ],
-        "correct": 2,
-        "explanation": "Mark said: 'The most important thing is that we can communicate with other English speakers.'"
+        "explanation": "Ghép đúng cặp từ vựng theo chủ đề bài học."
       },
       {
-        "id": "gs-mcq5",
-        "type": "mcq",
-        "question": "What does 'lingua franca' mean?",
-        "options": [
-          "ngôn ngữ mẹ đẻ",
-          "ngôn ngữ chung",
-          "ngôn ngữ địa phương",
-          "ngôn ngữ chính thức"
-        ],
-        "correct": 1,
-        "explanation": "lingua franca = ngôn ngữ chung được sử dụng giữa những người nói các ngôn ngữ khác nhau."
+        "type": "fill_in_blank",
+        "question": "She speaks English with an Australian _____. (accent/mother)",
+        "answer": "accent",
+        "explanation": "Australian accent = giọng Anh-Úc."
+      },
+      {
+        "type": "fill_in_blank",
+        "question": "Vietnamese is my _____ tongue. (mother/official)",
+        "answer": "mother",
+        "explanation": "mother tongue = tiếng mẹ đẻ."
       }
     ]
   }

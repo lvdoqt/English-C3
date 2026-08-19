@@ -1,5 +1,7 @@
 {
   "content": {
+    "practice_heading": "Thực hành ngay",
+    "exercises_heading": "Tự luyện",
     "theory": {
       "title": "Ngữ pháp Unit 2: City Life",
       "sections": [
@@ -83,6 +85,45 @@
         "options": ["bad", "worse", "worst", "more bad"],
         "correct": 1,
         "explanation": "bad → worse (bất quy tắc)."
+      },
+      {
+        "type": "matching",
+        "question": "Ghép phrasal verb tiếng Anh (bên trái) với nghĩa tiếng Việt tương ứng (bên phải):",
+        "pairs": [
+          {
+            "left": "get around",
+            "right": "đi lại, di chuyển"
+          },
+          {
+            "left": "grow up",
+            "right": "lớn lên"
+          },
+          {
+            "left": "come back",
+            "right": "quay lại"
+          },
+          {
+            "left": "go on",
+            "right": "tiếp tục"
+          },
+          {
+            "left": "take off",
+            "right": "cất cánh"
+          },
+          {
+            "left": "deal with",
+            "right": "giải quyết"
+          },
+          {
+            "left": "keep up with",
+            "right": "theo kịp"
+          },
+          {
+            "left": "run out of",
+            "right": "hết, cạn kiệt"
+          }
+        ],
+        "explanation": "Ghép đúng nghĩa của từng cụm động từ trong bài."
       }
     ],
     "exercises": [
@@ -215,6 +256,76 @@
         ],
         "correct": 0,
         "explanation": "keep up with = theo kịp"
+      },
+      {
+        "id": "gr-match1",
+        "type": "matching",
+        "question": "Nối loại cấu trúc (bên trái) với ví dụ so sánh kép tương ứng (bên phải):",
+        "pairs": [
+          {
+            "left": "Tính từ ngắn",
+            "right": "The harder you study, the better your results"
+          },
+          {
+            "left": "Tính từ dài",
+            "right": "The more difficult the job, the more tired I feel"
+          },
+          {
+            "left": "Với danh từ",
+            "right": "The more money you have, the more problems appear"
+          },
+          {
+            "left": "Kết hợp ngắn + dài",
+            "right": "The older I get, the more experienced I become"
+          }
+        ],
+        "explanation": "Phân loại ví dụ theo đúng cấu trúc so sánh kép."
+      },
+      {
+        "id": "gr-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Kéo từ trong ngân hàng từ vào các ô trống để hoàn thành câu so sánh kép (Chế độ dễ):",
+        "sentences": [
+          "The {0} you study, the better your results will be.",
+          "The more people move to the city, the more {1} it becomes.",
+          "The {2} the city is, the more expensive the cost of living is.",
+          "The more pollution there is, the {3} people's health becomes.",
+          "I {4} {5} in Ha Noi when I was young."
+        ],
+        "blanks": [
+          "harder",
+          "crowded",
+          "bigger",
+          "worse",
+          "grew",
+          "up"
+        ],
+        "explanation": "harder = chăm chỉ hơn, crowded = đông đúc, bigger = to hơn, worse = tồi tệ hơn, grow up = lớn lên."
+      },
+      {
+        "id": "gr-fib2",
+        "type": "fib",
+        "mode": "hard",
+        "question_text": "Tự điền từ thích hợp vào chỗ trống để hoàn thành câu (không có từ gợi ý):",
+        "sentences": [
+          "The {0} carefully you drive, the fewer accidents you cause.",
+          "The older I get, the {1} experienced I become.",
+          "We are running {2} {3} time because of the traffic jam.",
+          "It's hard to keep {4} {5} the rapid changes in technology.",
+          "The plane is going to {6} {7} at 8 a.m."
+        ],
+        "blanks": [
+          "more",
+          "more",
+          "out",
+          "of",
+          "up",
+          "with",
+          "take",
+          "off"
+        ],
+        "explanation": "The more carefully = càng cẩn thận, the more experienced = càng nhiều kinh nghiệm, run out of = hết, keep up with = theo kịp, take off = cất cánh."
       }
     ]
   }

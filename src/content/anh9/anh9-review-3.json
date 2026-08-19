@@ -8,7 +8,7 @@
       "slug": "review-3-units-7-8-9",
       "chapter": "Review 3 (Units 7 - 8 - 9)",
       "chapter_id": "A9",
-      "lesson_id": 11,
+      "lesson_id": 12,
       "description": "Review of Units 7, 8, and 9 covering natural wonders, tourism, and World Englishes.",
       "duration_minutes": 90,
       "difficulty_level": "medium",
@@ -16,331 +16,602 @@
       "thumbnail_url": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?q=80&w=2670&auto=format&fit=crop",
       "question_types": [
         {
-          "id": "review-3",
-          "name": "Review 3 Comprehensive",
-          "slug": "review-3-comprehensive",
+          "id": "anh9-review-3",
+          "name": "Review 3 (Units 7 - 8 - 9) Comprehensive",
+          "slug": "review-3-units-7-8-9-comprehensive",
           "difficulty": "medium"
         }
       ],
       "content": {
+        "practice_heading": "Thực hành bài tập tổng hợp - Review 3 (Units 7 - 8 - 9)",
+        "exercises_heading": "Bài tập tự luyện",
         "theory": {
-          "title": "Review 3 (Units 7 - 8 - 9)",
+          "title": "Review 3 (Units 7 - 8 - 9): Natural Wonders, Tourism, World Englishes",
           "sections": [
             {
-              "heading": "1. Language - Vocabulary",
-              "content": "<h3>Unit 7: Natural Wonders of the World</h3><p><strong>Key vocabulary:</strong> mountain, volcano, waterfall, canyon, cave, desert, forest, glacier, coral reef, magnificent, spectacular, breathtaking, explore, discover</p><h3>Unit 8: Tourism</h3><p><strong>Key vocabulary:</strong> tourist, traveler, sightseeing, tour, destination, hotel, resort, accommodation, flight, attraction, landmark, monument</p><h3>Unit 9: World Englishes</h3><p><strong>Key vocabulary:</strong> British English, American English, accent, dialect, pronunciation, fluent, native speaker, bilingual, communicate, international, global</p>"
-            },
-            {
-              "heading": "2. Language - Grammar",
-              "content": "<h3>Unit 7: Reported Yes/No Questions</h3><p><strong>Structure:</strong> S + asked (+ O) + if/whether + S + V (lùi thì)</p><p><strong>Tense changes:</strong> Present → Past; Will → Would; Can → Could; Did → had + V3</p><h3>Unit 8: Relative Pronouns</h3><p><strong>Pronouns:</strong> who/whom (người), which (vật), that (người/vật), whose (sở hữu), where (nơi), when (thời gian)</p><p><strong>Usage:</strong> Chủ ngữ (không thể bỏ), Tân ngữ (có thể bỏ)</p><h3>Unit 9: Defining Relative Clauses</h3><p><strong>Defining:</strong> Không có dấu phẩy, cần thiết để xác định</p><p><strong>Reduction:</strong> V-ing (chủ động), V3/ed (bị động), to-infinitive (the first/only/last)</p>"
-            },
-            {
-              "heading": "3. Skills - Reading Passages",
-              "content": "<p><strong>Passage 1: Natural Wonders and Tourism</strong></p><p>\"Do you like mountains?\" he asked me. He asked me if I liked mountains. I told him about Ha Long Bay, which is one of the most beautiful places in Vietnam. The tourists who visit Ha Long Bay are always amazed by its beauty.</p><p>The hotel where we stayed was near the beach. The guide whose knowledge was impressive showed us around. Everything that he said about the caves was interesting. It's the best place that I've ever visited.</p><p><strong>Passage 2: World Englishes</strong></p><p>\"Can you speak English?\" she asked me. She asked me if I could speak English. I explained that English is a language which is spoken worldwide. The people who speak English come from many countries.</p><p>The student whose English is good will have more opportunities. The country where English is the official language attracts many tourists. The time when we learn English is important for our future.</p>"
-            },
-            {
-              "heading": "4. Skills - Practice",
-              "content": "<p><strong>Comprehension Questions:</strong></p><ol class='list-decimal pl-5 space-y-2'><li>What did he ask about mountains?</li><li>Which place is one of the most beautiful in Vietnam?</li><li>Who are always amazed by Ha Long Bay?</li><li>What language is spoken worldwide?</li></ol>"
+              "heading": "1. Language Focus - Key Grammar & Vocabulary Review",
+              "content": "\n  <div class='bg-cyan-50 dark:bg-cyan-900/20 border border-cyan-200 dark:border-cyan-700 p-5 rounded-2xl mb-4 text-sm leading-relaxed space-y-3'>\n    <p class='font-bold text-cyan-800 dark:text-cyan-300'>📚 Tóm tắt kiến thức Units 7 - 8 - 9:</p>\n    <ul class='list-disc pl-5 space-y-1.5'>\n      <li><strong>Unit 7 (Natural Wonders of the World):</strong> Reported Yes/No Questions (S + asked + if/whether + S + V_past...).</li>\n      <li><strong>Unit 8 (Tourism):</strong> Relative Pronouns (who, whom, which, that, whose, where, when) & Compound Nouns.</li>\n      <li><strong>Unit 9 (World Englishes):</strong> Defining Relative Clauses & Vocabulary on accents, official languages.</li>\n    </ul>\n  </div>\n  <div class='fib-block mt-6 bg-cyan-50 dark:bg-cyan-900/20 border border-cyan-200 dark:border-cyan-700 rounded-xl p-5'>\n    <p class='font-bold text-cyan-800 dark:text-cyan-300 mb-3'>📝 Luyện tập trong khung xanh: Điền từ vào chỗ trống</p>\n    <div class='space-y-2 text-sm'>\n      <p>1. She asked me <input class='fib-input w-28 px-2 py-1 border-2 border-gray-300 dark:border-gray-600 rounded text-center mx-1 font-medium' data-ans='if I had visited'> Ha Long Bay before.</p>\n      <p>2. The tour guide <input class='fib-input w-24 px-2 py-1 border-2 border-gray-300 dark:border-gray-600 rounded text-center mx-1 font-medium' data-ans='who'> led us was very knowledgeable.</p>\n      <p>3. We booked a 3-day <input class='fib-input w-28 px-2 py-1 border-2 border-gray-300 dark:border-gray-600 rounded text-center mx-1 font-medium' data-ans='package tour'> to Da Lat.</p>\n    </div>\n    <button class='fib-check mt-4 bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-2 px-5 rounded-lg shadow transition-all'>Kiểm tra đáp án</button>\n    <div class='fib-feedback mt-3'></div>\n  </div>\n"
             }
           ]
         },
         "problemTypes": [
           {
             "id": "dang1",
-            "name": "Dạng 1: Reported Yes/No Questions",
-            "method": "<p><strong>Phương pháp:</strong> S + asked + if/whether + S + V (lùi thì)</p>",
+            "name": "Dạng 1: Reported Yes/No Questions (Tường thuật câu hỏi Yes/No)",
+            "method": "<p><strong>Phương pháp:</strong> S + asked (+ O) + IF / WHETHER + S + V(lùi thì)</p>",
             "examples": [
               {
-                "question": "\"Do you like mountains?\" → He asked me ______.",
-                "solution": "He asked me <strong>if/whether I liked</strong> mountains.",
-                "explanation": "Do you like → if/whether I liked"
+                "question": "\"Do you know the Grand Canyon?\" ➜ She asked me ______.",
+                "solution": "She asked me <strong>if/whether I knew</strong> the Grand Canyon.",
+                "explanation": "if + I knew."
+              },
+              {
+                "question": "\"Did you visit the reef last year?\" ➜ He asked her ______.",
+                "solution": "He asked her <strong>if/whether she had visited</strong> the reef the year before.",
+                "explanation": "if + she had visited."
+              },
+              {
+                "question": "\"Can we swim in this bay?\" ➜ They asked the guide ______.",
+                "solution": "They asked the guide <strong>if/whether they could swim</strong> in that bay.",
+                "explanation": "if + they could swim."
+              },
+              {
+                "question": "\"Will you join our eco-tour?\" ➜ Ann asked Mi ______.",
+                "solution": "Ann asked Mi <strong>if/whether she would join</strong> their eco-tour.",
+                "explanation": "if + she would join."
+              },
+              {
+                "question": "\"Is English your official language?\" ➜ He asked ______.",
+                "solution": "He asked <strong>if/whether English was</strong> their official language.",
+                "explanation": "if + English was."
               }
             ]
           },
           {
             "id": "dang2",
-            "name": "Dạng 2: Relative Pronouns",
-            "method": "<p><strong>Phương pháp:</strong> who (người), which (vật), that (người/vật)</p>",
+            "name": "Dạng 2: Relative Pronouns (who, which, whose, where, when)",
+            "method": "<p><strong>Phương pháp:</strong> who (người), which (vật), whose (sở hữu), where (nơi chốn), when (thời gian).</p>",
             "examples": [
               {
-                "question": "The tourist ______ visited us was friendly.",
-                "solution": "The tourist <strong>who/that</strong> visited us was friendly.",
-                "explanation": "who/that thay thế cho người"
+                "question": "The tour guide ______ led our group was friendly.",
+                "solution": "The tour guide <strong>who</strong> led our group was friendly.",
+                "explanation": "who thay cho người."
+              },
+              {
+                "question": "The resort ______ we stayed had solar energy.",
+                "solution": "The resort <strong>where</strong> we stayed had solar energy.",
+                "explanation": "where thay cho nơi chốn."
+              },
+              {
+                "question": "This is the brochure ______ describes the eco-tour.",
+                "solution": "This is the brochure <strong>which / that</strong> describes the eco-tour.",
+                "explanation": "which/that thay cho vật."
+              },
+              {
+                "question": "The tourist ______ passport was lost called the police.",
+                "solution": "The tourist <strong>whose</strong> passport was lost called the police.",
+                "explanation": "whose chỉ sở hữu."
+              },
+              {
+                "question": "Summer is the season ______ most people travel.",
+                "solution": "Summer is the season <strong>when</strong> most people travel.",
+                "explanation": "when chỉ thời gian."
               }
             ]
           },
           {
             "id": "dang3",
-            "name": "Dạng 3: Defining Relative Clauses",
-            "method": "<p><strong>Phương pháp:</strong> Không dấu phẩy, cần thiết</p>",
+            "name": "Dạng 3: Compound Nouns (Danh từ ghép du lịch)",
+            "method": "<p><strong>Phương pháp:</strong> Danh từ ghép: package tour, travel agent, souvenir shop, ticket office, tour guide...</p>",
             "examples": [
               {
-                "question": "The man ______ speaks English is a teacher.",
-                "solution": "The man <strong>who/that</strong> speaks English is a teacher.",
-                "explanation": "Mệnh đề xác định (không dấu phẩy)"
+                "question": "We bought a 3-day ______ (package / tour).",
+                "solution": "We bought a 3-day <strong>package tour</strong>.",
+                "explanation": "package tour = tour trọn gói."
+              },
+              {
+                "question": "Buy souvenirs at the ______ (souvenir / shop).",
+                "solution": "Buy souvenirs at the <strong>souvenir shop</strong>.",
+                "explanation": "souvenir shop = cửa hàng lưu niệm."
+              },
+              {
+                "question": "The ______ (travel / agent) recommended a resort.",
+                "solution": "The <strong>travel agent</strong> recommended a resort.",
+                "explanation": "travel agent = đại lý du lịch."
+              },
+              {
+                "question": "We met our ______ (tour / guide) at the airport.",
+                "solution": "We met our <strong>tour guide</strong> at the airport.",
+                "explanation": "tour guide = hướng dẫn viên."
+              },
+              {
+                "question": "Wait in line at the ______ (ticket / office).",
+                "solution": "Wait in line at the <strong>ticket office</strong>.",
+                "explanation": "ticket office = phòng vé."
               }
             ]
           },
           {
             "id": "dang4",
-            "name": "Dạng 4: Reduction",
-            "method": "<p><strong>Phương pháp:</strong> V-ing, V3/ed, to-V</p>",
+            "name": "Dạng 4: World Englishes Vocabulary",
+            "method": "<p><strong>Phương pháp:</strong> Từ vựng: official language, mother tongue, bilingual, accent, dialect...</p>",
             "examples": [
               {
-                "question": "The man who speaks English → The man ______.",
-                "solution": "The man <strong>speaking</strong> English.",
-                "explanation": "Rút gọn: who speaks → speaking"
+                "question": "Singapore has four ______ languages.",
+                "solution": "Singapore has four <strong>official</strong> languages.",
+                "explanation": "official languages."
+              },
+              {
+                "question": "Vietnamese is my ______ tongue.",
+                "solution": "Vietnamese is my <strong>mother</strong> tongue.",
+                "explanation": "mother tongue."
+              },
+              {
+                "question": "He speaks with a Scottish ______.",
+                "solution": "He speaks with a Scottish <strong>accent</strong>.",
+                "explanation": "accent = giọng điệu."
+              },
+              {
+                "question": "She grew up ______ in English and French.",
+                "solution": "She grew up <strong>bilingual</strong> in English and French.",
+                "explanation": "bilingual = song ngữ."
+              },
+              {
+                "question": "Children naturally ______ new words while living abroad.",
+                "solution": "Children naturally <strong>pick up</strong> new words while living abroad.",
+                "explanation": "pick up = tiếp thu tự nhiên."
               }
             ]
           }
         ],
+        "practice": [
+          {
+            "id": "anh9-review-3-rd",
+            "type": "reading",
+            "passage": "Tourism and global communication have transformed how people explore natural wonders and learn languages. Ha Long Bay, which was recognized by UNESCO in 1994, attracts millions of international tourists every year. Tourists who visit the bay often take package tours managed by local travel agents. Because English is spoken as a global language by over 1.5 billion people, tour guides who are fluent in English can easily communicate with visitors from different countries, promoting both sustainable tourism and cultural understanding.",
+            "questions": [
+              {
+                "question": "When was Ha Long Bay recognized by UNESCO as a World Heritage Site?",
+                "options": [
+                  "In 1994",
+                  "In 2005",
+                  "In 1980",
+                  "In 2020"
+                ],
+                "correct": 0,
+                "explanation": "Đoạn văn nêu: 'Ha Long Bay, which was recognized by UNESCO in 1994...'"
+              },
+              {
+                "question": "Why are English-fluent tour guides essential in international tourism?",
+                "options": [
+                  "Because they can easily communicate with visitors from different countries",
+                  "Because they design solar panels",
+                  "Because they drive buses",
+                  "Because they print tickets"
+                ],
+                "correct": 0,
+                "explanation": "Đoạn văn nêu: 'tour guides who are fluent in English can easily communicate with visitors from different countries.'"
+              }
+            ]
+          },
+          {
+            "question": "\"Do you want to see the waterfall?\" ➜ The guide asked us _____.",
+            "options": [
+              "if we wanted to see the waterfall",
+              "did we want to see the waterfall",
+              "whether do we want to see",
+              "if we want to see"
+            ],
+            "correct": 0,
+            "explanation": "Reported Yes/No: if we wanted.",
+            "id": "anh9-review-3-mcq-1"
+          },
+          {
+            "question": "The resort _____ we spent our vacation had a breathtaking sea view.",
+            "options": [
+              "where",
+              "who",
+              "which",
+              "whose"
+            ],
+            "correct": 0,
+            "explanation": "Chỉ nơi chốn: where.",
+            "id": "anh9-review-3-mcq-2"
+          },
+          {
+            "question": "We booked a 5-day _____ tour to explore Phong Nha Cave.",
+            "options": [
+              "package",
+              "bare",
+              "thatched",
+              "extended"
+            ],
+            "correct": 0,
+            "explanation": "package tour = tour trọn gói.",
+            "id": "anh9-review-3-mcq-3"
+          },
+          {
+            "question": "English is an _____ language in Singapore and India.",
+            "options": [
+              "official",
+              "unofficial",
+              "ancient",
+              "informal"
+            ],
+            "correct": 0,
+            "explanation": "official language = ngôn ngữ chính thức.",
+            "id": "anh9-review-3-mcq-4"
+          },
+          {
+            "question": "The tourist _____ luggage was lost called the hotel receptionist.",
+            "options": [
+              "whose",
+              "who",
+              "which",
+              "where"
+            ],
+            "correct": 0,
+            "explanation": "Chỉ sở hữu: whose.",
+            "id": "anh9-review-3-mcq-5"
+          },
+          {
+            "question": "Nam asked me if I _____ visited Mount Everest before.",
+            "options": [
+              "had",
+              "have",
+              "will have",
+              "would"
+            ],
+            "correct": 0,
+            "explanation": "Past Perfect: had visited.",
+            "id": "anh9-review-3-mcq-6"
+          },
+          {
+            "question": "The woman _____ recommended this eco-tour is a travel blogger.",
+            "options": [
+              "who",
+              "which",
+              "where",
+              "whose"
+            ],
+            "correct": 0,
+            "explanation": "who thay cho người.",
+            "id": "anh9-review-3-mcq-7"
+          },
+          {
+            "question": "He speaks English with an Australian _____.",
+            "options": [
+              "accent",
+              "canyon",
+              "habitat",
+              "barrier"
+            ],
+            "correct": 0,
+            "explanation": "accent = giọng điệu.",
+            "id": "anh9-review-3-mcq-8"
+          },
+          {
+            "question": "We bought souvenirs at the local _____ shop near the harbour.",
+            "options": [
+              "souvenir",
+              "counsellor",
+              "nuclear",
+              "extended"
+            ],
+            "correct": 0,
+            "explanation": "souvenir shop.",
+            "id": "anh9-review-3-mcq-9"
+          },
+          {
+            "question": "She is _____ in both Vietnamese and English.",
+            "options": [
+              "bilingual",
+              "monolingual",
+              "bare",
+              "stressed"
+            ],
+            "correct": 0,
+            "explanation": "bilingual = song ngữ.",
+            "id": "anh9-review-3-mcq-10"
+          },
+          {
+            "type": "msq",
+            "question": "Which of the following are relative pronouns?",
+            "options": [
+              "who",
+              "because",
+              "which",
+              "although"
+            ],
+            "correct": [
+              0,
+              2
+            ],
+            "explanation": "Who và Which là đại từ quan hệ.",
+            "id": "anh9-review-3-msq-1"
+          },
+          {
+            "type": "msq",
+            "question": "Which compound nouns are related to tourism?",
+            "options": [
+              "tour guide",
+              "thatched house",
+              "package tour",
+              "generation gap"
+            ],
+            "correct": [
+              0,
+              2
+            ],
+            "explanation": "Tour guide và Package tour liên quan đến du lịch.",
+            "id": "anh9-review-3-msq-2"
+          },
+          {
+            "id": "anh9-review-3-match",
+            "type": "matching",
+            "question": "Ghép cụm từ / cấu trúc tiếng Anh (cột A) với nghĩa tiếng Việt tương ứng (cột B):",
+            "pairs": [
+              {
+                "left": "who",
+                "right": "thay thế cho người (chủ ngữ)"
+              },
+              {
+                "left": "which",
+                "right": "thay thế cho vật/sự việc"
+              },
+              {
+                "left": "where",
+                "right": "thay thế cho nơi chốn"
+              },
+              {
+                "left": "when",
+                "right": "thay thế cho thời gian"
+              },
+              {
+                "left": "whose",
+                "right": "chỉ mối quan hệ sở hữu"
+              }
+            ],
+            "explanation": "Ghép đúng cặp từ vựng và cấu trúc theo bài đã học."
+          },
+          {
+            "type": "sa",
+            "question": "She asked me _____ I knew the answer. (if/what)",
+            "correct": "if",
+            "explanation": "Reported Yes/No question dùng 'if'.",
+            "id": "anh9-review-3-sa-1"
+          },
+          {
+            "type": "sa",
+            "question": "Vietnamese is my _____ tongue. (mother/official)",
+            "correct": "mother",
+            "explanation": "mother tongue = tiếng mẹ đẻ.",
+            "id": "anh9-review-3-sa-2"
+          }
+        ],
         "exercises": [
           {
-            "id": "mcq1",
-            "type": "mcq",
-            "question": "\"Do you like mountains?\" → He asked me ______ I liked mountains.",
-            "options": ["that", "if", "what", "where"],
-            "correct": 1,
-            "explanation": "Yes/No question → if/whether"
+            "id": "anh9-review-3-rd",
+            "type": "reading",
+            "passage": "Tourism and global communication have transformed how people explore natural wonders and learn languages. Ha Long Bay, which was recognized by UNESCO in 1994, attracts millions of international tourists every year. Tourists who visit the bay often take package tours managed by local travel agents. Because English is spoken as a global language by over 1.5 billion people, tour guides who are fluent in English can easily communicate with visitors from different countries, promoting both sustainable tourism and cultural understanding.",
+            "questions": [
+              {
+                "question": "When was Ha Long Bay recognized by UNESCO as a World Heritage Site?",
+                "options": [
+                  "In 1994",
+                  "In 2005",
+                  "In 1980",
+                  "In 2020"
+                ],
+                "correct": 0,
+                "explanation": "Đoạn văn nêu: 'Ha Long Bay, which was recognized by UNESCO in 1994...'"
+              },
+              {
+                "question": "Why are English-fluent tour guides essential in international tourism?",
+                "options": [
+                  "Because they can easily communicate with visitors from different countries",
+                  "Because they design solar panels",
+                  "Because they drive buses",
+                  "Because they print tickets"
+                ],
+                "correct": 0,
+                "explanation": "Đoạn văn nêu: 'tour guides who are fluent in English can easily communicate with visitors from different countries.'"
+              }
+            ]
           },
           {
-            "id": "mcq2",
-            "type": "mcq",
-            "question": "\"Will you go there?\" → She asked me if I ______ there.",
-            "options": ["will go", "would go", "go", "went"],
-            "correct": 1,
-            "explanation": "Will you go → I would go"
-          },
-          {
-            "id": "mcq3",
-            "type": "mcq",
-            "question": "\"Can you see the waterfall?\" → He asked me if I ______ the waterfall.",
-            "options": ["can see", "could see", "see", "saw"],
-            "correct": 1,
-            "explanation": "Can you see → I could see"
-          },
-          {
-            "id": "mcq4",
-            "type": "mcq",
-            "question": "\"Did you climb the mountain?\" → He asked me if I ______ the mountain.",
-            "options": ["climb", "climbed", "had climbed", "have climbed"],
-            "correct": 2,
-            "explanation": "Did you climb → I had climbed"
-          },
-          {
-            "id": "mcq5",
-            "type": "mcq",
-            "question": "The tourist ______ visited us was friendly.",
-            "options": ["who", "which", "where", "when"],
+            "question": "\"Do you want to see the waterfall?\" ➜ The guide asked us _____.",
+            "options": [
+              "if we wanted to see the waterfall",
+              "did we want to see the waterfall",
+              "whether do we want to see",
+              "if we want to see"
+            ],
             "correct": 0,
-            "explanation": "who thay thế cho người"
+            "explanation": "Reported Yes/No: if we wanted.",
+            "id": "anh9-review-3-mcq-1"
           },
           {
-            "id": "mcq6",
-            "type": "mcq",
-            "question": "The hotel ______ we stayed at was nice.",
-            "options": ["who", "which", "where", "whose"],
-            "correct": 1,
-            "explanation": "which thay thế cho vật"
-          },
-          {
-            "id": "mcq7",
-            "type": "mcq",
-            "question": "The tourist ______ bag was lost is upset.",
-            "options": ["who", "which", "whose", "where"],
-            "correct": 2,
-            "explanation": "whose = sở hữu"
-          },
-          {
-            "id": "mcq8",
-            "type": "mcq",
-            "question": "The city ______ I was born is beautiful.",
-            "options": ["who", "which", "whose", "where"],
-            "correct": 3,
-            "explanation": "where = nơi chốn"
-          },
-          {
-            "id": "mcq9",
-            "type": "mcq",
-            "question": "It's the best hotel ______ I've ever stayed at.",
-            "options": ["who", "which", "that", "where"],
-            "correct": 2,
-            "explanation": "Sau so sánh nhất → dùng that"
-          },
-          {
-            "id": "mcq10",
-            "type": "mcq",
-            "question": "The man ______ speaks English is a teacher.",
-            "options": ["who", "which", "whose", "where"],
+            "question": "The resort _____ we spent our vacation had a breathtaking sea view.",
+            "options": [
+              "where",
+              "who",
+              "which",
+              "whose"
+            ],
             "correct": 0,
-            "explanation": "who thay thế cho người (chủ ngữ)"
+            "explanation": "Chỉ nơi chốn: where.",
+            "id": "anh9-review-3-mcq-2"
           },
           {
-            "id": "mcq11",
-            "type": "mcq",
-            "question": "The book ______ I read was interesting.",
-            "options": ["who", "which", "whose", "when"],
-            "correct": 1,
-            "explanation": "which thay thế cho vật (tân ngữ)"
+            "question": "We booked a 5-day _____ tour to explore Phong Nha Cave.",
+            "options": [
+              "package",
+              "bare",
+              "thatched",
+              "extended"
+            ],
+            "correct": 0,
+            "explanation": "package tour = tour trọn gói.",
+            "id": "anh9-review-3-mcq-3"
           },
           {
-            "id": "mcq12",
-            "type": "mcq",
-            "question": "The student ______ English is good will win.",
-            "options": ["who", "which", "whose", "where"],
-            "correct": 2,
-            "explanation": "whose = sở hữu"
+            "question": "English is an _____ language in Singapore and India.",
+            "options": [
+              "official",
+              "unofficial",
+              "ancient",
+              "informal"
+            ],
+            "correct": 0,
+            "explanation": "official language = ngôn ngữ chính thức.",
+            "id": "anh9-review-3-mcq-4"
           },
           {
-            "id": "mcq13",
-            "type": "mcq",
-            "question": "The man who speaks English → The man ______ English.",
-            "options": ["speak", "speaks", "speaking", "spoken"],
-            "correct": 2,
-            "explanation": "Rút gọn: who speaks → speaking"
+            "question": "The tourist _____ luggage was lost called the hotel receptionist.",
+            "options": [
+              "whose",
+              "who",
+              "which",
+              "where"
+            ],
+            "correct": 0,
+            "explanation": "Chỉ sở hữu: whose.",
+            "id": "anh9-review-3-mcq-5"
           },
           {
-            "id": "mcq14",
-            "type": "mcq",
-            "question": "The book which was written by him → The book ______ by him.",
-            "options": ["write", "writes", "writing", "written"],
-            "correct": 3,
-            "explanation": "Rút gọn: which was written → written"
+            "question": "Nam asked me if I _____ visited Mount Everest before.",
+            "options": [
+              "had",
+              "have",
+              "will have",
+              "would"
+            ],
+            "correct": 0,
+            "explanation": "Past Perfect: had visited.",
+            "id": "anh9-review-3-mcq-6"
           },
           {
-            "id": "mcq15",
-            "type": "mcq",
-            "question": "The first person who came → The first person ______.",
-            "options": ["come", "comes", "coming", "to come"],
-            "correct": 3,
-            "explanation": "Rút gọn: who came → to come"
+            "question": "The woman _____ recommended this eco-tour is a travel blogger.",
+            "options": [
+              "who",
+              "which",
+              "where",
+              "whose"
+            ],
+            "correct": 0,
+            "explanation": "who thay cho người.",
+            "id": "anh9-review-3-mcq-7"
           },
           {
-            "id": "mcq16",
-            "type": "mcq",
-            "question": "\"Are you here now?\" → He asked me if I was ______ ______.",
-            "options": ["here now", "there then", "here then", "there now"],
-            "correct": 1,
-            "explanation": "here → there; now → then"
+            "question": "He speaks English with an Australian _____.",
+            "options": [
+              "accent",
+              "canyon",
+              "habitat",
+              "barrier"
+            ],
+            "correct": 0,
+            "explanation": "accent = giọng điệu.",
+            "id": "anh9-review-3-mcq-8"
           },
           {
-            "id": "mcq17",
-            "type": "mcq",
-            "question": "Everything ______ he said was true.",
-            "options": ["who", "which", "that", "where"],
-            "correct": 2,
-            "explanation": "Sau everything → dùng that"
+            "question": "We bought souvenirs at the local _____ shop near the harbour.",
+            "options": [
+              "souvenir",
+              "counsellor",
+              "nuclear",
+              "extended"
+            ],
+            "correct": 0,
+            "explanation": "souvenir shop.",
+            "id": "anh9-review-3-mcq-9"
           },
           {
-            "id": "mcq18",
-            "type": "mcq",
-            "question": "The country ______ English is spoken is the UK.",
-            "options": ["who", "which", "whose", "where"],
-            "correct": 3,
-            "explanation": "where = nơi chốn"
+            "question": "She is _____ in both Vietnamese and English.",
+            "options": [
+              "bilingual",
+              "monolingual",
+              "bare",
+              "stressed"
+            ],
+            "correct": 0,
+            "explanation": "bilingual = song ngữ.",
+            "id": "anh9-review-3-mcq-10"
           },
           {
-            "id": "mcq19",
-            "type": "mcq",
-            "question": "The woman ______ I met speaks three languages.",
-            "options": ["who", "whom", "which", "where"],
-            "correct": 1,
-            "explanation": "whom thay thế cho người (tân ngữ)"
-          },
-          {
-            "id": "mcq20",
-            "type": "mcq",
-            "question": "\"Did you visit the cave?\" → He asked if I ______ the cave.",
-            "options": ["visit", "visited", "had visited", "have visited"],
-            "correct": 2,
-            "explanation": "Did you visit → I had visited"
-          },
-          {
-            "id": "msq1",
             "type": "msq",
-            "question": "Which are correct reported Yes/No questions? (Select all that apply)",
-            "options": ["He asked if I liked mountains.", "She asked whether I was visiting.", "He asked if did I go.", "She asked if I could help."],
-            "correct": [0, 1, 3],
-            "explanation": "Đúng: if I liked, whether I was visiting, if I could. Sai: if did I go (không đảo)"
+            "question": "Which of the following are relative pronouns?",
+            "options": [
+              "who",
+              "because",
+              "which",
+              "although"
+            ],
+            "correct": [
+              0,
+              2
+            ],
+            "explanation": "Who và Which là đại từ quan hệ.",
+            "id": "anh9-review-3-msq-1"
           },
           {
-            "id": "msq2",
             "type": "msq",
-            "question": "Which relative pronouns can replace people? (Select all that apply)",
-            "options": ["who", "which", "whom", "that"],
-            "correct": [0, 2, 3],
-            "explanation": "Đúng: who, whom, that (cho người). Sai: which (cho vật)"
+            "question": "Which compound nouns are related to tourism?",
+            "options": [
+              "tour guide",
+              "thatched house",
+              "package tour",
+              "generation gap"
+            ],
+            "correct": [
+              0,
+              2
+            ],
+            "explanation": "Tour guide và Package tour liên quan đến du lịch.",
+            "id": "anh9-review-3-msq-2"
           },
           {
-            "id": "msq3",
-            "type": "msq",
-            "question": "Which are defining relative clauses? (Select all that apply)",
-            "options": ["The man who speaks English is a teacher.", "My brother, who lives in Hanoi, is a teacher.", "The book that I read was good.", "London, which is in England, is big."],
-            "correct": [0, 2],
-            "explanation": "Đúng: không có dấu phẩy (xác định). Sai: có dấu phẩy (không xác định)"
+            "id": "anh9-review-3-match",
+            "type": "matching",
+            "question": "Ghép cụm từ / cấu trúc tiếng Anh (cột A) với nghĩa tiếng Việt tương ứng (cột B):",
+            "pairs": [
+              {
+                "left": "who",
+                "right": "thay thế cho người (chủ ngữ)"
+              },
+              {
+                "left": "which",
+                "right": "thay thế cho vật/sự việc"
+              },
+              {
+                "left": "where",
+                "right": "thay thế cho nơi chốn"
+              },
+              {
+                "left": "when",
+                "right": "thay thế cho thời gian"
+              },
+              {
+                "left": "whose",
+                "right": "chỉ mối quan hệ sở hữu"
+              }
+            ],
+            "explanation": "Ghép đúng cặp từ vựng và cấu trúc theo bài đã học."
           },
           {
-            "id": "sa1",
             "type": "sa",
-            "question": "Transform: \"Do you like mountains?\" → He asked me ______.",
-            "correct": "if/whether I liked mountains / if I liked mountains / whether I liked mountains",
-            "explanation": "Do you like → if/whether I liked"
+            "question": "She asked me _____ I knew the answer. (if/what)",
+            "correct": "if",
+            "explanation": "Reported Yes/No question dùng 'if'.",
+            "id": "anh9-review-3-sa-1"
           },
           {
-            "id": "sa2",
             "type": "sa",
-            "question": "Fill in: The tourist ______ visited us was friendly.",
-            "correct": "who / that / who/that",
-            "explanation": "who/that thay thế cho người"
-          },
-          {
-            "id": "sa3",
-            "type": "sa",
-            "question": "Fill in: The man ______ speaks English is a teacher.",
-            "correct": "who / that / who/that",
-            "explanation": "who/that thay thế cho người (chủ ngữ)"
-          },
-          {
-            "id": "sa4",
-            "type": "sa",
-            "question": "Reduce: The man who speaks English → The man ______.",
-            "correct": "speaking English",
-            "explanation": "Rút gọn: who speaks → speaking"
-          },
-          {
-            "id": "essay1",
-            "type": "essay",
-            "question": "Rearrange: asked / He / me / if / liked / I / mountains / . / tourist / The / who / visited / us / was / friendly / .",
-            "sample_answer": "He asked me if I liked mountains. The tourist who visited us was friendly.",
-            "explanation": "Sắp xếp: reported question với if; relative clause với who"
-          },
-          {
-            "id": "essay2",
-            "type": "essay",
-            "question": "Transform: \"Can you speak English?\" → She asked me ______.",
-            "sample_answer": "She asked me if/whether I could speak English.",
-            "explanation": "Biến đổi: Can you speak → if/whether I could speak"
-          },
-          {
-            "id": "essay3",
-            "type": "essay",
-            "question": "Combine: The man is a teacher. The man speaks English. → The man ______.",
-            "sample_answer": "The man who/that speaks English is a teacher.",
-            "explanation": "Kết hợp: dùng who/that thay thế cho 'the man'"
-          },
-          {
-            "id": "essay4",
-            "type": "essay",
-            "question": "Rearrange and reduce: man / The / who / speaks / English / → / man / The / ______ / English / . / book / The / which / was / written / → / book / The / ______ / .",
-            "sample_answer": "The man who speaks English → The man speaking English. The book which was written → The book written.",
-            "explanation": "Rút gọn: who speaks → speaking; which was written → written"
-          },
-          {
-            "id": "essay5",
-            "type": "essay",
-            "question": "Combine all grammar: \"Do you like natural wonders?\" He asked me. The place is beautiful. I visited the place. The tourist speaks English. → Transform the question and combine the sentences using relative clauses.",
-            "sample_answer": "He asked me if/whether I liked natural wonders. The place (which/that) I visited is beautiful. The tourist who/that speaks English...",
-            "explanation": "Kết hợp: reported question (if/whether I liked) + relative clauses (which/that I visited, who/that speaks)"
+            "question": "Vietnamese is my _____ tongue. (mother/official)",
+            "correct": "mother",
+            "explanation": "mother tongue = tiếng mẹ đẻ.",
+            "id": "anh9-review-3-sa-2"
           }
         ]
       }

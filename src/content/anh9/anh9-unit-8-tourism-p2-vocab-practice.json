@@ -1,185 +1,30 @@
 {
   "content": {
+    "practice_heading": "Luyện tập từ vựng Unit 8",
+    "exercises_heading": "Bài tập tự luyện",
     "theory": {
-      "title": "Luyện tập từ vựng Unit 8",
+      "title": "Luyện tập Từ vựng - Tourism",
       "sections": [
         {
-          "heading": "Practice 1: Match the words with their meanings",
-          "content": "<p>Nối từ vựng với nghĩa tiếng Việt tương ứng.</p><div class='bg-yellow-50 dark:bg-yellow-900/20 border-l-4 border-yellow-400 p-4 rounded'><p class='text-sm'><strong>tourist</strong> - khách du lịch<br><strong>destination</strong> - điểm đến<br><strong>itinerary</strong> - lịch trình<br><strong>accommodation</strong> - chỗ ở<br><strong>sightseeing</strong> - tham quan<br><strong>excursion</strong> - chuyến đi ngắn<br><strong>reservation</strong> - đặt trước<br><strong>landmark</strong> - địa danh nổi bật</p></div>"
-        },
-        {
-          "heading": "Practice 2: Complete the sentences",
-          "content": "<p>Điền từ thích hợp vào chỗ trống.</p><ol class='list-decimal pl-5 space-y-2'><li>A __________ is a person who travels to different places for pleasure.</li><li>We made a __________ for a double room at the hotel.</li><li>The __________ for our trip includes Ha Noi, Da Nang, and HCMC.</li><li>Ha Long Bay is a popular tourist __________ in Viet Nam.</li><li>Many tourists enjoy __________ when they visit ancient temples.</li></ol><p><strong>Đáp án:</strong> (1) tourist, (2) reservation, (3) itinerary, (4) destination, (5) sightseeing</p>"
-        },
-        {
-          "heading": "Practice 3: Word stress",
-          "content": "<p><strong>Quy tắc:</strong> Các từ kết thúc bằng <strong>-tion, -ic, -ity, -ial</strong> thường có trọng âm rơi vào âm tiết liền trước hậu tố.</p><table class='w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-gray-100 dark:bg-gray-800'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Word</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Stress</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>destination</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>des.ti.<strong>NA</strong>tion</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>attraction</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>at.<strong>TRAC</strong>tion</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>photography</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>pho.<strong>TOG</strong>raphy</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>accommodation</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>a.ccom.mo.<strong>DA</strong>tion</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>itinerary</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>i.<strong>TI</strong>nerary</td></tr></tbody></table>"
+          "heading": "💡 Ôn tập từ vựng chủ đề Du lịch",
+          "content": "<div class='bg-purple-50 dark:bg-purple-900/20 border border-purple-200 dark:border-purple-700 p-4 rounded-xl mb-4 text-sm text-purple-800 dark:text-purple-300'><p><strong>Các từ/cụm từ cần nhớ:</strong> package tour (tour trọn gói), itinerary (lịch trình), sustainable tourism (du lịch bền vững), travel agent (đại lý lữ hành), tour guide (hướng dẫn viên), destination (điểm đến).</p></div>"
         }
       ]
     },
     "practice": [
       {
         "type": "mcq",
-        "question": "The word 'destination' has stress on which syllable?",
-        "options": ["First", "Second", "Third", "Fourth"],
-        "correct": 2,
-        "explanation": "destination → des.ti.NA.tion, trọng âm rơi vào âm tiết thứ ba."
-      },
-      {
-        "type": "mcq",
-        "question": "Which word means 'đặt trước'?",
-        "options": ["reservation", "destination", "itinerary", "attraction"],
+        "question": "Our _____ explained the historic story of the ancient temple to us.",
+        "options": ["tour guide", "electrician", "garbage collector", "counsellor"],
         "correct": 0,
-        "explanation": "reservation = đặt trước (phòng, vé...)."
+        "explanation": "tour guide = hướng dẫn viên du lịch."
       },
       {
         "type": "mcq",
-        "question": "Which of these words has the stress on the second syllable?",
-        "options": ["destination", "attraction", "photography", "itinerary"],
-        "correct": 1,
-        "explanation": "attraction → at.TRAC.tion, trọng âm rơi vào âm tiết thứ hai."
-      },
-      {
-        "type": "mcq",
-        "question": "A 'guide' is a person who _____.",
-        "options": ["drives a taxi", "shows tourists around", "cooks food", "sells tickets"],
-        "correct": 1,
-        "explanation": "guide = hướng dẫn viên du lịch."
-      },
-      {
-        "type": "mcq",
-        "question": "What does 'transfer' mean in tourism?",
-        "options": ["xe đưa đón", "chuyến bay", "phòng nghỉ", "vé tham quan"],
+        "question": "Phu Quoc Island is one of the most famous beach _____ in Viet Nam.",
+        "options": ["destinations", "obstacles", "priorities", "delays"],
         "correct": 0,
-        "explanation": "transfer = dịch vụ đưa đón (sân bay ↔ khách sạn)."
-      },
-      {
-        "type": "mcq",
-        "question": "Words ending with '-tion' usually have stress on the _____ syllable from the end.",
-        "options": ["first", "second", "third", "last"],
-        "correct": 1,
-        "explanation": "Hậu tố -tion: trọng âm rơi vào âm tiết liền trước nó (second from the end)."
-      },
-      {
-        "type": "mcq",
-        "question": "Which word means 'khởi hành'?",
-        "options": ["departure", "arrival", "transfer", "booking"],
-        "correct": 0,
-        "explanation": "departure = khởi hành (departure lounge, departure time)."
-      },
-      {
-        "type": "mcq",
-        "question": "Which word has the stress pattern oOo (weak-STRONG-weak)?",
-        "options": ["tourist", "hotel", "travel", "cruise"],
-        "correct": 1,
-        "explanation": "hotel → ho.TEL, trọng âm rơi vào âm tiết thứ hai."
-      },
-      {
-        "type": "mcq",
-        "question": "'Check-in' is the process of _____.",
-        "options": ["paying the bill", "registering at a hotel", "leaving the hotel", "booking a tour"],
-        "correct": 1,
-        "explanation": "check-in = làm thủ tục nhận phòng (khách sạn) / làm thủ tục (sân bay)."
-      },
-      {
-        "type": "mcq",
-        "question": "The word 'photography' has stress on which syllable?",
-        "options": ["First", "Second", "Third", "Fourth"],
-        "correct": 1,
-        "explanation": "photography → pho.TOG.ra.phy, trọng âm rơi vào âm tiết thứ hai."
-      }
-    ],
-    "exercises": [
-      {
-        "id": "vp-mcq1",
-        "type": "mcq",
-        "question": "A _____ is a person who travels to different places for pleasure.",
-        "options": [
-          "guide",
-          "tourist",
-          "driver",
-          "pilot"
-        ],
-        "correct": 1,
-        "explanation": "tourist = khách du lịch."
-      },
-      {
-        "id": "vp-mcq2",
-        "type": "mcq",
-        "question": "We made a _____ for a double room at the hotel.",
-        "options": [
-          "tour",
-          "booking",
-          "reservation",
-          "ticket"
-        ],
-        "correct": 2,
-        "explanation": "reservation = đặt trước phòng."
-      },
-      {
-        "id": "vp-mcq3",
-        "type": "mcq",
-        "question": "The _____ for our trip includes Ha Noi, Da Nang, and HCMC.",
-        "options": [
-          "itinerary",
-          "schedule",
-          "timetable",
-          "calendar"
-        ],
-        "correct": 0,
-        "explanation": "itinerary = lịch trình chuyến đi."
-      },
-      {
-        "id": "vp-mcq4",
-        "type": "mcq",
-        "question": "Ha Long Bay is a popular tourist _____ in Viet Nam.",
-        "options": [
-          "goal",
-          "destination",
-          "end",
-          "place"
-        ],
-        "correct": 1,
-        "explanation": "destination = điểm đến."
-      },
-      {
-        "id": "vp-mcq5",
-        "type": "mcq",
-        "question": "Which word means 'chỗ ở'?",
-        "options": [
-          "transportation",
-          "accommodation",
-          "destination",
-          "attraction"
-        ],
-        "correct": 1,
-        "explanation": "accommodation = chỗ ở."
-      },
-      {
-        "id": "vp-mcq6",
-        "type": "mcq",
-        "question": "A _____ takes people from the airport to the hotel.",
-        "options": [
-          "transfer",
-          "flight",
-          "cruise",
-          "ferry"
-        ],
-        "correct": 0,
-        "explanation": "transfer = xe đưa đón."
-      },
-      {
-        "id": "vp-mcq7",
-        "type": "mcq",
-        "question": "Welcoming guests and giving them their room key is called _____.",
-        "options": [
-          "check-out",
-          "check-in",
-          "booking",
-          "reservation"
-        ],
-        "correct": 1,
-        "explanation": "check-in = nhận phòng."
+        "explanation": "beach destinations = điểm đến du lịch biển."
       }
     ]
   }

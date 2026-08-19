@@ -1,155 +1,30 @@
 {
   "content": {
+    "practice_heading": "Luyện tập Ôn tập Looking Back",
+    "exercises_heading": "Tự luyện Ôn tập",
     "theory": {
-      "title": "Looking Back: Unit 5 Review",
+      "title": "Looking Back - Unit 5 Review",
       "sections": [
         {
-          "heading": "1. Vocabulary Review",
-          "content": "<p><strong>Complete the sentences with the correct words from the box:</strong></p><div class='bg-blue-50 dark:bg-blue-900/20 p-4 rounded-lg'><p class='font-semibold'>experience, adventure, explore, memorable, unforgettable, challenging, rewarding, discover</p></div><ol class='list-decimal pl-5 space-y-2 mt-3'><li>Traveling to a new country is a great __________.</li><li>We went on an __________ in the mountains.</li><li>I want to __________ the old city.</li><li>The trip was __________ - I will never forget it.</li><li>Learning a new language is __________ but __________.</li></ol>"
-        },
-        {
-          "heading": "2. Grammar Review",
-          "content": "<p><strong>Complete the sentences with the present perfect form of the verbs in brackets:</strong></p><ol class='list-decimal pl-5 space-y-2'><li>I __________ (be) to Ha Long Bay three times.</li><li>She __________ (never/eat) Korean food.</li><li>They __________ (just/arrive) home.</li><li>He __________ (already/finish) his homework.</li><li>We __________ (live) here since 2015.</li></ol>"
+          "heading": "Tổng ôn tập Unit 5: Our Experiences",
+          "content": "<div class='bg-purple-50 dark:bg-purple-900/20 border border-purple-200 dark:border-purple-700 p-4 rounded-xl text-sm leading-relaxed space-y-2'><p><strong>1. Từ vựng:</strong> experience, eco-tour, accomplishment, obstacle, unforgettable, landmark, expedition.</p><p><strong>2. Ngữ pháp:</strong> Present Perfect (have/has + V3/ed) với ever, never, just, already, yet, for, since & Present Perfect vs Past Simple.</p><p><strong>3. Giao tiếp:</strong> Asking about and sharing personal experiences (Have you ever...?).</p></div>"
         }
       ]
     },
     "practice": [
       {
         "type": "mcq",
-        "question": "Traveling to a new country is a great _____.",
-        "options": ["adventure", "experience", "trip", "journey"],
-        "correct": 1,
-        "explanation": "experience = trải nghiệm."
-      },
-      {
-        "type": "mcq",
-        "question": "I _____ to Ha Long Bay three times.",
-        "options": ["go", "went", "have been", "was"],
-        "correct": 2,
-        "explanation": "have been = đã từng đến."
-      },
-      {
-        "type": "mcq",
-        "question": "She _____ never eaten Korean food.",
-        "options": ["do", "did", "have", "has"],
-        "correct": 3,
-        "explanation": "has + never + V3."
-      },
-      {
-        "type": "mcq",
-        "question": "They have _____ arrived home.",
-        "options": ["just", "yet", "ever", "never"],
+        "question": "Have you ever _____ an ancient cave before?",
+        "options": ["explored", "explore", "exploring", "explores"],
         "correct": 0,
-        "explanation": "just = vừa mới."
+        "explanation": "Cấu trúc Have you ever + V3 ➜ 'explored'."
       },
       {
         "type": "mcq",
-        "question": "We have lived here _____ 2015.",
-        "options": ["for", "since", "yet", "ago"],
-        "correct": 1,
-        "explanation": "since + mốc thời gian."
-      },
-      {
-        "type": "mcq",
-        "question": "A thrilling and exciting experience is called an _____.",
-        "options": ["adventure", "experience", "trip", "journey"],
+        "question": "She _____ a gold medal in the regional swimming competition last month.",
+        "options": ["won", "has won", "win", "wins"],
         "correct": 0,
-        "explanation": "adventure = cuộc phiêu lưu."
-      },
-      {
-        "type": "mcq",
-        "question": "He has _____ finished his homework.",
-        "options": ["already", "yet", "ever", "never"],
-        "correct": 0,
-        "explanation": "already = đã...rồi."
-      },
-      {
-        "type": "mcq",
-        "question": "The word 'discover' means _____.",
-        "options": ["phát hiện", "mất", "quên", "giấu"],
-        "correct": 0,
-        "explanation": "discover = phát hiện."
-      },
-      {
-        "type": "mcq",
-        "question": "Learning a new language is _____ but rewarding.",
-        "options": ["challenging", "easy", "boring", "simple"],
-        "correct": 0,
-        "explanation": "challenging = đầy thử thách."
-      },
-      {
-        "type": "mcq",
-        "question": "They have been friends _____ 10 years.",
-        "options": ["for", "since", "yet", "ago"],
-        "correct": 0,
-        "explanation": "for + khoảng thời gian (10 years)."
-      }
-    ],
-    "exercises": [
-      {
-        "id": "lb-mcq1",
-        "type": "mcq",
-        "question": "Traveling to a new country is a great _____.",
-        "options": [
-          "adventure",
-          "experience",
-          "trip",
-          "journey"
-        ],
-        "correct": 1,
-        "explanation": "'Experience' = trải nghiệm, phù hợp nhất."
-      },
-      {
-        "id": "lb-mcq2",
-        "type": "mcq",
-        "question": "I ______ to Ha Long Bay three times.",
-        "options": [
-          "go",
-          "went",
-          "have been",
-          "was"
-        ],
-        "correct": 2,
-        "explanation": "'Have been' = đã từng đến (present perfect)."
-      },
-      {
-        "id": "lb-mcq3",
-        "type": "mcq",
-        "question": "She ______ never eaten Korean food.",
-        "options": [
-          "do",
-          "did",
-          "have",
-          "has"
-        ],
-        "correct": 3,
-        "explanation": "'Has' + never + V3 (chủ ngữ số ít)."
-      },
-      {
-        "id": "lb-mcq4",
-        "type": "mcq",
-        "question": "They have ______ arrived home.",
-        "options": [
-          "just",
-          "yet",
-          "ever",
-          "never"
-        ],
-        "correct": 0,
-        "explanation": "'Just' = vừa mới."
-      },
-      {
-        "id": "lb-mcq5",
-        "type": "mcq",
-        "question": "We have lived here ______ 2015.",
-        "options": [
-          "for",
-          "since",
-          "yet",
-          "ago"
-        ],
-        "correct": 1,
-        "explanation": "'Since' + mốc thời gian (2015)."
+        "explanation": "Có mốc thời gian cụ thể trong quá khứ ('last month') ➜ Quá khứ đơn: 'won'."
       }
     ]
   }

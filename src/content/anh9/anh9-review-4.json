@@ -8,339 +8,610 @@
       "slug": "review-4-units-10-11-12",
       "chapter": "Review 4 (Units 10 - 11 - 12)",
       "chapter_id": "A9",
-      "lesson_id": 40,
-      "description": "Review of Units 10, 11, and 12 covering Planet Earth, electronic devices, and career choices.",
+      "lesson_id": 16,
+      "description": "Review of Units 10, 11, and 12 covering planet Earth, electronic devices, and career choices.",
       "duration_minutes": 90,
       "difficulty_level": "medium",
       "is_published": true,
-      "thumbnail_url": "https://images.unsplash.com/photo-1614730321146-b6fa6a46bcb4?q=80&w=2674&auto=format&fit=crop",
+      "thumbnail_url": "https://images.unsplash.com/photo-1614728894747-a83421e2b9c9?q=80&w=2670&auto=format&fit=crop",
       "question_types": [
         {
-          "id": "review-4",
-          "name": "Review 4 Comprehensive",
-          "slug": "review-4-comprehensive",
+          "id": "anh9-review-4",
+          "name": "Review 4 (Units 10 - 11 - 12) Comprehensive",
+          "slug": "review-4-units-10-11-12-comprehensive",
           "difficulty": "medium"
         }
       ],
       "content": {
+        "practice_heading": "Thực hành bài tập tổng hợp - Review 4 (Units 10 - 11 - 12)",
+        "exercises_heading": "Bài tập tự luyện",
         "theory": {
-          "title": "Review 4 (Units 10 - 11 - 12)",
+          "title": "Review 4 (Units 10 - 11 - 12): Planet Earth, Devices, Career Choices",
           "sections": [
             {
-              "heading": "1. Language - Vocabulary",
-              "content": "<h3>Unit 10: Planet Earth</h3><p><strong>Key vocabulary:</strong> planet, Earth, atmosphere, climate, pollution, global warming, deforestation, renewable energy, protect, conserve</p><h3>Unit 11: Electronic Devices</h3><p><strong>Key vocabulary:</strong> smartphone, tablet, laptop, battery, charger, download, upload, install, update, connect</p><h3>Unit 12: Career Choices</h3><p><strong>Key vocabulary:</strong> career, doctor, engineer, skill, degree, training, salary, promotion, job opportunity</p>"
-            },
-            {
-              "heading": "2. Language - Grammar",
-              "content": "<h3>Unit 10: Non-defining Relative Clauses</h3><p><strong>Structure:</strong> Có dấu phẩy, bổ sung thông tin, KHÔNG dùng 'that'</p><p>Ex: My brother, who lives in Hanoi, is a teacher.</p><h3>Unit 11: Suggest/Advise/Recommend</h3><p><strong>Structure 1:</strong> suggest/advise/recommend + V-ing</p><p><strong>Structure 2:</strong> suggest/advise/recommend + (that) + S + should + V</p><h3>Unit 12: Adverb Clauses</h3><p><strong>Concession:</strong> although + clause; despite + N/V-ing</p><p><strong>Result:</strong> so + adj/adv + that; such + (a/an) + adj + N + that</p><p><strong>Reason:</strong> because + clause; because of + N/V-ing</p>"
-            },
-            {
-              "heading": "3. Skills - Reading Passages",
-              "content": "<p><strong>Passage 1: Planet Earth and Technology</strong></p><p>The Earth, which is our planet, needs protection. Although pollution is a serious problem, we can solve it. I suggest using renewable energy. I suggest (that) we should reduce plastic waste.</p><p>My brother, who is an engineer, designs solar panels. Despite the challenges, he works so hard that he always succeeds. He chose this career because he loves the environment.</p><p><strong>Passage 2: Career and Devices</strong></p><p>I recommend studying hard. I recommend (that) you should choose a career you love. My friend, whose father is a doctor, wants to be a teacher. She is so dedicated that everyone admires her.</p><p>Although technology is useful, we should use it wisely. I advise limiting screen time. Because of electronic devices, communication is easier now.</p>"
-            },
-            {
-              "heading": "4. Skills - Practice",
-              "content": "<p><strong>Questions:</strong></p><ol class='list-decimal pl-5 space-y-2'><li>What does the Earth need?</li><li>What does the writer suggest?</li><li>Why did he choose this career?</li><li>What should we do with technology?</li></ol>"
+              "heading": "1. Language Focus - Key Grammar & Vocabulary Review",
+              "content": "\n  <div class='bg-purple-50 dark:bg-purple-900/20 border border-purple-200 dark:border-purple-700 p-5 rounded-2xl mb-4 text-sm leading-relaxed space-y-3'>\n    <p class='font-bold text-purple-800 dark:text-purple-300'>📚 Tóm tắt kiến thức Units 10 - 11 - 12:</p>\n    <ul class='list-disc pl-5 space-y-1.5'>\n      <li><strong>Unit 10 (Planet Earth):</strong> Relative clauses with prepositions (in which, on which, for whom...).</li>\n      <li><strong>Unit 11 (Electronic Devices):</strong> Passive Voice (am/is/are + V3, was/were + V3, have been + V3, modal + be + V3).</li>\n      <li><strong>Unit 12 (Career Choices):</strong> Reported Speech (Statements & Commands / Requests: told/asked someone to V).</li>\n    </ul>\n  </div>\n  <div class='fib-block mt-6 bg-purple-50 dark:bg-purple-900/20 border border-purple-200 dark:border-purple-700 rounded-xl p-5'>\n    <p class='font-bold text-purple-800 dark:text-purple-300 mb-3'>📝 Luyện tập trong khung xanh: Điền từ vào chỗ trống</p>\n    <div class='space-y-2 text-sm'>\n      <p>1. The planet on <input class='fib-input w-28 px-2 py-1 border-2 border-gray-300 dark:border-gray-600 rounded text-center mx-1 font-medium' data-ans='which'> we live is called Earth.</p>\n      <p>2. The new laptop <input class='fib-input w-36 px-2 py-1 border-2 border-gray-300 dark:border-gray-600 rounded text-center mx-1 font-medium' data-ans='was launched'> last month.</p>\n      <p>3. The manager told us <input class='fib-input w-28 px-2 py-1 border-2 border-gray-300 dark:border-gray-600 rounded text-center mx-1 font-medium' data-ans='to submit'> our resumes online.</p>\n    </div>\n    <button class='fib-check mt-4 bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-2 px-5 rounded-lg shadow transition-all'>Kiểm tra đáp án</button>\n    <div class='fib-feedback mt-3'></div>\n  </div>\n"
             }
           ]
         },
         "problemTypes": [
           {
             "id": "dang1",
-            "name": "Dạng 1: Non-defining Relative Clauses",
-            "method": "<p><strong>Phương pháp:</strong> Có dấu phẩy, KHÔNG dùng 'that'</p>",
+            "name": "Dạng 1: Prepositions in Relative Clauses (Giới từ trong mệnh đề quan hệ)",
+            "method": "<p><strong>Phương pháp:</strong> Giới từ + WHICH (cho vật) / WHOM (cho người).</p>",
             "examples": [
               {
-                "question": "My brother, ______ lives in Hanoi, is a teacher.",
-                "solution": "My brother, <strong>who</strong> lives in Hanoi, is a teacher.",
-                "explanation": "Non-defining: who (không dùng that)"
+                "question": "The Earth is the planet on ______ we live.",
+                "solution": "The Earth is the planet on <strong>which</strong> we live.",
+                "explanation": "on + which."
+              },
+              {
+                "question": "The scientist for ______ I worked is an expert.",
+                "solution": "The scientist for <strong>whom</strong> I worked is an expert.",
+                "explanation": "for + whom."
+              },
+              {
+                "question": "The national park in ______ rare birds live is protected.",
+                "solution": "The national park in <strong>which</strong> rare birds live is protected.",
+                "explanation": "in + which."
+              },
+              {
+                "question": "The manager to ______ she submitted her resume was impressed.",
+                "solution": "The manager to <strong>whom</strong> she submitted her resume was impressed.",
+                "explanation": "to + whom."
+              },
+              {
+                "question": "This is the app with ______ students learn AI.",
+                "solution": "This is the app with <strong>which</strong> students learn AI.",
+                "explanation": "with + which."
               }
             ]
           },
           {
             "id": "dang2",
-            "name": "Dạng 2: Suggest/Advise/Recommend",
-            "method": "<p><strong>Phương pháp:</strong> + V-ing hoặc (that) + S + should + V</p>",
+            "name": "Dạng 2: Passive Voice (Thể bị động ở các thì & Modals)",
+            "method": "<p><strong>Phương pháp:</strong> S + be + V3/ed (Present: am/is/are; Past: was/were; Present perfect: have/has been; Modals: modal + be + V3).</p>",
             "examples": [
               {
-                "question": "I suggest ______ (buy) a new phone.",
-                "solution": "I suggest <strong>buying</strong> a new phone.",
-                "explanation": "suggest + V-ing"
+                "question": "Smartphones ______ (use) by millions every day.",
+                "solution": "Smartphones <strong>are used</strong> by millions every day.",
+                "explanation": "are used."
+              },
+              {
+                "question": "The new tablet ______ (launch) last week.",
+                "solution": "The new tablet <strong>was launched</strong> last week.",
+                "explanation": "was launched."
+              },
+              {
+                "question": "AI ______ (develop) rapidly in recent years.",
+                "solution": "AI <strong>has been developed</strong> rapidly in recent years.",
+                "explanation": "has been developed."
+              },
+              {
+                "question": "Trash must ______ (collect) daily.",
+                "solution": "Trash must <strong>be collected</strong> daily.",
+                "explanation": "must be collected."
+              },
+              {
+                "question": "Assignments will ______ (evaluate) tomorrow.",
+                "solution": "Assignments will <strong>be evaluated</strong> tomorrow.",
+                "explanation": "will be evaluated."
               }
             ]
           },
           {
             "id": "dang3",
-            "name": "Dạng 3: Concession/Result/Reason",
-            "method": "<p><strong>Phương pháp:</strong> although/despite, so...that, because/because of</p>",
+            "name": "Dạng 3: Reported Speech - Statements & Commands",
+            "method": "<p><strong>Phương pháp:</strong> Câu trần thuật (lùi thì); Câu mệnh lệnh (S + told/asked + O + to-V / not to-V).</p>",
             "examples": [
               {
-                "question": "______ he is young, he is talented.",
-                "solution": "<strong>Although</strong> he is young, he is talented.",
-                "explanation": "although + clause"
+                "question": "\"I am preparing my resume,\" Nam said. ➜ Nam said that he ______ his resume.",
+                "solution": "Nam said that he <strong>was preparing</strong> his resume.",
+                "explanation": "was preparing."
+              },
+              {
+                "question": "\"Turn off electronic devices,\" my mother told me. ➜ My mother told me ______ electronic devices.",
+                "solution": "My mother told me <strong>to turn off</strong> electronic devices.",
+                "explanation": "told me to turn off."
+              },
+              {
+                "question": "\"Do not waste electricity!\" the teacher told us. ➜ The teacher told us ______ electricity.",
+                "solution": "The teacher told us <strong>not to waste</strong> electricity.",
+                "explanation": "told us not to waste."
+              },
+              {
+                "question": "\"We have protected this ecosystem,\" ranger said. ➜ Ranger said they ______ that ecosystem.",
+                "solution": "Ranger said they <strong>had protected</strong> that ecosystem.",
+                "explanation": "had protected."
+              },
+              {
+                "question": "\"Submit applications online,\" manager asked. ➜ Manager asked candidates ______ applications online.",
+                "solution": "Manager asked candidates <strong>to submit</strong> applications online.",
+                "explanation": "asked to submit."
               }
             ]
           },
           {
             "id": "dang4",
-            "name": "Dạng 4: Kết hợp tất cả",
-            "method": "<p><strong>Phương pháp:</strong> Sử dụng tất cả cấu trúc</p>",
+            "name": "Dạng 4: Career & Environment Vocabulary",
+            "method": "<p><strong>Phương pháp:</strong> Từ vựng nghề nghiệp (occupation, resume, qualification) và môi trường (biodiversity, ecosystem, endangered species).</p>",
             "examples": [
               {
-                "question": "Kết hợp: My brother lives in Hanoi. He is a teacher. I suggest studying hard. Although it's difficult, he succeeds.",
-                "solution": "My brother, who lives in Hanoi, is a teacher. I suggest studying hard. Although it's difficult, he succeeds.",
-                "explanation": "Kết hợp: non-defining, suggest + V-ing, although"
+                "question": "Teaching is a rewarding ______ (nghề nghiệp).",
+                "solution": "Teaching is a rewarding <strong>occupation</strong>.",
+                "explanation": "occupation = nghề nghiệp."
+              },
+              {
+                "question": "Submit your ______ (sơ yếu lý lịch) to HR.",
+                "solution": "Submit your <strong>resume / CV</strong> to HR.",
+                "explanation": "resume = sơ yếu lý lịch."
+              },
+              {
+                "question": "Pandas are classified as an ______ (loài nguy cấp).",
+                "solution": "Pandas are classified as an <strong>endangered species</strong>.",
+                "explanation": "endangered species."
+              },
+              {
+                "question": "High academic ______ help candidates get jobs.",
+                "solution": "High academic <strong>qualifications</strong> help candidates get jobs.",
+                "explanation": "qualifications."
+              },
+              {
+                "question": "AI stands for Artificial ______.",
+                "solution": "AI stands for Artificial <strong>Intelligence</strong>.",
+                "explanation": "Artificial Intelligence."
               }
             ]
           }
         ],
+        "practice": [
+          {
+            "id": "anh9-review-4-rd",
+            "type": "reading",
+            "passage": "Technology and career opportunities in the 21st century are closely linked to environmental sustainability. Electronic devices powered by Artificial Intelligence (AI) are now used by scientists to monitor endangered species and protect forest ecosystems. As a result, new occupations such as environmental data analyst and green technology engineer are being created. Career advisors tell high school students to develop soft skills and technical qualifications so that they can adapt to future job markets.",
+            "questions": [
+              {
+                "question": "How are electronic devices powered by AI used by scientists?",
+                "options": [
+                  "To monitor endangered species and protect forest ecosystems",
+                  "To cook food in restaurants",
+                  "To manufacture cars",
+                  "To play video games"
+                ],
+                "correct": 0,
+                "explanation": "Đoạn văn ghi: 'used by scientists to monitor endangered species and protect forest ecosystems.'"
+              },
+              {
+                "question": "What do career advisors encourage high school students to develop?",
+                "options": [
+                  "Soft skills and technical qualifications",
+                  "Unhealthy sleeping habits",
+                  "Gaming skills",
+                  "Ancient crafts"
+                ],
+                "correct": 0,
+                "explanation": "Đoạn văn ghi: 'tell high school students to develop soft skills and technical qualifications.'"
+              }
+            ]
+          },
+          {
+            "question": "The Earth is the planet on _____ we live.",
+            "options": [
+              "which",
+              "whom",
+              "where",
+              "whose"
+            ],
+            "correct": 0,
+            "explanation": "on + which.",
+            "id": "anh9-review-4-mcq-1"
+          },
+          {
+            "question": "Smartphones _____ by millions of teenagers every day.",
+            "options": [
+              "are used",
+              "use",
+              "were using",
+              "used"
+            ],
+            "correct": 0,
+            "explanation": "Passive voice: are used.",
+            "id": "anh9-review-4-mcq-2"
+          },
+          {
+            "question": "My mother told me _____ my phone battery before going out.",
+            "options": [
+              "to recharge",
+              "recharging",
+              "recharge",
+              "recharged"
+            ],
+            "correct": 0,
+            "explanation": "told me + to V: to recharge.",
+            "id": "anh9-review-4-mcq-3"
+          },
+          {
+            "question": "Teaching is a noble _____ that requires patience.",
+            "options": [
+              "occupation",
+              "accent",
+              "itinerary",
+              "canyon"
+            ],
+            "correct": 0,
+            "explanation": "occupation = nghề nghiệp.",
+            "id": "anh9-review-4-mcq-4"
+          },
+          {
+            "question": "The scientist for _____ she works is an expert in AI.",
+            "options": [
+              "whom",
+              "which",
+              "where",
+              "whose"
+            ],
+            "correct": 0,
+            "explanation": "for + whom.",
+            "id": "anh9-review-4-mcq-5"
+          },
+          {
+            "question": "The new smart tablet _____ last month in Hanoi.",
+            "options": [
+              "was launched",
+              "launched",
+              "is launching",
+              "was launching"
+            ],
+            "correct": 0,
+            "explanation": "Past passive: was launched.",
+            "id": "anh9-review-4-mcq-6"
+          },
+          {
+            "question": "He said that he _____ preparing his resume for the interview.",
+            "options": [
+              "was",
+              "is",
+              "were",
+              "be"
+            ],
+            "correct": 0,
+            "explanation": "Lùi 'is' ➜ 'was'.",
+            "id": "anh9-review-4-mcq-7"
+          },
+          {
+            "question": "Tigers and pandas are classified as _____ species.",
+            "options": [
+              "endangered",
+              "official",
+              "bilingual",
+              "bare"
+            ],
+            "correct": 0,
+            "explanation": "endangered species = loài nguy cấp.",
+            "id": "anh9-review-4-mcq-8"
+          },
+          {
+            "question": "All assignments must _____ online before midnight.",
+            "options": [
+              "be submitted",
+              "submit",
+              "submitting",
+              "submitted"
+            ],
+            "correct": 0,
+            "explanation": "Modal passive: must be submitted.",
+            "id": "anh9-review-4-mcq-9"
+          },
+          {
+            "question": "The advisor asked the student _____ their personal passion.",
+            "options": [
+              "to follow",
+              "following",
+              "follow",
+              "followed"
+            ],
+            "correct": 0,
+            "explanation": "asked someone + to V: to follow.",
+            "id": "anh9-review-4-mcq-10"
+          },
+          {
+            "type": "msq",
+            "question": "Which of the following are passive voice structures?",
+            "options": [
+              "is + V3/ed",
+              "must + V-inf",
+              "was + V3/ed",
+              "have + V-inf"
+            ],
+            "correct": [
+              0,
+              2
+            ],
+            "explanation": "is + V3/ed và was + V3/ed là dạng bị động.",
+            "id": "anh9-review-4-msq-1"
+          },
+          {
+            "type": "msq",
+            "question": "Which prepositions can be placed before 'whom'?",
+            "options": [
+              "for",
+              "that",
+              "to",
+              "who"
+            ],
+            "correct": [
+              0,
+              2
+            ],
+            "explanation": "for whom, to whom là dạng giới từ + whom hợp lệ.",
+            "id": "anh9-review-4-msq-2"
+          },
+          {
+            "id": "anh9-review-4-match",
+            "type": "matching",
+            "question": "Ghép cụm từ / cấu trúc tiếng Anh (cột A) với nghĩa tiếng Việt tương ứng (cột B):",
+            "pairs": [
+              {
+                "left": "occupation",
+                "right": "nghề nghiệp"
+              },
+              {
+                "left": "resume",
+                "right": "sơ yếu lý lịch (CV)"
+              },
+              {
+                "left": "qualification",
+                "right": "trình độ, bằng cấp"
+              },
+              {
+                "left": "endangered species",
+                "right": "loài có nguy cơ tuyệt chủng"
+              },
+              {
+                "left": "artificial intelligence",
+                "right": "trí tuệ nhân tạo (AI)"
+              }
+            ],
+            "explanation": "Ghép đúng cặp từ vựng và cấu trúc theo bài đã học."
+          },
+          {
+            "type": "sa",
+            "question": "The forest in _____ rare animals live is strictly protected. (which/whom)",
+            "correct": "which",
+            "explanation": "in which (chỉ nơi chốn/vật).",
+            "id": "anh9-review-4-sa-1"
+          },
+          {
+            "type": "sa",
+            "question": "The teacher told the students _____ to waste electricity. (not/don't)",
+            "correct": "not",
+            "explanation": "told someone not to V.",
+            "id": "anh9-review-4-sa-2"
+          }
+        ],
         "exercises": [
           {
-            "id": "mcq1",
-            "type": "mcq",
-            "question": "My brother, ______ lives in Hanoi, is a teacher.",
-            "options": ["who", "which", "that", "where"],
+            "id": "anh9-review-4-rd",
+            "type": "reading",
+            "passage": "Technology and career opportunities in the 21st century are closely linked to environmental sustainability. Electronic devices powered by Artificial Intelligence (AI) are now used by scientists to monitor endangered species and protect forest ecosystems. As a result, new occupations such as environmental data analyst and green technology engineer are being created. Career advisors tell high school students to develop soft skills and technical qualifications so that they can adapt to future job markets.",
+            "questions": [
+              {
+                "question": "How are electronic devices powered by AI used by scientists?",
+                "options": [
+                  "To monitor endangered species and protect forest ecosystems",
+                  "To cook food in restaurants",
+                  "To manufacture cars",
+                  "To play video games"
+                ],
+                "correct": 0,
+                "explanation": "Đoạn văn ghi: 'used by scientists to monitor endangered species and protect forest ecosystems.'"
+              },
+              {
+                "question": "What do career advisors encourage high school students to develop?",
+                "options": [
+                  "Soft skills and technical qualifications",
+                  "Unhealthy sleeping habits",
+                  "Gaming skills",
+                  "Ancient crafts"
+                ],
+                "correct": 0,
+                "explanation": "Đoạn văn ghi: 'tell high school students to develop soft skills and technical qualifications.'"
+              }
+            ]
+          },
+          {
+            "question": "The Earth is the planet on _____ we live.",
+            "options": [
+              "which",
+              "whom",
+              "where",
+              "whose"
+            ],
             "correct": 0,
-            "explanation": "Non-defining: who (không dùng that)"
+            "explanation": "on + which.",
+            "id": "anh9-review-4-mcq-1"
           },
           {
-            "id": "mcq2",
-            "type": "mcq",
-            "question": "The Earth, ______ is our planet, needs protection.",
-            "options": ["who", "which", "that", "where"],
-            "correct": 1,
-            "explanation": "Non-defining: which"
-          },
-          {
-            "id": "mcq3",
-            "type": "mcq",
-            "question": "I suggest ______ a new phone.",
-            "options": ["buy", "to buy", "buying", "bought"],
-            "correct": 2,
-            "explanation": "suggest + V-ing"
-          },
-          {
-            "id": "mcq4",
-            "type": "mcq",
-            "question": "I suggest (that) you ______ buy a new phone.",
-            "options": ["can", "will", "should", "must"],
-            "correct": 2,
-            "explanation": "suggest + (that) + S + should + V"
-          },
-          {
-            "id": "mcq5",
-            "type": "mcq",
-            "question": "She advises ______ hard.",
-            "options": ["study", "to study", "studying", "studied"],
-            "correct": 2,
-            "explanation": "advise + V-ing"
-          },
-          {
-            "id": "mcq6",
-            "type": "mcq",
-            "question": "______ he is young, he is very talented.",
-            "options": ["Although", "Despite", "Because", "So"],
+            "question": "Smartphones _____ by millions of teenagers every day.",
+            "options": [
+              "are used",
+              "use",
+              "were using",
+              "used"
+            ],
             "correct": 0,
-            "explanation": "although + clause"
+            "explanation": "Passive voice: are used.",
+            "id": "anh9-review-4-mcq-2"
           },
           {
-            "id": "mcq7",
-            "type": "mcq",
-            "question": "______ the rain, we went out.",
-            "options": ["Although", "Despite", "Because", "So"],
-            "correct": 1,
-            "explanation": "despite + N"
-          },
-          {
-            "id": "mcq8",
-            "type": "mcq",
-            "question": "He is ______ smart that he can solve any problem.",
-            "options": ["so", "such", "very", "too"],
+            "question": "My mother told me _____ my phone battery before going out.",
+            "options": [
+              "to recharge",
+              "recharging",
+              "recharge",
+              "recharged"
+            ],
             "correct": 0,
-            "explanation": "so + adj + that"
+            "explanation": "told me + to V: to recharge.",
+            "id": "anh9-review-4-mcq-3"
           },
           {
-            "id": "mcq9",
-            "type": "mcq",
-            "question": "I chose this career ______ I love helping people.",
-            "options": ["although", "despite", "because", "so"],
-            "correct": 2,
-            "explanation": "because + clause"
-          },
-          {
-            "id": "mcq10",
-            "type": "mcq",
-            "question": "I was late ______ the traffic.",
-            "options": ["although", "despite", "because", "because of"],
-            "correct": 3,
-            "explanation": "because of + N"
-          },
-          {
-            "id": "mcq11",
-            "type": "mcq",
-            "question": "Vietnam, ______ I live, is beautiful.",
-            "options": ["who", "which", "that", "where"],
-            "correct": 3,
-            "explanation": "Non-defining: where"
-          },
-          {
-            "id": "mcq12",
-            "type": "mcq",
-            "question": "They recommend ______ the museum.",
-            "options": ["visit", "to visit", "visiting", "visited"],
-            "correct": 2,
-            "explanation": "recommend + V-ing"
-          },
-          {
-            "id": "mcq13",
-            "type": "mcq",
-            "question": "______ being tired, she continued working.",
-            "options": ["Although", "Despite", "Because", "So"],
-            "correct": 1,
-            "explanation": "despite + V-ing"
-          },
-          {
-            "id": "mcq14",
-            "type": "mcq",
-            "question": "It was ______ a difficult test that no one passed.",
-            "options": ["so", "such", "very", "too"],
-            "correct": 1,
-            "explanation": "such + a + adj + N + that"
-          },
-          {
-            "id": "mcq15",
-            "type": "mcq",
-            "question": "My friend, ______ father is a doctor, lives here.",
-            "options": ["who", "which", "whose", "where"],
-            "correct": 2,
-            "explanation": "Non-defining: whose"
-          },
-          {
-            "id": "mcq16",
-            "type": "mcq",
-            "question": "I advise (that) we ______ study hard.",
-            "options": ["can", "will", "should", "must"],
-            "correct": 2,
-            "explanation": "advise + (that) + S + should + V"
-          },
-          {
-            "id": "mcq17",
-            "type": "mcq",
-            "question": "______ he studied hard, he passed the exam.",
-            "options": ["Although", "Despite", "Because", "Such"],
-            "correct": 2,
-            "explanation": "because + clause"
-          },
-          {
-            "id": "mcq18",
-            "type": "mcq",
-            "question": "She works ______ hard that she always succeeds.",
-            "options": ["so", "such", "very", "too"],
+            "question": "Teaching is a noble _____ that requires patience.",
+            "options": [
+              "occupation",
+              "accent",
+              "itinerary",
+              "canyon"
+            ],
             "correct": 0,
-            "explanation": "so + adv + that"
+            "explanation": "occupation = nghề nghiệp.",
+            "id": "anh9-review-4-mcq-4"
           },
           {
-            "id": "mcq19",
-            "type": "mcq",
-            "question": "______ his hard work, he succeeded.",
-            "options": ["Although", "Despite", "Because", "Because of"],
-            "correct": 3,
-            "explanation": "because of + N"
+            "question": "The scientist for _____ she works is an expert in AI.",
+            "options": [
+              "whom",
+              "which",
+              "where",
+              "whose"
+            ],
+            "correct": 0,
+            "explanation": "for + whom.",
+            "id": "anh9-review-4-mcq-5"
           },
           {
-            "id": "mcq20",
-            "type": "mcq",
-            "question": "Ha Long Bay, ______ is in Vietnam, is beautiful.",
-            "options": ["who", "which", "that", "where"],
-            "correct": 1,
-            "explanation": "Non-defining: which (không dùng that)"
+            "question": "The new smart tablet _____ last month in Hanoi.",
+            "options": [
+              "was launched",
+              "launched",
+              "is launching",
+              "was launching"
+            ],
+            "correct": 0,
+            "explanation": "Past passive: was launched.",
+            "id": "anh9-review-4-mcq-6"
           },
           {
-            "id": "msq1",
+            "question": "He said that he _____ preparing his resume for the interview.",
+            "options": [
+              "was",
+              "is",
+              "were",
+              "be"
+            ],
+            "correct": 0,
+            "explanation": "Lùi 'is' ➜ 'was'.",
+            "id": "anh9-review-4-mcq-7"
+          },
+          {
+            "question": "Tigers and pandas are classified as _____ species.",
+            "options": [
+              "endangered",
+              "official",
+              "bilingual",
+              "bare"
+            ],
+            "correct": 0,
+            "explanation": "endangered species = loài nguy cấp.",
+            "id": "anh9-review-4-mcq-8"
+          },
+          {
+            "question": "All assignments must _____ online before midnight.",
+            "options": [
+              "be submitted",
+              "submit",
+              "submitting",
+              "submitted"
+            ],
+            "correct": 0,
+            "explanation": "Modal passive: must be submitted.",
+            "id": "anh9-review-4-mcq-9"
+          },
+          {
+            "question": "The advisor asked the student _____ their personal passion.",
+            "options": [
+              "to follow",
+              "following",
+              "follow",
+              "followed"
+            ],
+            "correct": 0,
+            "explanation": "asked someone + to V: to follow.",
+            "id": "anh9-review-4-mcq-10"
+          },
+          {
             "type": "msq",
-            "question": "Which are non-defining relative clauses? (Select all that apply)",
-            "options": ["My brother, who lives in Hanoi, is a teacher.", "The student who studies hard will pass.", "Ha Long Bay, which is in Vietnam, is beautiful.", "The book that I read was good."],
-            "correct": [0, 2],
-            "explanation": "Đúng: có dấu phẩy (non-defining). Sai: không có dấu phẩy (defining)"
+            "question": "Which of the following are passive voice structures?",
+            "options": [
+              "is + V3/ed",
+              "must + V-inf",
+              "was + V3/ed",
+              "have + V-inf"
+            ],
+            "correct": [
+              0,
+              2
+            ],
+            "explanation": "is + V3/ed và was + V3/ed là dạng bị động.",
+            "id": "anh9-review-4-msq-1"
           },
           {
-            "id": "msq2",
             "type": "msq",
-            "question": "Which are correct structures with suggest? (Select all that apply)",
-            "options": ["I suggest buying a phone.", "I suggest to buy a phone.", "I suggest (that) you should buy a phone.", "I suggest you buy a phone."],
-            "correct": [0, 2],
-            "explanation": "Đúng: suggest + V-ing, suggest + (that) + S + should + V. Sai: suggest + to V, suggest + S + V (thiếu 'should')"
+            "question": "Which prepositions can be placed before 'whom'?",
+            "options": [
+              "for",
+              "that",
+              "to",
+              "who"
+            ],
+            "correct": [
+              0,
+              2
+            ],
+            "explanation": "for whom, to whom là dạng giới từ + whom hợp lệ.",
+            "id": "anh9-review-4-msq-2"
           },
           {
-            "id": "msq3",
-            "type": "msq",
-            "question": "Which show concession? (Select all that apply)",
-            "options": ["although", "despite", "because", "so"],
-            "correct": [0, 1],
-            "explanation": "Nhượng bộ: although, despite. because (lý do), so (kết quả)"
+            "id": "anh9-review-4-match",
+            "type": "matching",
+            "question": "Ghép cụm từ / cấu trúc tiếng Anh (cột A) với nghĩa tiếng Việt tương ứng (cột B):",
+            "pairs": [
+              {
+                "left": "occupation",
+                "right": "nghề nghiệp"
+              },
+              {
+                "left": "resume",
+                "right": "sơ yếu lý lịch (CV)"
+              },
+              {
+                "left": "qualification",
+                "right": "trình độ, bằng cấp"
+              },
+              {
+                "left": "endangered species",
+                "right": "loài có nguy cơ tuyệt chủng"
+              },
+              {
+                "left": "artificial intelligence",
+                "right": "trí tuệ nhân tạo (AI)"
+              }
+            ],
+            "explanation": "Ghép đúng cặp từ vựng và cấu trúc theo bài đã học."
           },
           {
-            "id": "sa1",
             "type": "sa",
-            "question": "Fill in: My brother, ______ lives in Hanoi, is a teacher.",
-            "correct": "who",
-            "explanation": "Non-defining: who"
+            "question": "The forest in _____ rare animals live is strictly protected. (which/whom)",
+            "correct": "which",
+            "explanation": "in which (chỉ nơi chốn/vật).",
+            "id": "anh9-review-4-sa-1"
           },
           {
-            "id": "sa2",
             "type": "sa",
-            "question": "Fill in: I suggest ______ (buy) a new phone.",
-            "correct": "buying",
-            "explanation": "suggest + V-ing"
-          },
-          {
-            "id": "sa3",
-            "type": "sa",
-            "question": "Fill in: ______ he is young, he is talented.",
-            "correct": "Although / Though / Even though",
-            "explanation": "although + clause"
-          },
-          {
-            "id": "sa4",
-            "type": "sa",
-            "question": "Transform: Although it rained, we went out. → ______ the rain, we went out.",
-            "correct": "Despite / In spite of",
-            "explanation": "although + clause → despite + N"
-          },
-          {
-            "id": "essay1",
-            "type": "essay",
-            "question": "Rearrange: brother / My / who / lives / in / Hanoi / is / teacher / a / . / suggest / I / buying / phone / new / a / .",
-            "sample_answer": "My brother, who lives in Hanoi, is a teacher. I suggest buying a new phone.",
-            "explanation": "Sắp xếp: non-defining clause; suggest + V-ing"
-          },
-          {
-            "id": "essay2",
-            "type": "essay",
-            "question": "Transform: I suggest buying a new phone. → I suggest (that) you ______.",
-            "sample_answer": "I suggest (that) you should buy a new phone.",
-            "explanation": "Biến đổi: buying → (that) you should buy"
-          },
-          {
-            "id": "essay3",
-            "type": "essay",
-            "question": "Transform: Although it rained, we went out. + Because the traffic was heavy, I was late. → Use 'despite' and 'because of'",
-            "sample_answer": "Despite the rain, we went out. Because of the heavy traffic, I was late.",
-            "explanation": "Biến đổi: although → despite; because → because of"
-          },
-          {
-            "id": "essay4",
-            "type": "essay",
-            "question": "Rearrange: Although / he / is / young / , / he / is / talented / . / so / He / is / smart / that / can / he / solve / problems / .",
-            "sample_answer": "Although he is young, he is talented. He is so smart that he can solve problems.",
-            "explanation": "Sắp xếp: although + clause; so + adj + that"
-          },
-          {
-            "id": "essay5",
-            "type": "essay",
-            "question": "Combine all grammar: My brother lives in Hanoi. He is a teacher. I suggest studying hard. Although it's difficult, he works so hard that he succeeds. He chose this career because he loves it. (Use non-defining clause, suggest + V-ing, although, so...that, because)",
-            "sample_answer": "My brother, who lives in Hanoi, is a teacher. I suggest studying hard. Although it's difficult, he works so hard that he succeeds. He chose this career because he loves it.",
-            "explanation": "Kết hợp: non-defining (who), suggest + V-ing, although (concession), so...that (result), because (reason)"
+            "question": "The teacher told the students _____ to waste electricity. (not/don't)",
+            "correct": "not",
+            "explanation": "told someone not to V.",
+            "id": "anh9-review-4-sa-2"
           }
         ]
       }

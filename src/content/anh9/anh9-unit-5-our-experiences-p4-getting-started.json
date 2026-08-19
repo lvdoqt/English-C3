@@ -1,163 +1,38 @@
 {
   "content": {
+    "practice_heading": "Thực hành ngay",
+    "exercises_heading": "Tự luyện",
     "theory": {
-      "title": "Getting Started: Our Experiences",
+      "title": "Getting Started - Our Experiences",
       "sections": [
         {
-          "heading": "1. Warm-up Discussion",
-          "content": "<p><strong>Think about these questions:</strong></p><ul class='list-disc pl-6 space-y-2'><li>What interesting experiences have you had?</li><li>Have you ever traveled to a new place?</li><li>What was your most memorable experience?</li></ul>"
+          "heading": "1. Listen and Read",
+          "content": "<p><strong>Dialogue: Exciting experiences</strong></p><p><em>Tom: Hi Mai! Have you ever taken part in an eco-tour?</em></p><p><em>Mai: Yes, I have! Last summer, my family went on an eco-tour in Cuc Phuong National Park. It was an unforgettable experience.</em></p><p><em>Tom: That sounds amazing! What did you do there?</em></p><p><em>Mai: We hiked through the rainforest, saw ancient trees, and learned how to protect wildlife. Have you ever tried climbing a mountain?</em></p><p><em>Tom: No, I haven't climbed a high peak yet, but I have visited Ha Long Bay twice. I touched ancient stalactites inside the caves.</em></p><p><em>Mai: Wow! That must be a fantastic accomplishment. Sharing experiences with friends is so inspiring!</em></p>"
         },
         {
-          "heading": "2. Dialogue: Talking About Experiences",
-          "content": "<div class='bg-gray-50 dark:bg-gray-800 p-6 rounded-xl'><p class='font-bold text-lg mb-4'>Conversation between Mai and Nam</p><div class='space-y-3'><p><strong class='text-blue-600'>Mai:</strong> Have you ever been to Ha Long Bay, Nam?</p><p><strong class='text-green-600'>Nam:</strong> Yes, I have! I visited it last summer with my family. It was an amazing experience.</p><p><strong class='text-blue-600'>Mai:</strong> What did you do there?</p><p><strong class='text-green-600'>Nam:</strong> We took a boat cruise, explored the caves, and swam in the sea. I have never seen such beautiful scenery before!</p><p><strong class='text-blue-600'>Mai:</strong> That sounds wonderful! I have never been to Ha Long Bay, but I really want to go.</p><p><strong class='text-green-600'>Nam:</strong> You should! It's an unforgettable experience. Have you ever been on a boat cruise?</p><p><strong class='text-blue-600'>Mai:</strong> No, I haven't. But I have traveled to Da Nang and visited the Marble Mountains.</p><p><strong class='text-green-600'>Nam:</strong> That's great! I have never been to Da Nang. How was it?</p><p><strong class='text-blue-600'>Mai:</strong> It was amazing! The beaches were beautiful and the food was delicious.</p></div></div>"
+          "heading": "2. Vocabulary from the dialogue",
+          "content": "<div class='overflow-x-auto'><table class='min-w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-purple-100 dark:bg-purple-900/30'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Word / Phrase</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Phiên âm</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Nghĩa</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>eco-tour</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˈiːkəʊ tʊə(r)/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>du lịch sinh thái</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>unforgettable</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˌʌnfəˈɡetəbl/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>không thể quên</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>accomplishment</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/əˈkʌmplɪʃmənt/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>thành tựu</td></tr></tbody></table></div>"
         },
         {
-          "heading": "2. Key Vocabulary from the Dialogue",
-          "content": "<div class='overflow-x-auto'><table class='min-w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-blue-100 dark:bg-blue-900/30'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Word</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Type & Pronunciation</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Vietnamese</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Example</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>boat cruise</strong></td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>(n) /bəʊt kruːz/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>du thuyền</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>We took a boat cruise.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>scenery</strong></td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>(n) /ˈsiːnəri/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>phong cảnh</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>The scenery was beautiful.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>memorable</strong></td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>(adj) /ˈmemərəbl/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>đáng nhớ</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>It was a memorable trip.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>amazing</strong></td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>(adj) /əˈmeɪzɪŋ/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>tuyệt vời</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>The experience was amazing.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>cruise</strong></td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>(n) /kruːz/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>du ngoạn trên thuyền</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>We went on a cruise.</td></tr></tbody></table>"
-        },
-        {
-          "heading": "3. Comprehension Questions",
-          "content": "<div class='bg-yellow-50 dark:bg-yellow-900/20 p-5 rounded-lg'><p class='font-semibold mb-3'>Answer these questions about the dialogue:</p><ol class='list-decimal pl-6 space-y-2'><li>Has Nam ever been to Ha Long Bay?</li><li>What did Nam do in Ha Long Bay?</li><li>Has Mai ever been to Ha Long Bay?</li><li>Where has Mai traveled to?</li><li>What did Mai think of Da Nang?</li></ol><div class='mt-4 p-4 bg-white dark:bg-gray-800 rounded'><p class='font-semibold text-green-700 dark:text-green-400'>Answers:</p><ol class='list-decimal pl-6 space-y-1 mt-2'><li>Yes, he visited it last summer with his family.</li><li>He took a boat cruise, explored caves, and swam in the sea.</li><li>No, she has never been to Ha Long Bay.</li><li>She has traveled to Da Nang and visited the Marble Mountains.</li><li>She thought it was amazing - the beaches were beautiful and the food was delicious.</li></ol></div></div>"
+          "heading": "3. THIS UNIT INCLUDES",
+          "content": "<ul class='list-disc pl-5 space-y-2'><li><strong>Vocabulary:</strong> Travel experiences, adventures, achievements, life challenges</li><li><strong>Grammar:</strong> Present Perfect tense with ever/never/just/already/yet/for/since, Present Perfect vs Past Simple</li><li><strong>Skills:</strong> Reading about eco-adventures, Speaking about personal experiences, Listening to travel stories, Writing about an unforgettable experience</li></ul>"
         }
       ]
     },
     "practice": [
       {
         "type": "mcq",
-        "question": "Has Nam ever been to Ha Long Bay?",
-        "options": ["No, he hasn't", "Yes, he has", "He doesn't know", "Not mentioned"],
-        "correct": 1,
-        "explanation": "Nam said: 'Yes, I have! I visited it last summer.'"
-      },
-      {
-        "type": "mcq",
-        "question": "What did Nam do in Ha Long Bay?",
-        "options": ["only swam", "took a boat cruise, explored caves, swam", "took photos", "went shopping"],
-        "correct": 1,
-        "explanation": "Nam took a boat cruise, explored caves, and swam."
-      },
-      {
-        "type": "mcq",
-        "question": "Has Mai ever been to Ha Long Bay?",
-        "options": ["Yes, she has", "No, she hasn't", "She lives there", "Not mentioned"],
-        "correct": 1,
-        "explanation": "Mai said: 'I have never been to Ha Long Bay.'"
-      },
-      {
-        "type": "mcq",
-        "question": "Where has Mai traveled to?",
-        "options": ["Ha Long Bay", "Da Nang", "Ho Chi Minh City", "Nha Trang"],
-        "correct": 1,
-        "explanation": "Mai has traveled to Da Nang."
-      },
-      {
-        "type": "mcq",
-        "question": "What does 'memorable' mean?",
-        "options": ["nhàm chán", "đáng nhớ", "đáng sợ", "bình thường"],
-        "correct": 1,
-        "explanation": "memorable = đáng nhớ."
-      },
-      {
-        "type": "mcq",
-        "question": "What did Mai think of Da Nang?",
-        "options": ["it was boring", "it was amazing", "it was crowded", "it was cold"],
-        "correct": 1,
-        "explanation": "Mai said Da Nang was amazing."
-      },
-      {
-        "type": "mcq",
-        "question": "Nam says Ha Long Bay has _____ scenery.",
-        "options": ["ugly", "beautiful", "scary", "ordinary"],
-        "correct": 1,
-        "explanation": "Nam has never seen such beautiful scenery before."
-      },
-      {
-        "type": "mcq",
-        "question": "The phrase 'boat cruise' means _____.",
-        "options": ["du thuyền", "bơi lội", "câu cá", "lặn biển"],
+        "question": "Where did Mai go on an eco-tour last summer?",
+        "options": ["Cuc Phuong National Park", "Ha Long Bay", "Sa Pa", "Da Nang"],
         "correct": 0,
-        "explanation": "boat cruise = du thuyền."
+        "explanation": "Mai says her family went on an eco-tour in Cuc Phuong National Park."
       },
       {
         "type": "mcq",
-        "question": "Mai says the beaches in Da Nang were _____.",
-        "options": ["dirty", "beautiful", "small", "crowded"],
+        "question": "How many times has Tom visited Ha Long Bay?",
+        "options": ["Once", "Twice", "Three times", "Never"],
         "correct": 1,
-        "explanation": "Mai said the beaches were beautiful."
-      },
-      {
-        "type": "mcq",
-        "question": "What does Nam invite Mai to do?",
-        "options": ["visit Ha Long Bay", "go shopping", "study together", "cook dinner"],
-        "correct": 0,
-        "explanation": "Nam said: 'You should! It's an unforgettable experience.'"
-      }
-    ],
-    "exercises": [
-      {
-        "id": "gs-mcq1",
-        "type": "mcq",
-        "question": "Has Nam ever been to Ha Long Bay?",
-        "options": [
-          "No, he hasn't",
-          "Yes, he has",
-          "He doesn't know",
-          "Not mentioned"
-        ],
-        "correct": 1,
-        "explanation": "Nam said: 'Yes, I have! I visited it last summer with my family.'"
-      },
-      {
-        "id": "gs-mcq2",
-        "type": "mcq",
-        "question": "What did Nam do in Ha Long Bay?",
-        "options": [
-          "Only swam",
-          "Took a boat cruise, explored caves, and swam",
-          "Just took photos",
-          "Went shopping"
-        ],
-        "correct": 1,
-        "explanation": "Nam took a boat cruise, explored caves, and swam in the sea."
-      },
-      {
-        "id": "gs-mcq3",
-        "type": "mcq",
-        "question": "Has Mai ever been to Ha Long Bay?",
-        "options": [
-          "Yes, she has",
-          "No, she hasn't",
-          "She lives there",
-          "Not mentioned"
-        ],
-        "correct": 1,
-        "explanation": "Mai said: 'I have never been to Ha Long Bay.'"
-      },
-      {
-        "id": "gs-mcq4",
-        "type": "mcq",
-        "question": "Where has Mai traveled to?",
-        "options": [
-          "Ha Long Bay",
-          "Da Nang",
-          "Ho Chi Minh City",
-          "Nha Trang"
-        ],
-        "correct": 1,
-        "explanation": "Mai has traveled to Da Nang and visited the Marble Mountains."
-      },
-      {
-        "id": "gs-mcq5",
-        "type": "mcq",
-        "question": "What does 'memorable' mean?",
-        "options": [
-          "nhàm chán",
-          "đáng nhớ",
-          "đáng sợ",
-          "bình thường"
-        ],
-        "correct": 1,
-        "explanation": "'Memorable' nghĩa là đáng nhớ."
+        "explanation": "Tom says: 'I have visited Ha Long Bay twice.'"
       }
     ]
   }

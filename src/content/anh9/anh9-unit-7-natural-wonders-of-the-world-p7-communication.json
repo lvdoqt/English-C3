@@ -1,146 +1,28 @@
 {
   "content": {
+    "practice_heading": "Luyện tập Giao tiếp",
+    "exercises_heading": "Tự luyện",
     "theory": {
-      "title": "Communication - Everyday English",
+      "title": "Communication - Asking for Clarification about Natural Sites",
       "sections": [
         {
-          "heading": "1. Everyday English: Asking about places",
-          "content": "<p><strong>Asking for information (Hỏi thông tin):</strong></p><ul class='list-disc pl-5 space-y-2'><li><strong>Could you tell me about...?</strong> — Bạn có thể cho tôi biết về...? (Ex: Could you tell me about Ha Long Bay?)</li><li><strong>What is it famous for?</strong> — Nó nổi tiếng về gì? (Ex: What is Son Doong cave famous for?)</li><li><strong>How can I get there?</strong> — Làm thế nào để đến đó? (Ex: How can I get to Ha Long Bay?)</li><li><strong>Is it far from here?</strong> — Nó có xa đây không? (Ex: Is it far from Ha Noi?)</li></ul><p><strong>Describing places (Miêu tả địa điểm):</strong></p><ul class='list-disc pl-5 space-y-2'><li><strong>It's located in...</strong> — Nó nằm ở... (Ex: It's located in Quang Binh province.)</li><li><strong>It's famous for...</strong> — Nó nổi tiếng về... (Ex: It's famous for its enormous cave system.)</li><li><strong>It's about... km from...</strong> — Nó cách... khoảng... km (Ex: It's about 170 km from Ha Noi.)</li><li><strong>You'll be amazed by...</strong> — Bạn sẽ ngạc nhiên bởi... (Ex: You'll be amazed by the stunning scenery.)</li></ul>"
-        },
-        {
-          "heading": "2. Practice: Pair work",
-          "content": "<p><strong>Situation 1:</strong> You want to know about Ha Long Bay from a friend who visited it.</p><p><em>You: Could you tell me about Ha Long Bay? What is it famous for?</em></p><p><em>Friend: It's famous for its beautiful limestone islands and caves. It's a UNESCO World Heritage Site.</em></p><p><em>You: How can I get there from Ha Noi?</em></p><p><em>Friend: You can take a bus or a car. It takes about 3-4 hours.</em></p><p class='mt-2'><strong>Situation 2:</strong> You want to know about Son Doong cave.</p><p><em>You: I've heard about Son Doong cave. Is it open to tourists?</em></p><p><em>Friend: Yes, but only a limited number of visitors are allowed each year. You need to book a tour in advance.</em></p>"
-        },
-        {
-          "heading": "3. Speaking: My favourite natural wonder",
-          "content": "<p>Work in pairs. Ask and answer about your favourite natural wonder.</p><ul class='list-disc pl-5 space-y-2'><li>What is your favourite natural wonder?</li><li>Where is it located?</li><li>What is it famous for?</li><li>How can you get there?</li><li>Why do you like it?</li></ul><p><strong>Example:</strong></p><p><em>My favourite natural wonder is the Grand Canyon in the USA. It's located in Arizona. It's famous for its enormous size and colourful rock formations. You can fly to Arizona or drive from nearby cities. I like it because the view is absolutely breathtaking.</em></p>"
+          "heading": "Everyday English: Asking for and giving clarification",
+          "content": "<div class='bg-blue-50 dark:bg-blue-900/20 border border-blue-200 dark:border-blue-700 p-4 rounded-xl text-sm space-y-2'><p><strong>Hỏi làm rõ thông tin:</strong></p><ul class='list-disc pl-5 space-y-1'><li><em>Could you clarify if / whether...?</em> (Bạn có thể làm rõ liệu...?)</li><li><em>Is it true that...?</em> (Có đúng là...?)</li><li><em>Do you mean that...?</em> (Ý bạn là...?)</li></ul></div>"
         }
       ]
     },
     "practice": [
       {
         "type": "mcq",
-        "question": "Which is a polite way to ask about a place?",
-        "options": ["Tell me now!", "Could you tell me about...?", "Give me information!", "I want to know!"],
-        "correct": 1,
-        "explanation": "Could you tell me about...? là cách hỏi lịch sự."
-      },
-      {
-        "type": "mcq",
-        "question": "What does 'What is it famous for?' mean in Vietnamese?",
-        "options": ["Nó ở đâu?", "Nó nổi tiếng về gì?", "Nó lớn như thế nào?", "Nó có gì đặc biệt?"],
-        "correct": 1,
-        "explanation": "What is it famous for? = Nó nổi tiếng về gì?"
-      },
-      {
-        "type": "mcq",
-        "question": "If someone asks 'How can I get there?', they want to know _____.",
-        "options": ["the price", "the way to go", "the weather", "the food"],
-        "correct": 1,
-        "explanation": "How can I get there? = Làm thế nào để đến đó?"
-      },
-      {
-        "type": "mcq",
-        "question": "Son Doong cave is located in _____ province.",
-        "options": ["Quang Ninh", "Quang Binh", "Ha Noi", "Da Nang"],
-        "correct": 1,
-        "explanation": "Son Doong cave is in Phong Nha-Ke Bang National Park, Quang Binh province."
-      },
-      {
-        "type": "mcq",
-        "question": "Which phrase is used to describe the location of a place?",
-        "options": ["It's located in...", "What time is it?", "How much is it?", "Is it expensive?"],
+        "question": "A: 'Could you clarify if tourists are allowed to camp near the cave?' - B: '_____'",
+        "options": [
+          "Yes, exactly. Camping is permitted in designated areas with a licensed guide.",
+          "I don't know what a cave is.",
+          "No, I am sleeping.",
+          "Caves are dark."
+        ],
         "correct": 0,
-        "explanation": "It's located in... = Nó nằm ở... dùng để chỉ vị trí."
-      },
-      {
-        "type": "mcq",
-        "question": "You are describing Ha Long Bay. Which sentence is correct?",
-        "options": ["It's located in Quang Ninh province.", "It locate in Quang Ninh province.", "It's locate in Quang Ninh province.", "It located in Quang Ninh province."],
-        "correct": 0,
-        "explanation": "It's located in... = Nó nằm ở... (cấu trúc bị động đúng)."
-      },
-      {
-        "type": "mcq",
-        "question": "Which question is appropriate to ask about a natural wonder?",
-        "options": ["How much does it cost to visit?", "What is it famous for?", "What is your name?", "How old are you?"],
-        "correct": 1,
-        "explanation": "What is it famous for? là câu hỏi phù hợp về kỳ quan thiên nhiên."
-      },
-      {
-        "type": "mcq",
-        "question": "What would you say to recommend someone visit a place?",
-        "options": ["Stay away from it.", "You should visit it at least once!", "It's not interesting.", "Don't go there."],
-        "correct": 1,
-        "explanation": "You should visit it at least once! = Bạn nên đến thăm ít nhất một lần!"
-      },
-      {
-        "type": "mcq",
-        "question": "What does 'You'll be amazed by the stunning scenery' express?",
-        "options": ["Boredom", "Admiration", "Anger", "Confusion"],
-        "correct": 1,
-        "explanation": "Câu này thể hiện sự ngưỡng mộ: Bạn sẽ ngạc nhiên bởi phong cảnh tuyệt đẹp."
-      },
-      {
-        "type": "mcq",
-        "question": "Which expression is used to ask about transportation?",
-        "options": ["What is it made of?", "How can I get there?", "How old is it?", "What colour is it?"],
-        "correct": 1,
-        "explanation": "How can I get there? = Làm thế nào để đến đó? (hỏi về phương tiện di chuyển)."
-      }
-    ],
-    "exercises": [
-      {
-        "id": "comm-mcq1",
-        "type": "mcq",
-        "question": "Which is the correct way to ask for information about a place?",
-        "options": [
-          "Tell me about it now!",
-          "Could you tell me about Ha Long Bay?",
-          "I want information!",
-          "You must tell me."
-        ],
-        "correct": 1,
-        "explanation": "Could you tell me about...? là cách hỏi lịch sự."
-      },
-      {
-        "id": "comm-mcq2",
-        "type": "mcq",
-        "question": "How far is Ha Long Bay from Ha Noi?",
-        "options": [
-          "About 100 km",
-          "About 170 km",
-          "About 300 km",
-          "About 500 km"
-        ],
-        "correct": 1,
-        "explanation": "Ha Long Bay is about 170 km east of Ha Noi."
-      },
-      {
-        "id": "comm-mcq3",
-        "type": "mcq",
-        "question": "Son Doong cave is located in _____ province.",
-        "options": [
-          "Quang Ninh",
-          "Quang Binh",
-          "Quang Nam",
-          "Quang Ngai"
-        ],
-        "correct": 1,
-        "explanation": "Son Doong cave is in Quang Binh province."
-      },
-      {
-        "id": "comm-mcq4",
-        "type": "mcq",
-        "question": "What does 'UNESCO World Heritage Site' mean?",
-        "options": [
-          "A site that is privately owned",
-          "A site recognized for its cultural or natural importance",
-          "A site that is under construction",
-          "A site that is only for tourists"
-        ],
-        "correct": 1,
-        "explanation": "UNESCO World Heritage Site = di sản thế giới được UNESCO công nhận."
+        "explanation": "Câu trả lời làm rõ thông tin chính xác: 'Yes, exactly. Camping is permitted...'"
       }
     ]
   }

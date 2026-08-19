@@ -1,155 +1,198 @@
 {
   "content": {
+    "practice_heading": "Thực hành bài tập tổng hợp",
+    "exercises_heading": "Tự luyện",
     "theory": {
-      "title": "A Closer Look 1 - Vocabulary & Pronunciation",
+      "title": "A Closer Look 1 - Unit 12: Career Choices",
       "sections": [
         {
-          "heading": "1. Career Vocabulary",
-          "content": "<table class='w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-gray-100 dark:bg-gray-800'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Word</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Meaning</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Job Description</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>doctor</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>bác sĩ</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>treats patients</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>engineer</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>kỹ sư</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>designs and builds systems/structures</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>lawyer</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>luật sư</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>defends clients in court</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>nurse</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>y tá</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>takes care of patients</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>pilot</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>phi công</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>flies aircraft</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>programmer</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>lập trình viên</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>writes computer code</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>accountant</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>kế toán</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>manages financial records</td></tr></tbody></table>"
-        },
-        {
-          "heading": "2. Pronunciation: Word Stress in Career-related Words",
-          "content": "<p><strong>Quy tắc:</strong> Các từ kết thúc bằng <strong>-tion, -ic, -ity, -ial, -ian</strong> thường có trọng âm rơi vào âm tiết liền trước hậu tố.</p><table class='w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-gray-100 dark:bg-gray-800'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Word</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Stress</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>communication</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>com<strong>MU</strong>nication</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>qualification</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>qua<strong>LI</strong>fication</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>opportunity</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>op<strong>POR</strong>tunity</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>profession</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>pro<strong>FES</strong>sion</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>creativity</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>crea<strong>TI</strong>vity</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>engineering</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>en<strong>GI</strong>neering</td></tr></tbody></table>"
+          "heading": "Tóm tắt bài học A Closer Look 1",
+          "content": "\n      <div class='bg-amber-50 dark:bg-amber-900/20 border border-amber-200 dark:border-amber-700 p-4 rounded-xl mb-4 text-sm leading-relaxed'>\n        <p class='font-bold text-amber-800 dark:text-amber-300 mb-1'>📌 Tổng quan bài học A Closer Look 1 - Unit 12: Career Choices</p>\n        <p>Học sinh ôn luyện kiến thức trọng tâm về từ vựng, ngữ pháp và kỹ năng bám sát Sách giáo khoa Tiếng Anh 9 Global Success.</p>\n      </div>\n    \n    <div class='fib-block mt-6 bg-amber-50 dark:bg-amber-900/20 border border-amber-200 dark:border-amber-700 rounded-xl p-5'>\n      <p class='font-bold text-amber-800 dark:text-amber-300 mb-3'>📝 Luyện tập trong khung xanh: Điền từ vào chỗ trống</p>\n      <div class='space-y-2 text-sm'>\n        <p>1. Students should seek professional <input class='fib-input w-36 px-2 py-1 border-2 border-gray-300 dark:border-gray-600 rounded text-center mx-1 font-medium' data-ans='career guidance'> before applying to universities.</p><p>2. Following your personal <input class='fib-input w-28 px-2 py-1 border-2 border-gray-300 dark:border-gray-600 rounded text-center mx-1 font-medium' data-ans='passion'> makes work enjoyable.</p>\n      </div>\n      <button class='fib-check mt-4 bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-2 px-5 rounded-lg shadow transition-all'>Kiểm tra đáp án</button>\n      <div class='fib-feedback mt-3'></div>\n    </div>\n  "
         }
       ]
     },
     "practice": [
       {
-        "type": "mcq",
-        "question": "A _____ treats patients and advises them on health.",
-        "options": ["doctor", "nurse", "pharmacist", "chemist"],
-        "correct": 0,
-        "explanation": "doctor = bác sĩ, treats patients and advises on health."
+        "type": "reading",
+        "title": "Reading Comprehension Task",
+        "text": "Choosing a future career is one of the most important decisions for high school students. Career advisors suggest that students should analyze their personal interests, strengths, and passions before choosing a university or vocational training program. In the modern job market, technical qualifications alone are not enough; soft skills like teamwork, problem-solving, and adaptability are highly valued by employers."
       },
       {
-        "type": "mcq",
-        "question": "A person who writes computer programs is a _____.",
-        "options": ["programmer", "designer", "technician", "engineer"],
-        "correct": 0,
-        "explanation": "programmer = lập trình viên, writes computer code."
-      },
-      {
-        "type": "mcq",
-        "question": "The word 'communication' has stress on which syllable?",
-        "options": ["1st", "2nd", "3rd", "4th"],
-        "correct": 2,
-        "explanation": "communication → com<strong>MU</strong>nication (trọng âm thứ 3)."
-      },
-      {
-        "type": "mcq",
-        "question": "A _____ flies aircraft and transports passengers.",
-        "options": ["pilot", "driver", "captain", "conductor"],
-        "correct": 0,
-        "explanation": "pilot = phi công, flies aircraft."
-      },
-      {
-        "type": "mcq",
-        "question": "The word 'opportunity' has stress on which syllable?",
-        "options": ["1st", "2nd", "3rd", "4th"],
-        "correct": 2,
-        "explanation": "opportunity → op<strong>POR</strong>tunity (trọng âm thứ 3)."
-      },
-      {
-        "type": "mcq",
-        "question": "What does a 'lawyer' do?",
-        "options": ["Defends clients in court", "Treats patients", "Designs buildings", "Teaches students"],
-        "correct": 0,
-        "explanation": "lawyer = luật sư, defends clients in court."
-      },
-      {
-        "type": "mcq",
-        "question": "Which word has stress on the second syllable?",
-        "options": ["Lawyer", "Doctor", "Engineer", "Nurse"],
-        "correct": 2,
-        "explanation": "engi<strong>NEER</strong> — trọng âm rơi vào âm tiết thứ 2."
-      },
-      {
-        "type": "mcq",
-        "question": "A _____ takes care of patients under the supervision of a doctor.",
-        "options": ["nurse", "surgeon", "specialist", "therapist"],
-        "correct": 0,
-        "explanation": "nurse = y tá, takes care of patients."
-      },
-      {
-        "type": "mcq",
-        "question": "The word 'qualification' has stress on which syllable?",
-        "options": ["2nd", "3rd", "4th", "5th"],
-        "correct": 1,
-        "explanation": "qualification → qua<strong>LI</strong>fication (trọng âm thứ 2)."
-      },
-      {
-        "type": "mcq",
-        "question": "A person who teaches at a school or university is a _____.",
-        "options": ["teacher", "doctor", "lawyer", "engineer"],
-        "correct": 0,
-        "explanation": "teacher = giáo viên, teaches at a school."
-      }
-    ],
-    "exercises": [
-      {
-        "id": "acl1-mcq1",
-        "type": "mcq",
-        "question": "A _____ treats patients and prescribes medicine.",
-        "options": [
-          "nurse",
-          "doctor",
-          "pharmacist",
-          "chemist"
+        "q": "What is another word for job or profession?",
+        "opts": [
+          "occupation",
+          "accent",
+          "itinerary",
+          "habitat"
         ],
-        "correct": 1,
-        "explanation": "doctor = bác sĩ, treats patients."
+        "c": 0,
+        "exp": "occupation = nghề nghiệp."
       },
       {
-        "id": "acl1-mcq2",
-        "type": "mcq",
-        "question": "A _____ writes computer programs and software.",
-        "options": [
-          "programmer",
-          "engineer",
-          "designer",
-          "technician"
+        "q": "My father told me _____ hard to achieve my career goals.",
+        "opts": [
+          "to work",
+          "working",
+          "work",
+          "worked"
         ],
-        "correct": 0,
-        "explanation": "programmer = lập trình viên."
+        "c": 0,
+        "exp": "Reported command: 'told me to work'."
       },
       {
-        "id": "acl1-mcq3",
-        "type": "mcq",
-        "question": "The word 'communication' has stress on which syllable?",
-        "options": [
-          "First",
-          "Second",
-          "Third",
-          "Fourth"
+        "q": "The teacher asked us _____ our homework on time.",
+        "opts": [
+          "to submit",
+          "submitting",
+          "submit",
+          "submitted"
         ],
-        "correct": 2,
-        "explanation": "communication → com<strong>MU</strong>nication."
+        "c": 0,
+        "exp": "Reported request: 'asked us to submit'."
       },
       {
-        "id": "acl1-mcq4",
-        "type": "mcq",
-        "question": "A _____ flies aircraft and transports passengers.",
-        "options": [
-          "driver",
-          "pilot",
-          "captain",
-          "conductor"
+        "q": "A document detailing a job applicant's work history is a _____.",
+        "opts": [
+          "resume",
+          "canyon",
+          "thatched house",
+          "glacier"
         ],
-        "correct": 1,
-        "explanation": "pilot = phi công."
+        "c": 0,
+        "exp": "resume / CV = sơ yếu lý lịch."
       },
       {
-        "id": "acl1-mcq5",
-        "type": "mcq",
-        "question": "The word 'opportunity' has stress on which syllable?",
-        "options": [
-          "First",
-          "Second",
-          "Third",
-          "Fourth"
+        "q": "She said that she _____ to become a computer programmer.",
+        "opts": [
+          "wanted",
+          "wants",
+          "wanting",
+          "will want"
         ],
-        "correct": 2,
-        "explanation": "opportunity → op<strong>POR</strong>tunity."
+        "c": 0,
+        "exp": "Reported statement: lùi 'wants' thành 'wanted'."
+      },
+      {
+        "q": "High academic _____ help you apply for competitive jobs.",
+        "opts": [
+          "qualifications",
+          "delays",
+          "obstacles",
+          "anxieties"
+        ],
+        "c": 0,
+        "exp": "qualifications = bằng cấp, trình độ."
+      },
+      {
+        "q": "The hiring manager asked the _____ about his work experience.",
+        "opts": [
+          "interviewee",
+          "counsellor",
+          "artisan",
+          "collector"
+        ],
+        "c": 0,
+        "exp": "interviewee = người dự phỏng vấn xin việc."
+      },
+      {
+        "q": "He said, 'I am preparing my resume.' ➜ He said that he _____ his resume.",
+        "opts": [
+          "was preparing",
+          "is preparing",
+          "prepares",
+          "has prepared"
+        ],
+        "c": 0,
+        "exp": "Lùi 'am preparing' ➜ 'was preparing'."
+      },
+      {
+        "q": "Working with enthusiasm comes from having a strong _____ for your job.",
+        "opts": [
+          "passion",
+          "delay",
+          "bare feet",
+          "accent"
+        ],
+        "c": 0,
+        "exp": "passion = niềm đam mê."
+      },
+      {
+        "q": "The advisor told the students _____ their time effectively.",
+        "opts": [
+          "to manage",
+          "managing",
+          "manage",
+          "managed"
+        ],
+        "c": 0,
+        "exp": "told someone to V."
+      },
+      {
+        "q": "Which of the following are job-related terms? (Select 2 correct answers)",
+        "opts": [
+          "Resume",
+          "Glacier",
+          "Qualification",
+          "Thatched roof"
+        ],
+        "c": [
+          0,
+          2
+        ],
+        "exp": "Resume (CV) và Qualification (trình độ) là các từ liên quan đến nghề nghiệp."
+      },
+      {
+        "q": "Which reporting verbs are commonly used for reported commands? (Select 2 correct answers)",
+        "opts": [
+          "tell / told",
+          "ask / asked",
+          "sing / sang",
+          "cook / cooked"
+        ],
+        "c": [
+          0,
+          1
+        ],
+        "exp": "Tường thuật câu mệnh lệnh dùng 'told someone to V' hoặc 'asked someone to V'."
+      },
+      {
+        "type": "matching",
+        "question": "Ghép từ vựng tiếng Anh (bên trái) với nghĩa tiếng Việt tương ứng (bên phải):",
+        "pairs": [
+          {
+            "left": "occupation",
+            "right": "nghề nghiệp"
+          },
+          {
+            "left": "career guidance",
+            "right": "tư vấn hướng nghiệp"
+          },
+          {
+            "left": "qualification",
+            "right": "bằng cấp, trình độ"
+          },
+          {
+            "left": "interviewee",
+            "right": "người được phỏng vấn"
+          },
+          {
+            "left": "resume",
+            "right": "sơ yếu lý lịch (CV)"
+          }
+        ],
+        "explanation": "Ghép đúng cặp từ vựng theo chủ đề bài học."
+      },
+      {
+        "type": "fill_in_blank",
+        "question": "Submit your _____ to the HR department. (resume/accent)",
+        "answer": "resume",
+        "explanation": "resume = hồ sơ xin việc."
+      },
+      {
+        "type": "fill_in_blank",
+        "question": "Choose an _____ that matches your interest. (occupation/canyon)",
+        "answer": "occupation",
+        "explanation": "occupation = nghề nghiệp."
       }
     ]
   }

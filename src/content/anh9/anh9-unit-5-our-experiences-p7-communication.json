@@ -1,159 +1,28 @@
 {
   "content": {
+    "practice_heading": "Luyện tập Giao tiếp",
+    "exercises_heading": "Tự luyện",
     "theory": {
-      "title": "Communication: Sharing Experiences",
+      "title": "Communication - Asking About and Sharing Personal Experiences",
       "sections": [
         {
-          "heading": "1. Everyday English: Asking About Experiences",
-          "content": "<p><strong>Useful expressions for sharing experiences:</strong></p><div class='bg-blue-50 dark:bg-blue-900/20 p-4 rounded-lg'><p class='font-semibold'>Asking about experiences:</p><ul class='list-disc pl-6 space-y-1'><li>Have you ever been to...?</li><li>Have you ever tried...?</li><li>What was it like?</li><li>How was your trip to...?</li><li>What did you think of...?</li></ul><p class='font-semibold mt-3'>Sharing experiences:</p><ul class='list-disc pl-6 space-y-1'><li>I have been to... It was amazing!</li><li>I have never tried... but I'd love to.</li><li>I have just come back from...</li><li>It was an unforgettable experience.</li><li>I really enjoyed... because...</li></ul></div>"
-        },
-        {
-          "heading": "2. Practice Dialogue",
-          "content": "<div class='bg-gray-50 dark:bg-gray-800 p-6 rounded-xl'><p class='font-bold text-lg mb-4'>Practice: Work in pairs. Ask and answer about experiences.</p><div class='space-y-3'><p><strong>Student A:</strong> Have you ever been to a foreign country?</p><p><strong>Student B:</strong> Yes, I have. I have been to Thailand.</p><p><strong>Student A:</strong> What did you do there?</p><p><strong>Student B:</strong> I visited temples, tried local food, and went shopping at the night market.</p><p><strong>Student A:</strong> Have you ever tried Thai food?</p><p><strong>Student B:</strong> Yes, I have! I have eaten Tom Yum soup and Pad Thai. They were delicious!</p><p><strong>Student A:</strong> That sounds wonderful! I have never been to Thailand, but I'd love to go.</p></div></div>"
-        },
-        {
-          "heading": "2. Useful Language",
-          "content": "<div class='bg-green-50 dark:bg-green-900/20 p-4 rounded-lg'><p class='font-semibold'>Expressions for sharing experiences:</p><ul class='list-disc pl-6 space-y-1'><li><strong>Have you ever...?</strong> - Bạn đã từng...?</li><li><strong>I have been to...</strong> - Tôi đã từng đến...</li><li><strong>I have never...</strong> - Tôi chưa bao giờ...</li><li><strong>It was + adj (amazing/wonderful/fantastic)</strong> - Nó thật tuyệt vời</li><li><strong>I really enjoyed...</strong> - Tôi thực sự thích...</li><li><strong>What was it like?</strong> - Nó như thế nào?</li><li><strong>You should try it!</strong> - Bạn nên thử!</li></ul></div>"
+          "heading": "Everyday English: Sharing Experiences",
+          "content": "<div class='bg-purple-50 dark:bg-purple-900/20 border border-purple-200 dark:border-purple-700 p-4 rounded-xl text-sm space-y-2'><p><strong>Hỏi về trải nghiệm:</strong></p><ul class='list-disc pl-5 space-y-1'><li><em>Have you ever tried...? / Have you ever been to...?</em></li><li><em>What was it like? / How did you feel?</em></li></ul><p class='mt-2'><strong>Chia sẻ trải nghiệm:</strong></p><ul class='list-disc pl-5 space-y-1'><li><em>Yes, I have. It was an amazing / unforgettable experience!</em></li><li><em>No, I haven't tried it yet, but I'd love to!</em></li></ul></div>"
         }
       ]
     },
     "practice": [
       {
         "type": "mcq",
-        "question": "Which question is correct for asking about experiences?",
-        "options": ["Do you ever go to Paris?", "Have you ever been to Paris?", "Did you ever go to Paris?", "Will you ever go to Paris?"],
-        "correct": 1,
-        "explanation": "'Have you ever been to...?' là câu hỏi đúng về kinh nghiệm."
-      },
-      {
-        "type": "mcq",
-        "question": "Complete: 'I have never _____ Thai food.'",
-        "options": ["try", "tried", "trying", "tries"],
-        "correct": 1,
-        "explanation": "Sau 'have never' dùng V3/ed (tried)."
-      },
-      {
-        "type": "mcq",
-        "question": "Which response is correct for 'Have you ever been to Da Lat?'",
-        "options": ["Yes, I do.", "Yes, I have. It was wonderful!", "Yes, I was.", "Yes, I did."],
-        "correct": 1,
-        "explanation": "Câu trả lời đúng cho 'Have you ever...?' là 'Yes, I have.'"
-      },
-      {
-        "type": "mcq",
-        "question": "Which expression recommends something?",
-        "options": ["I have never...", "You should try it!", "Have you ever...?", "What was it like?"],
-        "correct": 1,
-        "explanation": "'You should try it!' được dùng để khuyên ai đó thử."
-      },
-      {
-        "type": "mcq",
-        "question": "What is the correct response to 'What was your trip like?'",
-        "options": ["It was amazing!", "I go there.", "I will go.", "I am going."],
+        "question": "A: 'Have you ever tried scuba diving?' - B: '_____'",
+        "options": [
+          "Yes, I have! It was an incredible experience.",
+          "I am 15 years old.",
+          "Scuba diving is in the sea.",
+          "No, I don't buy it."
+        ],
         "correct": 0,
-        "explanation": "'It was amazing!' là câu trả lời phù hợp."
-      },
-      {
-        "type": "mcq",
-        "question": "In the practice dialogue, Student B visited _____.",
-        "options": ["Vietnam", "Thailand", "Japan", "Korea"],
-        "correct": 1,
-        "explanation": "Student B has been to Thailand."
-      },
-      {
-        "type": "mcq",
-        "question": "Student B tried _____ in Thailand.",
-        "options": ["sushi", "Tom Yum soup and Pad Thai", "pho", "pizza"],
-        "correct": 1,
-        "explanation": "Student B ate Tom Yum soup and Pad Thai."
-      },
-      {
-        "type": "mcq",
-        "question": "What does 'What was it like?' ask about?",
-        "options": ["time", "description of an experience", "price", "location"],
-        "correct": 1,
-        "explanation": "'What was it like?' hỏi về mô tả trải nghiệm."
-      },
-      {
-        "type": "mcq",
-        "question": "I have never been to Thailand, but I'd _____ to go.",
-        "options": ["love", "hate", "refuse", "forget"],
-        "correct": 0,
-        "explanation": "'I'd love to go' = tôi rất muốn đi."
-      },
-      {
-        "type": "mcq",
-        "question": "Which expression shares an experience?",
-        "options": ["I have just come back from...", "I will go tomorrow", "I am studying", "I like pizza"],
-        "correct": 0,
-        "explanation": "'I have just come back from...' chia sẻ về trải nghiệm vừa qua."
-      }
-    ],
-    "exercises": [
-      {
-        "id": "comm-mcq1",
-        "type": "mcq",
-        "question": "Which question is correct for asking about experiences?",
-        "options": [
-          "Do you ever go to Paris?",
-          "Have you ever been to Paris?",
-          "Did you ever go to Paris?",
-          "Will you ever go to Paris?"
-        ],
-        "correct": 1,
-        "explanation": "'Have you ever been to...?' là câu hỏi đúng về kinh nghiệm."
-      },
-      {
-        "id": "comm-mcq2",
-        "type": "mcq",
-        "question": "Complete: 'I have never ______ Thai food. What is it like?'",
-        "options": [
-          "try",
-          "tried",
-          "trying",
-          "tries"
-        ],
-        "correct": 1,
-        "explanation": "Sau 'have never' dùng V3/ed: 'tried'."
-      },
-      {
-        "id": "comm-mcq3",
-        "type": "mcq",
-        "question": "Which response is appropriate for 'Have you ever been to Da Lat?'",
-        "options": [
-          "Yes, I do.",
-          "Yes, I have. It was wonderful!",
-          "Yes, I was.",
-          "Yes, I did."
-        ],
-        "correct": 1,
-        "explanation": "Câu trả lời đúng cho câu hỏi 'Have you ever...?' là 'Yes, I have.'"
-      },
-      {
-        "id": "comm-mcq4",
-        "type": "mcq",
-        "question": "Complete: 'I have never ______ Thai food. Is it spicy?'",
-        "options": [
-          "taste",
-          "tasted",
-          "tasting",
-          "tastes"
-        ],
-        "correct": 1,
-        "explanation": "Sau 'have never' dùng V3/ed: 'tasted'."
-      },
-      {
-        "id": "comm-mcq5",
-        "type": "mcq",
-        "question": "Which expression is used to recommend something?",
-        "options": [
-          "I have never...",
-          "You should try it!",
-          "Have you ever...?",
-          "What was it like?"
-        ],
-        "correct": 1,
-        "explanation": "'You should try it!' được dùng để khuyên ai đó thử."
+        "explanation": "Câu trả lời phù hợp hỏi về trải nghiệm: 'Yes, I have! It was an incredible experience.'"
       }
     ]
   }

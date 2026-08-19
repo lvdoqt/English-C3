@@ -1,155 +1,198 @@
 {
   "content": {
+    "practice_heading": "Thực hành bài tập tổng hợp",
+    "exercises_heading": "Tự luyện",
     "theory": {
-      "title": "Từ vựng Unit 11: Electronic Devices",
+      "title": "Từ vựng - Unit 11: Electronic Devices",
       "sections": [
         {
-          "heading": "Electronic Devices (Thiết bị điện tử)",
-          "content": "<p><strong>Electronic devices:</strong> smartphone, tablet, laptop, computer, desktop, smartwatch, e-reader, headphones, earphones, speaker, camera, drone</p><p><strong>Features:</strong> screen, battery, charger, keyboard, mouse, touchscreen, wireless, Bluetooth, Wi-Fi, USB, memory, storage</p><p><strong>Actions:</strong> charge, download, upload, install, delete, update, connect, disconnect, turn on, turn off, restart, reset</p><p><strong>Problems:</strong> broken, damaged, crashed, frozen, slow, virus, malware, bug, error, glitch</p>"
-        },
-        {
-          "heading": "Vocabulary Table",
-          "content": "<table class='w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-blue-100 dark:bg-blue-900/30'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Word</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>IPA</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Nghĩa</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Ví dụ</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>smartphone</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˈsmɑːtfəʊn/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>điện thoại thông minh</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>I use my smartphone to check emails.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>tablet</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˈtæblət/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>máy tính bảng</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>She reads books on her tablet.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>laptop</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˈlæptɒp/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>máy tính xách tay</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>He bought a new laptop for work.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>charger</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˈtʃɑːdʒə(r)/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>sạc pin</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>I forgot my phone charger at home.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>touchscreen</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˈtʌtʃskriːn/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>màn hình cảm ứng</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>The tablet has a touchscreen display.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>wireless</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˈwaɪələs/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>không dây</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>These headphones are wireless.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>download</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˌdaʊnˈləʊd/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>tải xuống</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>I need to download the app.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>install</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ɪnˈstɔːl/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>cài đặt</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>You should install antivirus software.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>update</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ʌpˈdeɪt/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>cập nhật</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Please update your operating system.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>virus</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˈvaɪrəs/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>vi-rút</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>My computer has a virus.</td></tr></tbody></table>"
+          "heading": "Tóm tắt bài học Từ vựng",
+          "content": "\n      <div class='bg-gradient-to-br from-purple-50 to-indigo-50 dark:from-purple-900/20 dark:to-indigo-900/20 border border-purple-200 dark:border-purple-700 rounded-2xl p-5 mb-4'>\n        <p class='text-gray-700 dark:text-gray-300 leading-relaxed'>Danh sách từ vựng trọn bộ <strong class='text-purple-700 dark:text-purple-300'>Unit 11: Electronic Devices</strong> (Tiếng Anh 9 – Global Success), đầy đủ phiên âm, loại từ, nghĩa và ví dụ minh họa.</p>\n      </div>\n      <div class='overflow-x-auto rounded-xl border border-gray-200 dark:border-gray-700'>\n        <table class='w-full border-collapse text-sm'>\n          <thead class='bg-purple-100 dark:bg-purple-900/40'>\n            <tr><th class='border border-gray-300 dark:border-gray-600 px-3 py-2 text-left'>Từ vựng</th><th class='border border-gray-300 dark:border-gray-600 px-2 py-2 text-center'>Loại</th><th class='border border-gray-300 dark:border-gray-600 px-2 py-2 text-left'>Phiên âm</th><th class='border border-gray-300 dark:border-gray-600 px-3 py-2 text-left'>Nghĩa</th><th class='border border-gray-300 dark:border-gray-600 px-3 py-2 text-left'>Ví dụ</th></tr>\n          </thead>\n          <tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-3 py-2 font-semibold text-purple-700 dark:text-purple-300'>smart device</td><td class='border border-gray-300 dark:border-gray-600 px-2 py-2 text-center text-xs text-gray-500'>np</td><td class='border border-gray-300 dark:border-gray-600 px-2 py-2 font-mono text-xs'>/smɑːt dɪˈvaɪs/</td><td class='border border-gray-300 dark:border-gray-600 px-3 py-2'>thiết bị thông minh</td><td class='border border-gray-300 dark:border-gray-600 px-3 py-2'>Smartphones are essential smart devices.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-3 py-2 font-semibold text-purple-700 dark:text-purple-300'>artificial intelligence</td><td class='border border-gray-300 dark:border-gray-600 px-2 py-2 text-center text-xs text-gray-500'>np</td><td class='border border-gray-300 dark:border-gray-600 px-2 py-2 font-mono text-xs'>/ˌɑːtɪfɪʃl ɪnˈtelɪdʒəns/</td><td class='border border-gray-300 dark:border-gray-600 px-3 py-2'>trí tuệ nhân tạo (AI)</td><td class='border border-gray-300 dark:border-gray-600 px-3 py-2'>AI powers modern voice recognition.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-3 py-2 font-semibold text-purple-700 dark:text-purple-300'>application (app)</td><td class='border border-gray-300 dark:border-gray-600 px-2 py-2 text-center text-xs text-gray-500'>n</td><td class='border border-gray-300 dark:border-gray-600 px-2 py-2 font-mono text-xs'>/ˌæplɪˈkeɪʃn/</td><td class='border border-gray-300 dark:border-gray-600 px-3 py-2'>ứng dụng phần mềm</td><td class='border border-gray-300 dark:border-gray-600 px-3 py-2'>I downloaded an educational app.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-3 py-2 font-semibold text-purple-700 dark:text-purple-300'>feature</td><td class='border border-gray-300 dark:border-gray-600 px-2 py-2 text-center text-xs text-gray-500'>n</td><td class='border border-gray-300 dark:border-gray-600 px-2 py-2 font-mono text-xs'>/ˈfiːtʃə(r)/</td><td class='border border-gray-300 dark:border-gray-600 px-3 py-2'>tính năng</td><td class='border border-gray-300 dark:border-gray-600 px-3 py-2'>Face unlock is a useful safety feature.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-3 py-2 font-semibold text-purple-700 dark:text-purple-300'>operate</td><td class='border border-gray-300 dark:border-gray-600 px-2 py-2 text-center text-xs text-gray-500'>v</td><td class='border border-gray-300 dark:border-gray-600 px-2 py-2 font-mono text-xs'>/ˈɒpəreɪt/</td><td class='border border-gray-300 dark:border-gray-600 px-3 py-2'>vận hành, hoạt động</td><td class='border border-gray-300 dark:border-gray-600 px-3 py-2'>This tablet is easy to operate.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-3 py-2 font-semibold text-purple-700 dark:text-purple-300'>recharge</td><td class='border border-gray-300 dark:border-gray-600 px-2 py-2 text-center text-xs text-gray-500'>v</td><td class='border border-gray-300 dark:border-gray-600 px-2 py-2 font-mono text-xs'>/ˌriːˈtʃɑːdʒ/</td><td class='border border-gray-300 dark:border-gray-600 px-3 py-2'>sạc lại (pin)</td><td class='border border-gray-300 dark:border-gray-600 px-3 py-2'>I need to recharge my phone battery.</td></tr></tbody>\n        </table>\n      </div>\n    \n    <div class='fib-block mt-6 bg-purple-50 dark:bg-purple-900/20 border border-purple-200 dark:border-purple-700 rounded-xl p-5'>\n      <p class='font-bold text-purple-800 dark:text-purple-300 mb-3'>📝 Luyện tập trong khung xanh: Điền từ vào chỗ trống</p>\n      <div class='space-y-2 text-sm'>\n        <p>1. Smartphones and laptops are popular <input class='fib-input w-36 px-2 py-1 border-2 border-gray-300 dark:border-gray-600 rounded text-center mx-1 font-medium' data-ans='smart devices'> used by students.</p><p>2. Voice assistants use <input class='fib-input w-44 px-2 py-1 border-2 border-gray-300 dark:border-gray-600 rounded text-center mx-1 font-medium' data-ans='artificial intelligence'> to answer questions.</p>\n      </div>\n      <button class='fib-check mt-4 bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-2 px-5 rounded-lg shadow transition-all'>Kiểm tra đáp án</button>\n      <div class='fib-feedback mt-3'></div>\n    </div>\n  "
         }
       ]
     },
     "practice": [
       {
-        "type": "mcq",
-        "question": "What is a 'smartwatch' used for?",
-        "options": ["Reading books", "Tracking fitness and showing notifications", "Playing music loudly", "Taking photos"],
-        "correct": 1,
-        "explanation": "Smartwatch = đồng hồ thông minh, dùng để theo dõi sức khỏe và hiển thị thông báo."
+        "type": "reading",
+        "title": "Reading Comprehension Task",
+        "text": "Electronic devices such as laptops, tablets, and smartphones have transformed education. Today, lessons are interactive and personalized learning applications powered by Artificial Intelligence (AI) are used worldwide. Students can access online libraries, submit assignments digitally, and attend virtual classrooms from anywhere. However, experts remind students that screen time should be managed properly to prevent eye strain and maintain physical health."
       },
       {
-        "type": "mcq",
-        "question": "You use a ______ to type text on a computer.",
-        "options": ["mouse", "keyboard", "speaker", "screen"],
-        "correct": 1,
-        "explanation": "Keyboard = bàn phím, dùng để gõ chữ."
-      },
-      {
-        "type": "mcq",
-        "question": "What does 'wireless' mean?",
-        "options": ["Có dây", "Không dây", "Có thể sạc", "Có thể gập"],
-        "correct": 1,
-        "explanation": "Wireless = không dây, kết nối mà không cần dây cáp."
-      },
-      {
-        "type": "mcq",
-        "question": "Which action means 'to remove a file or program'?",
-        "options": ["Install", "Upload", "Delete", "Charge"],
-        "correct": 2,
-        "explanation": "Delete = xóa."
-      },
-      {
-        "type": "mcq",
-        "question": "What is a 'drone'?",
-        "options": ["A type of speaker", "An unmanned flying device", "A wearable watch", "A portable charger"],
-        "correct": 1,
-        "explanation": "Drone = thiết bị bay không người lái."
-      },
-      {
-        "type": "mcq",
-        "question": "When a computer screen is 'frozen', it means ______.",
-        "options": ["it is very cold", "it is not responding", "it is turned off", "it is charging"],
-        "correct": 1,
-        "explanation": "Frozen = bị treo, không phản hồi."
-      },
-      {
-        "type": "mcq",
-        "question": "What does 'USB' stand for in computing?",
-        "options": ["Universal Serial Bus", "United System Board", "Universal Storage Backup", "User Service Box"],
-        "correct": 0,
-        "explanation": "USB = Universal Serial Bus, cổng kết nối phổ biến trên thiết bị điện tử."
-      },
-      {
-        "type": "mcq",
-        "question": "Which device is specifically designed for reading digital books?",
-        "options": ["Smartwatch", "E-reader", "Speaker", "Drone"],
-        "correct": 1,
-        "explanation": "E-reader = máy đọc sách điện tử, thiết bị chuyên dụng để đọc sách kỹ thuật số."
-      },
-      {
-        "type": "mcq",
-        "question": "What happens when you 'restart' a computer?",
-        "options": ["You turn it off completely", "You turn it off and on again", "You delete files", "You install software"],
-        "correct": 1,
-        "explanation": "Restart = khởi động lại (tắt rồi bật lại)."
-      },
-      {
-        "type": "mcq",
-        "question": "A 'touchscreen' allows you to ______.",
-        "options": ["type on a physical keyboard", "interact with the device by touching the screen", "connect to Wi-Fi", "charge the battery"],
-        "correct": 1,
-        "explanation": "Touchscreen = màn hình cảm ứng, cho phép tương tác bằng cách chạm vào màn hình."
-      }
-    ],
-    "exercises": [
-      {
-        "id": "v-mcq1",
-        "type": "mcq",
-        "question": "A _____ is a small computer you can carry in your pocket.",
-        "options": [
-          "smartphone",
-          "desktop",
-          "printer",
-          "speaker"
+        "q": "A software program designed for mobile phones is an _____.",
+        "opts": [
+          "application",
+          "accent",
+          "itinerary",
+          "habitat"
         ],
-        "correct": 0,
-        "explanation": "smartphone = dien thoai thong minh."
+        "c": 0,
+        "exp": "application (app) = ứng dụng."
       },
       {
-        "id": "v-mcq2",
-        "type": "mcq",
-        "question": "You need _____ to connect to the internet without wires.",
-        "options": [
-          "Wi-Fi",
-          "USB",
-          "HDMI",
-          "cable"
+        "q": "Smartphones _____ by millions of people every day.",
+        "opts": [
+          "are used",
+          "use",
+          "were using",
+          "used"
         ],
-        "correct": 0,
-        "explanation": "Wi-Fi = ket noi khong day."
+        "c": 0,
+        "exp": "Thì Hiện tại đơn bị động: 'are used'."
       },
       {
-        "id": "v-mcq3",
-        "type": "mcq",
-        "question": "When your phone has no power you need to _____ it.",
-        "options": [
-          "charge",
-          "delete",
-          "download",
-          "turn off"
+        "q": "Artificial _____ (AI) helps robots perform complex tasks.",
+        "opts": [
+          "Intelligence",
+          "Accent",
+          "Glacier",
+          "Priority"
         ],
-        "correct": 0,
-        "explanation": "charge = sac pin."
+        "c": 0,
+        "exp": "Artificial Intelligence = trí tuệ nhân tạo."
       },
       {
-        "id": "v-mcq4",
-        "type": "mcq",
-        "question": "A _____ is a harmful program that can damage your computer.",
-        "options": [
-          "virus",
-          "battery",
-          "screen",
-          "keyboard"
+        "q": "The new laptop model _____ last month in Hanoi.",
+        "opts": [
+          "was launched",
+          "launched",
+          "is launching",
+          "was launching"
         ],
-        "correct": 0,
-        "explanation": "virus = vi rut may tinh."
+        "c": 0,
+        "exp": "Thì Quá khứ đơn bị động: 'was launched'."
       },
       {
-        "id": "v-mcq5",
-        "type": "mcq",
-        "question": "To get data from the internet you _____ it.",
-        "options": [
-          "download",
-          "delete",
-          "upload",
-          "turn on"
+        "q": "You should _____ the battery before going on a long journey.",
+        "opts": [
+          "recharge",
+          "destroy",
+          "skip",
+          "delay"
         ],
-        "correct": 0,
-        "explanation": "download = tai xuong."
+        "c": 0,
+        "exp": "recharge = sạc lại pin."
+      },
+      {
+        "q": "This smart watch can _____ your heart rate during workouts.",
+        "opts": [
+          "monitor",
+          "delay",
+          "skip",
+          "bare"
+        ],
+        "c": 0,
+        "exp": "monitor = theo dõi."
+      },
+      {
+        "q": "Many new technological devices _____ next year.",
+        "opts": [
+          "will be invented",
+          "invent",
+          "invented",
+          "are inventing"
+        ],
+        "c": 0,
+        "exp": "Tương lai đơn bị động: 'will be invented'."
+      },
+      {
+        "q": "Which feature allows you to unlock your phone using your face?",
+        "opts": [
+          "face recognition",
+          "bare feet",
+          "thatched house",
+          "counsellor"
+        ],
+        "c": 0,
+        "exp": "face recognition = nhận diện khuôn mặt."
+      },
+      {
+        "q": "These exercises _____ by all students before 5 p.m.",
+        "opts": [
+          "must be completed",
+          "must complete",
+          "completed",
+          "complete"
+        ],
+        "c": 0,
+        "exp": "Động từ khuyết thiếu bị động: 'must be completed'."
+      },
+      {
+        "q": "The touch screen is very responsive and easy to _____.",
+        "opts": [
+          "operate",
+          "delay",
+          "skip",
+          "anxious"
+        ],
+        "c": 0,
+        "exp": "operate = thao tác, vận hành."
+      },
+      {
+        "q": "Which of the following are electronic devices? (Select 2 correct answers)",
+        "opts": [
+          "Laptop",
+          "Thatched roof",
+          "Tablet",
+          "Bare feet"
+        ],
+        "c": [
+          0,
+          2
+        ],
+        "exp": "Laptop và Tablet là các thiết bị điện tử."
+      },
+      {
+        "q": "Which verb forms are used in Passive Voice? (Select 2 correct answers)",
+        "opts": [
+          "be + V3/ed",
+          "V-ing alone",
+          "modal + be + V3/ed",
+          "do + V-inf"
+        ],
+        "c": [
+          0,
+          2
+        ],
+        "exp": "Câu bị động có dạng be + V3/ed hoặc modal + be + V3/ed."
+      },
+      {
+        "type": "matching",
+        "question": "Ghép từ vựng tiếng Anh (bên trái) với nghĩa tiếng Việt tương ứng (bên phải):",
+        "pairs": [
+          {
+            "left": "smart device",
+            "right": "thiết bị thông minh"
+          },
+          {
+            "left": "artificial intelligence",
+            "right": "trí tuệ nhân tạo (AI)"
+          },
+          {
+            "left": "application",
+            "right": "ứng dụng phần mềm"
+          },
+          {
+            "left": "recharge",
+            "right": "sạc lại pin"
+          },
+          {
+            "left": "feature",
+            "right": "tính năng"
+          }
+        ],
+        "explanation": "Ghép đúng cặp từ vựng theo chủ đề bài học."
+      },
+      {
+        "type": "fill_in_blank",
+        "question": "Don't forget to _____ your phone battery. (recharge/skip)",
+        "answer": "recharge",
+        "explanation": "recharge = sạc pin."
+      },
+      {
+        "type": "fill_in_blank",
+        "question": "This educational _____ helps me learn vocabulary. (app/accent)",
+        "answer": "app",
+        "explanation": "app = ứng dụng."
       }
     ]
   }

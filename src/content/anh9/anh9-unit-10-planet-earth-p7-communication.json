@@ -1,205 +1,198 @@
 {
   "content": {
+    "practice_heading": "Thực hành bài tập tổng hợp",
+    "exercises_heading": "Tự luyện",
     "theory": {
-      "title": "Communication: Discussing Environmental Issues",
+      "title": "Communication - Unit 10: Planet Earth",
       "sections": [
         {
-          "heading": "Everyday English: Expressing Opinions about the Environment",
-          "content": "<div class='bg-blue-50 dark:bg-blue-900/20 p-4 rounded-lg'><p class='font-semibold'>Useful Expressions:</p><table class='w-full border-collapse border border-gray-300 dark:border-gray-600 mt-3'><thead class='bg-blue-100 dark:bg-blue-900/30'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-bold'>Purpose</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-bold'>Expressions</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Stating a problem</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>I'm worried about... / The biggest issue is... / We're facing...</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Suggesting solutions</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>We should... / One solution is to... / It would be better to...</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Agreeing</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>I agree. / That's true. / Absolutely. / You're right.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Disagreeing politely</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>I see your point, but... / That's one way to look at it, but...</td></tr></tbody></table></div>"
-        },
-        {
-          "heading": "Sample Dialogue",
-          "content": "<div class='bg-gray-50 dark:bg-gray-800 p-6 rounded-xl'><div class='space-y-3'><p><strong class='text-blue-600'>Mai:</strong> I'm really worried about plastic pollution in our oceans.</p><p><strong class='text-green-600'>Nam:</strong> I agree. It's harming marine life. One solution is to use fewer plastic products.</p><p><strong class='text-blue-600'>Mai:</strong> Absolutely. We should also recycle more. My family, which recycles everything, produces very little waste.</p><p><strong class='text-green-600'>Nam:</strong> That's great! My school, where we have a recycling program, encourages students to bring reusable bottles.</p></div></div>"
+          "heading": "Tóm tắt bài học Communication",
+          "content": "\n      <div class='bg-blue-50 dark:bg-blue-900/20 border border-blue-200 dark:border-blue-700 p-4 rounded-xl mb-4 text-sm leading-relaxed'>\n        <p class='font-bold text-blue-800 dark:text-blue-300 mb-1'>📌 Tổng quan bài học Communication - Unit 10: Planet Earth</p>\n        <p>Học sinh ôn luyện kiến thức trọng tâm về từ vựng, ngữ pháp và kỹ năng bám sát Sách giáo khoa Tiếng Anh 9 Global Success.</p>\n      </div>\n    \n    <div class='fib-block mt-6 bg-blue-50 dark:bg-blue-900/20 border border-blue-200 dark:border-blue-700 rounded-xl p-5'>\n      <p class='font-bold text-blue-800 dark:text-blue-300 mb-3'>📝 Luyện tập trong khung xanh: Điền từ vào chỗ trống</p>\n      <div class='space-y-2 text-sm'>\n        <p>1. The destruction of forests leads to severe loss of <input class='fib-input w-36 px-2 py-1 border-2 border-gray-300 dark:border-gray-600 rounded text-center mx-1 font-medium' data-ans='biodiversity'>.</p><p>2. Tigers and pandas are protected because they are <input class='fib-input w-44 px-2 py-1 border-2 border-gray-300 dark:border-gray-600 rounded text-center mx-1 font-medium' data-ans='endangered species'>.</p>\n      </div>\n      <button class='fib-check mt-4 bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-2 px-5 rounded-lg shadow transition-all'>Kiểm tra đáp án</button>\n      <div class='fib-feedback mt-3'></div>\n    </div>\n  "
         }
       ]
     },
     "practice": [
       {
-        "type": "mcq",
-        "question": "Which expression is used to state a problem about the environment?",
-        "options": [
-          "Absolutely",
-          "I'm worried about",
-          "You're right",
-          "I see your point"
-        ],
-        "correct": 1,
-        "explanation": "'I'm worried about' được dùng để nêu vấn đề (I'm worried about plastic pollution)."
+        "type": "reading",
+        "title": "Reading Comprehension Task",
+        "text": "Planet Earth is home to millions of plant and animal species living in balanced ecosystems. Forests, oceans, and wetlands provide essential clean air, fresh water, and natural resources. However, human activities such as deforestation, industrial pollution, and over-hunting threaten global biodiversity. Severe consequences like climate change and extreme weather events are becoming more frequent. Protecting endangered species and establishing national conservation parks are vital steps to safeguard our planet for future generations."
       },
       {
-        "type": "mcq",
-        "question": "'I see your point, but...' is used to _____ politely.",
-        "options": [
-          "agree",
-          "disagree",
-          "suggest",
-          "thank"
+        "q": "What is the natural environment in which an animal lives called?",
+        "opts": [
+          "habitat",
+          "accent",
+          "itinerary",
+          "counsellor"
         ],
-        "correct": 1,
-        "explanation": "'I see your point, but...' dùng để phản đối/phản bác một cách lịch sự."
+        "c": 0,
+        "exp": "habitat = môi trường sống tự nhiên."
       },
       {
-        "type": "mcq",
-        "question": "What is Mai worried about in the sample dialogue?",
-        "options": [
-          "air pollution",
-          "plastic pollution in oceans",
-          "noise pollution",
-          "light pollution"
+        "q": "Species that are at risk of disappearing forever are _____ species.",
+        "opts": [
+          "endangered",
+          "official",
+          "bilingual",
+          "bare"
         ],
-        "correct": 1,
-        "explanation": "Mai says: 'I'm really worried about plastic pollution in our oceans.'"
+        "c": 0,
+        "exp": "endangered species = loài có nguy cơ tuyệt chủng."
       },
       {
-        "type": "mcq",
-        "question": "Which expression shows strong agreement?",
-        "options": [
-          "I see your point",
-          "That's one way to look at it",
-          "Absolutely",
-          "I'm not sure"
+        "q": "The Earth is the planet on _____ we live.",
+        "opts": [
+          "which",
+          "where",
+          "whom",
+          "whose"
         ],
-        "correct": 2,
-        "explanation": "'Absolutely' diễn tả sự đồng tình mạnh mẽ."
+        "c": 0,
+        "exp": "Giới từ + which: 'on which we live'."
       },
       {
-        "type": "mcq",
-        "question": "'One solution is to...' is used to _____.",
-        "options": [
-          "state a problem",
-          "suggest a solution",
-          "disagree politely",
-          "ask a question"
+        "q": "Reforestation helps stop _____ and soil erosion.",
+        "opts": [
+          "deforestation",
+          "bilingualism",
+          "accent",
+          "itinerary"
         ],
-        "correct": 1,
-        "explanation": "'One solution is to...' dùng để đề xuất giải pháp (One solution is to use fewer plastic products)."
+        "c": 0,
+        "exp": "deforestation = nạn phá rừng."
       },
       {
-        "type": "mcq",
-        "question": "What does Nam's school encourage students to bring?",
-        "options": [
-          "plastic bags",
-          "reusable bottles",
-          "disposable cups",
-          "paper towels"
+        "q": "The scientist for _____ I worked is an environmental expert.",
+        "opts": [
+          "whom",
+          "which",
+          "where",
+          "whose"
         ],
-        "correct": 1,
-        "explanation": "Nam says: 'My school encourages students to bring reusable bottles.'"
+        "c": 0,
+        "exp": "Giới từ 'for' + whom (chỉ người)."
       },
       {
-        "type": "mcq",
-        "question": "'That's one way to look at it, but...' expresses _____.",
-        "options": [
-          "strong agreement",
-          "polite disagreement",
-          "enthusiasm",
-          "confusion"
+        "q": "Rationing water and electricity helps reduce our carbon _____.",
+        "opts": [
+          "footprint",
+          "habitat",
+          "priority",
+          "eco-tour"
         ],
-        "correct": 1,
-        "explanation": "Cụm từ này dùng để phản đối một cách lịch sự, không đồng ý hoàn toàn."
+        "c": 0,
+        "exp": "carbon footprint = dấu chân cacbon."
       },
       {
-        "type": "mcq",
-        "question": "What does Mai's family do to reduce waste?",
-        "options": [
-          "They throw everything away",
-          "They recycle everything",
-          "They burn trash",
-          "They buy more plastic"
+        "q": "Marine _____ are severely polluted by plastic waste.",
+        "opts": [
+          "ecosystems",
+          "thatched houses",
+          "trams",
+          "suburbs"
         ],
-        "correct": 1,
-        "explanation": "Mai says: 'My family, which recycles everything, produces very little waste.'"
+        "c": 0,
+        "exp": "ecosystems = các hệ sinh thái."
       },
       {
-        "type": "mcq",
-        "question": "Which expression would you use to suggest reducing plastic use?",
-        "options": [
-          "We should",
-          "I'm worried about",
-          "That's true",
-          "I see"
+        "q": "We must increase efforts for wildlife _____.",
+        "opts": [
+          "conservation",
+          "anxiety",
+          "delay",
+          "gap"
         ],
-        "correct": 0,
-        "explanation": "'We should' dùng để đề xuất hành động (We should reduce plastic use)."
+        "c": 0,
+        "exp": "conservation = sự bảo tồn."
       },
       {
-        "type": "mcq",
-        "question": "The sample dialogue uses the non-defining clause 'where we have a recycling program' to describe _____.",
-        "options": [
-          "Mai's house",
-          "Nam's school",
-          "the ocean",
-          "the park"
+        "q": "Global _____ is causing sea levels to rise.",
+        "opts": [
+          "warming",
+          "feet",
+          "tongue",
+          "canyon"
         ],
-        "correct": 1,
-        "explanation": "'My school, where we have a recycling program...' mô tả trường của Nam."
-      }
-    ],
-    "exercises": [
-      {
-        "id": "p7-mcq1",
-        "type": "mcq",
-        "question": "Which expression is used to state a problem?",
-        "options": [
-          "I agree",
-          "I'm worried about",
-          "Absolutely",
-          "You're right"
-        ],
-        "correct": 1,
-        "explanation": "'I'm worried about' được dùng để nêu vấn đề."
+        "c": 0,
+        "exp": "Global warming = sự nóng lên toàn cầu."
       },
       {
-        "id": "p7-mcq2",
-        "type": "mcq",
-        "question": "Which expression is used to suggest a solution?",
-        "options": [
-          "That's true",
-          "One solution is to",
-          "I see your point",
-          "Absolutely"
+        "q": "The national park in _____ rare birds live is strictly protected.",
+        "opts": [
+          "which",
+          "where",
+          "who",
+          "whose"
         ],
-        "correct": 1,
-        "explanation": "'One solution is to' được dùng để đề xuất giải pháp."
+        "c": 0,
+        "exp": "in which = nơi mà."
       },
       {
-        "id": "p7-mcq3",
-        "type": "mcq",
-        "question": "What does Mai's family do according to the dialogue?",
-        "options": [
-          "They waste a lot",
-          "They recycle everything",
-          "They buy plastic",
-          "They ignore pollution"
+        "q": "Which of the following cause environmental pollution? (Select 2 correct answers)",
+        "opts": [
+          "Industrial emissions",
+          "Reforestation",
+          "Plastic waste",
+          "Using solar energy"
         ],
-        "correct": 1,
-        "explanation": "Mai's family recycles everything and produces very little waste."
+        "c": [
+          0,
+          2
+        ],
+        "exp": "Khí thải công nghiệp và rác thải nhựa gây ô nhiễm môi trường."
       },
       {
-        "id": "p7-mcq4",
-        "type": "mcq",
-        "question": "What does Nam's school encourage?",
-        "options": [
-          "using plastic bags",
-          "bringing reusable bottles",
-          "buying bottled water",
-          "throwing away paper"
+        "q": "Which prepositions can go directly before 'which' in relative clauses? (Select 2 correct answers)",
+        "opts": [
+          "in",
+          "that",
+          "on",
+          "who"
         ],
-        "correct": 1,
-        "explanation": "Nam's school encourages students to bring reusable bottles."
+        "c": [
+          0,
+          2
+        ],
+        "exp": "in which, on which là dạng giới từ + đại từ quan hệ hợp lệ."
       },
       {
-        "id": "p7-mcq5",
-        "type": "mcq",
-        "question": "Which expression is used to disagree politely?",
-        "options": [
-          "Absolutely",
-          "You're right",
-          "I see your point, but",
-          "That's true"
+        "type": "matching",
+        "question": "Ghép từ vựng tiếng Anh (bên trái) với nghĩa tiếng Việt tương ứng (bên phải):",
+        "pairs": [
+          {
+            "left": "biodiversity",
+            "right": "đa dạng sinh học"
+          },
+          {
+            "left": "ecosystem",
+            "right": "hệ sinh thái"
+          },
+          {
+            "left": "habitat",
+            "right": "môi trường sống"
+          },
+          {
+            "left": "endangered species",
+            "right": "loài bị đe dọa tuyệt chủng"
+          },
+          {
+            "left": "global warming",
+            "right": "sự nóng lên toàn cầu"
+          }
         ],
-        "correct": 2,
-        "explanation": "'I see your point, but' được dùng để phản đối một cách lịch sự."
+        "explanation": "Ghép đúng cặp từ vựng theo chủ đề bài học."
+      },
+      {
+        "type": "fill_in_blank",
+        "question": "Cutting down trees destroys natural _____. (habitats/accents)",
+        "answer": "habitats",
+        "explanation": "habitats = môi trường sống."
+      },
+      {
+        "type": "fill_in_blank",
+        "question": "We need forest _____ to save wild animals. (conservation/priority)",
+        "answer": "conservation",
+        "explanation": "conservation = bảo tồn."
       }
     ]
   }

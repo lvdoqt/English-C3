@@ -1,5 +1,7 @@
 {
   "content": {
+    "practice_heading": "Thực hành trắc nghiệm",
+    "exercises_heading": "Tự luyện",
     "theory": {
       "title": "A Closer Look 1 - Vocabulary & Pronunciation",
       "sections": [
@@ -91,6 +93,45 @@
         "options": ["poor", "excellent", "limited", "expensive but low quality"],
         "correct": 1,
         "explanation": "Healthcare services in cities are usually excellent."
+      },
+      {
+        "type": "matching",
+        "question": "Ghép từ loại City features/Problems/Advantages (bên trái) với nghĩa tiếng Việt tương ứng (bên phải):",
+        "pairs": [
+          {
+            "left": "skyscraper",
+            "right": "nhà chọc trời"
+          },
+          {
+            "left": "public transport",
+            "right": "phương tiện công cộng"
+          },
+          {
+            "left": "traffic jam",
+            "right": "kẹt xe"
+          },
+          {
+            "left": "air pollution",
+            "right": "ô nhiễm không khí"
+          },
+          {
+            "left": "high cost of living",
+            "right": "chi phí sinh hoạt cao"
+          },
+          {
+            "left": "job opportunities",
+            "right": "cơ hội việc làm"
+          },
+          {
+            "left": "healthcare",
+            "right": "chăm sóc sức khỏe"
+          },
+          {
+            "left": "crime",
+            "right": "tội phạm"
+          }
+        ],
+        "explanation": "Ghép đúng nghĩa giữa từ vựng về thành phố và nghĩa tiếng Việt."
       }
     ],
     "exercises": [
@@ -170,6 +211,81 @@
         ],
         "correct": 2,
         "explanation": "opportunity → op<strong>por</strong>TUNity, trọng âm rơi vào âm tiết thứ ba."
+      },
+      {
+        "id": "acl1-match1",
+        "type": "matching",
+        "question": "Nối nghĩa tiếng Việt (bên trái) với từ vựng tiếng Anh tương ứng (bên phải):",
+        "pairs": [
+          {
+            "left": "trung tâm thương mại",
+            "right": "shopping mall"
+          },
+          {
+            "left": "tàu điện ngầm",
+            "right": "metro"
+          },
+          {
+            "left": "cơ sở hạ tầng",
+            "right": "infrastructure"
+          },
+          {
+            "left": "ô nhiễm tiếng ồn",
+            "right": "noise pollution"
+          },
+          {
+            "left": "quá đông đúc",
+            "right": "overcrowding"
+          },
+          {
+            "left": "hiện đại",
+            "right": "modern"
+          }
+        ],
+        "explanation": "Ghép đúng nghĩa của từng từ vựng A Closer Look 1."
+      },
+      {
+        "id": "acl1-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Kéo từ trong ngân hàng từ vào các ô trống (Chế độ dễ):",
+        "sentences": [
+          "A {0} is a very tall building in a city.",
+          "There are many {1} jams during rush hours.",
+          "{2} {3} includes buses and metro.",
+          "The {4} of living in big cities is very high.",
+          "The city offers good {5} services and modern facilities."
+        ],
+        "blanks": [
+          "skyscraper",
+          "traffic",
+          "Public",
+          "transport",
+          "cost",
+          "healthcare"
+        ],
+        "explanation": "skyscraper = nhà chọc trời, traffic jams = kẹt xe, public transport = phương tiện công cộng, cost of living = chi phí sinh hoạt, healthcare = chăm sóc sức khỏe."
+      },
+      {
+        "id": "acl1-fib2",
+        "type": "fib",
+        "mode": "hard",
+        "question_text": "Tự điền từ vựng thích hợp vào chỗ trống (không có từ gợi ý):",
+        "sentences": [
+          "People in big cities often suffer from air {0} and noise pollution.",
+          "{1} is a serious problem when too many people live in one area.",
+          "There are many {2} opportunities for young people in the city.",
+          "A {3} is an underground railway system.",
+          "The city has good {4} such as roads, bridges and metro lines."
+        ],
+        "blanks": [
+          "pollution",
+          "Overcrowding",
+          "job",
+          "metro",
+          "infrastructure"
+        ],
+        "explanation": "air pollution = ô nhiễm không khí, overcrowding = quá đông đúc, job opportunities = cơ hội việc làm, metro = tàu điện ngầm, infrastructure = cơ sở hạ tầng."
       }
     ]
   }

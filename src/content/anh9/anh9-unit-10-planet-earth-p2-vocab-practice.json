@@ -1,208 +1,198 @@
 {
   "content": {
+    "practice_heading": "Thực hành bài tập tổng hợp",
+    "exercises_heading": "Tự luyện",
     "theory": {
-      "title": "Luyện tập từ vựng Unit 10",
+      "title": "Luyện tập từ vựng - Unit 10: Planet Earth",
       "sections": [
         {
-          "heading": "Practice 1: Match the words with their meanings",
-          "content": "<p>Nối từ vựng với nghĩa tiếng Việt tương ứng.</p><div class='bg-yellow-50 dark:bg-yellow-900/20 border-l-4 border-yellow-400 p-4 rounded'><p class='text-sm'><strong>pollution</strong> - ô nhiễm<br><strong>conservation</strong> - bảo tồn<br><strong>global warming</strong> - sự nóng lên toàn cầu<br><strong>ecosystem</strong> - hệ sinh thái<br><strong>renewable energy</strong> - năng lượng tái tạo<br><strong>climate change</strong> - biến đổi khí hậu<br><strong>deforestation</strong> - phá rừng<br><strong>biodiversity</strong> - đa dạng sinh học</p></div>"
-        },
-        {
-          "heading": "Practice 2: Complete the sentences",
-          "content": "<p>Điền từ thích hợp vào chỗ trống.</p><ol class='list-decimal pl-5 space-y-2'><li>Burning __________ causes air pollution and contributes to global warming.</li><li>We should __________ plastic, glass, and paper to reduce waste.</li><li>The __________ of rainforests is destroying many animal habitats.</li><li>__________ energy sources like wind and solar power are clean and sustainable.</li><li>__________ refers to the variety of plant and animal life in a habitat.</li></ol><p><strong>Đáp án:</strong> (1) fossil fuels, (2) recycle, (3) deforestation, (4) Renewable, (5) Biodiversity</p>"
-        },
-        {
-          "heading": "Practice 3: Word stress",
-          "content": "<p><strong>Quy tắc:</strong> Các từ kết thúc bằng <strong>-tion, -ic, -ity, -ial, -ence</strong> thường có trọng âm rơi vào âm tiết liền trước hậu tố.</p><table class='w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-gray-100 dark:bg-gray-800'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Word</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Stress</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>pollution</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>pol<strong>LU</strong>tion</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>conservation</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>conser<strong>VA</strong>tion</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>ecosystem</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>E</strong>cosystem</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>biodiversity</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>biodi<strong>VER</strong>sity</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>atmosphere</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>AT</strong>mosphere</td></tr></tbody></table>"
+          "heading": "Tóm tắt bài học Luyện tập từ vựng",
+          "content": "\n      <div class='bg-blue-50 dark:bg-blue-900/20 border border-blue-200 dark:border-blue-700 p-4 rounded-xl mb-4 text-sm leading-relaxed'>\n        <p class='font-bold text-blue-800 dark:text-blue-300 mb-1'>📌 Tổng quan bài học Luyện tập từ vựng - Unit 10: Planet Earth</p>\n        <p>Học sinh ôn luyện kiến thức trọng tâm về từ vựng, ngữ pháp và kỹ năng bám sát Sách giáo khoa Tiếng Anh 9 Global Success.</p>\n      </div>\n    \n    <div class='fib-block mt-6 bg-blue-50 dark:bg-blue-900/20 border border-blue-200 dark:border-blue-700 rounded-xl p-5'>\n      <p class='font-bold text-blue-800 dark:text-blue-300 mb-3'>📝 Luyện tập trong khung xanh: Điền từ vào chỗ trống</p>\n      <div class='space-y-2 text-sm'>\n        <p>1. The destruction of forests leads to severe loss of <input class='fib-input w-36 px-2 py-1 border-2 border-gray-300 dark:border-gray-600 rounded text-center mx-1 font-medium' data-ans='biodiversity'>.</p><p>2. Tigers and pandas are protected because they are <input class='fib-input w-44 px-2 py-1 border-2 border-gray-300 dark:border-gray-600 rounded text-center mx-1 font-medium' data-ans='endangered species'>.</p>\n      </div>\n      <button class='fib-check mt-4 bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-2 px-5 rounded-lg shadow transition-all'>Kiểm tra đáp án</button>\n      <div class='fib-feedback mt-3'></div>\n    </div>\n  "
         }
       ]
     },
     "practice": [
       {
-        "type": "mcq",
-        "question": "The word 'biodiversity' has stress on which syllable?",
-        "options": [
-          "First",
-          "Second",
-          "Third",
-          "Fourth"
-        ],
-        "correct": 3,
-        "explanation": "Biodiversity → biodi<strong>VER</strong>sity, trọng âm rơi vào âm tiết thứ tư."
+        "type": "reading",
+        "title": "Reading Comprehension Task",
+        "text": "Planet Earth is home to millions of plant and animal species living in balanced ecosystems. Forests, oceans, and wetlands provide essential clean air, fresh water, and natural resources. However, human activities such as deforestation, industrial pollution, and over-hunting threaten global biodiversity. Severe consequences like climate change and extreme weather events are becoming more frequent. Protecting endangered species and establishing national conservation parks are vital steps to safeguard our planet for future generations."
       },
       {
-        "type": "mcq",
-        "question": "Which word means 'năng lượng tái tạo'?",
-        "options": [
-          "fossil fuel",
-          "renewable energy",
-          "natural gas",
-          "nuclear power"
+        "q": "What is the natural environment in which an animal lives called?",
+        "opts": [
+          "habitat",
+          "accent",
+          "itinerary",
+          "counsellor"
         ],
-        "correct": 1,
-        "explanation": "Renewable energy = năng lượng tái tạo (như mặt trời, gió)."
+        "c": 0,
+        "exp": "habitat = môi trường sống tự nhiên."
       },
       {
-        "type": "mcq",
-        "question": "Burning fossil fuels causes air _____.",
-        "options": [
+        "q": "Species that are at risk of disappearing forever are _____ species.",
+        "opts": [
+          "endangered",
+          "official",
+          "bilingual",
+          "bare"
+        ],
+        "c": 0,
+        "exp": "endangered species = loài có nguy cơ tuyệt chủng."
+      },
+      {
+        "q": "The Earth is the planet on _____ we live.",
+        "opts": [
+          "which",
+          "where",
+          "whom",
+          "whose"
+        ],
+        "c": 0,
+        "exp": "Giới từ + which: 'on which we live'."
+      },
+      {
+        "q": "Reforestation helps stop _____ and soil erosion.",
+        "opts": [
+          "deforestation",
+          "bilingualism",
+          "accent",
+          "itinerary"
+        ],
+        "c": 0,
+        "exp": "deforestation = nạn phá rừng."
+      },
+      {
+        "q": "The scientist for _____ I worked is an environmental expert.",
+        "opts": [
+          "whom",
+          "which",
+          "where",
+          "whose"
+        ],
+        "c": 0,
+        "exp": "Giới từ 'for' + whom (chỉ người)."
+      },
+      {
+        "q": "Rationing water and electricity helps reduce our carbon _____.",
+        "opts": [
+          "footprint",
+          "habitat",
+          "priority",
+          "eco-tour"
+        ],
+        "c": 0,
+        "exp": "carbon footprint = dấu chân cacbon."
+      },
+      {
+        "q": "Marine _____ are severely polluted by plastic waste.",
+        "opts": [
+          "ecosystems",
+          "thatched houses",
+          "trams",
+          "suburbs"
+        ],
+        "c": 0,
+        "exp": "ecosystems = các hệ sinh thái."
+      },
+      {
+        "q": "We must increase efforts for wildlife _____.",
+        "opts": [
           "conservation",
-          "pollution",
-          "ecosystem",
-          "biodiversity"
+          "anxiety",
+          "delay",
+          "gap"
         ],
-        "correct": 1,
-        "explanation": "Burning fossil fuels (đốt nhiên liệu hóa thạch) gây ô nhiễm không khí."
+        "c": 0,
+        "exp": "conservation = sự bảo tồn."
       },
       {
-        "type": "mcq",
-        "question": "The word 'atmosphere' has stress on which syllable?",
-        "options": [
-          "First",
-          "Second",
-          "Third",
-          "Fourth"
+        "q": "Global _____ is causing sea levels to rise.",
+        "opts": [
+          "warming",
+          "feet",
+          "tongue",
+          "canyon"
         ],
-        "correct": 0,
-        "explanation": "Atmosphere → <strong>AT</strong>mosphere, trọng âm rơi vào âm tiết thứ nhất."
+        "c": 0,
+        "exp": "Global warming = sự nóng lên toàn cầu."
       },
       {
-        "type": "mcq",
-        "question": "_____ refers to the variety of plant and animal life in a habitat.",
-        "options": [
-          "Pollution",
-          "Biodiversity",
-          "Deforestation",
-          "Climate"
+        "q": "The national park in _____ rare birds live is strictly protected.",
+        "opts": [
+          "which",
+          "where",
+          "who",
+          "whose"
         ],
-        "correct": 1,
-        "explanation": "Biodiversity = đa dạng sinh học (sự đa dạng của các loài thực vật và động vật)."
+        "c": 0,
+        "exp": "in which = nơi mà."
       },
       {
-        "type": "mcq",
-        "question": "The opposite of 'renewable' is _____.",
-        "options": [
-          "clean",
-          "sustainable",
-          "non-renewable",
-          "green"
+        "q": "Which of the following cause environmental pollution? (Select 2 correct answers)",
+        "opts": [
+          "Industrial emissions",
+          "Reforestation",
+          "Plastic waste",
+          "Using solar energy"
         ],
-        "correct": 2,
-        "explanation": "Non-renewable (không thể tái tạo) là trái nghĩa với renewable (có thể tái tạo)."
+        "c": [
+          0,
+          2
+        ],
+        "exp": "Khí thải công nghiệp và rác thải nhựa gây ô nhiễm môi trường."
       },
       {
-        "type": "mcq",
-        "question": "'Pollution' has stress on which syllable?",
-        "options": [
-          "First",
-          "Second",
-          "Third"
+        "q": "Which prepositions can go directly before 'which' in relative clauses? (Select 2 correct answers)",
+        "opts": [
+          "in",
+          "that",
+          "on",
+          "who"
         ],
-        "correct": 1,
-        "explanation": "Pollution → pol<strong>LU</strong>tion, trọng âm rơi vào âm tiết thứ hai."
+        "c": [
+          0,
+          2
+        ],
+        "exp": "in which, on which là dạng giới từ + đại từ quan hệ hợp lệ."
       },
       {
-        "type": "mcq",
-        "question": "We should _____ paper, glass, and plastic to reduce waste.",
-        "options": [
-          "recycle",
-          "waste",
-          "burn",
-          "bury"
+        "type": "matching",
+        "question": "Ghép từ vựng tiếng Anh (bên trái) với nghĩa tiếng Việt tương ứng (bên phải):",
+        "pairs": [
+          {
+            "left": "biodiversity",
+            "right": "đa dạng sinh học"
+          },
+          {
+            "left": "ecosystem",
+            "right": "hệ sinh thái"
+          },
+          {
+            "left": "habitat",
+            "right": "môi trường sống"
+          },
+          {
+            "left": "endangered species",
+            "right": "loài bị đe dọa tuyệt chủng"
+          },
+          {
+            "left": "global warming",
+            "right": "sự nóng lên toàn cầu"
+          }
         ],
-        "correct": 0,
-        "explanation": "Recycle (tái chế) giúp giảm rác thải và bảo vệ môi trường."
+        "explanation": "Ghép đúng cặp từ vựng theo chủ đề bài học."
       },
       {
-        "type": "mcq",
-        "question": "The word 'deforestation' has how many syllables?",
-        "options": [
-          "Three",
-          "Four",
-          "Five",
-          "Six"
-        ],
-        "correct": 2,
-        "explanation": "Deforestation có 5 âm tiết: de-for-es-ta-tion."
+        "type": "fill_in_blank",
+        "question": "Cutting down trees destroys natural _____. (habitats/accents)",
+        "answer": "habitats",
+        "explanation": "habitats = môi trường sống."
       },
       {
-        "type": "mcq",
-        "question": "'Climate change' refers to long-term changes in _____.",
-        "options": [
-          "temperature and weather patterns",
-          "ocean currents only",
-          "animal populations",
-          "soil composition"
-        ],
-        "correct": 0,
-        "explanation": "Climate change = biến đổi khí hậu, thay đổi nhiệt độ và thời tiết dài hạn."
-      }
-    ],
-    "exercises": [
-      {
-        "id": "p2-mcq1",
-        "type": "mcq",
-        "question": "Burning fossil fuels contributes to _____.",
-        "options": [
-          "biodiversity",
-          "global warming",
-          "conservation",
-          "ecosystem"
-        ],
-        "correct": 1,
-        "explanation": "Đốt nhiên liệu hóa thạch góp phần vào sự nóng lên toàn cầu (global warming)."
-      },
-      {
-        "id": "p2-mcq2",
-        "type": "mcq",
-        "question": "The word 'conservation' has stress on which syllable?",
-        "options": [
-          "First",
-          "Second",
-          "Third",
-          "Fourth"
-        ],
-        "correct": 2,
-        "explanation": "conservation → conser<strong>VA</strong>tion, trọng âm rơi vào âm tiết thứ ba."
-      },
-      {
-        "id": "p2-mcq3",
-        "type": "mcq",
-        "question": "_____ is the variety of plant and animal life in a habitat.",
-        "options": [
-          "Pollution",
-          "Biodiversity",
-          "Deforestation",
-          "Atmosphere"
-        ],
-        "correct": 1,
-        "explanation": "Biodiversity = đa dạng sinh học."
-      },
-      {
-        "id": "p2-mcq4",
-        "type": "mcq",
-        "question": "Wind and solar power are examples of _____ energy.",
-        "options": [
-          "fossil",
-          "renewable",
-          "nuclear",
-          "chemical"
-        ],
-        "correct": 1,
-        "explanation": "Wind and solar power = năng lượng tái tạo (renewable energy)."
-      },
-      {
-        "id": "p2-mcq5",
-        "type": "mcq",
-        "question": "The word 'ecosystem' has stress on which syllable?",
-        "options": [
-          "First",
-          "Second",
-          "Third",
-          "Fourth"
-        ],
-        "correct": 0,
-        "explanation": "ecosystem → <strong>E</strong>cosystem, trọng âm rơi vào âm tiết thứ nhất."
+        "type": "fill_in_blank",
+        "question": "We need forest _____ to save wild animals. (conservation/priority)",
+        "answer": "conservation",
+        "explanation": "conservation = bảo tồn."
       }
     ]
   }

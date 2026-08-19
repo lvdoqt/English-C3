@@ -1,5 +1,7 @@
 {
   "content": {
+    "practice_heading": "Thực hành dự án",
+    "exercises_heading": "Tự luyện",
     "theory": {
       "title": "Project: City problems and solutions",
       "sections": [
@@ -83,6 +85,33 @@
         "options": ["Conclusion", "Budget", "Timeline", "Questions"],
         "correct": 0,
         "explanation": "The presentation structure: Introduction → Description → Causes → Solutions → Conclusion."
+      },
+      {
+        "type": "matching",
+        "question": "Ghép phần trình bày (bên trái) với nội dung tương ứng (bên phải):",
+        "pairs": [
+          {
+            "left": "Introduction",
+            "right": "Introduce the problem and the city"
+          },
+          {
+            "left": "Description",
+            "right": "Describe how serious the problem is"
+          },
+          {
+            "left": "Causes",
+            "right": "What causes this problem"
+          },
+          {
+            "left": "Solutions",
+            "right": "Suggest 2-3 practical solutions"
+          },
+          {
+            "left": "Conclusion",
+            "right": "Summarise and call for action"
+          }
+        ],
+        "explanation": "Ghép đúng chức năng của từng phần trong bài thuyết trình dự án."
       }
     ],
     "exercises": [
@@ -92,6 +121,76 @@
         "question": "Write a short proposal (80-100 words) about a city problem and suggest solutions. Use at least one double comparative (the more... the more...).",
         "sample_answer": "Our group chose air pollution in Ho Chi Minh City. The more factories and vehicles there are, the more polluted the air becomes. This causes health problems for residents. To solve this, we should plant more trees in the city. Trees absorb CO2 and release oxygen. The government should also encourage people to use electric vehicles instead of petrol cars. Factories must install air filters. If we do these things, the air quality will improve. Everyone should take action to protect our environment.",
         "explanation": "Học sinh viết đề xuất về vấn đề thành phố và giải pháp, sử dụng so sánh kép."
+      },
+      {
+        "id": "proj-match1",
+        "type": "matching",
+        "question": "Nối vấn đề thành phố (bên trái) với giải pháp phù hợp (bên phải):",
+        "pairs": [
+          {
+            "left": "Traffic congestion",
+            "right": "Improve public transport and build metro lines"
+          },
+          {
+            "left": "Air pollution",
+            "right": "Plant more trees and use electric vehicles"
+          },
+          {
+            "left": "Noise pollution",
+            "right": "Limit construction at night and use soundproof glass"
+          },
+          {
+            "left": "Overcrowding",
+            "right": "Develop suburbs and improve infrastructure"
+          },
+          {
+            "left": "Waste management",
+            "right": "Sort rubbish and start recycling programmes"
+          }
+        ],
+        "explanation": "Ghép đúng vấn đề đô thị với giải pháp khả thi."
+      },
+      {
+        "id": "proj-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Kéo từ trong ngân hàng từ vào các ô trống về cấu trúc dự án (Chế độ dễ):",
+        "sentences": [
+          "Step 1 of the project is to choose a city {0}.",
+          "The presentation includes Introduction, Description, {1}, Solutions, and Conclusion.",
+          "The Solutions part should suggest 2-3 practical {2}.",
+          "The main cause of traffic congestion is the increase in private {3}.",
+          "In the conclusion, we should {4} and call for action."
+        ],
+        "blanks": [
+          "problem",
+          "Causes",
+          "solutions",
+          "vehicles",
+          "summarise"
+        ],
+        "explanation": "problem = vấn đề, Causes = nguyên nhân, solutions = giải pháp, vehicles = phương tiện, summarise = tóm tắt."
+      },
+      {
+        "id": "proj-fib2",
+        "type": "fib",
+        "mode": "hard",
+        "question_text": "Tự điền từ thích hợp vào chỗ trống (không có từ gợi ý):",
+        "sentences": [
+          "Step 1 of the project is to choose a city problem and {0} it.",
+          "The {1} part should describe how serious the problem is.",
+          "The government should {2} public transport by building more metro lines.",
+          "In the conclusion, we should summarise and call for {3}.",
+          "The sample project focuses on traffic congestion in {4}."
+        ],
+        "blanks": [
+          "research",
+          "Description",
+          "improve",
+          "action",
+          "Ha Noi"
+        ],
+        "explanation": "research = nghiên cứu, Description = phần mô tả, improve = cải thiện, action = hành động, Ha Noi = Hà Nội."
       }
     ]
   }

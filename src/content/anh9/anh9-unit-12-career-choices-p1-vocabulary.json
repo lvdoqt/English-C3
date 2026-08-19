@@ -1,159 +1,198 @@
 {
   "content": {
+    "practice_heading": "Thực hành bài tập tổng hợp",
+    "exercises_heading": "Tự luyện",
     "theory": {
-      "title": "Từ vựng Unit 12: Career Choices",
+      "title": "Từ vựng - Unit 12: Career Choices",
       "sections": [
         {
-          "heading": "Careers (Nghề nghiệp)",
-          "content": "<table class='w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-blue-100 dark:bg-blue-900/30'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Word</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>IPA</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Nghĩa</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Ví dụ</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>doctor</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˈdɒktə(r)/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>bác sĩ</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>She works as a <strong>doctor</strong> at the local hospital.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>engineer</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˌendʒɪˈnɪə(r)/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>kỹ sư</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>My brother is a software <strong>engineer</strong>.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>lawyer</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˈlɔːjə(r)/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>luật sư</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>The <strong>lawyer</strong> defended her client successfully.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>nurse</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/nɜːs/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>y tá</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Nurses take care of patients in hospitals.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>pilot</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˈpaɪlət/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>phi công</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>The <strong>pilot</strong> flew the plane safely.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>chef</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ʃef/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>đầu bếp</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>The <strong>chef</strong> prepared a delicious meal.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>scientist</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˈsaɪəntɪst/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>nhà khoa học</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Marie Curie was a famous <strong>scientist</strong>.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>programmer</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˈprəʊɡræmə(r)/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>lập trình viên</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>The <strong>programmer</strong> fixed the software bug.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>accountant</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/əˈkaʊntənt/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>kế toán</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>My aunt works as an <strong>accountant</strong>.</td></tr></tbody></table>"
-        },
-        {
-          "heading": "Skills (Kỹ năng)",
-          "content": "<table class='w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-green-100 dark:bg-green-900/30'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Word</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>IPA</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Nghĩa</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Ví dụ</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>communication</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/kəˌmjuːnɪˈkeɪʃn/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>giao tiếp</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Good <strong>communication</strong> is vital at work.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>teamwork</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˈtiːmwɜːk/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>làm việc nhóm</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>Teamwork</strong> helps us finish projects faster.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>leadership</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˈliːdəʃɪp/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>lãnh đạo</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>She has strong <strong>leadership</strong> skills.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>problem-solving</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˈprɒbləm ˌsɒlvɪŋ/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>giải quyết vấn đề</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>Problem-solving</strong> is a key skill for engineers.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>creativity</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˌkriːeɪˈtɪvəti/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>sáng tạo</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Artists need a lot of <strong>creativity</strong>.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>time management</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/taɪm ˈmænɪdʒmənt/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>quản lý thời gian</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Good <strong>time management</strong> helps you meet deadlines.</td></tr></tbody></table>"
-        },
-        {
-          "heading": "Education & Work (Giáo dục & Công việc)",
-          "content": "<table class='w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-purple-100 dark:bg-purple-900/30'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Word</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>IPA</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Nghĩa</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Ví dụ</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>degree</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/dɪˈɡriː/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>bằng cấp</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>She has a <strong>degree</strong> in Economics.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>diploma</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/dɪˈpləʊmə/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>văn bằng</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>He earned a <strong>diploma</strong> in graphic design.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>certificate</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/səˈtɪfɪkət/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>chứng chỉ</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>You need a <strong>certificate</strong> to teach English.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>salary</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˈsæləri/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>lương</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>The <strong>salary</strong> for this job is competitive.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>promotion</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/prəˈməʊʃn/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>thăng chức</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>He got a <strong>promotion</strong> after two years.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>internship</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˈɪntɜːnʃɪp/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>thực tập</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>She did an <strong>internship</strong> at a tech company.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>work experience</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/wɜːk ɪkˈspɪriəns/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>kinh nghiệm làm việc</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Employers value <strong>work experience</strong>.</td></tr></tbody></table>"
+          "heading": "Tóm tắt bài học Từ vựng",
+          "content": "\n      <div class='bg-gradient-to-br from-amber-50 to-indigo-50 dark:from-amber-900/20 dark:to-indigo-900/20 border border-amber-200 dark:border-amber-700 rounded-2xl p-5 mb-4'>\n        <p class='text-gray-700 dark:text-gray-300 leading-relaxed'>Danh sách từ vựng trọn bộ <strong class='text-amber-700 dark:text-amber-300'>Unit 12: Career Choices</strong> (Tiếng Anh 9 – Global Success), đầy đủ phiên âm, loại từ, nghĩa và ví dụ minh họa.</p>\n      </div>\n      <div class='overflow-x-auto rounded-xl border border-gray-200 dark:border-gray-700'>\n        <table class='w-full border-collapse text-sm'>\n          <thead class='bg-amber-100 dark:bg-amber-900/40'>\n            <tr><th class='border border-gray-300 dark:border-gray-600 px-3 py-2 text-left'>Từ vựng</th><th class='border border-gray-300 dark:border-gray-600 px-2 py-2 text-center'>Loại</th><th class='border border-gray-300 dark:border-gray-600 px-2 py-2 text-left'>Phiên âm</th><th class='border border-gray-300 dark:border-gray-600 px-3 py-2 text-left'>Nghĩa</th><th class='border border-gray-300 dark:border-gray-600 px-3 py-2 text-left'>Ví dụ</th></tr>\n          </thead>\n          <tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-3 py-2 font-semibold text-amber-700 dark:text-amber-300'>occupation</td><td class='border border-gray-300 dark:border-gray-600 px-2 py-2 text-center text-xs text-gray-500'>n</td><td class='border border-gray-300 dark:border-gray-600 px-2 py-2 font-mono text-xs'>/ˌɒkjuˈpeɪʃn/</td><td class='border border-gray-300 dark:border-gray-600 px-3 py-2'>nghề nghiệp</td><td class='border border-gray-300 dark:border-gray-600 px-3 py-2'>Teaching is a noble occupation.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-3 py-2 font-semibold text-amber-700 dark:text-amber-300'>career guidance</td><td class='border border-gray-300 dark:border-gray-600 px-2 py-2 text-center text-xs text-gray-500'>np</td><td class='border border-gray-300 dark:border-gray-600 px-2 py-2 font-mono text-xs'>/kəˈrɪə ˈɡaɪdns/</td><td class='border border-gray-300 dark:border-gray-600 px-3 py-2'>tư vấn hướng nghiệp</td><td class='border border-gray-300 dark:border-gray-600 px-3 py-2'>Schools provide career guidance for 9th graders.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-3 py-2 font-semibold text-amber-700 dark:text-amber-300'>qualification</td><td class='border border-gray-300 dark:border-gray-600 px-2 py-2 text-center text-xs text-gray-500'>n</td><td class='border border-gray-300 dark:border-gray-600 px-2 py-2 font-mono text-xs'>/ˌkwɒlɪfɪˈkeɪʃn/</td><td class='border border-gray-300 dark:border-gray-600 px-3 py-2'>bằng cấp, trình độ</td><td class='border border-gray-300 dark:border-gray-600 px-3 py-2'>She has high academic qualifications.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-3 py-2 font-semibold text-amber-700 dark:text-amber-300'>interviewee</td><td class='border border-gray-300 dark:border-gray-600 px-2 py-2 text-center text-xs text-gray-500'>n</td><td class='border border-gray-300 dark:border-gray-600 px-2 py-2 font-mono text-xs'>/ˌɪntəvjuːˈiː/</td><td class='border border-gray-300 dark:border-gray-600 px-3 py-2'>người được phỏng vấn</td><td class='border border-gray-300 dark:border-gray-600 px-3 py-2'>The interviewee answered all questions confidently.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-3 py-2 font-semibold text-amber-700 dark:text-amber-300'>passion</td><td class='border border-gray-300 dark:border-gray-600 px-2 py-2 text-center text-xs text-gray-500'>n</td><td class='border border-gray-300 dark:border-gray-600 px-2 py-2 font-mono text-xs'>/ˈpæʃn/</td><td class='border border-gray-300 dark:border-gray-600 px-3 py-2'>đam mê</td><td class='border border-gray-300 dark:border-gray-600 px-3 py-2'>Follow your passion to achieve career success.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-3 py-2 font-semibold text-amber-700 dark:text-amber-300'>resume (CV)</td><td class='border border-gray-300 dark:border-gray-600 px-2 py-2 text-center text-xs text-gray-500'>n</td><td class='border border-gray-300 dark:border-gray-600 px-2 py-2 font-mono text-xs'>/ˈrezjuːmeɪ/</td><td class='border border-gray-300 dark:border-gray-600 px-3 py-2'>sơ yếu lý lịch</td><td class='border border-gray-300 dark:border-gray-600 px-3 py-2'>Submit your resume to the hiring manager.</td></tr></tbody>\n        </table>\n      </div>\n    \n    <div class='fib-block mt-6 bg-amber-50 dark:bg-amber-900/20 border border-amber-200 dark:border-amber-700 rounded-xl p-5'>\n      <p class='font-bold text-amber-800 dark:text-amber-300 mb-3'>📝 Luyện tập trong khung xanh: Điền từ vào chỗ trống</p>\n      <div class='space-y-2 text-sm'>\n        <p>1. Students should seek professional <input class='fib-input w-36 px-2 py-1 border-2 border-gray-300 dark:border-gray-600 rounded text-center mx-1 font-medium' data-ans='career guidance'> before applying to universities.</p><p>2. Following your personal <input class='fib-input w-28 px-2 py-1 border-2 border-gray-300 dark:border-gray-600 rounded text-center mx-1 font-medium' data-ans='passion'> makes work enjoyable.</p>\n      </div>\n      <button class='fib-check mt-4 bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-2 px-5 rounded-lg shadow transition-all'>Kiểm tra đáp án</button>\n      <div class='fib-feedback mt-3'></div>\n    </div>\n  "
         }
       ]
     },
     "practice": [
       {
-        "type": "mcq",
-        "question": "A _____ treats patients and prescribes medicine.",
-        "options": ["doctor", "engineer", "lawyer", "pilot"],
-        "correct": 0,
-        "explanation": "doctor = bác sĩ, treats patients và kê đơn thuốc."
+        "type": "reading",
+        "title": "Reading Comprehension Task",
+        "text": "Choosing a future career is one of the most important decisions for high school students. Career advisors suggest that students should analyze their personal interests, strengths, and passions before choosing a university or vocational training program. In the modern job market, technical qualifications alone are not enough; soft skills like teamwork, problem-solving, and adaptability are highly valued by employers."
       },
       {
-        "type": "mcq",
-        "question": "_____ means working well with others to achieve a common goal.",
-        "options": ["Teamwork", "Leadership", "Creativity", "Punctuality"],
-        "correct": 0,
-        "explanation": "Teamwork = làm việc nhóm, working well with others."
-      },
-      {
-        "type": "mcq",
-        "question": "The money you receive for your work every month is your _____.",
-        "options": ["salary", "price", "degree", "promotion"],
-        "correct": 0,
-        "explanation": "salary = tiền lương, money you receive for your work."
-      },
-      {
-        "type": "mcq",
-        "question": "A person who designs buildings and supervises construction is an _____.",
-        "options": ["architect", "engineer", "designer", "manager"],
-        "correct": 0,
-        "explanation": "architect = kiến trúc sư, designs buildings."
-      },
-      {
-        "type": "mcq",
-        "question": "_____ is the ability to guide and direct a group of people.",
-        "options": ["Leadership", "Teamwork", "Communication", "Problem-solving"],
-        "correct": 0,
-        "explanation": "Leadership = khả năng lãnh đạo, ability to guide others."
-      },
-      {
-        "type": "mcq",
-        "question": "A _____ is a qualification awarded by a university after completing a course of study.",
-        "options": ["degree", "diploma", "certificate", "salary"],
-        "correct": 0,
-        "explanation": "degree = bằng cấp đại học, awarded by a university."
-      },
-      {
-        "type": "mcq",
-        "question": "A _____ designs, builds, or maintains engines, machines, or structures.",
-        "options": ["engineer", "doctor", "teacher", "chef"],
-        "correct": 0,
-        "explanation": "engineer = kỹ sư, designs and builds systems."
-      },
-      {
-        "type": "mcq",
-        "question": "_____ is the exchange of information, ideas, or feelings between people.",
-        "options": ["Communication", "Transportation", "Competition", "Construction"],
-        "correct": 0,
-        "explanation": "Communication = giao tiếp, exchange of information."
-      },
-      {
-        "type": "mcq",
-        "question": "A _____ is an official document showing that you have completed a course or training.",
-        "options": ["diploma", "degree", "salary", "promotion"],
-        "correct": 0,
-        "explanation": "diploma = văn bằng/chứng chỉ, official document of completion."
-      },
-      {
-        "type": "mcq",
-        "question": "_____ is the skill of finding solutions to difficult or complex issues.",
-        "options": ["Problem-solving", "Teamwork", "Leadership", "Creativity"],
-        "correct": 0,
-        "explanation": "Problem-solving = giải quyết vấn đề, finding solutions to issues."
-      }
-    ],
-    "exercises": [
-      {
-        "id": "v-mcq1",
-        "type": "mcq",
-        "question": "A person who designs buildings is an _____.",
-        "options": [
-          "architect",
-          "engineer",
-          "doctor",
-          "teacher"
+        "q": "What is another word for job or profession?",
+        "opts": [
+          "occupation",
+          "accent",
+          "itinerary",
+          "habitat"
         ],
-        "correct": 0,
-        "explanation": "architect = kien truc su."
+        "c": 0,
+        "exp": "occupation = nghề nghiệp."
       },
       {
-        "id": "v-mcq2",
-        "type": "mcq",
-        "question": "_____ is the ability to work well with others.",
-        "options": [
-          "Teamwork",
-          "Creativity",
-          "Leadership",
-          "Punctuality"
+        "q": "My father told me _____ hard to achieve my career goals.",
+        "opts": [
+          "to work",
+          "working",
+          "work",
+          "worked"
         ],
-        "correct": 0,
-        "explanation": "teamwork = lam viec nhom."
+        "c": 0,
+        "exp": "Reported command: 'told me to work'."
       },
       {
-        "id": "v-mcq3",
-        "type": "mcq",
-        "question": "A _____ is a job you do for a long period of your life.",
-        "options": [
-          "career",
-          "hobby",
-          "task",
-          "chore"
+        "q": "The teacher asked us _____ our homework on time.",
+        "opts": [
+          "to submit",
+          "submitting",
+          "submit",
+          "submitted"
         ],
-        "correct": 0,
-        "explanation": "career = nghe nghiep."
+        "c": 0,
+        "exp": "Reported request: 'asked us to submit'."
       },
       {
-        "id": "v-mcq4",
-        "type": "mcq",
-        "question": "The money you earn from your job is your _____.",
-        "options": [
-          "salary",
-          "price",
-          "cost",
-          "bill"
+        "q": "A document detailing a job applicant's work history is a _____.",
+        "opts": [
+          "resume",
+          "canyon",
+          "thatched house",
+          "glacier"
         ],
-        "correct": 0,
-        "explanation": "salary = tien luong."
+        "c": 0,
+        "exp": "resume / CV = sơ yếu lý lịch."
       },
       {
-        "id": "v-mcq5",
-        "type": "mcq",
-        "question": "A short period of work experience is called an _____.",
-        "options": [
-          "internship",
-          "interview",
-          "exam",
-          "meeting"
+        "q": "She said that she _____ to become a computer programmer.",
+        "opts": [
+          "wanted",
+          "wants",
+          "wanting",
+          "will want"
         ],
-        "correct": 0,
-        "explanation": "internship = thuc tap."
+        "c": 0,
+        "exp": "Reported statement: lùi 'wants' thành 'wanted'."
+      },
+      {
+        "q": "High academic _____ help you apply for competitive jobs.",
+        "opts": [
+          "qualifications",
+          "delays",
+          "obstacles",
+          "anxieties"
+        ],
+        "c": 0,
+        "exp": "qualifications = bằng cấp, trình độ."
+      },
+      {
+        "q": "The hiring manager asked the _____ about his work experience.",
+        "opts": [
+          "interviewee",
+          "counsellor",
+          "artisan",
+          "collector"
+        ],
+        "c": 0,
+        "exp": "interviewee = người dự phỏng vấn xin việc."
+      },
+      {
+        "q": "He said, 'I am preparing my resume.' ➜ He said that he _____ his resume.",
+        "opts": [
+          "was preparing",
+          "is preparing",
+          "prepares",
+          "has prepared"
+        ],
+        "c": 0,
+        "exp": "Lùi 'am preparing' ➜ 'was preparing'."
+      },
+      {
+        "q": "Working with enthusiasm comes from having a strong _____ for your job.",
+        "opts": [
+          "passion",
+          "delay",
+          "bare feet",
+          "accent"
+        ],
+        "c": 0,
+        "exp": "passion = niềm đam mê."
+      },
+      {
+        "q": "The advisor told the students _____ their time effectively.",
+        "opts": [
+          "to manage",
+          "managing",
+          "manage",
+          "managed"
+        ],
+        "c": 0,
+        "exp": "told someone to V."
+      },
+      {
+        "q": "Which of the following are job-related terms? (Select 2 correct answers)",
+        "opts": [
+          "Resume",
+          "Glacier",
+          "Qualification",
+          "Thatched roof"
+        ],
+        "c": [
+          0,
+          2
+        ],
+        "exp": "Resume (CV) và Qualification (trình độ) là các từ liên quan đến nghề nghiệp."
+      },
+      {
+        "q": "Which reporting verbs are commonly used for reported commands? (Select 2 correct answers)",
+        "opts": [
+          "tell / told",
+          "ask / asked",
+          "sing / sang",
+          "cook / cooked"
+        ],
+        "c": [
+          0,
+          1
+        ],
+        "exp": "Tường thuật câu mệnh lệnh dùng 'told someone to V' hoặc 'asked someone to V'."
+      },
+      {
+        "type": "matching",
+        "question": "Ghép từ vựng tiếng Anh (bên trái) với nghĩa tiếng Việt tương ứng (bên phải):",
+        "pairs": [
+          {
+            "left": "occupation",
+            "right": "nghề nghiệp"
+          },
+          {
+            "left": "career guidance",
+            "right": "tư vấn hướng nghiệp"
+          },
+          {
+            "left": "qualification",
+            "right": "bằng cấp, trình độ"
+          },
+          {
+            "left": "interviewee",
+            "right": "người được phỏng vấn"
+          },
+          {
+            "left": "resume",
+            "right": "sơ yếu lý lịch (CV)"
+          }
+        ],
+        "explanation": "Ghép đúng cặp từ vựng theo chủ đề bài học."
+      },
+      {
+        "type": "fill_in_blank",
+        "question": "Submit your _____ to the HR department. (resume/accent)",
+        "answer": "resume",
+        "explanation": "resume = hồ sơ xin việc."
+      },
+      {
+        "type": "fill_in_blank",
+        "question": "Choose an _____ that matches your interest. (occupation/canyon)",
+        "answer": "occupation",
+        "explanation": "occupation = nghề nghiệp."
       }
     ]
   }

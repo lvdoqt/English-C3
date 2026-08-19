@@ -1,159 +1,27 @@
 {
   "content": {
+    "practice_heading": "Luyện tập Reading & Speaking",
+    "exercises_heading": "Tự luyện Kỹ năng 1",
     "theory": {
-      "title": "Skills 1 - Reading & Speaking",
+      "title": "Skills 1 - Reading & Speaking: Changing Vietnamese Family Structure",
       "sections": [
         {
-          "heading": "1. Reading: Vietnamese Lifestyles Then and Now",
-          "content": "<p><strong>Pre-reading questions:</strong> What do you know about Vietnamese life 50 years ago? What has changed?</p><p>Read the passage about changes in Vietnamese lifestyles.</p><div class='bg-gray-50 dark:bg-gray-800 p-4 rounded-xl border border-gray-200 dark:border-gray-700 my-3'><p><strong>VIETNAMESE LIFESTYLES: THEN AND NOW</strong></p><p>Viet Nam has changed a lot over the past 50 years. In the past, Viet Nam was mainly an agricultural country. Most people lived in rural areas and worked as farmers. Their daily life was simple and peaceful. They grew rice, raised animals, and wove fabric by hand. Entertainment meant folk games, traditional festivals, and visiting local markets. People walked or rode bicycles because cars were rare.</p><p>Today, Viet Nam is developing quickly. Many cities have modern buildings, shopping malls, and factories. Young people enjoy using smartphones, browsing social media, and shopping online. The streets are busy with motorbikes and cars.</p><p>However, not everything about modern life is better. Many people feel stressed because of the fast pace of life. Some traditional values and customs are slowly disappearing. For example, fewer young people know how to make traditional handicrafts or join folk games.</p><p>It is important to remember that we should preserve our cultural heritage while enjoying modern conveniences. We need to find a balance between the old and the new. By doing so, we can keep our traditions alive and still enjoy a modern lifestyle.</p></div>"
+          "heading": "1. Reading Passage: Family Structure Then and Now",
+          "content": "<div class='bg-gray-50 dark:bg-gray-800 p-5 rounded-2xl border border-gray-200 dark:border-gray-700 leading-relaxed text-sm space-y-3'><p>Over the past few decades, family life in Viet Nam has undergone significant changes. In the past, extended families were very common. Three or four generations—grandparents, parents, children, and grandchildren—lived under the same roof, sharing household work, meals, and decision-making.</p><p>Today, as urbanization accelerates and young people move to big cities for education and careers, nuclear families have become the dominant family model. Small apartments in high-rise buildings have replaced traditional courtyard houses.</p><p>Despite these physical changes, core family values such as filial piety, respect for elders, and mutual support during festivals remain strong in Vietnamese culture.</p></div>"
         },
         {
-          "heading": "2. Comprehension Questions",
-          "content": "<ol class='list-decimal pl-5 space-y-2'><li>What was Viet Nam mainly in the past? → <strong>An agricultural country</strong></li><li>Where did most people live in the past? → <strong>In rural areas</strong></li><li>What did people do for entertainment in the past? → <strong>Folk games, traditional festivals, visiting local markets</strong></li><li>Why do many people feel stressed today? → <strong>Because of the fast pace of life</strong></li><li>What should we do to preserve our traditions? → <strong>Find a balance between old and new; preserve cultural heritage while enjoying modern life</strong></li></ol>"
-        },
-        {
-          "heading": "3. Speaking: Talk about lifestyle changes",
-          "content": "<p>Work in pairs. Talk about how Vietnamese lifestyles have changed. Use the following prompts:</p><ul class='list-disc pl-5 space-y-2'><li>Living places (rural vs urban)</li><li>Transportation (bicycle, walk vs motorbike, car)</li><li>Communication (letters vs smartphones, social media)</li><li>Entertainment (folk games, festivals vs video games, internet)</li><li>Work (farming, handmade vs industrial, office jobs)</li></ul><p><strong>Sample speech:</strong></p><p><em>Vietnamese lifestyles have changed greatly over the years. In the past, most people lived in rural areas and worked in agriculture. They used bicycles or walked to get around. For entertainment, they enjoyed folk games and festivals. Today, many people live in cities and work in offices or factories. They use motorbikes and cars. Young people spend time on social media and video games. Life today is more convenient but also more stressful.</em></p>"
+          "heading": "2. Speaking Focus: Talking about lifestyle changes in your hometown",
+          "content": "<p class='text-sm'>Luyện tập thảo luận nhóm về các thay đổi của quê hương em (nhà ở, phương tiện giao thông, hình thức giải trí).</p>"
         }
       ]
     },
     "practice": [
       {
         "type": "mcq",
-        "question": "What was Viet Nam mainly in the past?",
-        "options": ["industrial country", "agricultural country", "technological country", "modern country"],
-        "correct": 1,
-        "explanation": "Viet Nam was mainly an agricultural country."
-      },
-      {
-        "type": "mcq",
-        "question": "Where did most people live in the past?",
-        "options": ["in cities", "in rural areas", "in factories", "abroad"],
-        "correct": 1,
-        "explanation": "Most people lived in rural areas."
-      },
-      {
-        "type": "mcq",
-        "question": "What did people do for entertainment in the past?",
-        "options": ["played video games", "folk games and festivals", "watched YouTube", "used social media"],
-        "correct": 1,
-        "explanation": "Entertainment meant folk games and traditional festivals."
-      },
-      {
-        "type": "mcq",
-        "question": "Why do many people feel stressed today?",
-        "options": ["slow pace of life", "fast pace of life", "too much free time", "too many holidays"],
-        "correct": 1,
-        "explanation": "Many people feel stressed because of the fast pace of life."
-      },
-      {
-        "type": "mcq",
-        "question": "What should we do to preserve our traditions?",
-        "options": ["forget the past", "find a balance between old and new", "only live in the past", "ignore modern life"],
-        "correct": 1,
-        "explanation": "We should find a balance between old and new."
-      },
-      {
-        "type": "mcq",
-        "question": "What is disappearing according to the passage?",
-        "options": ["modern buildings", "traditional values and customs", "shopping malls", "factories"],
-        "correct": 1,
-        "explanation": "Some traditional values and customs are disappearing."
-      },
-      {
-        "type": "mcq",
-        "question": "How did people travel in the past?",
-        "options": ["by motorbike", "by bicycle or walking", "by car", "by plane"],
-        "correct": 1,
-        "explanation": "People walked or rode bicycles because cars were rare."
-      },
-      {
-        "type": "mcq",
-        "question": "Young people today enjoy using _____.",
-        "options": ["oil lamps", "smartphones and social media", "folk games", "bicycles"],
-        "correct": 1,
-        "explanation": "Young people enjoy using smartphones and browsing social media."
-      },
-      {
-        "type": "mcq",
-        "question": "The passage says we should preserve our _____.",
-        "options": ["modern conveniences", "cultural heritage", "cars", "smartphones"],
-        "correct": 1,
-        "explanation": "We should preserve our cultural heritage."
-      },
-      {
-        "type": "mcq",
-        "question": "In the speaking section, which topic is NOT mentioned?",
-        "options": ["living places", "food recipes", "transportation", "entertainment"],
-        "correct": 1,
-        "explanation": "Food recipes are not mentioned in the speaking prompts."
-      }
-    ],
-    "exercises": [
-      {
-        "id": "sk1-mcq1",
-        "type": "mcq",
-        "question": "What was Viet Nam mainly in the past?",
-        "options": [
-          "An industrial country",
-          "An agricultural country",
-          "A technological country",
-          "A modern country"
-        ],
-        "correct": 1,
-        "explanation": "Viet Nam was mainly an agricultural country in the past."
-      },
-      {
-        "id": "sk1-mcq2",
-        "type": "mcq",
-        "question": "Where did most people live in the past?",
-        "options": [
-          "In cities",
-          "In rural areas",
-          "In industrial zones",
-          "In urban areas"
-        ],
-        "correct": 1,
-        "explanation": "Most people lived in rural areas."
-      },
-      {
-        "id": "sk1-mcq3",
-        "type": "mcq",
-        "question": "What did people NOT do for entertainment in the past?",
-        "options": [
-          "Folk games",
-          "Traditional festivals",
-          "Visiting local markets",
-          "Browsing social media"
-        ],
-        "correct": 3,
-        "explanation": "Social media is a modern form of entertainment."
-      },
-      {
-        "id": "sk1-mcq4",
-        "type": "mcq",
-        "question": "Why do many people feel stressed today?",
-        "options": [
-          "Because of slow pace of life",
-          "Because of fast pace of life",
-          "Because of hard work",
-          "Because of lack of food"
-        ],
-        "correct": 1,
-        "explanation": "Many people feel stressed because of the fast pace of life."
-      },
-      {
-        "id": "sk1-mcq5",
-        "type": "mcq",
-        "question": "According to the passage, we should _____.",
-        "options": [
-          "give up all traditions",
-          "find a balance between old and new",
-          "only enjoy modern life",
-          "live only in the past"
-        ],
-        "correct": 1,
-        "explanation": "We need to find a balance between the old and the new."
+        "question": "What family model was very common in Viet Nam in the past?",
+        "options": ["Extended families", "Nuclear families", "Single-parent families", "Childless households"],
+        "correct": 0,
+        "explanation": "Đoạn 1 nêu rõ: 'In the past, extended families were very common.'"
       }
     ]
   }

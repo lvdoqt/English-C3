@@ -1,220 +1,30 @@
 {
   "content": {
+    "practice_heading": "Luyện tập Ôn tập Looking Back",
+    "exercises_heading": "Tự luyện Ôn tập",
     "theory": {
-      "title": "Looking Back - Review",
+      "title": "Looking Back - Unit 4 Review",
       "sections": [
         {
-          "heading": "1. Vocabulary Review",
-          "content": "<p><strong>Past events & memories:</strong> memory, remember, recall, forget, remind, nostalgia, childhood, youth, generation, ancestor, heritage, tradition, ancient, historic</p><p><strong>Feelings about the past:</strong> miss, regret, wish, proud, grateful, nostalgic</p><p><strong>Time expressions:</strong> in the past, long ago, years ago, at that time, in those days, back then, once upon a time, when I was young</p>"
-        },
-        {
-          "heading": "2. Grammar Review",
-          "content": "<p><strong>Past Continuous (Quá khứ tiếp diễn):</strong></p><ul class='list-disc pl-5 space-y-2'><li>S + was/were + V-ing</li><li>Hành động đang xảy ra tại thời điểm cụ thể trong quá khứ</li><li>Hai hành động song song: While + past continuous, past continuous</li><li>Hành động xen vào: Past continuous + when + past simple</li></ul><p><strong>Wish + Past Simple (Ước trong hiện tại):</strong></p><ul class='list-disc pl-5 space-y-2'><li>S + wish(es) + S + V (past simple)</li><li>be → were (tất cả ngôi)</li><li>can → could</li><li>Dùng để ước điều không có thật ở hiện tại</li></ul>"
+          "heading": "Tổng ôn tập Unit 4: Remembering the Past",
+          "content": "<div class='bg-amber-50 dark:bg-amber-900/20 border border-amber-200 dark:border-amber-700 p-4 rounded-xl text-sm leading-relaxed space-y-2'><p><strong>1. Từ vựng:</strong> bare feet, physical work, preserve, cultural heritage, literacy, memory, historic event.</p><p><strong>2. Ngữ pháp:</strong> Past continuous (was/were + V-ing) & Wish + past simple (wish + S + V2/ed / were).</p><p><strong>3. Giao tiếp:</strong> Expressing feelings about past memories (It's hard to believe that...).</p></div>"
         }
       ]
     },
     "practice": [
       {
         "type": "mcq",
-        "question": "I ______ when my mother came home.",
-        "options": ["watch", "am watching", "was watching", "watched"],
-        "correct": 2,
-        "explanation": "Past continuous + when + past simple."
+        "question": "While we _____ in the village courtyard, it started to rain heavily.",
+        "options": ["were playing", "played", "are playing", "play"],
+        "correct": 0,
+        "explanation": "Thì Quá khứ tiếp diễn với 'while'."
       },
       {
         "type": "mcq",
-        "question": "While my father ______ the car, I was helping him.",
-        "options": ["repaired", "was repairing", "repairs", "is repairing"],
-        "correct": 1,
-        "explanation": "While + past continuous (song song)."
-      },
-      {
-        "type": "mcq",
-        "question": "I wish I ______ more time for my hobbies.",
-        "options": ["have", "has", "had", "having"],
-        "correct": 2,
-        "explanation": "wish + had."
-      },
-      {
-        "type": "mcq",
-        "question": "The word 'heritage' means _____.",
-        "options": ["tương lai", "di sản", "hiện tại", "công nghệ"],
-        "correct": 1,
-        "explanation": "heritage = di sản."
-      },
-      {
-        "type": "mcq",
-        "question": "At 9 p.m. last night, I ______ for the exam.",
-        "options": ["study", "studied", "was studying", "am studying"],
-        "correct": 2,
-        "explanation": "At + thời điểm cụ thể → past continuous."
-      },
-      {
-        "type": "mcq",
-        "question": "We ______ dinner when the lights went out.",
-        "options": ["have", "had", "were having", "are having"],
-        "correct": 2,
-        "explanation": "Past continuous + when + past simple."
-      },
-      {
-        "type": "mcq",
-        "question": "I wish I ______ taller so I could play basketball.",
-        "options": ["am", "was", "were", "be"],
-        "correct": 2,
-        "explanation": "wish + were."
-      },
-      {
-        "type": "mcq",
-        "question": "The phrase 'back then' means _____.",
-        "options": ["trong tương lai", "hồi đó", "ngay bây giờ", "sau này"],
-        "correct": 1,
-        "explanation": "'back then' = hồi đó."
-      },
-      {
-        "type": "mcq",
-        "question": "Which sentence is correct?",
-        "options": ["I wish I have a dog.", "I wish I had a dog.", "I wish I has a dog.", "I wish I having a dog."],
-        "correct": 1,
-        "explanation": "wish + past simple (had)."
-      },
-      {
-        "type": "mcq",
-        "question": "She wishes she ______ at home yesterday.",
-        "options": ["stay", "stayed", "had stay", "was stay"],
-        "correct": 1,
-        "explanation": "wish + past simple (stayed)."
-      }
-    ],
-    "exercises": [
-      {
-        "id": "lb-mcq1",
-        "type": "mcq",
-        "question": "I ______ TV when my mother came home.",
-        "options": [
-          "watch",
-          "am watching",
-          "was watching",
-          "watched"
-        ],
-        "correct": 2,
-        "explanation": "Past continuous + when + past simple."
-      },
-      {
-        "id": "lb-mcq2",
-        "type": "mcq",
-        "question": "While my father ______ the car, I ______ him.",
-        "options": [
-          "repaired / helped",
-          "was repairing / was helping",
-          "repairs / helps",
-          "is repairing / is helping"
-        ],
-        "correct": 1,
-        "explanation": "While + past continuous, past continuous (song song)."
-      },
-      {
-        "id": "lb-mcq3",
-        "type": "mcq",
-        "question": "I wish I ______ more time for my hobbies.",
-        "options": [
-          "have",
-          "has",
-          "had",
-          "having"
-        ],
-        "correct": 2,
-        "explanation": "wish + had."
-      },
-      {
-        "id": "lb-mcq4",
-        "type": "mcq",
-        "question": "She wishes she ______ at home yesterday.",
-        "options": [
-          "stay",
-          "stayed",
-          "had stay",
-          "was stay"
-        ],
-        "correct": 1,
-        "explanation": "wish + past simple (stayed)."
-      },
-      {
-        "id": "lb-mcq5",
-        "type": "mcq",
-        "question": "The word 'heritage' means _____.",
-        "options": [
-          "tương lai",
-          "di sản",
-          "hiện tại",
-          "công nghệ"
-        ],
-        "correct": 1,
-        "explanation": "heritage = di sản."
-      },
-      {
-        "id": "lb-mcq6",
-        "type": "mcq",
-        "question": "At 10 p.m. last night, I ______ for the exam.",
-        "options": [
-          "study",
-          "studied",
-          "was studying",
-          "am studying"
-        ],
-        "correct": 2,
-        "explanation": "Thời điểm cụ thể → past continuous."
-      },
-      {
-        "id": "lb-mcq7",
-        "type": "mcq",
-        "question": "We ______ dinner when the lights went out.",
-        "options": [
-          "have",
-          "had",
-          "were having",
-          "are having"
-        ],
-        "correct": 2,
-        "explanation": "Past continuous + when + past simple."
-      },
-      {
-        "id": "lb-mcq8",
-        "type": "mcq",
-        "question": "I wish I ______ taller so I could play basketball.",
-        "options": [
-          "am",
-          "was",
-          "were",
-          "be"
-        ],
-        "correct": 2,
-        "explanation": "wish + were."
-      },
-      {
-        "id": "lb-mcq9",
-        "type": "mcq",
-        "question": "The phrase 'back then' is closest in meaning to _____.",
-        "options": [
-          "in the future",
-          "at that time in the past",
-          "right now",
-          "soon"
-        ],
-        "correct": 1,
-        "explanation": "'back then' = hồi đó, chỉ thời gian trong quá khứ."
-      },
-      {
-        "id": "lb-mcq10",
-        "type": "mcq",
-        "question": "Which sentence is correct?",
-        "options": [
-          "I wish I have a dog.",
-          "I wish I had a dog.",
-          "I wish I has a dog.",
-          "I wish I having a dog."
-        ],
-        "correct": 1,
-        "explanation": "wish + past simple (had)."
+        "question": "I wish our town _____ more trees and ancient parks like in the past.",
+        "options": ["had", "has", "will have", "have"],
+        "correct": 0,
+        "explanation": "Câu ước hiện tại: wish + S + V2/ed."
       }
     ]
   }

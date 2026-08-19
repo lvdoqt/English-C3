@@ -425,39 +425,7 @@ const chapters = Object.values(lessonsByChapter);
   </div>
 </Layout>
 
-<!-- KaTeX Auto-render Script -->
-<script is:inline src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js" integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8" crossorigin="anonymous"></script>
-<script is:inline src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js" integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05" crossorigin="anonymous"></script>
-<script is:inline>
-  // Auto-render LaTeX in all elements with class 'latex-content'
-  document.addEventListener('DOMContentLoaded', function() {
-    const latexElements = document.querySelectorAll('.latex-content');
-    latexElements.forEach(element => {
-      renderMathInElement(element, {
-        delimiters: [
-          {left: '$$', right: '$$', display: true},
-          {left: '$', right: '$', display: false},
-          {left: '\\[', right: '\\]', display: true},
-          {left: '\\(', right: '\\)', display: false}
-        ],
-        throwOnError: false
-      });
-    });
-  });
-</script>
-
 <style>
-  /* Ensure LaTeX formulas are properly sized and styled */
-  .latex-content .katex {
-    font-size: 1.1em;
-  }
-  
-  .latex-content .katex-display {
-    margin: 1em 0;
-    overflow-x: auto;
-    overflow-y: hidden;
-  }
-  
   /* Line clamp utility */
   .line-clamp-2 {
     display: -webkit-box;

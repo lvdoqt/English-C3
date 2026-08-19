@@ -1,159 +1,44 @@
 {
   "content": {
+    "practice_heading": "Luyện tập Reading & Speaking",
+    "exercises_heading": "Tự luyện Kỹ năng 1",
     "theory": {
-      "title": "Skills 1: Reading & Speaking",
+      "title": "Skills 1 - Reading & Speaking: An Eco-adventure in Son Doong",
       "sections": [
         {
-          "heading": "1. Reading: A Memorable Experience",
-          "content": "<div class='bg-gray-50 dark:bg-gray-800 p-6 rounded-xl'><p class='font-bold text-lg mb-4'>Read the passage about a memorable experience:</p><p>Last year, I had the most unforgettable experience of my life. I traveled to Sapa, a beautiful town in northern Vietnam, with my family. We have never been to Sapa before, so we were very excited. The journey by train took about 8 hours, but the scenery along the way was amazing. When we arrived, we were amazed by the beautiful mountains and rice terraces. We have visited many places in Vietnam, but Sapa is the most beautiful place we have ever seen. We stayed in a homestay with a local family. They were very friendly and cooked delicious food for us. I have tried many Vietnamese dishes, but the food in Sapa was the best. We also went hiking in the mountains and visited local markets. I have never seen such colorful traditional clothes before! This trip was truly memorable, and I will never forget it.</p></div>"
+          "heading": "1. Reading Passage: Exploring Son Doong Cave",
+          "content": "<div class='bg-gray-50 dark:bg-gray-800 p-5 rounded-2xl border border-gray-200 dark:border-gray-700 leading-relaxed text-sm space-y-3'><p>Son Doong Cave, located in Phong Nha - Ke Bang National Park in Quang Binh province, Viet Nam, is the largest natural cave in the world. Since its discovery, Son Doong has attracted adventurers and scientists from all over the globe.</p><p>An expedition inside Son Doong is an extraordinary eco-adventure. Explorers must trek through dense jungles, cross cold rivers, and climb steep rock walls. Inside the cave, visitors can marvel at underground rainforests, giant stalagmites over 70 meters tall, and unique ecosystems found nowhere else on Earth.</p><p>For anyone who completes the expedition, it is not just a trip; it is a life-changing accomplishment that tests both physical strength and mental endurance.</p></div>"
         },
         {
-          "heading": "2. Reading Comprehension",
-          "content": "<div class='bg-yellow-50 dark:bg-yellow-900/20 p-5 rounded-lg'><p class='font-semibold mb-3'>Answer these questions:</p><ol class='list-decimal pl-6 space-y-2'><li>Where did the writer go?</li><li>How long was the journey?</li><li>What did the writer think of Sapa?</li><li>What activities did they do?</li><li>What did the writer try that was the best?</li></ol></div>"
-        },
-        {
-          "heading": "3. Speaking: Share Your Experience",
-          "content": "<p><strong>Work in pairs. Ask and answer about a memorable experience you have had.</strong></p><div class='bg-green-50 dark:bg-green-900/20 p-4 rounded-lg'><p class='font-semibold'>Use these questions to guide your conversation:</p><ul class='list-disc pl-6 space-y-1'><li>Have you ever been to a place you really liked?</li><li>What did you do there?</li><li>What was the most memorable part of the trip?</li><li>Have you ever tried any new food or activities?</li><li>Would you like to go there again?</li></ul></div>"
+          "heading": "2. Speaking Focus: Class survey about experiences",
+          "content": "<p class='text-sm'>Luyện tập phỏng vấn bạn học về những trải nghiệm đáng nhớ nhất (đi du lịch xa, đứng trước đám đông, thử món ăn lạ...).</p>"
         }
       ]
     },
     "practice": [
       {
         "type": "mcq",
-        "question": "Where did the writer go for an unforgettable experience?",
-        "options": ["Ha Long Bay", "Sapa", "Da Nang", "Ho Chi Minh City"],
-        "correct": 1,
-        "explanation": "The writer traveled to Sapa."
-      },
-      {
-        "type": "mcq",
-        "question": "How long was the journey to Sapa?",
-        "options": ["4 hours", "6 hours", "8 hours", "10 hours"],
-        "correct": 2,
-        "explanation": "The journey by train took about 8 hours."
-      },
-      {
-        "type": "mcq",
-        "question": "What did the writer think of Sapa?",
-        "options": ["boring", "the most beautiful place they have visited", "too cold", "crowded"],
-        "correct": 1,
-        "explanation": "Sapa is the most beautiful place they have visited."
-      },
-      {
-        "type": "mcq",
-        "question": "What activities did the writer do in Sapa?",
-        "options": ["swimming and sunbathing", "hiking and visiting markets", "shopping", "fishing"],
-        "correct": 1,
-        "explanation": "They went hiking and visited local markets."
-      },
-      {
-        "type": "mcq",
-        "question": "What was the best according to the writer?",
-        "options": ["the scenery", "the local food", "the hiking", "the homestay"],
-        "correct": 1,
-        "explanation": "The food in Sapa was the best they have ever tried."
-      },
-      {
-        "type": "mcq",
-        "question": "The writer stayed in a _____ with a local family.",
-        "options": ["hotel", "homestay", "resort", "hostel"],
-        "correct": 1,
-        "explanation": "They stayed in a homestay."
-      },
-      {
-        "type": "mcq",
-        "question": "How did the writer travel to Sapa?",
-        "options": ["by bus", "by train", "by plane", "by car"],
-        "correct": 1,
-        "explanation": "The journey by train took about 8 hours."
-      },
-      {
-        "type": "mcq",
-        "question": "What did the writer see at the local markets?",
-        "options": ["modern clothes", "colorful traditional clothes", "electronics", "books"],
-        "correct": 1,
-        "explanation": "The writer saw colorful traditional clothes."
-      },
-      {
-        "type": "mcq",
-        "question": "The writer says the trip was _____.",
-        "options": ["forgettable", "truly memorable", "boring", "too short"],
-        "correct": 1,
-        "explanation": "The writer said it was truly memorable."
-      },
-      {
-        "type": "mcq",
-        "question": "In the speaking section, what question asks about food?",
-        "options": ["Have you ever tried new food?", "Where did you go?", "Who was with you?", "What was the weather like?"],
+        "question": "Where is Son Doong Cave located?",
+        "options": [
+          "Phong Nha - Ke Bang National Park in Quang Binh province",
+          "Cuc Phuong National Park in Ninh Binh province",
+          "Ba Be National Park in Bac Kan province",
+          "Cat Tien National Park in Dong Nai province"
+        ],
         "correct": 0,
-        "explanation": "'Have you ever tried new food?' hỏi về đồ ăn."
-      }
-    ],
-    "exercises": [
-      {
-        "id": "sk1-mcq1",
-        "type": "mcq",
-        "question": "Where did the writer go for an unforgettable experience?",
-        "options": [
-          "Ha Long Bay",
-          "Sapa",
-          "Da Nang",
-          "Ho Chi Minh City"
-        ],
-        "correct": 1,
-        "explanation": "The writer traveled to Sapa with their family."
+        "explanation": "Đoạn 1 nêu rõ vị trí của hang Sơn Đoòng."
       },
       {
-        "id": "sk1-mcq2",
         "type": "mcq",
-        "question": "How long was the journey to Sapa?",
+        "question": "What must explorers do during an expedition inside Son Doong Cave?",
         "options": [
-          "4 hours",
-          "6 hours",
-          "8 hours",
-          "10 hours"
+          "Trek through jungles, cross rivers, and climb steep rock walls.",
+          "Fly in a helicopter all the way.",
+          "Stay in luxury five-star hotels.",
+          "Drive electric cars inside."
         ],
-        "correct": 2,
-        "explanation": "The journey by train took about 8 hours."
-      },
-      {
-        "id": "sk1-mcq3",
-        "type": "mcq",
-        "question": "What did the writer think of Sapa?",
-        "options": [
-          "It was boring",
-          "It was the most beautiful place they have visited",
-          "It was too cold",
-          "It was crowded"
-        ],
-        "correct": 1,
-        "explanation": "The writer said Sapa is the most beautiful place they have visited."
-      },
-      {
-        "id": "sk1-mcq4",
-        "type": "mcq",
-        "question": "What activities did the writer do in Sapa?",
-        "options": [
-          "Swimming and sunbathing",
-          "Hiking and visiting markets",
-          "Shopping and dancing",
-          "Fishing and cooking"
-        ],
-        "correct": 1,
-        "explanation": "They went hiking in the mountains and visited local markets."
-      },
-      {
-        "id": "sk1-mcq5",
-        "type": "mcq",
-        "question": "What did the writer think was the best?",
-        "options": [
-          "The scenery",
-          "The local food",
-          "The hiking",
-          "The homestay"
-        ],
-        "correct": 1,
-        "explanation": "The writer said the food in Sapa was the best they have ever tried."
+        "correct": 0,
+        "explanation": "Đoạn 2 nêu rõ các thử thách khám phá hang Sơn Đoòng."
       }
     ]
   }

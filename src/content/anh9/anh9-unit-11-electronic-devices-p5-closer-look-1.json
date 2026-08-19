@@ -1,194 +1,198 @@
 {
   "content": {
+    "practice_heading": "Thực hành bài tập tổng hợp",
+    "exercises_heading": "Tự luyện",
     "theory": {
-      "title": "A Closer Look 1 - Vocabulary & Pronunciation",
+      "title": "A Closer Look 1 - Unit 11: Electronic Devices",
       "sections": [
         {
-          "heading": "1. Electronic devices and their parts",
-          "content": "<table class='w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-gray-100 dark:bg-gray-800'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Word</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Meaning</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Description</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>smartphone</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>điện thoại thông minh</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>a mobile phone with internet access</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>laptop</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>máy tính xách tay</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>a portable computer</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>tablet</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>máy tính bảng</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>a device with a touchscreen, larger than a phone</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>smartwatch</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>đồng hồ thông minh</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>a wearable device with smart features</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>e-reader</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>máy đọc sách</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>a device for reading e-books</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>headphones</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>tai nghe</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>a device worn over ears for listening</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>speaker</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>loa</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>a device that produces sound</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>drone</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>máy bay không người lái</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>an unmanned aircraft controlled remotely</td></tr></tbody></table>"
-        },
-        {
-          "heading": "2. Pronunciation: Word Stress",
-          "content": "<p><strong>Quy tắc:</strong> Các từ 2 âm tiết thường có trọng âm rơi vào âm tiết thứ nhất đối với danh từ.</p><table class='w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-gray-100 dark:bg-gray-800'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Word</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Stress</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>LAP</strong>top</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˈlæptɒp/</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>TAB</strong>let</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˈtæblət/</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>SMART</strong>phone</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˈsmɑːtfəʊn/</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>down<strong>LOAD</strong></td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˌdaʊnˈləʊd/</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>up<strong>DATE</strong></td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ʌpˈdeɪt/</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>in<strong>STALL</strong></td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ɪnˈstɔːl/</td></tr></tbody></table>"
+          "heading": "Tóm tắt bài học A Closer Look 1",
+          "content": "\n      <div class='bg-purple-50 dark:bg-purple-900/20 border border-purple-200 dark:border-purple-700 p-4 rounded-xl mb-4 text-sm leading-relaxed'>\n        <p class='font-bold text-purple-800 dark:text-purple-300 mb-1'>📌 Tổng quan bài học A Closer Look 1 - Unit 11: Electronic Devices</p>\n        <p>Học sinh ôn luyện kiến thức trọng tâm về từ vựng, ngữ pháp và kỹ năng bám sát Sách giáo khoa Tiếng Anh 9 Global Success.</p>\n      </div>\n    \n    <div class='fib-block mt-6 bg-purple-50 dark:bg-purple-900/20 border border-purple-200 dark:border-purple-700 rounded-xl p-5'>\n      <p class='font-bold text-purple-800 dark:text-purple-300 mb-3'>📝 Luyện tập trong khung xanh: Điền từ vào chỗ trống</p>\n      <div class='space-y-2 text-sm'>\n        <p>1. Smartphones and laptops are popular <input class='fib-input w-36 px-2 py-1 border-2 border-gray-300 dark:border-gray-600 rounded text-center mx-1 font-medium' data-ans='smart devices'> used by students.</p><p>2. Voice assistants use <input class='fib-input w-44 px-2 py-1 border-2 border-gray-300 dark:border-gray-600 rounded text-center mx-1 font-medium' data-ans='artificial intelligence'> to answer questions.</p>\n      </div>\n      <button class='fib-check mt-4 bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-2 px-5 rounded-lg shadow transition-all'>Kiểm tra đáp án</button>\n      <div class='fib-feedback mt-3'></div>\n    </div>\n  "
         }
       ]
     },
     "practice": [
       {
-        "type": "mcq",
-        "question": "Which device is a portable computer?",
-        "options": ["Desktop", "Laptop", "Speaker", "Camera"],
-        "correct": 1,
-        "explanation": "Laptop = máy tính xách tay, có thể mang theo."
+        "type": "reading",
+        "title": "Reading Comprehension Task",
+        "text": "Electronic devices such as laptops, tablets, and smartphones have transformed education. Today, lessons are interactive and personalized learning applications powered by Artificial Intelligence (AI) are used worldwide. Students can access online libraries, submit assignments digitally, and attend virtual classrooms from anywhere. However, experts remind students that screen time should be managed properly to prevent eye strain and maintain physical health."
       },
       {
-        "type": "mcq",
-        "question": "Which word has the stress on the FIRST syllable?",
-        "options": ["download", "update", "laptop", "install"],
-        "correct": 2,
-        "explanation": "LAPtop - trọng âm rơi vào âm tiết thứ nhất."
-      },
-      {
-        "type": "mcq",
-        "question": "Which device is used for listening to audio privately?",
-        "options": ["Speaker", "Headphones", "Microphone", "Camera"],
-        "correct": 1,
-        "explanation": "Headphones = tai nghe, nghe riêng tư."
-      },
-      {
-        "type": "mcq",
-        "question": "A 'touchscreen' is a feature of which device?",
-        "options": ["Desktop computer", "Printer", "Tablet", "Speaker"],
-        "correct": 2,
-        "explanation": "Tablet thường có màn hình cảm ứng (touchscreen)."
-      },
-      {
-        "type": "mcq",
-        "question": "Which word has stress on the SECOND syllable?",
-        "options": ["smartphone", "laptop", "tablet", "update"],
-        "correct": 3,
-        "explanation": "upDATE - trọng âm rơi vào âm tiết thứ hai."
-      },
-      {
-        "type": "mcq",
-        "question": "An 'e-reader' is specifically designed for ______.",
-        "options": ["Making phone calls", "Reading digital books", "Playing games", "Taking photos"],
-        "correct": 1,
-        "explanation": "E-reader = máy đọc sách điện tử."
-      },
-      {
-        "type": "mcq",
-        "question": "Which word is stressed on the first syllable?",
-        "options": ["delete", "connect", "smartphone", "upload"],
-        "correct": 2,
-        "explanation": "SMARTphone - trọng âm rơi vào âm tiết thứ nhất."
-      },
-      {
-        "type": "mcq",
-        "question": "A 'smartwatch' belongs to which category?",
-        "options": ["Portable computer", "Wearable device", "Audio device", "Flying device"],
-        "correct": 1,
-        "explanation": "Smartwatch là thiết bị đeo tay (wearable device)."
-      },
-      {
-        "type": "mcq",
-        "question": "What is the correct stress pattern for 'headphones'?",
-        "options": ["head-PHONES", "HEAD-phones", "head-PHON-ES", "HEAD-phon-ES"],
-        "correct": 1,
-        "explanation": "HEADphones - trọng âm rơi vào âm tiết thứ nhất."
-      },
-      {
-        "type": "mcq",
-        "question": "Which device is an unmanned flying device?",
-        "options": ["Smartwatch", "Drone", "Speaker", "E-reader"],
-        "correct": 1,
-        "explanation": "Drone = thiết bị bay không người lái."
-      }
-    ],
-    "exercises": [
-      {
-        "id": "acl1-mcq1",
-        "type": "mcq",
-        "question": "Which device is a portable computer?",
-        "options": [
-          "smartphone",
-          "laptop",
-          "speaker",
-          "drone"
+        "q": "A software program designed for mobile phones is an _____.",
+        "opts": [
+          "application",
+          "accent",
+          "itinerary",
+          "habitat"
         ],
-        "correct": 1,
-        "explanation": "Laptop = máy tính xách tay."
+        "c": 0,
+        "exp": "application (app) = ứng dụng."
       },
       {
-        "id": "acl1-mcq2",
-        "type": "mcq",
-        "question": "Which device is wearable?",
-        "options": [
-          "tablet",
-          "e-reader",
-          "smartwatch",
-          "speaker"
+        "q": "Smartphones _____ by millions of people every day.",
+        "opts": [
+          "are used",
+          "use",
+          "were using",
+          "used"
         ],
-        "correct": 2,
-        "explanation": "Smartwatch = đồng hồ thông minh, đeo được."
+        "c": 0,
+        "exp": "Thì Hiện tại đơn bị động: 'are used'."
       },
       {
-        "id": "acl1-mcq3",
-        "type": "mcq",
-        "question": "Which device is used for listening to audio privately?",
-        "options": [
-          "speaker",
-          "headphones",
-          "camera",
-          "drone"
+        "q": "Artificial _____ (AI) helps robots perform complex tasks.",
+        "opts": [
+          "Intelligence",
+          "Accent",
+          "Glacier",
+          "Priority"
         ],
-        "correct": 1,
-        "explanation": "Headphones = tai nghe."
+        "c": 0,
+        "exp": "Artificial Intelligence = trí tuệ nhân tạo."
       },
       {
-        "id": "acl1-mcq4",
-        "type": "mcq",
-        "question": "Which word has stress on the first syllable?",
-        "options": [
-          "download",
-          "update",
-          "install",
-          "tablet"
+        "q": "The new laptop model _____ last month in Hanoi.",
+        "opts": [
+          "was launched",
+          "launched",
+          "is launching",
+          "was launching"
         ],
-        "correct": 3,
-        "explanation": "TABlet (trọng âm rơi vào âm tiết thứ nhất)."
+        "c": 0,
+        "exp": "Thì Quá khứ đơn bị động: 'was launched'."
       },
       {
-        "id": "acl1-mcq5",
-        "type": "mcq",
-        "question": "Which word has stress on the second syllable?",
-        "options": [
-          "laptop",
-          "smartphone",
-          "download",
-          "tablet"
+        "q": "You should _____ the battery before going on a long journey.",
+        "opts": [
+          "recharge",
+          "destroy",
+          "skip",
+          "delay"
         ],
-        "correct": 2,
-        "explanation": "downLOAD (trọng âm rơi vào âm tiết thứ hai)."
+        "c": 0,
+        "exp": "recharge = sạc lại pin."
       },
       {
-        "id": "acl1-mcq6",
-        "type": "mcq",
-        "question": "A _____ is an unmanned aircraft.",
-        "options": [
-          "drone",
-          "camera",
-          "speaker",
-          "smartwatch"
+        "q": "This smart watch can _____ your heart rate during workouts.",
+        "opts": [
+          "monitor",
+          "delay",
+          "skip",
+          "bare"
         ],
-        "correct": 0,
-        "explanation": "Drone = máy bay không người lái."
+        "c": 0,
+        "exp": "monitor = theo dõi."
       },
       {
-        "id": "acl1-mcq7",
-        "type": "mcq",
-        "question": "Which device is specifically designed for reading digital books?",
-        "options": [
-          "smartphone",
-          "e-reader",
-          "tablet",
-          "laptop"
+        "q": "Many new technological devices _____ next year.",
+        "opts": [
+          "will be invented",
+          "invent",
+          "invented",
+          "are inventing"
         ],
-        "correct": 1,
-        "explanation": "E-reader = máy đọc sách điện tử."
+        "c": 0,
+        "exp": "Tương lai đơn bị động: 'will be invented'."
       },
       {
-        "id": "acl1-mcq8",
-        "type": "mcq",
-        "question": "The word 'install' is stressed on which syllable?",
-        "options": [
-          "First",
-          "Second",
-          "Third",
-          "Fourth"
+        "q": "Which feature allows you to unlock your phone using your face?",
+        "opts": [
+          "face recognition",
+          "bare feet",
+          "thatched house",
+          "counsellor"
         ],
-        "correct": 1,
-        "explanation": "inSTALL - trọng âm rơi vào âm tiết thứ hai."
+        "c": 0,
+        "exp": "face recognition = nhận diện khuôn mặt."
+      },
+      {
+        "q": "These exercises _____ by all students before 5 p.m.",
+        "opts": [
+          "must be completed",
+          "must complete",
+          "completed",
+          "complete"
+        ],
+        "c": 0,
+        "exp": "Động từ khuyết thiếu bị động: 'must be completed'."
+      },
+      {
+        "q": "The touch screen is very responsive and easy to _____.",
+        "opts": [
+          "operate",
+          "delay",
+          "skip",
+          "anxious"
+        ],
+        "c": 0,
+        "exp": "operate = thao tác, vận hành."
+      },
+      {
+        "q": "Which of the following are electronic devices? (Select 2 correct answers)",
+        "opts": [
+          "Laptop",
+          "Thatched roof",
+          "Tablet",
+          "Bare feet"
+        ],
+        "c": [
+          0,
+          2
+        ],
+        "exp": "Laptop và Tablet là các thiết bị điện tử."
+      },
+      {
+        "q": "Which verb forms are used in Passive Voice? (Select 2 correct answers)",
+        "opts": [
+          "be + V3/ed",
+          "V-ing alone",
+          "modal + be + V3/ed",
+          "do + V-inf"
+        ],
+        "c": [
+          0,
+          2
+        ],
+        "exp": "Câu bị động có dạng be + V3/ed hoặc modal + be + V3/ed."
+      },
+      {
+        "type": "matching",
+        "question": "Ghép từ vựng tiếng Anh (bên trái) với nghĩa tiếng Việt tương ứng (bên phải):",
+        "pairs": [
+          {
+            "left": "smart device",
+            "right": "thiết bị thông minh"
+          },
+          {
+            "left": "artificial intelligence",
+            "right": "trí tuệ nhân tạo (AI)"
+          },
+          {
+            "left": "application",
+            "right": "ứng dụng phần mềm"
+          },
+          {
+            "left": "recharge",
+            "right": "sạc lại pin"
+          },
+          {
+            "left": "feature",
+            "right": "tính năng"
+          }
+        ],
+        "explanation": "Ghép đúng cặp từ vựng theo chủ đề bài học."
+      },
+      {
+        "type": "fill_in_blank",
+        "question": "Don't forget to _____ your phone battery. (recharge/skip)",
+        "answer": "recharge",
+        "explanation": "recharge = sạc pin."
+      },
+      {
+        "type": "fill_in_blank",
+        "question": "This educational _____ helps me learn vocabulary. (app/accent)",
+        "answer": "app",
+        "explanation": "app = ứng dụng."
       }
     ]
   }

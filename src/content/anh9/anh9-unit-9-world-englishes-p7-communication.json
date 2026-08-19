@@ -1,205 +1,198 @@
 {
   "content": {
+    "practice_heading": "Thực hành bài tập tổng hợp",
+    "exercises_heading": "Tự luyện",
     "theory": {
-      "title": "Communication - Everyday English",
+      "title": "Communication - Unit 9: World Englishes",
       "sections": [
         {
-          "heading": "Everyday English: Communication across cultures",
-          "content": "<p><strong>Useful expressions:</strong></p><div class='bg-green-50 dark:bg-green-900/20 p-4 rounded-lg'><p><strong>Asking for clarification:</strong></p><ul class='list-disc pl-5 space-y-2'><li>Could you repeat that, please?</li><li>What do you mean by ...?</li><li>Sorry, I didn't catch that.</li><li>Could you speak more slowly?</li></ul><p><strong>Talking about language differences:</strong></p><ul class='list-disc pl-5 space-y-2'><li>In British English, we say ... but in American English, they say ...</li><li>That word means something different in my country.</li><li>The pronunciation is different in Australian English.</li><li>We use different vocabulary for the same thing.</li></ul></div>"
-        },
-        {
-          "heading": "Role-play: Cross-cultural communication",
-          "content": "<p><strong>Scenario:</strong> You are at an international conference. Work with a partner. One person is from the UK and the other is from the US. Discuss the differences you notice in vocabulary and pronunciation.</p><p><strong>Key questions to discuss:</strong></p><ul class='list-disc pl-5 space-y-2'><li>What words do you use differently?</li><li>How do you pronounce certain words?</li><li>Have you ever misunderstood someone from a different English-speaking country?</li></ul>"
+          "heading": "Tóm tắt bài học Communication",
+          "content": "\n      <div class='bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700 p-4 rounded-xl mb-4 text-sm leading-relaxed'>\n        <p class='font-bold text-emerald-800 dark:text-emerald-300 mb-1'>📌 Tổng quan bài học Communication - Unit 9: World Englishes</p>\n        <p>Học sinh ôn luyện kiến thức trọng tâm về từ vựng, ngữ pháp và kỹ năng bám sát Sách giáo khoa Tiếng Anh 9 Global Success.</p>\n      </div>\n    \n    <div class='fib-block mt-6 bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700 rounded-xl p-5'>\n      <p class='font-bold text-emerald-800 dark:text-emerald-300 mb-3'>📝 Luyện tập trong khung xanh: Điền từ vào chỗ trống</p>\n      <div class='space-y-2 text-sm'>\n        <p>1. English is spoken as an <input class='fib-input w-36 px-2 py-1 border-2 border-gray-300 dark:border-gray-600 rounded text-center mx-1 font-medium' data-ans='official language'> in many international countries.</p><p>2. People who can speak two languages fluently are <input class='fib-input w-28 px-2 py-1 border-2 border-gray-300 dark:border-gray-600 rounded text-center mx-1 font-medium' data-ans='bilingual'>.</p>\n      </div>\n      <button class='fib-check mt-4 bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-2 px-5 rounded-lg shadow transition-all'>Kiểm tra đáp án</button>\n      <div class='fib-feedback mt-3'></div>\n    </div>\n  "
         }
       ]
     },
     "practice": [
       {
-        "type": "mcq",
-        "question": "What should you say when you want someone to explain something more clearly?",
-        "options": [
-          "How are you?",
-          "What do you mean by that?",
-          "Where are you from?",
-          "Nice to meet you."
-        ],
-        "correct": 1,
-        "explanation": "'What do you mean by that?' được dùng để yêu cầu giải thích rõ hơn."
+        "type": "reading",
+        "title": "Reading Comprehension Task",
+        "text": "English has become the most widely spoken language in the world. Today, more than 1.5 billion people speak English either as a first, second, or official language. In countries like Singapore, India, and Nigeria, English serves as a bridge for business and education. Different varieties of English have developed over time, including American English, British English, Australian English, and Singlish. Learning World Englishes helps students appreciate cultural diversity and communicate effectively across international borders."
       },
       {
-        "type": "mcq",
-        "question": "If someone speaks too fast, you can politely say _____.",
-        "options": [
-          "Stop talking!",
-          "Could you speak more slowly, please?",
-          "I don't understand you.",
-          "That's wrong."
+        "q": "What is a language spoken as a native language by a person called?",
+        "opts": [
+          "second language",
+          "mother tongue",
+          "foreign language",
+          "accent"
         ],
-        "correct": 1,
-        "explanation": "'Could you speak more slowly?' is a polite way to ask someone to slow down."
+        "c": 1,
+        "exp": "mother tongue = tiếng mẹ đẻ."
       },
       {
-        "type": "mcq",
-        "question": "When you hear a word you don't know, you can say _____.",
-        "options": [
-          "I know that word.",
-          "Sorry, I didn't catch that.",
-          "That's correct.",
-          "See you later."
+        "q": "A person who can speak two languages fluently is _____.",
+        "opts": [
+          "monolingual",
+          "bilingual",
+          "trilingual",
+          "accented"
         ],
-        "correct": 1,
-        "explanation": "'Sorry, I didn't catch that' = Xin lỗi, tôi không nghe kịp."
+        "c": 1,
+        "exp": "bilingual = song ngữ."
       },
       {
-        "type": "mcq",
-        "question": "In British English, 'flat' means 'apartment'. What should you say if an American doesn't understand?",
-        "options": [
-          "You are wrong.",
-          "In American English, we say 'apartment'.",
-          "That's not important.",
-          "Forget it."
+        "q": "The accent _____ he speaks with sounds like Australian English.",
+        "opts": [
+          "which",
+          "who",
+          "whom",
+          "whose"
         ],
-        "correct": 1,
-        "explanation": "Giải thích sự khác biệt giúp giao tiếp hiệu quả hơn."
+        "c": 0,
+        "exp": "Mệnh đề quan hệ chỉ vật (accent) ➜ dùng 'which'."
       },
       {
-        "type": "mcq",
-        "question": "What does 'culturally aware' mean?",
-        "options": [
-          "Knowing only your own culture",
-          "Understanding and respecting different cultures",
-          "Speaking many languages",
-          "Traveling to many countries"
+        "q": "Children often _____ new words naturally while playing with foreign friends.",
+        "opts": [
+          "pick up",
+          "look for",
+          "stay up",
+          "break down"
         ],
-        "correct": 1,
-        "explanation": "culturally aware = nhạy bén về văn hóa, hiểu và tôn trọng các nền văn hóa khác nhau."
+        "c": 0,
+        "exp": "pick up = học lỏm, tiếp thu tự nhiên."
       },
       {
-        "type": "mcq",
-        "question": "When communicating with someone from another country, you should _____.",
-        "options": [
-          "only speak your language",
-          "be patient and try to understand",
-          "ignore differences",
-          "correct their grammar"
+        "q": "English is an _____ language in India and Singapore.",
+        "opts": [
+          "official",
+          "informal",
+          "unofficial",
+          "ancient"
         ],
-        "correct": 1,
-        "explanation": "Nên kiên nhẫn và cố gắng hiểu khi giao tiếp với người từ nền văn hóa khác."
+        "c": 0,
+        "exp": "official language = ngôn ngữ chính thức."
       },
       {
-        "type": "mcq",
-        "question": "Which expression is used to ask someone to say something again?",
-        "options": [
-          "Never mind.",
-          "Could you repeat that, please?",
-          "I agree.",
-          "That's interesting."
+        "q": "She has a very clear American _____.",
+        "opts": [
+          "accent",
+          "canyon",
+          "thatched",
+          "counsellor"
         ],
-        "correct": 1,
-        "explanation": "'Could you repeat that, please?' = Bạn có thể nhắc lại được không?"
+        "c": 0,
+        "exp": "accent = giọng điệu."
       },
       {
-        "type": "mcq",
-        "question": "A person who understands different English varieties is considered _____.",
-        "options": [
-          "confused",
-          "culturally aware",
-          "uneducated",
-          "lucky"
+        "q": "The country _____ English is spoken as a first language includes the UK.",
+        "opts": [
+          "where",
+          "who",
+          "which",
+          "whose"
         ],
-        "correct": 1,
-        "explanation": "Hiểu các biến thể tiếng Anh thể hiện sự hiểu biết văn hóa."
+        "c": 0,
+        "exp": "Trạng từ quan hệ chỉ nơi chốn (The country) ➜ dùng 'where'."
       },
       {
-        "type": "mcq",
-        "question": "What is the American English word for 'biscuit'?",
-        "options": [
-          "cookie",
-          "cake",
-          "cracker",
-          "bread"
+        "q": "He speaks English so _____ that everyone thinks he is a native speaker.",
+        "opts": [
+          "fluently",
+          "badly",
+          "slowly",
+          "hardly"
         ],
-        "correct": 0,
-        "explanation": "BrE: biscuit = AmE: cookie (bánh quy)."
+        "c": 0,
+        "exp": "fluently = trôi chảy."
       },
       {
-        "type": "mcq",
-        "question": "In a cross-cultural conversation, if you misunderstand something, you should _____.",
-        "options": [
-          "pretend you understand",
-          "ask for clarification",
-          "get angry",
-          "stop talking"
+        "q": "There are many different _____ of English around the world.",
+        "opts": [
+          "varieties",
+          "obstacles",
+          "priorities",
+          "trams"
         ],
-        "correct": 1,
-        "explanation": "Nên hỏi lại để làm rõ thay vì giả vờ hiểu."
-      }
-    ],
-    "exercises": [
-      {
-        "id": "com-mcq1",
-        "type": "mcq",
-        "question": "What should you say if you don't hear what someone said?",
-        "options": [
-          "That's interesting.",
-          "Could you repeat that, please?",
-          "I see what you mean.",
-          "Never mind."
-        ],
-        "correct": 1,
-        "explanation": "'Could you repeat that, please?' is used to ask someone to say something again."
+        "c": 0,
+        "exp": "varieties = các biến thể."
       },
       {
-        "id": "com-mcq2",
-        "type": "mcq",
-        "question": "Which question is asking for clarification?",
-        "options": [
-          "How are you?",
-          "What do you mean by that?",
-          "Where are you from?",
-          "What's your name?"
+        "q": "The teacher _____ teaches us English is from Canada.",
+        "opts": [
+          "who",
+          "which",
+          "where",
+          "whose"
         ],
-        "correct": 1,
-        "explanation": "'What do you mean by that?' lÃ  cÃ¢u há»i Ä‘á»ƒ lÃ m rÃµ Ã½ nghÄ©a."
+        "c": 0,
+        "exp": "who thay cho người làm chủ ngữ (The teacher)."
       },
       {
-        "id": "com-mcq3",
-        "type": "mcq",
-        "question": "When you are in a new country and people speak a different variety of English, you should _____.",
-        "options": [
-          "ask them to speak your variety",
-          "try to understand and adapt",
-          "only speak your language",
-          "ignore what they say"
+        "q": "Which of the following are varieties of English? (Select 2 correct answers)",
+        "opts": [
+          "British English",
+          "Spanish",
+          "American English",
+          "Japanese"
         ],
-        "correct": 1,
-        "explanation": "Khi giao tiáº¿p vá»›i ngÆ°á»i nÃ³i biáº¿n thá»ƒ tiáº¿ng Anh khÃ¡c, ta nÃªn cá»‘ gáº¯ng hiá»ƒu vÃ  thÃ­ch nghi."
+        "c": [
+          0,
+          2
+        ],
+        "exp": "British English và American English là 2 biến thể tiếng Anh."
       },
       {
-        "id": "com-mcq4",
-        "type": "mcq",
-        "question": "In British English, 'lift' means the same as _____ in American English.",
-        "options": [
-          "truck",
-          "elevator",
-          "cookie",
-          "apartment"
+        "q": "Which relative pronouns can be used for people? (Select 2 correct answers)",
+        "opts": [
+          "who",
+          "which",
+          "that",
+          "where"
         ],
-        "correct": 1,
-        "explanation": "BrE: lift = AmE: elevator."
+        "c": [
+          0,
+          2
+        ],
+        "exp": "Who và That có thể dùng thay thế cho người."
       },
       {
-        "id": "com-mcq5",
-        "type": "mcq",
-        "question": "A person who understands different English varieties is _____.",
-        "options": [
-          "confused",
-          "bored",
-          "culturally aware",
-          "annoyed"
+        "type": "matching",
+        "question": "Ghép từ vựng tiếng Anh (bên trái) với nghĩa tiếng Việt tương ứng (bên phải):",
+        "pairs": [
+          {
+            "left": "mother tongue",
+            "right": "tiếng mẹ đẻ"
+          },
+          {
+            "left": "official language",
+            "right": "ngôn ngữ chính thức"
+          },
+          {
+            "left": "bilingual",
+            "right": "song ngữ"
+          },
+          {
+            "left": "accent",
+            "right": "giọng điệu"
+          },
+          {
+            "left": "pick up",
+            "right": "học lỏm tự nhiên"
+          }
         ],
-        "correct": 2,
-        "explanation": "Hiá»ƒu cÃ¡c biáº¿n thá»ƒ tiáº¿ng Anh khÃ¡c nhau thá»ƒ hiá»‡n sá»± nháº¡y bÃ©n vá» vÄƒn hÃ³a (culturally aware)."
+        "explanation": "Ghép đúng cặp từ vựng theo chủ đề bài học."
+      },
+      {
+        "type": "fill_in_blank",
+        "question": "She speaks English with an Australian _____. (accent/mother)",
+        "answer": "accent",
+        "explanation": "Australian accent = giọng Anh-Úc."
+      },
+      {
+        "type": "fill_in_blank",
+        "question": "Vietnamese is my _____ tongue. (mother/official)",
+        "answer": "mother",
+        "explanation": "mother tongue = tiếng mẹ đẻ."
       }
     ]
   }

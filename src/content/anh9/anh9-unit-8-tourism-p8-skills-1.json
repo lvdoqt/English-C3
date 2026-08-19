@@ -1,155 +1,32 @@
 {
   "content": {
+    "practice_heading": "Luyện tập Reading & Speaking",
+    "exercises_heading": "Tự luyện Kỹ năng 1",
     "theory": {
-      "title": "Skills 1: Reading & Speaking",
+      "title": "Skills 1 - Reading & Speaking: Sustainable Tourism",
       "sections": [
         {
-          "heading": "Reading: The Best Time to Visit Viet Nam",
-          "content": "<div class='bg-gray-50 dark:bg-gray-800 p-4 rounded-xl border border-gray-200 dark:border-gray-700 my-3'><p>Viet Nam is a beautiful country which attracts millions of visitors every year. The best time to visit Viet Nam depends on the region that you want to explore.</p><p><strong>Northern Viet Nam:</strong> The best time to visit the north is from October to April, when the weather is cool and dry. Ha Noi, the capital city where you can find ancient temples and delicious street food, is a must-see. Ha Long Bay, which is a UNESCO World Heritage site, is perfect for a cruise.</p><p><strong>Central Viet Nam:</strong> From February to August, the central region has sunny weather. Da Nang, where there are beautiful beaches, is a popular destination. Hoi An, an ancient town whose architecture is well-preserved, attracts many tourists.</p><p><strong>Southern Viet Nam:</strong> The dry season from November to April is the best time to visit the south. Ho Chi Minh City, which is the largest city, offers many shopping and dining options. The Mekong Delta, where you can explore floating markets, is a unique experience.</p><p>No matter <strong>when</strong> you visit, Viet Nam has something for everyone who loves adventure, culture, and nature.</p></div>"
+          "heading": "1. Reading Passage: Sustainable Tourism in Action",
+          "content": "<div class='bg-gray-50 dark:bg-gray-800 p-5 rounded-2xl border border-gray-200 dark:border-gray-700 leading-relaxed text-sm space-y-3'><p>Tourism is one of the fastest-growing industries in the world, bringing economic growth and cultural exchange. However, mass tourism can also cause environmental damage, littering, and overcrowding at popular tourist destinations.</p><p>To solve these problems, sustainable tourism (or eco-tourism) has become increasingly popular. Sustainable tourism focuses on minimizing environmental impact, conserving natural resources, and supporting local businesses and craft villages.</p><p>As responsible travelers, we can contribute by staying at eco-friendly homestays, reducing plastic waste, respecting local traditions, and choosing public transport or bicycles when exploring new destinations.</p></div>"
         },
         {
-          "heading": "Speaking: Discuss a Travel Plan",
-          "content": "<p><strong>Work in pairs. Take turns asking and answering questions about a travel plan.</strong></p><p><strong>Useful questions:</strong></p><ul class='list-disc pl-5 space-y-2'><li>Where would you like to go?</li><li>When do you want to travel?</li><li>How will you get there?</li><li>Where will you stay?</li><li>What will you do there?</li><li>How long will the trip be?</li></ul>"
+          "heading": "2. Speaking Focus: Planning an eco-friendly tour itinerary",
+          "content": "<p class='text-sm'>Luyện tập lên kế hoạch cho một lịch trình tour 2 ngày 1 đêm bảo vệ môi trường dành cho du khách quốc tế.</p>"
         }
       ]
     },
     "practice": [
       {
         "type": "mcq",
-        "question": "Which region of Viet Nam has the best time from October to April?",
-        "options": ["Northern", "Central", "Southern", "All regions"],
+        "question": "What is the main goal of sustainable tourism?",
+        "options": [
+          "Minimizing environmental impact and supporting local communities.",
+          "Building giant theme parks everywhere.",
+          "Increasing plastic waste at tourist sites.",
+          "Discouraging people from traveling."
+        ],
         "correct": 0,
-        "explanation": "Northern Viet Nam is best from October to April (cool and dry)."
-      },
-      {
-        "type": "mcq",
-        "question": "What is Ha Long Bay described as in the passage?",
-        "options": ["A modern city", "A UNESCO World Heritage site", "A mountain resort", "A shopping center"],
-        "correct": 1,
-        "explanation": "Ha Long Bay is a UNESCO World Heritage site."
-      },
-      {
-        "type": "mcq",
-        "question": "When is the best time to visit Central Viet Nam?",
-        "options": ["September to January", "February to August", "October to April", "November to April"],
-        "correct": 1,
-        "explanation": "Central Viet Nam has sunny weather from February to August."
-      },
-      {
-        "type": "mcq",
-        "question": "Which city in the passage has well-preserved ancient architecture?",
-        "options": ["Ha Noi", "Da Nang", "Hoi An", "HCMC"],
-        "correct": 2,
-        "explanation": "Hoi An is an ancient town whose architecture is well-preserved."
-      },
-      {
-        "type": "mcq",
-        "question": "What can you explore in the Mekong Delta?",
-        "options": ["Ancient temples", "Floating markets", "Skyscrapers", "Ski resorts"],
-        "correct": 1,
-        "explanation": "The Mekong Delta has floating markets."
-      },
-      {
-        "type": "mcq",
-        "question": "What relative pronoun is used with 'Ha Noi, the capital city _____ you can find ...'?",
-        "options": ["who", "which", "where", "when"],
-        "correct": 2,
-        "explanation": "'where' thay thế cho 'the capital city' (nơi chốn)."
-      },
-      {
-        "type": "mcq",
-        "question": "Which city is described as 'the largest city'?",
-        "options": ["Ha Noi", "Da Nang", "Hoi An", "Ho Chi Minh City"],
-        "correct": 3,
-        "explanation": "HCMC is described as 'the largest city' in the passage."
-      },
-      {
-        "type": "mcq",
-        "question": "What question would you ask when discussing a travel plan?",
-        "options": ["What's your name?", "Where would you like to go?", "How old are you?", "What's your job?"],
-        "correct": 1,
-        "explanation": "'Where would you like to go?' là câu hỏi phù hợp khi lên kế hoạch du lịch."
-      },
-      {
-        "type": "mcq",
-        "question": "When is the dry season in Southern Viet Nam?",
-        "options": ["May to October", "November to April", "February to August", "June to September"],
-        "correct": 1,
-        "explanation": "The dry season in the south is from November to April."
-      },
-      {
-        "type": "mcq",
-        "question": "Which pronoun completes: 'No matter _____ you visit, Viet Nam has something for everyone.'",
-        "options": ["who", "which", "when", "where"],
-        "correct": 2,
-        "explanation": "'when' = khi nào (bất kể khi nào bạn đến thăm)."
-      }
-    ],
-    "exercises": [
-      {
-        "id": "sk1-mcq1",
-        "type": "mcq",
-        "question": "When is the best time to visit Northern Viet Nam?",
-        "options": [
-          "May to September",
-          "October to April",
-          "June to August",
-          "March to May"
-        ],
-        "correct": 1,
-        "explanation": "The best time is from October to April when the weather is cool and dry."
-      },
-      {
-        "id": "sk1-mcq2",
-        "type": "mcq",
-        "question": "What is Ha Long Bay described as?",
-        "options": [
-          "A modern city",
-          "A UNESCO World Heritage site",
-          "A floating market",
-          "A mountain resort"
-        ],
-        "correct": 1,
-        "explanation": "Ha Long Bay is a UNESCO World Heritage site."
-      },
-      {
-        "id": "sk1-mcq3",
-        "type": "mcq",
-        "question": "Which city has well-preserved ancient architecture?",
-        "options": [
-          "Ha Noi",
-          "Da Nang",
-          "Hoi An",
-          "HCMC"
-        ],
-        "correct": 2,
-        "explanation": "Hoi An's architecture is well-preserved."
-      },
-      {
-        "id": "sk1-mcq4",
-        "type": "mcq",
-        "question": "What can you explore in the Mekong Delta?",
-        "options": [
-          "Ancient temples",
-          "Skyscrapers",
-          "Floating markets",
-          "Ski resorts"
-        ],
-        "correct": 2,
-        "explanation": "The Mekong Delta has floating markets."
-      },
-      {
-        "id": "sk1-mcq5",
-        "type": "mcq",
-        "question": "Which relative pronoun is used to describe Ha Noi in the passage?",
-        "options": [
-          "who",
-          "which",
-          "where",
-          "when"
-        ],
-        "correct": 2,
-        "explanation": "'Ha Noi, the capital city where you can find ancient temples' - where cho nơi chốn."
+        "explanation": "Đoạn 2 nêu rõ mục tiêu chính của du lịch bền vững."
       }
     ]
   }

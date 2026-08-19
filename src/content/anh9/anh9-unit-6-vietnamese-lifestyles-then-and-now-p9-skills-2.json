@@ -1,159 +1,27 @@
 {
   "content": {
+    "practice_heading": "Luyện tập Listening & Writing",
+    "exercises_heading": "Tự luyện Kỹ năng 2",
     "theory": {
-      "title": "Skills 2 - Listening & Writing",
+      "title": "Skills 2 - Listening & Writing: Comparing Lifestyles",
       "sections": [
         {
-          "heading": "1. Listening: Lifestyle changes in a family",
-          "content": "<p><strong>Pre-listening:</strong> How do you think your grandparents' life was different from yours?</p><p>Listen to a passage about a Vietnamese grandmother talking about lifestyle changes and answer the questions.</p><div class='bg-gray-50 dark:bg-gray-800 p-4 rounded-xl border border-gray-200 dark:border-gray-700 my-3'><p><strong>Listening passage:</strong></p><p>My name is Mrs. Hoa. I am 75 years old. When I was young, I lived in a small village in the countryside. Life was very different. My family grew rice and vegetables. We had no electricity, so we used oil lamps. I walked three kilometres to school every day.</p><p>Now my children and grandchildren live in Ha Noi. They enjoy modern life with television, smartphones, and cars. They rarely eat traditional home-cooked meals. Instead, they order food online. My grandson spends hours playing video games. I enjoy visiting them, but I miss the peaceful life in the countryside.</p><p>I think some changes are good, but we should not forget our traditions. I still teach my grandchildren how to make banh chung at Tet and how to sing folk songs.</p></div>"
+          "heading": "1. Listening: An Intergenerational Interview",
+          "content": "<div class='bg-teal-50 dark:bg-teal-900/20 p-4 rounded-xl text-sm leading-relaxed mb-3'><p><strong>Listening Script Summary:</strong> A student interviews her grandfather about entertainment in the 1960s (listening to radio, outdoor games) versus modern digital entertainment.</p></div>"
         },
         {
-          "heading": "2. Comprehension Questions",
-          "content": "<ol class='list-decimal pl-5 space-y-2'><li>How old is Mrs. Hoa? → <strong>75 years old</strong></li><li>Where did she live when she was young? → <strong>In a small village in the countryside</strong></li><li>How did she go to school? → <strong>She walked three kilometres</strong></li><li>What does Mrs. Hoa's grandson spend hours doing? → <strong>Playing video games</strong></li><li>What does Mrs. Hoa still teach her grandchildren? → <strong>How to make banh chung at Tet and how to sing folk songs</strong></li></ol>"
-        },
-        {
-          "heading": "3. Writing: A paragraph about lifestyle changes",
-          "content": "<p><strong>Structure for writing:</strong></p><table class='w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-gray-100 dark:bg-gray-800'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Part</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Content</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>Topic sentence</strong></td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Introduce the topic of lifestyle changes</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>Body 1: Past</strong></td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Describe how people lived in the past (where, transportation, work, entertainment)</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>Body 2: Present</strong></td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Describe how people live now (modern conveniences, changes)</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>Concluding sentence</strong></td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Your opinion: what is good, what should be preserved</td></tr></tbody></table><p class='mt-3'><strong>Sample paragraph:</strong></p><div class='bg-gray-50 dark:bg-gray-800 p-4 rounded-xl border border-gray-200 dark:border-gray-700'><p><em>Vietnamese lifestyles have changed significantly over the past 50 years. In the past, most people lived in the countryside and worked as farmers. Life was simple and peaceful. People used bicycles or walked to travel. For entertainment, they enjoyed folk games and traditional festivals.</em></p><p><em>Today, many people live in modern cities. They work in offices or factories. They use cars and motorbikes to get around. Young people enjoy surfing the internet, playing video games, and shopping online.</em></p><p><em>In my opinion, modern life offers many conveniences, but we should not forget our traditions. We need to preserve our cultural heritage while enjoying the benefits of modern life.</em></p></div>"
+          "heading": "2. Writing Guide: A paragraph comparing past and present lifestyles",
+          "content": "<div class='bg-cyan-50 dark:bg-cyan-900/20 p-4 rounded-xl text-sm leading-relaxed space-y-2'><p><strong>Dàn bài đoạn văn (100 - 120 từ):</strong></p><ul class='list-disc pl-5 space-y-1'><li><strong>Topic Sentence:</strong> Lifestyle in Viet Nam has changed dramatically over the last few decades.</li><li><strong>Past vs Present - Housing & Transport:</strong> In the past, most people lived in thatched houses and rode bicycles. Nowadays, people prefer living in modern apartments and driving cars...</li><li><strong>Communication:</strong> Unlike in the past when people communicated face-to-face, today teenagers rely on social media...</li><li><strong>Conclusion:</strong> In conclusion, while modern life is more convenient, preserving traditional family values is still essential.</li></ul></div>"
         }
       ]
     },
     "practice": [
       {
         "type": "mcq",
-        "question": "How old is Mrs. Hoa?",
-        "options": ["65", "70", "75", "80"],
-        "correct": 2,
-        "explanation": "Mrs. Hoa is 75 years old."
-      },
-      {
-        "type": "mcq",
-        "question": "Where did Mrs. Hoa live when she was young?",
-        "options": ["in Ha Noi", "in a small village", "in a big city", "abroad"],
-        "correct": 1,
-        "explanation": "She lived in a small village in the countryside."
-      },
-      {
-        "type": "mcq",
-        "question": "How did Mrs. Hoa go to school?",
-        "options": ["by bicycle", "walked 3 km", "by bus", "by car"],
-        "correct": 1,
-        "explanation": "She walked three kilometres to school every day."
-      },
-      {
-        "type": "mcq",
-        "question": "What does Mrs. Hoa's grandson spend hours doing?",
-        "options": ["reading books", "playing video games", "helping on the farm", "cooking"],
-        "correct": 1,
-        "explanation": "Her grandson spends hours playing video games."
-      },
-      {
-        "type": "mcq",
-        "question": "What does Mrs. Hoa teach her grandchildren?",
-        "options": ["how to use smartphones", "how to make banh chung and sing folk songs", "how to drive", "how to code"],
-        "correct": 1,
-        "explanation": "She teaches them how to make banh chung and sing folk songs."
-      },
-      {
-        "type": "mcq",
-        "question": "Mrs. Hoa says some changes are _____.",
-        "options": ["bad", "good", "terrible", "useless"],
-        "correct": 1,
-        "explanation": "She thinks some changes are good."
-      },
-      {
-        "type": "mcq",
-        "question": "What did Mrs. Hoa's family use for light?",
-        "options": ["electricity", "oil lamps", "candles", "flashlights"],
-        "correct": 1,
-        "explanation": "They had no electricity, so they used oil lamps."
-      },
-      {
-        "type": "mcq",
-        "question": "Mrs. Hoa misses the _____ life.",
-        "options": ["modern", "peaceful", "fast-paced", "stressful"],
-        "correct": 1,
-        "explanation": "She misses the peaceful life in the countryside."
-      },
-      {
-        "type": "mcq",
-        "question": "The writing structure includes: topic sentence → past → present → _____.",
-        "options": ["future", "conclusion", "introduction", "examples"],
-        "correct": 1,
-        "explanation": "The structure ends with a concluding sentence."
-      },
-      {
-        "type": "mcq",
-        "question": "What does Mrs. Hoa think we should not forget?",
-        "options": ["modern technology", "our traditions", "fast food", "new clothes"],
-        "correct": 1,
-        "explanation": "She says we should not forget our traditions."
-      }
-    ],
-    "exercises": [
-      {
-        "id": "sk2-mcq1",
-        "type": "mcq",
-        "question": "How old is Mrs. Hoa?",
-        "options": [
-          "65",
-          "70",
-          "75",
-          "80"
-        ],
-        "correct": 2,
-        "explanation": "Mrs. Hoa is 75 years old."
-      },
-      {
-        "id": "sk2-mcq2",
-        "type": "mcq",
-        "question": "Where did Mrs. Hoa live when she was young?",
-        "options": [
-          "In a big city",
-          "In a small village in the countryside",
-          "In a town",
-          "In Ha Noi"
-        ],
-        "correct": 1,
-        "explanation": "She lived in a small village in the countryside."
-      },
-      {
-        "id": "sk2-mcq3",
-        "type": "mcq",
-        "question": "How did Mrs. Hoa go to school?",
-        "options": [
-          "By bicycle",
-          "By bus",
-          "She walked three kilometres",
-          "By motorbike"
-        ],
-        "correct": 2,
-        "explanation": "She walked three kilometres to school every day."
-      },
-      {
-        "id": "sk2-mcq4",
-        "type": "mcq",
-        "question": "What does Mrs. Hoa teach her grandchildren?",
-        "options": [
-          "How to use smartphones",
-          "How to make banh chung and sing folk songs",
-          "How to play video games",
-          "How to shop online"
-        ],
-        "correct": 1,
-        "explanation": "She still teaches her grandchildren how to make banh chung at Tet and how to sing folk songs."
-      },
-      {
-        "id": "sk2-mcq5",
-        "type": "mcq",
-        "question": "What does Mrs. Hoa miss about the past?",
-        "options": [
-          "Modern technology",
-          "The peaceful life in the countryside",
-          "City life",
-          "Online shopping"
-        ],
-        "correct": 1,
-        "explanation": "She misses the peaceful life in the countryside."
+        "question": "How did people primarily get news and entertainment in the 1960s according to the listening text?",
+        "options": ["By listening to the radio and reading newspapers", "By browsing smartphone apps", "By watching cable TV", "By using social media"],
+        "correct": 0,
+        "explanation": "Thời 1960 phương tiện nghe nhìn phổ biến nhất là đài phát thanh (radio)."
       }
     ]
   }

@@ -1,5 +1,7 @@
 {
   "content": {
+    "practice_heading": "Thực hành trắc nghiệm",
+    "exercises_heading": "Tự luyện",
     "theory": {
       "title": "Từ vựng Unit 2: City Life",
       "sections": [
@@ -91,6 +93,45 @@
         "options": ["traffic jams", "noise pollution", "good healthcare", "overcrowding"],
         "correct": 2,
         "explanation": "Good healthcare service is an advantage of city life."
+      },
+      {
+        "type": "matching",
+        "question": "Ghép nghĩa tiếng Việt (bên trái) với từ vựng tiếng Anh tương ứng (bên phải):",
+        "pairs": [
+          {
+            "left": "nhà chọc trời",
+            "right": "skyscraper"
+          },
+          {
+            "left": "trung tâm thương mại",
+            "right": "shopping mall"
+          },
+          {
+            "left": "phương tiện công cộng",
+            "right": "public transport"
+          },
+          {
+            "left": "tàu điện ngầm",
+            "right": "metro"
+          },
+          {
+            "left": "kẹt xe",
+            "right": "traffic jam"
+          },
+          {
+            "left": "quá đông đúc",
+            "right": "overcrowding"
+          },
+          {
+            "left": "chi phí sinh hoạt cao",
+            "right": "high cost of living"
+          },
+          {
+            "left": "cơ hội việc làm",
+            "right": "job opportunities"
+          }
+        ],
+        "explanation": "Ghép đúng nghĩa giữa từ vựng tiếng Anh về city life và nghĩa tiếng Việt."
       }
     ],
     "exercises": [
@@ -157,6 +198,81 @@
         ],
         "correct": 1,
         "explanation": "Job opportunities = co hoi viec lam."
+      },
+      {
+        "id": "v-match1",
+        "type": "matching",
+        "question": "Nối nghĩa tiếng Việt (bên trái) với từ vựng tiếng Anh tương ứng (bên phải):",
+        "pairs": [
+          {
+            "left": "nhà chọc trời",
+            "right": "skyscraper"
+          },
+          {
+            "left": "tàu điện ngầm",
+            "right": "metro"
+          },
+          {
+            "left": "kẹt xe",
+            "right": "traffic jam"
+          },
+          {
+            "left": "ô nhiễm tiếng ồn",
+            "right": "noise pollution"
+          },
+          {
+            "left": "chi phí sinh hoạt cao",
+            "right": "high cost of living"
+          },
+          {
+            "left": "thuận tiện",
+            "right": "convenient"
+          }
+        ],
+        "explanation": "Ghép đúng nghĩa của từng từ vựng Unit 2 - City Life."
+      },
+      {
+        "id": "v-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Kéo từ trong ngân hàng từ vào các ô trống (Chế độ dễ):",
+        "sentences": [
+          "The {0} runs every five minutes in the city.",
+          "There are many {1} in the city centre, such as Landmark 81.",
+          "It is convenient to get around the city by {2} {3}.",
+          "{4} from traffic makes city life unpleasant.",
+          "The {5} of living in big cities is very high."
+        ],
+        "blanks": [
+          "metro",
+          "skyscrapers",
+          "public",
+          "transport",
+          "Noise pollution",
+          "cost"
+        ],
+        "explanation": "metro = tàu điện ngầm, skyscraper = nhà chọc trời, public transport = phương tiện công cộng, noise pollution = ô nhiễm tiếng ồn, cost of living = chi phí sinh hoạt."
+      },
+      {
+        "id": "v-fib2",
+        "type": "fib",
+        "mode": "hard",
+        "question_text": "Tự điền từ vựng thích hợp vào chỗ trống (không có từ gợi ý):",
+        "sentences": [
+          "A {0} is a very tall building in a city.",
+          "People suffer from air {1} and noise pollution in big cities.",
+          "There are many {2} opportunities for young people in Ha Noi.",
+          "{3} congestion wastes a lot of time during rush hours.",
+          "The city offers good education and {4} services."
+        ],
+        "blanks": [
+          "skyscraper",
+          "pollution",
+          "job",
+          "Traffic",
+          "healthcare"
+        ],
+        "explanation": "skyscraper = nhà chọc trời, air pollution = ô nhiễm không khí, job opportunities = cơ hội việc làm, traffic congestion = kẹt xe, healthcare = chăm sóc sức khỏe."
       }
     ]
   }

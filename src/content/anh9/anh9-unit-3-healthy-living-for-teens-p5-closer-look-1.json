@@ -1,159 +1,195 @@
 {
   "content": {
+    "practice_heading": "Luyện tập A Closer Look 1",
+    "exercises_heading": "Tự luyện",
     "theory": {
-      "title": "A Closer Look 1 - Vocabulary & Pronunciation",
+      "title": "A Closer Look 1 - Healthy Living for Teens",
       "sections": [
         {
-          "heading": "1. Health and Fitness Vocabulary",
-          "content": "<table class='w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-gray-100 dark:bg-gray-800'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Word</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Meaning</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Example</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>workout</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>buổi tập luyện</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>I do a 30-minute workout every day.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>gym</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>phòng tập</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>He goes to the gym three times a week.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>disease</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>bệnh tật</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Exercise helps prevent disease.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>illness</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>ốm đau</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>He missed school because of illness.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>pressure</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>áp lực</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>School pressure can cause stress.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>exhausted</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>kiệt sức</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>I felt exhausted after the exam.</td></tr></tbody></table>"
+          "heading": "1. Vocabulary Focus: Healthy habits & Mental states",
+          "content": "<p class='mb-2'>Ôn luyện các cụm từ chỉ trạng thái tinh thần và thói quen rèn luyện:</p><ul class='list-disc pl-5 space-y-1 text-sm'><li><strong>optimistic (adj):</strong> lạc quan, tin tưởng vào tương lai tốt đẹp</li><li><strong>anxiety (n):</strong> sự lo lắng, mệt mỏi tinh thần</li><li><strong>well-balanced (adj):</strong> cân bằng, hài hòa</li><li><strong>workout (n):</strong> buổi tập thể dục/thể thao</li><li><strong>priority (n):</strong> điều ưu tiên quan trọng</li></ul>"
         },
         {
-          "heading": "2. Healthy Activities",
-          "content": "<table class='w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-gray-100 dark:bg-gray-800'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Activity</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Vietnamese</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Example</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>go jogging</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>chạy bộ</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>I go jogging in the park.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>play sports</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>chơi thể thao</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Teens should play sports daily.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>drink water</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>uống nước</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Drink enough water every day.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>get enough sleep</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>ngủ đủ giấc</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>You should get 8 hours of sleep.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>avoid stress</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>tránh căng thẳng</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Try to avoid stress.</td></tr></tbody></table>"
-        },
-        {
-          "heading": "3. Pronunciation: Word Stress with -tion, -ic, -ity",
-          "content": "<p><strong>Quy tắc:</strong> Các từ kết thúc bằng <strong>-tion, -ic, -ity</strong> thường có trọng âm rơi vào âm tiết liền trước hậu tố.</p><table class='w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-gray-100 dark:bg-gray-800'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Word</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Stress</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>nutrition</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>nu<strong>TRI</strong>tion</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>meditation</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>me<strong>DI</strong>tation</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>energetic</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>e<strong>ner</strong>GETic</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>activity</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>ac<strong>TIV</strong>ity</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>obesity</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>o<strong>BE</strong>sity</td></tr></tbody></table>"
+          "heading": "2. Pronunciation: Stress in 3-syllable words",
+          "content": "<p class='mb-2'>Thực hành trọng âm từ có 3 âm tiết:</p><div class='bg-emerald-50 dark:bg-emerald-900/20 p-4 rounded-xl text-sm space-y-2'><p><strong>Trọng âm 1:</strong> ˈcoun.sel.lor, ˈex.er.cise, ˈphys.i.cal</p><p><strong>Trọng âm 2:</strong> priˈor.i.ty, nuˈtri.tion, a-ˈvoid.ance</p><p><strong>Trọng âm 3:</strong> op.tiˈmis.tic, en.erˈget.ic</p></div>"
         }
       ]
     },
     "practice": [
       {
         "type": "mcq",
-        "question": "A _____ is a session of physical exercise you do regularly.",
-        "options": ["disease", "workout", "illness", "pressure"],
+        "question": "Which word has stress on the FIRST syllable?",
+        "options": ["priority", "counsellor", "optimistic", "nutrition"],
         "correct": 1,
+        "explanation": "'counsellor' has stress on the first syllable (/ˈkaʊnsələ/)."
+      },
+      {
+        "type": "mcq",
+        "question": "Which word has stress on the THIRD syllable?",
+        "options": ["energetic", "priority", "physical", "workout"],
+        "correct": 0,
+        "explanation": "'energetic' (/ˌenəˈdʒetɪk/) has stress on the third syllable."
+      },
+      {
+        "type": "mcq",
+        "question": "Doing a 30-minute _____ every day keeps your body fit.",
+        "options": ["workout", "priority", "anxiety", "counsellor"],
+        "correct": 0,
         "explanation": "workout = buổi tập luyện."
       },
       {
         "type": "mcq",
-        "question": "Which is a healthy activity?",
-        "options": ["playing video games all day", "go jogging", "eating junk food", "sleeping 4 hours"],
-        "correct": 1,
-        "explanation": "Go jogging is a healthy physical activity."
-      },
-      {
-        "type": "mcq",
-        "question": "The word 'meditation' has stress on which syllable?",
-        "options": ["First", "Second", "Third", "Fourth"],
-        "correct": 2,
-        "explanation": "meditation → me-di-TA-tion, trọng âm rơi vào âm tiết thứ ba."
-      },
-      {
-        "type": "mcq",
-        "question": "What does 'disease' mean?",
-        "options": ["sức khỏe", "bệnh tật", "thể lực", "dinh dưỡng"],
-        "correct": 1,
-        "explanation": "disease = bệnh tật."
-      },
-      {
-        "type": "mcq",
-        "question": "School pressure can lead to _____.",
-        "options": ["stress", "happiness", "excitement", "energy"],
+        "question": "Staying _____ helps you cope with difficulty and stress.",
+        "options": ["optimistic", "stressed", "tired", "anxious"],
         "correct": 0,
-        "explanation": "School pressure can cause stress."
+        "explanation": "optimistic = giữ thái độ lạc quan."
       },
       {
         "type": "mcq",
-        "question": "How much sleep should teenagers get?",
-        "options": ["4-5 hours", "6-7 hours", "8-10 hours", "11-12 hours"],
-        "correct": 2,
-        "explanation": "Teens should get about 8 to 10 hours of sleep."
-      },
-      {
-        "type": "mcq",
-        "question": "The word 'active' means _____.",
-        "options": ["năng động", "mệt mỏi", "lười biếng", "căng thẳng"],
+        "question": "Experiencing severe _____ can lead to mental exhaustion in teens.",
+        "options": ["anxiety", "workout", "priority", "counsellor"],
         "correct": 0,
-        "explanation": "active = năng động, hoạt bát."
+        "explanation": "anxiety = sự lo âu, mệt mỏi tinh thần."
       },
       {
         "type": "mcq",
-        "question": "Which word has the stress on the syllable before '-ic'?",
-        "options": ["energetic", "healthy", "fitness", "water"],
+        "question": "Eating a _____ diet provides all essential nutrients for growth.",
+        "options": ["well-balanced", "junk", "unhealthy", "fatty"],
         "correct": 0,
-        "explanation": "energetic → e-ner-GET-ic, trọng âm rơi trước đuôi -ic."
+        "explanation": "well-balanced = cân bằng, đầy đủ chất."
       },
       {
         "type": "mcq",
-        "question": "What should you do to 'avoid stress'?",
-        "options": ["work all day", "take breaks and relax", "eat junk food", "sleep less"],
-        "correct": 1,
-        "explanation": "Taking breaks and relaxing helps avoid stress."
+        "question": "Health should be your number one _____ in life.",
+        "options": ["priority", "delay", "anxiety", "routine"],
+        "correct": 0,
+        "explanation": "priority = sự ưu tiên hàng đầu."
       },
       {
         "type": "mcq",
-        "question": "The word 'obesity' has stress on which syllable?",
-        "options": ["First", "Second", "Third"],
-        "correct": 1,
-        "explanation": "obesity → o-BE-si-ty, trọng âm rơi vào âm tiết thứ hai."
+        "question": "Which word has stress on the SECOND syllable?",
+        "options": ["priority", "counsellor", "physical", "workout"],
+        "correct": 0,
+        "explanation": "'priority' (/praɪˈɒrəti/) có trọng âm ở âm tiết thứ 2."
+      },
+      {
+        "type": "mcq",
+        "question": "You can seek help from a school _____ when feeling overwhelmed by schoolwork.",
+        "options": ["counsellor", "artisan", "electrician", "collector"],
+        "correct": 0,
+        "explanation": "counsellor = người tư vấn tâm lý."
+      },
+      {
+        "type": "mcq",
+        "question": "Which word has the same stress pattern as 'physical' (stress on the 1st syllable)?",
+        "options": ["exercise", "priority", "nutrition", "optimistic"],
+        "correct": 0,
+        "explanation": "'exercise' (/ˈeksəsaɪz/) cũng có trọng âm ở âm tiết thứ 1 giống 'physical'."
       }
     ],
     "exercises": [
       {
-        "id": "acl1-mcq1",
+        "id": "u3p5-mcq1",
         "type": "mcq",
-        "question": "A _____ is a session of physical exercise.",
-        "options": [
-          "disease",
+        "question": "Which of the following words has the stress on the FIRST syllable?",
+        "options": ["counsellor", "priority", "optimistic", "nutrition"],
+        "correct": 0,
+        "explanation": "'counsellor' (/ˈkaʊnsələ/) có trọng âm rơi vào âm tiết đầu tiên."
+      },
+      {
+        "id": "u3p5-mcq2",
+        "type": "mcq",
+        "question": "Which word has stress on the THIRD syllable?",
+        "options": ["energetic", "counsellor", "priority", "physical"],
+        "correct": 0,
+        "explanation": "'energetic' (/ˌenəˈdʒetɪk/) có trọng âm ở âm tiết thứ 3."
+      },
+      {
+        "id": "u3p5-mcq3",
+        "type": "mcq",
+        "question": "Experiencing constant _____ can lead to mental health problems in teenagers.",
+        "options": ["anxiety", "workout", "priority", "counsellor"],
+        "correct": 0,
+        "explanation": "anxiety = sự lo âu, lo lắng kéo dài."
+      },
+      {
+        "id": "u3p5-mcq4",
+        "type": "mcq",
+        "question": "Eating a _____ diet gives you enough nutrition for daily activities.",
+        "options": ["well-balanced", "fatty", "sugary", "junk"],
+        "correct": 0,
+        "explanation": "well-balanced diet = khẩu phần ăn cân đối hợp lý."
+      },
+      {
+        "id": "u3p5-mcq5",
+        "type": "mcq",
+        "question": "A daily 30-minute _____ keeps your heart and lungs healthy.",
+        "options": ["workout", "priority", "counsellor", "delay"],
+        "correct": 0,
+        "explanation": "workout = bài tập rèn luyện thể lực."
+      },
+      {
+        "id": "u3p5-mcq6",
+        "type": "mcq",
+        "question": "Which word has a different stress pattern from 'physical'?",
+        "options": ["nutrition", "counsellor", "exercise", "suitable"],
+        "correct": 0,
+        "explanation": "'physical' (/ˈfɪzɪkl/) trọng âm 1; 'nutrition' (/njuːˈtrɪʃn/) trọng âm 2."
+      },
+      {
+        "id": "u3p5-match1",
+        "type": "matching",
+        "question": "Nối từ vựng (bên trái) với trọng âm tương ứng (bên phải):",
+        "pairs": [
+          { "left": "counsellor", "right": "Trọng âm 1 (/ˈkaʊnsələ/)" },
+          { "left": "priority", "right": "Trọng âm 2 (/praɪˈɒrəti/)" },
+          { "left": "optimistic", "right": "Trọng âm 3 (/ˌɒptɪˈmɪstɪk/)" },
+          { "left": "physical", "right": "Trọng âm 1 (/ˈfɪzɪkl/)" },
+          { "left": "nutrition", "right": "Trọng âm 2 (/njuːˈtrɪʃn/)" }
+        ],
+        "explanation": "Ghép đúng từ với vị trí trọng âm chuẩn xác."
+      },
+      {
+        "id": "u3p5-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Kéo từ thích hợp từ ngân hàng từ vào chỗ trống (Chế độ dễ):",
+        "sentences": [
+          "Teenagers often suffer from exam {0}.",
+          "Maintain an {1} outlook when dealing with difficulties.",
+          "A daily morning {2} helps boost your energy.",
+          "Health must be your number one {3}.",
+          "A school {4} offers useful advice for mental problems."
+        ],
+        "blanks": [
+          "anxiety",
+          "optimistic",
           "workout",
-          "illness",
-          "pressure"
+          "priority",
+          "counsellor"
         ],
-        "correct": 1,
-        "explanation": "workout = buổi tập luyện."
+        "explanation": "anxiety = sự lo lắng, optimistic = lạc quan, workout = bài tập, priority = ưu tiên, counsellor = chuyên gia tư vấn."
       },
       {
-        "id": "acl1-mcq2",
-        "type": "mcq",
-        "question": "A _____ is a condition of being very tired.",
-        "options": [
-          "energetic",
-          "exhausted",
-          "active",
-          "fit"
+        "id": "u3p5-fib2",
+        "type": "fib",
+        "mode": "hard",
+        "question_text": "Tự điền từ thích hợp vào chỗ trống (không có từ gợi ý):",
+        "sentences": [
+          "The word 'counsellor' has stress on the {0} syllable.",
+          "The word 'optimistic' has stress on the {1} syllable.",
+          "Eating a {2} diet helps your body stay strong.",
+          "Regular physical exercise reduces stress and {3}.",
+          "Do not delay your daily {4} until late evening."
         ],
-        "correct": 1,
-        "explanation": "exhausted = kiệt sức."
-      },
-      {
-        "id": "acl1-mcq3",
-        "type": "mcq",
-        "question": "The word 'nutrition' has stress on which syllable?",
-        "options": [
-          "First",
-          "Second",
-          "Third",
-          "Fourth"
+        "blanks": [
+          "first",
+          "third",
+          "well-balanced",
+          "anxiety",
+          "workout"
         ],
-        "correct": 1,
-        "explanation": "nutrition → nu<strong>TRI</strong>tion."
-      },
-      {
-        "id": "acl1-mcq4",
-        "type": "mcq",
-        "question": "Which activity helps you sleep better?",
-        "options": [
-          "drinking coffee at night",
-          "doing yoga",
-          "eating junk food",
-          "watching TV late"
-        ],
-        "correct": 1,
-        "explanation": "Yoga helps relax the body and improve sleep."
-      },
-      {
-        "id": "acl1-mcq5",
-        "type": "mcq",
-        "question": "The word 'obesity' has stress on which syllable?",
-        "options": [
-          "First",
-          "Second",
-          "Third",
-          "Fourth"
-        ],
-        "correct": 1,
-        "explanation": "obesity → o<strong>BE</strong>sity."
+        "explanation": "first = đầu tiên, third = thứ ba, well-balanced = cân bằng, anxiety = sự lo âu, workout = bài tập."
       }
     ]
   }

@@ -38,6 +38,8 @@ const { lesson, subLesson } = Astro.props as { lesson: any; subLesson: SubLesson
 const subjectGradeSlug = Astro.params.subjectGrade;
 const base = import.meta.env.BASE_URL;
 const practice = subLesson.content?.practice || [];
+const practiceHeading = subLesson.content?.practice_heading || 'Thực hành ngay';
+const exercisesHeading = subLesson.content?.exercises_heading || 'Thực hành ngay!';
 
 // Find current sub-lesson index for navigation
 const currentIndex = lesson.sub_lessons.findIndex((sl: SubLesson) => sl.slug === subLesson.slug);
@@ -179,7 +181,7 @@ const nextSubLesson = currentIndex < lesson.sub_lessons.length - 1 ? lesson.sub_
           <section class="mb-12">
             <div class="flex items-center mb-6">
               <div class="w-1 h-8 bg-gradient-to-b from-emerald-500 to-teal-500 rounded-full mr-4"></div>
-              <h2 class="text-3xl font-display font-bold text-gray-900 dark:text-gray-100">Thực hành ngay</h2>
+              <h2 class="text-3xl font-display font-bold text-gray-900 dark:text-gray-100">{practiceHeading}</h2>
             </div>
             <div id="practice-root" class="bg-white dark:bg-gray-800 rounded-2xl shadow-soft border border-gray-100 dark:border-gray-700 p-8 min-h-[200px]"></div>
           </section>
@@ -197,7 +199,7 @@ const nextSubLesson = currentIndex < lesson.sub_lessons.length - 1 ? lesson.sub_
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
                   </svg>
                 </div>
-                <h2 class="text-3xl font-display font-bold mb-3">Thực hành ngay!</h2>
+                <h2 class="text-3xl font-display font-bold mb-3">{exercisesHeading}</h2>
                 <p class="text-xl text-white/90 mb-8 max-w-2xl mx-auto">
                   Hoàn thành {subLesson.content.exercises.length} câu hỏi để củng cố kiến thức
                 </p>
@@ -325,7 +327,159 @@ const nextSubLesson = currentIndex < lesson.sub_lessons.length - 1 ? lesson.sub_
         if (ex.type === 'audio') return renderAudio(ex);
         if (ex.type === 'reading') return renderReading(ex);
         if (ex.type === 'fib') return renderFib(ex);
+        if (ex.type === 'matching') return renderMatching(ex);
         return renderMcq(ex);
+      }
+
+      // ---- MATCHING (ghép nghĩa) ----
+      function renderMatching(ex) {
+        answered = false;
+        const pairs = ex.pairs || [];
+        const pairColors = [
+          { border: 'border-blue-500', bg: 'bg-blue-100', ring: 'ring-blue-400', darkBg: 'dark:bg-blue-900/40' },
+          { border: 'border-emerald-500', bg: 'bg-emerald-100', ring: 'ring-emerald-400', darkBg: 'dark:bg-emerald-900/40' },
+          { border: 'border-purple-500', bg: 'bg-purple-100', ring: 'ring-purple-400', darkBg: 'dark:bg-purple-900/40' },
+          { border: 'border-amber-500', bg: 'bg-amber-100', ring: 'ring-amber-400', darkBg: 'dark:bg-amber-900/40' },
+          { border: 'border-pink-500', bg: 'bg-pink-100', ring: 'ring-pink-400', darkBg: 'dark:bg-pink-900/40' },
+          { border: 'border-cyan-500', bg: 'bg-cyan-100', ring: 'ring-cyan-400', darkBg: 'dark:bg-cyan-900/40' },
+          { border: 'border-indigo-500', bg: 'bg-indigo-100', ring: 'ring-indigo-400', darkBg: 'dark:bg-indigo-900/40' },
+          { border: 'border-rose-500', bg: 'bg-rose-100', ring: 'ring-rose-400', darkBg: 'dark:bg-rose-900/40' },
+          { border: 'border-teal-500', bg: 'bg-teal-100', ring: 'ring-teal-400', darkBg: 'dark:bg-teal-900/40' },
+          { border: 'border-orange-500', bg: 'bg-orange-100', ring: 'ring-orange-400', darkBg: 'dark:bg-orange-900/40' }
+        ];
+        const colorFor = (i) => pairColors[((parseInt(i, 10) || 0) % pairColors.length + pairColors.length) % pairColors.length];
+        const leftBase = ['match-left-item', 'cursor-pointer', 'p-4', 'rounded-xl', 'border-2', 'bg-white', 'dark:bg-gray-800', 'text-center', 'font-bold', 'text-gray-800', 'dark:text-gray-200', 'transition-all'];
+        const rightBase = ['match-right-item', 'cursor-pointer', 'p-4', 'rounded-xl', 'border-2', 'bg-white', 'dark:bg-gray-800', 'text-center', 'font-bold', 'text-gray-800', 'dark:text-gray-200', 'transition-all'];
+        const leftUnmatched = ['border-blue-200', 'dark:border-blue-700', 'hover:border-blue-400', 'hover:bg-blue-50', 'dark:hover:bg-blue-900/30'];
+        const rightUnmatched = ['border-emerald-200', 'dark:border-emerald-700', 'hover:border-emerald-400', 'hover:bg-emerald-50', 'dark:hover:bg-emerald-900/30'];
+
+        const leftItems = pairs.map((p, i) => ({ text: p.left, index: i }));
+        const rightItems = pairs.map((p, i) => ({ text: p.right, originalIndex: i }));
+        for (let i = rightItems.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          [rightItems[i], rightItems[j]] = [rightItems[j], rightItems[i]];
+        }
+        const matches = {};
+
+        root.innerHTML = progress() + `
+          <p class="text-lg font-bold text-gray-900 dark:text-gray-100 mb-4 leading-relaxed">${ex.question || 'Ghép nghĩa tiếng Việt (bên trái) với từ vựng tiếng Anh tương ứng (bên phải):'}</p>
+          <div class="flex flex-col md:flex-row gap-6">
+            <div class="flex-1">
+              <h4 class="text-sm font-semibold text-blue-800 dark:text-blue-300 mb-3 text-center uppercase tracking-wider">Nghĩa tiếng Việt</h4>
+              <div class="space-y-3">
+                ${leftItems.map(item => `
+                  <div class="${[...leftBase, ...leftUnmatched].join(' ')}" data-li="${item.index}">${item.text}</div>
+                `).join('')}
+              </div>
+            </div>
+            <div class="flex-1">
+              <h4 class="text-sm font-semibold text-emerald-800 dark:text-emerald-300 mb-3 text-center uppercase tracking-wider">Từ vựng tiếng Anh</h4>
+              <div class="space-y-3">
+                ${rightItems.map(item => `
+                  <div class="${[...rightBase, ...rightUnmatched].join(' ')}" data-ri="${item.originalIndex}">${item.text}</div>
+                `).join('')}
+              </div>
+            </div>
+          </div>
+          <div class="mt-4 text-center text-sm text-gray-500 dark:text-gray-400">💡 Nhấp vào một từ bên trái, sau đó nhấp vào từ tương ứng bên phải để ghép cặp. Mỗi cặp được đánh dấu cùng một màu để dễ nhận biết.</div>
+          <div class="mt-3 flex justify-end">
+            <button id="check-btn" class="bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-2.5 px-6 rounded-lg shadow transition-all">Kiểm tra</button>
+          </div>
+          <div id="feedback" class="mt-4"></div>`;
+
+        const leftEls = root.querySelectorAll('.match-left-item');
+        const rightEls = root.querySelectorAll('.match-right-item');
+        let selectedLeft = null;
+
+        function leftClass(li) {
+          const ri = matches[li];
+          const c = ri !== undefined ? colorFor(li) : null;
+          return [...leftBase, ...(c ? [c.border, c.bg, c.ring, c.darkBg] : leftUnmatched)].join(' ');
+        }
+        function rightClass(ri) {
+          const left = Object.keys(matches).find(li => matches[li] === ri);
+          const c = left !== undefined ? colorFor(left) : null;
+          return [...rightBase, ...(c ? [c.border, c.bg, c.ring, c.darkBg] : rightUnmatched)].join(' ');
+        }
+
+        function paintMatched() {
+          leftEls.forEach(el => { el.className = leftClass(el.dataset.li); });
+          rightEls.forEach(el => {
+            const ri = el.dataset.ri;
+            el.className = rightClass(ri);
+            el.style.opacity = Object.keys(matches).find(li => matches[li] === ri) !== undefined ? '1' : '0.7';
+          });
+        }
+
+        leftEls.forEach(el => {
+          el.addEventListener('click', () => {
+            const li = el.dataset.li;
+            if (matches[li] !== undefined) {
+              delete matches[li];
+              selectedLeft = null;
+              paintMatched();
+              return;
+            }
+            selectedLeft = li;
+            leftEls.forEach(x => x.classList.remove('ring-2', 'ring-blue-500', 'bg-blue-200', 'dark:bg-blue-900/50'));
+            el.classList.add('ring-2', 'ring-blue-500', 'bg-blue-200', 'dark:bg-blue-900/50');
+          });
+        });
+
+        rightEls.forEach(el => {
+          el.addEventListener('click', () => {
+            const ri = el.dataset.ri;
+            if (selectedLeft === null) {
+              const existingLeft = Object.keys(matches).find(li => matches[li] === ri);
+              if (existingLeft !== undefined) {
+                delete matches[existingLeft];
+                paintMatched();
+              }
+              return;
+            }
+            Object.keys(matches).forEach(k => { if (matches[k] === ri) delete matches[k]; });
+            if (matches[selectedLeft] !== undefined) delete matches[selectedLeft];
+            matches[selectedLeft] = ri;
+            selectedLeft = null;
+            paintMatched();
+          });
+        });
+
+        root.querySelector('#check-btn').addEventListener('click', () => {
+          if (answered) return; answered = true;
+          let okCount = 0;
+          leftEls.forEach(el => {
+            const li = el.dataset.li;
+            const matchedRi = matches[li];
+            const ok = matchedRi === li;
+            if (ok) okCount++;
+            const c = matchedRi !== undefined ? colorFor(li) : null;
+            el.className = [...leftBase, ...(c ? [c.border, c.bg, c.ring, c.darkBg] : leftUnmatched), 'pointer-events-none'].join(' ');
+            el.innerHTML = `${el.textContent} <span class="${ok ? 'text-green-600' : 'text-red-500'} font-bold">${ok ? '✅' : '❌'}</span>`;
+            if (matchedRi !== undefined) {
+              const rightEl = root.querySelector(`.match-right-item[data-ri="${matchedRi}"]`);
+              if (rightEl && !rightEl.dataset.graded) {
+                rightEl.dataset.graded = '1';
+                rightEl.className = [...rightBase, ...(c ? [c.border, c.bg, c.ring, c.darkBg] : rightUnmatched), 'pointer-events-none'].join(' ');
+                rightEl.style.opacity = '1';
+                rightEl.innerHTML = `${rightEl.textContent} <span class="${ok ? 'text-green-600' : 'text-red-500'} font-bold">${ok ? '✅' : '❌'}</span>`;
+              }
+            }
+            if (!ok) {
+              const correctRightEl = root.querySelector(`.match-right-item[data-ri="${li}"]`);
+              if (correctRightEl && !correctRightEl.dataset.graded) {
+                correctRightEl.dataset.graded = '1';
+                correctRightEl.className = [...rightBase, 'border-green-500', 'bg-green-100', 'ring-2', 'ring-green-300', 'dark:bg-green-900/40', 'pointer-events-none'].join(' ');
+                correctRightEl.style.opacity = '1';
+                correctRightEl.innerHTML = `${correctRightEl.textContent} <span class="text-green-600 font-bold">✅</span>`;
+              }
+            }
+          });
+          const allOk = okCount === pairs.length;
+          if (allOk) correctCount++;
+          root.querySelector('#feedback').innerHTML = feedbackBlock(allOk, ex);
+          root.querySelector('#next-btn').addEventListener('click', goNext);
+        });
       }
 
       // ---- READING (passage + read-aloud) ----

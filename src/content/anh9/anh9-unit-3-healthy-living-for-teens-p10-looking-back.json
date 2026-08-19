@@ -1,220 +1,233 @@
 {
   "content": {
+    "practice_heading": "Luyện tập Ôn tập Looking Back",
+    "exercises_heading": "Tự luyện Ôn tập",
     "theory": {
-      "title": "Looking Back - Review",
+      "title": "Looking Back - Unit 3 Review",
       "sections": [
         {
-          "heading": "1. Vocabulary Review",
-          "content": "<p><strong>Health & Fitness:</strong> healthy, fit, strong, energetic, active, exercise, workout, gym, yoga, meditation, sleep, rest, relax</p><p><strong>Food & Nutrition:</strong> balanced diet, nutrition, vitamin, protein, carbohydrate, fat, vegetable, fruit, junk food, fast food, soft drink, water</p><p><strong>Problems:</strong> stress, pressure, anxiety, depression, tired, exhausted, overweight, obesity, disease, illness</p><p><strong>Activities:</strong> play sports, go jogging, do exercise, eat healthy, drink water, get enough sleep, avoid stress, stay positive</p>"
-        },
-        {
-          "heading": "2. Grammar Review",
-          "content": "<p><strong>Modal Verbs in Conditional Type 1:</strong></p><ul class='list-disc pl-5 space-y-2'><li><strong>Can</strong> (khả năng): If you exercise, you <strong>can</strong> stay fit.</li><li><strong>May/Might</strong> (không chắc chắn): If you skip meals, you <strong>may</strong> feel weak.</li><li><strong>Should</strong> (lời khuyên): If you feel stressed, you <strong>should</strong> relax.</li><li><strong>Must/Have to</strong> (bắt buộc): If you are sick, you <strong>must</strong> see a doctor.</li><li><strong>Unless</strong> (If not): Unless you eat well, you <strong>won't</strong> be healthy.</li></ul>"
+          "heading": "Tổng ôn tập Unit 3: Healthy Living for Teens",
+          "content": "<div class='bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700 p-4 rounded-xl text-sm leading-relaxed space-y-2'><p><strong>1. Từ vựng:</strong> well-balanced, energetic, stay up late, physical health, stress out, optimistic, priority, counsellor, manage time, delay.</p><p><strong>2. Ngữ pháp:</strong> If + S + V(pres. simple), S + can/must/should/may/might + V-inf.</p><p><strong>3. Giao tiếp:</strong> Giving advice and responding to health recommendations.</p></div>"
         }
       ]
     },
     "practice": [
       {
         "type": "mcq",
-        "question": "What does 'vegetarian' mean?",
-        "options": ["người ăn chay", "người ăn thịt", "vận động viên", "đầu bếp"],
+        "question": "If you experience exam stress, you _____ talk to a school counsellor.",
+        "options": ["should", "would", "must to", "did"],
         "correct": 0,
-        "explanation": "vegetarian = người ăn chay."
+        "explanation": "Dùng 'should' đưa ra lời khuyên."
       },
       {
         "type": "mcq",
-        "question": "If you feel tired, you _____ take a nap.",
-        "options": ["can", "may", "should", "might"],
-        "correct": 2,
-        "explanation": "should = nên."
-      },
-      {
-        "type": "mcq",
-        "question": "Which is a sign of good mental health?",
-        "options": ["constant worry", "staying positive", "feeling anxious", "feeling depressed"],
-        "correct": 1,
-        "explanation": "Staying positive is a sign of good mental health."
-      },
-      {
-        "type": "mcq",
-        "question": "Unless you eat well, you _____ have enough energy.",
-        "options": ["can", "will", "won't", "should"],
-        "correct": 2,
-        "explanation": "Unless = If not; won't = will not."
-      },
-      {
-        "type": "mcq",
-        "question": "What does 'pressure' mean?",
-        "options": ["áp lực", "thư giãn", "niềm vui", "sức mạnh"],
+        "question": "She feels very _____ because she gets enough sleep and eats well-balanced meals.",
+        "options": ["energetic", "stressed out", "tired", "anxious"],
         "correct": 0,
-        "explanation": "pressure = áp lực."
+        "explanation": "energetic = tràn đầy năng lượng."
       },
       {
         "type": "mcq",
-        "question": "If you want to relax, you _____ listen to music.",
-        "options": ["can", "may", "should", "must"],
+        "question": "If you don't manage your schedule, you _____ delay important assignments.",
+        "options": ["may", "would", "were", "did"],
         "correct": 0,
-        "explanation": "can = có thể."
+        "explanation": "'may' chỉ khả năng có thể diễn ra."
       },
       {
         "type": "mcq",
-        "question": "Which is NOT a healthy habit?",
-        "options": ["drinking 2 litres of water", "skipping meals", "exercising daily", "getting enough sleep"],
-        "correct": 1,
-        "explanation": "Skipping meals is unhealthy."
-      },
-      {
-        "type": "mcq",
-        "question": "The word 'depression' means _____.",
-        "options": ["hạnh phúc", "trầm cảm", "phấn khích", "bình tĩnh"],
-        "correct": 1,
-        "explanation": "depression = trầm cảm."
-      },
-      {
-        "type": "mcq",
-        "question": "If you have a balanced diet, you _____ get all the nutrients you need.",
-        "options": ["can", "may", "should", "must"],
+        "question": "Don't _____ your homework until the last minute.",
+        "options": ["delay", "manage", "focus", "improve"],
         "correct": 0,
-        "explanation": "can = có thể."
+        "explanation": "delay = trì hoãn."
       },
       {
         "type": "mcq",
-        "question": "The idiom 'A healthy mind leads to a healthy body' means _____.",
-        "options": ["tinh thần khỏe dẫn đến cơ thể khỏe", "cơ thể khỏe quan trọng hơn", "chỉ cần tập thể dục", "ăn nhiều là tốt"],
+        "question": "Eating _____ grains like oats and brown rice is good for digestion.",
+        "options": ["whole", "fast", "sugary", "junk"],
         "correct": 0,
-        "explanation": "A healthy mind leads to a healthy body = tinh thần khỏe mạnh dẫn đến cơ thể khỏe mạnh."
+        "explanation": "whole grains = ngũ cốc nguyên hạt."
+      },
+      {
+        "type": "mcq",
+        "question": "If teenagers _____ physical exercise daily, they will stay healthy and fit.",
+        "options": ["do", "did", "will do", "have done"],
+        "correct": 0,
+        "explanation": "Mệnh đề IF hiện tại đơn: 'do'."
+      },
+      {
+        "type": "mcq",
+        "question": "Which word has stress on the FIRST syllable?",
+        "options": ["counsellor", "priority", "optimistic", "nutrition"],
+        "correct": 0,
+        "explanation": "'counsellor' (/ˈkaʊnsələ/) có trọng âm 1."
+      },
+      {
+        "type": "mcq",
+        "question": "If you don't drink enough water, you _____ get headaches in hot weather.",
+        "options": ["might", "would", "were", "did"],
+        "correct": 0,
+        "explanation": "'might' chỉ khả năng có thể xảy ra."
+      },
+      {
+        "type": "mcq",
+        "question": "Teenagers must make their physical and mental health a top _____.",
+        "options": ["priority", "delay", "anxiety", "routine"],
+        "correct": 0,
+        "explanation": "top priority = sự ưu tiên hàng đầu."
+      },
+      {
+        "type": "mcq",
+        "question": "A: 'I feel anxious before tests.' - B: '_____'",
+        "options": [
+          "If I were you, I would revise early and practice deep breathing.",
+          "You should stay up all night playing games.",
+          "Don't study anymore.",
+          "Tests are not important."
+        ],
+        "correct": 0,
+        "explanation": "'If I were you, I would...' đưa ra lời khuyên hợp lý."
       }
     ],
     "exercises": [
       {
-        "id": "lb-mcq1",
+        "id": "u3p10-mcq1",
         "type": "mcq",
-        "question": "A _____ is a person who doesn't eat meat.",
+        "question": "If teenagers _____ physical exercise daily, they will stay healthy and strong.",
+        "options": ["do", "did", "will do", "have done"],
+        "correct": 0,
+        "explanation": "Mệnh đề IF hiện tại đơn: 'do'."
+      },
+      {
+        "id": "u3p10-mcq2",
+        "type": "mcq",
+        "question": "If you suffer from high exam stress, you _____ seek advice from the school counsellor.",
+        "options": ["should", "would", "must to", "did"],
+        "correct": 0,
+        "explanation": "'should' đưa ra lời khuyên hữu ích."
+      },
+      {
+        "id": "u3p10-mcq3",
+        "type": "mcq",
+        "question": "A person who always stays _____ copes better with difficulties in life.",
+        "options": ["optimistic", "anxious", "stressed", "tired"],
+        "correct": 0,
+        "explanation": "optimistic = giữ thói quen lạc quan."
+      },
+      {
+        "id": "u3p10-mcq4",
+        "type": "mcq",
+        "question": "Don't _____ your homework until late at night.",
+        "options": ["delay", "manage", "focus", "improve"],
+        "correct": 0,
+        "explanation": "delay = trì hoãn."
+      },
+      {
+        "id": "u3p10-mcq5",
+        "type": "mcq",
+        "question": "Eating _____ grains provides fiber and essential nutrients for digestion.",
+        "options": ["whole", "fast", "sugary", "junk"],
+        "correct": 0,
+        "explanation": "whole grains = ngũ cốc nguyên hạt."
+      },
+      {
+        "id": "u3p10-mcq6",
+        "type": "mcq",
+        "question": "Which word has stress on a DIFFERENT syllable from the others?",
+        "options": ["optimistic", "counsellor", "physical", "exercise"],
+        "correct": 0,
+        "explanation": "'optimistic' có trọng âm 3 (/ˌɒptɪˈmɪstɪk/), các từ khác trọng âm 1."
+      },
+      {
+        "id": "u3p10-mcq7",
+        "type": "mcq",
+        "question": "If you don't drink enough water, you _____ get dizzy in hot weather.",
+        "options": ["might", "would", "were", "did"],
+        "correct": 0,
+        "explanation": "'might' chỉ khả năng có thể bị chóng mặt."
+      },
+      {
+        "id": "u3p10-mcq8",
+        "type": "mcq",
+        "question": "Teenagers must make their physical and mental health a top _____.",
+        "options": ["priority", "delay", "anxiety", "routine"],
+        "correct": 0,
+        "explanation": "top priority = sự ưu tiên hàng đầu."
+      },
+      {
+        "id": "u3p10-mcq9",
+        "type": "mcq",
+        "question": "A: 'I feel very anxious before tests.' - B: '_____'",
         "options": [
-          "vegetarian",
-          "athlete",
-          "doctor",
-          "chef"
+          "If I were you, I would revise early and practice deep breathing.",
+          "You should stay up all night playing games.",
+          "Don't study anymore.",
+          "Tests are not important."
         ],
         "correct": 0,
-        "explanation": "vegetarian = người ăn chay."
+        "explanation": "'If I were you, I would...' đưa ra lời khuyên hợp lý."
       },
       {
-        "id": "lb-mcq2",
+        "id": "u3p10-mcq10",
         "type": "mcq",
-        "question": "If you want to lose weight, you _____ eat less sugar.",
-        "options": [
-          "can",
-          "may",
-          "should",
-          "might"
-        ],
-        "correct": 2,
-        "explanation": "should = nên (lời khuyên)"
-      },
-      {
-        "id": "lb-mcq3",
-        "type": "mcq",
-        "question": "_____ you eat healthy, you may still get sick if you don't rest enough.",
-        "options": [
-          "If",
-          "Unless",
-          "Although",
-          "Because"
-        ],
+        "question": "Doing a 30-minute _____ every morning boosts your metabolism and mood.",
+        "options": ["workout", "delay", "anxiety", "counsellor"],
         "correct": 0,
-        "explanation": "If = nếu (điều kiện)"
+        "explanation": "workout = bài tập thể lực."
       },
       {
-        "id": "lb-mcq4",
-        "type": "mcq",
-        "question": "Doing _____ helps you relax and focus your mind.",
-        "options": [
-          "meditation",
-          "junk food",
-          "video games",
-          "skipping breakfast"
+        "id": "u3p10-match1",
+        "type": "matching",
+        "question": "Nối khái niệm Unit 3 (bên trái) với giải thích tương ứng (bên phải):",
+        "pairs": [
+          { "left": "well-balanced diet", "right": "Chế độ ăn đầy đủ dinh dưỡng và năng lượng" },
+          { "left": "school counsellor", "right": "Chuyên gia hỗ trợ tư vấn tâm lý học đường" },
+          { "left": "time management", "right": "Kỹ năng sắp xếp thời gian hợp lý và tránh trì hoãn" },
+          { "left": "optimistic attitude", "right": "Thái độ sống tích cực, luôn nhìn vào mặt tốt" },
+          { "left": "conditional type 1 with modal verbs", "right": "Cấu trúc If + S + V(pres), S + modal verb + V-inf" }
         ],
-        "correct": 0,
-        "explanation": "Meditation = thiền."
+        "explanation": "Ghép đúng các khái niệm tổng quan của Unit 3 với giải thích."
       },
       {
-        "id": "lb-mcq5",
-        "type": "mcq",
-        "question": "If you don't drink enough water, you _____ get dehydrated.",
-        "options": [
-          "can",
-          "may",
+        "id": "u3p10-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Kéo từ thích hợp từ ngân hàng từ vào chỗ trống ôn tập (Chế độ dễ):",
+        "sentences": [
+          "If you feel stressed, talk to your school {0}.",
+          "Maintain a {1} diet with fresh fruits and whole grains.",
+          "Do not {2} your homework until the last minute.",
+          "Regular physical workouts keep your body {3}.",
+          "You must make your health your top {4}."
+        ],
+        "blanks": [
+          "counsellor",
+          "well-balanced",
+          "delay",
+          "energetic",
+          "priority"
+        ],
+        "explanation": "counsellor = người tư vấn, well-balanced = cân bằng, delay = trì hoãn, energetic = tràn đầy năng lượng, priority = sự ưu tiên."
+      },
+      {
+        "id": "u3p10-fib2",
+        "type": "fib",
+        "mode": "hard",
+        "question_text": "Tự điền từ thích hợp vào chỗ trống tổng ôn Unit 3 (không có từ gợi ý):",
+        "sentences": [
+          "If Minh {0} breakfast, he may feel tired in class.",
+          "Staying {1} late playing video games is bad for your health.",
+          "If you feel anxious, you {2} take deep breaths and relax.",
+          "The word 'priority' has stress on the {3} syllable.",
+          "If teenagers learn to {4} their time, they can reduce exam stress."
+        ],
+        "blanks": [
+          "skips",
+          "up",
           "should",
-          "must"
+          "second",
+          "manage"
         ],
-        "correct": 1,
-        "explanation": "may = có thể (không chắc chắn)"
-      },
-      {
-        "id": "lb-mcq6",
-        "type": "mcq",
-        "question": "A feeling of worry or nervousness is called _____.",
-        "options": [
-          "happiness",
-          "anxiety",
-          "excitement",
-          "calmness"
-        ],
-        "correct": 1,
-        "explanation": "anxiety = sự lo lắng."
-      },
-      {
-        "id": "lb-mcq7",
-        "type": "mcq",
-        "question": "Unless you exercise, you _____ stay healthy.",
-        "options": [
-          "can",
-          "may",
-          "won't",
-          "should"
-        ],
-        "correct": 2,
-        "explanation": "won't = will not (sẽ không), Unless = If not."
-      },
-      {
-        "id": "lb-mcq8",
-        "type": "mcq",
-        "question": "Which one is a healthy habit?",
-        "options": [
-          "Eating chips every day",
-          "Drinking 2 litres of water",
-          "Sleeping 4 hours",
-          "Skipping meals"
-        ],
-        "correct": 1,
-        "explanation": "Drinking enough water is a healthy habit."
-      },
-      {
-        "id": "lb-mcq9",
-        "type": "mcq",
-        "question": "If you feel depressed, you _____ talk to a counselor.",
-        "options": [
-          "can",
-          "may",
-          "should",
-          "might"
-        ],
-        "correct": 2,
-        "explanation": "should = nên (lời khuyên)"
-      },
-      {
-        "id": "lb-mcq10",
-        "type": "mcq",
-        "question": "_____ is a condition of being very overweight.",
-        "options": [
-          "Stress",
-          "Obesity",
-          "Depression",
-          "Fatigue"
-        ],
-        "correct": 1,
-        "explanation": "Obesity = béo phì."
+        "explanation": "skips = bỏ (bữa), up = (stay) up late, should = nên, second = thứ 2 (pri-O-ri-ty), manage = quản lý."
       }
     ]
   }

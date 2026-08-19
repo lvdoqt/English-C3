@@ -1,159 +1,224 @@
 {
   "content": {
+    "practice_heading": "Thực hành trắc nghiệm",
+    "exercises_heading": "Tự luyện",
     "theory": {
-      "title": "Từ vựng Unit 3: Healthy Living for Teens",
+      "title": "Từ vựng Unit 3: Healthy Living for Teens (Global Success)",
       "sections": [
         {
-          "heading": "Health & Fitness (Sức khỏe & Thể lực)",
-          "content": "<table class='w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-green-100 dark:bg-green-900/30'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Word</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>IPA</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Nghĩa</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Ví dụ</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>healthy</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˈhelθi/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>khỏe mạnh</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>You should eat healthy food.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>fit</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/fɪt/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>cân đối, khỏe</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Regular exercise keeps you fit.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>strong</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/strɒŋ/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>mạnh mẽ</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Exercise helps build strong muscles.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>energetic</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˌenəˈdʒetɪk/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>tràn đầy năng lượng</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>I feel energetic after a good sleep.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>active</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˈæktɪv/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>năng động</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Stay active by playing sports.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>exercise</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˈeksəsaɪz/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>tập thể dục</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Do exercise every morning.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>workout</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˈwɜːkaʊt/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>buổi tập luyện</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>I have a 30-minute workout daily.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>yoga</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˈjəʊɡə/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>yoga</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Yoga helps reduce stress.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>meditation</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˌmedɪˈteɪʃn/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>thiền</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Meditation calms your mind.</td></tr></tbody></table>"
-        },
-        {
-          "heading": "Food & Nutrition (Thực phẩm & Dinh dưỡng)",
-          "content": "<table class='w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-orange-100 dark:bg-orange-900/30'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Word</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>IPA</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Nghĩa</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Ví dụ</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>balanced diet</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˈbælənst ˈdaɪət/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>chế độ ăn cân bằng</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>A balanced diet keeps you healthy.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>nutrition</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/njuˈtrɪʃn/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>dinh dưỡng</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Good nutrition is important.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>vitamin</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˈvɪtəmɪn/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>vitamin</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Fruits are rich in vitamins.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>protein</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˈprəʊtiːn/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>chất đạm</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Meat and beans provide protein.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>carbohydrate</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˌkɑːbəʊˈhaɪdreɪt/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>cacbohydrat</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Rice is a carbohydrate.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>junk food</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˈdʒʌŋk fuːd/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>đồ ăn vặt</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Junk food is bad for your health.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>soft drink</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˈsɒft drɪŋk/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>nước ngọt</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Too many soft drinks cause obesity.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>vegetable</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˈvedʒtəbl/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>rau</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Eat more vegetables every day.</td></tr></tbody></table>"
-        },
-        {
-          "heading": "Mental Health (Sức khỏe tinh thần)",
-          "content": "<table class='w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-blue-100 dark:bg-blue-900/30'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Word</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>IPA</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Nghĩa</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Ví dụ</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>stress</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/stres/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>căng thẳng</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Too much stress is harmful.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>anxiety</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/æŋˈzaɪəti/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>lo lắng</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Anxiety can affect your sleep.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>depression</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/dɪˈpreʃn/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>trầm cảm</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Depression needs professional help.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>relax</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/rɪˈlæks/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>thư giãn</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Listen to music to relax.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>overweight</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˌəʊvəˈweɪt/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>thừa cân</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Many teens become overweight.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>obesity</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/əʊˈbiːsəti/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>béo phì</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Obesity is a serious health problem.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>tired</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˈtaɪəd/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>mệt mỏi</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>I feel tired after a long day.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>stay positive</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/steɪ ˈpɒzətɪv/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>giữ tinh thần lạc quan</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Stay positive even in hard times.</td></tr></tbody></table>"
+          "heading": "📚 Tổng hợp từ vựng Unit 3 (Sức khỏe & Lối sống)",
+          "content": "<div class='bg-gradient-to-br from-green-50 to-emerald-50 dark:from-green-900/20 dark:to-emerald-900/20 border border-green-200 dark:border-green-700 rounded-2xl p-5 mb-4'><p class='text-gray-700 dark:text-gray-300 leading-relaxed'>Danh sách từ vựng đầy đủ Unit 3: <strong class='text-emerald-700 dark:text-emerald-300'>Healthy Living for Teens</strong> (Tiếng Anh 9 – Global Success), chia theo các chủ đề sức khỏe thể chất, sức khỏe tinh thần, thói quen ăn uống và quản lý thời gian.</p><ul class='list-disc pl-5 mt-2 text-sm text-gray-600 dark:text-gray-400 space-y-1'><li><strong>Physical Health & Habits:</strong> well-balanced, energetic, stay up late, physical health, workout, exercise routine...</li><li><strong>Mental Health & Stress:</strong> stress out, optimistic, priority, counsellor, anxiety, depression, mood...</li><li><strong>Time Management & Lifestyle:</strong> manage time, delay, focus, concentration, task, schedule, balance...</li></ul></div><div class='mb-2 mt-4'><h4 class='text-lg font-bold text-gray-800 dark:text-gray-100 flex items-center gap-2'><span class='w-2.5 h-2.5 rounded-full' style='background:#10b981'></span>I. Physical Health & Daily Habits (Sức khỏe thể chất & Thói quen)</h4></div><div class='overflow-x-auto rounded-xl border border-gray-200 dark:border-gray-700'><table class='w-full border-collapse text-sm'><thead class='bg-gradient-to-r from-green-100 to-emerald-100 dark:from-green-900/40 dark:to-emerald-900/40'><tr><th class='border border-gray-300 dark:border-gray-600 px-3 py-2 text-left'>Từ vựng</th><th class='border border-gray-300 dark:border-gray-600 px-2 py-2 text-center'>Loại</th><th class='border border-gray-300 dark:border-gray-600 px-2 py-2 text-left'>Phiên âm</th><th class='border border-gray-300 dark:border-gray-600 px-3 py-2 text-left'>Nghĩa</th><th class='border border-gray-300 dark:border-gray-600 px-3 py-2 text-left'>Ví dụ</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-3 py-2 font-semibold text-emerald-700 dark:text-emerald-300'>well-balanced</td><td class='border border-gray-300 dark:border-gray-600 px-2 py-2 text-center text-xs text-gray-500'>adj</td><td class='border border-gray-300 dark:border-gray-600 px-2 py-2 font-mono text-xs'>/ˌwel ˈbælənst/</td><td class='border border-gray-300 dark:border-gray-600 px-3 py-2'>cân bằng, hợp lý</td><td class='border border-gray-300 dark:border-gray-600 px-3 py-2'>A <b>well-balanced</b> life helps you stay happy.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-3 py-2 font-semibold text-emerald-700 dark:text-emerald-300'>energetic</td><td class='border border-gray-300 dark:border-gray-600 px-2 py-2 text-center text-xs text-gray-500'>adj</td><td class='border border-gray-300 dark:border-gray-600 px-2 py-2 font-mono text-xs'>/ˌenəˈdʒetɪk/</td><td class='border border-gray-300 dark:border-gray-600 px-3 py-2'>tràn đầy năng lượng</td><td class='border border-gray-300 dark:border-gray-600 px-3 py-2'>I feel <b>energetic</b> after a 30-minute workout.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-3 py-2 font-semibold text-emerald-700 dark:text-emerald-300'>stay up late</td><td class='border border-gray-300 dark:border-gray-600 px-2 py-2 text-center text-xs text-gray-500'>vp</td><td class='border border-gray-300 dark:border-gray-600 px-2 py-2 font-mono text-xs'>/steɪ ʌp leɪt/</td><td class='border border-gray-300 dark:border-gray-600 px-3 py-2'>thức khuya</td><td class='border border-gray-300 dark:border-gray-600 px-3 py-2'>You shouldn't <b>stay up late</b> before exams.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-3 py-2 font-semibold text-emerald-700 dark:text-emerald-300'>physical health</td><td class='border border-gray-300 dark:border-gray-600 px-2 py-2 text-center text-xs text-gray-500'>np</td><td class='border border-gray-300 dark:border-gray-600 px-2 py-2 font-mono text-xs'>/ˈfɪzɪkl helθ/</td><td class='border border-gray-300 dark:border-gray-600 px-3 py-2'>sức khỏe thể chất</td><td class='border border-gray-300 dark:border-gray-600 px-3 py-2'>Regular exercise improves your <b>physical health</b>.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-3 py-2 font-semibold text-emerald-700 dark:text-emerald-300'>skip breakfast</td><td class='border border-gray-300 dark:border-gray-600 px-2 py-2 text-center text-xs text-gray-500'>vp</td><td class='border border-gray-300 dark:border-gray-600 px-2 py-2 font-mono text-xs'>/skɪp ˈbrekfəst/</td><td class='border border-gray-300 dark:border-gray-600 px-3 py-2'>bỏ bữa sáng</td><td class='border border-gray-300 dark:border-gray-600 px-3 py-2'>If you <b>skip breakfast</b>, you may feel tired.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-3 py-2 font-semibold text-emerald-700 dark:text-emerald-300'>whole grains</td><td class='border border-gray-300 dark:border-gray-600 px-2 py-2 text-center text-xs text-gray-500'>n</td><td class='border border-gray-300 dark:border-gray-600 px-2 py-2 font-mono text-xs'>/həʊl ɡreɪnz/</td><td class='border border-gray-300 dark:border-gray-600 px-3 py-2'>ngũ cốc nguyên hạt</td><td class='border border-gray-300 dark:border-gray-600 px-3 py-2'><b>Whole grains</b> are good for digestion.</td></tr></tbody></table></div><div class='mb-2 mt-4'><h4 class='text-lg font-bold text-gray-800 dark:text-gray-100 flex items-center gap-2'><span class='w-2.5 h-2.5 rounded-full' style='background:#3b82f6'></span>II. Mental Health & Stress Management (Tinh thần & Quản lý căng thẳng)</h4></div><div class='overflow-x-auto rounded-xl border border-gray-200 dark:border-gray-700'><table class='w-full border-collapse text-sm'><thead class='bg-gradient-to-r from-blue-100 to-indigo-100 dark:from-blue-900/40 dark:to-indigo-900/40'><tr><th class='border border-gray-300 dark:border-gray-600 px-3 py-2 text-left'>Từ vựng</th><th class='border border-gray-300 dark:border-gray-600 px-2 py-2 text-center'>Loại</th><th class='border border-gray-300 dark:border-gray-600 px-2 py-2 text-left'>Phiên âm</th><th class='border border-gray-300 dark:border-gray-600 px-3 py-2 text-left'>Nghĩa</th><th class='border border-gray-300 dark:border-gray-600 px-3 py-2 text-left'>Ví dụ</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-3 py-2 font-semibold text-blue-700 dark:text-blue-300'>optimistic</td><td class='border border-gray-300 dark:border-gray-600 px-2 py-2 text-center text-xs text-gray-500'>adj</td><td class='border border-gray-300 dark:border-gray-600 px-2 py-2 font-mono text-xs'>/ˌɒptɪˈmɪstɪk/</td><td class='border border-gray-300 dark:border-gray-600 px-3 py-2'>lạc quan</td><td class='border border-gray-300 dark:border-gray-600 px-3 py-2'>Try to stay <b>optimistic</b> during difficult times.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-3 py-2 font-semibold text-blue-700 dark:text-blue-300'>stress out</td><td class='border border-gray-300 dark:border-gray-600 px-2 py-2 text-center text-xs text-gray-500'>phr.v</td><td class='border border-gray-300 dark:border-gray-600 px-2 py-2 font-mono text-xs'>/stres aʊt/</td><td class='border border-gray-300 dark:border-gray-600 px-3 py-2'>bị căng thẳng</td><td class='border border-gray-300 dark:border-gray-600 px-3 py-2'>Don't <b>stress out</b> over small mistakes.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-3 py-2 font-semibold text-blue-700 dark:text-blue-300'>counsellor</td><td class='border border-gray-300 dark:border-gray-600 px-2 py-2 text-center text-xs text-gray-500'>n</td><td class='border border-gray-300 dark:border-gray-600 px-2 py-2 font-mono text-xs'>/ˈkaʊnsələ(r)/</td><td class='border border-gray-300 dark:border-gray-600 px-3 py-2'>người tư vấn, chuyên gia tâm lý</td><td class='border border-gray-300 dark:border-gray-600 px-3 py-2'>You can talk to the school <b>counsellor</b> for advice.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-3 py-2 font-semibold text-blue-700 dark:text-blue-300'>priority</td><td class='border border-gray-300 dark:border-gray-600 px-2 py-2 text-center text-xs text-gray-500'>n</td><td class='border border-gray-300 dark:border-gray-600 px-2 py-2 font-mono text-xs'>/praɪˈɒrəti/</td><td class='border border-gray-300 dark:border-gray-600 px-3 py-2'>sự ưu tiên</td><td class='border border-gray-300 dark:border-gray-600 px-3 py-2'>Health should always be your top <b>priority</b>.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-3 py-2 font-semibold text-blue-700 dark:text-blue-300'>manage time</td><td class='border border-gray-300 dark:border-gray-600 px-2 py-2 text-center text-xs text-gray-500'>vp</td><td class='border border-gray-300 dark:border-gray-600 px-2 py-2 font-mono text-xs'>/ˈmænɪdʒ taɪm/</td><td class='border border-gray-300 dark:border-gray-600 px-3 py-2'>quản lý thời gian</td><td class='border border-gray-300 dark:border-gray-600 px-3 py-2'>Learning to <b>manage time</b> helps reduce exam stress.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-3 py-2 font-semibold text-blue-700 dark:text-blue-300'>delay</td><td class='border border-gray-300 dark:border-gray-600 px-2 py-2 text-center text-xs text-gray-500'>v/n</td><td class='border border-gray-300 dark:border-gray-600 px-2 py-2 font-mono text-xs'>/dɪˈleɪ/</td><td class='border border-gray-300 dark:border-gray-600 px-3 py-2'>trì hoãn, chậm trễ</td><td class='border border-gray-300 dark:border-gray-600 px-3 py-2'>Don't <b>delay</b> your homework until the last minute.</td></tr></tbody></table></div>"
         }
       ]
     },
     "practice": [
       {
         "type": "mcq",
-        "question": "What does 'fit' mean?",
-        "options": ["mệt mỏi", "cân đối, khỏe", "ốm yếu", "căng thẳng"],
+        "question": "Which phrase means 'thức khuya' in English?",
+        "options": ["wake up early", "stay up late", "sleep early", "take a nap"],
         "correct": 1,
-        "explanation": "fit = cân đối, khỏe mạnh."
+        "explanation": "stay up late = thức khuya."
       },
       {
         "type": "mcq",
-        "question": "A _____ diet gives you all the nutrients you need.",
-        "options": ["junk", "fast", "balanced", "strict"],
-        "correct": 2,
-        "explanation": "balanced diet = chế độ ăn cân bằng."
+        "question": "A person who is _____ always looks on the bright side of things.",
+        "options": ["stressed", "optimistic", "tired", "pessimistic"],
+        "correct": 1,
+        "explanation": "optimistic = lạc quan."
       },
       {
         "type": "mcq",
-        "question": "Which food contains a lot of protein?",
-        "options": ["meat", "candy", "soft drink", "chips"],
+        "question": "You can ask the school _____ when you have mental stress.",
+        "options": ["counsellor", "electrician", "artisan", "garbage collector"],
         "correct": 0,
-        "explanation": "Meat is rich in protein."
+        "explanation": "school counsellor = chuyên gia tư vấn tâm lý học đường."
       },
       {
         "type": "mcq",
-        "question": "The word 'stress' means _____.",
-        "options": ["căng thẳng", "thư giãn", "vui vẻ", "bình tĩnh"],
+        "question": "Health should be your top _____.",
+        "options": ["delay", "priority", "anxiety", "workout"],
+        "correct": 1,
+        "explanation": "priority = sự ưu tiên."
+      },
+      {
+        "type": "mcq",
+        "question": "If you don't _____ your time well, you will run out of time for homework.",
+        "options": ["delay", "manage", "skip", "stress"],
+        "correct": 1,
+        "explanation": "manage time = quản lý thời gian."
+      },
+      {
+        "type": "mcq",
+        "question": "Eating a _____ diet gives you essential nutrients to stay healthy.",
+        "options": ["well-balanced", "junk", "unhealthy", "fatty"],
         "correct": 0,
-        "explanation": "stress = căng thẳng."
+        "explanation": "well-balanced diet = chế độ ăn uống cân bằng."
       },
       {
         "type": "mcq",
-        "question": "Doing yoga helps you _____.",
-        "options": ["gain weight", "stay active and relaxed", "feel more stressed", "skip meals"],
-        "correct": 1,
-        "explanation": "Yoga helps you stay active and relaxed."
-      },
-      {
-        "type": "mcq",
-        "question": "Which is a healthy drink?",
-        "options": ["soft drink", "water", "energy drink", "coffee"],
-        "correct": 1,
-        "explanation": "Water is the healthiest drink."
-      },
-      {
-        "type": "mcq",
-        "question": "Feeling 'exhausted' means you are _____.",
-        "options": ["tràn đầy năng lượng", "kiệt sức", "khỏe mạnh", "vui vẻ"],
-        "correct": 1,
-        "explanation": "exhausted = kiệt sức."
-      },
-      {
-        "type": "mcq",
-        "question": "What is an example of 'junk food'?",
-        "options": ["apple", "french fries", "broccoli", "rice"],
-        "correct": 1,
-        "explanation": "French fries are junk food."
-      },
-      {
-        "type": "mcq",
-        "question": "The word 'meditation' means _____.",
-        "options": ["thiền", "chạy bộ", "tập tạ", "nhảy múa"],
+        "question": "If you _____ breakfast, you may feel tired and hungry before lunchtime.",
+        "options": ["skip", "eat", "enjoy", "cook"],
         "correct": 0,
-        "explanation": "meditation = thiền (tập trung tâm trí để thư giãn)."
+        "explanation": "skip breakfast = bỏ bữa sáng."
       },
       {
         "type": "mcq",
-        "question": "To 'stay positive' means to _____.",
-        "options": ["luôn lạc quan", "lo lắng", "căng thẳng", "buồn bã"],
+        "question": "Doing a 30-minute _____ every day helps improve your physical fitness.",
+        "options": ["workout", "delay", "anxiety", "counsellor"],
         "correct": 0,
-        "explanation": "stay positive = giữ thái độ lạc quan, tích cực."
+        "explanation": "workout = bài tập thể lực."
+      },
+      {
+        "type": "mcq",
+        "question": "Try not to _____ your homework until the last minute.",
+        "options": ["delay", "manage", "focus", "balance"],
+        "correct": 0,
+        "explanation": "delay = trì hoãn."
+      },
+      {
+        "type": "mcq",
+        "question": "Whole _____ like oats and brown rice are rich in fiber and good for digestion.",
+        "options": ["grains", "foods", "drinks", "sweets"],
+        "correct": 0,
+        "explanation": "whole grains = ngũ cốc nguyên hạt."
       }
     ],
     "exercises": [
       {
-        "id": "v-mcq1",
+        "id": "u3p1-mcq1",
         "type": "mcq",
-        "question": "If you exercise regularly, you _____ stay fit.",
-        "options": [
-          "can",
-          "will can",
-          "could",
-          "cans"
-        ],
-        "correct": 0,
-        "explanation": "can + V = co the."
-      },
-      {
-        "id": "v-mcq2",
-        "type": "mcq",
-        "question": "Which food is healthy?",
-        "options": [
-          "Junk food",
-          "Vegetables",
-          "Fast food",
-          "Soft drink"
-        ],
+        "question": "Which word describes someone who always expects good things to happen?",
+        "options": ["pessimistic", "optimistic", "anxious", "stressed"],
         "correct": 1,
-        "explanation": "Vegetables = rau cu."
+        "explanation": "optimistic = lạc quan, luôn tin vào những điều tốt đẹp."
       },
       {
-        "id": "v-mcq3",
+        "id": "u3p1-mcq2",
         "type": "mcq",
-        "question": "A _____ diet includes all the nutrients your body needs.",
-        "options": [
-          "balanced",
-          "unhealthy",
-          "limited",
-          "strict"
-        ],
+        "question": "Having a _____ diet with enough protein, vitamins, and minerals keeps your body healthy.",
+        "options": ["well-balanced", "junk", "unhealthy", "fatty"],
         "correct": 0,
-        "explanation": "balanced diet = che do an can bang."
+        "explanation": "well-balanced diet = chế độ ăn uống cân bằng."
       },
       {
-        "id": "v-mcq4",
+        "id": "u3p1-mcq3",
         "type": "mcq",
-        "question": "If you feel stressed, you should _____.",
-        "options": [
-          "relax",
-          "worry",
-          "stay up late",
-          "eat junk food"
-        ],
+        "question": "If you experience severe stress, you should talk to a school _____.",
+        "options": ["counsellor", "artisan", "electrician", "collector"],
         "correct": 0,
-        "explanation": "relax = thu gian."
+        "explanation": "counsellor = chuyên gia tư vấn."
       },
       {
-        "id": "v-mcq5",
+        "id": "u3p1-mcq4",
         "type": "mcq",
-        "question": "Going to the _____ is a good way to stay fit.",
-        "options": [
-          "cinema",
-          "gym",
-          "library",
-          "market"
-        ],
+        "question": "You shouldn't _____ late playing games before an important test.",
+        "options": ["wake up", "stay up", "get up", "stand up"],
         "correct": 1,
-        "explanation": "gym = phong tap the duc."
+        "explanation": "stay up late = thức khuya."
+      },
+      {
+        "id": "u3p1-mcq5",
+        "type": "mcq",
+        "question": "Teenagers should make health their top _____ in life.",
+        "options": ["priority", "delay", "anxiety", "routine"],
+        "correct": 0,
+        "explanation": "priority = sự ưu tiên hàng đầu."
+      },
+      {
+        "id": "u3p1-mcq6",
+        "type": "mcq",
+        "question": "Doing a 30-minute _____ every morning helps you feel energetic all day.",
+        "options": ["workout", "delay", "anxiety", "counsellor"],
+        "correct": 0,
+        "explanation": "workout = buổi tập thể dục."
+      },
+      {
+        "id": "u3p1-mcq7",
+        "type": "mcq",
+        "question": "Don't _____ important homework until the last minute.",
+        "options": ["delay", "manage", "focus", "balance"],
+        "correct": 0,
+        "explanation": "delay = trì hoãn."
+      },
+      {
+        "id": "u3p1-mcq8",
+        "type": "mcq",
+        "question": "Eating _____ like oats and brown rice is good for digestion.",
+        "options": ["whole grains", "junk food", "sweets", "fast food"],
+        "correct": 0,
+        "explanation": "whole grains = ngũ cốc nguyên hạt."
+      },
+      {
+        "id": "u3p1-mcq9",
+        "type": "mcq",
+        "question": "If you _____ breakfast, you may lack energy for morning lessons.",
+        "options": ["skip", "eat", "enjoy", "prepare"],
+        "correct": 0,
+        "explanation": "skip breakfast = bỏ bữa sáng."
+      },
+      {
+        "id": "u3p1-mcq10",
+        "type": "mcq",
+        "question": "Regular exercise improves both your _____ and mental health.",
+        "options": ["physical", "financial", "digital", "artificial"],
+        "correct": 0,
+        "explanation": "physical health = sức khỏe thể chất."
+      },
+      {
+        "id": "u3p1-match1",
+        "type": "matching",
+        "question": "Nối từ vựng tiếng Anh (bên trái) với nghĩa tiếng Việt tương ứng (bên phải):",
+        "pairs": [
+          { "left": "well-balanced", "right": "cân bằng, hợp lý" },
+          { "left": "energetic", "right": "tràn đầy năng lượng" },
+          { "left": "stay up late", "right": "thức khuya" },
+          { "left": "counsellor", "right": "người tư vấn tâm lý" },
+          { "left": "priority", "right": "sự ưu tiên hàng đầu" },
+          { "left": "optimistic", "right": "lạc quan" }
+        ],
+        "explanation": "Ghép đúng nghĩa của các từ vựng trọng tâm Unit 3."
+      },
+      {
+        "id": "u3p1-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Kéo từ trong ngân hàng từ vào chỗ trống để hoàn thành câu (Chế độ dễ):",
+        "sentences": [
+          "A {0} diet includes plenty of fruits, vegetables, and protein.",
+          "My brother feels {1} after doing his morning workout.",
+          "You should not {2} late on weekdays.",
+          "Health should always be your top {3}.",
+          "If you have stress, talk to the school {4}."
+        ],
+        "blanks": [
+          "well-balanced",
+          "energetic",
+          "stay up",
+          "priority",
+          "counsellor"
+        ],
+        "explanation": "well-balanced = cân bằng, energetic = tràn đầy năng lượng, stay up = thức khuya, priority = sự ưu tiên, counsellor = chuyên gia tư vấn."
+      },
+      {
+        "id": "u3p1-fib2",
+        "type": "fib",
+        "mode": "hard",
+        "question_text": "Tự điền từ thích hợp vào chỗ trống (không có từ gợi ý):",
+        "sentences": [
+          "Do not {0} breakfast because it provides energy for your morning activities.",
+          "Eating {1} grains is healthier than eating refined grains.",
+          "Learning to {2} time effectively helps reduce exam anxiety.",
+          "Try to stay {3} even when facing difficult situations.",
+          "Regular physical exercise improves your {4} health."
+        ],
+        "blanks": [
+          "skip",
+          "whole",
+          "manage",
+          "optimistic",
+          "physical"
+        ],
+        "explanation": "skip = bỏ (bữa), whole = nguyên hạt, manage = quản lý, optimistic = lạc quan, physical = thể chất."
       }
     ]
   }

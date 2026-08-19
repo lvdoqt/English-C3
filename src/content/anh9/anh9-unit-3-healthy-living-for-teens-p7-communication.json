@@ -1,150 +1,245 @@
 {
   "content": {
+    "practice_heading": "Luyện tập Giao tiếp",
+    "exercises_heading": "Tự luyện",
     "theory": {
-      "title": "Communication - Giving Advice & Healthy Lifestyles",
+      "title": "Communication - Giving Advice and Recommendations",
       "sections": [
         {
-          "heading": "1. Everyday English: Giving Advice about Health",
-          "content": "<p><strong>Giving advice (Đưa lời khuyên):</strong></p><ul class='list-disc pl-5 space-y-2'><li><strong>You should + V</strong> — Bạn nên... (Ex: You should eat more vegetables.)</li><li><strong>You shouldn't + V</strong> — Bạn không nên... (Ex: You shouldn't skip breakfast.)</li><li><strong>Why don't you + V?</strong> — Tại sao bạn không...? (Ex: Why don't you try yoga?)</li><li><strong>If I were you, I would + V</strong> — Nếu tôi là bạn, tôi sẽ... (Ex: If I were you, I would drink more water.)</li><li><strong>You had better + V</strong> — Bạn nên... (Ex: You had better get enough sleep.)</li></ul><p><strong>Responding to advice (Đáp lại lời khuyên):</strong></p><ul class='list-disc pl-5 space-y-2'><li><strong>That's a good idea.</strong> — Đó là ý kiến hay.</li><li><strong>You're right.</strong> — Bạn nói đúng.</li><li><strong>Thanks for the advice.</strong> — Cảm ơn lời khuyên.</li><li><strong>I'll try that.</strong> — Tôi sẽ thử.</li></ul>"
-        },
-        {
-          "heading": "2. Practice: Pair work",
-          "content": "<p><strong>Situation 1:</strong> Your friend looks tired and stressed.</p><p><em>You: You look tired. Why don't you take a break and relax?</em></p><p><em>Friend: You're right. I've been studying too hard.</em></p><p class='mt-2'><strong>Situation 2:</strong> Your friend eats a lot of junk food.</p><p><em>You: You shouldn't eat so much junk food. It's bad for your health.</em></p><p><em>Friend: I know, but it's so tasty! I'll try to eat less.</em></p><p class='mt-2'><strong>Situation 3:</strong> Your friend wants to start exercising but doesn't know how.</p><p><em>You: If I were you, I would start with walking or jogging for 15 minutes a day.</em></p><p><em>Friend: That's a good idea. Thanks for the advice.</em></p>"
-        },
-        {
-          "heading": "3. Listening: Teen Health Habits",
-          "content": "<p>Listen to a survey about teen health habits. Complete the table with no more than TWO words.</p><table class='w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-gray-100 dark:bg-gray-800'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Habit</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Percentage</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Advice</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Skip breakfast</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>(1) _____%</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Eat a (2) _____ breakfast</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Drink soft drinks daily</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>40%</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Replace with (3) _____</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Sleep less than 7 hours</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>(4) _____%</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Go to bed (5) _____</td></tr></tbody></table><p><strong>Answers:</strong> (1) 35, (2) nutritious, (3) water, (4) 50, (5) earlier</p>"
-        },
-        {
-          "heading": "4. Speaking: Healthy Habits Discussion",
-          "content": "<p>Work in pairs. Ask and answer about your healthy habits.</p><ul class='list-disc pl-5 space-y-2'><li>What do you usually eat for breakfast?</li><li>How often do you exercise?</li><li>How many hours do you sleep every night?</li><li>What do you do to relax after studying?</li><li>What advice would you give to someone who wants to live healthier?</li></ul><p><strong>Example:</strong></p><p><em>A: What do you usually eat for breakfast?</em></p><p><em>B: I usually eat bread with eggs and drink milk. How about you?</em></p><p><em>A: I often skip breakfast because I wake up late. But I know it's not healthy.</em></p><p><em>B: You shouldn't skip breakfast! If you want more energy, you should eat something in the morning.</em></p>"
+          "heading": "Everyday English: Giving Advice (Đưa ra lời khuyên về sức khỏe)",
+          "content": "<div class='bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700 p-4 rounded-xl text-sm space-y-2'><p><strong>Các mẫu câu đưa ra lời khuyên:</strong></p><ul class='list-disc pl-5 space-y-1'><li><em>If I were you, I would...</em> (Nếu tôi là bạn, tôi sẽ...)</li><li><em>You should / ought to...</em> (Bạn nên...)</li><li><em>Why don't you...?</em> (Tại sao bạn không...?)</li><li><em>It's a good idea to...</em> (Đó là ý hay nếu...)</li></ul><p class='mt-2'><strong>Đáp lại lời khuyên:</strong></p><ul class='list-disc pl-5 space-y-1'><li><em>That sounds like a good idea! Thanks.</em></li><li><em>I'll try that. Thank you!</em></li></ul></div>"
         }
       ]
     },
     "practice": [
       {
         "type": "mcq",
-        "question": "Which phrase is used to give advice?",
-        "options": ["You should + V", "You are + V-ing", "You have + V-ed", "You will + V"],
+        "question": "A: 'I feel very stressed about the upcoming final exam.' - B: '_____'",
+        "options": [
+          "Why don't you take a short break and talk to our school counsellor?",
+          "I don't care about your exams.",
+          "You should stay up all night studying.",
+          "Exams are easy."
+        ],
         "correct": 0,
-        "explanation": "You should + V = bạn nên... (đưa lời khuyên)."
+        "explanation": "Đưa ra lời khuyên lịch sự và hữu ích: 'Why don't you take a short break...'."
       },
       {
         "type": "mcq",
-        "question": "What is a polite response to advice?",
-        "options": ["I don't know", "That's a good idea", "No", "Maybe later"],
-        "correct": 1,
-        "explanation": "'That's a good idea' là phản hồi lịch sự khi nhận lời khuyên."
-      },
-      {
-        "type": "mcq",
-        "question": "According to the survey, what percentage of teens skip breakfast?",
-        "options": ["25%", "35%", "40%", "50%"],
-        "correct": 1,
-        "explanation": "35% of teens skip breakfast."
-      },
-      {
-        "type": "mcq",
-        "question": "What should replace soft drinks according to the survey?",
-        "options": ["juice", "water", "milk", "tea"],
-        "correct": 1,
-        "explanation": "The advice is to replace soft drinks with water."
-      },
-      {
-        "type": "mcq",
-        "question": "How many teens sleep less than 7 hours?",
-        "options": ["35%", "40%", "50%", "60%"],
-        "correct": 2,
-        "explanation": "50% of teens sleep less than 7 hours."
-      },
-      {
-        "type": "mcq",
-        "question": "What does 'Why don't you try yoga?' express?",
-        "options": ["an order", "a suggestion", "a question about ability", "a complaint"],
-        "correct": 1,
-        "explanation": "'Why don't you...?' is used to make a suggestion."
-      },
-      {
-        "type": "mcq",
-        "question": "If I were you, I _____ drink more water.",
-        "options": ["will", "would", "can", "may"],
-        "correct": 1,
-        "explanation": "'If I were you, I would + V' = nếu tôi là bạn, tôi sẽ..."
-      },
-      {
-        "type": "mcq",
-        "question": "The phrase 'You had better get enough sleep' is _____.",
-        "options": ["a suggestion", "a question", "a command", "a refusal"],
+        "question": "A: 'I always feel sleepy during class hours.' - B: '_____'",
+        "options": [
+          "If I were you, I would go to bed earlier and stop staying up late.",
+          "You should drink more soft drinks.",
+          "That's great news!",
+          "Sleep during class then."
+        ],
         "correct": 0,
-        "explanation": "'You had better + V' = bạn nên... (một lời khuyên mạnh)."
+        "explanation": "Lời khuyên hợp lý: 'If I were you, I would go to bed earlier...'."
       },
       {
         "type": "mcq",
-        "question": "In the speaking section, what question asks about sleep?",
-        "options": ["What do you eat?", "How many hours do you sleep?", "How often do you exercise?", "What sport do you play?"],
-        "correct": 1,
-        "explanation": "'How many hours do you sleep?' asks about sleep."
+        "question": "A: 'I find it hard to focus on my studies.' - B: '_____'",
+        "options": [
+          "It's a good idea to turn off your phone while studying.",
+          "You should watch TV while reading books.",
+          "Ignore your homework.",
+          "Stay up all night."
+        ],
+        "correct": 0,
+        "explanation": "'It's a good idea to...' đưa ra gợi ý nâng cao sự tập trung."
       },
       {
         "type": "mcq",
-        "question": "What advice would you give to someone who eats too much junk food?",
-        "options": ["Eat more junk food", "You should eat more fruits and vegetables", "Skip meals", "Drink soft drinks"],
-        "correct": 1,
-        "explanation": "The best advice is to eat more fruits and vegetables instead."
+        "question": "A: 'How can I keep my body fit?' - B: '_____'",
+        "options": [
+          "You ought to do 30 minutes of physical exercise daily.",
+          "You should eat more junk food.",
+          "Never go outdoors.",
+          "Sleep 15 hours a day."
+        ],
+        "correct": 0,
+        "explanation": "'You ought to...' đưa ra lời khuyên duy trì thể lực."
+      },
+      {
+        "type": "mcq",
+        "question": "A: 'If I feel overwhelmed by schoolwork, what should I do?' - B: '_____'",
+        "options": [
+          "Why don't you create a daily schedule and prioritize your tasks?",
+          "Stop going to school.",
+          "Play games all day.",
+          "Don't talk to anyone."
+        ],
+        "correct": 0,
+        "explanation": "'Why don't you...' đưa ra gợi ý giải quyết quá tải công việc."
+      },
+      {
+        "type": "mcq",
+        "question": "A: 'Thank you for giving me such useful advice!' - B: '_____'",
+        "options": [
+          "You're welcome! I hope you feel better.",
+          "I don't agree with you.",
+          "No, thanks.",
+          "Goodbye forever."
+        ],
+        "correct": 0,
+        "explanation": "Đáp lại lời cảm ơn một cách lịch sự."
+      },
+      {
+        "type": "mcq",
+        "question": "A: 'I'm gaining weight quickly.' - B: '_____'",
+        "options": [
+          "If I were you, I would stop eating fast food and start exercising.",
+          "You should drink more soft drinks.",
+          "Eat more sweets before sleeping.",
+          "Don't drink water."
+        ],
+        "correct": 0,
+        "explanation": "'If I were you, I would...' đưa ra lời khuyên về thói quen ăn uống & vận động."
+      },
+      {
+        "type": "mcq",
+        "question": "Which structure is used to give advice on healthy living?",
+        "options": [
+          "If I were you, I would...",
+          "I am doing...",
+          "Did you go...",
+          "Will you come..."
+        ],
+        "correct": 0,
+        "explanation": "'If I were you, I would...' là mẫu câu chuẩn để đưa ra lời khuyên."
+      },
+      {
+        "type": "mcq",
+        "question": "A: 'Why don't we try doing morning yoga together?' - B: '_____'",
+        "options": [
+          "That sounds like a great idea! Let's do it.",
+          "No, I hate you.",
+          "I don't know yoga.",
+          "Yoga is not a word."
+        ],
+        "correct": 0,
+        "explanation": "Đồng ý nhận lời đề xuất rèn luyện sức khỏe một cách tích cực."
+      },
+      {
+        "type": "mcq",
+        "question": "A: 'I often forget my homework deadlines.' - B: '_____'",
+        "options": [
+          "It's a good idea to write a daily task list.",
+          "Stop doing homework.",
+          "Don't go to class.",
+          "Forget everything."
+        ],
+        "correct": 0,
+        "explanation": "'It's a good idea to...' đưa ra giải pháp quản lý thời gian."
       }
     ],
     "exercises": [
       {
-        "id": "comm-mcq1",
+        "id": "u3p7-mcq1",
         "type": "mcq",
-        "question": "Which is the best way to give advice?",
+        "question": "A: 'I find it hard to concentrate on my homework.' - B: '_____'",
         "options": [
-          "You must eat this!",
-          "You should eat more vegetables.",
-          "Eat vegetables now!",
-          "Vegetables are good."
+          "It's a good idea to turn off your phone and take short breaks.",
+          "You should play more video games.",
+          "I don't care about your homework.",
+          "Why don't you stay up all night?"
         ],
-        "correct": 1,
-        "explanation": "You should + V là cách đưa lời khuyên lịch sự và phổ biến."
+        "correct": 0,
+        "explanation": "'It's a good idea to...' đưa ra lời khuyên hữu ích để nâng cao sự tập trung."
       },
       {
-        "id": "comm-mcq2",
+        "id": "u3p7-mcq2",
         "type": "mcq",
-        "question": "Which is a polite response to advice?",
+        "question": "A: 'How can I maintain a healthy diet?' - B: '_____'",
         "options": [
-          "I don't care.",
-          "That's a good idea.",
-          "No way.",
-          "Leave me alone."
+          "You ought to eat more fresh fruits, vegetables, and whole grains.",
+          "You should eat fast food every day.",
+          "Skip all meals.",
+          "Drink more soft drinks."
         ],
-        "correct": 1,
-        "explanation": "'That's a good idea' là cách đáp lại lịch sự khi nhận lời khuyên."
+        "correct": 0,
+        "explanation": "'You ought to...' đưa ra lời khuyên về chế độ ăn uống lành mạnh."
       },
       {
-        "id": "comm-mcq3",
+        "id": "u3p7-mcq3",
         "type": "mcq",
-        "question": "What percentage of teens skip breakfast according to the survey?",
+        "question": "A: 'If I feel overwhelmed by schoolwork, what should I do?' - B: '_____'",
         "options": [
-          "25%",
-          "35%",
-          "40%",
-          "50%"
+          "Why don't you talk to your school counsellor for advice?",
+          "Give up studying immediately.",
+          "Ignore your teachers.",
+          "Sleep all day long."
         ],
-        "correct": 1,
-        "explanation": "35% of teens skip breakfast."
+        "correct": 0,
+        "explanation": "'Why don't you...' gợi ý giải pháp tham vấn tâm lý học đường."
       },
       {
-        "id": "comm-mcq4",
+        "id": "u3p7-mcq4",
         "type": "mcq",
-        "question": "What advice is given for soft drink consumption?",
+        "question": "A: 'Thank you for your helpful advice!' - B: '_____'",
         "options": [
-          "Drink more soft drinks.",
-          "Replace with water.",
-          "Drink only on weekends.",
-          "Mix with juice."
+          "You're welcome! I hope it helps.",
+          "Don't talk to me.",
+          "No, I won't.",
+          "I don't think so."
         ],
-        "correct": 1,
-        "explanation": "The advice is to replace soft drinks with water."
+        "correct": 0,
+        "explanation": "Đáp lại lời cảm ơn một cách lịch sự."
+      },
+      {
+        "id": "u3p7-match1",
+        "type": "matching",
+        "question": "Nối vấn đề sức khỏe (bên trái) với lời khuyên giao tiếp phù hợp (bên phải):",
+        "pairs": [
+          { "left": "I feel tired in the morning.", "right": "If I were you, I would go to bed before 10 p.m." },
+          { "left": "I get stressed before exams.", "right": "Why don't you practice deep breathing or yoga?" },
+          { "left": "I often feel thirsty and weak.", "right": "You should drink at least 2 litres of water daily." },
+          { "left": "I struggle to balance study and play.", "right": "It's a good idea to create a weekly schedule." },
+          { "left": "I gain weight rapidly.", "right": "You ought to cut down on fast food and soft drinks." }
+        ],
+        "explanation": "Ghép đúng từng vấn đề sức khỏe với cấu trúc lời khuyên tương ứng."
+      },
+      {
+        "id": "u3p7-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Kéo từ / cụm từ thích hợp từ ngân hàng từ vào chỗ trống (Chế độ dễ):",
+        "sentences": [
+          "If I {0} you, I would stop staying up late.",
+          "Why {1} you try doing yoga in the morning?",
+          "It is a good {2} to drink plenty of water.",
+          "You {3} to eat more whole grains and fresh vegetables.",
+          "That sounds like a great idea! {4} very much."
+        ],
+        "blanks": [
+          "were",
+          "don't",
+          "idea",
+          "ought",
+          "Thanks"
+        ],
+        "explanation": "If I were you, Why don't you, good idea, ought to, Thanks."
+      },
+      {
+        "id": "u3p7-fib2",
+        "type": "fib",
+        "mode": "hard",
+        "question_text": "Tự điền từ thích hợp vào chỗ trống hoàn thành mẫu hội thoại (không có từ gợi ý):",
+        "sentences": [
+          "If I were you, I {0} talk to the school counsellor.",
+          "Why don't you {1} a break after studying for one hour?",
+          "It's a good {2} to plan your tasks in advance.",
+          "You {3} to avoid drinking too many soft drinks.",
+          "Thank you for giving me such useful {4}!"
+        ],
+        "blanks": [
+          "would",
+          "take",
+          "idea",
+          "ought",
+          "advice"
+        ],
+        "explanation": "would = sẽ, take = nghỉ ngơi (take a break), idea = ý kiến, ought = nên (ought to), advice = lời khuyên."
       }
     ]
   }

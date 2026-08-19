@@ -1,5 +1,7 @@
 {
   "content": {
+    "practice_heading": "Thực hành trắc nghiệm",
+    "exercises_heading": "Tự luyện",
     "theory": {
       "title": "Skills 1 - Reading & Speaking",
       "sections": [
@@ -87,6 +89,38 @@
         "options": ["sugar and salt", "bones and spices", "vegetables", "fish sauce"],
         "correct": 1,
         "explanation": "The broth is simmered for hours with bones and spices like cinnamon and star anise."
+      },
+      {
+        "type": "reading",
+        "title": "SPECIAL PRODUCTS IN SOME AREAS",
+        "text": "Viet Nam has many traditional craft villages. Each village produces special products. For example, Bat Trang village in Ha Noi is famous for pottery. Artisans there make beautiful vases, bowls, and teacups from clay. The skills are handed down from generation to generation.\nIn the south, Ben Tre is known for coconut candy and handicrafts made from coconut leaves. Visitors can watch how to make coconut candy and enjoy its sweet flavour.\nHa Tay (now part of Ha Noi) is famous for silk weaving. Van Phuc silk village produces high-quality silk products. Many tourists come here to buy scarves, dresses, and ties.\nIn the central region, Hoi An is well-known for its tailor shops and lanterns. The lanterns are made with colourful silk and bamboo frames. They light up the ancient town every night."
+      },
+      {
+        "type": "matching",
+        "question": "Ghép vùng miền (bên trái) với đặc sản tương ứng (bên phải):",
+        "pairs": [
+          {
+            "left": "Bat Trang",
+            "right": "pottery"
+          },
+          {
+            "left": "Ben Tre",
+            "right": "coconut candy"
+          },
+          {
+            "left": "Van Phuc",
+            "right": "silk weaving"
+          },
+          {
+            "left": "Hoi An",
+            "right": "lanterns"
+          },
+          {
+            "left": "Ha Noi",
+            "right": "Phở"
+          }
+        ],
+        "explanation": "Ghép đúng vùng miền với đặc sản truyền thống của vùng đó."
       }
     ],
     "exercises": [
@@ -154,6 +188,95 @@
         ],
         "correct": 0,
         "explanation": "hand down = truyền lại từ thế hệ này sang thế hệ khác."
+      },
+      {
+        "id": "sk1-match1",
+        "type": "matching",
+        "question": "Ghép vùng miền (bên trái) với đặc sản tương ứng (bên phải):",
+        "pairs": [
+          {
+            "left": "Bat Trang",
+            "right": "pottery"
+          },
+          {
+            "left": "Ben Tre",
+            "right": "coconut candy and handicrafts"
+          },
+          {
+            "left": "Van Phuc",
+            "right": "silk weaving"
+          },
+          {
+            "left": "Hoi An",
+            "right": "lanterns"
+          },
+          {
+            "left": "Ha Noi",
+            "right": "Phở"
+          }
+        ],
+        "explanation": "Ghép đúng vùng miền với đặc sản truyền thống của vùng đó."
+      },
+      {
+        "id": "sk1-fib1",
+        "type": "fib",
+        "mode": "hard",
+        "question_text": "Tự điền từ thích hợp vào chỗ trống theo bài đọc (không có từ gợi ý):",
+        "sentences": [
+          "Bat Trang village in {0} Noi is famous for pottery.",
+          "Ben Tre is known for coconut {1} and handicrafts made from coconut leaves.",
+          "Van Phuc {2} village produces high-quality silk products.",
+          "Hoi An lanterns are made with colourful {3} and bamboo frames.",
+          "The skills in Bat Trang are {4} down from generation to generation."
+        ],
+        "blanks": [
+          "Ha",
+          "candy",
+          "silk",
+          "silk",
+          "handed"
+        ],
+        "explanation": "Ha Noi, coconut candy = kẹo dừa, silk village = làng lụa, lanterns làm từ lụa (silk) và khung tre, handed down = truyền lại."
+      },
+      {
+        "id": "sk1-reading1",
+        "type": "reading",
+        "passage": "Viet Nam has many traditional craft villages. Each village produces special products. For example, Bat Trang village in Ha Noi is famous for pottery. Artisans there make beautiful vases, bowls, and teacups from clay. The skills are handed down from generation to generation.\nIn the south, Ben Tre is known for coconut candy and handicrafts made from coconut leaves. Visitors can watch how to make coconut candy and enjoy its sweet flavour.\nHa Tay (now part of Ha Noi) is famous for silk weaving. Van Phuc silk village produces high-quality silk products. Many tourists come here to buy scarves, dresses, and ties.\nIn the central region, Hoi An is well-known for its tailor shops and lanterns. The lanterns are made with colourful silk and bamboo frames. They light up the ancient town every night.",
+        "questions": [
+          {
+            "question": "What is Bat Trang village famous for?",
+            "options": [
+              "Silk weaving",
+              "Pottery",
+              "Coconut candy",
+              "Lanterns"
+            ],
+            "correct": 1,
+            "explanation": "Bat Trang village is famous for pottery."
+          },
+          {
+            "question": "What is Ben Tre known for?",
+            "options": [
+              "Silk products",
+              "Pottery",
+              "Coconut candy and handicrafts made from coconut leaves",
+              "Wood carving"
+            ],
+            "correct": 2,
+            "explanation": "Ben Tre is known for coconut candy and handicrafts made from coconut leaves."
+          },
+          {
+            "question": "Why do many tourists come to Van Phuc silk village?",
+            "options": [
+              "To watch pottery making",
+              "To buy scarves, dresses, and ties",
+              "To eat coconut candy",
+              "To see lanterns"
+            ],
+            "correct": 1,
+            "explanation": "Many tourists come to Van Phuc silk village to buy scarves, dresses, and ties."
+          }
+        ]
       }
     ]
   }

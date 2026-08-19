@@ -1,224 +1,30 @@
 {
   "content": {
+    "practice_heading": "Luyện tập A Closer Look 2",
+    "exercises_heading": "Tự luyện Ngữ pháp",
     "theory": {
-      "title": "A Closer Look 2 - Grammar Focus",
+      "title": "A Closer Look 2 - Verb + to-infinitive vs Verb + V-ing",
       "sections": [
         {
-          "heading": "1. Verb + to-infinitive Review",
-          "content": "<p><strong>Cấu trúc:</strong> S + V + to-infinitive</p><p><strong>Các động từ thường gặp:</strong> want, would like, plan, decide, hope, expect, promise, agree, refuse, offer, manage, fail, learn, try</p><table class='w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-blue-100 dark:bg-blue-900/30'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Verb</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Example</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>want</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>I <strong>want to learn</strong> English.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>plan</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>We <strong>plan to visit</strong> Hue this summer.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>decide</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>She <strong>decided to move</strong> to the city.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>promise</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>He <strong>promised to help</strong> me.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>hope</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>They <strong>hope to find</strong> a better job.</td></tr></tbody></table>"
-        },
-        {
-          "heading": "2. Verb + V-ing Review",
-          "content": "<p><strong>Cấu trúc:</strong> S + V + V-ing</p><p><strong>Các động từ thường gặp:</strong> enjoy, love, like, prefer, hate, dislike, mind, avoid, finish, stop, keep, practice, suggest, consider, miss</p><table class='w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-green-100 dark:bg-green-900/30'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Verb</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Example</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>enjoy</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>I <strong>enjoy reading</strong> books.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>avoid</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>You should <strong>avoid eating</strong> too much sugar.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>finish</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>She <strong>finished writing</strong> the report.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>suggest</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>He <strong>suggested going</strong> to the cinema.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>practice</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>I <strong>practice speaking</strong> English every day.</td></tr></tbody></table>"
-        },
-        {
-          "heading": "3. Remember / Forget / Stop / Try",
-          "content": "<table class='w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-red-100 dark:bg-red-900/30'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Verb</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>+ to V (Meaning)</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>+ V-ing (Meaning)</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>remember</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>nhớ phải làm (chưa làm)</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>nhớ đã làm (đã làm rồi)</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>forget</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>quên làm (chưa làm)</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>quên đã làm (đã làm rồi)</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>stop</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>dừng lại để làm</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>bỏ hẳn việc gì</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>try</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>cố gắng làm</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>thử làm</td></tr></tbody></table>"
+          "heading": "Chuyên sâu: Verb + to-inf vs Verb + V-ing",
+          "content": "<div class='bg-teal-50 dark:bg-teal-900/20 border border-teal-200 dark:border-teal-700 p-4 rounded-xl text-sm space-y-2'><p><strong>Verb + to-V:</strong> <em>decide, plan, want, agree, promise, hope, refuse, offer, learn, expect.</em></p><p><strong>Verb + V-ing:</strong> <em>enjoy, fancy, mind, avoid, consider, suggest, admit, deny, practice, finish.</em></p></div>"
         }
       ]
     },
     "practice": [
       {
         "type": "mcq",
-        "question": "I want ______ English well.",
-        "options": ["learn", "to learn", "learning", "learned"],
-        "correct": 1,
-        "explanation": "want + to V."
+        "question": "Many young people in urban areas avoid _____ in large extended family houses.",
+        "options": ["living", "to live", "live", "lived"],
+        "correct": 0,
+        "explanation": "avoid + V-ing ➜ 'living'."
       },
       {
         "type": "mcq",
-        "question": "They plan ______ Hue this summer.",
-        "options": ["visit", "to visit", "visiting", "visited"],
-        "correct": 1,
-        "explanation": "plan + to V."
-      },
-      {
-        "type": "mcq",
-        "question": "I enjoy ______ books in my free time.",
-        "options": ["read", "to read", "reading", "reads"],
-        "correct": 2,
-        "explanation": "enjoy + V-ing."
-      },
-      {
-        "type": "mcq",
-        "question": "You should avoid ______ too much junk food.",
-        "options": ["eat", "to eat", "eating", "ate"],
-        "correct": 2,
-        "explanation": "avoid + V-ing."
-      },
-      {
-        "type": "mcq",
-        "question": "She promised ______ me with my project.",
-        "options": ["help", "to help", "helping", "helped"],
-        "correct": 1,
-        "explanation": "promise + to V."
-      },
-      {
-        "type": "mcq",
-        "question": "I finished ______ my report last night.",
-        "options": ["write", "to write", "writing", "wrote"],
-        "correct": 2,
-        "explanation": "finish + V-ing."
-      },
-      {
-        "type": "mcq",
-        "question": "Don't forget ______ your homework!",
-        "options": ["do", "to do", "doing", "did"],
-        "correct": 1,
-        "explanation": "forget + to V = quên phải làm (chưa làm)."
-      },
-      {
-        "type": "mcq",
-        "question": "I'll never forget ______ Paris for the first time.",
-        "options": ["visit", "to visit", "visiting", "visited"],
-        "correct": 2,
-        "explanation": "forget + V-ing = quên đã làm."
-      },
-      {
-        "type": "mcq",
-        "question": "He tried ______ the heavy box but couldn't.",
-        "options": ["lift", "to lift", "lifting", "lifted"],
-        "correct": 1,
-        "explanation": "try + to V = cố gắng làm."
-      },
-      {
-        "type": "mcq",
-        "question": "Why don't you try ______ some Vietnamese food?",
-        "options": ["eat", "to eat", "eating", "ate"],
-        "correct": 2,
-        "explanation": "try + V-ing = thử làm."
-      }
-    ],
-    "exercises": [
-      {
-        "id": "acl2-mcq1",
-        "type": "mcq",
-        "question": "I want ______ English well.",
-        "options": [
-          "learn",
-          "to learn",
-          "learning",
-          "learned"
-        ],
-        "correct": 1,
-        "explanation": "want + to V"
-      },
-      {
-        "id": "acl2-mcq2",
-        "type": "mcq",
-        "question": "She hopes ______ a doctor in the future.",
-        "options": [
-          "become",
-          "to become",
-          "becoming",
-          "became"
-        ],
-        "correct": 1,
-        "explanation": "hope + to V"
-      },
-      {
-        "id": "acl2-mcq3",
-        "type": "mcq",
-        "question": "I enjoy ______ TV in my free time.",
-        "options": [
-          "watch",
-          "to watch",
-          "watching",
-          "watched"
-        ],
-        "correct": 2,
-        "explanation": "enjoy + V-ing"
-      },
-      {
-        "id": "acl2-mcq4",
-        "type": "mcq",
-        "question": "You should avoid ______ too much fast food.",
-        "options": [
-          "eat",
-          "to eat",
-          "eating",
-          "eats"
-        ],
-        "correct": 2,
-        "explanation": "avoid + V-ing"
-      },
-      {
-        "id": "acl2-mcq5",
-        "type": "mcq",
-        "question": "He promised ______ me with my homework.",
-        "options": [
-          "help",
-          "to help",
-          "helping",
-          "helped"
-        ],
-        "correct": 1,
-        "explanation": "promise + to V"
-      },
-      {
-        "id": "acl2-mcq6",
-        "type": "mcq",
-        "question": "I remember ______ the window before leaving. (nhớ đã đóng)",
-        "options": [
-          "close",
-          "to close",
-          "closing",
-          "closed"
-        ],
-        "correct": 2,
-        "explanation": "remember + V-ing = nhớ đã làm"
-      },
-      {
-        "id": "acl2-mcq7",
-        "type": "mcq",
-        "question": "Don't forget ______ your homework before class.",
-        "options": [
-          "do",
-          "to do",
-          "doing",
-          "done"
-        ],
-        "correct": 1,
-        "explanation": "forget + to V = quên làm (chưa làm)"
-      },
-      {
-        "id": "acl2-mcq8",
-        "type": "mcq",
-        "question": "My father stopped ______ because of his health.",
-        "options": [
-          "smoke",
-          "to smoke",
-          "smoking",
-          "smoked"
-        ],
-        "correct": 2,
-        "explanation": "stop + V-ing = bỏ hẳn việc gì"
-      },
-      {
-        "id": "acl2-mcq9",
-        "type": "mcq",
-        "question": "I tried ______ the window but it was stuck.",
-        "options": [
-          "open",
-          "to open",
-          "opening",
-          "opened"
-        ],
-        "correct": 1,
-        "explanation": "try + to V = cố gắng làm"
-      },
-      {
-        "id": "acl2-mcq10",
-        "type": "mcq",
-        "question": "She finished ______ the report at 5 PM.",
-        "options": [
-          "write",
-          "to write",
-          "writing",
-          "writes"
-        ],
-        "correct": 2,
-        "explanation": "finish + V-ing"
+        "question": "They plan _____ a documentary about Hanoi's old tram lines.",
+        "options": ["to make", "making", "make", "made"],
+        "correct": 0,
+        "explanation": "plan + to-V ➜ 'to make'."
       }
     ]
   }

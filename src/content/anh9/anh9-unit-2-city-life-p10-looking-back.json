@@ -1,5 +1,7 @@
 {
   "content": {
+    "practice_heading": "Thực hành ôn tập",
+    "exercises_heading": "Tự luyện",
     "theory": {
       "title": "Looking Back - Review",
       "sections": [
@@ -83,6 +85,45 @@
         "options": ["more", "less", "many", "fewer"],
         "correct": 1,
         "explanation": "less waste (less + danh từ không đếm được)."
+      },
+      {
+        "type": "matching",
+        "question": "Ghép phrasal verb tiếng Anh (bên trái) với nghĩa tiếng Việt tương ứng (bên phải):",
+        "pairs": [
+          {
+            "left": "get around",
+            "right": "đi lại, di chuyển"
+          },
+          {
+            "left": "grow up",
+            "right": "lớn lên"
+          },
+          {
+            "left": "come back",
+            "right": "quay lại"
+          },
+          {
+            "left": "go on",
+            "right": "tiếp tục"
+          },
+          {
+            "left": "take off",
+            "right": "cất cánh"
+          },
+          {
+            "left": "deal with",
+            "right": "giải quyết"
+          },
+          {
+            "left": "run out of",
+            "right": "hết, cạn kiệt"
+          },
+          {
+            "left": "take over",
+            "right": "tiếp quản"
+          }
+        ],
+        "explanation": "Ghép đúng nghĩa của từng cụm động từ đã học."
       }
     ],
     "exercises": [
@@ -215,6 +256,85 @@
         ],
         "correct": 2,
         "explanation": "keep up with = theo kịp"
+      },
+      {
+        "id": "lb-match1",
+        "type": "matching",
+        "question": "Nối từ/cụm từ (bên trái) với nghĩa tiếng Việt tương ứng (bên phải):",
+        "pairs": [
+          {
+            "left": "skyscraper",
+            "right": "nhà chọc trời"
+          },
+          {
+            "left": "public transport",
+            "right": "phương tiện công cộng"
+          },
+          {
+            "left": "traffic jam",
+            "right": "kẹt xe"
+          },
+          {
+            "left": "overcrowding",
+            "right": "quá đông đúc"
+          },
+          {
+            "left": "high cost of living",
+            "right": "chi phí sinh hoạt cao"
+          },
+          {
+            "left": "job opportunities",
+            "right": "cơ hội việc làm"
+          }
+        ],
+        "explanation": "Ghép đúng nghĩa của từng từ vựng đã học trong Unit 2."
+      },
+      {
+        "id": "lb-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Kéo từ trong ngân hàng từ vào các ô trống (Chế độ dễ):",
+        "sentences": [
+          "The {0} the city, the more crowded it becomes.",
+          "The more you practise English, the {1} you speak.",
+          "We must {2} {3} this problem before it gets worse.",
+          "It's not easy to {4} {5} {6} the rapid changes in technology.",
+          "The train will {7} {8} at 6 a.m. from Ha Noi station."
+        ],
+        "blanks": [
+          "bigger",
+          "better",
+          "deal",
+          "with",
+          "keep",
+          "up",
+          "with",
+          "take",
+          "off"
+        ],
+        "explanation": "bigger = to hơn, better = tốt hơn, deal with = giải quyết, keep up with = theo kịp, take off = cất cánh."
+      },
+      {
+        "id": "lb-fib2",
+        "type": "fib",
+        "mode": "hard",
+        "question_text": "Tự điền từ thích hợp vào chỗ trống (không có từ gợi ý):",
+        "sentences": [
+          "The more carefully you drive, the {0} accidents you will cause.",
+          "They decided to {1} {2} a new business in the city centre.",
+          "A {3} is a very tall building in a city.",
+          "The {4} I learn English, the more I enjoy it.",
+          "We must {5} this problem before it gets worse."
+        ],
+        "blanks": [
+          "fewer",
+          "set",
+          "up",
+          "skyscraper",
+          "more",
+          "deal with"
+        ],
+        "explanation": "fewer = ít hơn, set up = thành lập, skyscraper = nhà chọc trời, the more = càng nhiều, deal with = giải quyết."
       }
     ]
   }

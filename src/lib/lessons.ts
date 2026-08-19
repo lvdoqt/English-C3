@@ -60,6 +60,9 @@ export interface LessonContent {
     title: string;
     sections: TheorySection[];
   };
+  practice?: any[];
+  practice_heading?: string;
+  exercises_heading?: string;
   problemTypes?: ProblemType[];
   exercises?: Exercise[];
 }

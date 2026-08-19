@@ -1,224 +1,191 @@
 {
   "content": {
+    "practice_heading": "Luyện tập A Closer Look 2",
+    "exercises_heading": "Tự luyện Ngữ pháp",
     "theory": {
-      "title": "A Closer Look 2 - Grammar Focus",
+      "title": "A Closer Look 2 - Modal Verbs in Conditional Sentences Type 1",
       "sections": [
         {
-          "heading": "1. Conditional Type 1 with Modal Verbs",
-          "content": "<p><strong>Cấu trúc:</strong> <code>If + S + V (present simple), S + modal verb + V (infinitive)</code></p><table class='w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-blue-100 dark:bg-blue-900/30'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Modal</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Meaning</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Example</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>can</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>có thể (khả năng)</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>If you eat well, you <strong>can</strong> be healthy.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>may/might</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>có thể (không chắc)</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>If you skip meals, you <strong>may</strong> feel dizzy.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>should</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>nên (lời khuyên)</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>If you are tired, you <strong>should</strong> rest.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>must/have to</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>phải (bắt buộc)</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>If you are sick, you <strong>must</strong> see a doctor.</td></tr></tbody></table>"
-        },
-        {
-          "heading": "2. Unless = If not",
-          "content": "<table class='w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-red-100 dark:bg-red-900/30'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Structure</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Example</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Unless + S + V, S + modal + V</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>Unless</strong> you exercise, you <strong>can't</strong> be fit.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>= If + S + don't/doesn't + V, S + modal + V</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>If you don't</strong> exercise, you can't be fit.</td></tr></tbody></table>"
-        },
-        {
-          "heading": "3. Practice Examples",
-          "content": "<div class='bg-gray-50 dark:bg-gray-800 p-4 rounded-lg'><p><strong>Example 1 (can):</strong> If you exercise regularly, you <strong>can stay</strong> fit. → can + V = có thể</p><p><strong>Example 2 (may):</strong> If you don't sleep enough, you <strong>may feel</strong> tired. → may + V = có thể (không chắc)</p><p><strong>Example 3 (should):</strong> If you feel stressed, you <strong>should relax</strong>. → should + V = nên (lời khuyên)</p><p><strong>Example 4 (must):</strong> If you are sick, you <strong>must see</strong> a doctor. → must + V = phải (bắt buộc)</p><p><strong>Example 5 (unless):</strong> Unless you eat healthy, you <strong>may get</strong> sick. → Unless = If not</p></div>"
+          "heading": "Chuyên sâu: Câu điều kiện loại 1 kết hợp động từ khuyết thiếu",
+          "content": "<div class='bg-blue-50 dark:bg-blue-900/20 border border-blue-200 dark:border-blue-700 p-4 rounded-xl text-sm leading-relaxed space-y-2'><p><strong>Mệnh đề IF:</strong> Thì Hiện tại đơn (If + S + V_s/es, don't/doesn't + V-inf)</p><p><strong>Mệnh đề CHÍNH:</strong> S + modal verb (can / must / should / may / might) + V-inf</p><ul><li><code>can</code>: chỉ khả năng (ability)</li><li><code>should</code>: đưa ra lời khuyên (advice)</li><li><code>must</code>: chỉ sự bắt buộc (obligation / necessity)</li><li><code>may / might</code>: chỉ khả năng có thể xảy ra (possibility)</li></ul></div>"
         }
       ]
     },
     "practice": [
       {
         "type": "mcq",
-        "question": "If you want to be fit, you _____ exercise every day.",
-        "options": ["can", "may", "should", "might"],
+        "question": "If you want to reduce stress, you _____ try meditation.",
+        "options": ["should", "would", "must to", "could have"],
+        "correct": 0,
+        "explanation": "'should' thể hiện lời khuyên hợp lý nhất."
+      },
+      {
+        "type": "mcq",
+        "question": "If we _____ now, we can arrive at the sports centre on time.",
+        "options": ["leave", "left", "will leave", "leaving"],
+        "correct": 0,
+        "explanation": "Mệnh đề If dùng thì Hiện tại đơn: 'leave'."
+      },
+      {
+        "type": "mcq",
+        "question": "If you feel sick, you _____ go out in the cold rain.",
+        "options": ["mustn't", "don't have", "shouldn't", "wouldn't"],
         "correct": 2,
-        "explanation": "should = nên (lời khuyên)."
+        "explanation": "'shouldn't' = không nên ra ngoài mưa lạnh."
       },
       {
         "type": "mcq",
-        "question": "If you don't eat breakfast, you _____ feel hungry before lunch.",
-        "options": ["can", "may", "should", "must"],
-        "correct": 1,
-        "explanation": "may = có thể (không chắc chắn)."
+        "question": "If you don't sleep well tonight, you _____ feel exhausted tomorrow.",
+        "options": ["might", "would", "did", "were"],
+        "correct": 0,
+        "explanation": "'might' chỉ khả năng có thể bị kiệt sức vào ngày mai."
       },
       {
         "type": "mcq",
-        "question": "Unless you exercise, you _____ stay fit.",
-        "options": ["can", "can't", "should", "must"],
-        "correct": 1,
-        "explanation": "can't = không thể; Unless = If not."
+        "question": "If teenagers make health their priority, they _____ live happier lives.",
+        "options": ["can", "would", "must to", "could have"],
+        "correct": 0,
+        "explanation": "'can' thể hiện khả năng đạt được lối sống hạnh phúc hơn."
       },
       {
         "type": "mcq",
-        "question": "If you are sick, you _____ take medicine.",
-        "options": ["can", "may", "should", "might"],
-        "correct": 2,
-        "explanation": "should = nên."
+        "question": "If you want to maintain good health, you _____ skip your morning workouts.",
+        "options": ["shouldn't", "must", "can", "may"],
+        "correct": 0,
+        "explanation": "'shouldn't' = không nên bỏ tập thể dục sáng."
       },
       {
         "type": "mcq",
-        "question": "If you study too hard without breaks, you _____ get stressed.",
-        "options": ["can", "may", "should", "must"],
-        "correct": 1,
-        "explanation": "may = có thể."
+        "question": "If Nam _____ fast food every day, he may gain weight easily.",
+        "options": ["eats", "ate", "will eat", "has eaten"],
+        "correct": 0,
+        "explanation": "Mệnh đề IF dùng thì Hiện tại đơn: 'eats'."
       },
       {
         "type": "mcq",
-        "question": "Unless you drink water, you _____ become dehydrated.",
-        "options": ["can", "may", "should", "will"],
-        "correct": 3,
-        "explanation": "Unless = If not; will become = sẽ trở nên."
+        "question": "If we don't manage our time well, we _____ delay our school projects.",
+        "options": ["may", "would", "must to", "did"],
+        "correct": 0,
+        "explanation": "'may' chỉ khả năng có thể xảy ra."
       },
       {
         "type": "mcq",
-        "question": "If you have a headache, you _____ take a rest.",
-        "options": ["can", "may", "should", "might"],
-        "correct": 2,
-        "explanation": "should = nên."
+        "question": "If you experience severe stress, you _____ seek help immediately.",
+        "options": ["must", "would", "did", "were"],
+        "correct": 0,
+        "explanation": "'must' chỉ sự cần thiết bắt buộc."
       },
       {
         "type": "mcq",
-        "question": "If you eat too much, you _____ gain weight.",
-        "options": ["can", "may", "should", "must"],
-        "correct": 1,
-        "explanation": "may = có thể."
-      },
-      {
-        "type": "mcq",
-        "question": "If you stay up late, you _____ not concentrate in class the next day.",
-        "options": ["can", "may", "should", "must"],
-        "correct": 1,
-        "explanation": "may not = có thể không."
-      },
-      {
-        "type": "mcq",
-        "question": "Unless you try, you _____ never know what you can achieve.",
-        "options": ["can", "will", "should", "must"],
-        "correct": 1,
-        "explanation": "Unless = If not; will never know = sẽ không bao giờ biết."
+        "question": "If you drink at least 2 litres of water a day, you _____ feel more energetic.",
+        "options": ["can", "would", "must to", "could have"],
+        "correct": 0,
+        "explanation": "'can' chỉ khả năng thể chất cảm thấy tràn đầy năng lượng hơn."
       }
     ],
     "exercises": [
       {
-        "id": "acl2-mcq1",
+        "id": "u3p6-mcq1",
         "type": "mcq",
-        "question": "If you want to lose weight, you ______ exercise regularly.",
-        "options": [
-          "can",
-          "may",
-          "should",
-          "might"
-        ],
-        "correct": 2,
-        "explanation": "should = nên (lời khuyên)"
+        "question": "If you want to have good physical health, you _____ skip your daily workouts.",
+        "options": ["shouldn't", "must", "can", "may"],
+        "correct": 0,
+        "explanation": "'shouldn't' = không nên bỏ tập luyện hàng ngày."
       },
       {
-        "id": "acl2-mcq2",
+        "id": "u3p6-mcq2",
         "type": "mcq",
-        "question": "If you don't drink enough water, you ______ get dehydrated.",
-        "options": [
-          "can",
-          "may",
-          "should",
-          "must"
-        ],
-        "correct": 1,
-        "explanation": "may = có thể (không chắc chắn)"
+        "question": "If Mai _____ enough sleep, she will not feel tired in class.",
+        "options": ["gets", "got", "will get", "has got"],
+        "correct": 0,
+        "explanation": "Mệnh đề IF dùng thì Hiện tại đơn: 'If Mai gets'."
       },
       {
-        "id": "acl2-mcq3",
+        "id": "u3p6-mcq3",
         "type": "mcq",
-        "question": "If you have a fever, you ______ stay in bed.",
-        "options": [
-          "can",
-          "may",
-          "should",
-          "might"
-        ],
-        "correct": 2,
-        "explanation": "should = nên (lời khuyên)"
+        "question": "If you experience severe anxiety, you _____ talk to your parents or a counsellor.",
+        "options": ["must", "would", "did", "were"],
+        "correct": 0,
+        "explanation": "'must' thể hiện sự cần thiết quan trọng."
       },
       {
-        "id": "acl2-mcq4",
+        "id": "u3p6-mcq4",
         "type": "mcq",
-        "question": "Unless you eat well, you ______ not have enough energy.",
-        "options": [
-          "can",
-          "will",
-          "should",
-          "must"
-        ],
-        "correct": 1,
-        "explanation": "Unless = If not; will not = sẽ không"
+        "question": "If we practice time management, we _____ complete our projects before the deadline.",
+        "options": ["can", "would", "must to", "did"],
+        "correct": 0,
+        "explanation": "'can' chỉ khả năng thực hiện."
       },
       {
-        "id": "acl2-mcq5",
+        "id": "u3p6-mcq5",
         "type": "mcq",
-        "question": "If you feel anxious, you ______ talk to a friend.",
-        "options": [
-          "can",
-          "may",
-          "should",
-          "might"
-        ],
-        "correct": 2,
-        "explanation": "should = nên (lời khuyên)"
+        "question": "If Nam eats too much junk food, he _____ suffer from stomach ache.",
+        "options": ["may", "would", "must to", "did"],
+        "correct": 0,
+        "explanation": "'may' chỉ khả năng có thể xảy ra."
       },
       {
-        "id": "acl2-mcq6",
+        "id": "u3p6-mcq6",
         "type": "mcq",
-        "question": "If you eat too much sugar, you ______ develop diabetes.",
-        "options": [
-          "can",
-          "may",
-          "should",
-          "must"
-        ],
-        "correct": 1,
-        "explanation": "may = có thể (nguy cơ)"
+        "question": "If you don't drink enough water, you _____ get headaches easily.",
+        "options": ["might", "would", "had", "were"],
+        "correct": 0,
+        "explanation": "'might' chỉ khả năng phát sinh cơn đau đầu."
       },
       {
-        "id": "acl2-mcq7",
-        "type": "mcq",
-        "question": "Unless you rest, you ______ get worse.",
-        "options": [
-          "may",
+        "id": "u3p6-match1",
+        "type": "matching",
+        "question": "Nối mệnh đề IF (bên trái) với mệnh đề chính chứa Modal Verb tương ứng (bên phải):",
+        "pairs": [
+          { "left": "If you feel stressed about exams,", "right": "you should talk to the school counsellor." },
+          { "left": "If you wake up early,", "right": "you can do morning yoga." },
+          { "left": "If you want to keep fit,", "right": "you must exercise regularly." },
+          { "left": "If you eat too many sweets,", "right": "you may damage your teeth." },
+          { "left": "If you stay up late tonight,", "right": "you might feel exhausted tomorrow." }
+        ],
+        "explanation": "Ghép đúng vế IF với mệnh đề chính sử dụng các động từ khuyết thiếu should, can, must, may, might."
+      },
+      {
+        "id": "u3p6-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Kéo từ thích hợp từ ngân hàng từ vào chỗ trống để hoàn thành câu điều kiện loại 1 (Chế độ dễ):",
+        "sentences": [
+          "If you feel anxious, you {0} take deep breaths to relax.",
+          "If you work hard, you {1} achieve good exam results.",
+          "If you skip breakfast, you {2} lack energy during class.",
+          "If you want to be strong, you {3} eat nutritious food.",
+          "If it rains heavily, we {4} stay indoors for workout."
+        ],
+        "blanks": [
           "should",
+          "can",
+          "may",
           "must",
-          "will"
-        ],
-        "correct": 0,
-        "explanation": "Unless = If not; may = có thể"
-      },
-      {
-        "id": "acl2-mcq8",
-        "type": "mcq",
-        "question": "If you are overweight, you ______ see a nutritionist.",
-        "options": [
-          "can",
-          "may",
-          "should",
           "might"
         ],
-        "correct": 2,
-        "explanation": "should = nên (lời khuyên)"
+        "explanation": "should = nên, can = có thể, may = có thể, must = phải, might = có thể (khả năng)."
       },
       {
-        "id": "acl2-mcq9",
-        "type": "mcq",
-        "question": "If you stay positive, you ______ overcome stress.",
-        "options": [
-          "can",
-          "may",
-          "should",
-          "must"
+        "id": "u3p6-fib2",
+        "type": "fib",
+        "mode": "hard",
+        "question_text": "Tự điền dạng đúng của từ vào chỗ trống (không có từ gợi ý):",
+        "sentences": [
+          "If you {0} your time effectively, you can reduce stress.",
+          "If Linh {1} up late, she may miss the school bus.",
+          "If we do daily exercise, we {2} improve our physical health.",
+          "Teenagers {3} avoid drinking soft drinks if they want to stay healthy.",
+          "If he {4} ill, he must visit the doctor immediately."
         ],
-        "correct": 0,
-        "explanation": "can = có thể (khả năng)"
-      },
-      {
-        "id": "acl2-mcq10",
-        "type": "mcq",
-        "question": "Unless you change your eating habits, you ______ not feel better.",
-        "options": [
+        "blanks": [
+          "manage",
+          "stays",
           "can",
-          "will",
           "should",
-          "must"
+          "feels"
         ],
-        "correct": 1,
-        "explanation": "Unless = If not; will not = sẽ không"
+        "explanation": "manage = quản lý, stays = thức/ở (ngôi thứ 3 ít), can = có thể, should = nên, feels = cảm thấy (ngôi 3 ít)."
       }
     ]
   }

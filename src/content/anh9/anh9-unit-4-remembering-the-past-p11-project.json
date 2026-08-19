@@ -1,142 +1,28 @@
 {
   "content": {
+    "practice_heading": "Dự án học tập",
+    "exercises_heading": "Hướng dẫn thực hiện",
     "theory": {
-      "title": "Project: Create a Memory Book / Scrapbook",
+      "title": "Project: Memory Book (Cuốn sổ lưu niệm ký ức)",
       "sections": [
         {
-          "heading": "Project Instructions",
-          "content": "<p><strong>Work in groups. Create a memory book about your favourite memories from the past.</strong></p><p><strong>Step 1: Brainstorm memories</strong></p><ul class='list-disc pl-5 space-y-2'><li>Think about your happiest memories from childhood</li><li>Think about family traditions, holidays, or special events</li><li>Think about historical events or cultural heritage in your area</li></ul><p><strong>Step 2: Collect materials</strong></p><ul class='list-disc pl-5 space-y-2'><li>Find old photos, drawings, or create new illustrations</li><li>Write short descriptions for each memory</li><li>Include dates, places, and people involved</li></ul><p><strong>Step 3: Create your memory book</strong></p><table class='w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-gray-100 dark:bg-gray-800'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Page</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Content</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Cover</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Title: 'My Memory Book', your name, a drawing or photo</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Page 1</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>A childhood memory (use past continuous)</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Page 2</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>A family tradition or holiday memory</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Page 3</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>A memory about your community or heritage</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Page 4</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Your wishes for the future (use wish + past simple)</td></tr></tbody></table>"
-        },
-        {
-          "heading": "Sample Memory Book Entry",
-          "content": "<div class='bg-gray-50 dark:bg-gray-800 p-4 rounded-xl border border-gray-200 dark:border-gray-700 my-3'><p><strong>My Grandmother's Kitchen</strong></p><p>When I was a child, I was spending every summer at my grandmother's house. The kitchen was my favourite place. My grandmother was always cooking delicious meals, and I was helping her make spring rolls. While she was frying the spring rolls, the whole house was filled with the wonderful smell.</p><p>She was telling me stories about her youth while we were working together. I remember her hands — they were old but still so skilful. She showed me how to wrap spring rolls perfectly.</p><p>I wish I could go back to those warm summer days in my grandmother's kitchen. Those memories are my greatest treasure.</p></div>"
+          "heading": "🎯 Mục tiêu dự án Unit 4",
+          "content": "<div class='bg-amber-50 dark:bg-amber-900/20 border border-amber-200 dark:border-amber-700 p-5 rounded-2xl text-sm leading-relaxed space-y-3'><p class='font-bold text-amber-800 dark:text-amber-300'>Tạo một cuốn sổ lưu niệm (Memory Book / Scrapbook) về ký ức tuổi thơ hoặc câu chuyện quá khứ của gia đình/làng quê bạn.</p><p><strong>Các bước thực hiện:</strong></p><ol class='list-decimal pl-5 space-y-1.5'><li>Phỏng vấn một người lớn tuổi trong gia đình hoặc địa phương (ông bà, bố mẹ) về cuộc sống, trường học, trò chơi dân gian thời xưa.</li><li>Sưu tầm hình ảnh, vẽ tranh minh họa hoặc dán vật kỷ niệm (tem cổ, vé xe cũ, ảnh đen trắng).</li><li>Viết đoạn mô tả ngắn (50 - 80 từ cho mỗi trang kỷ niệm) bằng tiếng Anh sử dụng thì Quá khứ đơn, Quá khứ tiếp diễn và cấu trúc Wish.</li><li>Trình bày cuốn sổ trước lớp và chia sẻ bài học rút ra về gìn giữ truyền thống.</li></ol></div>"
         }
       ]
     },
     "practice": [
       {
         "type": "mcq",
-        "question": "What is the main purpose of a memory book?",
-        "options": ["plan for the future", "preserve memories from the past", "learn vocabulary", "practice grammar"],
-        "correct": 1,
-        "explanation": "A memory book is for preserving memories from the past."
-      },
-      {
-        "type": "mcq",
-        "question": "Which tense should be used on Page 1 of the memory book?",
-        "options": ["present simple", "past continuous", "future simple", "present perfect"],
-        "correct": 1,
-        "explanation": "Page 1 describes a childhood memory using past continuous."
-      },
-      {
-        "type": "mcq",
-        "question": "Which page should include 'wish + past simple'?",
-        "options": ["Cover", "Page 1", "Page 2", "Page 4 (wishes for the future)"],
-        "correct": 3,
-        "explanation": "Page 4 is for wishes about the future."
-      },
-      {
-        "type": "mcq",
-        "question": "In the sample entry, what was the grandmother doing?",
-        "options": ["reading books", "cooking and telling stories", "watching TV", "sleeping"],
-        "correct": 1,
-        "explanation": "Grandmother was cooking and telling stories about her youth."
-      },
-      {
-        "type": "mcq",
-        "question": "The sample entry's title is _____.",
-        "options": ["My Summer Holiday", "My Grandmother's Kitchen", "My School Days", "My Best Friend"],
-        "correct": 1,
-        "explanation": "The sample entry is called 'My Grandmother's Kitchen'."
-      },
-      {
-        "type": "mcq",
-        "question": "What materials should you collect for the memory book?",
-        "options": ["only photos", "old photos, drawings, or illustrations", "only text", "only videos"],
-        "correct": 1,
-        "explanation": "You should collect old photos, drawings, or create new illustrations."
-      },
-      {
-        "type": "mcq",
-        "question": "Step 1 of the project is to _____.",
-        "options": ["collect materials", "brainstorm memories", "create the book", "present"],
-        "correct": 1,
-        "explanation": "Step 1: Brainstorm memories."
-      },
-      {
-        "type": "mcq",
-        "question": "The memory book should include short _____ for each memory.",
-        "options": ["poems", "descriptions", "songs", "drawings"],
-        "correct": 1,
-        "explanation": "Each memory should have a short description."
-      },
-      {
-        "type": "mcq",
-        "question": "What was the writer doing in the sample entry?",
-        "options": ["playing outside", "helping make spring rolls", "watching TV", "reading comics"],
-        "correct": 1,
-        "explanation": "The writer was helping grandmother make spring rolls."
-      },
-      {
-        "type": "mcq",
-        "question": "The writer wishes to go back to those _____.",
-        "options": ["cold winter days", "warm summer days", "rainy afternoons", "busy mornings"],
-        "correct": 1,
-        "explanation": "The writer wishes to go back to those warm summer days."
-      }
-    ],
-    "exercises": [
-      {
-        "id": "proj-mcq1",
-        "type": "mcq",
-        "question": "What is the main purpose of a memory book / scrapbook?",
+        "question": "What is the key task in the Unit 4 Project?",
         "options": [
-          "To plan for the future",
-          "To preserve memories from the past",
-          "To learn new vocabulary",
-          "To practice grammar"
+          "To create a Memory Book / Scrapbook about childhood or past family memories.",
+          "To design a modern website about mobile phones.",
+          "To write a futuristic sci-fi story.",
+          "To make a cooking video."
         ],
-        "correct": 1,
-        "explanation": "A memory book is for preserving memories from the past."
-      },
-      {
-        "id": "proj-mcq2",
-        "type": "mcq",
-        "question": "If you want to describe what you were doing at a specific past moment, you should use _____.",
-        "options": [
-          "present simple",
-          "past continuous",
-          "future simple",
-          "present perfect"
-        ],
-        "correct": 1,
-        "explanation": "Past continuous dùng để diễn tả hành động đang xảy ra tại thời điểm cụ thể trong quá khứ."
-      },
-      {
-        "id": "proj-mcq3",
-        "type": "mcq",
-        "question": "Which page of the memory book should include 'wish + past simple'?",
-        "options": [
-          "Cover",
-          "Page 1 (childhood memory)",
-          "Page 3 (heritage)",
-          "Page 4 (wishes for the future)"
-        ],
-        "correct": 3,
-        "explanation": "Page 4 is for wishes about the future, using 'wish + past simple'."
-      },
-      {
-        "id": "proj-mcq4",
-        "type": "mcq",
-        "question": "In the sample entry, what tense is mainly used to describe actions in the kitchen?",
-        "options": [
-          "Present simple",
-          "Past simple",
-          "Past continuous",
-          "Present perfect"
-        ],
-        "correct": 2,
-        "explanation": "Past continuous is used: 'was spending', 'was cooking', 'was helping', 'was frying', etc."
+        "correct": 0,
+        "explanation": "Dự án yêu cầu làm cuốn sổ lưu niệm ký ức (Memory Book)."
       }
     ]
   }

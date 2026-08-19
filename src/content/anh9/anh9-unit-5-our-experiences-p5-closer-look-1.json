@@ -1,155 +1,27 @@
 {
   "content": {
+    "practice_heading": "Luyện tập A Closer Look 1",
+    "exercises_heading": "Tự luyện",
     "theory": {
-      "title": "A Closer Look 1: Vocabulary & Pronunciation",
+      "title": "A Closer Look 1 - Our Experiences",
       "sections": [
         {
-          "heading": "1. Vocabulary: Experiences and Activities",
-          "content": "<p><strong>Match the words with their definitions:</strong></p><div class='bg-blue-50 dark:bg-blue-900/20 p-4 rounded-lg'><ul class='list-disc pl-6 space-y-2'><li><strong>experience</strong> (n) /ɪkˈspɪkriəns/ - trải nghiệm, kinh nghiệm</li><li><strong>adventure</strong> (n) /ədˈventʃə(r)/ - cuộc phiêu lưu mạo hiểm</li><li><strong>journey</strong> (n) /ˈdʒɜːni/ - hành trình (dài)</li><li><strong>trip</strong> (n) /trɪp/ - chuyến đi (ngắn)</li><li><strong>explore</strong> (v) /ɪkˈsplɔː(r)/ - khám phá</li><li><strong>discover</strong> (v) /dɪˈskʌvə(r)/ - phát hiện</li><li><strong>memorable</strong> (adj) /ˈmemərəbl/ - đáng nhớ</li><li><strong>unforgettable</strong> (adj) /ˌʌnfəˈɡetəbl/ - khó quên</li></ul></div>"
+          "heading": "1. Vocabulary Focus: Adventure & Achievements",
+          "content": "<ul class='list-disc pl-5 space-y-1 text-sm'><li><strong>expedition:</strong> cuộc thám hiểm</li><li><strong>obstacle:</strong> chướng ngại vật</li><li><strong>accomplishment:</strong> thành tựu</li><li><strong>touch:</strong> chạm vào, tiếp xúc</li><li><strong>explore:</strong> thám hiểm, khám phá</li></ul>"
         },
         {
-          "heading": "2. Pronunciation: Word Stress",
-          "content": "<p><strong>Quy tắc trọng âm:</strong></p><ul class='list-disc pl-5 space-y-2'><li>Danh từ 2 âm tiết thường có trọng âm rơi vào âm tiết thứ nhất: <strong>TRAVel, TRIP, JOURney</strong></li><li>Động từ 2 âm tiết thường có trọng âm rơi vào âm tiết thứ hai: <strong>exPLORE, disCOVER, enJOY</strong></li><li>Từ kết thúc bằng <strong>-ic, -tion, -ity</strong>: trọng âm rơi vào âm tiết liền trước</li><li>Ex: fan<strong>TAS</strong>tic, ad<strong>VEN</strong>ture, expe<strong>RI</strong>ence</li></ul><div class='bg-green-50 dark:bg-green-900/20 p-4 rounded-lg mt-4'><p class='font-semibold'>Practice saying these words with correct stress:</p><p class='mt-2'><strong>TRAVel</strong> - <strong>VISit</strong> - <strong>CLIMBing</strong> - <strong>SWIMming</strong> - ex<strong>PLORE</strong> - dis<strong>COV</strong>er - a<strong>MAZ</strong>ing - fan<strong>TAS</strong>tic</p></div>"
+          "heading": "2. Pronunciation: Stress in multisyllabic words",
+          "content": "<div class='bg-indigo-50 dark:bg-indigo-900/20 p-4 rounded-xl text-sm space-y-1'><p>ex-<strong>pe</strong>-ri-ence (âm 2)</p><p>ac-<strong>com</strong>-plish-ment (âm 2)</p><p>un-for-<strong>get</strong>-ta-ble (âm 3)</p></div>"
         }
       ]
     },
     "practice": [
       {
         "type": "mcq",
-        "question": "Which word has stress on the FIRST syllable?",
-        "options": ["explore", "discover", "travel", "enjoy"],
-        "correct": 2,
-        "explanation": "travel → TRA-vel, trọng âm rơi vào âm tiết thứ nhất."
-      },
-      {
-        "type": "mcq",
-        "question": "Which word has stress on the SECOND syllable?",
-        "options": ["trip", "journey", "visit", "explore"],
-        "correct": 3,
-        "explanation": "explore → ex-PLORE."
-      },
-      {
-        "type": "mcq",
-        "question": "A long trip to a distant place is called a _____.",
-        "options": ["trip", "journey", "travel", "visit"],
-        "correct": 1,
-        "explanation": "journey = hành trình dài."
-      },
-      {
-        "type": "mcq",
-        "question": "The word 'fantastic' has stress on which syllable?",
-        "options": ["First", "Second", "Third"],
-        "correct": 1,
-        "explanation": "fantastic → fan-TAS-tic."
-      },
-      {
-        "type": "mcq",
-        "question": "Which word means 'khám phá'?",
-        "options": ["enjoy", "explore", "taste", "climb"],
-        "correct": 1,
-        "explanation": "explore = khám phá."
-      },
-      {
-        "type": "mcq",
-        "question": "Nouns with 2 syllables usually have stress on the _____ syllable.",
-        "options": ["first", "second", "third", "last"],
+        "question": "Which word has stress on the THIRD syllable?",
+        "options": ["unforgettable", "experience", "accomplishment", "obstacle"],
         "correct": 0,
-        "explanation": "Danh từ 2 âm tiết thường có trọng âm rơi vào âm tiết thứ nhất."
-      },
-      {
-        "type": "mcq",
-        "question": "Verbs with 2 syllables usually have stress on the _____ syllable.",
-        "options": ["first", "second", "third", "last"],
-        "correct": 1,
-        "explanation": "Động từ 2 âm tiết thường có trọng âm rơi vào âm tiết thứ hai."
-      },
-      {
-        "type": "mcq",
-        "question": "The word 'amazing' has stress on which syllable?",
-        "options": ["First", "Second", "Third"],
-        "correct": 1,
-        "explanation": "amazing → a-MA-zing."
-      },
-      {
-        "type": "mcq",
-        "question": "Which is a noun meaning 'phong cảnh'?",
-        "options": ["scenery", "activity", "journey", "adventure"],
-        "correct": 0,
-        "explanation": "scenery = phong cảnh."
-      },
-      {
-        "type": "mcq",
-        "question": "The word 'experience' has stress on which syllable?",
-        "options": ["First", "Second", "Third", "Fourth"],
-        "correct": 1,
-        "explanation": "experience → ex-PE-ri-ence."
-      }
-    ],
-    "exercises": [
-      {
-        "id": "cl1-mcq1",
-        "type": "mcq",
-        "question": "Which word has stress on the FIRST syllable?",
-        "options": [
-          "explore",
-          "discover",
-          "travel",
-          "enjoy"
-        ],
-        "correct": 2,
-        "explanation": "'Travel' có trọng âm rơi vào âm tiết thứ nhất: <strong>TRA</strong>vel."
-      },
-      {
-        "id": "cl1-mcq2",
-        "type": "mcq",
-        "question": "Which word has stress on the SECOND syllable?",
-        "options": [
-          "trip",
-          "journey",
-          "visit",
-          "explore"
-        ],
-        "correct": 3,
-        "explanation": "'Explore' có trọng âm rơi vào âm tiết thứ hai: ex<strong>PLORE</strong>."
-      },
-      {
-        "id": "cl1-mcq3",
-        "type": "mcq",
-        "question": "A long trip, especially to a distant place, is called a _____.",
-        "options": [
-          "trip",
-          "journey",
-          "travel",
-          "visit"
-        ],
-        "correct": 1,
-        "explanation": "'Journey' = hành trình dài, đặc biệt là đến nơi xa."
-      },
-      {
-        "id": "cl1-mcq4",
-        "type": "mcq",
-        "question": "The word 'fantastic' has stress on which syllable?",
-        "options": [
-          "First",
-          "Second",
-          "Third",
-          "Fourth"
-        ],
-        "correct": 1,
-        "explanation": "'Fantastic' có trọng âm rơi vào âm tiết thứ hai: fan<strong>TAS</strong>tic."
-      },
-      {
-        "id": "cl1-mcq5",
-        "type": "mcq",
-        "question": "Which word means 'khám phá'?",
-        "options": [
-          "enjoy",
-          "explore",
-          "taste",
-          "climb"
-        ],
-        "correct": 1,
-        "explanation": "'Explore' nghĩa là khám phá."
+        "explanation": "unforgettable /ˌʌnfəˈɡetəbl/ có trọng âm ở âm tiết thứ 3."
       }
     ]
   }

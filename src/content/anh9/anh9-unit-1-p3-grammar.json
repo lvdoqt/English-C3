@@ -1,5 +1,7 @@
 {
   "content": {
+    "practice_heading": "Thực hành trắc nghiệm",
+    "exercises_heading": "Tự luyện",
     "theory": {
       "title": "Ngữ pháp Unit 1: Local Community (Global Success)",
       "sections": [
@@ -143,6 +145,46 @@
         ],
         "correct": 0,
         "explanation": "look for = tìm kiếm (một nhà hàng)."
+      },
+      {
+        "id": "prac11",
+        "type": "matching",
+        "question": "Ghép phrasal verb (bên trái) với nghĩa tiếng Việt tương ứng (bên phải):",
+        "pairs": [
+          {
+            "left": "get on with",
+            "right": "hòa thuận với"
+          },
+          {
+            "left": "look after",
+            "right": "chăm sóc"
+          },
+          {
+            "left": "find out",
+            "right": "tìm ra"
+          },
+          {
+            "left": "set up",
+            "right": "thành lập"
+          },
+          {
+            "left": "hand down",
+            "right": "truyền lại"
+          },
+          {
+            "left": "cut down on",
+            "right": "cắt giảm"
+          },
+          {
+            "left": "turn off",
+            "right": "tắt"
+          },
+          {
+            "left": "look for",
+            "right": "tìm kiếm"
+          }
+        ],
+        "explanation": "Ghép đúng nghĩa của từng cụm động từ (phrasal verb) trong Unit 1."
       }
     ],
     "exercises": [
@@ -275,6 +317,80 @@
         ],
         "correct": 0,
         "explanation": "which to choose = chọn cái nào"
+      },
+      {
+        "id": "gr-match1",
+        "type": "matching",
+        "question": "Ghép cấu trúc 'Wh-word + to V' với nghĩa tiếng Việt tương ứng (bên phải):",
+        "pairs": [
+          {
+            "left": "what to do",
+            "right": "làm gì"
+          },
+          {
+            "left": "where to go",
+            "right": "đi đâu"
+          },
+          {
+            "left": "when to start",
+            "right": "khi nào bắt đầu"
+          },
+          {
+            "left": "how to use",
+            "right": "cách sử dụng"
+          },
+          {
+            "left": "who to ask",
+            "right": "hỏi ai"
+          },
+          {
+            "left": "which to choose",
+            "right": "chọn cái nào"
+          }
+        ],
+        "explanation": "Ghép đúng nghĩa của cấu trúc từ để hỏi + động từ nguyên mẫu có to."
+      },
+      {
+        "id": "gr-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Kéo từ trong ngân hàng từ vào chỗ trống để hoàn thành câu (Chế độ dễ):",
+        "sentences": [
+          "I don't know {0} to do in this situation.",
+          "She asked me {1} to go for the meeting.",
+          "Tell me {2} to start the project.",
+          "Can you show me {3} to use this machine?",
+          "I wonder {4} to ask for advice."
+        ],
+        "blanks": [
+          "what",
+          "where",
+          "when",
+          "how",
+          "who"
+        ],
+        "explanation": "what = làm gì, where = đi đâu, when = khi nào, how = cách, who = hỏi ai."
+      },
+      {
+        "id": "gr-fib2",
+        "type": "fib",
+        "mode": "hard",
+        "question_text": "Tự điền phrasal verb thích hợp vào chỗ trống (không có từ gợi ý):",
+        "sentences": [
+          "She {0} her younger brother while her parents are at work.",
+          "Can you help me {1} the answer to this question?",
+          "They {2} a new community centre last year.",
+          "Traditional skills are {3} down from generation to generation.",
+          "We should {4} down on using plastic bags."
+        ],
+        "blanks": [
+          "looks after",
+          "find out",
+          "set up",
+          "handed",
+          "cut"
+        ],
+        "explanation": "look after = chăm sóc, find out = tìm ra, set up = thành lập, hand down = truyền lại, cut down on = cắt giảm."
       }
     ]
   }

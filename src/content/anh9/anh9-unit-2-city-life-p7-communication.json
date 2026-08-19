@@ -1,5 +1,7 @@
 {
   "content": {
+    "practice_heading": "Thực hành ngay",
+    "exercises_heading": "Tự luyện",
     "theory": {
       "title": "Communication - Everyday English",
       "sections": [
@@ -96,6 +98,37 @@
         "options": ["say yes/no and give location", "walk away", "ask for money", "ignore the person"],
         "correct": 0,
         "explanation": "You should answer yes/no and provide the location politely."
+      },
+      {
+        "type": "matching",
+        "question": "Ghép câu hỏi tiếng Anh (bên trái) với mục đích sử dụng (bên phải):",
+        "pairs": [
+          {
+            "left": "Excuse me, could you tell me how to get to...?",
+            "right": "Hỏi đường một cách lịch sự"
+          },
+          {
+            "left": "How far is it from here?",
+            "right": "Hỏi khoảng cách"
+          },
+          {
+            "left": "Is there a... near here?",
+            "right": "Hỏi xem có ... gần đây không"
+          },
+          {
+            "left": "Turn left / right",
+            "right": "Rẽ trái / phải"
+          },
+          {
+            "left": "Go straight ahead",
+            "right": "Đi thẳng"
+          },
+          {
+            "left": "It's opposite the park",
+            "right": "Nó đối diện công viên"
+          }
+        ],
+        "explanation": "Ghép đúng câu hỏi/chỉ đường với mục đích hoặc nghĩa tương ứng."
       }
     ],
     "exercises": [
@@ -150,6 +183,70 @@
         ],
         "correct": 1,
         "explanation": "Using public transport helps reduce traffic jams."
+      },
+      {
+        "id": "comm-match1",
+        "type": "matching",
+        "question": "Nối câu hỏi (bên trái) với cách trả lời phù hợp (bên phải):",
+        "pairs": [
+          {
+            "left": "Excuse me, where is the supermarket?",
+            "right": "Go straight ahead, then turn left. It's opposite the park."
+          },
+          {
+            "left": "How far is it from here?",
+            "right": "It's about one kilometre. You can walk there in ten minutes."
+          },
+          {
+            "left": "Is there a metro station near here?",
+            "right": "Yes, the nearest one is on Nguyen Hue Street."
+          }
+        ],
+        "explanation": "Ghép câu hỏi với câu trả lời chỉ đường phù hợp."
+      },
+      {
+        "id": "comm-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Kéo từ trong ngân hàng từ vào các ô trống để hoàn thành câu chỉ đường (Chế độ dễ):",
+        "sentences": [
+          "{0} straight ahead, then turn {1}.",
+          "The supermarket is {2} the park.",
+          "Excuse me, {3} you tell me how to {4} to the station?",
+          "How {5} is it from here?",
+          "You can {6} there in ten minutes."
+        ],
+        "blanks": [
+          "Go",
+          "left",
+          "opposite",
+          "could",
+          "get",
+          "far",
+          "walk"
+        ],
+        "explanation": "Go straight ahead = đi thẳng, turn left = rẽ trái, opposite = đối diện, could you tell me = bạn có thể chỉ, get to = đến, how far = bao xa, walk = đi bộ."
+      },
+      {
+        "id": "comm-fib2",
+        "type": "fib",
+        "mode": "hard",
+        "question_text": "Tự điền từ thích hợp vào chỗ trống (không có từ gợi ý):",
+        "sentences": [
+          "Excuse me, could you tell me how to get to the nearest {0}?",
+          "It's about one {1} from here to the bus station.",
+          "The nearest metro station is {2} Nguyen Hue Street.",
+          "Mai can easily get {3} by bus or metro in Ha Noi.",
+          "The more people use public transport, the fewer {4} there will be."
+        ],
+        "blanks": [
+          "supermarket",
+          "kilometre",
+          "on",
+          "around",
+          "traffic jams"
+        ],
+        "explanation": "supermarket = siêu thị, kilometre = ki-lô-mét, on + street = trên đường, get around = đi lại, traffic jams = kẹt xe."
       }
     ]
   }

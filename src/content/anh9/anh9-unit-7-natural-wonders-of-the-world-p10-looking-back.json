@@ -1,194 +1,28 @@
 {
   "content": {
+    "practice_heading": "Luyện tập Ôn tập Looking Back",
+    "exercises_heading": "Tự luyện Ôn tập",
     "theory": {
-      "title": "Looking Back - Review",
+      "title": "Looking Back - Unit 7 Review",
       "sections": [
         {
-          "heading": "1. Vocabulary Review",
-          "content": "<p><strong>Natural wonders:</strong> mountain, volcano, waterfall, canyon, cave, desert, forest, rainforest, glacier, iceberg, coral reef, hot spring</p><p><strong>Geographical features:</strong> peak, summit, cliff, valley, river, lake, ocean, sea, island, peninsula, bay, coast</p><p><strong>Adjectives:</strong> magnificent, spectacular, breathtaking, stunning, impressive, majestic, beautiful, amazing, incredible, enormous, vast, deep</p><p><strong>Actions:</strong> explore, discover, climb, hike, trek, visit, admire, protect, preserve, conserve</p>"
-        },
-        {
-          "heading": "2. Grammar Review",
-          "content": "<p><strong>Reported Yes/No Questions:</strong></p><ul class='list-disc pl-5 space-y-2'><li>S + asked (+ O) + if/whether + S + V (lùi thì)</li><li>Present Simple → Past Simple</li><li>Present Continuous → Past Continuous</li><li>Past Simple → Past Perfect</li><li>will → would</li><li>can → could</li><li>may → might</li><li>Không đảo trợ động từ</li></ul>"
+          "heading": "Tổng ôn tập Unit 7: Natural Wonders of the World",
+          "content": "<div class='bg-blue-50 dark:bg-blue-900/20 border border-blue-200 dark:border-blue-700 p-4 rounded-xl text-sm leading-relaxed space-y-2'><p><strong>1. Từ vựng:</strong> canyon, coral reef, waterfall, glacier, breathtaking, majestic, conserve.</p><p><strong>2. Ngữ pháp:</strong> Reported Yes/No questions (S + asked + if/whether + S + V_past...).</p><p><strong>3. Giao tiếp:</strong> Asking for and giving clarification (Could you clarify if...).</p></div>"
         }
       ]
     },
     "practice": [
       {
         "type": "mcq",
-        "question": "What is the Vietnamese meaning of 'immense'?",
-        "options": ["nhỏ bé", "rộng lớn, mênh mông", "hẹp", "ngắn"],
-        "correct": 1,
-        "explanation": "Immense = rộng lớn, mênh mông, rất lớn."
-      },
-      {
-        "type": "mcq",
-        "question": "Ha Long Bay was recognised as a UNESCO World Heritage Site in _____.",
-        "options": ["1984", "1994", "2004", "2014"],
-        "correct": 1,
-        "explanation": "Ha Long Bay was recognised as a UNESCO World Heritage Site in 1994."
-      },
-      {
-        "type": "mcq",
-        "question": "Which action helps protect natural wonders?",
-        "options": ["Littering", "Preserving", "Destroying", "Ignoring"],
-        "correct": 1,
-        "explanation": "Preserving (bảo tồn) helps protect natural wonders."
-      },
-      {
-        "type": "mcq",
-        "question": "The correct reported speech of 'Do you live here?' is _____.",
-        "options": ["He asked if I lived there.", "He asked if do I live here.", "He asked if I live here.", "He asked that I lived there."],
-        "correct": 0,
-        "explanation": "Do you live → if I lived; here → there."
-      },
-      {
-        "type": "mcq",
-        "question": "Which is NOT an adjective to describe natural wonders?",
-        "options": ["spectacular", "breathtaking", "write", "majestic"],
-        "correct": 2,
-        "explanation": "Write (viết) là động từ, không phải tính từ miêu tả."
-      },
-      {
-        "type": "mcq",
-        "question": "Direct: 'Will you join the tour?' → He asked if I _____ join the tour.",
-        "options": ["will", "would", "can", "shall"],
-        "correct": 1,
-        "explanation": "Will → Would trong câu tường thuật."
-      },
-      {
-        "type": "mcq",
-        "question": "A _____ is a large area of sand where it is very hot and dry.",
-        "options": ["forest", "desert", "cave", "mountain"],
-        "correct": 1,
-        "explanation": "Desert = sa mạc, vùng cát nóng và khô."
-      },
-      {
-        "type": "mcq",
-        "question": "What is a synonym of 'beautiful' used for natural scenery?",
-        "options": ["ugly", "stunning", "boring", "ordinary"],
-        "correct": 1,
-        "explanation": "Stunning = rất đẹp, ấn tượng (thường dùng cho cảnh thiên nhiên)."
-      },
-      {
-        "type": "mcq",
-        "question": "The word 'conservation' is related to _____.",
-        "options": ["destroying nature", "protecting nature", "building cities", "polluting rivers"],
-        "correct": 1,
-        "explanation": "Conservation = sự bảo tồn, bảo vệ thiên nhiên."
-      },
-      {
-        "type": "mcq",
-        "question": "Direct: 'Did they explore the cave?' → He asked if they _____ the cave.",
-        "options": ["explore", "explored", "had explored", "have explored"],
-        "correct": 2,
-        "explanation": "Past Simple → Past Perfect: Did explore → had explored."
-      }
-    ],
-    "exercises": [
-      {
-        "id": "lb-mcq1",
-        "type": "mcq",
-        "question": "The Amazon is the largest _____ in the world.",
+        "question": "\"Do you want to see the waterfall?\" ➜ The guide asked us _____.",
         "options": [
-          "desert",
-          "rainforest",
-          "glacier",
-          "mountain"
-        ],
-        "correct": 1,
-        "explanation": "Amazon rainforest = rừng mưa Amazon."
-      },
-      {
-        "id": "lb-mcq2",
-        "type": "mcq",
-        "question": "A _____ is an opening in the Earth's crust that releases lava.",
-        "options": [
-          "volcano",
-          "cave",
-          "canyon",
-          "waterfall"
+          "if we wanted to see the waterfall",
+          "did we want to see the waterfall",
+          "whether do we want to see the waterfall",
+          "if we want to see the waterfall"
         ],
         "correct": 0,
-        "explanation": "Volcano = núi lửa."
-      },
-      {
-        "id": "lb-mcq3",
-        "type": "mcq",
-        "question": "\"Do you like natural wonders?\" → She asked me _____ I liked natural wonders.",
-        "options": [
-          "that",
-          "if",
-          "what",
-          "where"
-        ],
-        "correct": 1,
-        "explanation": "Yes/No questions dùng 'if' hoặc 'whether'."
-      },
-      {
-        "id": "lb-mcq4",
-        "type": "mcq",
-        "question": "\"Can you climb the mountain?\" → He asked me if I _____ climb the mountain.",
-        "options": [
-          "can",
-          "could",
-          "will",
-          "would"
-        ],
-        "correct": 1,
-        "explanation": "Can → Could trong câu tường thuật."
-      },
-      {
-        "id": "lb-mcq5",
-        "type": "mcq",
-        "question": "Which is NOT a natural wonder?",
-        "options": [
-          "Ha Long Bay",
-          "The Grand Canyon",
-          "A skyscraper",
-          "The Great Barrier Reef"
-        ],
-        "correct": 2,
-        "explanation": "A skyscraper (nhà chọc trời) không phải kỳ quan thiên nhiên."
-      },
-      {
-        "id": "lb-mcq6",
-        "type": "mcq",
-        "question": "\"Did you see the volcano?\" → She asked if I _____ the volcano.",
-        "options": [
-          "see",
-          "saw",
-          "had seen",
-          "have seen"
-        ],
-        "correct": 2,
-        "explanation": "Past Simple → Past Perfect: did see → had seen."
-      },
-      {
-        "id": "lb-mcq7",
-        "type": "mcq",
-        "question": "The word 'magnificent' is closest in meaning to _____.",
-        "options": [
-          "ordinary",
-          "splendid",
-          "terrible",
-          "small"
-        ],
-        "correct": 1,
-        "explanation": "Magnificent = splendid = tráng lệ."
-      },
-      {
-        "id": "lb-mcq8",
-        "type": "mcq",
-        "question": "We should _____ natural wonders for future generations.",
-        "options": [
-          "destroy",
-          "preserve",
-          "ignore",
-          "forget"
-        ],
-        "correct": 1,
-        "explanation": "Preserve = bảo tồn."
+        "explanation": "Do you want ➜ if we wanted (lùi thì)."
       }
     ]
   }

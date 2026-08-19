@@ -1,155 +1,198 @@
 {
   "content": {
+    "practice_heading": "Thực hành bài tập tổng hợp",
+    "exercises_heading": "Tự luyện",
     "theory": {
-      "title": "A Closer Look 1 - Vocabulary & Pronunciation",
+      "title": "A Closer Look 1 - Unit 9: World Englishes",
       "sections": [
         {
-          "heading": "1. British vs American English Vocabulary",
-          "content": "<table class='w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-gray-100 dark:bg-gray-800'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>British English</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>American English</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Vietnamese</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>flat</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>apartment</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>căn hộ</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>lift</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>elevator</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>thang máy</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>lorry</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>truck</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>xe tải</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>football</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>soccer</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>bóng đá</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>petrol</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>gas / gasoline</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>xăng</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>autumn</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>fall</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>mùa thu</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>rubbish</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>trash / garbage</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>rác</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>biscuit</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>cookie</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>bánh quy</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>holiday</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>vacation</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>kỳ nghỉ</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>cinema</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>movie theater</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>rạp chiếu phim</td></tr></tbody></table>"
-        },
-        {
-          "heading": "2. Pronunciation: Stress in words ending in -tion, -ic, -ity",
-          "content": "<p><strong>Quy tắc:</strong> Các từ kết thúc bằng <strong>-tion, -ic, -ity, -ial</strong> thường có trọng âm rơi vào âm tiết liền trước hậu tố.</p><table class='w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-gray-100 dark:bg-gray-800'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Word</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Stress</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>international</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>in·ter·<strong>NA</strong>·tion·al</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>pronunciation</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>pro·<strong>NUN</strong>·ci·a·tion</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>communication</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>com·<strong>MU</strong>·ni·ca·tion</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>multilingual</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>mul·ti·<strong>LIN</strong>·gual</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>variety</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>va·<strong>RI</strong>·e·ty</td></tr></tbody></table>"
+          "heading": "Tóm tắt bài học A Closer Look 1",
+          "content": "\n      <div class='bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700 p-4 rounded-xl mb-4 text-sm leading-relaxed'>\n        <p class='font-bold text-emerald-800 dark:text-emerald-300 mb-1'>📌 Tổng quan bài học A Closer Look 1 - Unit 9: World Englishes</p>\n        <p>Học sinh ôn luyện kiến thức trọng tâm về từ vựng, ngữ pháp và kỹ năng bám sát Sách giáo khoa Tiếng Anh 9 Global Success.</p>\n      </div>\n    \n    <div class='fib-block mt-6 bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700 rounded-xl p-5'>\n      <p class='font-bold text-emerald-800 dark:text-emerald-300 mb-3'>📝 Luyện tập trong khung xanh: Điền từ vào chỗ trống</p>\n      <div class='space-y-2 text-sm'>\n        <p>1. English is spoken as an <input class='fib-input w-36 px-2 py-1 border-2 border-gray-300 dark:border-gray-600 rounded text-center mx-1 font-medium' data-ans='official language'> in many international countries.</p><p>2. People who can speak two languages fluently are <input class='fib-input w-28 px-2 py-1 border-2 border-gray-300 dark:border-gray-600 rounded text-center mx-1 font-medium' data-ans='bilingual'>.</p>\n      </div>\n      <button class='fib-check mt-4 bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-2 px-5 rounded-lg shadow transition-all'>Kiểm tra đáp án</button>\n      <div class='fib-feedback mt-3'></div>\n    </div>\n  "
         }
       ]
     },
     "practice": [
       {
-        "type": "mcq",
-        "question": "What is the British English word for 'elevator'?",
-        "options": ["lift", "truck", "flat", "biscuit"],
-        "correct": 0,
-        "explanation": "BrE: lift = AmE: elevator (thang máy)."
+        "type": "reading",
+        "title": "Reading Comprehension Task",
+        "text": "English has become the most widely spoken language in the world. Today, more than 1.5 billion people speak English either as a first, second, or official language. In countries like Singapore, India, and Nigeria, English serves as a bridge for business and education. Different varieties of English have developed over time, including American English, British English, Australian English, and Singlish. Learning World Englishes helps students appreciate cultural diversity and communicate effectively across international borders."
       },
       {
-        "type": "mcq",
-        "question": "In American English, 'fall' means the same as British English _____.",
-        "options": ["spring", "summer", "autumn", "winter"],
-        "correct": 2,
-        "explanation": "BrE: autumn = AmE: fall (mùa thu)."
-      },
-      {
-        "type": "mcq",
-        "question": "British English says 'lorry' while American English says _____.",
-        "options": ["car", "truck", "bus", "van"],
-        "correct": 1,
-        "explanation": "BrE: lorry = AmE: truck (xe tải)."
-      },
-      {
-        "type": "mcq",
-        "question": "Which word has stress on the third syllable?",
-        "options": ["international", "pronunciation", "variety", "bilingual"],
-        "correct": 1,
-        "explanation": "pro·<strong>NUN</strong>·ci·a·tion — trọng âm rơi vào âm tiết thứ hai (tính từ cuối)."
-      },
-      {
-        "type": "mcq",
-        "question": "Words ending in '-tion' usually have stress on the syllable _____ the suffix.",
-        "options": ["before", "after", "first", "last"],
-        "correct": 0,
-        "explanation": "Từ kết thúc bằng -tion có trọng âm rơi vào âm tiết liền trước hậu tố."
-      },
-      {
-        "type": "mcq",
-        "question": "British English calls it 'biscuit' while Americans call it _____.",
-        "options": ["cookie", "cake", "cracker", "bread"],
-        "correct": 0,
-        "explanation": "BrE: biscuit = AmE: cookie (bánh quy)."
-      },
-      {
-        "type": "mcq",
-        "question": "The word 'communication' has stress on which syllable?",
-        "options": ["First", "Second", "Third", "Fourth"],
-        "correct": 2,
-        "explanation": "com·<strong>MU</strong>·ni·ca·tion — trọng âm rơi vào âm tiết thứ ba."
-      },
-      {
-        "type": "mcq",
-        "question": "Which of these is a British English word for 'sidewalk'?",
-        "options": ["pavement", "footpath", "roadway", "walkway"],
-        "correct": 0,
-        "explanation": "BrE: pavement = AmE: sidewalk (vỉa hè)."
-      },
-      {
-        "type": "mcq",
-        "question": "Words ending in '-ic' usually have stress on the syllable _____ the suffix.",
-        "options": ["before", "after", "first", "last"],
-        "correct": 0,
-        "explanation": "Từ kết thúc bằng -ic có trọng âm rơi vào âm tiết liền trước -ic."
-      },
-      {
-        "type": "mcq",
-        "question": "In Britain, 'football' is called _____ in America.",
-        "options": ["soccer", "rugby", "handball", "basketball"],
-        "correct": 0,
-        "explanation": "BrE: football = AmE: soccer (bóng đá)."
-      }
-    ],
-    "exercises": [
-      {
-        "id": "acl1-mcq1",
-        "type": "mcq",
-        "question": "In British English, the word for 'apartment' is _____.",
-        "options": [
-          "flat",
-          "lift",
-          "lorry",
-          "biscuit"
+        "q": "What is a language spoken as a native language by a person called?",
+        "opts": [
+          "second language",
+          "mother tongue",
+          "foreign language",
+          "accent"
         ],
-        "correct": 0,
-        "explanation": "BrE: flat = AmE: apartment."
+        "c": 1,
+        "exp": "mother tongue = tiếng mẹ đẻ."
       },
       {
-        "id": "acl1-mcq2",
-        "type": "mcq",
-        "question": "In American English, the word for 'petrol' is _____.",
-        "options": [
-          "gas",
-          "oil",
-          "fuel",
-          "diesel"
+        "q": "A person who can speak two languages fluently is _____.",
+        "opts": [
+          "monolingual",
+          "bilingual",
+          "trilingual",
+          "accented"
         ],
-        "correct": 0,
-        "explanation": "AmE: gas/gasoline = BrE: petrol."
+        "c": 1,
+        "exp": "bilingual = song ngữ."
       },
       {
-        "id": "acl1-mcq3",
-        "type": "mcq",
-        "question": "The word 'pronunciation' has stress on which syllable?",
-        "options": [
-          "First",
-          "Second",
-          "Third",
-          "Fourth"
+        "q": "The accent _____ he speaks with sounds like Australian English.",
+        "opts": [
+          "which",
+          "who",
+          "whom",
+          "whose"
         ],
-        "correct": 1,
-        "explanation": "pro·<strong>NUN</strong>·ci·a·tion, trọng âm rơi vào âm tiết thứ hai."
+        "c": 0,
+        "exp": "Mệnh đề quan hệ chỉ vật (accent) ➜ dùng 'which'."
       },
       {
-        "id": "acl1-mcq4",
-        "type": "mcq",
-        "question": "The British say 'rubbish' while Americans say _____.",
-        "options": [
-          "trash",
-          "refuse",
-          "waste",
-          "litter"
+        "q": "Children often _____ new words naturally while playing with foreign friends.",
+        "opts": [
+          "pick up",
+          "look for",
+          "stay up",
+          "break down"
         ],
-        "correct": 0,
-        "explanation": "BrE: rubbish = AmE: trash/garbage."
+        "c": 0,
+        "exp": "pick up = học lỏm, tiếp thu tự nhiên."
       },
       {
-        "id": "acl1-mcq5",
-        "type": "mcq",
-        "question": "Which word has the stress on the second syllable?",
-        "options": [
-          "variety",
-          "international",
-          "global",
-          "bilingual"
+        "q": "English is an _____ language in India and Singapore.",
+        "opts": [
+          "official",
+          "informal",
+          "unofficial",
+          "ancient"
         ],
-        "correct": 0,
-        "explanation": "va·<strong>RI</strong>·e·ty (trọng âm rơi vào âm tiết thứ hai)."
+        "c": 0,
+        "exp": "official language = ngôn ngữ chính thức."
+      },
+      {
+        "q": "She has a very clear American _____.",
+        "opts": [
+          "accent",
+          "canyon",
+          "thatched",
+          "counsellor"
+        ],
+        "c": 0,
+        "exp": "accent = giọng điệu."
+      },
+      {
+        "q": "The country _____ English is spoken as a first language includes the UK.",
+        "opts": [
+          "where",
+          "who",
+          "which",
+          "whose"
+        ],
+        "c": 0,
+        "exp": "Trạng từ quan hệ chỉ nơi chốn (The country) ➜ dùng 'where'."
+      },
+      {
+        "q": "He speaks English so _____ that everyone thinks he is a native speaker.",
+        "opts": [
+          "fluently",
+          "badly",
+          "slowly",
+          "hardly"
+        ],
+        "c": 0,
+        "exp": "fluently = trôi chảy."
+      },
+      {
+        "q": "There are many different _____ of English around the world.",
+        "opts": [
+          "varieties",
+          "obstacles",
+          "priorities",
+          "trams"
+        ],
+        "c": 0,
+        "exp": "varieties = các biến thể."
+      },
+      {
+        "q": "The teacher _____ teaches us English is from Canada.",
+        "opts": [
+          "who",
+          "which",
+          "where",
+          "whose"
+        ],
+        "c": 0,
+        "exp": "who thay cho người làm chủ ngữ (The teacher)."
+      },
+      {
+        "q": "Which of the following are varieties of English? (Select 2 correct answers)",
+        "opts": [
+          "British English",
+          "Spanish",
+          "American English",
+          "Japanese"
+        ],
+        "c": [
+          0,
+          2
+        ],
+        "exp": "British English và American English là 2 biến thể tiếng Anh."
+      },
+      {
+        "q": "Which relative pronouns can be used for people? (Select 2 correct answers)",
+        "opts": [
+          "who",
+          "which",
+          "that",
+          "where"
+        ],
+        "c": [
+          0,
+          2
+        ],
+        "exp": "Who và That có thể dùng thay thế cho người."
+      },
+      {
+        "type": "matching",
+        "question": "Ghép từ vựng tiếng Anh (bên trái) với nghĩa tiếng Việt tương ứng (bên phải):",
+        "pairs": [
+          {
+            "left": "mother tongue",
+            "right": "tiếng mẹ đẻ"
+          },
+          {
+            "left": "official language",
+            "right": "ngôn ngữ chính thức"
+          },
+          {
+            "left": "bilingual",
+            "right": "song ngữ"
+          },
+          {
+            "left": "accent",
+            "right": "giọng điệu"
+          },
+          {
+            "left": "pick up",
+            "right": "học lỏm tự nhiên"
+          }
+        ],
+        "explanation": "Ghép đúng cặp từ vựng theo chủ đề bài học."
+      },
+      {
+        "type": "fill_in_blank",
+        "question": "She speaks English with an Australian _____. (accent/mother)",
+        "answer": "accent",
+        "explanation": "Australian accent = giọng Anh-Úc."
+      },
+      {
+        "type": "fill_in_blank",
+        "question": "Vietnamese is my _____ tongue. (mother/official)",
+        "answer": "mother",
+        "explanation": "mother tongue = tiếng mẹ đẻ."
       }
     ]
   }

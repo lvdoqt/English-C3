@@ -1,159 +1,198 @@
 {
   "content": {
+    "practice_heading": "Thực hành bài tập tổng hợp",
+    "exercises_heading": "Tự luyện",
     "theory": {
-      "title": "Communication - Everyday English",
+      "title": "Communication - Unit 12: Career Choices",
       "sections": [
         {
-          "heading": "1. Everyday English: Talking about career aspirations",
-          "content": "<p><strong>Asking about career plans:</strong></p><ul class='list-disc pl-5 space-y-2'><li><strong>What do you want to be when you grow up?</strong> — Lớn lên em muốn làm nghề gì?</li><li><strong>What career are you interested in?</strong> — Em quan tâm đến nghề nghiệp nào?</li><li><strong>Have you thought about your future career?</strong> — Em đã nghĩ về nghề nghiệp tương lai chưa?</li><li><strong>What are your career aspirations?</strong> — Nguyện vọng nghề nghiệp của em là gì?</li></ul><p><strong>Expressing aspirations:</strong></p><ul class='list-disc pl-5 space-y-2'><li><strong>I want to become a/an...</strong> — Em muốn trở thành...</li><li><strong>I'm interested in...</strong> — Em quan tâm đến...</li><li><strong>I'm considering...</strong> — Em đang cân nhắc...</li><li><strong>My dream job is...</strong> — Công việc mơ ước của em là...</li><li><strong>I hope to work as a...</strong> — Em hy vọng sẽ làm việc như một...</li></ul><p><strong>Giving opinions:</strong></p><ul class='list-disc pl-5 space-y-2'><li><strong>In my opinion,...</strong> — Theo ý kiến của tôi,...</li><li><strong>I think/believe that...</strong> — Tôi nghĩ/tin rằng...</li><li><strong>From my point of view,...</strong> — Theo quan điểm của tôi,...</li></ul>"
-        },
-        {
-          "heading": "2. Practice: Pair work",
-          "content": "<p><strong>Situation 1:</strong> Ask your friend about their career plans.</p><p><em>You: What do you want to be when you grow up?</em></p><p><em>Friend: I want to become a teacher because I love working with children.</em></p><p class='mt-2'><strong>Situation 2:</strong> Discuss the skills needed for different careers.</p><p><em>You: What skills do you need to be a good engineer?</em></p><p><em>Friend: You need problem-solving skills and creativity.</em></p>"
-        },
-        {
-          "heading": "3. Discussion: Factors affecting career choices",
-          "content": "<p>Which factors are important when choosing a career? Discuss with your partner.</p><ul class='list-disc pl-5 space-y-2'><li><strong>Salary</strong> (mức lương)</li><li><strong>Interest</strong> (sở thích)</li><li><strong>Job opportunities</strong> (cơ hội việc làm)</li><li><strong>Work-life balance</strong> (cân bằng công việc-cuộc sống)</li><li><strong>Family influence</strong> (ảnh hưởng gia đình)</li></ul>"
+          "heading": "Tóm tắt bài học Communication",
+          "content": "\n      <div class='bg-amber-50 dark:bg-amber-900/20 border border-amber-200 dark:border-amber-700 p-4 rounded-xl mb-4 text-sm leading-relaxed'>\n        <p class='font-bold text-amber-800 dark:text-amber-300 mb-1'>📌 Tổng quan bài học Communication - Unit 12: Career Choices</p>\n        <p>Học sinh ôn luyện kiến thức trọng tâm về từ vựng, ngữ pháp và kỹ năng bám sát Sách giáo khoa Tiếng Anh 9 Global Success.</p>\n      </div>\n    \n    <div class='fib-block mt-6 bg-amber-50 dark:bg-amber-900/20 border border-amber-200 dark:border-amber-700 rounded-xl p-5'>\n      <p class='font-bold text-amber-800 dark:text-amber-300 mb-3'>📝 Luyện tập trong khung xanh: Điền từ vào chỗ trống</p>\n      <div class='space-y-2 text-sm'>\n        <p>1. Students should seek professional <input class='fib-input w-36 px-2 py-1 border-2 border-gray-300 dark:border-gray-600 rounded text-center mx-1 font-medium' data-ans='career guidance'> before applying to universities.</p><p>2. Following your personal <input class='fib-input w-28 px-2 py-1 border-2 border-gray-300 dark:border-gray-600 rounded text-center mx-1 font-medium' data-ans='passion'> makes work enjoyable.</p>\n      </div>\n      <button class='fib-check mt-4 bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-2 px-5 rounded-lg shadow transition-all'>Kiểm tra đáp án</button>\n      <div class='fib-feedback mt-3'></div>\n    </div>\n  "
         }
       ]
     },
     "practice": [
       {
-        "type": "mcq",
-        "question": "How do you politely ask someone about their career plans?",
-        "options": ["What do you want to be when you grow up?", "You must be a doctor.", "Go get a job!", "Stop thinking about it."],
-        "correct": 0,
-        "explanation": "'What do you want to be when you grow up?' is a polite and common question."
+        "type": "reading",
+        "title": "Reading Comprehension Task",
+        "text": "Choosing a future career is one of the most important decisions for high school students. Career advisors suggest that students should analyze their personal interests, strengths, and passions before choosing a university or vocational training program. In the modern job market, technical qualifications alone are not enough; soft skills like teamwork, problem-solving, and adaptability are highly valued by employers."
       },
       {
-        "type": "mcq",
-        "question": "Which phrase expresses a career aspiration?",
-        "options": ["I hate working.", "My dream job is to be a designer.", "Jobs are boring.", "I don't care."],
-        "correct": 1,
-        "explanation": "'My dream job is...' expresses a career aspiration (nguyện vọng nghề nghiệp)."
-      },
-      {
-        "type": "mcq",
-        "question": "What does 'work-life balance' mean?",
-        "options": ["Working all day", "Balancing job and personal life", "Life without work", "Working at home"],
-        "correct": 1,
-        "explanation": "Work-life balance = cân bằng công việc và cuộc sống."
-      },
-      {
-        "type": "mcq",
-        "question": "Which is NOT a factor in career choice according to the lesson?",
-        "options": ["Salary", "Interest", "Weather", "Job opportunities"],
-        "correct": 2,
-        "explanation": "Weather is not discussed as a factor."
-      },
-      {
-        "type": "mcq",
-        "question": "Complete: 'I hope to _____ as a software engineer.'",
-        "options": ["work", "working", "worked", "works"],
-        "correct": 0,
-        "explanation": "hope to + V (infinitive): hope to work."
-      },
-      {
-        "type": "mcq",
-        "question": "What does 'I'm considering becoming a teacher' mean in Vietnamese?",
-        "options": ["Tôi đang cân nhắc trở thành giáo viên", "Tôi ghét làm giáo viên", "Tôi là giáo viên", "Tôi sẽ không làm giáo viên"],
-        "correct": 0,
-        "explanation": "'I'm considering...' = Tôi đang cân nhắc..."
-      },
-      {
-        "type": "mcq",
-        "question": "Which phrase means 'theo ý kiến của tôi'?",
-        "options": ["In my opinion", "From my point", "I don't think", "It seems"],
-        "correct": 0,
-        "explanation": "'In my opinion' = theo ý kiến của tôi."
-      },
-      {
-        "type": "mcq",
-        "question": "What skills does a good engineer need according to the lesson?",
-        "options": ["Problem-solving and creativity", "Cooking and driving", "Singing and dancing", "Painting and drawing"],
-        "correct": 0,
-        "explanation": "An engineer needs problem-solving skills and creativity."
-      },
-      {
-        "type": "mcq",
-        "question": "Complete: 'What _____ are you interested in?' — a question about career choice.",
-        "options": ["career", "color", "food", "movie"],
-        "correct": 0,
-        "explanation": "'What career are you interested in?' = Em quan tâm đến nghề nghiệp nào?"
-      },
-      {
-        "type": "mcq",
-        "question": "Which factor refers to 'ảnh hưởng gia đình'?",
-        "options": ["Family influence", "Salary", "Interest", "Work-life balance"],
-        "correct": 0,
-        "explanation": "Family influence = ảnh hưởng gia đình."
-      }
-    ],
-    "exercises": [
-      {
-        "id": "comm-mcq1",
-        "type": "mcq",
-        "question": "What is a polite way to ask about someone's career plans?",
-        "options": [
-          "What do you want to be?",
-          "You must be a doctor.",
-          "Go get a job!",
-          "Stop thinking about it."
+        "q": "What is another word for job or profession?",
+        "opts": [
+          "occupation",
+          "accent",
+          "itinerary",
+          "habitat"
         ],
-        "correct": 0,
-        "explanation": "What do you want to be? is a polite way to ask about career plans."
+        "c": 0,
+        "exp": "occupation = nghề nghiệp."
       },
       {
-        "id": "comm-mcq2",
-        "type": "mcq",
-        "question": "Which phrase expresses a career aspiration?",
-        "options": [
-          "I hate working.",
-          "My dream job is to be a designer.",
-          "Jobs are boring.",
-          "I don't care."
-        ],
-        "correct": 1,
-        "explanation": "'My dream job is...' expresses a career aspiration."
-      },
-      {
-        "id": "comm-mcq3",
-        "type": "mcq",
-        "question": "What does 'work-life balance' mean?",
-        "options": [
-          "Working all day",
-          "Balancing job and personal life",
-          "Life without work",
-          "Working at home"
-        ],
-        "correct": 1,
-        "explanation": "Work-life balance means balancing job and personal life."
-      },
-      {
-        "id": "comm-mcq4",
-        "type": "mcq",
-        "question": "Which is NOT a factor in career choice from the discussion?",
-        "options": [
-          "Salary",
-          "Interest",
-          "Weather",
-          "Job opportunities"
-        ],
-        "correct": 2,
-        "explanation": "Weather is not discussed as a factor in career choice."
-      },
-      {
-        "id": "comm-mcq5",
-        "type": "mcq",
-        "question": "Complete: 'I hope to _____ as a software engineer.'",
-        "options": [
-          "work",
+        "q": "My father told me _____ hard to achieve my career goals.",
+        "opts": [
+          "to work",
           "working",
-          "worked",
-          "works"
+          "work",
+          "worked"
         ],
-        "correct": 0,
-        "explanation": "hope to + V (infinitive): I hope to work as a software engineer."
+        "c": 0,
+        "exp": "Reported command: 'told me to work'."
+      },
+      {
+        "q": "The teacher asked us _____ our homework on time.",
+        "opts": [
+          "to submit",
+          "submitting",
+          "submit",
+          "submitted"
+        ],
+        "c": 0,
+        "exp": "Reported request: 'asked us to submit'."
+      },
+      {
+        "q": "A document detailing a job applicant's work history is a _____.",
+        "opts": [
+          "resume",
+          "canyon",
+          "thatched house",
+          "glacier"
+        ],
+        "c": 0,
+        "exp": "resume / CV = sơ yếu lý lịch."
+      },
+      {
+        "q": "She said that she _____ to become a computer programmer.",
+        "opts": [
+          "wanted",
+          "wants",
+          "wanting",
+          "will want"
+        ],
+        "c": 0,
+        "exp": "Reported statement: lùi 'wants' thành 'wanted'."
+      },
+      {
+        "q": "High academic _____ help you apply for competitive jobs.",
+        "opts": [
+          "qualifications",
+          "delays",
+          "obstacles",
+          "anxieties"
+        ],
+        "c": 0,
+        "exp": "qualifications = bằng cấp, trình độ."
+      },
+      {
+        "q": "The hiring manager asked the _____ about his work experience.",
+        "opts": [
+          "interviewee",
+          "counsellor",
+          "artisan",
+          "collector"
+        ],
+        "c": 0,
+        "exp": "interviewee = người dự phỏng vấn xin việc."
+      },
+      {
+        "q": "He said, 'I am preparing my resume.' ➜ He said that he _____ his resume.",
+        "opts": [
+          "was preparing",
+          "is preparing",
+          "prepares",
+          "has prepared"
+        ],
+        "c": 0,
+        "exp": "Lùi 'am preparing' ➜ 'was preparing'."
+      },
+      {
+        "q": "Working with enthusiasm comes from having a strong _____ for your job.",
+        "opts": [
+          "passion",
+          "delay",
+          "bare feet",
+          "accent"
+        ],
+        "c": 0,
+        "exp": "passion = niềm đam mê."
+      },
+      {
+        "q": "The advisor told the students _____ their time effectively.",
+        "opts": [
+          "to manage",
+          "managing",
+          "manage",
+          "managed"
+        ],
+        "c": 0,
+        "exp": "told someone to V."
+      },
+      {
+        "q": "Which of the following are job-related terms? (Select 2 correct answers)",
+        "opts": [
+          "Resume",
+          "Glacier",
+          "Qualification",
+          "Thatched roof"
+        ],
+        "c": [
+          0,
+          2
+        ],
+        "exp": "Resume (CV) và Qualification (trình độ) là các từ liên quan đến nghề nghiệp."
+      },
+      {
+        "q": "Which reporting verbs are commonly used for reported commands? (Select 2 correct answers)",
+        "opts": [
+          "tell / told",
+          "ask / asked",
+          "sing / sang",
+          "cook / cooked"
+        ],
+        "c": [
+          0,
+          1
+        ],
+        "exp": "Tường thuật câu mệnh lệnh dùng 'told someone to V' hoặc 'asked someone to V'."
+      },
+      {
+        "type": "matching",
+        "question": "Ghép từ vựng tiếng Anh (bên trái) với nghĩa tiếng Việt tương ứng (bên phải):",
+        "pairs": [
+          {
+            "left": "occupation",
+            "right": "nghề nghiệp"
+          },
+          {
+            "left": "career guidance",
+            "right": "tư vấn hướng nghiệp"
+          },
+          {
+            "left": "qualification",
+            "right": "bằng cấp, trình độ"
+          },
+          {
+            "left": "interviewee",
+            "right": "người được phỏng vấn"
+          },
+          {
+            "left": "resume",
+            "right": "sơ yếu lý lịch (CV)"
+          }
+        ],
+        "explanation": "Ghép đúng cặp từ vựng theo chủ đề bài học."
+      },
+      {
+        "type": "fill_in_blank",
+        "question": "Submit your _____ to the HR department. (resume/accent)",
+        "answer": "resume",
+        "explanation": "resume = hồ sơ xin việc."
+      },
+      {
+        "type": "fill_in_blank",
+        "question": "Choose an _____ that matches your interest. (occupation/canyon)",
+        "answer": "occupation",
+        "explanation": "occupation = nghề nghiệp."
       }
     ]
   }

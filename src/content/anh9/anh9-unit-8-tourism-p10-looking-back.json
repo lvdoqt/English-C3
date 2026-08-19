@@ -1,194 +1,23 @@
 {
   "content": {
+    "practice_heading": "Luyện tập Ôn tập Looking Back",
+    "exercises_heading": "Tự luyện Ôn tập",
     "theory": {
-      "title": "Looking Back: Review Unit 8",
+      "title": "Looking Back - Unit 8 Review",
       "sections": [
         {
-          "heading": "Vocabulary Review",
-          "content": "<p><strong>Key vocabulary from Unit 8:</strong></p><div class='bg-yellow-50 dark:bg-yellow-900/20 border-l-4 border-yellow-400 p-4 rounded'><p class='text-sm'><strong>Tourism:</strong> tourist, traveler, visitor, sightseeing, tour, excursion, package tour, guided tour, itinerary, destination<br><strong>Accommodation:</strong> hotel, resort, hostel, guesthouse, homestay, check-in, check-out, reservation, booking<br><strong>Transportation:</strong> flight, train, bus, taxi, cruise, ferry, rental car, transfer<br><strong>Activities:</strong> sightseeing, hiking, diving, surfing, photography, backpacking<br><strong>Places:</strong> attraction, landmark, monument, museum, gallery, temple, pagoda</p></div>"
-        },
-        {
-          "heading": "Grammar Review: Relative Pronouns",
-          "content": "<table class='w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-gray-100 dark:bg-gray-800'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Pronoun</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Use</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Example</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>who</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>người (chủ ngữ)</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>The tourist who visited us...</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>whom</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>người (tân ngữ)</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>The woman whom I met...</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>which</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>vật</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>The hotel which we stayed...</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>that</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>người/vật</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>The best hotel that I've stayed...</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>whose</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>sở hữu</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>The tourist whose bag...</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>where</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>nơi chốn</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>The city where I was born...</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>when</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>thời gian</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>The day when we arrived...</td></tr></tbody></table>"
+          "heading": "Tổng ôn tập Unit 8: Tourism",
+          "content": "<div class='bg-purple-50 dark:bg-purple-900/20 border border-purple-200 dark:border-purple-700 p-4 rounded-xl text-sm leading-relaxed space-y-2'><p><strong>1. Từ vựng:</strong> package tour, itinerary, sustainable tourism, tour guide, destination, resort, souvenir shop.</p><p><strong>2. Ngữ pháp:</strong> Relative pronouns (who, whom, which, that, whose, where, when) & Compound nouns.</p><p><strong>3. Giao tiếp:</strong> Asking for tourist recommendations (Could you recommend...?).</p></div>"
         }
       ]
     },
     "practice": [
       {
         "type": "mcq",
-        "question": "Which word means 'hướng dẫn viên du lịch'?",
-        "options": ["driver", "cook", "guide", "pilot"],
-        "correct": 2,
-        "explanation": "guide = hướng dẫn viên du lịch."
-      },
-      {
-        "type": "mcq",
-        "question": "Choose the correct relative pronoun: 'The resort _____ we stayed was amazing.'",
-        "options": ["who", "which", "at which", "when"],
-        "correct": 2,
-        "explanation": "Sau giới từ 'at' dùng 'which' — 'at which' = nơi mà."
-      },
-      {
-        "type": "mcq",
-        "question": "Which word is a type of accommodation?",
-        "options": ["flight", "ferry", "hostel", "cruise"],
-        "correct": 2,
-        "explanation": "hostel = nhà trọ (một loại chỗ ở)."
-      },
-      {
-        "type": "mcq",
-        "question": "What relative pronoun completes: 'All _____ I need is a map and a backpack.'",
-        "options": ["who", "which", "that", "what"],
-        "correct": 2,
-        "explanation": "Sau 'all' dùng 'that'."
-      },
-      {
-        "type": "mcq",
-        "question": "What does 'artisan' mean?",
-        "options": ["khách du lịch", "nghệ nhân", "hướng dẫn viên", "tài xế"],
-        "correct": 1,
-        "explanation": "artisan = nghệ nhân (trong làng nghề thủ công)."
-      },
-      {
-        "type": "mcq",
-        "question": "Which is correct? 'The restaurant _____ serves local food is very popular.'",
-        "options": ["who", "which", "where", "when"],
-        "correct": 1,
-        "explanation": "'which' thay thế cho 'the restaurant' (vật, chủ ngữ)."
-      },
-      {
-        "type": "mcq",
-        "question": "What does 'package tour' mean?",
-        "options": ["tour tự túc", "tour trọn gói", "tour miễn phí", "tour ngắn ngày"],
-        "correct": 1,
-        "explanation": "package tour = tour trọn gói (bao gồm transport, accommodation, meals)."
-      },
-      {
-        "type": "mcq",
-        "question": "Find the correct pronoun: 'The guide, _____ was very helpful, showed us around.'",
-        "options": ["who", "that", "which", "whom"],
+        "question": "The city _____ we visited last summer was famous for its ancient architecture.",
+        "options": ["which", "who", "where", "whose"],
         "correct": 0,
-        "explanation": "Sau dấu phẩy dùng 'who' cho người."
-      },
-      {
-        "type": "mcq",
-        "question": "Which word means 'chuyến tham quan ngắn'?",
-        "options": ["tour", "excursion", "cruise", "trip"],
-        "correct": 1,
-        "explanation": "excursion = chuyến tham quan ngắn."
-      },
-      {
-        "type": "mcq",
-        "question": "Is there a shop near here _____ sells postcards?",
-        "options": ["who", "which", "where", "when"],
-        "correct": 1,
-        "explanation": "'which' thay thế cho 'a shop' (vật)."
-      }
-    ],
-    "exercises": [
-      {
-        "id": "lb-mcq1",
-        "type": "mcq",
-        "question": "A _____ is a journey on a ship for pleasure.",
-        "options": [
-          "tour",
-          "cruise",
-          "trip",
-          "transfer"
-        ],
-        "correct": 1,
-        "explanation": "cruise = du thuyền."
-      },
-      {
-        "id": "lb-mcq2",
-        "type": "mcq",
-        "question": "The resort _____ we stayed was amazing.",
-        "options": [
-          "who",
-          "which",
-          "at which",
-          "when"
-        ],
-        "correct": 2,
-        "explanation": "Sau giới từ 'at' dùng which. 'The resort at which we stayed'."
-      },
-      {
-        "id": "lb-mcq3",
-        "type": "mcq",
-        "question": "Which word means 'người nghệ nhân'?",
-        "options": [
-          "tourist",
-          "artisan",
-          "visitor",
-          "guide"
-        ],
-        "correct": 1,
-        "explanation": "artisan = nghệ nhân (trong làng nghề thủ công)."
-      },
-      {
-        "id": "lb-mcq4",
-        "type": "mcq",
-        "question": "The guide, _____ was very helpful, showed us around the city.",
-        "options": [
-          "who",
-          "that",
-          "which",
-          "where"
-        ],
-        "correct": 0,
-        "explanation": "Sau dấu phẩy dùng who cho người (không dùng that sau dấu phẩy)."
-      },
-      {
-        "id": "lb-mcq5",
-        "type": "mcq",
-        "question": "All _____ I need is a map and a backpack.",
-        "options": [
-          "who",
-          "which",
-          "that",
-          "what"
-        ],
-        "correct": 2,
-        "explanation": "Sau 'all' dùng that."
-      },
-      {
-        "id": "lb-mcq6",
-        "type": "mcq",
-        "question": "The restaurant _____ serves local food is very popular.",
-        "options": [
-          "who",
-          "which",
-          "where",
-          "when"
-        ],
-        "correct": 1,
-        "explanation": "which thay thế cho 'the restaurant' (vật, chủ ngữ)."
-      },
-      {
-        "id": "lb-mcq7",
-        "type": "mcq",
-        "question": "A _____ is a person who shows tourists around.",
-        "options": [
-          "driver",
-          "cook",
-          "guide",
-          "pilot"
-        ],
-        "correct": 2,
-        "explanation": "guide = hướng dẫn viên du lịch."
-      },
-      {
-        "id": "lb-mcq8",
-        "type": "mcq",
-        "question": "Is there a shop near here _____ sells postcards?",
-        "options": [
-          "who",
-          "which",
-          "where",
-          "when"
-        ],
-        "correct": 1,
-        "explanation": "which thay thế cho 'a shop' (vật)."
+        "explanation": "which (hoặc that) làm tân ngữ cho câu chỉ địa danh/vật."
       }
     ]
   }

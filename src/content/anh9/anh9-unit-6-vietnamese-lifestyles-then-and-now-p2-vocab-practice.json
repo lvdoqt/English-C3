@@ -1,159 +1,30 @@
 {
   "content": {
+    "practice_heading": "Luyện tập từ vựng Unit 6",
+    "exercises_heading": "Bài tập tự luyện",
     "theory": {
-      "title": "Luyện tập từ vựng Unit 6",
+      "title": "Luyện tập Từ vựng - Vietnamese Lifestyles: Then and Now",
       "sections": [
         {
-          "heading": "Practice 1: Match the words with their meanings",
-          "content": "<p>Nối từ vựng với nghĩa tiếng Việt tương ứng.</p><div class='bg-yellow-50 dark:bg-yellow-900/20 border-l-4 border-yellow-400 p-4 rounded'><p class='text-sm'><strong>traditional</strong> - truyền thống<br><strong>rural</strong> - nông thôn<br><strong>urban</strong> - đô thị<br><strong>modern</strong> - hiện đại<br><strong>handmade</strong> - làm bằng tay<br><strong>convenient</strong> - tiện lợi<br><strong>peaceful</strong> - yên bình<br><strong>stressful</strong> - căng thẳng</p></div>"
-        },
-        {
-          "heading": "Practice 2: Complete the sentences",
-          "content": "<p>Điền từ thích hợp vào chỗ trống.</p><ol class='list-decimal pl-5 space-y-2'><li>Life in the past was __________ and slow-paced.</li><li>Big cities are __________ and crowded.</li><li>Many people use __________ to connect with friends.</li><li>Farming was an __________ activity in the past.</li><li>Nowadays, people prefer __________ because it's fast and easy.</li></ol><p><strong>Đáp án:</strong> (1) peaceful, (2) modern, (3) social media, (4) agricultural, (5) online shopping</p>"
-        },
-        {
-          "heading": "Practice 3: Word stress",
-          "content": "<p><strong>Quy tắc:</strong> Các từ kết thúc bằng <strong>-tion, -ic, -ity, -ial, -ian</strong> thường có trọng âm rơi vào âm tiết liền trước hậu tố.</p><table class='w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-gray-100 dark:bg-gray-800'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Word</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Stress</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>traditional</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>tra<strong>DI</strong>tional</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>agricultural</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>agri<strong>CUL</strong>tural</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>technological</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>techno<strong>LO</strong>gical</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>industrial</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>in<strong>DUS</strong>trial</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>convenient</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>con<strong>VE</strong>nient</td></tr></tbody></table>"
+          "heading": "💡 Ôn tập từ vựng chủ đề Lối sống Việt Nam",
+          "content": "<div class='bg-teal-50 dark:bg-teal-900/20 border border-teal-200 dark:border-teal-700 p-4 rounded-xl mb-4 text-sm text-teal-800 dark:text-teal-300'><p><strong>Các từ/cụm từ cần nhớ:</strong> extended family (gia đình nhiều thế hệ), nuclear family (gia đình hạt nhân), thatched house (nhà mái tranh), generation gap (khoảng cách thế hệ), tram (xe điện mặt đất), rickshaw (xe xích lô/xe kéo).</p></div>"
         }
       ]
     },
     "practice": [
       {
         "type": "mcq",
-        "question": "Life in the past was _____ and slow-paced.",
-        "options": ["modern", "stressful", "peaceful", "urban"],
-        "correct": 2,
-        "explanation": "peaceful = yên bình."
-      },
-      {
-        "type": "mcq",
-        "question": "Big cities are _____ and crowded.",
-        "options": ["peaceful", "rural", "modern", "agricultural"],
-        "correct": 2,
-        "explanation": "modern = hiện đại."
-      },
-      {
-        "type": "mcq",
-        "question": "Many people use _____ to connect with friends.",
-        "options": ["social media", "oil lamps", "folk games", "bicycles"],
+        "question": "A _____ consists of only parents and their children.",
+        "options": ["nuclear family", "extended family", "large community", "village council"],
         "correct": 0,
-        "explanation": "social media = mạng xã hội."
+        "explanation": "nuclear family = gia đình hạt nhân (chỉ gồm bố mẹ và con cái)."
       },
       {
         "type": "mcq",
-        "question": "Farming was an _____ activity in the past.",
-        "options": ["industrial", "agricultural", "technological", "urban"],
-        "correct": 1,
-        "explanation": "agricultural = thuộc nông nghiệp."
-      },
-      {
-        "type": "mcq",
-        "question": "Nowadays, people prefer _____ because it's fast and easy.",
-        "options": ["traditional markets", "online shopping", "walking", "farming"],
-        "correct": 1,
-        "explanation": "online shopping = mua sắm trực tuyến."
-      },
-      {
-        "type": "mcq",
-        "question": "The word 'traditional' has stress on which syllable?",
-        "options": ["First", "Second", "Third", "Fourth"],
-        "correct": 1,
-        "explanation": "traditional → tra-DI-tion-al, trọng âm rơi vào âm tiết thứ hai."
-      },
-      {
-        "type": "mcq",
-        "question": "What does 'transform' mean?",
-        "options": ["biến đổi", "giữ nguyên", "phá hủy", "di chuyển"],
+        "question": "Understanding different views between parents and teens helps bridge the _____.",
+        "options": ["generation gap", "physical health", "counsellor", "eco-tour"],
         "correct": 0,
-        "explanation": "transform = biến đổi."
-      },
-      {
-        "type": "mcq",
-        "question": "The word 'convenient' has stress on which syllable?",
-        "options": ["First", "Second", "Third"],
-        "correct": 1,
-        "explanation": "convenient → con-VE-nient."
-      },
-      {
-        "type": "mcq",
-        "question": "Life in the countryside is more _____ than in the city.",
-        "options": ["stressful", "peaceful", "fast-paced", "modern"],
-        "correct": 1,
-        "explanation": "peaceful = yên bình."
-      },
-      {
-        "type": "mcq",
-        "question": "The word 'industrial' means _____.",
-        "options": ["thuộc công nghiệp", "thuộc nông nghiệp", "thuộc giáo dục", "thuộc y tế"],
-        "correct": 0,
-        "explanation": "industrial = thuộc công nghiệp."
-      }
-    ],
-    "exercises": [
-      {
-        "id": "vp-mcq1",
-        "type": "mcq",
-        "question": "Life in the past was _____ and slow-paced.",
-        "options": [
-          "modern",
-          "stressful",
-          "peaceful",
-          "urban"
-        ],
-        "correct": 2,
-        "explanation": "peaceful = yên bình, phù hợp với lối sống xưa."
-      },
-      {
-        "id": "vp-mcq2",
-        "type": "mcq",
-        "question": "Big cities are _____ and crowded.",
-        "options": [
-          "rural",
-          "modern",
-          "traditional",
-          "peaceful"
-        ],
-        "correct": 1,
-        "explanation": "modern = hiện đại, đặc trưng của thành phố lớn."
-      },
-      {
-        "id": "vp-mcq3",
-        "type": "mcq",
-        "question": "The word 'traditional' has stress on which syllable?",
-        "options": [
-          "First",
-          "Second",
-          "Third",
-          "Fourth"
-        ],
-        "correct": 1,
-        "explanation": "traditional → tra<strong>DI</strong>tional, trọng âm rơi vào âm tiết thứ hai."
-      },
-      {
-        "id": "vp-mcq4",
-        "type": "mcq",
-        "question": "_____ means 'thuộc nông thôn'.",
-        "options": [
-          "Urban",
-          "Industrial",
-          "Rural",
-          "Modern"
-        ],
-        "correct": 2,
-        "explanation": "rural = thuộc nông thôn."
-      },
-      {
-        "id": "vp-mcq5",
-        "type": "mcq",
-        "question": "Which word describes something that saves time and effort?",
-        "options": [
-          "traditional",
-          "handmade",
-          "convenient",
-          "peaceful"
-        ],
-        "correct": 2,
-        "explanation": "convenient = tiện lợi."
+        "explanation": "generation gap = khoảng cách thế hệ."
       }
     ]
   }

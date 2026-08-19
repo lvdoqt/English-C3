@@ -1,224 +1,198 @@
 {
   "content": {
+    "practice_heading": "Thực hành bài tập tổng hợp",
+    "exercises_heading": "Tự luyện",
     "theory": {
-      "title": "Ngữ pháp Unit 12: Career Choices",
+      "title": "Ngữ pháp - Unit 12: Career Choices",
       "sections": [
         {
-          "heading": "1. Mệnh đề chỉ sự nhượng bộ (Concession)",
-          "content": "<div class='bg-blue-50 dark:bg-blue-900/20 p-4 rounded-lg'><p><strong>Cấu trúc:</strong></p><ul class='list-disc pl-5 space-y-2'><li><strong>Although / Though / Even though + clause:</strong> mặc dù</li><li><strong>Despite / In spite of + N / V-ing:</strong> mặc dù</li></ul></div><table class='w-full border-collapse border border-gray-300 dark:border-gray-600 mt-3'><thead class='bg-blue-100 dark:bg-blue-900/30'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Structure</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Example</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>although + clause</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>Although</strong> he is young, he is talented.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>though + clause</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>Though</strong> it rained, we went out.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>even though + clause</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>Even though</strong> she was tired, she worked.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>despite + N/V-ing</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>Despite</strong> the rain, we went out.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>in spite of + N/V-ing</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>In spite of</strong> being tired, she continued.</td></tr></tbody></table>"
-        },
-        {
-          "heading": "2. Mệnh đề chỉ kết quả (Result)",
-          "content": "<div class='bg-green-50 dark:bg-green-900/20 p-4 rounded-lg'><p><strong>Cấu trúc:</strong></p><ul class='list-disc pl-5 space-y-2'><li><strong>so + adj/adv + that:</strong> quá...đến nỗi</li><li><strong>such + (a/an) + adj + N + that:</strong> quá...đến nỗi</li></ul></div><table class='w-full border-collapse border border-gray-300 dark:border-gray-600 mt-3'><thead class='bg-green-100 dark:bg-green-900/30'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Structure</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Example</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>so + adj + that</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>He is <strong>so</strong> smart <strong>that</strong> he can solve any problem.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>so + adv + that</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>She works <strong>so</strong> hard <strong>that</strong> she succeeds.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>such + a/an + adj + N + that</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>It was <strong>such</strong> a difficult test <strong>that</strong> no one passed.</td></tr></tbody></table>"
-        },
-        {
-          "heading": "3. Mệnh đề chỉ lý do (Reason)",
-          "content": "<div class='bg-orange-50 dark:bg-orange-900/20 p-4 rounded-lg'><p><strong>Cấu trúc:</strong></p><ul class='list-disc pl-5 space-y-2'><li><strong>Because / Since / As + clause:</strong> bởi vì</li><li><strong>Because of / Due to + N / V-ing:</strong> bởi vì</li></ul></div><table class='w-full border-collapse border border-gray-300 dark:border-gray-600 mt-3'><thead class='bg-orange-100 dark:bg-orange-900/30'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Structure</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Example</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>because + clause</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>I chose this career <strong>because</strong> I love helping people.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>since + clause</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>Since</strong> he is talented, he got the job.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>as + clause</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>As</strong> she studied hard, she passed.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>because of + N</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>I was late <strong>because of</strong> the traffic.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>due to + N</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>Due to</strong> his hard work, he succeeded.</td></tr></tbody></table>"
+          "heading": "Tóm tắt bài học Ngữ pháp",
+          "content": "\n      <div class='bg-amber-50 dark:bg-amber-900/20 border border-amber-200 dark:border-amber-700 p-4 rounded-xl mb-4 text-sm leading-relaxed'>\n        <p class='font-bold text-amber-800 dark:text-amber-300 mb-1'>📌 Tổng quan bài học Ngữ pháp - Unit 12: Career Choices</p>\n        <p>Học sinh ôn luyện kiến thức trọng tâm về từ vựng, ngữ pháp và kỹ năng bám sát Sách giáo khoa Tiếng Anh 9 Global Success.</p>\n      </div>\n    \n    <div class='fib-block mt-6 bg-amber-50 dark:bg-amber-900/20 border border-amber-200 dark:border-amber-700 rounded-xl p-5'>\n      <p class='font-bold text-amber-800 dark:text-amber-300 mb-3'>📝 Luyện tập trong khung xanh: Điền từ vào chỗ trống</p>\n      <div class='space-y-2 text-sm'>\n        <p>1. Students should seek professional <input class='fib-input w-36 px-2 py-1 border-2 border-gray-300 dark:border-gray-600 rounded text-center mx-1 font-medium' data-ans='career guidance'> before applying to universities.</p><p>2. Following your personal <input class='fib-input w-28 px-2 py-1 border-2 border-gray-300 dark:border-gray-600 rounded text-center mx-1 font-medium' data-ans='passion'> makes work enjoyable.</p>\n      </div>\n      <button class='fib-check mt-4 bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-2 px-5 rounded-lg shadow transition-all'>Kiểm tra đáp án</button>\n      <div class='fib-feedback mt-3'></div>\n    </div>\n  "
         }
       ]
     },
     "practice": [
       {
-        "type": "mcq",
-        "question": "_____ he is young, he is very talented.",
-        "options": ["Although", "Despite", "Because", "So"],
-        "correct": 0,
-        "explanation": "although + clause (mệnh đề): 'Although he is young' — mặc dù anh ấy còn trẻ."
+        "type": "reading",
+        "title": "Reading Comprehension Task",
+        "text": "Choosing a future career is one of the most important decisions for high school students. Career advisors suggest that students should analyze their personal interests, strengths, and passions before choosing a university or vocational training program. In the modern job market, technical qualifications alone are not enough; soft skills like teamwork, problem-solving, and adaptability are highly valued by employers."
       },
       {
-        "type": "mcq",
-        "question": "He is _____ smart that he can solve any problem.",
-        "options": ["so", "such", "very", "too"],
-        "correct": 0,
-        "explanation": "so + adj + that: 'so smart that' — quá thông minh đến nỗi."
-      },
-      {
-        "type": "mcq",
-        "question": "I chose this career _____ I love helping people.",
-        "options": ["although", "despite", "because", "so"],
-        "correct": 2,
-        "explanation": "because + clause (lý do): because I love helping people."
-      },
-      {
-        "type": "mcq",
-        "question": "_____ the rain, we went out.",
-        "options": ["Although", "Despite", "Because", "So"],
-        "correct": 1,
-        "explanation": "despite + N: despite the rain = mặc dù trời mưa."
-      },
-      {
-        "type": "mcq",
-        "question": "It was _____ a difficult test that no one passed.",
-        "options": ["so", "such", "very", "too"],
-        "correct": 1,
-        "explanation": "such + a/an + adj + N + that: 'such a difficult test that'."
-      },
-      {
-        "type": "mcq",
-        "question": "I was late _____ the traffic.",
-        "options": ["although", "despite", "because", "because of"],
-        "correct": 3,
-        "explanation": "because of + N: because of the traffic = vì tắc đường."
-      },
-      {
-        "type": "mcq",
-        "question": "_____ being tired, she continued working.",
-        "options": ["Although", "Despite", "Because", "So"],
-        "correct": 1,
-        "explanation": "despite + V-ing: Despite being tired = mặc dù mệt mỏi."
-      },
-      {
-        "type": "mcq",
-        "question": "_____ he studied hard, he passed the exam.",
-        "options": ["Although", "Despite", "Because", "Such"],
-        "correct": 2,
-        "explanation": "because + clause: because he studied hard = vì anh ấy học chăm chỉ."
-      },
-      {
-        "type": "mcq",
-        "question": "She works _____ hard that she always succeeds.",
-        "options": ["so", "such", "very", "too"],
-        "correct": 0,
-        "explanation": "so + adv + that: 'so hard that' — chăm chỉ đến nỗi."
-      },
-      {
-        "type": "mcq",
-        "question": "_____ his hard work, he succeeded.",
-        "options": ["Although", "Despite", "Because", "Because of"],
-        "correct": 3,
-        "explanation": "because of + N: because of his hard work = nhờ làm việc chăm chỉ."
-      }
-    ],
-    "exercises": [
-      {
-        "id": "gr-mcq1",
-        "type": "mcq",
-        "question": "_____ he is young, he is very talented.",
-        "options": [
-          "Although",
-          "Despite",
-          "Because",
-          "So"
+        "q": "What is another word for job or profession?",
+        "opts": [
+          "occupation",
+          "accent",
+          "itinerary",
+          "habitat"
         ],
-        "correct": 0,
-        "explanation": "although + clause"
+        "c": 0,
+        "exp": "occupation = nghề nghiệp."
       },
       {
-        "id": "gr-mcq2",
-        "type": "mcq",
-        "question": "He is _____ smart that he can solve any problem.",
-        "options": [
-          "so",
-          "such",
-          "very",
-          "too"
+        "q": "My father told me _____ hard to achieve my career goals.",
+        "opts": [
+          "to work",
+          "working",
+          "work",
+          "worked"
         ],
-        "correct": 0,
-        "explanation": "so + adj + that"
+        "c": 0,
+        "exp": "Reported command: 'told me to work'."
       },
       {
-        "id": "gr-mcq3",
-        "type": "mcq",
-        "question": "I chose this career _____ I love helping people.",
-        "options": [
-          "although",
-          "despite",
-          "because",
-          "so"
+        "q": "The teacher asked us _____ our homework on time.",
+        "opts": [
+          "to submit",
+          "submitting",
+          "submit",
+          "submitted"
         ],
-        "correct": 2,
-        "explanation": "because + clause"
+        "c": 0,
+        "exp": "Reported request: 'asked us to submit'."
       },
       {
-        "id": "gr-mcq4",
-        "type": "mcq",
-        "question": "_____ the rain, we went out.",
-        "options": [
-          "Although",
-          "Despite",
-          "Because",
-          "So"
+        "q": "A document detailing a job applicant's work history is a _____.",
+        "opts": [
+          "resume",
+          "canyon",
+          "thatched house",
+          "glacier"
         ],
-        "correct": 1,
-        "explanation": "despite + N"
+        "c": 0,
+        "exp": "resume / CV = sơ yếu lý lịch."
       },
       {
-        "id": "gr-mcq5",
-        "type": "mcq",
-        "question": "It was _____ a difficult test that no one passed.",
-        "options": [
-          "so",
-          "such",
-          "very",
-          "too"
+        "q": "She said that she _____ to become a computer programmer.",
+        "opts": [
+          "wanted",
+          "wants",
+          "wanting",
+          "will want"
         ],
-        "correct": 1,
-        "explanation": "such + a + adj + N + that"
+        "c": 0,
+        "exp": "Reported statement: lùi 'wants' thành 'wanted'."
       },
       {
-        "id": "gr-mcq6",
-        "type": "mcq",
-        "question": "I was late _____ the traffic.",
-        "options": [
-          "although",
-          "despite",
-          "because",
-          "because of"
+        "q": "High academic _____ help you apply for competitive jobs.",
+        "opts": [
+          "qualifications",
+          "delays",
+          "obstacles",
+          "anxieties"
         ],
-        "correct": 3,
-        "explanation": "because of + N"
+        "c": 0,
+        "exp": "qualifications = bằng cấp, trình độ."
       },
       {
-        "id": "gr-mcq7",
-        "type": "mcq",
-        "question": "_____ being tired, she continued working.",
-        "options": [
-          "Although",
-          "Despite",
-          "Because",
-          "So"
+        "q": "The hiring manager asked the _____ about his work experience.",
+        "opts": [
+          "interviewee",
+          "counsellor",
+          "artisan",
+          "collector"
         ],
-        "correct": 1,
-        "explanation": "despite + V-ing"
+        "c": 0,
+        "exp": "interviewee = người dự phỏng vấn xin việc."
       },
       {
-        "id": "gr-mcq8",
-        "type": "mcq",
-        "question": "_____ he studied hard, he passed the exam.",
-        "options": [
-          "Although",
-          "Despite",
-          "Because",
-          "Such"
+        "q": "He said, 'I am preparing my resume.' ➜ He said that he _____ his resume.",
+        "opts": [
+          "was preparing",
+          "is preparing",
+          "prepares",
+          "has prepared"
         ],
-        "correct": 2,
-        "explanation": "because + clause (reason)"
+        "c": 0,
+        "exp": "Lùi 'am preparing' ➜ 'was preparing'."
       },
       {
-        "id": "gr-mcq9",
-        "type": "mcq",
-        "question": "She works _____ hard that she always succeeds.",
-        "options": [
-          "so",
-          "such",
-          "very",
-          "too"
+        "q": "Working with enthusiasm comes from having a strong _____ for your job.",
+        "opts": [
+          "passion",
+          "delay",
+          "bare feet",
+          "accent"
         ],
-        "correct": 0,
-        "explanation": "so + adv + that"
+        "c": 0,
+        "exp": "passion = niềm đam mê."
       },
       {
-        "id": "gr-mcq10",
-        "type": "mcq",
-        "question": "_____ his hard work, he succeeded.",
-        "options": [
-          "Although",
-          "Despite",
-          "Because",
-          "Because of"
+        "q": "The advisor told the students _____ their time effectively.",
+        "opts": [
+          "to manage",
+          "managing",
+          "manage",
+          "managed"
         ],
-        "correct": 3,
-        "explanation": "because of + N"
+        "c": 0,
+        "exp": "told someone to V."
+      },
+      {
+        "q": "Which of the following are job-related terms? (Select 2 correct answers)",
+        "opts": [
+          "Resume",
+          "Glacier",
+          "Qualification",
+          "Thatched roof"
+        ],
+        "c": [
+          0,
+          2
+        ],
+        "exp": "Resume (CV) và Qualification (trình độ) là các từ liên quan đến nghề nghiệp."
+      },
+      {
+        "q": "Which reporting verbs are commonly used for reported commands? (Select 2 correct answers)",
+        "opts": [
+          "tell / told",
+          "ask / asked",
+          "sing / sang",
+          "cook / cooked"
+        ],
+        "c": [
+          0,
+          1
+        ],
+        "exp": "Tường thuật câu mệnh lệnh dùng 'told someone to V' hoặc 'asked someone to V'."
+      },
+      {
+        "type": "matching",
+        "question": "Ghép từ vựng tiếng Anh (bên trái) với nghĩa tiếng Việt tương ứng (bên phải):",
+        "pairs": [
+          {
+            "left": "occupation",
+            "right": "nghề nghiệp"
+          },
+          {
+            "left": "career guidance",
+            "right": "tư vấn hướng nghiệp"
+          },
+          {
+            "left": "qualification",
+            "right": "bằng cấp, trình độ"
+          },
+          {
+            "left": "interviewee",
+            "right": "người được phỏng vấn"
+          },
+          {
+            "left": "resume",
+            "right": "sơ yếu lý lịch (CV)"
+          }
+        ],
+        "explanation": "Ghép đúng cặp từ vựng theo chủ đề bài học."
+      },
+      {
+        "type": "fill_in_blank",
+        "question": "Submit your _____ to the HR department. (resume/accent)",
+        "answer": "resume",
+        "explanation": "resume = hồ sơ xin việc."
+      },
+      {
+        "type": "fill_in_blank",
+        "question": "Choose an _____ that matches your interest. (occupation/canyon)",
+        "answer": "occupation",
+        "explanation": "occupation = nghề nghiệp."
       }
     ]
   }

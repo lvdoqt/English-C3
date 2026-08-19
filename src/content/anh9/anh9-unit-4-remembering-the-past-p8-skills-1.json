@@ -1,159 +1,44 @@
 {
   "content": {
+    "practice_heading": "Luyện tập Reading & Speaking",
+    "exercises_heading": "Tự luyện Kỹ năng 1",
     "theory": {
-      "title": "Skills 1 - Reading & Speaking",
+      "title": "Skills 1 - Reading & Speaking: Life in a Vietnamese Village in the Past",
       "sections": [
         {
-          "heading": "1. Reading: A trip down memory lane",
-          "content": "<p><strong>Pre-reading questions:</strong> What do you remember most about your childhood?</p><p>Read the passage about childhood memories.</p><div class='bg-gray-50 dark:bg-gray-800 p-4 rounded-xl border border-gray-200 dark:border-gray-700 my-3'><p><strong>A TRIP DOWN MEMORY LANE</strong></p><p>When I was a child, I lived in a small village in the north of Viet Nam. Life was simple but full of joy. Every morning, I was walking to school with my friends along the rice fields. The air was fresh and the sky was blue.</p><p>In the afternoon, after finishing homework, my brother and I were playing in the yard. I remember we were chasing each other and climbing trees. My grandmother was often sitting under the banyan tree, telling us folk tales. Her stories were about brave heroes, kind fairies, and wise animals.</p><p>On weekends, my father took us fishing at the nearby river. While my father was preparing the fishing rods, I was collecting worms for bait. We were sitting quietly by the riverbank, waiting for the fish to bite. Those were the happiest moments of my childhood.</p><p>Now I live in the city, but I often think about those simple times. I wish I could go back to my childhood village. The memories of my grandmother's stories and our fishing trips always bring a smile to my face.</p></div>"
+          "heading": "1. Reading Passage: Life in Duong Lam Ancient Village",
+          "content": "<div class='bg-gray-50 dark:bg-gray-800 p-5 rounded-2xl border border-gray-200 dark:border-gray-700 leading-relaxed text-sm space-y-3'><p>Duong Lam is one of the oldest ancient villages in Viet Nam, located in Son Tay town, Ha Noi. The village is famous for its ancient laterite brick houses, communal house, and deep-rooted traditions that have been preserved for centuries.</p><p>Fifty years ago, life in Duong Lam was very quiet. Villagers earned their living mainly through agricultural farming and making traditional soy sauce (tương). There was no electricity or piped water, so villagers collected water from communal wells. Despite hard physical work, villagers maintained close-knit community relationships.</p><p>Today, while modern conveniences have arrived, the villagers still cherish their heritage and welcome visitors from around the world to discover Viet Nam's historical roots.</p></div>"
         },
         {
-          "heading": "2. Comprehension Questions",
-          "content": "<ol class='list-decimal pl-5 space-y-2'><li>Where did the writer live as a child? → <strong>In a small village in the north of Viet Nam.</strong></li><li>How did the writer go to school every morning? → <strong>He/She was walking to school with friends along the rice fields.</strong></li><li>What was the grandmother doing under the banyan tree? → <strong>She was telling folk tales.</strong></li><li>What did the writer do while his/her father was preparing the fishing rods? → <strong>He/She was collecting worms for bait.</strong></li><li>Does the writer wish to go back to the childhood village? → <strong>Yes, he/she wishes he/she could go back.</strong></li></ol>"
-        },
-        {
-          "heading": "3. Speaking: My childhood memory",
-          "content": "<p>Work in groups. Prepare a short talk about a childhood memory.</p><p><strong>Structure:</strong></p><ul class='list-disc pl-5 space-y-2'><li><strong>Introduction:</strong> What the memory is, when it happened</li><li><strong>Details:</strong> What was happening, who was there, where</li><li><strong>Feelings:</strong> How you felt then and how you feel now</li><li><strong>Conclusion:</strong> Why this memory is important to you</li></ul><p><strong>Sample talk:</strong></p><p><em>One of my favourite childhood memories is the Mid-Autumn Festival when I was six. My parents were preparing a big tray of fruits and mooncakes. My sister and I were playing with our lanterns in the yard. When I looked up, the moon was shining brightly. I felt so happy and loved. I wish I could experience that night again.</em></p>"
+          "heading": "2. Speaking Focus: Talking about childhood memories",
+          "content": "<p class='text-sm'>Luyện tập trao đổi về các trò chơi dân gian (nhảy dây, thả diều, ô ăn quan) và kỉ niệm tuổi thơ với bạn học.</p>"
         }
       ]
     },
     "practice": [
       {
         "type": "mcq",
-        "question": "Where did the writer live as a child?",
-        "options": ["in a big city", "in a small village", "in a town", "in another country"],
-        "correct": 1,
-        "explanation": "The writer lived in a small village in the north of Viet Nam."
-      },
-      {
-        "type": "mcq",
-        "question": "What was the grandmother doing under the banyan tree?",
-        "options": ["sleeping", "telling folk tales", "cooking", "reading"],
-        "correct": 1,
-        "explanation": "The grandmother was telling folk tales."
-      },
-      {
-        "type": "mcq",
-        "question": "What was the writer collecting while his father prepared fishing rods?",
-        "options": ["shells", "worms", "leaves", "stones"],
-        "correct": 1,
-        "explanation": "The writer was collecting worms for bait."
-      },
-      {
-        "type": "mcq",
-        "question": "The phrase 'a trip down memory lane' means _____.",
-        "options": ["đi du lịch", "hồi tưởng về quá khứ", "bị lạc", "đi nghỉ"],
-        "correct": 1,
-        "explanation": "'A trip down memory lane' = hồi tưởng về quá khứ."
-      },
-      {
-        "type": "mcq",
-        "question": "How does the writer feel about childhood memories?",
-        "options": ["sad and angry", "happy and nostalgic", "bored and tired", "scared and worried"],
-        "correct": 1,
-        "explanation": "The memories bring a smile to the writer's face."
-      },
-      {
-        "type": "mcq",
-        "question": "What tense is mainly used in the reading passage?",
-        "options": ["present simple", "past continuous", "future simple", "present perfect"],
-        "correct": 1,
-        "explanation": "Past continuous is used to describe ongoing actions in the past."
-      },
-      {
-        "type": "mcq",
-        "question": "What does the writer wish at the end?",
-        "options": ["to stay in the city", "to go back to the childhood village", "to forget the past", "to travel abroad"],
-        "correct": 1,
-        "explanation": "The writer wishes to go back to the childhood village."
-      },
-      {
-        "type": "mcq",
-        "question": "In the speaking section, what should the introduction include?",
-        "options": ["only the date", "what the memory is and when it happened", "only feelings", "only names"],
-        "correct": 1,
-        "explanation": "The introduction should describe the memory and when it happened."
-      },
-      {
-        "type": "mcq",
-        "question": "The sample speaking memory is about _____.",
-        "options": ["Tet holiday", "Mid-Autumn Festival", "summer vacation", "birthday party"],
-        "correct": 1,
-        "explanation": "The sample is about Mid-Autumn Festival when the speaker was six."
-      },
-      {
-        "type": "mcq",
-        "question": "What does the writer's grandmother's stories include?",
-        "options": ["science facts", "brave heroes and kind fairies", "math problems", "news updates"],
-        "correct": 1,
-        "explanation": "Her stories were about brave heroes, kind fairies, and wise animals."
-      }
-    ],
-    "exercises": [
-      {
-        "id": "sk1-mcq1",
-        "type": "mcq",
-        "question": "Where did the writer live as a child?",
+        "question": "What is Duong Lam village famous for?",
         "options": [
-          "In a big city",
-          "In a small village",
-          "In a town",
-          "In a foreign country"
+          "Ancient laterite brick houses, communal house, and deep-rooted traditions.",
+          "Modern high-rise skyscrapers.",
+          "Large electronic manufacturing factories.",
+          "Theme parks and luxury shopping malls."
         ],
-        "correct": 1,
-        "explanation": "The writer lived in a small village in the north of Viet Nam."
+        "correct": 0,
+        "explanation": "Đoạn 1 nêu rõ các đặc điểm cổ kính nổi tiếng của làng Đường Lâm."
       },
       {
-        "id": "sk1-mcq2",
         "type": "mcq",
-        "question": "What was the grandmother doing under the banyan tree?",
+        "question": "How did villagers in Duong Lam get water 50 years ago?",
         "options": [
-          "Sleeping",
-          "Cooking",
-          "Telling folk tales",
-          "Reading books"
+          "They collected water from communal wells.",
+          "They used tap water in their kitchens.",
+          "They bought bottled water from supermarkets.",
+          "They ordered water online."
         ],
-        "correct": 2,
-        "explanation": "The grandmother was telling folk tales under the banyan tree."
-      },
-      {
-        "id": "sk1-mcq3",
-        "type": "mcq",
-        "question": "What was the writer doing while his/her father was preparing fishing rods?",
-        "options": [
-          "Playing in the yard",
-          "Collecting worms",
-          "Reading books",
-          "Cooking dinner"
-        ],
-        "correct": 1,
-        "explanation": "The writer was collecting worms for bait."
-      },
-      {
-        "id": "sk1-mcq4",
-        "type": "mcq",
-        "question": "The phrase 'a trip down memory lane' means _____.",
-        "options": [
-          "a journey to another country",
-          "thinking about past memories",
-          "going on a vacation",
-          "getting lost"
-        ],
-        "correct": 1,
-        "explanation": "'A trip down memory lane' = hồi tưởng về quá khứ."
-      },
-      {
-        "id": "sk1-mcq5",
-        "type": "mcq",
-        "question": "How does the writer feel when thinking about childhood memories?",
-        "options": [
-          "Sad and angry",
-          "Happy and nostalgic",
-          "Bored and tired",
-          "Scared and worried"
-        ],
-        "correct": 1,
-        "explanation": "The memories 'bring a smile to my face' and he/she wishes to go back — feeling happy and nostalgic."
+        "correct": 0,
+        "explanation": "Đoạn 2 nêu rõ: 'villagers collected water from communal wells'."
       }
     ]
   }

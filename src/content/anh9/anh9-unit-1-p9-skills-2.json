@@ -1,5 +1,7 @@
 {
   "content": {
+    "practice_heading": "Thực hành trắc nghiệm",
+    "exercises_heading": "Tự luyện",
     "theory": {
       "title": "Skills 2 - Listening & Writing",
       "sections": [
@@ -87,6 +89,38 @@
         "options": ["quickly and quietly", "carefully and happily", "slowly and sadly", "loudly and angrily"],
         "correct": 1,
         "explanation": "He always does his job carefully and happily."
+      },
+      {
+        "type": "reading",
+        "title": "A community helper",
+        "text": "Mr. Nam is a garbage collector in our community. He has worked for the local environment service for 15 years. Every morning at 5 o'clock, he starts his work. He collects rubbish from different streets and takes it to the recycling centre. He always does his job carefully and happily.\nPeople in the neighbourhood love Mr. Nam because he is very friendly and helpful. Sometimes, he helps elderly people carry heavy bins to the street. He also reminds children to sort rubbish correctly.\nMr. Nam says he is proud of his job because he helps keep the community clean and beautiful."
+      },
+      {
+        "type": "matching",
+        "question": "Ghép phần (bên trái) với nội dung đoạn văn tương ứng (bên phải):",
+        "pairs": [
+          {
+            "left": "Topic sentence",
+            "right": "my aunt Lan is a nurse at the local health centre"
+          },
+          {
+            "left": "Body (what she does)",
+            "right": "takes care of patients and gives them medicine"
+          },
+          {
+            "left": "Why she is important",
+            "right": "helps sick people get better and stay healthy"
+          },
+          {
+            "left": "Concluding sentence",
+            "right": "I am very proud of her"
+          },
+          {
+            "left": "Mr. Nam's beginning time",
+            "right": "5 o'clock every morning"
+          }
+        ],
+        "explanation": "Ghép đúng cấu trúc đoạn văn với nội dung tương ứng."
       }
     ],
     "exercises": [
@@ -141,6 +175,95 @@
         ],
         "correct": 1,
         "explanation": "Mr. Nam is proud because he helps keep the community clean and beautiful."
+      },
+      {
+        "id": "sk2-match1",
+        "type": "matching",
+        "question": "Ghép câu hỏi (bên trái) với câu trả lời đúng (bên phải):",
+        "pairs": [
+          {
+            "left": "What is Mr. Nam's job?",
+            "right": "He is a garbage collector."
+          },
+          {
+            "left": "How long has he worked there?",
+            "right": "For 15 years."
+          },
+          {
+            "left": "What time does he start work?",
+            "right": "At 5 o'clock."
+          },
+          {
+            "left": "Why do people love him?",
+            "right": "He is friendly and helpful."
+          },
+          {
+            "left": "Why is he proud of his job?",
+            "right": "He keeps the community clean."
+          }
+        ],
+        "explanation": "Ghép đúng câu hỏi với câu trả lời theo bài nghe."
+      },
+      {
+        "id": "sk2-fib1",
+        "type": "fib",
+        "mode": "hard",
+        "question_text": "Tự điền từ thích hợp vào chỗ trống theo bài nghe (không có từ gợi ý):",
+        "sentences": [
+          "Mr. Nam is a {0} collector in our community.",
+          "He has worked for the local {1} service for 15 years.",
+          "He takes the rubbish to the {2} centre.",
+          "He helps elderly people carry heavy {3} to the street.",
+          "He reminds children to {4} rubbish correctly."
+        ],
+        "blanks": [
+          "garbage",
+          "environment",
+          "recycling",
+          "bins",
+          "sort"
+        ],
+        "explanation": "garbage collector = người thu gom rác, environment service = dịch vụ môi trường, recycling centre = trung tâm tái chế, bins = thùng rác, sort rubbish = phân loại rác."
+      },
+      {
+        "id": "sk2-reading1",
+        "type": "reading",
+        "passage": "Mr. Nam is a garbage collector in our community. He has worked for the local environment service for 15 years. Every morning at 5 o'clock, he starts his work. He collects rubbish from different streets and takes it to the recycling centre. He always does his job carefully and happily.\nPeople in the neighbourhood love Mr. Nam because he is very friendly and helpful. Sometimes, he helps elderly people carry heavy bins to the street. He also reminds children to sort rubbish correctly.\nMr. Nam says he is proud of his job because he helps keep the community clean and beautiful.",
+        "questions": [
+          {
+            "question": "What is Mr. Nam's job?",
+            "options": [
+              "Police officer",
+              "Garbage collector",
+              "Firefighter",
+              "Postman"
+            ],
+            "correct": 1,
+            "explanation": "Mr. Nam is a garbage collector."
+          },
+          {
+            "question": "Why do people love Mr. Nam?",
+            "options": [
+              "He is rich.",
+              "He is friendly and helpful.",
+              "He is famous.",
+              "He is young."
+            ],
+            "correct": 1,
+            "explanation": "People love him because he is very friendly and helpful."
+          },
+          {
+            "question": "What does Mr. Nam remind children to do?",
+            "options": [
+              "Study hard",
+              "Sort rubbish correctly",
+              "Play safely",
+              "Go to school"
+            ],
+            "correct": 1,
+            "explanation": "He reminds children to sort rubbish correctly."
+          }
+        ]
       }
     ]
   }

@@ -1,5 +1,7 @@
 {
   "content": {
+    "practice_heading": "Thực hành ngay",
+    "exercises_heading": "Tự luyện",
     "theory": {
       "title": "Getting Started - City Life",
       "sections": [
@@ -18,6 +20,11 @@
       ]
     },
     "practice": [
+      {
+        "type": "reading",
+        "title": "1. Listen and Read",
+        "text": "Tom: Hi, Phong. You look happy today.\nPhong: Yes, my family moved to a new flat in the city centre last week.\nTom: Oh, really? How do you like city life?\nPhong: I love it! It's much more exciting than living in the suburb. Everything is convenient. There are shopping malls, cinemas, and restaurants nearby.\nTom: What about the transport?\nPhong: It's easy to get around. There are many buses and the metro is fast. The more the city develops, the better the public transport becomes.\nTom: Sounds great! But isn't it noisy and crowded?\nPhong: Well, the bigger the city is, the more crowded it gets. But I don't mind. I enjoy the busy atmosphere.\nTom: I think I should visit your new place sometime.\nPhong: Sure! I can show you around."
+      },
       {
         "type": "mcq",
         "question": "Where did Phong's family move to?",
@@ -87,6 +94,41 @@
         "options": ["negative", "positive", "neutral", "worried"],
         "correct": 1,
         "explanation": "Phong loves city life and finds it exciting."
+      },
+      {
+        "type": "matching",
+        "question": "Ghép nghĩa tiếng Việt (bên trái) với từ vựng tiếng Anh tương ứng (bên phải):",
+        "pairs": [
+          {
+            "left": "trung tâm thành phố",
+            "right": "city centre"
+          },
+          {
+            "left": "thuận tiện",
+            "right": "convenient"
+          },
+          {
+            "left": "đi lại, di chuyển",
+            "right": "get around"
+          },
+          {
+            "left": "tàu điện ngầm",
+            "right": "metro"
+          },
+          {
+            "left": "phương tiện công cộng",
+            "right": "public transport"
+          },
+          {
+            "left": "bầu không khí",
+            "right": "atmosphere"
+          },
+          {
+            "left": "dẫn đi tham quan",
+            "right": "show around"
+          }
+        ],
+        "explanation": "Ghép đúng nghĩa giữa từ vựng tiếng Anh trong đoạn hội thoại và nghĩa tiếng Việt."
       }
     ],
     "exercises": [
@@ -154,6 +196,130 @@
         ],
         "correct": 1,
         "explanation": "Phong said: 'the bigger the city is, the more crowded it gets. But I don't mind. I enjoy the busy atmosphere.'"
+      },
+      {
+        "id": "gs-match1",
+        "type": "matching",
+        "question": "Nối nghĩa tiếng Việt (bên trái) với từ vựng tiếng Anh tương ứng (bên phải):",
+        "pairs": [
+          {
+            "left": "trung tâm thành phố",
+            "right": "city centre"
+          },
+          {
+            "left": "đi lại, di chuyển",
+            "right": "get around"
+          },
+          {
+            "left": "tàu điện ngầm",
+            "right": "metro"
+          },
+          {
+            "left": "bầu không khí",
+            "right": "atmosphere"
+          },
+          {
+            "left": "dẫn đi tham quan",
+            "right": "show around"
+          }
+        ],
+        "explanation": "Ghép đúng nghĩa của từng từ vựng xuất hiện trong đoạn hội thoại Getting Started."
+      },
+      {
+        "id": "gs-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Kéo từ trong ngân hàng từ vào các ô trống để hoàn thành câu theo đoạn hội thoại (Chế độ dễ):",
+        "sentences": [
+          "Phong's family moved to a new {0} in the {1} {2} last week.",
+          "City life is much more {3} than living in the suburb.",
+          "There are many {4} and the {5} is fast.",
+          "The more the city develops, the better the public {6} becomes."
+        ],
+        "blanks": [
+          "flat",
+          "city",
+          "centre",
+          "exciting",
+          "buses",
+          "metro",
+          "transport"
+        ],
+        "explanation": "flat = căn hộ, city centre = trung tâm thành phố, exciting = thú vị, bus = xe buýt, metro = tàu điện ngầm, public transport = phương tiện công cộng."
+      },
+      {
+        "id": "gs-fib2",
+        "type": "fib",
+        "mode": "hard",
+        "question_text": "Tự điền từ thích hợp vào chỗ trống theo nội dung đoạn hội thoại (không có từ gợi ý):",
+        "sentences": [
+          "Phong's family moved to a new flat in the city {0} last week.",
+          "It is easy to {1} {2} by bus or metro.",
+          "The bigger the city is, the more {3} it gets.",
+          "The more the city {4}, the better the public transport becomes.",
+          "Phong can {5} Tom {6} around the city."
+        ],
+        "blanks": [
+          "centre",
+          "get",
+          "around",
+          "crowded",
+          "develops",
+          "show",
+          "around"
+        ],
+        "explanation": "city centre = trung tâm thành phố, get around = đi lại, crowded = đông đúc, develop = phát triển, show around = dẫn đi tham quan."
+      },
+      {
+        "id": "gs-reading1",
+        "type": "reading",
+        "passage": "Tom: Hi, Phong. You look happy today.\nPhong: Yes, my family moved to a new flat in the city centre last week.\nTom: Oh, really? How do you like city life?\nPhong: I love it! It's much more exciting than living in the suburb. Everything is convenient. There are shopping malls, cinemas, and restaurants nearby.\nTom: What about the transport?\nPhong: It's easy to get around. There are many buses and the metro is fast. The more the city develops, the better the public transport becomes.\nTom: Sounds great! But isn't it noisy and crowded?\nPhong: Well, the bigger the city is, the more crowded it gets. But I don't mind. I enjoy the busy atmosphere.\nTom: I think I should visit your new place sometime.\nPhong: Sure! I can show you around.",
+        "questions": [
+          {
+            "question": "Where did Phong's family move to?",
+            "options": [
+              "A suburb",
+              "The city centre",
+              "A village",
+              "Another country"
+            ],
+            "correct": 1,
+            "explanation": "Phong said: 'my family moved to a new flat in the city centre last week.'"
+          },
+          {
+            "question": "How is city life compared to the suburb according to Phong?",
+            "options": [
+              "More boring",
+              "More exciting",
+              "More expensive",
+              "More peaceful"
+            ],
+            "correct": 1,
+            "explanation": "Phong said: 'It's much more exciting than living in the suburb.'"
+          },
+          {
+            "question": "What happens as the city develops according to Phong?",
+            "options": [
+              "Public transport gets worse",
+              "Public transport gets better",
+              "People move away",
+              "Everything gets more expensive"
+            ],
+            "correct": 1,
+            "explanation": "Phong said: 'The more the city develops, the better the public transport becomes.'"
+          },
+          {
+            "question": "What does Phong enjoy about the city despite the noise and crowd?",
+            "options": [
+              "The quiet streets",
+              "The busy atmosphere",
+              "The fresh air",
+              "The cheap food"
+            ],
+            "correct": 1,
+            "explanation": "Phong said: 'I enjoy the busy atmosphere.'"
+          }
+        ]
       }
     ]
   }

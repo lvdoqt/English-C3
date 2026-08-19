@@ -1,155 +1,198 @@
 {
   "content": {
+    "practice_heading": "Thực hành bài tập tổng hợp",
+    "exercises_heading": "Tự luyện",
     "theory": {
-      "title": "Project - Career Fair Presentation",
+      "title": "Project - Unit 12: Career Choices",
       "sections": [
         {
-          "heading": "Career Fair Preparation",
-          "content": "<p><strong>Task:</strong> Prepare a presentation about your dream career for a career fair at school.</p><p><strong>Your presentation should include:</strong></p><ol class='list-decimal pl-5 space-y-2'><li><strong>Introduction:</strong> What career you have chosen</li><li><strong>Reasons:</strong> Why you chose this career (using because/since/as)</li><li><strong>Requirements:</strong> What qualifications and skills you need</li><li><strong>Challenges & Opportunities:</strong> What challenges you might face (using although/despite) and what opportunities exist</li><li><strong>Conclusion:</strong> Why this career is your dream job</li></ol>"
-        },
-        {
-          "heading": "Presentation Tips",
-          "content": "<ul class='list-disc pl-5 space-y-2'><li>Speak clearly and confidently</li><li>Use visuals if possible (posters, slides)</li><li>Make eye contact with the audience</li><li>Practice your presentation beforehand</li><li>Be ready to answer questions from the class</li></ul>"
+          "heading": "Tóm tắt bài học Project",
+          "content": "\n      <div class='bg-amber-50 dark:bg-amber-900/20 border border-amber-200 dark:border-amber-700 p-4 rounded-xl mb-4 text-sm leading-relaxed'>\n        <p class='font-bold text-amber-800 dark:text-amber-300 mb-1'>📌 Tổng quan bài học Project - Unit 12: Career Choices</p>\n        <p>Học sinh ôn luyện kiến thức trọng tâm về từ vựng, ngữ pháp và kỹ năng bám sát Sách giáo khoa Tiếng Anh 9 Global Success.</p>\n      </div>\n    \n    <div class='fib-block mt-6 bg-amber-50 dark:bg-amber-900/20 border border-amber-200 dark:border-amber-700 rounded-xl p-5'>\n      <p class='font-bold text-amber-800 dark:text-amber-300 mb-3'>📝 Luyện tập trong khung xanh: Điền từ vào chỗ trống</p>\n      <div class='space-y-2 text-sm'>\n        <p>1. Students should seek professional <input class='fib-input w-36 px-2 py-1 border-2 border-gray-300 dark:border-gray-600 rounded text-center mx-1 font-medium' data-ans='career guidance'> before applying to universities.</p><p>2. Following your personal <input class='fib-input w-28 px-2 py-1 border-2 border-gray-300 dark:border-gray-600 rounded text-center mx-1 font-medium' data-ans='passion'> makes work enjoyable.</p>\n      </div>\n      <button class='fib-check mt-4 bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-2 px-5 rounded-lg shadow transition-all'>Kiểm tra đáp án</button>\n      <div class='fib-feedback mt-3'></div>\n    </div>\n  "
         }
       ]
     },
     "practice": [
       {
-        "type": "mcq",
-        "question": "Which grammar structure should you use when talking about challenges in your presentation?",
-        "options": ["although/despite", "so...that", "because/since/as", "but/or"],
-        "correct": 0,
-        "explanation": "Use although/despite (concession) to talk about challenges (thử thách)."
+        "type": "reading",
+        "title": "Reading Comprehension Task",
+        "text": "Choosing a future career is one of the most important decisions for high school students. Career advisors suggest that students should analyze their personal interests, strengths, and passions before choosing a university or vocational training program. In the modern job market, technical qualifications alone are not enough; soft skills like teamwork, problem-solving, and adaptability are highly valued by employers."
       },
       {
-        "type": "mcq",
-        "question": "Which grammar structure should you use to explain reasons for your career choice?",
-        "options": ["although/despite", "so...that", "because/since/as", "but/or"],
-        "correct": 2,
-        "explanation": "Use because/since/as (reason) to explain why you chose this career."
-      },
-      {
-        "type": "mcq",
-        "question": "What is NOT a good presentation tip?",
-        "options": ["Speak clearly and confidently", "Avoid eye contact", "Use visuals", "Practice beforehand"],
-        "correct": 1,
-        "explanation": "Avoiding eye contact is not a good tip (tránh giao tiếp bằng mắt là không tốt)."
-      },
-      {
-        "type": "mcq",
-        "question": "Complete: '_____ I need to study hard, I'm determined to become a doctor.'",
-        "options": ["Although", "Despite", "Because", "So"],
-        "correct": 0,
-        "explanation": "Although + clause shows concession."
-      },
-      {
-        "type": "mcq",
-        "question": "Complete: 'I want to be a teacher _____ I love sharing knowledge.'",
-        "options": ["although", "despite", "because", "so"],
-        "correct": 2,
-        "explanation": "because + clause gives the reason (lý do)."
-      },
-      {
-        "type": "mcq",
-        "question": "What should your presentation include according to the lesson?",
-        "options": ["Introduction, reasons, requirements, challenges, and conclusion", "Only salary information", "Only job title", "Only personal hobbies"],
-        "correct": 0,
-        "explanation": "The presentation should include all five parts listed."
-      },
-      {
-        "type": "mcq",
-        "question": "What does 'make eye contact with the audience' mean?",
-        "options": ["Nhìn vào mắt khán giả", "Nói to", "Đứng im", "Cười"],
-        "correct": 0,
-        "explanation": "Make eye contact = giao tiếp bằng mắt với khán giả."
-      },
-      {
-        "type": "mcq",
-        "question": "Why should you practice your presentation beforehand?",
-        "options": ["To speak more confidently", "To make it longer", "To forget the content", "To confuse the audience"],
-        "correct": 0,
-        "explanation": "Practicing helps you speak clearly and confidently."
-      },
-      {
-        "type": "mcq",
-        "question": "What should you use to make your presentation more engaging?",
-        "options": ["Visuals like posters or slides", "Only text", "No materials", "Just your voice"],
-        "correct": 0,
-        "explanation": "Using visuals (hình ảnh trực quan) makes presentations more engaging."
-      },
-      {
-        "type": "mcq",
-        "question": "In the conclusion of your presentation, what should you talk about?",
-        "options": ["Why this career is your dream job", "How to apply for a job", "The salary details", "The company location"],
-        "correct": 0,
-        "explanation": "The conclusion should explain why this career is your dream job."
-      }
-    ],
-    "exercises": [
-      {
-        "id": "proj-mcq1",
-        "type": "mcq",
-        "question": "Which grammar structure should you use when talking about challenges in your presentation?",
-        "options": [
-          "although/despite",
-          "so...that",
-          "because/since/as",
-          "but/or"
+        "q": "What is another word for job or profession?",
+        "opts": [
+          "occupation",
+          "accent",
+          "itinerary",
+          "habitat"
         ],
-        "correct": 0,
-        "explanation": "Use although/despite (concession) to talk about challenges."
+        "c": 0,
+        "exp": "occupation = nghề nghiệp."
       },
       {
-        "id": "proj-mcq2",
-        "type": "mcq",
-        "question": "Which grammar structure should you use to explain reasons for your career choice?",
-        "options": [
-          "although/despite",
-          "so...that",
-          "because/since/as",
-          "but/or"
+        "q": "My father told me _____ hard to achieve my career goals.",
+        "opts": [
+          "to work",
+          "working",
+          "work",
+          "worked"
         ],
-        "correct": 2,
-        "explanation": "Use because/since/as (reason) to explain why you chose this career."
+        "c": 0,
+        "exp": "Reported command: 'told me to work'."
       },
       {
-        "id": "proj-mcq3",
-        "type": "mcq",
-        "question": "What is NOT a good presentation tip?",
-        "options": [
-          "Speak clearly and confidently",
-          "Avoid eye contact",
-          "Use visuals",
-          "Practice beforehand"
+        "q": "The teacher asked us _____ our homework on time.",
+        "opts": [
+          "to submit",
+          "submitting",
+          "submit",
+          "submitted"
         ],
-        "correct": 1,
-        "explanation": "Avoiding eye contact is not a good presentation tip."
+        "c": 0,
+        "exp": "Reported request: 'asked us to submit'."
       },
       {
-        "id": "proj-mcq4",
-        "type": "mcq",
-        "question": "Complete: '_____ I need to study hard, I'm determined to become a doctor.'",
-        "options": [
-          "Although",
-          "Despite",
-          "Because",
-          "So"
+        "q": "A document detailing a job applicant's work history is a _____.",
+        "opts": [
+          "resume",
+          "canyon",
+          "thatched house",
+          "glacier"
         ],
-        "correct": 0,
-        "explanation": "Although + clause shows concession."
+        "c": 0,
+        "exp": "resume / CV = sơ yếu lý lịch."
       },
       {
-        "id": "proj-mcq5",
-        "type": "mcq",
-        "question": "Complete: 'I want to be a teacher _____ I love sharing knowledge.'",
-        "options": [
-          "although",
-          "despite",
-          "because",
-          "so"
+        "q": "She said that she _____ to become a computer programmer.",
+        "opts": [
+          "wanted",
+          "wants",
+          "wanting",
+          "will want"
         ],
-        "correct": 2,
-        "explanation": "because + clause gives the reason."
+        "c": 0,
+        "exp": "Reported statement: lùi 'wants' thành 'wanted'."
+      },
+      {
+        "q": "High academic _____ help you apply for competitive jobs.",
+        "opts": [
+          "qualifications",
+          "delays",
+          "obstacles",
+          "anxieties"
+        ],
+        "c": 0,
+        "exp": "qualifications = bằng cấp, trình độ."
+      },
+      {
+        "q": "The hiring manager asked the _____ about his work experience.",
+        "opts": [
+          "interviewee",
+          "counsellor",
+          "artisan",
+          "collector"
+        ],
+        "c": 0,
+        "exp": "interviewee = người dự phỏng vấn xin việc."
+      },
+      {
+        "q": "He said, 'I am preparing my resume.' ➜ He said that he _____ his resume.",
+        "opts": [
+          "was preparing",
+          "is preparing",
+          "prepares",
+          "has prepared"
+        ],
+        "c": 0,
+        "exp": "Lùi 'am preparing' ➜ 'was preparing'."
+      },
+      {
+        "q": "Working with enthusiasm comes from having a strong _____ for your job.",
+        "opts": [
+          "passion",
+          "delay",
+          "bare feet",
+          "accent"
+        ],
+        "c": 0,
+        "exp": "passion = niềm đam mê."
+      },
+      {
+        "q": "The advisor told the students _____ their time effectively.",
+        "opts": [
+          "to manage",
+          "managing",
+          "manage",
+          "managed"
+        ],
+        "c": 0,
+        "exp": "told someone to V."
+      },
+      {
+        "q": "Which of the following are job-related terms? (Select 2 correct answers)",
+        "opts": [
+          "Resume",
+          "Glacier",
+          "Qualification",
+          "Thatched roof"
+        ],
+        "c": [
+          0,
+          2
+        ],
+        "exp": "Resume (CV) và Qualification (trình độ) là các từ liên quan đến nghề nghiệp."
+      },
+      {
+        "q": "Which reporting verbs are commonly used for reported commands? (Select 2 correct answers)",
+        "opts": [
+          "tell / told",
+          "ask / asked",
+          "sing / sang",
+          "cook / cooked"
+        ],
+        "c": [
+          0,
+          1
+        ],
+        "exp": "Tường thuật câu mệnh lệnh dùng 'told someone to V' hoặc 'asked someone to V'."
+      },
+      {
+        "type": "matching",
+        "question": "Ghép từ vựng tiếng Anh (bên trái) với nghĩa tiếng Việt tương ứng (bên phải):",
+        "pairs": [
+          {
+            "left": "occupation",
+            "right": "nghề nghiệp"
+          },
+          {
+            "left": "career guidance",
+            "right": "tư vấn hướng nghiệp"
+          },
+          {
+            "left": "qualification",
+            "right": "bằng cấp, trình độ"
+          },
+          {
+            "left": "interviewee",
+            "right": "người được phỏng vấn"
+          },
+          {
+            "left": "resume",
+            "right": "sơ yếu lý lịch (CV)"
+          }
+        ],
+        "explanation": "Ghép đúng cặp từ vựng theo chủ đề bài học."
+      },
+      {
+        "type": "fill_in_blank",
+        "question": "Submit your _____ to the HR department. (resume/accent)",
+        "answer": "resume",
+        "explanation": "resume = hồ sơ xin việc."
+      },
+      {
+        "type": "fill_in_blank",
+        "question": "Choose an _____ that matches your interest. (occupation/canyon)",
+        "answer": "occupation",
+        "explanation": "occupation = nghề nghiệp."
       }
     ]
   }

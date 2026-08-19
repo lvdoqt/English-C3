@@ -1,205 +1,198 @@
 {
   "content": {
+    "practice_heading": "Thực hành bài tập tổng hợp",
+    "exercises_heading": "Tự luyện",
     "theory": {
-      "title": "Project: Research a Variety of English",
+      "title": "Project - Unit 9: World Englishes",
       "sections": [
         {
-          "heading": "Project Task",
-          "content": "<p><strong>Work in groups of 4-5.</strong> Choose a variety of English to research. Prepare a presentation about it.</p><div class='bg-purple-50 dark:bg-purple-900/20 p-4 rounded-lg'><p><strong>Your presentation should include:</strong></p><ul class='list-disc pl-5 space-y-2'><li><strong>Introduction:</strong> What is this variety? Where is it spoken?</li><li><strong>History:</strong> How did English develop in that region?</li><li><strong>Features:</strong> Unique accent, vocabulary, and grammar features</li><li><strong>Examples:</strong> Common words/phrases used in this variety</li><li><strong>Comparison:</strong> How is it different from British/American English?</li><li><strong>Conclusion:</strong> Why is this variety interesting?</li></ul></div>"
-        },
-        {
-          "heading": "Suggested Varieties",
-          "content": "<p>Choose one of these varieties to research:</p><ul class='list-disc pl-5 space-y-2'><li><strong>Indian English</strong> - spoken by over 125 million people</li><li><strong>Singapore English (Singlish)</strong> - mixes English with Chinese, Malay, Tamil</li><li><strong>Nigerian English</strong> - West African variety with unique expressions</li><li><strong>Hong Kong English</strong> - influenced by Chinese (Cantonese)</li><li><strong>Philippine English</strong> - influenced by Spanish and Filipino languages</li></ul>"
+          "heading": "Tóm tắt bài học Project",
+          "content": "\n      <div class='bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700 p-4 rounded-xl mb-4 text-sm leading-relaxed'>\n        <p class='font-bold text-emerald-800 dark:text-emerald-300 mb-1'>📌 Tổng quan bài học Project - Unit 9: World Englishes</p>\n        <p>Học sinh ôn luyện kiến thức trọng tâm về từ vựng, ngữ pháp và kỹ năng bám sát Sách giáo khoa Tiếng Anh 9 Global Success.</p>\n      </div>\n    \n    <div class='fib-block mt-6 bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700 rounded-xl p-5'>\n      <p class='font-bold text-emerald-800 dark:text-emerald-300 mb-3'>📝 Luyện tập trong khung xanh: Điền từ vào chỗ trống</p>\n      <div class='space-y-2 text-sm'>\n        <p>1. English is spoken as an <input class='fib-input w-36 px-2 py-1 border-2 border-gray-300 dark:border-gray-600 rounded text-center mx-1 font-medium' data-ans='official language'> in many international countries.</p><p>2. People who can speak two languages fluently are <input class='fib-input w-28 px-2 py-1 border-2 border-gray-300 dark:border-gray-600 rounded text-center mx-1 font-medium' data-ans='bilingual'>.</p>\n      </div>\n      <button class='fib-check mt-4 bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-2 px-5 rounded-lg shadow transition-all'>Kiểm tra đáp án</button>\n      <div class='fib-feedback mt-3'></div>\n    </div>\n  "
         }
       ]
     },
     "practice": [
       {
-        "type": "mcq",
-        "question": "What should your project introduction include?",
-        "options": [
-          "Only the history",
-          "What the variety is and where it's spoken",
-          "Only vocabulary",
-          "Only grammar rules"
-        ],
-        "correct": 1,
-        "explanation": "The introduction should explain what the variety is and where it is spoken."
+        "type": "reading",
+        "title": "Reading Comprehension Task",
+        "text": "English has become the most widely spoken language in the world. Today, more than 1.5 billion people speak English either as a first, second, or official language. In countries like Singapore, India, and Nigeria, English serves as a bridge for business and education. Different varieties of English have developed over time, including American English, British English, Australian English, and Singlish. Learning World Englishes helps students appreciate cultural diversity and communicate effectively across international borders."
       },
       {
-        "type": "mcq",
-        "question": "Which variety mixes English with Chinese, Malay, and Tamil?",
-        "options": [
-          "Indian English",
-          "Singapore English",
-          "Nigerian English",
-          "Australian English"
+        "q": "What is a language spoken as a native language by a person called?",
+        "opts": [
+          "second language",
+          "mother tongue",
+          "foreign language",
+          "accent"
         ],
-        "correct": 1,
-        "explanation": "Singapore English (Singlish) mixes English with Chinese, Malay, and Tamil."
+        "c": 1,
+        "exp": "mother tongue = tiếng mẹ đẻ."
       },
       {
-        "type": "mcq",
-        "question": "The project requires you to present a _____ of English.",
-        "options": [
-          "dialect",
-          "variety",
-          "language",
-          "country"
+        "q": "A person who can speak two languages fluently is _____.",
+        "opts": [
+          "monolingual",
+          "bilingual",
+          "trilingual",
+          "accented"
         ],
-        "correct": 1,
-        "explanation": "The project asks you to research a variety of English."
+        "c": 1,
+        "exp": "bilingual = song ngữ."
       },
       {
-        "type": "mcq",
-        "question": "How many sections should your presentation include according to the guide?",
-        "options": [
-          "3",
-          "4",
-          "5",
-          "6"
+        "q": "The accent _____ he speaks with sounds like Australian English.",
+        "opts": [
+          "which",
+          "who",
+          "whom",
+          "whose"
         ],
-        "correct": 3,
-        "explanation": "The guide lists 6 sections: Introduction, History, Features, Examples, Comparison, Conclusion."
+        "c": 0,
+        "exp": "Mệnh đề quan hệ chỉ vật (accent) ➜ dùng 'which'."
       },
       {
-        "type": "mcq",
-        "question": "The 'Features' section should cover unique _____, vocabulary, and grammar.",
-        "options": [
-          "spelling",
+        "q": "Children often _____ new words naturally while playing with foreign friends.",
+        "opts": [
+          "pick up",
+          "look for",
+          "stay up",
+          "break down"
+        ],
+        "c": 0,
+        "exp": "pick up = học lỏm, tiếp thu tự nhiên."
+      },
+      {
+        "q": "English is an _____ language in India and Singapore.",
+        "opts": [
+          "official",
+          "informal",
+          "unofficial",
+          "ancient"
+        ],
+        "c": 0,
+        "exp": "official language = ngôn ngữ chính thức."
+      },
+      {
+        "q": "She has a very clear American _____.",
+        "opts": [
           "accent",
-          "writing",
-          "reading"
+          "canyon",
+          "thatched",
+          "counsellor"
         ],
-        "correct": 1,
-        "explanation": "The Features section should include unique accent, vocabulary, and grammar features."
+        "c": 0,
+        "exp": "accent = giọng điệu."
       },
       {
-        "type": "mcq",
-        "question": "How many people speak Indian English according to the guide?",
-        "options": [
-          "Over 25 million",
-          "Over 125 million",
-          "Over 500 million",
-          "Over 1 billion"
+        "q": "The country _____ English is spoken as a first language includes the UK.",
+        "opts": [
+          "where",
+          "who",
+          "which",
+          "whose"
         ],
-        "correct": 1,
-        "explanation": "Indian English is spoken by over 125 million people."
+        "c": 0,
+        "exp": "Trạng từ quan hệ chỉ nơi chốn (The country) ➜ dùng 'where'."
       },
       {
-        "type": "mcq",
-        "question": "Nigerian English is a _____ variety of English.",
-        "options": [
-          "East African",
-          "West African",
-          "South African",
-          "North African"
+        "q": "He speaks English so _____ that everyone thinks he is a native speaker.",
+        "opts": [
+          "fluently",
+          "badly",
+          "slowly",
+          "hardly"
         ],
-        "correct": 1,
-        "explanation": "Nigerian English is a West African variety with unique expressions."
+        "c": 0,
+        "exp": "fluently = trôi chảy."
       },
       {
-        "type": "mcq",
-        "question": "Hong Kong English is influenced by _____.",
-        "options": [
-          "Hindi",
-          "Cantonese",
-          "Malay",
-          "Tamil"
+        "q": "There are many different _____ of English around the world.",
+        "opts": [
+          "varieties",
+          "obstacles",
+          "priorities",
+          "trams"
         ],
-        "correct": 1,
-        "explanation": "Hong Kong English is influenced by Chinese (Cantonese)."
+        "c": 0,
+        "exp": "varieties = các biến thể."
       },
       {
-        "type": "mcq",
-        "question": "Philippine English is influenced by Spanish and _____ languages.",
-        "options": [
-          "Chinese",
-          "Filipino",
-          "Malay",
-          "Hindi"
+        "q": "The teacher _____ teaches us English is from Canada.",
+        "opts": [
+          "who",
+          "which",
+          "where",
+          "whose"
         ],
-        "correct": 1,
-        "explanation": "Philippine English is influenced by Spanish and Filipino languages."
+        "c": 0,
+        "exp": "who thay cho người làm chủ ngữ (The teacher)."
       },
       {
-        "type": "mcq",
-        "question": "The 'Comparison' section should compare the chosen variety with _____.",
-        "options": [
-          "only British English",
-          "British/American English",
-          "all Asian languages",
-          "French"
+        "q": "Which of the following are varieties of English? (Select 2 correct answers)",
+        "opts": [
+          "British English",
+          "Spanish",
+          "American English",
+          "Japanese"
         ],
-        "correct": 1,
-        "explanation": "The guide says: Compare how it is different from British/American English."
-      }
-    ],
-    "exercises": [
-      {
-        "id": "pj-mcq1",
-        "type": "mcq",
-        "question": "What should your project introduction include?",
-        "options": [
-          "Only the history",
-          "What the variety is and where it's spoken",
-          "Only vocabulary",
-          "Only grammar rules"
+        "c": [
+          0,
+          2
         ],
-        "correct": 1,
-        "explanation": "The introduction should explain what the variety is and where it is spoken."
+        "exp": "British English và American English là 2 biến thể tiếng Anh."
       },
       {
-        "id": "pj-mcq2",
-        "type": "mcq",
-        "question": "Which variety mixes English with Chinese, Malay, and Tamil?",
-        "options": [
-          "Indian English",
-          "Singapore English",
-          "Nigerian English",
-          "Australian English"
+        "q": "Which relative pronouns can be used for people? (Select 2 correct answers)",
+        "opts": [
+          "who",
+          "which",
+          "that",
+          "where"
         ],
-        "correct": 1,
-        "explanation": "Singapore English (Singlish) mixes English with Chinese, Malay, and Tamil."
+        "c": [
+          0,
+          2
+        ],
+        "exp": "Who và That có thể dùng thay thế cho người."
       },
       {
-        "id": "pj-mcq3",
-        "type": "mcq",
-        "question": "The project requires you to present a _____ of English.",
-        "options": [
-          "dialect",
-          "variety",
-          "language",
-          "country"
+        "type": "matching",
+        "question": "Ghép từ vựng tiếng Anh (bên trái) với nghĩa tiếng Việt tương ứng (bên phải):",
+        "pairs": [
+          {
+            "left": "mother tongue",
+            "right": "tiếng mẹ đẻ"
+          },
+          {
+            "left": "official language",
+            "right": "ngôn ngữ chính thức"
+          },
+          {
+            "left": "bilingual",
+            "right": "song ngữ"
+          },
+          {
+            "left": "accent",
+            "right": "giọng điệu"
+          },
+          {
+            "left": "pick up",
+            "right": "học lỏm tự nhiên"
+          }
         ],
-        "correct": 1,
-        "explanation": "The project asks you to research a variety of English."
+        "explanation": "Ghép đúng cặp từ vựng theo chủ đề bài học."
       },
       {
-        "id": "pj-mcq4",
-        "type": "mcq",
-        "question": "How many sections should your presentation include according to the guide?",
-        "options": [
-          "3",
-          "4",
-          "5",
-          "6"
-        ],
-        "correct": 5,
-        "explanation": "The guide lists 6 sections: Introduction, History, Features, Examples, Comparison, Conclusion."
+        "type": "fill_in_blank",
+        "question": "She speaks English with an Australian _____. (accent/mother)",
+        "answer": "accent",
+        "explanation": "Australian accent = giọng Anh-Úc."
       },
       {
-        "id": "pj-mcq5",
-        "type": "mcq",
-        "question": "The 'Features' section should cover unique _____, vocabulary, and grammar.",
-        "options": [
-          "spelling",
-          "accent",
-          "writing",
-          "reading"
-        ],
-        "correct": 1,
-        "explanation": "The Features section should include unique accent, vocabulary, and grammar features."
+        "type": "fill_in_blank",
+        "question": "Vietnamese is my _____ tongue. (mother/official)",
+        "answer": "mother",
+        "explanation": "mother tongue = tiếng mẹ đẻ."
       }
     ]
   }

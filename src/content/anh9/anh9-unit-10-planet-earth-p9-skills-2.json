@@ -1,205 +1,198 @@
 {
   "content": {
+    "practice_heading": "Thực hành bài tập tổng hợp",
+    "exercises_heading": "Tự luyện",
     "theory": {
-      "title": "Skills 2: Listening & Writing",
+      "title": "Skills 2 - Unit 10: Planet Earth",
       "sections": [
         {
-          "heading": "Listening: A Talk About Environmental Protection",
-          "content": "<div class='bg-purple-50 dark:bg-purple-900/20 p-4 rounded-lg'><p><strong>Pre-listening vocabulary:</strong></p><ul class='list-disc pl-5 space-y-2'><li><strong>carbon footprint</strong> (n): dấu chân carbon - lượng khí thải CO2</li><li><strong>sustainable</strong> (adj): bền vững</li><li><strong>eco-friendly</strong> (adj): thân thiện với môi trường</li><li><strong>initiative</strong> (n): sáng kiến</li></ul></div>"
-        },
-        {
-          "heading": "Writing: A Paragraph About Protecting the Planet",
-          "content": "<div class='bg-green-50 dark:bg-green-900/20 p-4 rounded-lg'><p><strong>Writing task:</strong> Write a paragraph (80-100 words) about what you can do to protect the environment.</p><p><strong>Outline:</strong></p><ol class='list-decimal pl-5 space-y-2'><li>Introduction: State the importance of protecting the environment</li><li>Body: Describe 2-3 actions you take (recycling, saving energy, planting trees)</li><li>Conclusion: Encourage others to join</li></ol><p><strong>Sample paragraph:</strong></p><p>Protecting the environment is essential for our future. There are several things I do to help. First, I always recycle plastic, paper, and glass at home. My family, which has a separate bin for each type, makes recycling easy. Second, I save energy by turning off lights when not in use. I also walk or cycle to school instead of using a car. These small actions, which reduce my carbon footprint, help protect our planet. I believe if everyone does their part, we can make a big difference.</p></div>"
+          "heading": "Tóm tắt bài học Skills 2",
+          "content": "\n      <div class='bg-blue-50 dark:bg-blue-900/20 border border-blue-200 dark:border-blue-700 p-4 rounded-xl mb-4 text-sm leading-relaxed'>\n        <p class='font-bold text-blue-800 dark:text-blue-300 mb-1'>📌 Tổng quan bài học Skills 2 - Unit 10: Planet Earth</p>\n        <p>Học sinh ôn luyện kiến thức trọng tâm về từ vựng, ngữ pháp và kỹ năng bám sát Sách giáo khoa Tiếng Anh 9 Global Success.</p>\n      </div>\n    \n    <div class='fib-block mt-6 bg-blue-50 dark:bg-blue-900/20 border border-blue-200 dark:border-blue-700 rounded-xl p-5'>\n      <p class='font-bold text-blue-800 dark:text-blue-300 mb-3'>📝 Luyện tập trong khung xanh: Điền từ vào chỗ trống</p>\n      <div class='space-y-2 text-sm'>\n        <p>1. The destruction of forests leads to severe loss of <input class='fib-input w-36 px-2 py-1 border-2 border-gray-300 dark:border-gray-600 rounded text-center mx-1 font-medium' data-ans='biodiversity'>.</p><p>2. Tigers and pandas are protected because they are <input class='fib-input w-44 px-2 py-1 border-2 border-gray-300 dark:border-gray-600 rounded text-center mx-1 font-medium' data-ans='endangered species'>.</p>\n      </div>\n      <button class='fib-check mt-4 bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-2 px-5 rounded-lg shadow transition-all'>Kiểm tra đáp án</button>\n      <div class='fib-feedback mt-3'></div>\n    </div>\n  "
         }
       ]
     },
     "practice": [
       {
-        "type": "mcq",
-        "question": "'Carbon footprint' refers to the amount of _____ emitted by a person or activity.",
-        "options": [
-          "CO2",
-          "oxygen",
-          "water vapor",
-          "nitrogen"
-        ],
-        "correct": 0,
-        "explanation": "Carbon footprint = dấu chân carbon, lượng khí CO2 thải ra từ hoạt động của con người."
+        "type": "reading",
+        "title": "Reading Comprehension Task",
+        "text": "Planet Earth is home to millions of plant and animal species living in balanced ecosystems. Forests, oceans, and wetlands provide essential clean air, fresh water, and natural resources. However, human activities such as deforestation, industrial pollution, and over-hunting threaten global biodiversity. Severe consequences like climate change and extreme weather events are becoming more frequent. Protecting endangered species and establishing national conservation parks are vital steps to safeguard our planet for future generations."
       },
       {
-        "type": "mcq",
-        "question": "'Sustainable' means _____ in Vietnamese.",
-        "options": [
-          "tạm thời",
-          "bền vững",
-          "có hại",
-          "nguy hiểm"
+        "q": "What is the natural environment in which an animal lives called?",
+        "opts": [
+          "habitat",
+          "accent",
+          "itinerary",
+          "counsellor"
         ],
-        "correct": 1,
-        "explanation": "Sustainable = bền vững (phát triển bền vững - sustainable development)."
+        "c": 0,
+        "exp": "habitat = môi trường sống tự nhiên."
       },
       {
-        "type": "mcq",
-        "question": "What should a writing paragraph about protecting the environment include?",
-        "options": [
-          "a song",
-          "an introduction, body, and conclusion",
-          "only pictures",
-          "a list of words"
+        "q": "Species that are at risk of disappearing forever are _____ species.",
+        "opts": [
+          "endangered",
+          "official",
+          "bilingual",
+          "bare"
         ],
-        "correct": 1,
-        "explanation": "The writing outline includes introduction, body (2-3 actions), and conclusion."
+        "c": 0,
+        "exp": "endangered species = loài có nguy cơ tuyệt chủng."
       },
       {
-        "type": "mcq",
-        "question": "'Eco-friendly' means _____.",
-        "options": [
-          "thân thiện với môi trường",
-          "gây hại cho môi trường",
-          "đắt tiền",
-          "khó sử dụng"
+        "q": "The Earth is the planet on _____ we live.",
+        "opts": [
+          "which",
+          "where",
+          "whom",
+          "whose"
         ],
-        "correct": 0,
-        "explanation": "Eco-friendly = thân thiện với môi trường."
+        "c": 0,
+        "exp": "Giới từ + which: 'on which we live'."
       },
       {
-        "type": "mcq",
-        "question": "How does the writer's family make recycling easy?",
-        "options": [
-          "They throw everything in one bin",
-          "They have separate bins for each type",
-          "They burn recyclable waste",
-          "They give waste to neighbors"
+        "q": "Reforestation helps stop _____ and soil erosion.",
+        "opts": [
+          "deforestation",
+          "bilingualism",
+          "accent",
+          "itinerary"
         ],
-        "correct": 1,
-        "explanation": "The family has separate bins for plastic, paper, and glass."
+        "c": 0,
+        "exp": "deforestation = nạn phá rừng."
       },
       {
-        "type": "mcq",
-        "question": "What does the writer do to save energy?",
-        "options": [
-          "leave lights on all day",
-          "turn off lights when not in use",
-          "use more electricity",
-          "keep appliances running"
+        "q": "The scientist for _____ I worked is an environmental expert.",
+        "opts": [
+          "whom",
+          "which",
+          "where",
+          "whose"
         ],
-        "correct": 1,
-        "explanation": "The writer turns off lights when not in use (tắt đèn khi không sử dụng)."
+        "c": 0,
+        "exp": "Giới từ 'for' + whom (chỉ người)."
       },
       {
-        "type": "mcq",
-        "question": "'Initiative' means _____ in Vietnamese.",
-        "options": [
-          "sáng kiến",
-          "thất bại",
-          "ô nhiễm",
-          "năng lượng"
+        "q": "Rationing water and electricity helps reduce our carbon _____.",
+        "opts": [
+          "footprint",
+          "habitat",
+          "priority",
+          "eco-tour"
         ],
-        "correct": 0,
-        "explanation": "Initiative = sáng kiến (ý tưởng mới để giải quyết vấn đề)."
+        "c": 0,
+        "exp": "carbon footprint = dấu chân cacbon."
       },
       {
-        "type": "mcq",
-        "question": "Why does the writer walk or cycle to school?",
-        "options": [
-          "because it's faster",
-          "to reduce their carbon footprint",
-          "because they have no car",
-          "to meet friends"
+        "q": "Marine _____ are severely polluted by plastic waste.",
+        "opts": [
+          "ecosystems",
+          "thatched houses",
+          "trams",
+          "suburbs"
         ],
-        "correct": 1,
-        "explanation": "Walking or cycling reduces the carbon footprint (giảm dấu chân carbon)."
+        "c": 0,
+        "exp": "ecosystems = các hệ sinh thái."
       },
       {
-        "type": "mcq",
-        "question": "The listening section introduces vocabulary related to _____.",
-        "options": [
-          "sports and games",
-          "environmental protection",
-          "music and arts",
-          "food and cooking"
+        "q": "We must increase efforts for wildlife _____.",
+        "opts": [
+          "conservation",
+          "anxiety",
+          "delay",
+          "gap"
         ],
-        "correct": 1,
-        "explanation": "Pre-listening vocabulary includes carbon footprint, sustainable, eco-friendly, initiative."
+        "c": 0,
+        "exp": "conservation = sự bảo tồn."
       },
       {
-        "type": "mcq",
-        "question": "The sample paragraph uses the non-defining clause 'which has a separate bin for each type' to describe _____.",
-        "options": [
-          "the school",
-          "the writer's family",
-          "the environment",
-          "the park"
+        "q": "Global _____ is causing sea levels to rise.",
+        "opts": [
+          "warming",
+          "feet",
+          "tongue",
+          "canyon"
         ],
-        "correct": 1,
-        "explanation": "'My family, which has a separate bin for each type, makes recycling easy.'"
-      }
-    ],
-    "exercises": [
-      {
-        "id": "p9-mcq1",
-        "type": "mcq",
-        "question": "What does 'carbon footprint' mean?",
-        "options": [
-          "dấu chân carbon",
-          "năng lượng mặt trời",
-          "ô nhiễm nước",
-          "tái chế rác thải"
-        ],
-        "correct": 0,
-        "explanation": "Carbon footprint = dấu chân carbon."
+        "c": 0,
+        "exp": "Global warming = sự nóng lên toàn cầu."
       },
       {
-        "id": "p9-mcq2",
-        "type": "mcq",
-        "question": "What does 'sustainable' mean?",
-        "options": [
-          "có hại",
-          "bền vững",
-          "tạm thời",
-          "nguy hiểm"
+        "q": "The national park in _____ rare birds live is strictly protected.",
+        "opts": [
+          "which",
+          "where",
+          "who",
+          "whose"
         ],
-        "correct": 1,
-        "explanation": "Sustainable = bền vững."
+        "c": 0,
+        "exp": "in which = nơi mà."
       },
       {
-        "id": "p9-mcq3",
-        "type": "mcq",
-        "question": "In the sample paragraph, how does the family make recycling easy?",
-        "options": [
-          "They throw everything away",
-          "They have separate bins",
-          "They burn waste",
-          "They bury trash"
+        "q": "Which of the following cause environmental pollution? (Select 2 correct answers)",
+        "opts": [
+          "Industrial emissions",
+          "Reforestation",
+          "Plastic waste",
+          "Using solar energy"
         ],
-        "correct": 1,
-        "explanation": "The family has separate bins for each type of recyclable."
+        "c": [
+          0,
+          2
+        ],
+        "exp": "Khí thải công nghiệp và rác thải nhựa gây ô nhiễm môi trường."
       },
       {
-        "id": "p9-mcq4",
-        "type": "mcq",
-        "question": "What does the writer do to save energy?",
-        "options": [
-          "leave lights on",
-          "turn off lights when not in use",
-          "use more electricity",
-          "keep windows open"
+        "q": "Which prepositions can go directly before 'which' in relative clauses? (Select 2 correct answers)",
+        "opts": [
+          "in",
+          "that",
+          "on",
+          "who"
         ],
-        "correct": 1,
-        "explanation": "The writer turns off lights when not in use to save energy."
+        "c": [
+          0,
+          2
+        ],
+        "exp": "in which, on which là dạng giới từ + đại từ quan hệ hợp lệ."
       },
       {
-        "id": "p9-mcq5",
-        "type": "mcq",
-        "question": "What does 'eco-friendly' mean?",
-        "options": [
-          "thân thiện với môi trường",
-          "gây hại cho môi trường",
-          "đắt tiền",
-          "phổ biến"
+        "type": "matching",
+        "question": "Ghép từ vựng tiếng Anh (bên trái) với nghĩa tiếng Việt tương ứng (bên phải):",
+        "pairs": [
+          {
+            "left": "biodiversity",
+            "right": "đa dạng sinh học"
+          },
+          {
+            "left": "ecosystem",
+            "right": "hệ sinh thái"
+          },
+          {
+            "left": "habitat",
+            "right": "môi trường sống"
+          },
+          {
+            "left": "endangered species",
+            "right": "loài bị đe dọa tuyệt chủng"
+          },
+          {
+            "left": "global warming",
+            "right": "sự nóng lên toàn cầu"
+          }
         ],
-        "correct": 0,
-        "explanation": "Eco-friendly = thân thiện với môi trường."
+        "explanation": "Ghép đúng cặp từ vựng theo chủ đề bài học."
+      },
+      {
+        "type": "fill_in_blank",
+        "question": "Cutting down trees destroys natural _____. (habitats/accents)",
+        "answer": "habitats",
+        "explanation": "habitats = môi trường sống."
+      },
+      {
+        "type": "fill_in_blank",
+        "question": "We need forest _____ to save wild animals. (conservation/priority)",
+        "answer": "conservation",
+        "explanation": "conservation = bảo tồn."
       }
     ]
   }

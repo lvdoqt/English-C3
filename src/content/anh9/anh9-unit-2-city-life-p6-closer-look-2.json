@@ -1,5 +1,7 @@
 {
   "content": {
+    "practice_heading": "Thực hành ngay",
+    "exercises_heading": "Tự luyện",
     "theory": {
       "title": "A Closer Look 2 - Grammar",
       "sections": [
@@ -83,6 +85,41 @@
         "options": ["take up", "take off", "take in", "take on"],
         "correct": 0,
         "explanation": "take up = bắt đầu (một sở thích)."
+      },
+      {
+        "type": "matching",
+        "question": "Ghép phrasal verb (bên trái) với nghĩa tiếng Việt tương ứng (bên phải):",
+        "pairs": [
+          {
+            "left": "go on",
+            "right": "tiếp tục"
+          },
+          {
+            "left": "take off",
+            "right": "cất cánh / cởi ra"
+          },
+          {
+            "left": "take up",
+            "right": "bắt đầu (sở thích)"
+          },
+          {
+            "left": "keep up with",
+            "right": "theo kịp"
+          },
+          {
+            "left": "run out of",
+            "right": "hết, cạn kiệt"
+          },
+          {
+            "left": "grow up",
+            "right": "lớn lên"
+          },
+          {
+            "left": "get around",
+            "right": "đi lại, di chuyển"
+          }
+        ],
+        "explanation": "Ghép đúng nghĩa của từng cụm động từ trong bài."
       }
     ],
     "exercises": [
@@ -215,6 +252,78 @@
         ],
         "correct": 0,
         "explanation": "keep up with = theo kịp"
+      },
+      {
+        "id": "acl2-match1",
+        "type": "matching",
+        "question": "Nối cấu trúc so sánh kép (bên trái) với ví dụ tương ứng (bên phải):",
+        "pairs": [
+          {
+            "left": "Tính từ ngắn",
+            "right": "The hotter the weather, the more tired I feel"
+          },
+          {
+            "left": "Tính từ dài",
+            "right": "The more difficult the job, the less I enjoy it"
+          },
+          {
+            "left": "Với danh từ",
+            "right": "The more buses the city has, the fewer people drive"
+          },
+          {
+            "left": "Bất quy tắc",
+            "right": "The worse the traffic, the more frustrated drivers become"
+          }
+        ],
+        "explanation": "Phân loại ví dụ theo đúng cấu trúc so sánh kép."
+      },
+      {
+        "id": "acl2-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Kéo từ trong ngân hàng từ vào các ô trống để hoàn thành câu (Chế độ dễ):",
+        "sentences": [
+          "The {0} the traffic, the more frustrated drivers become.",
+          "The more you practise, the {1} you become.",
+          "Please {2} {3} {4} your work.",
+          "The {5} you drive, the more dangerous it is.",
+          "I {6} {7} in Ha Noi when I was young."
+        ],
+        "blanks": [
+          "worse",
+          "better",
+          "go",
+          "on",
+          "with",
+          "faster",
+          "grew",
+          "up"
+        ],
+        "explanation": "worse = tồi tệ hơn, better = tốt hơn, go on with = tiếp tục, faster = nhanh hơn, grow up = lớn lên."
+      },
+      {
+        "id": "acl2-fib2",
+        "type": "fib",
+        "mode": "hard",
+        "question_text": "Tự điền từ thích hợp vào chỗ trống (không có từ gợi ý):",
+        "sentences": [
+          "The older I get, the {0} experienced I become.",
+          "We are running {1} {2} time, so we must hurry.",
+          "It's hard to keep {3} {4} the rapid changes in technology.",
+          "He wants to {5} {6} a new hobby like painting.",
+          "The more trees we plant, the {7} the air becomes."
+        ],
+        "blanks": [
+          "more",
+          "out",
+          "of",
+          "up",
+          "with",
+          "take",
+          "up",
+          "cleaner"
+        ],
+        "explanation": "the more experienced = càng nhiều kinh nghiệm, run out of = hết, keep up with = theo kịp, take up = bắt đầu, cleaner = sạch hơn."
       }
     ]
   }

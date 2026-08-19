@@ -1,200 +1,198 @@
 {
   "content": {
+    "practice_heading": "Thực hành bài tập tổng hợp",
+    "exercises_heading": "Tự luyện",
     "theory": {
-      "title": "A Closer Look 1: Vocabulary & Pronunciation",
+      "title": "A Closer Look 1 - Unit 10: Planet Earth",
       "sections": [
         {
-          "heading": "Vocabulary: Environmental Actions",
-          "content": "<table class='w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-green-100 dark:bg-green-900/30'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-bold'>Verb</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-bold'>Meaning</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-bold'>Example</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>combat</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>chống lại</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>We must combat climate change.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>tackle</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>giải quyết</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>We need to tackle pollution.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>conserve</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>bảo tồn</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>We should conserve water.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>prevent</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>ngăn chặn</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>We can prevent deforestation.</td></tr></tbody></table>"
-        },
-        {
-          "heading": "Pronunciation: Stress in words ending in -tion and -ic",
-          "content": "<p><strong>Quy tắc:</strong> Từ kết thúc bằng <strong>-tion</strong> có trọng âm rơi vào âm tiết liền trước. Từ kết thúc bằng <strong>-ic</strong> có trọng âm rơi vào âm tiết liền trước.</p><table class='w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-yellow-100 dark:bg-yellow-900/30'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Word</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Stress</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>pollution</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>pol<strong>LU</strong>tion</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>atmosphere</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>AT</strong>mosphere</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>scientific</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>scien<strong>TIF</strong>ic</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>climatic</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>cli<strong>MAT</strong>ic</td></tr></tbody></table>"
+          "heading": "Tóm tắt bài học A Closer Look 1",
+          "content": "\n      <div class='bg-blue-50 dark:bg-blue-900/20 border border-blue-200 dark:border-blue-700 p-4 rounded-xl mb-4 text-sm leading-relaxed'>\n        <p class='font-bold text-blue-800 dark:text-blue-300 mb-1'>📌 Tổng quan bài học A Closer Look 1 - Unit 10: Planet Earth</p>\n        <p>Học sinh ôn luyện kiến thức trọng tâm về từ vựng, ngữ pháp và kỹ năng bám sát Sách giáo khoa Tiếng Anh 9 Global Success.</p>\n      </div>\n    \n    <div class='fib-block mt-6 bg-blue-50 dark:bg-blue-900/20 border border-blue-200 dark:border-blue-700 rounded-xl p-5'>\n      <p class='font-bold text-blue-800 dark:text-blue-300 mb-3'>📝 Luyện tập trong khung xanh: Điền từ vào chỗ trống</p>\n      <div class='space-y-2 text-sm'>\n        <p>1. The destruction of forests leads to severe loss of <input class='fib-input w-36 px-2 py-1 border-2 border-gray-300 dark:border-gray-600 rounded text-center mx-1 font-medium' data-ans='biodiversity'>.</p><p>2. Tigers and pandas are protected because they are <input class='fib-input w-44 px-2 py-1 border-2 border-gray-300 dark:border-gray-600 rounded text-center mx-1 font-medium' data-ans='endangered species'>.</p>\n      </div>\n      <button class='fib-check mt-4 bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-2 px-5 rounded-lg shadow transition-all'>Kiểm tra đáp án</button>\n      <div class='fib-feedback mt-3'></div>\n    </div>\n  "
         }
       ]
     },
     "practice": [
       {
-        "type": "mcq",
-        "question": "Which word means 'chống lại' (to fight against)?",
-        "options": [
-          "conserve",
-          "combat",
-          "tackle",
-          "prevent"
-        ],
-        "correct": 1,
-        "explanation": "Combat = chống lại (ví dụ: combat climate change - chống biến đổi khí hậu)."
+        "type": "reading",
+        "title": "Reading Comprehension Task",
+        "text": "Planet Earth is home to millions of plant and animal species living in balanced ecosystems. Forests, oceans, and wetlands provide essential clean air, fresh water, and natural resources. However, human activities such as deforestation, industrial pollution, and over-hunting threaten global biodiversity. Severe consequences like climate change and extreme weather events are becoming more frequent. Protecting endangered species and establishing national conservation parks are vital steps to safeguard our planet for future generations."
       },
       {
-        "type": "mcq",
-        "question": "The word 'scientific' has stress on which syllable?",
-        "options": [
-          "First",
-          "Second",
-          "Third"
+        "q": "What is the natural environment in which an animal lives called?",
+        "opts": [
+          "habitat",
+          "accent",
+          "itinerary",
+          "counsellor"
         ],
-        "correct": 2,
-        "explanation": "Scientific → scien<strong>TIF</strong>ic, trọng âm rơi vào âm tiết thứ ba."
+        "c": 0,
+        "exp": "habitat = môi trường sống tự nhiên."
       },
       {
-        "type": "mcq",
-        "question": "'Tackle' means _____ in Vietnamese.",
-        "options": [
-          "gây ra",
-          "giải quyết",
-          "bảo tồn",
-          "ngăn chặn"
+        "q": "Species that are at risk of disappearing forever are _____ species.",
+        "opts": [
+          "endangered",
+          "official",
+          "bilingual",
+          "bare"
         ],
-        "correct": 1,
-        "explanation": "Tackle = giải quyết (We need to tackle pollution - Chúng ta cần giải quyết ô nhiễm)."
+        "c": 0,
+        "exp": "endangered species = loài có nguy cơ tuyệt chủng."
       },
       {
-        "type": "mcq",
-        "question": "Words ending in '-ic' usually have stress on which syllable?",
-        "options": [
-          "the first",
-          "the one before -ic",
-          "the last",
-          "the second"
+        "q": "The Earth is the planet on _____ we live.",
+        "opts": [
+          "which",
+          "where",
+          "whom",
+          "whose"
         ],
-        "correct": 1,
-        "explanation": "Từ kết thúc bằng -ic có trọng âm rơi vào âm tiết liền trước -ic."
+        "c": 0,
+        "exp": "Giới từ + which: 'on which we live'."
       },
       {
-        "type": "mcq",
-        "question": "'Prevent' is closest in meaning to _____.",
-        "options": [
-          "cause",
-          "allow",
-          "stop from happening",
-          "encourage"
+        "q": "Reforestation helps stop _____ and soil erosion.",
+        "opts": [
+          "deforestation",
+          "bilingualism",
+          "accent",
+          "itinerary"
         ],
-        "correct": 2,
-        "explanation": "Prevent = ngăn chặn, ngăn không cho xảy ra."
+        "c": 0,
+        "exp": "deforestation = nạn phá rừng."
       },
       {
-        "type": "mcq",
-        "question": "The word 'atmosphere' has stress on which syllable?",
-        "options": [
-          "First",
-          "Second",
-          "Third"
+        "q": "The scientist for _____ I worked is an environmental expert.",
+        "opts": [
+          "whom",
+          "which",
+          "where",
+          "whose"
         ],
-        "correct": 0,
-        "explanation": "Atmosphere → <strong>AT</strong>mosphere, trọng âm rơi vào âm tiết thứ nhất."
+        "c": 0,
+        "exp": "Giới từ 'for' + whom (chỉ người)."
       },
       {
-        "type": "mcq",
-        "question": "'Converse' is closest in meaning to _____.",
-        "options": [
-          "waste and destroy",
-          "protect and save",
-          "pollute and damage",
-          "ignore and neglect"
+        "q": "Rationing water and electricity helps reduce our carbon _____.",
+        "opts": [
+          "footprint",
+          "habitat",
+          "priority",
+          "eco-tour"
         ],
-        "correct": 1,
-        "explanation": "Converse = bảo tồn (We should converse water - Chúng ta nên bảo tồn nước)."
+        "c": 0,
+        "exp": "carbon footprint = dấu chân cacbon."
       },
       {
-        "type": "mcq",
-        "question": "Which word is an action to 'ngăn chặn' deforestation?",
-        "options": [
-          "combat",
-          "prevent",
-          "tackle",
-          "converse"
+        "q": "Marine _____ are severely polluted by plastic waste.",
+        "opts": [
+          "ecosystems",
+          "thatched houses",
+          "trams",
+          "suburbs"
         ],
-        "correct": 1,
-        "explanation": "Prevent = ngăn chặn (We can prevent deforestation)."
+        "c": 0,
+        "exp": "ecosystems = các hệ sinh thái."
       },
       {
-        "type": "mcq",
-        "question": "The word 'climatic' has stress on the _____ syllable.",
-        "options": [
-          "first",
-          "second",
-          "third"
+        "q": "We must increase efforts for wildlife _____.",
+        "opts": [
+          "conservation",
+          "anxiety",
+          "delay",
+          "gap"
         ],
-        "correct": 1,
-        "explanation": "Climatic → cli<strong>MAT</strong>ic, trọng âm rơi vào âm tiết thứ hai."
+        "c": 0,
+        "exp": "conservation = sự bảo tồn."
       },
       {
-        "type": "mcq",
-        "question": "We need to _____ the problem of plastic pollution in oceans.",
-        "options": [
-          "tackle",
-          "ignore",
-          "create",
-          "increase"
+        "q": "Global _____ is causing sea levels to rise.",
+        "opts": [
+          "warming",
+          "feet",
+          "tongue",
+          "canyon"
         ],
-        "correct": 0,
-        "explanation": "Tackle the problem = giải quyết vấn đề (rác thải nhựa ở đại dương)."
-      }
-    ],
-    "exercises": [
-      {
-        "id": "p5-mcq1",
-        "type": "mcq",
-        "question": "Which word means 'chống lại'?",
-        "options": [
-          "conserve",
-          "combat",
-          "tackle",
-          "prevent"
-        ],
-        "correct": 1,
-        "explanation": "Combat = chống lại."
+        "c": 0,
+        "exp": "Global warming = sự nóng lên toàn cầu."
       },
       {
-        "id": "p5-mcq2",
-        "type": "mcq",
-        "question": "The word 'pollution' has stress on which syllable?",
-        "options": [
-          "First",
-          "Second",
-          "Third"
+        "q": "The national park in _____ rare birds live is strictly protected.",
+        "opts": [
+          "which",
+          "where",
+          "who",
+          "whose"
         ],
-        "correct": 1,
-        "explanation": "pollution → pol<strong>LU</strong>tion, trọng âm rơi vào âm tiết thứ hai."
+        "c": 0,
+        "exp": "in which = nơi mà."
       },
       {
-        "id": "p5-mcq3",
-        "type": "mcq",
-        "question": "Which word means 'giải quyết'?",
-        "options": [
-          "combat",
-          "tackle",
-          "conserve",
-          "recycle"
+        "q": "Which of the following cause environmental pollution? (Select 2 correct answers)",
+        "opts": [
+          "Industrial emissions",
+          "Reforestation",
+          "Plastic waste",
+          "Using solar energy"
         ],
-        "correct": 1,
-        "explanation": "Tackle = giải quyết."
+        "c": [
+          0,
+          2
+        ],
+        "exp": "Khí thải công nghiệp và rác thải nhựa gây ô nhiễm môi trường."
       },
       {
-        "id": "p5-mcq4",
-        "type": "mcq",
-        "question": "The word 'climatic' has stress on which syllable?",
-        "options": [
-          "First",
-          "Second",
-          "Third"
+        "q": "Which prepositions can go directly before 'which' in relative clauses? (Select 2 correct answers)",
+        "opts": [
+          "in",
+          "that",
+          "on",
+          "who"
         ],
-        "correct": 1,
-        "explanation": "climatic → cli<strong>MAT</strong>ic, trọng âm rơi vào âm tiết thứ hai."
+        "c": [
+          0,
+          2
+        ],
+        "exp": "in which, on which là dạng giới từ + đại từ quan hệ hợp lệ."
       },
       {
-        "id": "p5-mcq5",
-        "type": "mcq",
-        "question": "'Converse' is closest in meaning to _____.",
-        "options": [
-          "waste",
-          "destroy",
-          "protect and save",
-          "pollute"
+        "type": "matching",
+        "question": "Ghép từ vựng tiếng Anh (bên trái) với nghĩa tiếng Việt tương ứng (bên phải):",
+        "pairs": [
+          {
+            "left": "biodiversity",
+            "right": "đa dạng sinh học"
+          },
+          {
+            "left": "ecosystem",
+            "right": "hệ sinh thái"
+          },
+          {
+            "left": "habitat",
+            "right": "môi trường sống"
+          },
+          {
+            "left": "endangered species",
+            "right": "loài bị đe dọa tuyệt chủng"
+          },
+          {
+            "left": "global warming",
+            "right": "sự nóng lên toàn cầu"
+          }
         ],
-        "correct": 2,
-        "explanation": "Converse = bảo tồn, gần nghĩa với protect and save."
+        "explanation": "Ghép đúng cặp từ vựng theo chủ đề bài học."
+      },
+      {
+        "type": "fill_in_blank",
+        "question": "Cutting down trees destroys natural _____. (habitats/accents)",
+        "answer": "habitats",
+        "explanation": "habitats = môi trường sống."
+      },
+      {
+        "type": "fill_in_blank",
+        "question": "We need forest _____ to save wild animals. (conservation/priority)",
+        "answer": "conservation",
+        "explanation": "conservation = bảo tồn."
       }
     ]
   }

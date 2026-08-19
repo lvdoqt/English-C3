@@ -1,5 +1,7 @@
 {
   "content": {
+    "practice_heading": "Thực hành trắc nghiệm",
+    "exercises_heading": "Tự luyện",
     "theory": {
       "title": "Communication - Everyday English",
       "sections": [
@@ -96,6 +98,33 @@
         "options": ["What is your favourite place of interest?", "How old are you?", "What is your job?", "Where do you work?"],
         "correct": 0,
         "explanation": "'What is your favourite place of interest?' là câu hỏi phù hợp về địa điểm yêu thích."
+      },
+      {
+        "type": "matching",
+        "question": "Ghép cách nhờ giúp đỡ (bên trái) với cách đáp lại phù hợp (bên phải):",
+        "pairs": [
+          {
+            "left": "Do you mind carrying this for me?",
+            "right": "Not at all."
+          },
+          {
+            "left": "Could you show me the way?",
+            "right": "Sure."
+          },
+          {
+            "left": "Can you lend me your pen?",
+            "right": "Of course."
+          },
+          {
+            "left": "Would you mind helping me?",
+            "right": "No problem."
+          },
+          {
+            "left": "Could you wait a moment?",
+            "right": "I'm afraid I can't."
+          }
+        ],
+        "explanation": "Ghép đúng cách nhờ giúp đỡ với cách đáp lại lịch sự tương ứng."
       }
     ],
     "exercises": [
@@ -150,6 +179,55 @@
         ],
         "correct": 2,
         "explanation": "Mira goes to Sydney Opera House twice a month."
+      },
+      {
+        "id": "comm-match1",
+        "type": "matching",
+        "question": "Ghép địa điểm (bên trái) với thông tin tương ứng (bên phải) dựa vào bài nghe:",
+        "pairs": [
+          {
+            "left": "Binh's place of interest",
+            "right": "Nguyen Hue Pedestrian Street"
+          },
+          {
+            "left": "Distance from Binh's house",
+            "right": "2 km"
+          },
+          {
+            "left": "How often Binh goes",
+            "right": "every Sunday"
+          },
+          {
+            "left": "Mira's place of interest",
+            "right": "Sydney Opera House"
+          },
+          {
+            "left": "Distance from Mira's house",
+            "right": "5 km"
+          }
+        ],
+        "explanation": "Ghép đúng thông tin về các địa điểm yêu thích trong bài nghe."
+      },
+      {
+        "id": "comm-fib1",
+        "type": "fib",
+        "mode": "hard",
+        "question_text": "Tự điền từ thích hợp vào chỗ trống về cách nhờ giúp đỡ và đáp lại (không có từ gợi ý):",
+        "sentences": [
+          "Do you {0} carrying this suitcase for me?",
+          "Could you show me {1} to open this gate?",
+          "Would you {2} helping me carry these boxes?",
+          "Binh goes to Nguyen Hue Pedestrian Street every {3}.",
+          "The Sydney Opera House is {4} km from Mira's house."
+        ],
+        "blanks": [
+          "mind",
+          "how",
+          "mind",
+          "Sunday",
+          "5"
+        ],
+        "explanation": "Do/Would you mind + V-ing = Bạn có phiền làm gì không, how to open = cách mở, every Sunday = mỗi chủ nhật, 5 km."
       }
     ]
   }

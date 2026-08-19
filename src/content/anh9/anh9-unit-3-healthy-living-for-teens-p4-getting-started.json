@@ -1,159 +1,198 @@
 {
   "content": {
+    "practice_heading": "Thực hành ngay",
+    "exercises_heading": "Tự luyện",
     "theory": {
       "title": "Getting Started - Healthy Living for Teens",
       "sections": [
         {
           "heading": "1. Listen and Read",
-          "content": "<p><strong>Dialogue:</strong></p><p><em>Minh: Hi, Lan. You look so energetic today!</em></p><p><em>Lan: Thanks, Minh! I've been following a healthy routine for a month now.</em></p><p><em>Minh: Really? What changes have you made?</em></p><p><em>Lan: Well, I wake up early and do yoga for 30 minutes. Then I have a balanced breakfast with fruits and whole grains.</em></p><p><em>Minh: That sounds great! I usually skip breakfast because I'm always in a rush.</em></p><p><em>Lan: You shouldn't do that. If you skip breakfast, you may feel tired and unable to focus in class.</em></p><p><em>Minh: I know. I also eat a lot of junk food and drink soft drinks. My mum keeps telling me to change my habits.</em></p><p><em>Lan: If you want to be healthy, you should eat more vegetables and drink at least 2 litres of water a day.</em></p><p><em>Minh: That's good advice. I'll try to change my lifestyle. What else do you do?</em></p><p><em>Lan: I also make sure I get at least 8 hours of sleep. If you don't get enough sleep, you can't concentrate well.</em></p><p><em>Minh: That makes sense. Thanks, Lan! You've inspired me to live healthier.</em></p>"
+          "content": "<p><strong>Dialogue: A healthy routine</strong></p><p><em>Minh: Hi, Lan. You look so energetic today!</em></p><p><em>Lan: Thanks, Minh! I've been following a healthy routine for a month now.</em></p><p><em>Minh: Really? What changes have you made?</em></p><p><em>Lan: Well, I wake up early and do yoga for 30 minutes. Then I have a well-balanced breakfast with fruits and whole grains.</em></p><p><em>Minh: That sounds great! I usually skip breakfast because I'm always in a rush.</em></p><p><em>Lan: You shouldn't do that. If you skip breakfast, you may feel tired and unable to focus in class.</em></p><p><em>Minh: I know. I also eat a lot of junk food and stay up late playing video games. My mum keeps telling me to change my habits.</em></p><p><em>Lan: If you want to be healthy, you should eat more vegetables, drink at least 2 litres of water a day, and manage your time better.</em></p><p><em>Minh: That's good advice. If I feel stressed, what should I do?</em></p><p><em>Lan: You can talk to our school counsellor or do exercise to relax. You must make health your priority!</em></p><p><em>Minh: Thanks, Lan! You've inspired me to live healthier.</em></p>"
         },
         {
           "heading": "2. Vocabulary from the dialogue",
-          "content": "<div class='overflow-x-auto'><table class='min-w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-green-100 dark:bg-green-900/30'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Word / Phrase</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Phiên âm</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Nghĩa</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Ví dụ</th></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>energetic</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˌenəˈdʒetɪk/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>tràn đầy năng lượng</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>You look <strong>energetic</strong> today!</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>skip breakfast</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/skɪp ˈbrekfəst/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>bỏ bữa sáng</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Don't <strong>skip breakfast</strong>.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>balanced diet</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˈbælənst ˈdaɪət/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>chế độ ăn cân bằng</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Have a <strong>balanced diet</strong>.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>whole grains</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/həʊl ɡreɪnz/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>ngũ cốc nguyên hạt</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Eat more <strong>whole grains</strong>.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>junk food</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˈdʒʌŋk fuːd/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>đồ ăn vặt</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Limit <strong>junk food</strong>.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>concentrate</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˈkɒnsntreɪt/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>tập trung</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>I can't <strong>concentrate</strong>.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>inspire</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ɪnˈspaɪə(r)/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>truyền cảm hứng</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>You <strong>inspired</strong> me.</td></tr></tbody></table>"
+          "content": "<div class='overflow-x-auto'><table class='min-w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-emerald-100 dark:bg-emerald-900/30'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Word / Phrase</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Phiên âm</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Nghĩa</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Ví dụ</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>energetic</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˌenəˈdʒetɪk/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>tràn đầy năng lượng</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>You look <strong>energetic</strong> today!</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>well-balanced</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˌwel ˈbælənst/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>cân bằng hợp lý</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Have a <strong>well-balanced</strong> breakfast.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>stay up late</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/steɪ ʌp leɪt/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>thức khuya</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>I <strong>stay up late</strong> playing games.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>counsellor</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˈkaʊnsələ(r)/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>người tư vấn tâm lý</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Talk to our school <strong>counsellor</strong>.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>priority</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/praɪˈɒrəti/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>sự ưu tiên hàng đầu</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Make health your top <strong>priority</strong>.</td></tr></tbody></table></div>"
         },
         {
           "heading": "3. THIS UNIT INCLUDES",
-          "content": "<ul class='list-disc pl-5 space-y-2'><li><strong>Vocabulary:</strong> Health, food, exercise, mental health</li><li><strong>Grammar:</strong> Modal verbs in conditional sentences type 1</li><li><strong>Skills:</strong> Reading about healthy lifestyles, Listening about teen health, Speaking about giving advice, Writing a paragraph about healthy habits</li></ul>"
+          "content": "<ul class='list-disc pl-5 space-y-2'><li><strong>Vocabulary:</strong> Physical and mental health, healthy routines, stress management</li><li><strong>Grammar:</strong> Modal verbs in conditional sentences type 1 (can, must, should, may, might)</li><li><strong>Skills:</strong> Reading about teen stress, Speaking about health advice, Listening to counselling advice, Writing tips for healthy habits</li></ul>"
         }
       ]
     },
     "practice": [
       {
         "type": "mcq",
-        "question": "What routine has Lan been following?",
-        "options": ["a strict diet", "a healthy routine", "a study plan", "a sleep schedule"],
-        "correct": 1,
-        "explanation": "Lan has been following a healthy routine for a month."
-      },
-      {
-        "type": "mcq",
-        "question": "What does Lan do every morning?",
-        "options": ["skip breakfast", "do yoga", "play football", "drink coffee"],
-        "correct": 1,
-        "explanation": "Lan wakes up early and does yoga for 30 minutes."
-      },
-      {
-        "type": "mcq",
-        "question": "What happens if you skip breakfast according to Lan?",
-        "options": ["you have more energy", "you may feel tired and unable to focus", "you lose weight fast", "you become stronger"],
-        "correct": 1,
-        "explanation": "Lan said: 'If you skip breakfast, you may feel tired and unable to focus.'"
-      },
-      {
-        "type": "mcq",
-        "question": "What does Lan drink every day?",
-        "options": ["soft drinks", "at least 2 litres of water", "coffee", "energy drinks"],
-        "correct": 1,
-        "explanation": "Lan drinks at least 2 litres of water a day."
-      },
-      {
-        "type": "mcq",
-        "question": "Who eats a lot of junk food and drinks soft drinks?",
-        "options": ["Lan", "Minh", "Lan's mother", "the doctor"],
-        "correct": 1,
-        "explanation": "Minh eats junk food and drinks soft drinks."
-      },
-      {
-        "type": "mcq",
-        "question": "How many hours of sleep does Lan get?",
-        "options": ["6 hours", "at least 8 hours", "10 hours", "5 hours"],
-        "correct": 1,
-        "explanation": "Lan makes sure she gets at least 8 hours of sleep."
-      },
-      {
-        "type": "mcq",
-        "question": "The word 'whole grains' appears in Lan's breakfast. What are they?",
-        "options": ["ngũ cốc nguyên hạt", "bánh mì trắng", "thịt nguội", "phô mai"],
+        "question": "Why does Minh usually skip breakfast?",
+        "options": ["Because he is always in a rush.", "Because he dislikes food.", "Because he wants to lose weight.", "Because he wakes up late."],
         "correct": 0,
-        "explanation": "whole grains = ngũ cốc nguyên hạt."
+        "explanation": "Minh says: 'I usually skip breakfast because I'm always in a rush.'"
       },
       {
         "type": "mcq",
-        "question": "What is Minh's bad habit?",
-        "options": ["eating too much fruit", "skipping breakfast", "exercising too much", "drinking too much water"],
+        "question": "If Minh skips breakfast, what may happen?",
+        "options": ["He may feel energetic.", "He may feel tired and unable to focus.", "He will pass all exams.", "He gets stronger."],
         "correct": 1,
-        "explanation": "Minh usually skips breakfast because he's in a rush."
+        "explanation": "Lan says: 'If you skip breakfast, you may feel tired and unable to focus in class.'"
       },
       {
         "type": "mcq",
-        "question": "What does 'can't concentrate' mean?",
-        "options": ["không thể tập trung", "không thể ăn", "không thể ngủ", "không thể chạy"],
+        "question": "What bad habits does Minh have?",
+        "options": ["Doing yoga every morning", "Eating junk food and staying up late", "Drinking 2 litres of water daily", "Eating well-balanced meals"],
+        "correct": 1,
+        "explanation": "Minh mentions eating junk food and staying up late playing video games."
+      },
+      {
+        "type": "mcq",
+        "question": "Who does Lan suggest Minh talk to if he feels stressed?",
+        "options": ["The police officer", "The school counsellor", "The delivery person", "The artisan"],
+        "correct": 1,
+        "explanation": "Lan suggests talking to the school counsellor."
+      },
+      {
+        "type": "mcq",
+        "question": "How long has Lan been following her healthy routine?",
+        "options": ["For a week", "For a month", "For a year", "For two days"],
+        "correct": 1,
+        "explanation": "Lan says: 'I've been following a healthy routine for a month now.'"
+      },
+      {
+        "type": "mcq",
+        "question": "What activity does Lan do for 30 minutes every morning?",
+        "options": ["Yoga", "Running", "Swimming", "Cycling"],
         "correct": 0,
-        "explanation": "can't concentrate = không thể tập trung."
+        "explanation": "Lan says: 'I wake up early and do yoga for 30 minutes.'"
       },
       {
         "type": "mcq",
-        "question": "Minh's reaction at the end is _____.",
-        "options": ["he ignores Lan", "he is inspired to live healthier", "he feels angry", "he doesn't care"],
+        "question": "What does Lan eat for a well-balanced breakfast?",
+        "options": ["Junk food and soft drinks", "Fruits and whole grains", "Fast food", "Cakes and sweets"],
         "correct": 1,
-        "explanation": "Minh said: 'Thanks, Lan! You've inspired me to live healthier.'"
+        "explanation": "Lan says: 'I have a well-balanced breakfast with fruits and whole grains.'"
+      },
+      {
+        "type": "mcq",
+        "question": "How much water does Lan recommend drinking every day?",
+        "options": ["At least 1 litre", "At least 2 litres", "5 litres", "Half a litre"],
+        "correct": 1,
+        "explanation": "Lan says: 'drink at least 2 litres of water a day'."
+      },
+      {
+        "type": "mcq",
+        "question": "Who keeps telling Minh to change his bad habits?",
+        "options": ["His mum", "His teacher", "His doctor", "His friend"],
+        "correct": 0,
+        "explanation": "Minh says: 'My mum keeps telling me to change my habits.'"
+      },
+      {
+        "type": "mcq",
+        "question": "How does Minh feel after listening to Lan's advice?",
+        "options": ["He feels bored.", "He feels inspired to live healthier.", "He feels angry.", "He feels sad."],
+        "correct": 1,
+        "explanation": "Minh says: 'You've inspired me to live healthier.'"
       }
     ],
     "exercises": [
       {
-        "id": "gs-mcq1",
-        "type": "mcq",
-        "question": "What does Lan do every morning?",
-        "options": [
-          "She skips breakfast.",
-          "She does yoga for 30 minutes.",
-          "She drinks soft drinks.",
-          "She eats junk food."
-        ],
-        "correct": 1,
-        "explanation": "Lan said: 'I wake up early and do yoga for 30 minutes.'"
+        "id": "u3p4-reading1",
+        "type": "reading",
+        "passage": "Minh: Hi, Lan. You look so energetic today!\nLan: Thanks, Minh! I've been following a healthy routine for a month now.\nMinh: Really? What changes have you made?\nLan: Well, I wake up early and do yoga for 30 minutes. Then I have a well-balanced breakfast with fruits and whole grains.\nMinh: That sounds great! I usually skip breakfast because I'm always in a rush.\nLan: You shouldn't do that. If you skip breakfast, you may feel tired and unable to focus in class.\nMinh: I know. I also eat a lot of junk food and stay up late playing video games. My mum keeps telling me to change my habits.\nLan: If you want to be healthy, you should eat more vegetables, drink at least 2 litres of water a day, and manage your time better.\nMinh: That's good advice. If I feel stressed, what should I do?\nLan: You can talk to our school counsellor or do exercise to relax. You must make health your priority!\nMinh: Thanks, Lan! You've inspired me to live healthier.",
+        "questions": [
+          {
+            "question": "How long has Lan been following a healthy routine?",
+            "options": ["For a week", "For a month", "For a year", "For two days"],
+            "correct": 1,
+            "explanation": "Lan says: 'I've been following a healthy routine for a month now.'"
+          },
+          {
+            "question": "What does Lan do after waking up early?",
+            "options": ["She plays video games.", "She does yoga for 30 minutes.", "She goes to the cinema.", "She stays in bed."],
+            "correct": 1,
+            "explanation": "Lan says: 'I wake up early and do yoga for 30 minutes.'"
+          },
+          {
+            "question": "What does Lan have for breakfast?",
+            "options": ["Junk food and soft drinks", "Fruits and whole grains", "Instant noodles", "Sweets and cakes"],
+            "correct": 1,
+            "explanation": "Lan says: 'I have a well-balanced breakfast with fruits and whole grains.'"
+          },
+          {
+            "question": "According to Lan, how much water should someone drink a day?",
+            "options": ["At least 1 litre", "At least 2 litres", "5 litres", "Half a litre"],
+            "correct": 1,
+            "explanation": "Lan says: 'drink at least 2 litres of water a day'."
+          }
+        ]
       },
       {
-        "id": "gs-mcq2",
+        "id": "u3p4-mcq1",
         "type": "mcq",
-        "question": "What does Lan say about skipping breakfast?",
-        "options": [
-          "It's fine if you're in a rush.",
-          "You may feel tired and unable to focus.",
-          "It helps you lose weight.",
-          "It gives you more energy."
-        ],
-        "correct": 1,
-        "explanation": "Lan said: 'If you skip breakfast, you may feel tired and unable to focus in class.'"
+        "question": "Minh says he usually skips breakfast because he is always in a _____.",
+        "options": ["rush", "hurry", "delay", "workout"],
+        "correct": 0,
+        "explanation": "Minh says: 'because I'm always in a rush.'"
       },
       {
-        "id": "gs-mcq3",
+        "id": "u3p4-mcq2",
         "type": "mcq",
-        "question": "How much water does Lan recommend drinking daily?",
-        "options": [
-          "1 litre",
-          "2 litres",
-          "3 litres",
-          "4 litres"
-        ],
-        "correct": 1,
-        "explanation": "Lan said: 'drink at least 2 litres of water a day.'"
+        "question": "What does Lan call making health your most important goal?",
+        "options": ["Make health your priority", "Make health your workout", "Delay your health", "Skip your health"],
+        "correct": 0,
+        "explanation": "Lan says: 'You must make health your priority!'"
       },
       {
-        "id": "gs-mcq4",
-        "type": "mcq",
-        "question": "What does 'energetic' mean?",
-        "options": [
-          "tired",
-          "weak",
-          "full of energy",
-          "sad"
+        "id": "u3p4-match1",
+        "type": "matching",
+        "question": "Nối thói quen (bên trái) với tác động / Lời khuyên tương ứng (bên phải) dựa theo đoạn hội thoại:",
+        "pairs": [
+          { "left": "Doing yoga 30 minutes daily", "right": "Helps you feel energetic" },
+          { "left": "Skipping breakfast", "right": "Makes you feel tired and lose focus" },
+          { "left": "Eating junk food & staying up late", "right": "Unhealthy habits of Minh" },
+          { "left": "Drinking 2 litres of water daily", "right": "Good advice for daily body hydration" },
+          { "left": "Feeling stressed", "right": "Talk to the school counsellor or exercise" }
         ],
-        "correct": 2,
-        "explanation": "energetic = tràn đầy năng lượng"
+        "explanation": "Ghép đúng thói quen với tác động hoặc lời khuyên tương ứng."
       },
       {
-        "id": "gs-mcq5",
-        "type": "mcq",
-        "question": "What is Minh inspired to do?",
-        "options": [
-          "Skip more meals",
-          "Live healthier",
-          "Eat more junk food",
-          "Sleep less"
+        "id": "u3p4-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Kéo từ trong ngân hàng từ vào các ô trống theo nội dung bài đọc (Chế độ dễ):",
+        "sentences": [
+          "Lan looks very {0} because she follows a healthy routine.",
+          "Minh tends to {1} breakfast and stay up late.",
+          "Lan advises Minh to drink at least 2 litres of {2} a day.",
+          "If Minh feels stressed, he can talk to the school {3}.",
+          "You must make your health your top {4}."
         ],
-        "correct": 1,
-        "explanation": "Minh said: 'You've inspired me to live healthier.'"
+        "blanks": [
+          "energetic",
+          "skip",
+          "water",
+          "counsellor",
+          "priority"
+        ],
+        "explanation": "energetic = tràn đầy năng lượng, skip = bỏ, water = nước, counsellor = chuyên gia tư vấn, priority = sự ưu tiên."
+      },
+      {
+        "id": "u3p4-fib2",
+        "type": "fib",
+        "mode": "hard",
+        "question_text": "Tự điền từ thích hợp vào chỗ trống theo nội dung hội thoại (không có từ gợi ý):",
+        "sentences": [
+          "Lan does {0} for 30 minutes every morning.",
+          "Minh often stays up late playing video {1}.",
+          "If you skip breakfast, you may feel tired and unable to {2} in class.",
+          "You should eat a well-balanced breakfast with fruits and {3} grains.",
+          "Lan's advice has {4} Minh to live healthier."
+        ],
+        "blanks": [
+          "yoga",
+          "games",
+          "focus",
+          "whole",
+          "inspired"
+        ],
+        "explanation": "yoga = môn yoga, games = trò chơi, focus = tập trung, whole = nguyên hạt, inspired = truyền cảm hứng."
       }
     ]
   }

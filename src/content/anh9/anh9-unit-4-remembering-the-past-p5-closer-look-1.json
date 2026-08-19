@@ -1,172 +1,34 @@
 {
   "content": {
+    "practice_heading": "Luyện tập A Closer Look 1",
+    "exercises_heading": "Tự luyện",
     "theory": {
-      "title": "A Closer Look 1 - Vocabulary & Pronunciation",
+      "title": "A Closer Look 1 - Remembering the Past",
       "sections": [
         {
-          "heading": "1. Vocabulary: Remembering the Past",
-          "content": "<table class='w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-gray-100 dark:bg-gray-800'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Word</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Meaning</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Related to</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>memory</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>ký ức</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>past experiences</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>nostalgia</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>hoài niệm</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>longing for the past</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>heritage</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>di sản</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>cultural past</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>ancestor</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>tổ tiên</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>family history</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>generation</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>thế hệ</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>age groups in history</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>tradition</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>truyền thống</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>customs from the past</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>ancient</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>cổ đại</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>very old, from long ago</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>historic</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>có tính lịch sử</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>important in history</td></tr></tbody></table>"
+          "heading": "1. Vocabulary Focus: Past lifestyle & Heritage",
+          "content": "<ul class='list-disc pl-5 space-y-1 text-sm'><li><strong>physical work:</strong> lao động chân tay</li><li><strong>deep-seated habit:</strong> thói quen lâu đời, ăn sâu</li><li><strong>literacy rate:</strong> tỷ lệ biết chữ</li><li><strong>historic event:</strong> sự kiện lịch sử</li><li><strong>tradition:</strong> truyền thống</li></ul>"
         },
         {
-          "heading": "2. Word Formation: Nouns related to the past",
-          "content": "<table class='w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-gray-100 dark:bg-gray-800'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Verb</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Noun (person)</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Noun (abstract)</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Noun (event)</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>remember</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>—</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>memory</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>remembrance</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>celebrate</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>—</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>celebration</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>festival</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>commemorate</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>—</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>commemoration</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>memorial</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>preserve</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>preservationist</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>preservation</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>—</td></tr></tbody></table>"
-        },
-        {
-          "heading": "3. Pronunciation: Word Stress",
-          "content": "<p><strong>Quy tắc:</strong> Các từ kết thúc bằng <strong>-ion, -ic, -ity, -ial, -ian</strong> thường có trọng âm rơi vào âm tiết liền trước hậu tố.</p><table class='w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-gray-100 dark:bg-gray-800'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Word</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Stress</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>memory</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>ME</strong>mory</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>nostalgia</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>nos<strong>TAL</strong>gia</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>tradition</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>tra<strong>DI</strong>tion</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>heritage</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>HER</strong>itage</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>generation</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>gene<strong>RA</strong>tion</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>historic</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>his<strong>TOR</strong>ic</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>ancient</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>AN</strong>cient</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>commemoration</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>com memo <strong>RA</strong>tion</td></tr></tbody></table>"
+          "heading": "2. Pronunciation: Stress in words with -ion, -ic, -ity",
+          "content": "<div class='bg-amber-50 dark:bg-amber-900/20 p-4 rounded-xl text-sm space-y-2'><p><strong>-ion:</strong> tra.di.<strong>ti.on</strong> (trọng âm 2)</p><p><strong>-ic:</strong> his.to.<strong>ric</strong> (trọng âm 2)</p><p><strong>-ity:</strong> li.te.ra.<strong>ci.ty</strong> / lit.er.a.<strong>cy</strong> (trọng âm 1)</p></div>"
         }
       ]
     },
     "practice": [
       {
         "type": "mcq",
-        "question": "Which word has stress on the FIRST syllable?",
-        "options": ["tradition", "nostalgia", "memory", "historic"],
-        "correct": 2,
-        "explanation": "memory → ME-mory, trọng âm rơi vào âm tiết thứ nhất."
-      },
-      {
-        "type": "mcq",
-        "question": "Our cultural _____ includes traditions and customs from the past.",
-        "options": ["heritage", "memory", "youth", "future"],
+        "question": "Which word ends in -ion and has stress on the syllable right before it?",
+        "options": ["tradition", "historic", "bare", "preserve"],
         "correct": 0,
-        "explanation": "heritage = di sản."
+        "explanation": "tradition /trəˈdɪʃn/ có trọng âm ở âm dɪ ngay trước -tion."
       },
       {
         "type": "mcq",
-        "question": "The word 'nostalgia' has stress on which syllable?",
-        "options": ["First", "Second", "Third"],
-        "correct": 1,
-        "explanation": "nostalgia → nos-TAL-gia, trọng âm rơi vào âm tiết thứ hai."
-      },
-      {
-        "type": "mcq",
-        "question": "A _____ is a custom passed down through generations.",
-        "options": ["tradition", "memory", "feeling", "thought"],
+        "question": "Building temples and pagodas is a _____ practice in Vietnamese history.",
+        "options": ["historic", "bare", "physical", "delay"],
         "correct": 0,
-        "explanation": "tradition = truyền thống."
-      },
-      {
-        "type": "mcq",
-        "question": "The word 'ancient' means _____.",
-        "options": ["hiện đại", "cổ đại", "mới mẻ", "trẻ trung"],
-        "correct": 1,
-        "explanation": "ancient = cổ đại."
-      },
-      {
-        "type": "mcq",
-        "question": "The stress in 'generation' falls on which syllable?",
-        "options": ["First", "Second", "Third", "Fourth"],
-        "correct": 2,
-        "explanation": "generation → ge-ne-RA-tion, trọng âm rơi vào âm tiết thứ ba."
-      },
-      {
-        "type": "mcq",
-        "question": "A _____ is an object or building from the past that is historically important.",
-        "options": ["monument", "tradition", "memory", "feeling"],
-        "correct": 0,
-        "explanation": "monument = tượng đài, di tích."
-      },
-      {
-        "type": "mcq",
-        "question": "Which word means 'thuộc về lịch sử'?",
-        "options": ["historical", "ancient", "modern", "youthful"],
-        "correct": 0,
-        "explanation": "historical = thuộc về lịch sử."
-      },
-      {
-        "type": "mcq",
-        "question": "The stress rule for words ending in '-ion' is: stress falls on the syllable _____.",
-        "options": ["first", "before '-ion'", "last", "second"],
-        "correct": 1,
-        "explanation": "Words ending in -ion have stress on the syllable before -ion."
-      },
-      {
-        "type": "mcq",
-        "question": "A person who preserves history is called a _____.",
-        "options": ["preservationist", "teacher", "doctor", "engineer"],
-        "correct": 0,
-        "explanation": "preservationist = người bảo tồn."
-      }
-    ],
-    "exercises": [
-      {
-        "id": "acl1-mcq1",
-        "type": "mcq",
-        "question": "Which word has stress on the first syllable?",
-        "options": [
-          "tradition",
-          "nostalgia",
-          "memory",
-          "historic"
-        ],
-        "correct": 2,
-        "explanation": "memory → <strong>ME</strong>mory, trọng âm rơi vào âm tiết thứ nhất."
-      },
-      {
-        "id": "acl1-mcq2",
-        "type": "mcq",
-        "question": "A person who lived a long time ago in your family is your _____.",
-        "options": [
-          "descendant",
-          "ancestor",
-          "relative",
-          "parent"
-        ],
-        "correct": 1,
-        "explanation": "ancestor = tổ tiên."
-      },
-      {
-        "id": "acl1-mcq3",
-        "type": "mcq",
-        "question": "Our cultural _____ includes traditions, customs and historical sites.",
-        "options": [
-          "heritage",
-          "memory",
-          "youth",
-          "future"
-        ],
-        "correct": 0,
-        "explanation": "heritage = di sản."
-      },
-      {
-        "id": "acl1-mcq4",
-        "type": "mcq",
-        "question": "The word 'nostalgia' has stress on which syllable?",
-        "options": [
-          "First",
-          "Second",
-          "Third",
-          "Fourth"
-        ],
-        "correct": 1,
-        "explanation": "nostalgia → nos<strong>TAL</strong>gia, trọng âm rơi vào âm tiết thứ hai."
-      },
-      {
-        "id": "acl1-mcq5",
-        "type": "mcq",
-        "question": "Which word means 'very old, from a long time ago'?",
-        "options": [
-          "modern",
-          "ancient",
-          "recent",
-          "new"
-        ],
-        "correct": 1,
-        "explanation": "ancient = cổ đại."
-      },
-      {
-        "id": "acl1-mcq6",
-        "type": "mcq",
-        "question": "The stress in 'generation' falls on which syllable?",
-        "options": [
-          "First",
-          "Second",
-          "Third",
-          "Fourth"
-        ],
-        "correct": 2,
-        "explanation": "generation → gene<strong>RA</strong>tion, trọng âm rơi vào âm tiết thứ ba."
+        "explanation": "historic practice = tập tục có giá trị lịch sử."
       }
     ]
   }

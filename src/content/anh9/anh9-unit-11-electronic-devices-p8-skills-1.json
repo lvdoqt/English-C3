@@ -1,172 +1,198 @@
 {
   "content": {
+    "practice_heading": "Thực hành bài tập tổng hợp",
+    "exercises_heading": "Tự luyện",
     "theory": {
-      "title": "Skills 1 - Reading & Speaking",
+      "title": "Skills 1 - Unit 11: Electronic Devices",
       "sections": [
         {
-          "heading": "1. Reading: How Technology Has Changed Our Lives",
-          "content": "<p><strong>Pre-reading questions:</strong> How many electronic devices do you use every day? How have they changed your life?</p><p>Read the passage about the impact of technology on our daily lives.</p><div class='bg-gray-50 dark:bg-gray-800 p-4 rounded-xl border border-gray-200 dark:border-gray-700 my-3'><p><strong>HOW TECHNOLOGY HAS CHANGED OUR LIVES</strong></p><p>Technology has dramatically changed the way we live, work, and communicate. Fifty years ago, people had to write letters and wait days or weeks for a reply. Today, we can send an email or a text message and get an answer in seconds. Smartphones allow us to connect with anyone, anywhere, at any time.</p><p>Education has also been transformed. Students no longer need to carry heavy books. With a tablet or an e-reader, they can access thousands of books and online resources. Online classes and video conferencing tools like Zoom make it possible to learn from anywhere in the world.</p><p>In the workplace, computers and the internet have increased productivity. People can work from home using laptops and video calls. Cloud storage services allow teams to share documents and collaborate in real time.</p><p>However, technology also has some disadvantages. Many people spend too much time on their devices, which can lead to health issues like eye strain and lack of sleep. Experts advise limiting screen time and taking regular breaks. They also recommend turning off devices at least one hour before bedtime.</p></div>"
-        },
-        {
-          "heading": "2. Comprehension Questions",
-          "content": "<ol class='list-decimal pl-5 space-y-2'><li>How did people communicate fifty years ago? → <strong>They wrote letters and waited days or weeks for a reply.</strong></li><li>How have smartphones changed communication? → <strong>They allow us to connect with anyone, anywhere, at any time.</strong></li><li>What devices do students use to access online resources? → <strong>Tablets or e-readers.</strong></li><li>What health issues can too much screen time cause? → <strong>Eye strain and lack of sleep.</strong></li><li>What do experts recommend doing before bedtime? → <strong>Turning off devices at least one hour before bedtime.</strong></li></ol>"
-        },
-        {
-          "heading": "3. Speaking: Give a short presentation",
-          "content": "<p>Work in pairs. Give a short presentation (1-2 minutes) about an electronic device you recommend.</p><p><strong>Structure:</strong></p><ul class='list-disc pl-5 space-y-2'><li><strong>Introduction:</strong> Name of the device and what it is</li><li><strong>Features:</strong> Key features and specifications</li><li><strong>Benefits:</strong> Why you recommend it</li><li><strong>Conclusion:</strong> Who should buy it and why</li></ul><p><strong>Sample presentation:</strong></p><p><em>Today I'd like to recommend the <strong>iPad Air</strong>. It's a tablet with a 10.9-inch Liquid Retina display. It has a powerful M1 chip, which makes it fast and efficient. The battery lasts up to 10 hours. I recommend it because it's perfect for students. You can take notes, read textbooks, and watch lectures. It's also lightweight and portable. If you're a student looking for a versatile device, I suggest buying the iPad Air.</em></p>"
+          "heading": "Tóm tắt bài học Skills 1",
+          "content": "\n      <div class='bg-purple-50 dark:bg-purple-900/20 border border-purple-200 dark:border-purple-700 p-4 rounded-xl mb-4 text-sm leading-relaxed'>\n        <p class='font-bold text-purple-800 dark:text-purple-300 mb-1'>📌 Tổng quan bài học Skills 1 - Unit 11: Electronic Devices</p>\n        <p>Học sinh ôn luyện kiến thức trọng tâm về từ vựng, ngữ pháp và kỹ năng bám sát Sách giáo khoa Tiếng Anh 9 Global Success.</p>\n      </div>\n    \n    <div class='fib-block mt-6 bg-purple-50 dark:bg-purple-900/20 border border-purple-200 dark:border-purple-700 rounded-xl p-5'>\n      <p class='font-bold text-purple-800 dark:text-purple-300 mb-3'>📝 Luyện tập trong khung xanh: Điền từ vào chỗ trống</p>\n      <div class='space-y-2 text-sm'>\n        <p>1. Smartphones and laptops are popular <input class='fib-input w-36 px-2 py-1 border-2 border-gray-300 dark:border-gray-600 rounded text-center mx-1 font-medium' data-ans='smart devices'> used by students.</p><p>2. Voice assistants use <input class='fib-input w-44 px-2 py-1 border-2 border-gray-300 dark:border-gray-600 rounded text-center mx-1 font-medium' data-ans='artificial intelligence'> to answer questions.</p>\n      </div>\n      <button class='fib-check mt-4 bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-2 px-5 rounded-lg shadow transition-all'>Kiểm tra đáp án</button>\n      <div class='fib-feedback mt-3'></div>\n    </div>\n  "
         }
       ]
     },
     "practice": [
       {
-        "type": "mcq",
-        "question": "How did people communicate fifty years ago according to the passage?",
-        "options": ["By email", "By text messages", "By writing letters", "By video calls"],
-        "correct": 2,
-        "explanation": "People had to write letters and wait days or weeks for a reply."
+        "type": "reading",
+        "title": "Reading Comprehension Task",
+        "text": "Electronic devices such as laptops, tablets, and smartphones have transformed education. Today, lessons are interactive and personalized learning applications powered by Artificial Intelligence (AI) are used worldwide. Students can access online libraries, submit assignments digitally, and attend virtual classrooms from anywhere. However, experts remind students that screen time should be managed properly to prevent eye strain and maintain physical health."
       },
       {
-        "type": "mcq",
-        "question": "What devices do students use to access thousands of books?",
-        "options": ["Desktop computer", "Tablet or e-reader", "Smartwatch", "Speaker"],
-        "correct": 1,
-        "explanation": "With a tablet or an e-reader, students can access thousands of books."
-      },
-      {
-        "type": "mcq",
-        "question": "What health issues can too much screen time cause?",
-        "options": ["Headache and fever", "Eye strain and lack of sleep", "Back pain", "Allergies"],
-        "correct": 1,
-        "explanation": "Too much screen time can lead to eye strain and lack of sleep."
-      },
-      {
-        "type": "mcq",
-        "question": "What do experts recommend doing before bedtime?",
-        "options": ["Reading on a tablet", "Turning off devices at least one hour before", "Watching TV", "Playing video games"],
-        "correct": 1,
-        "explanation": "Experts recommend turning off devices at least one hour before bedtime."
-      },
-      {
-        "type": "mcq",
-        "question": "What does 'collaborate' mean in the passage?",
-        "options": ["To work together", "To compete", "To communicate", "To celebrate"],
-        "correct": 0,
-        "explanation": "Collaborate = cộng tác, làm việc cùng nhau."
-      },
-      {
-        "type": "mcq",
-        "question": "What allows people to work from home according to the passage?",
-        "options": ["Desktop computers", "Laptops and video calls", "Printed documents", "Landline phones"],
-        "correct": 1,
-        "explanation": "People can work from home using laptops and video calls."
-      },
-      {
-        "type": "mcq",
-        "question": "What is cloud storage used for?",
-        "options": ["Storing physical books", "Sharing documents and collaborating in real time", "Charging devices", "Printing documents"],
-        "correct": 1,
-        "explanation": "Cloud storage allows teams to share documents and collaborate in real time."
-      },
-      {
-        "type": "mcq",
-        "question": "What is a disadvantage of technology mentioned in the passage?",
-        "options": ["It is too expensive", "People spend too much time on their devices", "It is difficult to use", "It breaks easily"],
-        "correct": 1,
-        "explanation": "Many people spend too much time on their devices, causing health issues."
-      },
-      {
-        "type": "mcq",
-        "question": "In the speaking section, which device is recommended as a sample presentation?",
-        "options": ["Samsung Galaxy Tab", "iPad Air", "iPhone 15", "MacBook Pro"],
-        "correct": 1,
-        "explanation": "The sample presentation recommends the iPad Air."
-      },
-      {
-        "type": "mcq",
-        "question": "What is the first part of a presentation structure according to the lesson?",
-        "options": ["Features", "Benefits", "Introduction", "Conclusion"],
-        "correct": 2,
-        "explanation": "The first part is Introduction - name of the device and what it is."
-      }
-    ],
-    "exercises": [
-      {
-        "id": "sk1-mcq1",
-        "type": "mcq",
-        "question": "How did people communicate fifty years ago according to the passage?",
-        "options": [
-          "By email",
-          "By text messages",
-          "By writing letters",
-          "By video calls"
+        "q": "A software program designed for mobile phones is an _____.",
+        "opts": [
+          "application",
+          "accent",
+          "itinerary",
+          "habitat"
         ],
-        "correct": 2,
-        "explanation": "People had to write letters and wait days or weeks for a reply."
+        "c": 0,
+        "exp": "application (app) = ứng dụng."
       },
       {
-        "id": "sk1-mcq2",
-        "type": "mcq",
-        "question": "What device do students use to access thousands of books?",
-        "options": [
-          "Desktop computer",
-          "Tablet or e-reader",
-          "Smartwatch",
-          "Speaker"
+        "q": "Smartphones _____ by millions of people every day.",
+        "opts": [
+          "are used",
+          "use",
+          "were using",
+          "used"
         ],
-        "correct": 1,
-        "explanation": "With a tablet or an e-reader, they can access thousands of books."
+        "c": 0,
+        "exp": "Thì Hiện tại đơn bị động: 'are used'."
       },
       {
-        "id": "sk1-mcq3",
-        "type": "mcq",
-        "question": "What health issues can too much screen time cause?",
-        "options": [
-          "Headache and fever",
-          "Eye strain and lack of sleep",
-          "Back pain",
-          "Allergies"
+        "q": "Artificial _____ (AI) helps robots perform complex tasks.",
+        "opts": [
+          "Intelligence",
+          "Accent",
+          "Glacier",
+          "Priority"
         ],
-        "correct": 1,
-        "explanation": "Too much screen time can lead to eye strain and lack of sleep."
+        "c": 0,
+        "exp": "Artificial Intelligence = trí tuệ nhân tạo."
       },
       {
-        "id": "sk1-mcq4",
-        "type": "mcq",
-        "question": "What do experts recommend doing before bedtime?",
-        "options": [
-          "Reading on a tablet",
-          "Turning off devices",
-          "Watching TV",
-          "Playing video games"
+        "q": "The new laptop model _____ last month in Hanoi.",
+        "opts": [
+          "was launched",
+          "launched",
+          "is launching",
+          "was launching"
         ],
-        "correct": 1,
-        "explanation": "Experts recommend turning off devices at least one hour before bedtime."
+        "c": 0,
+        "exp": "Thì Quá khứ đơn bị động: 'was launched'."
       },
       {
-        "id": "sk1-mcq5",
-        "type": "mcq",
-        "question": "What does 'collaborate' mean in the passage?",
-        "options": [
-          "To work together",
-          "To compete",
-          "To communicate",
-          "To celebrate"
+        "q": "You should _____ the battery before going on a long journey.",
+        "opts": [
+          "recharge",
+          "destroy",
+          "skip",
+          "delay"
         ],
-        "correct": 0,
-        "explanation": "Collaborate = cộng tác, làm việc cùng nhau."
+        "c": 0,
+        "exp": "recharge = sạc lại pin."
       },
       {
-        "id": "sk1-mcq6",
-        "type": "mcq",
-        "question": "According to the passage, what allows people to work from home?",
-        "options": [
-          "Desktop computers",
-          "Laptops and video calls",
-          "Printed documents",
-          "Landline phones"
+        "q": "This smart watch can _____ your heart rate during workouts.",
+        "opts": [
+          "monitor",
+          "delay",
+          "skip",
+          "bare"
         ],
-        "correct": 1,
-        "explanation": "People can work from home using laptops and video calls."
+        "c": 0,
+        "exp": "monitor = theo dõi."
+      },
+      {
+        "q": "Many new technological devices _____ next year.",
+        "opts": [
+          "will be invented",
+          "invent",
+          "invented",
+          "are inventing"
+        ],
+        "c": 0,
+        "exp": "Tương lai đơn bị động: 'will be invented'."
+      },
+      {
+        "q": "Which feature allows you to unlock your phone using your face?",
+        "opts": [
+          "face recognition",
+          "bare feet",
+          "thatched house",
+          "counsellor"
+        ],
+        "c": 0,
+        "exp": "face recognition = nhận diện khuôn mặt."
+      },
+      {
+        "q": "These exercises _____ by all students before 5 p.m.",
+        "opts": [
+          "must be completed",
+          "must complete",
+          "completed",
+          "complete"
+        ],
+        "c": 0,
+        "exp": "Động từ khuyết thiếu bị động: 'must be completed'."
+      },
+      {
+        "q": "The touch screen is very responsive and easy to _____.",
+        "opts": [
+          "operate",
+          "delay",
+          "skip",
+          "anxious"
+        ],
+        "c": 0,
+        "exp": "operate = thao tác, vận hành."
+      },
+      {
+        "q": "Which of the following are electronic devices? (Select 2 correct answers)",
+        "opts": [
+          "Laptop",
+          "Thatched roof",
+          "Tablet",
+          "Bare feet"
+        ],
+        "c": [
+          0,
+          2
+        ],
+        "exp": "Laptop và Tablet là các thiết bị điện tử."
+      },
+      {
+        "q": "Which verb forms are used in Passive Voice? (Select 2 correct answers)",
+        "opts": [
+          "be + V3/ed",
+          "V-ing alone",
+          "modal + be + V3/ed",
+          "do + V-inf"
+        ],
+        "c": [
+          0,
+          2
+        ],
+        "exp": "Câu bị động có dạng be + V3/ed hoặc modal + be + V3/ed."
+      },
+      {
+        "type": "matching",
+        "question": "Ghép từ vựng tiếng Anh (bên trái) với nghĩa tiếng Việt tương ứng (bên phải):",
+        "pairs": [
+          {
+            "left": "smart device",
+            "right": "thiết bị thông minh"
+          },
+          {
+            "left": "artificial intelligence",
+            "right": "trí tuệ nhân tạo (AI)"
+          },
+          {
+            "left": "application",
+            "right": "ứng dụng phần mềm"
+          },
+          {
+            "left": "recharge",
+            "right": "sạc lại pin"
+          },
+          {
+            "left": "feature",
+            "right": "tính năng"
+          }
+        ],
+        "explanation": "Ghép đúng cặp từ vựng theo chủ đề bài học."
+      },
+      {
+        "type": "fill_in_blank",
+        "question": "Don't forget to _____ your phone battery. (recharge/skip)",
+        "answer": "recharge",
+        "explanation": "recharge = sạc pin."
+      },
+      {
+        "type": "fill_in_blank",
+        "question": "This educational _____ helps me learn vocabulary. (app/accent)",
+        "answer": "app",
+        "explanation": "app = ứng dụng."
       }
     ]
   }

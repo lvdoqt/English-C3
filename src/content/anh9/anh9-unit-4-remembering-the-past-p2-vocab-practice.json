@@ -1,155 +1,37 @@
 {
   "content": {
+    "practice_heading": "Luyện tập từ vựng Unit 4",
+    "exercises_heading": "Bài tập tự luyện",
     "theory": {
-      "title": "Luyện tập từ vựng Unit 4",
+      "title": "Luyện tập Từ vựng - Remembering the Past",
       "sections": [
         {
-          "heading": "Practice 1: Match the words with their meanings",
-          "content": "<p>Nối từ vựng với nghĩa tiếng Việt tương ứng.</p><div class='bg-yellow-50 dark:bg-yellow-900/20 border-l-4 border-yellow-400 p-4 rounded'><p class='text-sm'><strong>memory</strong> - ký ức<br><strong>recall</strong> - nhớ lại<br><strong>nostalgia</strong> - hoài niệm<br><strong>heritage</strong> - di sản<br><strong>ancestor</strong> - tổ tiên<br><strong>generation</strong> - thế hệ<br><strong>childhood</strong> - tuổi thơ<br><strong>independence</strong> - độc lập</p></div>"
-        },
-        {
-          "heading": "Practice 2: Complete the sentences",
-          "content": "<p>Điền từ thích hợp vào chỗ trống.</p><ol class='list-decimal pl-5 space-y-2'><li>I have happy __________ of my childhood in the countryside.</li><li>This old photo __________ me of my grandmother.</li><li>We must preserve our cultural __________ for future generations.</li><li>Viet Nam gained __________ in 1945 after many years of struggle.</li><li>She felt __________ when she saw her old school.</li></ol><p><strong>Đáp án:</strong> (1) memories, (2) reminds, (3) heritage, (4) independence, (5) nostalgia</p>"
+          "heading": "💡 Ôn tập từ vựng về quá khứ và truyền thống",
+          "content": "<div class='bg-amber-50 dark:bg-amber-900/20 border border-amber-200 dark:border-amber-700 p-4 rounded-xl mb-4 text-sm text-amber-800 dark:text-amber-300'><p><strong>Các từ/cụm từ cần nhớ:</strong> preserve (gìn giữ), heritage (di sản), bare feet (chân trần), physical work (lao động chân tay), literacy (sự biết chữ), memory (kỷ niệm), structure (cấu trúc/công trình cổ).</p></div>"
         }
       ]
     },
     "practice": [
       {
         "type": "mcq",
-        "question": "The opposite of 'remember' is _____.",
-        "options": ["recall", "forget", "remind", "miss"],
-        "correct": 1,
-        "explanation": "forget = quên, trái nghĩa với remember."
-      },
-      {
-        "type": "mcq",
-        "question": "A _____ is a set of people born around the same time.",
-        "options": ["heritage", "generation", "tradition", "memory"],
-        "correct": 1,
-        "explanation": "generation = thế hệ."
-      },
-      {
-        "type": "mcq",
-        "question": "We must preserve our cultural _____ for future generations.",
-        "options": ["heritage", "anxiety", "exercise", "pollution"],
+        "question": "Life in the past was hard because people had to rely mostly on manual and _____ work.",
+        "options": ["physical", "mental", "digital", "automatic"],
         "correct": 0,
-        "explanation": "heritage = di sản."
+        "explanation": "physical work = lao động chân tay."
       },
       {
         "type": "mcq",
-        "question": "Which word means 'rất cũ, từ rất lâu trước đây'?",
-        "options": ["modern", "ancient", "recent", "new"],
-        "correct": 1,
-        "explanation": "ancient = cổ đại."
-      },
-      {
-        "type": "mcq",
-        "question": "The phrase 'the past' means _____.",
-        "options": ["quá khứ", "hiện tại", "tương lai", "thời gian"],
+        "question": "The historic town was recognized as a National Cultural _____ site.",
+        "options": ["Heritage", "Nutrient", "Priority", "Counsellor"],
         "correct": 0,
-        "explanation": "the past = quá khứ."
+        "explanation": "Cultural Heritage = Di sản văn hóa."
       },
       {
         "type": "mcq",
-        "question": "She felt _____ when she saw her old school.",
-        "options": ["nostalgic", "angry", "hungry", "tired"],
+        "question": "My grandfather keeps many fond _____ of his youth in the countryside.",
+        "options": ["memories", "anxieties", "delays", "priorities"],
         "correct": 0,
-        "explanation": "nostalgic = nhớ, hoài niệm."
-      },
-      {
-        "type": "mcq",
-        "question": "A person who lived a long time ago in your family is your _____.",
-        "options": ["descendant", "ancestor", "relative", "parent"],
-        "correct": 1,
-        "explanation": "ancestor = tổ tiên."
-      },
-      {
-        "type": "mcq",
-        "question": "Viet Nam gained _____ in 1945.",
-        "options": ["heritage", "independence", "tradition", "memory"],
-        "correct": 1,
-        "explanation": "independence = độc lập."
-      },
-      {
-        "type": "mcq",
-        "question": "This old photo _____ me of my grandmother.",
-        "options": ["reminds", "regrets", "recalls", "forgets"],
-        "correct": 0,
-        "explanation": "remind sb of sth = gợi nhớ ai về điều gì."
-      },
-      {
-        "type": "mcq",
-        "question": "The word 'childhood' means _____.",
-        "options": ["tuổi thơ", "tuổi trẻ", "tuổi già", "tuổi trưởng thành"],
-        "correct": 0,
-        "explanation": "childhood = tuổi thơ."
-      }
-    ],
-    "exercises": [
-      {
-        "id": "vp-mcq1",
-        "type": "mcq",
-        "question": "The opposite of 'remember' is _____.",
-        "options": [
-          "recall",
-          "forget",
-          "remind",
-          "miss"
-        ],
-        "correct": 1,
-        "explanation": "forget = quên, trái nghĩa với remember."
-      },
-      {
-        "id": "vp-mcq2",
-        "type": "mcq",
-        "question": "'We learn about the past from books.' The word 'the past' means _____.",
-        "options": [
-          "quá khứ",
-          "hiện tại",
-          "tương lai",
-          "thời gian"
-        ],
-        "correct": 0,
-        "explanation": "the past = quá khứ."
-      },
-      {
-        "id": "vp-mcq3",
-        "type": "mcq",
-        "question": "A _____ is a set of people born around the same time.",
-        "options": [
-          "heritage",
-          "generation",
-          "tradition",
-          "memory"
-        ],
-        "correct": 1,
-        "explanation": "generation = thế hệ."
-      },
-      {
-        "id": "vp-mcq4",
-        "type": "mcq",
-        "question": "The word 'regret' means _____.",
-        "options": [
-          "vui mừng",
-          "hối tiếc",
-          "ngạc nhiên",
-          "tức giận"
-        ],
-        "correct": 1,
-        "explanation": "regret = hối tiếc."
-      },
-      {
-        "id": "vp-mcq5",
-        "type": "mcq",
-        "question": "Which phrase means 'in those days, at that time in the past'?",
-        "options": [
-          "in the future",
-          "at the moment",
-          "in the past",
-          "right now"
-        ],
-        "correct": 2,
-        "explanation": "in the past = trong quá khứ."
+        "explanation": "fond memories = những kỷ niệm đẹp."
       }
     ]
   }

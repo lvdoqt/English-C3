@@ -1,159 +1,198 @@
 {
   "content": {
+    "practice_heading": "Thực hành bài tập tổng hợp",
+    "exercises_heading": "Tự luyện",
     "theory": {
-      "title": "A Closer Look 2 - Grammar",
+      "title": "A Closer Look 2 - Unit 12: Career Choices",
       "sections": [
         {
-          "heading": "1. Adverb Clauses of Concession",
-          "content": "<p><strong>Cấu trúc:</strong> although/though/even though + clause, despite/in spite of + N/V-ing</p><p><strong>So sánh:</strong></p><ul class='list-disc pl-5 space-y-2'><li><strong>Although</strong> he is young, he is very talented. (although + clause)</li><li><strong>Despite</strong> being young, he is very talented. (despite + V-ing)</li><li><strong>In spite of</strong> his youth, he is very talented. (in spite of + N)</li></ul><div class='bg-yellow-50 dark:bg-yellow-900/20 p-3 rounded mt-3'><p class='font-semibold'>Lưu ý:</p><ul class='list-disc pl-5'><li>Sau although/though/even though là một mệnh đề (chủ ngữ + động từ)</li><li>Sau despite/in spite of là một danh từ hoặc V-ing</li></ul></div>"
-        },
-        {
-          "heading": "2. Adverb Clauses of Result",
-          "content": "<p><strong>Cấu trúc:</strong></p><ul class='list-disc pl-5 space-y-2'><li><strong>so + adj/adv + that:</strong> He is <strong>so</strong> talented <strong>that</strong> everyone admires him.</li><li><strong>such + (a/an) + adj + N + that:</strong> It was <strong>such</strong> a good opportunity <strong>that</strong> I couldn't refuse.</li></ul><div class='bg-yellow-50 dark:bg-yellow-900/20 p-3 rounded mt-3'><p class='font-semibold'>Phân biệt:</p><ul class='list-disc pl-5'><li>'so' + adj/adv (không có danh từ)</li><li>'such' + (a/an) + adj + N (có danh từ)</li></ul></div>"
-        },
-        {
-          "heading": "3. Adverb Clauses of Reason",
-          "content": "<p><strong>Cấu trúc:</strong></p><ul class='list-disc pl-5 space-y-2'><li><strong>because/since/as + clause:</strong> <strong>Because</strong> I love technology, I chose IT.</li><li><strong>because of/due to + N/V-ing:</strong> He succeeded <strong>because of</strong> his dedication.</li></ul><div class='bg-yellow-50 dark:bg-yellow-900/20 p-3 rounded mt-3'><p class='font-semibold'>Lưu ý:</p><ul class='list-disc pl-5'><li>Sau because/since/as là mệnh đề</li><li>Sau because of/due to là danh từ hoặc V-ing</li></ul></div>"
+          "heading": "Tóm tắt bài học A Closer Look 2",
+          "content": "\n      <div class='bg-amber-50 dark:bg-amber-900/20 border border-amber-200 dark:border-amber-700 p-4 rounded-xl mb-4 text-sm leading-relaxed'>\n        <p class='font-bold text-amber-800 dark:text-amber-300 mb-1'>📌 Tổng quan bài học A Closer Look 2 - Unit 12: Career Choices</p>\n        <p>Học sinh ôn luyện kiến thức trọng tâm về từ vựng, ngữ pháp và kỹ năng bám sát Sách giáo khoa Tiếng Anh 9 Global Success.</p>\n      </div>\n    \n    <div class='fib-block mt-6 bg-amber-50 dark:bg-amber-900/20 border border-amber-200 dark:border-amber-700 rounded-xl p-5'>\n      <p class='font-bold text-amber-800 dark:text-amber-300 mb-3'>📝 Luyện tập trong khung xanh: Điền từ vào chỗ trống</p>\n      <div class='space-y-2 text-sm'>\n        <p>1. Students should seek professional <input class='fib-input w-36 px-2 py-1 border-2 border-gray-300 dark:border-gray-600 rounded text-center mx-1 font-medium' data-ans='career guidance'> before applying to universities.</p><p>2. Following your personal <input class='fib-input w-28 px-2 py-1 border-2 border-gray-300 dark:border-gray-600 rounded text-center mx-1 font-medium' data-ans='passion'> makes work enjoyable.</p>\n      </div>\n      <button class='fib-check mt-4 bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-2 px-5 rounded-lg shadow transition-all'>Kiểm tra đáp án</button>\n      <div class='fib-feedback mt-3'></div>\n    </div>\n  "
         }
       ]
     },
     "practice": [
       {
-        "type": "mcq",
-        "question": "_____ he has no experience, he got the job.",
-        "options": ["Although", "Despite", "Because", "So"],
-        "correct": 0,
-        "explanation": "Although + clause (concession): 'Although he has no experience' — mặc dù không có kinh nghiệm."
+        "type": "reading",
+        "title": "Reading Comprehension Task",
+        "text": "Choosing a future career is one of the most important decisions for high school students. Career advisors suggest that students should analyze their personal interests, strengths, and passions before choosing a university or vocational training program. In the modern job market, technical qualifications alone are not enough; soft skills like teamwork, problem-solving, and adaptability are highly valued by employers."
       },
       {
-        "type": "mcq",
-        "question": "The job was _____ well-paid that many people applied.",
-        "options": ["so", "such", "very", "too"],
-        "correct": 0,
-        "explanation": "so + adj + that: so well-paid that = được trả lương cao đến nỗi."
-      },
-      {
-        "type": "mcq",
-        "question": "She got the job _____ her excellent qualifications.",
-        "options": ["because", "because of", "although", "despite"],
-        "correct": 1,
-        "explanation": "because of + N: because of her excellent qualifications = nhờ bằng cấp xuất sắc."
-      },
-      {
-        "type": "mcq",
-        "question": "_____ having a degree, she couldn't find a job.",
-        "options": ["Although", "Despite", "Because", "Since"],
-        "correct": 1,
-        "explanation": "Despite + V-ing: Despite having a degree = mặc dù có bằng cấp."
-      },
-      {
-        "type": "mcq",
-        "question": "He was _____ a talented candidate that the company hired him immediately.",
-        "options": ["so", "such", "very", "too"],
-        "correct": 1,
-        "explanation": "such + a/an + adj + N + that: such a talented candidate that."
-      },
-      {
-        "type": "mcq",
-        "question": "_____ the low salary, she loves her job.",
-        "options": ["Although", "Despite", "Because", "Since"],
-        "correct": 1,
-        "explanation": "Despite + N: Despite the low salary = mặc dù lương thấp."
-      },
-      {
-        "type": "mcq",
-        "question": "He studied _____ hard that he passed with flying colors.",
-        "options": ["so", "such", "very", "too"],
-        "correct": 0,
-        "explanation": "so + adv + that: so hard that = học chăm đến nỗi."
-      },
-      {
-        "type": "mcq",
-        "question": "_____ you are interested in technology, you should consider IT.",
-        "options": ["Although", "Despite", "Since", "So"],
-        "correct": 2,
-        "explanation": "Since + clause (reason): Since you are interested = bởi vì bạn quan tâm."
-      },
-      {
-        "type": "mcq",
-        "question": "It was _____ a great opportunity that I couldn't refuse it.",
-        "options": ["so", "such", "very", "too"],
-        "correct": 1,
-        "explanation": "such + a/an + adj + N + that: such a great opportunity that."
-      },
-      {
-        "type": "mcq",
-        "question": "_____ his hard work, he was promoted.",
-        "options": ["Because of", "Although", "Despite", "So"],
-        "correct": 0,
-        "explanation": "because of + N: Because of his hard work = nhờ làm việc chăm chỉ."
-      }
-    ],
-    "exercises": [
-      {
-        "id": "acl2-mcq1",
-        "type": "mcq",
-        "question": "_____ he has no experience, he got the job.",
-        "options": [
-          "Although",
-          "Despite",
-          "Because",
-          "So"
+        "q": "What is another word for job or profession?",
+        "opts": [
+          "occupation",
+          "accent",
+          "itinerary",
+          "habitat"
         ],
-        "correct": 0,
-        "explanation": "although + clause (concession)"
+        "c": 0,
+        "exp": "occupation = nghề nghiệp."
       },
       {
-        "id": "acl2-mcq2",
-        "type": "mcq",
-        "question": "The job was _____ well-paid that many people applied.",
-        "options": [
-          "so",
-          "such",
-          "very",
-          "too"
+        "q": "My father told me _____ hard to achieve my career goals.",
+        "opts": [
+          "to work",
+          "working",
+          "work",
+          "worked"
         ],
-        "correct": 0,
-        "explanation": "so + adj + that"
+        "c": 0,
+        "exp": "Reported command: 'told me to work'."
       },
       {
-        "id": "acl2-mcq3",
-        "type": "mcq",
-        "question": "She got the job _____ her excellent qualifications.",
-        "options": [
-          "because",
-          "because of",
-          "although",
-          "despite"
+        "q": "The teacher asked us _____ our homework on time.",
+        "opts": [
+          "to submit",
+          "submitting",
+          "submit",
+          "submitted"
         ],
-        "correct": 1,
-        "explanation": "because of + N"
+        "c": 0,
+        "exp": "Reported request: 'asked us to submit'."
       },
       {
-        "id": "acl2-mcq4",
-        "type": "mcq",
-        "question": "_____ having a degree, she couldn't find a job.",
-        "options": [
-          "Although",
-          "Despite",
-          "Because",
-          "Since"
+        "q": "A document detailing a job applicant's work history is a _____.",
+        "opts": [
+          "resume",
+          "canyon",
+          "thatched house",
+          "glacier"
         ],
-        "correct": 1,
-        "explanation": "despite + V-ing"
+        "c": 0,
+        "exp": "resume / CV = sơ yếu lý lịch."
       },
       {
-        "id": "acl2-mcq5",
-        "type": "mcq",
-        "question": "He was _____ a talented candidate that the company hired him immediately.",
-        "options": [
-          "so",
-          "such",
-          "very",
-          "too"
+        "q": "She said that she _____ to become a computer programmer.",
+        "opts": [
+          "wanted",
+          "wants",
+          "wanting",
+          "will want"
         ],
-        "correct": 1,
-        "explanation": "such + a + adj + N + that"
+        "c": 0,
+        "exp": "Reported statement: lùi 'wants' thành 'wanted'."
+      },
+      {
+        "q": "High academic _____ help you apply for competitive jobs.",
+        "opts": [
+          "qualifications",
+          "delays",
+          "obstacles",
+          "anxieties"
+        ],
+        "c": 0,
+        "exp": "qualifications = bằng cấp, trình độ."
+      },
+      {
+        "q": "The hiring manager asked the _____ about his work experience.",
+        "opts": [
+          "interviewee",
+          "counsellor",
+          "artisan",
+          "collector"
+        ],
+        "c": 0,
+        "exp": "interviewee = người dự phỏng vấn xin việc."
+      },
+      {
+        "q": "He said, 'I am preparing my resume.' ➜ He said that he _____ his resume.",
+        "opts": [
+          "was preparing",
+          "is preparing",
+          "prepares",
+          "has prepared"
+        ],
+        "c": 0,
+        "exp": "Lùi 'am preparing' ➜ 'was preparing'."
+      },
+      {
+        "q": "Working with enthusiasm comes from having a strong _____ for your job.",
+        "opts": [
+          "passion",
+          "delay",
+          "bare feet",
+          "accent"
+        ],
+        "c": 0,
+        "exp": "passion = niềm đam mê."
+      },
+      {
+        "q": "The advisor told the students _____ their time effectively.",
+        "opts": [
+          "to manage",
+          "managing",
+          "manage",
+          "managed"
+        ],
+        "c": 0,
+        "exp": "told someone to V."
+      },
+      {
+        "q": "Which of the following are job-related terms? (Select 2 correct answers)",
+        "opts": [
+          "Resume",
+          "Glacier",
+          "Qualification",
+          "Thatched roof"
+        ],
+        "c": [
+          0,
+          2
+        ],
+        "exp": "Resume (CV) và Qualification (trình độ) là các từ liên quan đến nghề nghiệp."
+      },
+      {
+        "q": "Which reporting verbs are commonly used for reported commands? (Select 2 correct answers)",
+        "opts": [
+          "tell / told",
+          "ask / asked",
+          "sing / sang",
+          "cook / cooked"
+        ],
+        "c": [
+          0,
+          1
+        ],
+        "exp": "Tường thuật câu mệnh lệnh dùng 'told someone to V' hoặc 'asked someone to V'."
+      },
+      {
+        "type": "matching",
+        "question": "Ghép từ vựng tiếng Anh (bên trái) với nghĩa tiếng Việt tương ứng (bên phải):",
+        "pairs": [
+          {
+            "left": "occupation",
+            "right": "nghề nghiệp"
+          },
+          {
+            "left": "career guidance",
+            "right": "tư vấn hướng nghiệp"
+          },
+          {
+            "left": "qualification",
+            "right": "bằng cấp, trình độ"
+          },
+          {
+            "left": "interviewee",
+            "right": "người được phỏng vấn"
+          },
+          {
+            "left": "resume",
+            "right": "sơ yếu lý lịch (CV)"
+          }
+        ],
+        "explanation": "Ghép đúng cặp từ vựng theo chủ đề bài học."
+      },
+      {
+        "type": "fill_in_blank",
+        "question": "Submit your _____ to the HR department. (resume/accent)",
+        "answer": "resume",
+        "explanation": "resume = hồ sơ xin việc."
+      },
+      {
+        "type": "fill_in_blank",
+        "question": "Choose an _____ that matches your interest. (occupation/canyon)",
+        "answer": "occupation",
+        "explanation": "occupation = nghề nghiệp."
       }
     ]
   }

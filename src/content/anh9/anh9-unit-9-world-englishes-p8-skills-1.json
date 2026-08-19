@@ -1,205 +1,198 @@
 {
   "content": {
+    "practice_heading": "Thực hành bài tập tổng hợp",
+    "exercises_heading": "Tự luyện",
     "theory": {
-      "title": "Skills 1 - Reading & Speaking",
+      "title": "Skills 1 - Unit 9: World Englishes",
       "sections": [
         {
-          "heading": "1. Reading: English Around the World",
-          "content": "<p><strong>Read the passage and answer the questions:</strong></p><div class='bg-gray-50 dark:bg-gray-800 p-4 rounded-lg'><p>English is spoken by approximately 1.5 billion people worldwide, making it the most widely used language in the world. However, only about 375 million people speak English as their first language (native speakers). The rest speak it as a second or foreign language.</p><p>English has many varieties around the world. British English, American English, and Australian English are well-known varieties. In addition, many countries in Asia and Africa have developed their own varieties, such as Indian English, Singapore English, and Nigerian English. Each variety has its own unique accent, vocabulary, and sometimes grammar.</p><p>Today, English serves as a global lingua franca in business, science, aviation, and the internet. It connects people from different cultures and helps them communicate with each other.</p></div><p><strong>Comprehension questions:</strong></p><ol class='list-decimal pl-5 space-y-2'><li>How many people speak English worldwide?</li><li>How many people speak English as their first language?</li><li>Name three well-known varieties of English.</li><li>What is the role of English in business and science?</li></ol>"
-        },
-        {
-          "heading": "2. Speaking: Discuss Language Learning",
-          "content": "<p><strong>Work in pairs. Discuss the following questions:</strong></p><ul class='list-disc pl-5 space-y-2'><li>Why is English important for you?</li><li>Which variety of English would you like to learn more about? Why?</li><li>What do you find easy/difficult about learning English?</li><li>How do you practice your English skills?</li></ul>"
+          "heading": "Tóm tắt bài học Skills 1",
+          "content": "\n      <div class='bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700 p-4 rounded-xl mb-4 text-sm leading-relaxed'>\n        <p class='font-bold text-emerald-800 dark:text-emerald-300 mb-1'>📌 Tổng quan bài học Skills 1 - Unit 9: World Englishes</p>\n        <p>Học sinh ôn luyện kiến thức trọng tâm về từ vựng, ngữ pháp và kỹ năng bám sát Sách giáo khoa Tiếng Anh 9 Global Success.</p>\n      </div>\n    \n    <div class='fib-block mt-6 bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700 rounded-xl p-5'>\n      <p class='font-bold text-emerald-800 dark:text-emerald-300 mb-3'>📝 Luyện tập trong khung xanh: Điền từ vào chỗ trống</p>\n      <div class='space-y-2 text-sm'>\n        <p>1. English is spoken as an <input class='fib-input w-36 px-2 py-1 border-2 border-gray-300 dark:border-gray-600 rounded text-center mx-1 font-medium' data-ans='official language'> in many international countries.</p><p>2. People who can speak two languages fluently are <input class='fib-input w-28 px-2 py-1 border-2 border-gray-300 dark:border-gray-600 rounded text-center mx-1 font-medium' data-ans='bilingual'>.</p>\n      </div>\n      <button class='fib-check mt-4 bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-2 px-5 rounded-lg shadow transition-all'>Kiểm tra đáp án</button>\n      <div class='fib-feedback mt-3'></div>\n    </div>\n  "
         }
       ]
     },
     "practice": [
       {
-        "type": "mcq",
-        "question": "Approximately how many people in the world speak English?",
-        "options": [
-          "375 million",
-          "1 billion",
-          "1.5 billion",
-          "2 billion"
-        ],
-        "correct": 2,
-        "explanation": "According to the passage, English is spoken by about 1.5 billion people worldwide."
+        "type": "reading",
+        "title": "Reading Comprehension Task",
+        "text": "English has become the most widely spoken language in the world. Today, more than 1.5 billion people speak English either as a first, second, or official language. In countries like Singapore, India, and Nigeria, English serves as a bridge for business and education. Different varieties of English have developed over time, including American English, British English, Australian English, and Singlish. Learning World Englishes helps students appreciate cultural diversity and communicate effectively across international borders."
       },
       {
-        "type": "mcq",
-        "question": "What percentage of English speakers are native speakers?",
-        "options": [
-          "About 25%",
-          "About 50%",
-          "About 75%",
-          "About 90%"
+        "q": "What is a language spoken as a native language by a person called?",
+        "opts": [
+          "second language",
+          "mother tongue",
+          "foreign language",
+          "accent"
         ],
-        "correct": 0,
-        "explanation": "375 million native out of 1.5 billion total = about 25%."
+        "c": 1,
+        "exp": "mother tongue = tiếng mẹ đẻ."
       },
       {
-        "type": "mcq",
-        "question": "Which of these is mentioned as an Asian variety of English?",
-        "options": [
-          "Scottish English",
-          "Nigerian English",
-          "Singapore English",
-          "Canadian English"
+        "q": "A person who can speak two languages fluently is _____.",
+        "opts": [
+          "monolingual",
+          "bilingual",
+          "trilingual",
+          "accented"
         ],
-        "correct": 2,
-        "explanation": "Singapore English is mentioned as a variety developed in Asia."
+        "c": 1,
+        "exp": "bilingual = song ngữ."
       },
       {
-        "type": "mcq",
-        "question": "English serves as a global _____ in business, science, and aviation.",
-        "options": [
-          "dialect",
+        "q": "The accent _____ he speaks with sounds like Australian English.",
+        "opts": [
+          "which",
+          "who",
+          "whom",
+          "whose"
+        ],
+        "c": 0,
+        "exp": "Mệnh đề quan hệ chỉ vật (accent) ➜ dùng 'which'."
+      },
+      {
+        "q": "Children often _____ new words naturally while playing with foreign friends.",
+        "opts": [
+          "pick up",
+          "look for",
+          "stay up",
+          "break down"
+        ],
+        "c": 0,
+        "exp": "pick up = học lỏm, tiếp thu tự nhiên."
+      },
+      {
+        "q": "English is an _____ language in India and Singapore.",
+        "opts": [
+          "official",
+          "informal",
+          "unofficial",
+          "ancient"
+        ],
+        "c": 0,
+        "exp": "official language = ngôn ngữ chính thức."
+      },
+      {
+        "q": "She has a very clear American _____.",
+        "opts": [
           "accent",
-          "lingua franca",
-          "mother tongue"
+          "canyon",
+          "thatched",
+          "counsellor"
         ],
-        "correct": 2,
-        "explanation": "English serves as a global lingua franca in many fields."
+        "c": 0,
+        "exp": "accent = giọng điệu."
       },
       {
-        "type": "mcq",
-        "question": "How many native English speakers are there approximately?",
-        "options": [
-          "375 million",
-          "500 million",
-          "750 million",
-          "1 billion"
+        "q": "The country _____ English is spoken as a first language includes the UK.",
+        "opts": [
+          "where",
+          "who",
+          "which",
+          "whose"
         ],
-        "correct": 0,
-        "explanation": "About 375 million people speak English as their first language."
+        "c": 0,
+        "exp": "Trạng từ quan hệ chỉ nơi chốn (The country) ➜ dùng 'where'."
       },
       {
-        "type": "mcq",
-        "question": "According to the passage, each variety of English has its own unique _____.",
-        "options": [
-          "alphabet",
-          "accent, vocabulary, and sometimes grammar",
-          "writing system",
-          "pronouns"
+        "q": "He speaks English so _____ that everyone thinks he is a native speaker.",
+        "opts": [
+          "fluently",
+          "badly",
+          "slowly",
+          "hardly"
         ],
-        "correct": 1,
-        "explanation": "Each variety has its own unique accent, vocabulary, and sometimes grammar."
+        "c": 0,
+        "exp": "fluently = trôi chảy."
       },
       {
-        "type": "mcq",
-        "question": "Why is English important according to the passage?",
-        "options": [
-          "It is the easiest language",
-          "It connects people from different cultures",
-          "It has simple grammar",
-          "Everyone speaks it perfectly"
+        "q": "There are many different _____ of English around the world.",
+        "opts": [
+          "varieties",
+          "obstacles",
+          "priorities",
+          "trams"
         ],
-        "correct": 1,
-        "explanation": "English connects people from different cultures and helps them communicate."
+        "c": 0,
+        "exp": "varieties = các biến thể."
       },
       {
-        "type": "mcq",
-        "question": "Which variety of English would you like to learn more about? This is a _____ question.",
-        "options": [
-          "reading comprehension",
-          "discussion",
-          "grammar",
-          "listening"
+        "q": "The teacher _____ teaches us English is from Canada.",
+        "opts": [
+          "who",
+          "which",
+          "where",
+          "whose"
         ],
-        "correct": 1,
-        "explanation": "Đây là câu hỏi thảo luận (discussion) trong phần Speaking."
+        "c": 0,
+        "exp": "who thay cho người làm chủ ngữ (The teacher)."
       },
       {
-        "type": "mcq",
-        "question": "The passage mentions that English is the most _____ used language in the world.",
-        "options": [
-          "widely",
-          "rarely",
-          "carefully",
-          "slowly"
+        "q": "Which of the following are varieties of English? (Select 2 correct answers)",
+        "opts": [
+          "British English",
+          "Spanish",
+          "American English",
+          "Japanese"
         ],
-        "correct": 0,
-        "explanation": "'widely used' = được sử dụng rộng rãi."
+        "c": [
+          0,
+          2
+        ],
+        "exp": "British English và American English là 2 biến thể tiếng Anh."
       },
       {
-        "type": "mcq",
-        "question": "What does 'English has many varieties' mean?",
-        "options": [
-          "English has many versions",
-          "English has different forms in different countries",
-          "English is hard to learn",
-          "English is only spoken in the UK"
+        "q": "Which relative pronouns can be used for people? (Select 2 correct answers)",
+        "opts": [
+          "who",
+          "which",
+          "that",
+          "where"
         ],
-        "correct": 1,
-        "explanation": "English có nhiều biến thể khác nhau ở các quốc gia khác nhau."
-      }
-    ],
-    "exercises": [
-      {
-        "id": "sk1-mcq1",
-        "type": "mcq",
-        "question": "Approximately how many people speak English worldwide?",
-        "options": [
-          "375 million",
-          "1 billion",
-          "1.5 billion",
-          "2 billion"
+        "c": [
+          0,
+          2
         ],
-        "correct": 2,
-        "explanation": "According to the passage, English is spoken by about 1.5 billion people worldwide."
+        "exp": "Who và That có thể dùng thay thế cho người."
       },
       {
-        "id": "sk1-mcq2",
-        "type": "mcq",
-        "question": "English serves as a global _____ in business and science.",
-        "options": [
-          "dialect",
-          "accent",
-          "lingua franca",
-          "first language"
+        "type": "matching",
+        "question": "Ghép từ vựng tiếng Anh (bên trái) với nghĩa tiếng Việt tương ứng (bên phải):",
+        "pairs": [
+          {
+            "left": "mother tongue",
+            "right": "tiếng mẹ đẻ"
+          },
+          {
+            "left": "official language",
+            "right": "ngôn ngữ chính thức"
+          },
+          {
+            "left": "bilingual",
+            "right": "song ngữ"
+          },
+          {
+            "left": "accent",
+            "right": "giọng điệu"
+          },
+          {
+            "left": "pick up",
+            "right": "học lỏm tự nhiên"
+          }
         ],
-        "correct": 2,
-        "explanation": "English serves as a global lingua franca in business, science, aviation, and the internet."
+        "explanation": "Ghép đúng cặp từ vựng theo chủ đề bài học."
       },
       {
-        "id": "sk1-mcq3",
-        "type": "mcq",
-        "question": "Which of the following is mentioned as an Asian variety of English?",
-        "options": [
-          "Scottish English",
-          "Nigerian English",
-          "Singapore English",
-          "Canadian English"
-        ],
-        "correct": 2,
-        "explanation": "Singapore English is mentioned as a variety developed in Asia."
+        "type": "fill_in_blank",
+        "question": "She speaks English with an Australian _____. (accent/mother)",
+        "answer": "accent",
+        "explanation": "Australian accent = giọng Anh-Úc."
       },
       {
-        "id": "sk1-mcq4",
-        "type": "mcq",
-        "question": "How many native English speakers are there approximately?",
-        "options": [
-          "375 million",
-          "1.5 billion",
-          "500 million",
-          "750 million"
-        ],
-        "correct": 0,
-        "explanation": "About 375 million people speak English as their first language."
-      },
-      {
-        "id": "sk1-mcq5",
-        "type": "mcq",
-        "question": "The passage suggests that English _____.",
-        "options": [
-          "is only spoken in the UK and US",
-          "connects people from different cultures",
-          "is becoming less popular",
-          "has only one standard form"
-        ],
-        "correct": 1,
-        "explanation": "The passage says English 'connects people from different cultures and helps them communicate.'"
+        "type": "fill_in_blank",
+        "question": "Vietnamese is my _____ tongue. (mother/official)",
+        "answer": "mother",
+        "explanation": "mother tongue = tiếng mẹ đẻ."
       }
     ]
   }

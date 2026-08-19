@@ -1,5 +1,7 @@
 {
   "content": {
+    "practice_heading": "Thực hành trắc nghiệm",
+    "exercises_heading": "Tự luyện",
     "theory": {
       "title": "Luyện tập từ vựng Unit 2",
       "sections": [
@@ -87,6 +89,45 @@
         "options": ["First", "Second", "Third", "Fourth"],
         "correct": 2,
         "explanation": "entertainment → en-ter-TAIN-ment, trọng âm rơi vào âm tiết thứ ba."
+      },
+      {
+        "type": "matching",
+        "question": "Ghép từ vựng tiếng Anh (bên trái) với nghĩa tiếng Việt tương ứng (bên phải):",
+        "pairs": [
+          {
+            "left": "skyscraper",
+            "right": "nhà chọc trời"
+          },
+          {
+            "left": "shopping mall",
+            "right": "trung tâm thương mại"
+          },
+          {
+            "left": "traffic jam",
+            "right": "kẹt xe"
+          },
+          {
+            "left": "air pollution",
+            "right": "ô nhiễm không khí"
+          },
+          {
+            "left": "overcrowding",
+            "right": "quá đông đúc"
+          },
+          {
+            "left": "convenient",
+            "right": "thuận tiện"
+          },
+          {
+            "left": "get around",
+            "right": "đi lại, di chuyển"
+          },
+          {
+            "left": "deal with",
+            "right": "giải quyết"
+          }
+        ],
+        "explanation": "Ghép đúng nghĩa giữa từ vựng tiếng Anh về city life và nghĩa tiếng Việt."
       }
     ],
     "exercises": [
@@ -153,6 +194,82 @@
         ],
         "correct": 2,
         "explanation": "Job opportunities (cơ hội việc làm) is an advantage of city life."
+      },
+      {
+        "id": "vp-match1",
+        "type": "matching",
+        "question": "Nối nghĩa tiếng Việt (bên trái) với từ vựng tiếng Anh tương ứng (bên phải):",
+        "pairs": [
+          {
+            "left": "cơ sở hạ tầng",
+            "right": "infrastructure"
+          },
+          {
+            "left": "hết, cạn kiệt",
+            "right": "run out of"
+          },
+          {
+            "left": "theo kịp",
+            "right": "keep up with"
+          },
+          {
+            "left": "thành lập",
+            "right": "set up"
+          },
+          {
+            "left": "cơ hội việc làm",
+            "right": "job opportunities"
+          },
+          {
+            "left": "chăm sóc sức khỏe",
+            "right": "healthcare"
+          }
+        ],
+        "explanation": "Ghép đúng nghĩa của từng từ vựng và cụm động từ Unit 2."
+      },
+      {
+        "id": "vp-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Kéo từ trong ngân hàng từ vào các ô trống (Chế độ dễ):",
+        "sentences": [
+          "A {0} is a very tall building in a city.",
+          "{1} is the system of buses, trains, etc. for people to travel.",
+          "{2} from traffic and factories affects our health.",
+          "It's easy to {3} {4} in the city by metro or bus.",
+          "We must {5} {6} traffic jams before they get worse."
+        ],
+        "blanks": [
+          "skyscraper",
+          "Public transport",
+          "Air pollution",
+          "get",
+          "around",
+          "deal",
+          "with"
+        ],
+        "explanation": "skyscraper = nhà chọc trời, public transport = phương tiện công cộng, air pollution = ô nhiễm không khí, get around = đi lại, deal with = giải quyết."
+      },
+      {
+        "id": "vp-fib2",
+        "type": "fib",
+        "mode": "hard",
+        "question_text": "Tự điền từ vựng thích hợp vào chỗ trống (không có từ gợi ý):",
+        "sentences": [
+          "Traffic {0} waste a lot of time during rush hours.",
+          "The {1} of living in big cities is getting higher and higher.",
+          "Factories and vehicles release harmful gases that cause air {2}.",
+          "The city needs better {3} such as roads, bridges and metro lines.",
+          "Young people move to cities to find more job {4}."
+        ],
+        "blanks": [
+          "jams",
+          "cost",
+          "pollution",
+          "infrastructure",
+          "opportunities"
+        ],
+        "explanation": "traffic jams = kẹt xe, cost of living = chi phí sinh hoạt, air pollution = ô nhiễm không khí, infrastructure = cơ sở hạ tầng, job opportunities = cơ hội việc làm."
       }
     ]
   }

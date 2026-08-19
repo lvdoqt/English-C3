@@ -1,155 +1,198 @@
 {
   "content": {
+    "practice_heading": "Thực hành bài tập tổng hợp",
+    "exercises_heading": "Tự luyện",
     "theory": {
-      "title": "Looking Back - Review",
+      "title": "Looking Back - Unit 12: Career Choices",
       "sections": [
         {
-          "heading": "1. Vocabulary Review",
-          "content": "<p><strong>Careers:</strong> doctor, engineer, lawyer, nurse, pilot, chef, programmer, accountant, designer, manager</p><p><strong>Skills:</strong> communication, teamwork, leadership, problem-solving, creativity</p><p><strong>Education & Work:</strong> degree, diploma, certificate, salary, promotion, internship, work experience</p>"
-        },
-        {
-          "heading": "2. Grammar Review",
-          "content": "<table class='w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-blue-100 dark:bg-blue-900/30'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Type</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Structure</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Example</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Concession</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>although + clause</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Although he is young, he is talented.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Concession</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>despite + N/V-ing</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Despite being young, he is talented.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Result</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>so + adj/adv + that</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>He is so smart that he can solve problems.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Result</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>such + (a/an) + adj + N + that</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>It was such a good opportunity that I took it.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Reason</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>because/since/as + clause</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>I chose this career because I love it.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Reason</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>because of/due to + N/V-ing</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>He succeeded because of hard work.</td></tr></tbody></table>"
+          "heading": "Tóm tắt bài học Looking Back",
+          "content": "\n      <div class='bg-amber-50 dark:bg-amber-900/20 border border-amber-200 dark:border-amber-700 p-4 rounded-xl mb-4 text-sm leading-relaxed'>\n        <p class='font-bold text-amber-800 dark:text-amber-300 mb-1'>📌 Tổng quan bài học Looking Back - Unit 12: Career Choices</p>\n        <p>Học sinh ôn luyện kiến thức trọng tâm về từ vựng, ngữ pháp và kỹ năng bám sát Sách giáo khoa Tiếng Anh 9 Global Success.</p>\n      </div>\n    \n    <div class='fib-block mt-6 bg-amber-50 dark:bg-amber-900/20 border border-amber-200 dark:border-amber-700 rounded-xl p-5'>\n      <p class='font-bold text-amber-800 dark:text-amber-300 mb-3'>📝 Luyện tập trong khung xanh: Điền từ vào chỗ trống</p>\n      <div class='space-y-2 text-sm'>\n        <p>1. Students should seek professional <input class='fib-input w-36 px-2 py-1 border-2 border-gray-300 dark:border-gray-600 rounded text-center mx-1 font-medium' data-ans='career guidance'> before applying to universities.</p><p>2. Following your personal <input class='fib-input w-28 px-2 py-1 border-2 border-gray-300 dark:border-gray-600 rounded text-center mx-1 font-medium' data-ans='passion'> makes work enjoyable.</p>\n      </div>\n      <button class='fib-check mt-4 bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-2 px-5 rounded-lg shadow transition-all'>Kiểm tra đáp án</button>\n      <div class='fib-feedback mt-3'></div>\n    </div>\n  "
         }
       ]
     },
     "practice": [
       {
-        "type": "mcq",
-        "question": "A person who writes computer programs is a _____.",
-        "options": ["designer", "programmer", "manager", "accountant"],
-        "correct": 1,
-        "explanation": "programmer = lập trình viên."
+        "type": "reading",
+        "title": "Reading Comprehension Task",
+        "text": "Choosing a future career is one of the most important decisions for high school students. Career advisors suggest that students should analyze their personal interests, strengths, and passions before choosing a university or vocational training program. In the modern job market, technical qualifications alone are not enough; soft skills like teamwork, problem-solving, and adaptability are highly valued by employers."
       },
       {
-        "type": "mcq",
-        "question": "_____ he was tired, he finished his work.",
-        "options": ["Although", "Despite", "Because", "So"],
-        "correct": 0,
-        "explanation": "although + clause (concession): mặc dù anh ấy mệt."
-      },
-      {
-        "type": "mcq",
-        "question": "The exam was _____ difficult that many students failed.",
-        "options": ["so", "such", "very", "too"],
-        "correct": 0,
-        "explanation": "so + adj + that: so difficult that = khó đến nỗi."
-      },
-      {
-        "type": "mcq",
-        "question": "He got the job _____ his impressive interview.",
-        "options": ["because", "because of", "although", "despite"],
-        "correct": 1,
-        "explanation": "because of + N: because of his impressive interview = nhờ buổi phỏng vấn ấn tượng."
-      },
-      {
-        "type": "mcq",
-        "question": "A moving to a higher position with more pay is a _____.",
-        "options": ["salary", "promotion", "degree", "certificate"],
-        "correct": 1,
-        "explanation": "promotion = thăng chức."
-      },
-      {
-        "type": "mcq",
-        "question": "Which skill means 'sáng tạo' in English?",
-        "options": ["Creativity", "Teamwork", "Leadership", "Punctuality"],
-        "correct": 0,
-        "explanation": "Creativity = sáng tạo."
-      },
-      {
-        "type": "mcq",
-        "question": "_____ he was talented, he didn't get the job.",
-        "options": ["Although", "Despite", "Because", "So"],
-        "correct": 0,
-        "explanation": "Although + clause: Although he was talented = mặc dù anh ấy tài năng."
-      },
-      {
-        "type": "mcq",
-        "question": "Which word is NOT a job title?",
-        "options": ["Doctor", "Engineer", "Teamwork", "Pilot"],
-        "correct": 2,
-        "explanation": "Teamwork is a skill, not a job (teamwork là kỹ năng, không phải nghề nghiệp)."
-      },
-      {
-        "type": "mcq",
-        "question": "What does 'internship' mean?",
-        "options": ["Thực tập", "Lương", "Bằng cấp", "Phỏng vấn"],
-        "correct": 0,
-        "explanation": "internship = thực tập."
-      },
-      {
-        "type": "mcq",
-        "question": "Complete: 'I chose this career _____ I love working with children.'",
-        "options": ["although", "because", "despite", "so"],
-        "correct": 1,
-        "explanation": "because + clause (reason): because I love working with children."
-      }
-    ],
-    "exercises": [
-      {
-        "id": "lb-mcq1",
-        "type": "mcq",
-        "question": "A person who writes computer programs is a _____.",
-        "options": [
-          "designer",
-          "programmer",
-          "manager",
-          "accountant"
+        "q": "What is another word for job or profession?",
+        "opts": [
+          "occupation",
+          "accent",
+          "itinerary",
+          "habitat"
         ],
-        "correct": 1,
-        "explanation": "programmer = lập trình viên."
+        "c": 0,
+        "exp": "occupation = nghề nghiệp."
       },
       {
-        "id": "lb-mcq2",
-        "type": "mcq",
-        "question": "_____ he was tired, he finished his work.",
-        "options": [
-          "Although",
-          "Despite",
-          "Because",
-          "So"
+        "q": "My father told me _____ hard to achieve my career goals.",
+        "opts": [
+          "to work",
+          "working",
+          "work",
+          "worked"
         ],
-        "correct": 0,
-        "explanation": "although + clause (concession)"
+        "c": 0,
+        "exp": "Reported command: 'told me to work'."
       },
       {
-        "id": "lb-mcq3",
-        "type": "mcq",
-        "question": "The exam was _____ difficult that many students failed.",
-        "options": [
-          "so",
-          "such",
-          "very",
-          "too"
+        "q": "The teacher asked us _____ our homework on time.",
+        "opts": [
+          "to submit",
+          "submitting",
+          "submit",
+          "submitted"
         ],
-        "correct": 0,
-        "explanation": "so + adj + that"
+        "c": 0,
+        "exp": "Reported request: 'asked us to submit'."
       },
       {
-        "id": "lb-mcq4",
-        "type": "mcq",
-        "question": "He got the job _____ his impressive interview.",
-        "options": [
-          "because",
-          "because of",
-          "although",
-          "despite"
+        "q": "A document detailing a job applicant's work history is a _____.",
+        "opts": [
+          "resume",
+          "canyon",
+          "thatched house",
+          "glacier"
         ],
-        "correct": 1,
-        "explanation": "because of + N"
+        "c": 0,
+        "exp": "resume / CV = sơ yếu lý lịch."
       },
       {
-        "id": "lb-mcq5",
-        "type": "mcq",
-        "question": "A moving to a higher position with more pay is a _____.",
-        "options": [
-          "salary",
-          "promotion",
-          "degree",
-          "certificate"
+        "q": "She said that she _____ to become a computer programmer.",
+        "opts": [
+          "wanted",
+          "wants",
+          "wanting",
+          "will want"
         ],
-        "correct": 1,
-        "explanation": "promotion = thăng chức."
+        "c": 0,
+        "exp": "Reported statement: lùi 'wants' thành 'wanted'."
+      },
+      {
+        "q": "High academic _____ help you apply for competitive jobs.",
+        "opts": [
+          "qualifications",
+          "delays",
+          "obstacles",
+          "anxieties"
+        ],
+        "c": 0,
+        "exp": "qualifications = bằng cấp, trình độ."
+      },
+      {
+        "q": "The hiring manager asked the _____ about his work experience.",
+        "opts": [
+          "interviewee",
+          "counsellor",
+          "artisan",
+          "collector"
+        ],
+        "c": 0,
+        "exp": "interviewee = người dự phỏng vấn xin việc."
+      },
+      {
+        "q": "He said, 'I am preparing my resume.' ➜ He said that he _____ his resume.",
+        "opts": [
+          "was preparing",
+          "is preparing",
+          "prepares",
+          "has prepared"
+        ],
+        "c": 0,
+        "exp": "Lùi 'am preparing' ➜ 'was preparing'."
+      },
+      {
+        "q": "Working with enthusiasm comes from having a strong _____ for your job.",
+        "opts": [
+          "passion",
+          "delay",
+          "bare feet",
+          "accent"
+        ],
+        "c": 0,
+        "exp": "passion = niềm đam mê."
+      },
+      {
+        "q": "The advisor told the students _____ their time effectively.",
+        "opts": [
+          "to manage",
+          "managing",
+          "manage",
+          "managed"
+        ],
+        "c": 0,
+        "exp": "told someone to V."
+      },
+      {
+        "q": "Which of the following are job-related terms? (Select 2 correct answers)",
+        "opts": [
+          "Resume",
+          "Glacier",
+          "Qualification",
+          "Thatched roof"
+        ],
+        "c": [
+          0,
+          2
+        ],
+        "exp": "Resume (CV) và Qualification (trình độ) là các từ liên quan đến nghề nghiệp."
+      },
+      {
+        "q": "Which reporting verbs are commonly used for reported commands? (Select 2 correct answers)",
+        "opts": [
+          "tell / told",
+          "ask / asked",
+          "sing / sang",
+          "cook / cooked"
+        ],
+        "c": [
+          0,
+          1
+        ],
+        "exp": "Tường thuật câu mệnh lệnh dùng 'told someone to V' hoặc 'asked someone to V'."
+      },
+      {
+        "type": "matching",
+        "question": "Ghép từ vựng tiếng Anh (bên trái) với nghĩa tiếng Việt tương ứng (bên phải):",
+        "pairs": [
+          {
+            "left": "occupation",
+            "right": "nghề nghiệp"
+          },
+          {
+            "left": "career guidance",
+            "right": "tư vấn hướng nghiệp"
+          },
+          {
+            "left": "qualification",
+            "right": "bằng cấp, trình độ"
+          },
+          {
+            "left": "interviewee",
+            "right": "người được phỏng vấn"
+          },
+          {
+            "left": "resume",
+            "right": "sơ yếu lý lịch (CV)"
+          }
+        ],
+        "explanation": "Ghép đúng cặp từ vựng theo chủ đề bài học."
+      },
+      {
+        "type": "fill_in_blank",
+        "question": "Submit your _____ to the HR department. (resume/accent)",
+        "answer": "resume",
+        "explanation": "resume = hồ sơ xin việc."
+      },
+      {
+        "type": "fill_in_blank",
+        "question": "Choose an _____ that matches your interest. (occupation/canyon)",
+        "answer": "occupation",
+        "explanation": "occupation = nghề nghiệp."
       }
     ]
   }

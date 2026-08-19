@@ -1,179 +1,198 @@
 {
   "content": {
+    "practice_heading": "Thực hành bài tập tổng hợp",
+    "exercises_heading": "Tự luyện",
     "theory": {
-      "title": "Getting Started: Planet Earth",
+      "title": "Getting Started - Unit 10: Planet Earth",
       "sections": [
         {
-          "heading": "1. Listen and Read",
-          "content": "<div class='bg-gray-50 dark:bg-gray-800 p-6 rounded-xl'><p class='font-bold text-lg mb-4'>Dialogue: Talking About Environmental Issues</p><div class='space-y-3'><p><strong class='text-blue-600'>Mai:</strong> Have you seen the news about climate change? It's alarming!</p><p><strong class='text-green-600'>Nam:</strong> Yes, I have. The Earth, which is our home, is in danger. Temperatures are rising every year.</p><p><strong class='text-blue-600'>Mai:</strong> That's because of pollution and deforestation. We need to do something!</p><p><strong class='text-green-600'>Nam:</strong> I agree. My school, which is part of the Green Club, is organizing a tree-planting event this weekend.</p><p><strong class='text-blue-600'>Mai:</strong> That sounds great! I'll join. Planting trees, which helps reduce CO2, is one of the best ways to protect the environment.</p><p><strong class='text-green-600'>Nam:</strong> Absolutely. Let's work together to save our planet, which is facing serious challenges.</p></div></div>"
-        },
-        {
-          "heading": "2. Key Vocabulary from the Dialogue",
-          "content": "<table class='w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-blue-100 dark:bg-blue-900/30'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-bold'>Word/Phrase</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-bold'>Meaning</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>alarming</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>đáng báo động</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>in danger</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>đang gặp nguy hiểm</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Green Club</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Câu lạc bộ Xanh</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>tree-planting</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>trồng cây</td></tr></tbody></table>"
+          "heading": "Tóm tắt bài học Getting Started",
+          "content": "\n      <div class='bg-blue-50 dark:bg-blue-900/20 border border-blue-200 dark:border-blue-700 p-4 rounded-xl mb-4 text-sm leading-relaxed'>\n        <p class='font-bold text-blue-800 dark:text-blue-300 mb-1'>📌 Tổng quan bài học Getting Started - Unit 10: Planet Earth</p>\n        <p>Học sinh ôn luyện kiến thức trọng tâm về từ vựng, ngữ pháp và kỹ năng bám sát Sách giáo khoa Tiếng Anh 9 Global Success.</p>\n      </div>\n    \n    <div class='fib-block mt-6 bg-blue-50 dark:bg-blue-900/20 border border-blue-200 dark:border-blue-700 rounded-xl p-5'>\n      <p class='font-bold text-blue-800 dark:text-blue-300 mb-3'>📝 Luyện tập trong khung xanh: Điền từ vào chỗ trống</p>\n      <div class='space-y-2 text-sm'>\n        <p>1. The destruction of forests leads to severe loss of <input class='fib-input w-36 px-2 py-1 border-2 border-gray-300 dark:border-gray-600 rounded text-center mx-1 font-medium' data-ans='biodiversity'>.</p><p>2. Tigers and pandas are protected because they are <input class='fib-input w-44 px-2 py-1 border-2 border-gray-300 dark:border-gray-600 rounded text-center mx-1 font-medium' data-ans='endangered species'>.</p>\n      </div>\n      <button class='fib-check mt-4 bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-2 px-5 rounded-lg shadow transition-all'>Kiểm tra đáp án</button>\n      <div class='fib-feedback mt-3'></div>\n    </div>\n  "
         }
       ]
     },
     "practice": [
       {
-        "type": "mcq",
-        "question": "What is Mai and Nam's conversation mainly about?",
-        "options": [
-          "sports and music",
-          "climate change and environmental issues",
-          "school subjects",
-          "travel destinations"
-        ],
-        "correct": 1,
-        "explanation": "They discuss climate change, pollution, deforestation, and tree-planting."
+        "type": "reading",
+        "title": "Reading Comprehension Task",
+        "text": "Planet Earth is home to millions of plant and animal species living in balanced ecosystems. Forests, oceans, and wetlands provide essential clean air, fresh water, and natural resources. However, human activities such as deforestation, industrial pollution, and over-hunting threaten global biodiversity. Severe consequences like climate change and extreme weather events are becoming more frequent. Protecting endangered species and establishing national conservation parks are vital steps to safeguard our planet for future generations."
       },
       {
-        "type": "mcq",
-        "question": "The word 'alarming' is closest in meaning to _____.",
-        "options": [
-          "comforting",
-          "worrying",
-          "boring",
-          "exciting"
+        "q": "What is the natural environment in which an animal lives called?",
+        "opts": [
+          "habitat",
+          "accent",
+          "itinerary",
+          "counsellor"
         ],
-        "correct": 1,
-        "explanation": "Alarming = đáng báo động, gây lo lắng."
+        "c": 0,
+        "exp": "habitat = môi trường sống tự nhiên."
       },
       {
-        "type": "mcq",
-        "question": "What is Nam's school organizing?",
-        "options": [
-          "a music concert",
-          "a tree-planting event",
-          "a sports day",
-          "a science fair"
+        "q": "Species that are at risk of disappearing forever are _____ species.",
+        "opts": [
+          "endangered",
+          "official",
+          "bilingual",
+          "bare"
         ],
-        "correct": 1,
-        "explanation": "Nam says: 'My school is organizing a tree-planting event this weekend.'"
+        "c": 0,
+        "exp": "endangered species = loài có nguy cơ tuyệt chủng."
       },
       {
-        "type": "mcq",
-        "question": "What does 'in danger' mean in Vietnamese?",
-        "options": [
-          "an toàn",
-          "đang gặp nguy hiểm",
-          "phát triển",
-          "bình thường"
+        "q": "The Earth is the planet on _____ we live.",
+        "opts": [
+          "which",
+          "where",
+          "whom",
+          "whose"
         ],
-        "correct": 1,
-        "explanation": "In danger = đang gặp nguy hiểm (the Earth is in danger)."
+        "c": 0,
+        "exp": "Giới từ + which: 'on which we live'."
       },
       {
-        "type": "mcq",
-        "question": "According to Mai, planting trees helps _____.",
-        "options": [
-          "increase CO2",
-          "reduce CO2",
-          "produce plastic",
-          "destroy forests"
+        "q": "Reforestation helps stop _____ and soil erosion.",
+        "opts": [
+          "deforestation",
+          "bilingualism",
+          "accent",
+          "itinerary"
         ],
-        "correct": 1,
-        "explanation": "Mai says: 'Planting trees, which helps reduce CO2, is one of the best ways.'"
+        "c": 0,
+        "exp": "deforestation = nạn phá rừng."
       },
       {
-        "type": "mcq",
-        "question": "'Green Club' means _____ in Vietnamese.",
-        "options": [
-          "Câu lạc bộ Xanh",
-          "Câu lạc bộ Sách",
-          "Câu lạc bộ Thể thao",
-          "Câu lạc bộ Âm nhạc"
+        "q": "The scientist for _____ I worked is an environmental expert.",
+        "opts": [
+          "whom",
+          "which",
+          "where",
+          "whose"
         ],
-        "correct": 0,
-        "explanation": "Green Club = Câu lạc bộ Xanh (câu lạc bộ bảo vệ môi trường)."
+        "c": 0,
+        "exp": "Giới từ 'for' + whom (chỉ người)."
       },
       {
-        "type": "mcq",
-        "question": "Who joins the tree-planting event?",
-        "options": [
-          "Only Nam",
-          "Mai and Nam",
-          "Only Mai",
-          "Their teacher"
+        "q": "Rationing water and electricity helps reduce our carbon _____.",
+        "opts": [
+          "footprint",
+          "habitat",
+          "priority",
+          "eco-tour"
         ],
-        "correct": 1,
-        "explanation": "Mai says 'That sounds great! I'll join.' → Both Mai and Nam will participate."
+        "c": 0,
+        "exp": "carbon footprint = dấu chân cacbon."
       },
       {
-        "type": "mcq",
-        "question": "What causes temperatures to rise according to Mai?",
-        "options": [
-          "too many trees",
-          "pollution and deforestation",
-          "too much rain",
-          "solar energy"
+        "q": "Marine _____ are severely polluted by plastic waste.",
+        "opts": [
+          "ecosystems",
+          "thatched houses",
+          "trams",
+          "suburbs"
         ],
-        "correct": 1,
-        "explanation": "Mai says rising temperatures are because of pollution and deforestation."
+        "c": 0,
+        "exp": "ecosystems = các hệ sinh thái."
       },
       {
-        "type": "mcq",
-        "question": "'Tree-planting' is a _____ activity.",
-        "options": [
-          "sports",
-          "environmental",
-          "musical",
-          "academic"
+        "q": "We must increase efforts for wildlife _____.",
+        "opts": [
+          "conservation",
+          "anxiety",
+          "delay",
+          "gap"
         ],
-        "correct": 1,
-        "explanation": "Tree-planting (trồng cây) là hoạt động bảo vệ môi trường."
+        "c": 0,
+        "exp": "conservation = sự bảo tồn."
       },
       {
-        "type": "mcq",
-        "question": "The dialogue uses the non-defining clause 'which is our home' to describe _____.",
-        "options": [
-          "the Sun",
-          "the Moon",
-          "the Earth",
-          "Mars"
+        "q": "Global _____ is causing sea levels to rise.",
+        "opts": [
+          "warming",
+          "feet",
+          "tongue",
+          "canyon"
         ],
-        "correct": 2,
-        "explanation": "The Earth, which is our home, is in danger' - mệnh đề không xác định bổ sung thông tin về Trái Đất."
-      }
-    ],
-    "exercises": [
-      {
-        "id": "p4-mcq1",
-        "type": "mcq",
-        "question": "What is Mai and Nam's conversation about?",
-        "options": [
-          "sports",
-          "environmental issues",
-          "music",
-          "school subjects"
-        ],
-        "correct": 1,
-        "explanation": "They are talking about climate change and protecting the environment."
+        "c": 0,
+        "exp": "Global warming = sự nóng lên toàn cầu."
       },
       {
-        "id": "p4-mcq2",
-        "type": "mcq",
-        "question": "What event is Nam's Green Club organizing?",
-        "options": [
-          "a concert",
-          "a tree-planting event",
-          "a sports competition",
-          "a food fair"
+        "q": "The national park in _____ rare birds live is strictly protected.",
+        "opts": [
+          "which",
+          "where",
+          "who",
+          "whose"
         ],
-        "correct": 1,
-        "explanation": "The Green Club is organizing a tree-planting event."
+        "c": 0,
+        "exp": "in which = nơi mà."
       },
       {
-        "id": "p4-mcq3",
-        "type": "mcq",
-        "question": "The word 'alarming' means _____.",
-        "options": [
-          "đáng báo động",
-          "thú vị",
-          "nhàm chán",
-          "bình thường"
+        "q": "Which of the following cause environmental pollution? (Select 2 correct answers)",
+        "opts": [
+          "Industrial emissions",
+          "Reforestation",
+          "Plastic waste",
+          "Using solar energy"
         ],
-        "correct": 0,
-        "explanation": "Alarming = đáng báo động."
+        "c": [
+          0,
+          2
+        ],
+        "exp": "Khí thải công nghiệp và rác thải nhựa gây ô nhiễm môi trường."
+      },
+      {
+        "q": "Which prepositions can go directly before 'which' in relative clauses? (Select 2 correct answers)",
+        "opts": [
+          "in",
+          "that",
+          "on",
+          "who"
+        ],
+        "c": [
+          0,
+          2
+        ],
+        "exp": "in which, on which là dạng giới từ + đại từ quan hệ hợp lệ."
+      },
+      {
+        "type": "matching",
+        "question": "Ghép từ vựng tiếng Anh (bên trái) với nghĩa tiếng Việt tương ứng (bên phải):",
+        "pairs": [
+          {
+            "left": "biodiversity",
+            "right": "đa dạng sinh học"
+          },
+          {
+            "left": "ecosystem",
+            "right": "hệ sinh thái"
+          },
+          {
+            "left": "habitat",
+            "right": "môi trường sống"
+          },
+          {
+            "left": "endangered species",
+            "right": "loài bị đe dọa tuyệt chủng"
+          },
+          {
+            "left": "global warming",
+            "right": "sự nóng lên toàn cầu"
+          }
+        ],
+        "explanation": "Ghép đúng cặp từ vựng theo chủ đề bài học."
+      },
+      {
+        "type": "fill_in_blank",
+        "question": "Cutting down trees destroys natural _____. (habitats/accents)",
+        "answer": "habitats",
+        "explanation": "habitats = môi trường sống."
+      },
+      {
+        "type": "fill_in_blank",
+        "question": "We need forest _____ to save wild animals. (conservation/priority)",
+        "answer": "conservation",
+        "explanation": "conservation = bảo tồn."
       }
     ]
   }

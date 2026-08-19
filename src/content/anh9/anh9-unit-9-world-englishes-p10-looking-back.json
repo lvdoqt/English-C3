@@ -1,244 +1,198 @@
 {
   "content": {
+    "practice_heading": "Thực hành bài tập tổng hợp",
+    "exercises_heading": "Tự luyện",
     "theory": {
-      "title": "Looking Back - Unit 9 Review",
+      "title": "Looking Back - Unit 9: World Englishes",
       "sections": [
         {
-          "heading": "Vocabulary Review",
-          "content": "<p><strong>Key vocabulary from Unit 9:</strong></p><div class='bg-yellow-50 dark:bg-yellow-900/20 border-l-4 border-yellow-400 p-4 rounded'><p><strong>English varieties:</strong> British English, American English, Australian English, Indian English, Singapore English, Singlish</p><p><strong>Language features:</strong> accent, dialect, pronunciation, vocabulary, spelling, grammar</p><p><strong>Language learning:</strong> fluent, fluency, native speaker, non-native speaker, bilingual, multilingual</p><p><strong>Global English:</strong> international, global, worldwide, lingua franca, official language, second language</p><p><strong>Communication:</strong> communicate, understand, practice, improve, get used to</p></div>"
-        },
-        {
-          "heading": "Grammar Review",
-          "content": "<div class='bg-blue-50 dark:bg-blue-900/20 p-4 rounded-lg'><p><strong>Defining Relative Clauses:</strong></p><ul class='list-disc pl-5 space-y-2'><li><strong>who/that:</strong> ngÆ°á»i (chá»§ ngá»¯)</li><li><strong>whom/that:</strong> ngÆ°á»i (tÃ¢n ngá»¯, cÃ³ thá»ƒ bá»)</li><li><strong>which/that:</strong> váº­t (chá»§ ngá»¯ hoáº·c tÃ¢n ngá»¯)</li><li><strong>whose:</strong> sá»Ÿ há»¯u</li><li><strong>where:</strong> nÆ¡i chá»‘n</li><li><strong>when:</strong> thá»i gian</li></ul><p><strong>Reduced relative clauses:</strong> V-ing (chá»§ Ä‘á»™ng), V3/ed (bá»‹ Ä‘á»™ng), to-infinitive (first/only/last)</p></div>"
+          "heading": "Tóm tắt bài học Looking Back",
+          "content": "\n      <div class='bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700 p-4 rounded-xl mb-4 text-sm leading-relaxed'>\n        <p class='font-bold text-emerald-800 dark:text-emerald-300 mb-1'>📌 Tổng quan bài học Looking Back - Unit 9: World Englishes</p>\n        <p>Học sinh ôn luyện kiến thức trọng tâm về từ vựng, ngữ pháp và kỹ năng bám sát Sách giáo khoa Tiếng Anh 9 Global Success.</p>\n      </div>\n    \n    <div class='fib-block mt-6 bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700 rounded-xl p-5'>\n      <p class='font-bold text-emerald-800 dark:text-emerald-300 mb-3'>📝 Luyện tập trong khung xanh: Điền từ vào chỗ trống</p>\n      <div class='space-y-2 text-sm'>\n        <p>1. English is spoken as an <input class='fib-input w-36 px-2 py-1 border-2 border-gray-300 dark:border-gray-600 rounded text-center mx-1 font-medium' data-ans='official language'> in many international countries.</p><p>2. People who can speak two languages fluently are <input class='fib-input w-28 px-2 py-1 border-2 border-gray-300 dark:border-gray-600 rounded text-center mx-1 font-medium' data-ans='bilingual'>.</p>\n      </div>\n      <button class='fib-check mt-4 bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-2 px-5 rounded-lg shadow transition-all'>Kiểm tra đáp án</button>\n      <div class='fib-feedback mt-3'></div>\n    </div>\n  "
         }
       ]
     },
     "practice": [
       {
-        "type": "mcq",
-        "question": "Which is a recognized variety of English?",
-        "options": [
-          "Vietnamese English",
-          "Japanese English",
-          "Australian English",
-          "Korean English"
-        ],
-        "correct": 2,
-        "explanation": "Australian English là biến thể tiếng Anh được công nhận."
+        "type": "reading",
+        "title": "Reading Comprehension Task",
+        "text": "English has become the most widely spoken language in the world. Today, more than 1.5 billion people speak English either as a first, second, or official language. In countries like Singapore, India, and Nigeria, English serves as a bridge for business and education. Different varieties of English have developed over time, including American English, British English, Australian English, and Singlish. Learning World Englishes helps students appreciate cultural diversity and communicate effectively across international borders."
       },
       {
-        "type": "mcq",
-        "question": "A person who speaks two languages is called _____.",
-        "options": [
+        "q": "What is a language spoken as a native language by a person called?",
+        "opts": [
+          "second language",
+          "mother tongue",
+          "foreign language",
+          "accent"
+        ],
+        "c": 1,
+        "exp": "mother tongue = tiếng mẹ đẻ."
+      },
+      {
+        "q": "A person who can speak two languages fluently is _____.",
+        "opts": [
+          "monolingual",
           "bilingual",
           "trilingual",
-          "multilingual",
-          "monolingual"
+          "accented"
         ],
-        "correct": 0,
-        "explanation": "bilingual = song ngữ (nói được hai thứ tiếng)."
+        "c": 1,
+        "exp": "bilingual = song ngữ."
       },
       {
-        "type": "mcq",
-        "question": "Which relative pronoun is used for places?",
-        "options": [
-          "who",
+        "q": "The accent _____ he speaks with sounds like Australian English.",
+        "opts": [
           "which",
-          "where",
-          "when"
-        ],
-        "correct": 2,
-        "explanation": "where được dùng cho nơi chốn."
-      },
-      {
-        "type": "mcq",
-        "question": "The man _____ car was stolen called the police.",
-        "options": [
           "who",
-          "whose",
-          "which",
-          "whom"
+          "whom",
+          "whose"
         ],
-        "correct": 1,
-        "explanation": "whose = sở hữu (car của the man)."
+        "c": 0,
+        "exp": "Mệnh đề quan hệ chỉ vật (accent) ➜ dùng 'which'."
       },
       {
-        "type": "mcq",
-        "question": "In 'The book (which) I read was good', the pronoun 'which' can be _____.",
-        "options": [
-          "omitted",
-          "replaced",
-          "moved",
-          "doubled"
+        "q": "Children often _____ new words naturally while playing with foreign friends.",
+        "opts": [
+          "pick up",
+          "look for",
+          "stay up",
+          "break down"
         ],
-        "correct": 0,
-        "explanation": "which làm tân ngữ → có thể bỏ (omitted)."
+        "c": 0,
+        "exp": "pick up = học lỏm, tiếp thu tự nhiên."
       },
       {
-        "type": "mcq",
-        "question": "Reduce: 'The person who is standing there' → 'The person _____ there'.",
-        "options": [
-          "stand",
-          "stands",
-          "standing",
-          "stood"
-        ],
-        "correct": 2,
-        "explanation": "Rút gọn: who is standing → standing."
-      },
-      {
-        "type": "mcq",
-        "question": "English is used as an _____ language in many countries.",
-        "options": [
+        "q": "English is an _____ language in India and Singapore.",
+        "opts": [
           "official",
           "informal",
-          "local",
-          "traditional"
+          "unofficial",
+          "ancient"
         ],
-        "correct": 0,
-        "explanation": "official language = ngôn ngữ chính thức."
+        "c": 0,
+        "exp": "official language = ngôn ngữ chính thức."
       },
       {
-        "type": "mcq",
-        "question": "The time _____ we learn English is very important.",
-        "options": [
-          "who",
-          "which",
-          "where",
-          "when"
-        ],
-        "correct": 3,
-        "explanation": "when = thời gian."
-      },
-      {
-        "type": "mcq",
-        "question": "BrE 'colour' vs AmE _____ is an example of spelling difference.",
-        "options": [
-          "color",
-          "colur",
-          "culor",
-          "coler"
-        ],
-        "correct": 0,
-        "explanation": "colour (BrE) vs color (AmE)."
-      },
-      {
-        "type": "mcq",
-        "question": "Which word means 'a common language used by speakers of different languages'?",
-        "options": [
-          "dialect",
+        "q": "She has a very clear American _____.",
+        "opts": [
           "accent",
-          "lingua franca",
-          "slang"
+          "canyon",
+          "thatched",
+          "counsellor"
         ],
-        "correct": 2,
-        "explanation": "lingua franca = ngôn ngữ chung giữa những người nói các ngôn ngữ khác nhau."
-      }
-    ],
-    "exercises": [
+        "c": 0,
+        "exp": "accent = giọng điệu."
+      },
       {
-        "id": "lb-mcq1",
-        "type": "mcq",
-        "question": "Which is NOT an English variety?",
-        "options": [
-          "Australian English",
+        "q": "The country _____ English is spoken as a first language includes the UK.",
+        "opts": [
+          "where",
+          "who",
+          "which",
+          "whose"
+        ],
+        "c": 0,
+        "exp": "Trạng từ quan hệ chỉ nơi chốn (The country) ➜ dùng 'where'."
+      },
+      {
+        "q": "He speaks English so _____ that everyone thinks he is a native speaker.",
+        "opts": [
+          "fluently",
+          "badly",
+          "slowly",
+          "hardly"
+        ],
+        "c": 0,
+        "exp": "fluently = trôi chảy."
+      },
+      {
+        "q": "There are many different _____ of English around the world.",
+        "opts": [
+          "varieties",
+          "obstacles",
+          "priorities",
+          "trams"
+        ],
+        "c": 0,
+        "exp": "varieties = các biến thể."
+      },
+      {
+        "q": "The teacher _____ teaches us English is from Canada.",
+        "opts": [
+          "who",
+          "which",
+          "where",
+          "whose"
+        ],
+        "c": 0,
+        "exp": "who thay cho người làm chủ ngữ (The teacher)."
+      },
+      {
+        "q": "Which of the following are varieties of English? (Select 2 correct answers)",
+        "opts": [
           "British English",
-          "Vietnamese English",
-          "Singapore English"
+          "Spanish",
+          "American English",
+          "Japanese"
         ],
-        "correct": 2,
-        "explanation": "'Vietnamese English' khÃ´ng pháº£i lÃ  má»™t biáº¿n thá»ƒ tiáº¿ng Anh Ä‘Æ°á»£c cÃ´ng nháº­n."
+        "c": [
+          0,
+          2
+        ],
+        "exp": "British English và American English là 2 biến thể tiếng Anh."
       },
       {
-        "id": "lb-mcq2",
-        "type": "mcq",
-        "question": "A person who can speak three languages is called _____.",
-        "options": [
-          "bilingual",
-          "trilingual",
-          "multilingual",
-          "fluent"
-        ],
-        "correct": 2,
-        "explanation": "multilingual = Ä‘a ngá»¯ (nÃ³i nhiá»u thá»© tiáº¿ng). Trilingual = ba thá»© tiáº¿ng, nhÆ°ng multilingual lÃ  thuáº­t ngá»¯ chung hÆ¡n."
-      },
-      {
-        "id": "lb-mcq3",
-        "type": "mcq",
-        "question": "Which relative pronoun is used for places?",
-        "options": [
+        "q": "Which relative pronouns can be used for people? (Select 2 correct answers)",
+        "opts": [
           "who",
           "which",
-          "where",
-          "when"
+          "that",
+          "where"
         ],
-        "correct": 2,
-        "explanation": "where Ä‘Æ°á»£c dÃ¹ng cho nÆ¡i chá»‘n."
+        "c": [
+          0,
+          2
+        ],
+        "exp": "Who và That có thể dùng thay thế cho người."
       },
       {
-        "id": "lb-mcq4",
-        "type": "mcq",
-        "question": "The man ______ car was stolen called the police.",
-        "options": [
-          "who",
-          "whose",
-          "which",
-          "whom"
+        "type": "matching",
+        "question": "Ghép từ vựng tiếng Anh (bên trái) với nghĩa tiếng Việt tương ứng (bên phải):",
+        "pairs": [
+          {
+            "left": "mother tongue",
+            "right": "tiếng mẹ đẻ"
+          },
+          {
+            "left": "official language",
+            "right": "ngôn ngữ chính thức"
+          },
+          {
+            "left": "bilingual",
+            "right": "song ngữ"
+          },
+          {
+            "left": "accent",
+            "right": "giọng điệu"
+          },
+          {
+            "left": "pick up",
+            "right": "học lỏm tự nhiên"
+          }
         ],
-        "correct": 1,
-        "explanation": "whose = sá»Ÿ há»¯u (car cá»§a the man)."
+        "explanation": "Ghép đúng cặp từ vựng theo chủ đề bài học."
       },
       {
-        "id": "lb-mcq5",
-        "type": "mcq",
-        "question": "In the sentence 'The book (which) I read was good', the pronoun 'which' can be _____.",
-        "options": [
-          "omitted",
-          "replaced",
-          "moved",
-          "doubled"
-        ],
-        "correct": 0,
-        "explanation": "which lÃ m tÃ¢n ngá»¯ â†’ cÃ³ thá»ƒ bá» (omitted)."
+        "type": "fill_in_blank",
+        "question": "She speaks English with an Australian _____. (accent/mother)",
+        "answer": "accent",
+        "explanation": "Australian accent = giọng Anh-Úc."
       },
       {
-        "id": "lb-mcq6",
-        "type": "mcq",
-        "question": "Reduce: 'The person who is standing there' â†’ 'The person _____ there'.",
-        "options": [
-          "stand",
-          "stands",
-          "standing",
-          "stood"
-        ],
-        "correct": 2,
-        "explanation": "RÃºt gá»n: who is standing â†’ standing."
-      },
-      {
-        "id": "lb-mcq7",
-        "type": "mcq",
-        "question": "English is used as an _____ language in many countries.",
-        "options": [
-          "official",
-          "informal",
-          "local",
-          "dialect"
-        ],
-        "correct": 0,
-        "explanation": "official language = ngÃ´n ngá»¯ chÃ­nh thá»©c."
-      },
-      {
-        "id": "lb-mcq8",
-        "type": "mcq",
-        "question": "The time ______ we learn English is very important.",
-        "options": [
-          "who",
-          "which",
-          "where",
-          "when"
-        ],
-        "correct": 3,
-        "explanation": "when = thá»i gian."
+        "type": "fill_in_blank",
+        "question": "Vietnamese is my _____ tongue. (mother/official)",
+        "answer": "mother",
+        "explanation": "mother tongue = tiếng mẹ đẻ."
       }
     ]
   }

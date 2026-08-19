@@ -1,159 +1,31 @@
 {
   "content": {
+    "practice_heading": "Thực hành ngay",
+    "exercises_heading": "Tự luyện",
     "theory": {
-      "title": "Getting Started - Vietnamese Lifestyles",
+      "title": "Getting Started - Vietnamese Lifestyles: Then and Now",
       "sections": [
         {
           "heading": "1. Listen and Read",
-          "content": "<p><strong>Dialogue:</strong></p><p><em>Nam: Hi, Lan. You look thoughtful. What's on your mind?</em></p><p><em>Lan: I'm reading about Vietnamese lifestyles in the past and now. It's fascinating!</em></p><p><em>Nam: Really? What's the biggest difference?</em></p><p><em>Lan: I think it's the pace of life. In the past, people lived a slow-paced life in the countryside. They spent time on farming, weaving, and going to traditional markets. Life was simple and peaceful.</em></p><p><em>Nam: That sounds nice. What about modern life?</em></p><p><em>Lan: Now everything is fast-paced. People live in cities, use smartphones, shop online, and spend a lot of time on social media.</em></p><p><em>Nam: So which lifestyle do you prefer?</em></p><p><em>Lan: I enjoy living in a modern city because it's convenient. But I also love visiting my grandparents in the countryside. It helps me relax.</em></p><p><em>Nam: I agree. My grandparents still live in a rural area. They keep many traditional customs. I enjoy learning about them.</em></p><p><em>Lan: That's great! We should preserve our traditions while enjoying modern life.</em></p>"
+          "content": "<p><strong>Dialogue: Life in the past and today</strong></p><p><em>Linh: Grandma, looking at this old photo, did you use to live in an extended family?</em></p><p><em>Grandma: Yes, Linh. Three generations lived under one thatched roof. We enjoyed cooking together and sharing daily stories.</em></p><p><em>Linh: Wow! How did people travel back then? Did you have electric buses like today?</em></p><p><em>Grandma: No, dear. Most people rode bicycles or walked. Some people in Hanoi preferred riding the electric tram. We didn't expect life to change so fast!</em></p><p><em>Linh: Nowadays, many families plan to live in nuclear family apartments. But we still try to preserve our traditional family values!</em></p><p><em>Grandma: That makes me so happy to hear, Linh.</em></p>"
         },
         {
           "heading": "2. Vocabulary from the dialogue",
-          "content": "<div class='overflow-x-auto'><table class='min-w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-blue-100 dark:bg-blue-900/30'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Word / Phrase</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Phiên âm</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Nghĩa</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Ví dụ</th></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>pace of life</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/peɪs əv laɪf/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>nhịp sống</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>The <strong>pace of life</strong> in the city is fast.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>countryside</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˈkʌntrisaɪd/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>vùng nông thôn</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>I love visiting the <strong>countryside</strong>.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>traditional market</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/trəˈdɪʃənl ˈmɑːkɪt/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>chợ truyền thống</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>People went to <strong>traditional markets</strong> in the past.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>custom</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˈkʌstəm/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>phong tục</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>They keep many traditional <strong>customs</strong>.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>preserve</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/prɪˈzɜːv/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>bảo tồn</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>We should <strong>preserve</strong> our traditions.</td></tr></tbody></table></div>"
+          "content": "<div class='overflow-x-auto'><table class='min-w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-teal-100 dark:bg-teal-900/30'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Word / Phrase</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Phiên âm</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Nghĩa</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>extended family</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ɪkˌstendɪd ˈfæməli/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>gia đình nhiều thế hệ</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>nuclear family</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/ˌnjuːkliə ˈfæməli/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>gia đình 2 thế hệ</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>tram</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>/træm/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>xe điện mặt đất</td></tr></tbody></table></div>"
         },
         {
           "heading": "3. THIS UNIT INCLUDES",
-          "content": "<ul class='list-disc pl-5 space-y-2'><li><strong>Vocabulary:</strong> Vietnamese lifestyle words (traditions, modern life, changes)</li><li><strong>Grammar:</strong> Verb + to-infinitive, Verb + V-ing</li><li><strong>Skills:</strong> Reading about Vietnamese lifestyles, Speaking about past vs present, Listening about lifestyle changes, Writing about lifestyle changes</li></ul>"
+          "content": "<ul class='list-disc pl-5 space-y-2'><li><strong>Vocabulary:</strong> Past & present lifestyles, family structures, transportation, communication</li><li><strong>Grammar:</strong> Verb + to-infinitive, Verb + V-ing</li><li><strong>Skills:</strong> Reading about changes in family life, Speaking about local lifestyle changes, Listening to intergenerational talks, Writing a comparison paragraph</li></ul>"
         }
       ]
     },
     "practice": [
       {
         "type": "mcq",
-        "question": "What is the main topic of Lan and Nam's conversation?",
-        "options": ["Vietnamese food", "Vietnamese lifestyles past and now", "Vietnamese festivals", "Vietnamese schools"],
-        "correct": 1,
-        "explanation": "They are discussing Vietnamese lifestyles in the past and now."
-      },
-      {
-        "type": "mcq",
-        "question": "In the past, people lived a _____ life.",
-        "options": ["fast-paced", "slow-paced", "modern", "stressful"],
-        "correct": 1,
-        "explanation": "People lived a slow-paced life in the countryside."
-      },
-      {
-        "type": "mcq",
-        "question": "What did people in the past spend time on?",
-        "options": ["smartphones", "farming and weaving", "social media", "video games"],
-        "correct": 1,
-        "explanation": "They spent time on farming, weaving, and going to traditional markets."
-      },
-      {
-        "type": "mcq",
-        "question": "What does Lan enjoy about living in a modern city?",
-        "options": ["it's peaceful", "it's convenient", "it's slow-paced", "it's traditional"],
-        "correct": 1,
-        "explanation": "Lan enjoys living in a modern city because it's convenient."
-      },
-      {
-        "type": "mcq",
-        "question": "What does Nam enjoy learning about?",
-        "options": ["modern technology", "traditional customs", "foreign languages", "science"],
-        "correct": 1,
-        "explanation": "Nam enjoys learning about traditional customs from his grandparents."
-      },
-      {
-        "type": "mcq",
-        "question": "The phrase 'pace of life' means _____.",
-        "options": ["nhịp sống", "chất lượng cuộc sống", "mức sống", "tuổi thọ"],
+        "question": "How many generations lived together in Linh's grandma's house in the past?",
+        "options": ["Three generations", "One generation", "Four generations", "Two generations"],
         "correct": 0,
-        "explanation": "pace of life = nhịp sống."
-      },
-      {
-        "type": "mcq",
-        "question": "Lan says we should _____ our traditions.",
-        "options": ["forget", "preserve", "change", "ignore"],
-        "correct": 1,
-        "explanation": "Lan said: 'We should preserve our traditions while enjoying modern life.'"
-      },
-      {
-        "type": "mcq",
-        "question": "What do people use in modern life according to Lan?",
-        "options": ["oil lamps", "smartphones and social media", "bicycles", "folk games"],
-        "correct": 1,
-        "explanation": "People use smartphones, shop online, and spend time on social media."
-      },
-      {
-        "type": "mcq",
-        "question": "Which lifestyle does Lan prefer?",
-        "options": ["only traditional", "only modern", "both — modern city life and visiting the countryside", "neither"],
-        "correct": 2,
-        "explanation": "Lan enjoys modern city life but also loves visiting grandparents in the countryside."
-      },
-      {
-        "type": "mcq",
-        "question": "What does 'countryside' mean?",
-        "options": ["vùng nông thôn", "thành phố", "khu công nghiệp", "trung tâm thương mại"],
-        "correct": 0,
-        "explanation": "countryside = vùng nông thôn."
-      }
-    ],
-    "exercises": [
-      {
-        "id": "gs-mcq1",
-        "type": "mcq",
-        "question": "What is the main topic of Lan and Nam's conversation?",
-        "options": [
-          "Vietnamese food",
-          "Vietnamese lifestyles past and now",
-          "Vietnamese festivals",
-          "Vietnamese schools"
-        ],
-        "correct": 1,
-        "explanation": "They are discussing Vietnamese lifestyles in the past and now."
-      },
-      {
-        "id": "gs-mcq2",
-        "type": "mcq",
-        "question": "In the past, people's lives were _____.",
-        "options": [
-          "fast-paced and stressful",
-          "slow-paced and peaceful",
-          "modern and busy",
-          "urban and crowded"
-        ],
-        "correct": 1,
-        "explanation": "Lan said: 'Life was simple and peaceful' in the past."
-      },
-      {
-        "id": "gs-mcq3",
-        "type": "mcq",
-        "question": "What does Lan enjoy doing in the countryside?",
-        "options": [
-          "online shopping",
-          "using social media",
-          "relaxing and visiting grandparents",
-          "playing video games"
-        ],
-        "correct": 2,
-        "explanation": "Lan said she loves visiting grandparents in the countryside to relax."
-      },
-      {
-        "id": "gs-mcq4",
-        "type": "mcq",
-        "question": "The phrase 'pace of life' means _____.",
-        "options": [
-          "tốc độ đi bộ",
-          "nhịp sống",
-          "chất lượng cuộc sống",
-          "lối sống"
-        ],
-        "correct": 1,
-        "explanation": "pace of life = nhịp sống."
-      },
-      {
-        "id": "gs-mcq5",
-        "type": "mcq",
-        "question": "Which word means 'bảo tồn'?",
-        "options": [
-          "preserve",
-          "change",
-          "develop",
-          "modernize"
-        ],
-        "correct": 0,
-        "explanation": "preserve = bảo tồn."
+        "explanation": "Grandma says: 'Three generations lived under one thatched roof.'"
       }
     ]
   }
