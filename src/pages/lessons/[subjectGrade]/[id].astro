@@ -125,6 +125,31 @@ const chapters = Object.values(lessonsByChapter);
 
           <!-- Sub-lessons Grid (if lesson has sub-lessons) -->
           {lesson.has_sub_lessons && lesson.sub_lessons && (
+            <>
+            {lesson.learning_objectives && (
+              <section class="bg-white dark:bg-gray-800 rounded-2xl shadow-soft p-8 mb-8">
+                <h2 class="text-2xl font-bold text-gray-900 dark:text-gray-100 mb-4">Sau Unit này, bạn làm được gì?</h2>
+                <ul class="grid gap-3 sm:grid-cols-2 text-gray-700 dark:text-gray-300">
+                  {lesson.learning_objectives.map((objective) => (
+                    <li class="flex gap-3 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 p-4"><span class="text-emerald-600 font-bold">✓</span><span>{objective}</span></li>
+                  ))}
+                </ul>
+              </section>
+            )}
+            {lesson.self_study_plan && (
+              <section class="bg-gradient-to-br from-blue-50 to-indigo-50 dark:from-blue-900/20 dark:to-indigo-900/20 rounded-2xl shadow-soft p-8 mb-8">
+                <h2 class="text-2xl font-bold text-gray-900 dark:text-gray-100 mb-5">Lộ trình tự học 330 phút</h2>
+                <div class="grid gap-4 md:grid-cols-3">
+                  {lesson.self_study_plan.map((item, index) => (
+                    <div class="rounded-xl bg-white dark:bg-gray-800 p-5 shadow-sm">
+                      <div class="text-sm font-bold text-blue-600 dark:text-blue-400">BƯỚC {index + 1} · {item.time}</div>
+                      <h3 class="mt-2 font-bold text-gray-900 dark:text-gray-100">{item.step}</h3>
+                      <p class="mt-2 text-sm leading-relaxed text-gray-600 dark:text-gray-400">{item.detail}</p>
+                    </div>
+                  ))}
+                </div>
+              </section>
+            )}
             <section class="bg-white dark:bg-gray-800 rounded-2xl shadow-soft p-8 mb-8">
               <div class="mb-6">
                 <h2 class="text-2xl font-bold text-gray-900 dark:text-gray-100 mb-2">Các phần học</h2>
@@ -171,6 +196,15 @@ const chapters = Object.values(lessonsByChapter);
                 ))}
               </div>
             </section>
+            {lesson.success_checklist && (
+              <section class="rounded-2xl border border-amber-200 bg-amber-50 p-8 shadow-soft dark:border-amber-800 dark:bg-amber-900/20">
+                <h2 class="text-2xl font-bold text-gray-900 dark:text-gray-100 mb-4">Tự kiểm tra trước khi kết thúc Unit</h2>
+                <ul class="space-y-3 text-gray-700 dark:text-gray-300">
+                  {lesson.success_checklist.map((check) => <li class="flex gap-3"><span>□</span><span>{check}</span></li>)}
+                </ul>
+              </section>
+            )}
+            </>
           )}
 
           <!-- Theory Section (only if lesson doesn't have sub-lessons) -->

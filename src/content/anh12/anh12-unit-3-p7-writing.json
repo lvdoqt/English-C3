@@ -1,149 +1,77 @@
 {
-  "subject": "Tiếng Anh 12",
-  "subject_id": 42,
-  "lesson_id": "anh12-unit-3-p7",
+  "id": "anh12-unit-3-p7",
   "name": "Part 7: Writing",
-  "slug": "p7-writing",
-  "description": "Viết đề xuất về sống xanh",
-  "duration_minutes": 60,
-  "difficulty_level": "hard",
-  "is_published": true,
   "content": {
     "theory": {
-      "title": "Writing: A Proposal About Green Living",
+      "title": "Writing: Green Living",
       "sections": [
         {
-          "heading": "Writing Skills",
-          "content": "<p><strong>Chủ đề:</strong> Writing a proposal about green living</p><p><strong>Kỹ năng:</strong></p><ul class='list-disc pl-5 space-y-2'><li>Viết đề xuất về sống xanh</li><li>Sử dụng phrasal verbs và relative clauses</li><li>Trình bày vấn đề và giải pháp</li><li>Thuyết phục người đọc</li></ul><p><strong>Cấu trúc đề xuất:</strong></p><ul class='list-disc pl-5 space-y-2'><li><strong>Title:</strong> Tiêu đề đề xuất</li><li><strong>Introduction:</strong> Giới thiệu vấn đề môi trường</li><li><strong>Body Paragraph 1:</strong> Đề xuất giải pháp 1</li><li><strong>Body Paragraph 2:</strong> Đề xuất giải pháp 2</li><li><strong>Body Paragraph 3:</strong> Lợi ích và kết quả mong đợi</li><li><strong>Conclusion:</strong> Kêu gọi hành động</li></ul><p><strong>Useful language:</strong></p><ul class='list-disc pl-5 space-y-2'><li>This proposal aims to...</li><li>I would like to propose...</li><li>One solution is to...</li><li>We should turn off/cut down on/give up...</li><li>This will help reduce/save...</li><li>By implementing this, we can...</li><li>I strongly recommend that...</li></ul>"
+          "heading": "1. Mục tiêu và đề bài",
+          "content": "<p>Write a problem-solving report (180–200 words) about reducing waste at a school event.</p>"
         },
         {
-          "heading": "Project: Green Living Campaign",
-          "content": "<p><strong>Đề tài:</strong> Create a green living campaign for your school</p><p><strong>Nhiệm vụ:</strong></p><ul class='list-disc pl-5 space-y-2'><li>Xác định vấn đề môi trường trong trường</li><li>Nghiên cứu các giải pháp xanh khả thi</li><li>Thiết kế chiến dịch với slogan và poster</li><li>Lập kế hoạch hành động cụ thể</li><li>Tạo presentation để trình bày</li><li>Thuyết trình trước lớp (5-7 phút)</li></ul><p><strong>Gợi ý chiến dịch:</strong></p><ul class='list-disc pl-5 space-y-2'><li>Plastic-Free School Week</li><li>Energy Saving Challenge</li><li>School Recycling Program</li><li>Green Garden Project</li><li>Bike to School Campaign</li></ul>"
+          "heading": "2. Lập dàn ý",
+          "content": "<p>Dùng các mục Introduction/Problems/Solutions/Conclusion. Mỗi giải pháp xử lý một vấn đề đã nêu. Phân biệt dữ liệu quan sát thực với tình huống giả định.</p>"
+        },
+        {
+          "heading": "Bài mẫu tự biên soạn",
+          "content": "<p>Report on Reducing Waste at a School Event</p><p>Introduction</p><p>This report considers how our school could reduce waste at its next cultural event. The situation described here is a planning example, not the result of an actual survey.</p><p>Problems</p><p>Single-use decorations may be thrown away immediately after the event. Visitors may also find it difficult to sort rubbish if collection points have unclear signs. In addition, buying too much food could create avoidable leftovers.</p><p>Solutions</p><p>First, each class should design decorations that can be stored and used again. A named team should be responsible for collecting them. Second, organisers should check local collection arrangements before choosing bin labels. Clear examples of accepted materials would help visitors use the bins correctly. Finally, food providers should estimate demand in advance and review orders before the event. Volunteers could record what remains so that future planning improves.</p><p>Conclusion</p><p>These measures would connect greener choices with clear responsibilities. After the event, the organising team should review the amount and types of waste it actually records. This would show which ideas worked and which need improvement, rather than relying only on positive impressions.</p>"
+        },
+        {
+          "heading": "Tự kiểm tra và sửa bài",
+          "content": "<p>Tự đánh giá, mỗi mục 0–2 điểm: hoàn thành đúng nhiệm vụ; ý có ví dụ/bằng chứng; bố cục và liên kết; dùng từ/ngữ pháp; trình bày rõ ràng (phát âm khi nói, chính tả khi viết). Tổng 10 điểm. Chấp nhận cách diễn đạt khác đúng nghĩa; phần mềm không tự chấm bài nói/viết.</p>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài bổ trợ tự biên soạn theo chủ đề và mục tiêu Global Success 12, Unit 3. Hội thoại, bài đọc, bài tập và bài mẫu không phải bản chép hay đáp án chính thức của SGK. Thời lượng là gợi ý tự học.</p><p><a href=\"https://thptdaosontay.hcm.edu.vn/sach-dien-tu/sach-tieng-anh-12-global-success-sach-hoc-sinh/ctmb/91401/524407\">SGK tham chiếu — Book Map, trang 4–7</a>; <a href=\"https://gs.hoclieu.vn/\">học liệu Global Success của nhà xuất bản</a>.</p>"
         }
       ]
     },
     "practice": [
       {
         "type": "mcq",
-        "question": "What is the correct structure for a proposal about green living?",
+        "question": "Which approach best fulfils this writing task?",
         "options": [
-          "Tiêu đề - Giới thiệu - Thân bài - Kết luận",
-          "Giới thiệu - Câu chuyện - Bài thơ - Bài hát",
-          "Tiêu đề - Đối thoại - Tóm tắt",
-          "Chào hỏi - Câu đùa - Kết luận"
+          "Use the requested format and support relevant ideas with details.",
+          "Copy unrelated sentences to reach the word limit.",
+          "Invent statistics without labelling them.",
+          "Ignore the reader and purpose."
         ],
         "correct": 0,
-        "explanation": "Cấu trúc đề xuất chuẩn: Title (tiêu đề) - Introduction (giới thiệu) - Body (thân bài) - Conclusion (kết luận)."
-      },
-      {
-        "type": "mcq",
-        "question": "What tense is commonly used in a proposal?",
-        "options": [
-          "Quá khứ đơn (Past simple)",
-          "Hiện tại đơn (Present simple)",
-          "Tương lai đơn (Future simple)",
-          "Quá khứ hoàn thành (Past perfect)"
-        ],
-        "correct": 2,
-        "explanation": "Thì tương lai đơn (will + V) thường được dùng để trình bày các đề xuất và kế hoạch."
-      },
-      {
-        "type": "mcq",
-        "question": "Complete: 'This proposal ______ to reduce plastic waste in our school.'",
-        "options": [
-          "aim",
-          "aims",
-          "aiming",
-          "aimed"
-        ],
-        "correct": 1,
-        "explanation": "'This proposal aims to...' - chủ ngữ 'this proposal' (số ít) nên động từ thêm 's'."
-      },
-      {
-        "type": "mcq",
-        "question": "Which linking word is used to add more information?",
-        "options": [
-          "However",
-          "Moreover",
-          "Therefore",
-          "Although"
-        ],
-        "correct": 1,
-        "explanation": "'Moreover' (hơn nữa, ngoài ra) được dùng để thêm thông tin bổ sung."
-      },
-      {
-        "type": "mcq",
-        "question": "Complete: 'I would like to ______ that we start a recycling program.'",
-        "options": [
-          "propose",
-          "proposal",
-          "proposing",
-          "proposed"
-        ],
-        "correct": 0,
-        "explanation": "'Propose' (đề xuất) là động từ nguyên thể sau cấu trúc 'would like to'."
-      },
-      {
-        "type": "mcq",
-        "question": "What does 'implement' mean in a proposal context?",
-        "options": [
-          "Hủy bỏ",
-          "Thực hiện, triển khai",
-          "Trì hoãn",
-          "Xem xét"
-        ],
-        "correct": 1,
-        "explanation": "'Implement' (v): thực hiện, triển khai một kế hoạch hoặc giải pháp."
-      },
-      {
-        "type": "mcq",
-        "question": "Which of the following is a good conclusion for a proposal?",
-        "options": [
-          "Đó là tất cả những gì tôi muốn nói",
-          "Tôi khuyến nghị mạnh mẽ hành động ngay",
-          "Tôi không biết phải làm gì",
-          "Có lẽ chúng ta nên suy nghĩ về điều đó"
-        ],
-        "correct": 1,
-        "explanation": "Kết luận mạnh mẽ nên kêu gọi hành động (call to action) rõ ràng."
-      },
-      {
-        "type": "mcq",
-        "question": "Choose the correct collocation: '______ a positive impact'",
-        "options": [
-          "Make",
-          "Do",
-          "Have",
-          "Take"
-        ],
-        "correct": 0,
-        "explanation": "'Make an impact' (tạo ra tác động) là collocation chuẩn trong tiếng Anh."
-      },
-      {
-        "type": "mcq",
-        "question": "What linking word shows contrast?",
-        "options": [
-          "And (và)",
-          "Also (cũng)",
-          "However (tuy nhiên)",
-          "Because (bởi vì)"
-        ],
-        "correct": 2,
-        "explanation": "'However' (tuy nhiên) dùng để nối hai ý tương phản hoặc đối lập."
-      },
-      {
-        "type": "mcq",
-        "question": "Complete: 'One solution ______ to install solar panels on the school roof.'",
-        "options": [
-          "be",
-          "is",
-          "are",
-          "am"
-        ],
-        "correct": 1,
-        "explanation": "'One solution is to...' - chủ ngữ 'one solution' (số ít) đi với 'is'."
+        "explanation": "Cần đúng dạng bài, đúng mục đích và có chi tiết liên quan; không bịa dữ liệu.",
+        "id": "anh12-unit-3-p7-practice1"
       }
     ],
-    "exercises": []
+    "exercises": [
+      {
+        "type": "mcq",
+        "question": "Which approach best fulfils this writing task?",
+        "options": [
+          "Use the requested format and support relevant ideas with details.",
+          "Copy unrelated sentences to reach the word limit.",
+          "Invent statistics without labelling them.",
+          "Ignore the reader and purpose."
+        ],
+        "correct": 0,
+        "explanation": "Cần đúng dạng bài, đúng mục đích và có chi tiết liên quan; không bịa dữ liệu.",
+        "id": "anh12-unit-3-p7-ex1"
+      },
+      {
+        "type": "essay",
+        "question": "Write a problem-solving report (180–200 words) about reducing waste at a school event.",
+        "answer_guide": "Dùng các mục Introduction/Problems/Solutions/Conclusion. Mỗi giải pháp xử lý một vấn đề đã nêu. Phân biệt dữ liệu quan sát thực với tình huống giả định.",
+        "explanation": "Tự đánh giá, mỗi mục 0–2 điểm: hoàn thành đúng nhiệm vụ; ý có ví dụ/bằng chứng; bố cục và liên kết; dùng từ/ngữ pháp; trình bày rõ ràng (phát âm khi nói, chính tả khi viết). Tổng 10 điểm. Chấp nhận cách diễn đạt khác đúng nghĩa; phần mềm không tự chấm bài nói/viết.",
+        "id": "anh12-unit-3-p7-ex2"
+      },
+      {
+        "type": "essay",
+        "question": "Revise your draft. Explain two changes that improve clarity or accuracy.",
+        "answer_guide": "Nêu câu trước/sau khi sửa và lý do. Có thể sửa mạo từ, liên kết, thì, lựa chọn từ hoặc số liệu.",
+        "explanation": "Tự đánh giá, mỗi mục 0–2 điểm: hoàn thành đúng nhiệm vụ; ý có ví dụ/bằng chứng; bố cục và liên kết; dùng từ/ngữ pháp; trình bày rõ ràng (phát âm khi nói, chính tả khi viết). Tổng 10 điểm. Chấp nhận cách diễn đạt khác đúng nghĩa; phần mềm không tự chấm bài nói/viết.",
+        "id": "anh12-unit-3-p7-ex3"
+      }
+    ],
+    "practice_heading": "Luyện tập có hướng dẫn",
+    "exercises_heading": "Tự luyện và vận dụng"
   }
 }

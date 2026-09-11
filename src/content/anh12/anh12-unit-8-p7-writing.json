@@ -1,318 +1,77 @@
 {
-  "subject": "Tiếng Anh 12",
-  "subject_id": 42,
-  "lesson_id": "anh12-unit-8-p7",
+  "id": "anh12-unit-8-p7",
   "name": "Part 7: Writing",
-  "slug": "p7-writing",
-  "description": "Viết bài luận về bảo tồn động vật hoang dã",
-  "duration_minutes": 60,
-  "difficulty_level": "hard",
-  "is_published": true,
   "content": {
     "theory": {
-      "title": "Writing: An Essay About Wildlife Conservation",
+      "title": "Writing: Wildlife Conservation",
       "sections": [
         {
-          "heading": "Writing Skills",
-          "content": "<p><strong>Chủ đề:</strong> Writing an essay about wildlife conservation</p><p><strong>Cấu trúc bài luận:</strong></p><ul class='list-disc pl-5 space-y-2'><li><strong>Introduction:</strong> Giới thiệu vấn đề bảo tồn động vật hoang dã</li><li><strong>Body 1:</strong> Nguyên nhân (poaching, habitat loss, climate change)</li><li><strong>Body 2:</strong> Hậu quả và giải pháp</li><li><strong>Conclusion:</strong> Kết luận và kêu gọi hành động</li></ul><p><strong>Useful language:</strong></p><ul class='list-disc pl-5 space-y-2'><li>If we don't act, species will disappear.</li><li>Unless we protect habitats, animals will die.</li><li>The more we care, the more species survive.</li><li>Conservation is more important than ever.</li><li>We should protect wildlife as much as possible.</li></ul>"
+          "heading": "1. Mục tiêu và đề bài",
+          "content": "<p>Write a problem-solving report (180–200 words) about protecting tigers.</p>"
+        },
+        {
+          "heading": "2. Lập dàn ý",
+          "content": "<p>Nêu vấn đề → giải pháp tương ứng → trách nhiệm/đánh giá → kết luận. Không thêm số lượng cá thể hoặc tình trạng tại địa phương nếu chưa kiểm chứng.</p>"
+        },
+        {
+          "heading": "Bài mẫu tự biên soạn",
+          "content": "<p>Report on Protecting Tigers</p><p>Introduction</p><p>This report outlines ways a school awareness project could support tiger conservation. It focuses on explaining threats and promoting informed action rather than claiming to carry out specialist fieldwork.</p><p>Problems</p><p>Tigers need suitable habitats and prey. Damage to these environments can make survival more difficult. Illegal hunting and trade also threaten wildlife. However, a campaign may become misleading if it repeats dramatic photographs or population figures without checking their source and date.</p><p>Solutions</p><p>First, students should use reliable conservation sources to explain the relationship between habitat protection and species survival. Second, the campaign should discourage demand for products made from threatened wildlife and direct readers to verified information. Third, posters should identify their sources clearly and avoid unsupported statistics. Teachers can help review the materials before they are displayed. A short feedback activity could check whether readers understood the proposed actions.</p><p>Conclusion</p><p>A school campaign cannot replace professional conservation work, but it can improve understanding and encourage responsible choices. Accurate information, clear actions and thoughtful review would make the project more useful than slogans alone. The group should update its materials whenever the evidence it uses changes.</p>"
+        },
+        {
+          "heading": "Tự kiểm tra và sửa bài",
+          "content": "<p>Tự đánh giá, mỗi mục 0–2 điểm: hoàn thành đúng nhiệm vụ; ý có ví dụ/bằng chứng; bố cục và liên kết; dùng từ/ngữ pháp; trình bày rõ ràng (phát âm khi nói, chính tả khi viết). Tổng 10 điểm. Chấp nhận cách diễn đạt khác đúng nghĩa; phần mềm không tự chấm bài nói/viết.</p>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài bổ trợ tự biên soạn theo chủ đề và mục tiêu Global Success 12, Unit 8. Hội thoại, bài đọc, bài tập và bài mẫu không phải bản chép hay đáp án chính thức của SGK. Thời lượng là gợi ý tự học.</p><p><a href=\"https://thptdaosontay.hcm.edu.vn/sach-dien-tu/sach-tieng-anh-12-global-success-sach-hoc-sinh/ctmb/91401/524407\">SGK tham chiếu — Book Map, trang 4–7</a>; <a href=\"https://gs.hoclieu.vn/\">học liệu Global Success của nhà xuất bản</a>.</p>"
         }
       ]
     },
     "practice": [
       {
         "type": "mcq",
-        "question": "What should the introduction of a conservation essay include?",
-        "options": ["Chỉ ví dụ", "Giới thiệu vấn đề bảo tồn", "Chỉ kết luận", "Ý tưởng ngẫu nhiên"],
-        "correct": 1,
-        "explanation": "Mở bài nên giới thiệu vấn đề bảo tồn động vật hoang dã và nêu luận điểm chính."
-      },
-      {
-        "type": "mcq",
-        "question": "Which linking word shows contrast in an essay?",
-        "options": ["Moreover", "However", "Therefore", "Furthermore"],
-        "correct": 1,
-        "explanation": "'However' thể hiện sự tương phản, dùng để nối hai ý đối lập nhau."
-      },
-      {
-        "type": "mcq",
-        "question": "What should body paragraphs in a conservation essay include?",
-        "options": ["Chỉ một câu", "Nguyên nhân, hậu quả và giải pháp kèm ví dụ", "Chỉ ý kiến", "Từ ngẫu nhiên"],
-        "correct": 1,
-        "explanation": "Thân bài cần trình bày nguyên nhân, hậu quả và giải pháp với các ví dụ cụ thể."
-      },
-      {
-        "type": "mcq",
-        "question": "Which phrase is used to introduce an example?",
-        "options": ["However", "For example", "Therefore", "In conclusion"],
-        "correct": 1,
-        "explanation": "'For example' dùng để đưa ra ví dụ minh họa cho luận điểm."
-      },
-      {
-        "type": "mcq",
-        "question": "How should you start the conclusion of an essay?",
-        "options": ["Với chủ đề mới", "Với 'In conclusion' hoặc 'To sum up'", "Với câu hỏi", "Với 'First'"],
-        "correct": 1,
-        "explanation": "Kết bài nên bắt đầu với 'In conclusion' hoặc 'To sum up' để tóm tắt bài viết."
-      },
-      {
-        "type": "mcq",
-        "question": "Which sentence correctly discusses threats to wildlife?",
-        "options": ["If we don't protect habitats, animals will die", "If we don't protect habitats, animals dies", "If we doesn't protect habitats, animals will die", "If we don't protecting habitats, animals will die"],
+        "question": "Which approach best fulfils this writing task?",
+        "options": [
+          "Use the requested format and support relevant ideas with details.",
+          "Copy unrelated sentences to reach the word limit.",
+          "Invent statistics without labelling them.",
+          "Ignore the reader and purpose."
+        ],
         "correct": 0,
-        "explanation": "Câu điều kiện loại 1 đúng: If + Present Simple, will + V (ngôi thứ 3 số nhiều 'animals')."
-      },
-      {
-        "type": "mcq",
-        "question": "Which linking word shows result or consequence?",
-        "options": ["Although", "However", "Therefore", "Moreover"],
-        "correct": 2,
-        "explanation": "'Therefore' thể hiện kết quả: do đó, vì vậy."
-      },
-      {
-        "type": "mcq",
-        "question": "What is a good thesis statement for a conservation essay?",
-        "options": ["Tôi thích động vật", "Bảo tồn động vật hoang dã là cấp thiết và cần hành động ngay", "Kết thúc", "Cảm ơn"],
-        "correct": 1,
-        "explanation": "Luận điểm tốt nêu rõ vấn đề (bảo tồn) và tầm quan trọng của nó."
-      },
-      {
-        "type": "mcq",
-        "question": "Which conditional sentence is grammatically correct?",
-        "options": ["Unless we act, species will disappear", "Unless we don't act, species will disappear", "Unless we acts, species will disappear", "Unless we acting, species will disappear"],
-        "correct": 0,
-        "explanation": "Unless + khẳng định (không dùng 'not'): Unless we act = If we don't act."
-      },
-      {
-        "type": "mcq",
-        "question": "Which phrase adds more information to support an argument?",
-        "options": ["However", "Moreover", "Although", "But"],
-        "correct": 1,
-        "explanation": "'Moreover' (hơn nữa) dùng để thêm thông tin hỗ trợ cho luận điểm."
+        "explanation": "Cần đúng dạng bài, đúng mục đích và có chi tiết liên quan; không bịa dữ liệu.",
+        "id": "anh12-unit-8-p7-practice1"
       }
     ],
     "exercises": [
       {
-        "id": "writing-ex1",
         "type": "mcq",
-        "question": "What should the introduction include?",
+        "question": "Which approach best fulfils this writing task?",
         "options": [
-          "Only examples",
-          "Introduction to the conservation problem",
-          "Only conclusion",
-          "Random ideas"
-        ],
-        "correct": 1,
-        "explanation": "Mở bài nên giới thiệu vấn đề bảo tồn."
-      },
-      {
-        "id": "writing-ex2",
-        "type": "mcq",
-        "question": "Which linking word shows contrast?",
-        "options": ["Moreover", "However", "Therefore", "Furthermore"],
-        "correct": 1,
-        "explanation": "'However' thể hiện sự tương phản."
-      },
-      {
-        "id": "writing-ex3",
-        "type": "mcq",
-        "question": "What should body paragraphs include?",
-        "options": [
-          "Only one sentence",
-          "Causes, effects, and solutions with examples",
-          "Only opinions",
-          "Random words"
-        ],
-        "correct": 1,
-        "explanation": "Đoạn thân bài cần nguyên nhân, hậu quả, giải pháp và ví dụ."
-      },
-      {
-        "id": "writing-ex4",
-        "type": "mcq",
-        "question": "Which phrase introduces an example?",
-        "options": ["However", "For example", "Therefore", "In conclusion"],
-        "correct": 1,
-        "explanation": "'For example' dùng để đưa ra ví dụ."
-      },
-      {
-        "id": "writing-ex5",
-        "type": "mcq",
-        "question": "How should you start a conclusion?",
-        "options": [
-          "With a new topic",
-          "With 'In conclusion' or 'To sum up'",
-          "With a question",
-          "With 'First'"
-        ],
-        "correct": 1,
-        "explanation": "Kết bài nên bắt đầu với 'In conclusion' hoặc 'To sum up'."
-      },
-      {
-        "id": "writing-ex6",
-        "type": "mcq",
-        "question": "Which is correct for discussing threats?",
-        "options": [
-          "If we don't protect habitats, animals will die.",
-          "If we don't protect habitats, animals dies.",
-          "If we doesn't protect habitats, animals will die.",
-          "If we don't protecting habitats, animals will die."
+          "Use the requested format and support relevant ideas with details.",
+          "Copy unrelated sentences to reach the word limit.",
+          "Invent statistics without labelling them.",
+          "Ignore the reader and purpose."
         ],
         "correct": 0,
-        "explanation": "If + Present Simple, will + V - điều kiện loại 1."
+        "explanation": "Cần đúng dạng bài, đúng mục đích và có chi tiết liên quan; không bịa dữ liệu.",
+        "id": "anh12-unit-8-p7-ex1"
       },
       {
-        "id": "writing-ex7",
-        "type": "mcq",
-        "question": "Which linking word shows result?",
-        "options": ["Although", "However", "Therefore", "Moreover"],
-        "correct": 2,
-        "explanation": "'Therefore' thể hiện kết quả."
+        "type": "essay",
+        "question": "Write a problem-solving report (180–200 words) about protecting tigers.",
+        "answer_guide": "Nêu vấn đề → giải pháp tương ứng → trách nhiệm/đánh giá → kết luận. Không thêm số lượng cá thể hoặc tình trạng tại địa phương nếu chưa kiểm chứng.",
+        "explanation": "Tự đánh giá, mỗi mục 0–2 điểm: hoàn thành đúng nhiệm vụ; ý có ví dụ/bằng chứng; bố cục và liên kết; dùng từ/ngữ pháp; trình bày rõ ràng (phát âm khi nói, chính tả khi viết). Tổng 10 điểm. Chấp nhận cách diễn đạt khác đúng nghĩa; phần mềm không tự chấm bài nói/viết.",
+        "id": "anh12-unit-8-p7-ex2"
       },
       {
-        "id": "writing-ex8",
-        "type": "mcq",
-        "question": "What is a good thesis statement?",
-        "options": [
-          "I like animals",
-          "Wildlife conservation is urgent and requires immediate action",
-          "The end",
-          "Thank you"
-        ],
-        "correct": 1,
-        "explanation": "Luận điểm tốt nêu rõ vấn đề và tầm quan trọng."
-      },
-      {
-        "id": "writing-ex9",
-        "type": "mcq",
-        "question": "Which conditional form is correct?",
-        "options": [
-          "Unless we act, species will disappear.",
-          "Unless we don't act, species will disappear.",
-          "Unless we acts, species will disappear.",
-          "Unless we acting, species will disappear."
-        ],
-        "correct": 0,
-        "explanation": "Unless + khẳng định (không dùng 'not')."
-      },
-      {
-        "id": "writing-ex10",
-        "type": "mcq",
-        "question": "Which phrase adds information?",
-        "options": ["However", "Moreover", "Although", "But"],
-        "correct": 1,
-        "explanation": "'Moreover' dùng để thêm thông tin."
-      },
-      {
-        "id": "writing-ex11",
-        "type": "mcq",
-        "question": "What should you do in the conclusion?",
-        "options": [
-          "Introduce new topics",
-          "Summarize main points and call for action",
-          "Write examples only",
-          "Ask many questions"
-        ],
-        "correct": 1,
-        "explanation": "Kết bài nên tóm tắt và kêu gọi hành động."
-      },
-      {
-        "id": "writing-ex12",
-        "type": "mcq",
-        "question": "Which comparative form is correct?",
-        "options": [
-          "The more we protect, the more species survive.",
-          "The more we protect, the more species survives.",
-          "The more we protects, the more species survive.",
-          "The more we protecting, the more species survive."
-        ],
-        "correct": 0,
-        "explanation": "The...the - so sánh kép đúng."
-      },
-      {
-        "id": "writing-ex13",
-        "type": "mcq",
-        "question": "Which phrase discusses urgency?",
-        "options": [
-          "We have time",
-          "Conservation is more important than ever",
-          "It doesn't matter",
-          "We can wait"
-        ],
-        "correct": 1,
-        "explanation": "Câu này nhấn mạnh sự cấp thiết."
-      },
-      {
-        "id": "writing-ex14",
-        "type": "mcq",
-        "question": "What is a good supporting detail?",
-        "options": [
-          "I like tigers",
-          "Tigers are endangered due to habitat loss and poaching",
-          "Tigers are nice",
-          "I saw a tiger once"
-        ],
-        "correct": 1,
-        "explanation": "Chi tiết hỗ trợ tốt cung cấp thông tin cụ thể và nguyên nhân."
-      },
-      {
-        "id": "writing-ex15",
-        "type": "mcq",
-        "question": "Which sentence uses conditional correctly?",
-        "options": [
-          "If we protect habitats, animals will survive.",
-          "If we protects habitats, animals will survive.",
-          "If we protect habitats, animals survives.",
-          "If we protecting habitats, animals will survive."
-        ],
-        "correct": 0,
-        "explanation": "If + Present Simple, will + V - điều kiện loại 1 đúng."
-      },
-      {
-        "id": "msq1",
-        "type": "msq",
-        "question_text": "Decide if these are good writing practices (True/False):",
-        "options": [
-          "Use linking words to connect ideas",
-          "Write very long sentences without punctuation",
-          "Support ideas with examples",
-          "Use conditional clauses when discussing conservation"
-        ],
-        "correct": [0, 2, 3],
-        "explanation": "a) True - Nên dùng từ nối. b) False - Không nên viết câu quá dài. c) True - Nên hỗ trợ bằng ví dụ. d) True - Nên dùng mệnh đề điều kiện."
-      },
-      {
-        "id": "msq2",
-        "type": "msq",
-        "question_text": "Mark True if the sentence is correct:",
-        "options": [
-          "If we protect habitats, animals will survive.",
-          "Unless we act, species will disappear.",
-          "The more we protect, the more species survive.",
-          "Conservation is more important than never."
-        ],
-        "correct": [0, 1, 2],
-        "explanation": "a) True - If + Present, will + V. b) True - Unless + khẳng định. c) True - The...the. d) False - Phải là 'than ever'."
-      },
-      {
-        "id": "sa1",
-        "type": "sa",
-        "question_text": "Complete: In _____, wildlife conservation is urgent. (one word)",
-        "correct": "conclusion",
-        "explanation": "'In conclusion' - Tóm lại."
-      },
-      {
-        "id": "sa2",
-        "type": "sa",
-        "question_text": "Complete: _____ example, tigers are endangered. (one word)",
-        "correct": "For",
-        "explanation": "'For example' - Ví dụ."
-      },
-      {
-        "id": "sa3",
-        "type": "sa",
-        "question_text": "Complete: _____ we act, species will disappear. (Unless/If)",
-        "correct": "Unless",
-        "explanation": "Unless = If not - trừ khi."
+        "type": "essay",
+        "question": "Revise your draft. Explain two changes that improve clarity or accuracy.",
+        "answer_guide": "Nêu câu trước/sau khi sửa và lý do. Có thể sửa mạo từ, liên kết, thì, lựa chọn từ hoặc số liệu.",
+        "explanation": "Tự đánh giá, mỗi mục 0–2 điểm: hoàn thành đúng nhiệm vụ; ý có ví dụ/bằng chứng; bố cục và liên kết; dùng từ/ngữ pháp; trình bày rõ ràng (phát âm khi nói, chính tả khi viết). Tổng 10 điểm. Chấp nhận cách diễn đạt khác đúng nghĩa; phần mềm không tự chấm bài nói/viết.",
+        "id": "anh12-unit-8-p7-ex3"
       }
-    ]
+    ],
+    "practice_heading": "Luyện tập có hướng dẫn",
+    "exercises_heading": "Tự luyện và vận dụng"
   }
 }

@@ -9,8 +9,8 @@
       "chapter": "Unit 3: Green Living",
       "chapter_id": "A12",
       "lesson_id": 3,
-      "description": "Học về bảo vệ môi trường, động từ với giới từ và đại từ quan hệ which.",
-      "duration_minutes": 300,
+      "description": "Green Living: Verbs with prepositions; relative clauses referring to a whole sentence; luyện kỹ năng và vận dụng qua dự án.",
+      "duration_minutes": 435,
       "difficulty_level": "medium",
       "is_published": true,
       "thumbnail_url": "https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?q=80&w=2613&auto=format&fit=crop",
@@ -80,11 +80,31 @@
           "id": "anh12-unit-3-p7",
           "name": "Part 7: Writing",
           "slug": "p7-writing",
-          "description": "Viết đề xuất về sống xanh",
+          "description": "Write a problem-solving report (180–200 words) about reducing waste at a school event.",
           "duration_minutes": 60,
           "difficulty_level": "hard",
           "order": 7,
           "file": "anh12-unit-3-p7-writing.json"
+        },
+        {
+          "id": "anh12-unit-3-p8",
+          "name": "Part 8: Communication and Culture / CLIL",
+          "slug": "p8-communication-culture-clil",
+          "file": "anh12-unit-3-p8-communication-culture-clil.json",
+          "order": 8,
+          "duration_minutes": 45,
+          "difficulty_level": "medium",
+          "description": "Communication and Culture / CLIL: Green Living"
+        },
+        {
+          "id": "anh12-unit-3-p9",
+          "name": "Part 9: Looking Back and Project",
+          "slug": "p9-looking-back-project",
+          "file": "anh12-unit-3-p9-looking-back-project.json",
+          "order": 9,
+          "duration_minutes": 45,
+          "difficulty_level": "medium",
+          "description": "Looking Back and Project: Green Living"
         }
       ]
     }

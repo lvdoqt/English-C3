@@ -20,7 +20,7 @@
           "id": "anh12-unit-1-p1",
           "name": "Part 1: Getting Started",
           "slug": "p1-getting-started",
-          "description": "Giới thiệu chủ đề về những câu chuyện cuộc đời đáng ngưỡng mộ",
+          "description": "Khởi động với câu chuyện và nhật ký của bác sĩ Đặng Thuỳ Trâm.",
           "duration_minutes": 45,
           "difficulty_level": "easy",
           "order": 1,
@@ -50,7 +50,7 @@
           "id": "anh12-unit-1-p4",
           "name": "Part 4: Reading",
           "slug": "p4-reading",
-          "description": "Đọc hiểu về tiểu sử Marie Curie",
+          "description": "Đọc hiểu về cuộc đời và di sản của Steve Jobs; kèm bài đọc mở rộng tương tự.",
           "duration_minutes": 45,
           "difficulty_level": "medium",
           "order": 4,
@@ -70,7 +70,7 @@
           "id": "anh12-unit-1-p6",
           "name": "Part 6: Listening",
           "slug": "p6-listening",
-          "description": "Nghe về câu chuyện cuộc đời Steve Jobs",
+          "description": "Nghe về cuộc đời Walt Disney; kèm bài nghe mở rộng tương tự.",
           "duration_minutes": 45,
           "difficulty_level": "medium",
           "order": 6,
@@ -85,6 +85,26 @@
           "difficulty_level": "hard",
           "order": 7,
           "file": "anh12-unit-1-p7-writing.json"
+        },
+        {
+          "id": "anh12-unit-1-p8",
+          "name": "Part 8: Communication and Culture / CLIL",
+          "slug": "p8-communication-culture-clil",
+          "description": "Giao tiếp về nhân vật truyền cảm hứng và tìm hiểu những người để lại dấu ấn trong lịch sử.",
+          "duration_minutes": 45,
+          "difficulty_level": "medium",
+          "order": 8,
+          "file": "anh12-unit-1-p8-communication-culture-clil.json"
+        },
+        {
+          "id": "anh12-unit-1-p9",
+          "name": "Part 9: Looking Back and Project",
+          "slug": "p9-looking-back-project",
+          "description": "Ôn tập phát âm, từ vựng, ngữ pháp và thực hiện dự án về một cuộc đời đáng ngưỡng mộ.",
+          "duration_minutes": 45,
+          "difficulty_level": "medium",
+          "order": 9,
+          "file": "anh12-unit-1-p9-looking-back-project.json"
         }
       ]
     }

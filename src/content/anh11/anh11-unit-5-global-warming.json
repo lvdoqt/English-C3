@@ -8,9 +8,9 @@
       "slug": "unit-5-global-warming",
       "chapter": "Unit 5: Global Warming",
       "chapter_id": "A11",
-      "lesson_id": 5,
-      "description": "Học về nóng lên toàn cầu, biến đổi khí hậu, và mệnh đề hiện tại phân từ và quá khứ phân từ.",
-      "duration_minutes": 300,
+      "lesson_id": 6,
+      "description": "Global Warming: Present participle and past participle clauses; luyện kỹ năng và vận dụng qua dự án.",
+      "duration_minutes": 420,
       "difficulty_level": "medium",
       "is_published": true,
       "thumbnail_url": "https://images.unsplash.com/photo-1569163139394-de4798aa62b6?q=80&w=2670&auto=format&fit=crop",
@@ -20,19 +20,19 @@
           "id": "anh11-unit-5-p1",
           "name": "Part 1: Getting Started",
           "slug": "p1-getting-started",
-          "description": "Giới thiệu về nóng lên toàn cầu và biến đổi khí hậu",
+          "description": "Getting Started: Global Warming",
           "duration_minutes": 45,
-          "difficulty_level": "easy",
+          "difficulty_level": "medium",
           "order": 1,
           "file": "anh11-unit-5-p1-getting-started.json"
         },
         {
           "id": "anh11-unit-5-p2",
-          "name": "Part 2: Language - Vocabulary",
+          "name": "Part 2: Language - Vocabulary and Pronunciation",
           "slug": "p2-vocabulary",
-          "description": "Từ vựng về nóng lên toàn cầu và bảo vệ môi trường",
+          "description": "Language - Vocabulary and Pronunciation: Global Warming",
           "duration_minutes": 45,
-          "difficulty_level": "easy",
+          "difficulty_level": "medium",
           "order": 2,
           "file": "anh11-unit-5-p2-vocabulary.json"
         },
@@ -40,8 +40,8 @@
           "id": "anh11-unit-5-p3",
           "name": "Part 3: Language - Grammar",
           "slug": "p3-grammar",
-          "description": "Mệnh đề hiện tại phân từ và quá khứ phân từ (Present and Past Participle Clauses)",
-          "duration_minutes": 60,
+          "description": "Present participle and past participle clauses",
+          "duration_minutes": 45,
           "difficulty_level": "medium",
           "order": 3,
           "file": "anh11-unit-5-p3-grammar.json"
@@ -50,7 +50,7 @@
           "id": "anh11-unit-5-p4",
           "name": "Part 4: Reading",
           "slug": "p4-reading",
-          "description": "Đọc hiểu về nguyên nhân, hậu quả và giải pháp cho nóng lên toàn cầu",
+          "description": "Reading: Global Warming",
           "duration_minutes": 45,
           "difficulty_level": "medium",
           "order": 4,
@@ -60,7 +60,7 @@
           "id": "anh11-unit-5-p5",
           "name": "Part 5: Speaking",
           "slug": "p5-speaking",
-          "description": "Nói về nóng lên toàn cầu và hành động chống biến đổi khí hậu",
+          "description": "Speaking: Global Warming",
           "duration_minutes": 45,
           "difficulty_level": "medium",
           "order": 5,
@@ -70,7 +70,7 @@
           "id": "anh11-unit-5-p6",
           "name": "Part 6: Listening",
           "slug": "p6-listening",
-          "description": "Nghe về tác động của nóng lên toàn cầu",
+          "description": "Listening: Global Warming",
           "duration_minutes": 45,
           "difficulty_level": "medium",
           "order": 6,
@@ -80,11 +80,31 @@
           "id": "anh11-unit-5-p7",
           "name": "Part 7: Writing",
           "slug": "p7-writing",
-          "description": "Viết về nguyên nhân và hậu quả của nóng lên toàn cầu",
+          "description": "Write a leaflet (100–130 words) encouraging people to reduce black carbon emissions.",
           "duration_minutes": 60,
           "difficulty_level": "hard",
           "order": 7,
           "file": "anh11-unit-5-p7-writing.json"
+        },
+        {
+          "id": "anh11-unit-5-p8",
+          "name": "Part 8: Communication and Culture / CLIL",
+          "slug": "p8-communication-culture-clil",
+          "file": "anh11-unit-5-p8-communication-culture-clil.json",
+          "order": 8,
+          "duration_minutes": 45,
+          "difficulty_level": "medium",
+          "description": "Communication and Culture / CLIL: Global Warming"
+        },
+        {
+          "id": "anh11-unit-5-p9",
+          "name": "Part 9: Looking Back and Project",
+          "slug": "p9-looking-back-project",
+          "file": "anh11-unit-5-p9-looking-back-project.json",
+          "order": 9,
+          "duration_minutes": 45,
+          "difficulty_level": "medium",
+          "description": "Looking Back and Project: Global Warming"
         }
       ],
       "question_types": [
@@ -158,7 +178,6 @@
           }
         ],
         "exercises": [
-
           {
             "id": "reading1",
             "type": "reading",
@@ -230,7 +249,12 @@
             "id": "mcq1",
             "type": "mcq",
             "question": "The gases ______ by factories cause air pollution.",
-            "options": ["release", "releasing", "released", "to release"],
+            "options": [
+              "release",
+              "releasing",
+              "released",
+              "to release"
+            ],
             "correct": 2,
             "explanation": "Dùng past participle (released) để rút gọn mệnh đề quan hệ bị động."
           },
@@ -238,7 +262,12 @@
             "id": "mcq2",
             "type": "mcq",
             "question": "______ fossil fuels, we release greenhouse gases.",
-            "options": ["Burn", "Burning", "Burned", "To burn"],
+            "options": [
+              "Burn",
+              "Burning",
+              "Burned",
+              "To burn"
+            ],
             "correct": 1,
             "explanation": "Dùng present participle (Burning) để rút gọn mệnh đề trạng ngữ chủ động."
           },
@@ -246,7 +275,12 @@
             "id": "mcq3",
             "type": "mcq",
             "question": "______ is the increase in Earth's average temperature.",
-            "options": ["Global warm", "Global warming", "Globally warm", "Globe warming"],
+            "options": [
+              "Global warm",
+              "Global warming",
+              "Globally warm",
+              "Globe warming"
+            ],
             "correct": 1,
             "explanation": "Global warming: sự nóng lên toàn cầu."
           },
@@ -254,7 +288,12 @@
             "id": "mcq4",
             "type": "mcq",
             "question": "Countries ______ by climate change need international support.",
-            "options": ["affect", "affecting", "affected", "to affect"],
+            "options": [
+              "affect",
+              "affecting",
+              "affected",
+              "to affect"
+            ],
             "correct": 2,
             "explanation": "Dùng past participle (affected) để rút gọn mệnh đề quan hệ bị động."
           },
@@ -262,7 +301,12 @@
             "id": "mcq5",
             "type": "mcq",
             "question": "We need to reduce our carbon ______.",
-            "options": ["foot", "footprint", "print", "step"],
+            "options": [
+              "foot",
+              "footprint",
+              "print",
+              "step"
+            ],
             "correct": 1,
             "explanation": "Carbon footprint: lượng khí thải carbon."
           },
@@ -270,7 +314,12 @@
             "id": "mcq6",
             "type": "mcq",
             "question": "Ice caps are ______ rapidly due to global warming.",
-            "options": ["melt", "melting", "melted", "to melt"],
+            "options": [
+              "melt",
+              "melting",
+              "melted",
+              "to melt"
+            ],
             "correct": 1,
             "explanation": "Dùng present participle (melting) trong mệnh đề quan hệ chủ động hoặc present continuous."
           },
@@ -278,7 +327,12 @@
             "id": "mcq7",
             "type": "mcq",
             "question": "______ about the environment, she uses less plastic.",
-            "options": ["Worry", "Worrying", "Worried", "To worry"],
+            "options": [
+              "Worry",
+              "Worrying",
+              "Worried",
+              "To worry"
+            ],
             "correct": 2,
             "explanation": "Dùng past participle (Worried) vì 'she' bị lo lắng (bị động về mặt cảm xúc)."
           },
@@ -286,7 +340,12 @@
             "id": "mcq8",
             "type": "mcq",
             "question": "We should use ______ energy sources like solar and wind power.",
-            "options": ["renew", "renewable", "renewal", "renewing"],
+            "options": [
+              "renew",
+              "renewable",
+              "renewal",
+              "renewing"
+            ],
             "correct": 1,
             "explanation": "Renewable energy: năng lượng tái tạo (cần tính từ)."
           },
@@ -294,7 +353,12 @@
             "id": "mcq9",
             "type": "mcq",
             "question": "The report ______ last year shows alarming data.",
-            "options": ["publish", "publishing", "published", "to publish"],
+            "options": [
+              "publish",
+              "publishing",
+              "published",
+              "to publish"
+            ],
             "correct": 2,
             "explanation": "Dùng past participle (published) để rút gọn mệnh đề quan hệ bị động."
           },
@@ -302,7 +366,12 @@
             "id": "mcq10",
             "type": "mcq",
             "question": "______ temperatures cause ice to melt.",
-            "options": ["Rise", "Rising", "Risen", "To rise"],
+            "options": [
+              "Rise",
+              "Rising",
+              "Risen",
+              "To rise"
+            ],
             "correct": 1,
             "explanation": "Dùng present participle (Rising) để rút gọn mệnh đề quan hệ chủ động."
           },
@@ -310,7 +379,10 @@
             "id": "msq1",
             "type": "msq",
             "question_text": "Present participle clauses are used for active meanings.",
-            "options": ["True", "False"],
+            "options": [
+              "True",
+              "False"
+            ],
             "correct": 0,
             "explanation": "Đúng. Mệnh đề hiện tại phân từ (V-ing) dùng cho nghĩa chủ động."
           },
@@ -318,7 +390,10 @@
             "id": "msq2",
             "type": "msq",
             "question_text": "Past participle clauses are used for passive meanings.",
-            "options": ["True", "False"],
+            "options": [
+              "True",
+              "False"
+            ],
             "correct": 0,
             "explanation": "Đúng. Mệnh đề quá khứ phân từ (V3/ed) dùng cho nghĩa bị động."
           },
@@ -326,7 +401,10 @@
             "id": "msq3",
             "type": "msq",
             "question_text": "Burning fossil fuels is the main cause of global warming.",
-            "options": ["True", "False"],
+            "options": [
+              "True",
+              "False"
+            ],
             "correct": 0,
             "explanation": "Đúng. Đốt nhiên liệu hóa thạch là nguyên nhân chính gây nóng lên toàn cầu."
           },

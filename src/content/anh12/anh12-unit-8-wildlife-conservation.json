@@ -9,8 +9,8 @@
       "chapter": "Unit 8: Wildlife Conservation",
       "chapter_id": "A12",
       "lesson_id": 8,
-      "description": "Học về bảo tồn động vật hoang dã, các loài có nguy cơ tuyệt chủng và mệnh đề trạng ngữ chỉ điều kiện và so sánh.",
-      "duration_minutes": 300,
+      "description": "Wildlife Conservation: Adverbial clauses of condition and comparison; luyện kỹ năng và vận dụng qua dự án.",
+      "duration_minutes": 435,
       "difficulty_level": "medium",
       "is_published": true,
       "thumbnail_url": "https://images.unsplash.com/photo-1564760055775-d63b17a55c44?q=80&w=2676&auto=format&fit=crop",
@@ -80,11 +80,31 @@
           "id": "anh12-unit-8-p7",
           "name": "Part 7: Writing",
           "slug": "p7-writing",
-          "description": "Viết bài luận về bảo tồn động vật hoang dã",
+          "description": "Write a problem-solving report (180–200 words) about protecting tigers.",
           "duration_minutes": 60,
           "difficulty_level": "hard",
           "order": 7,
           "file": "anh12-unit-8-p7-writing.json"
+        },
+        {
+          "id": "anh12-unit-8-p8",
+          "name": "Part 8: Communication and Culture / CLIL",
+          "slug": "p8-communication-culture-clil",
+          "file": "anh12-unit-8-p8-communication-culture-clil.json",
+          "order": 8,
+          "duration_minutes": 45,
+          "difficulty_level": "medium",
+          "description": "Communication and Culture / CLIL: Wildlife Conservation"
+        },
+        {
+          "id": "anh12-unit-8-p9",
+          "name": "Part 9: Looking Back and Project",
+          "slug": "p9-looking-back-project",
+          "file": "anh12-unit-8-p9-looking-back-project.json",
+          "order": 9,
+          "duration_minutes": 45,
+          "difficulty_level": "medium",
+          "description": "Looking Back and Project: Wildlife Conservation"
         }
       ]
     }

@@ -9,8 +9,8 @@
       "chapter": "Unit 6: Artificial Intelligence",
       "chapter_id": "A12",
       "lesson_id": 6,
-      "description": "Học về trí tuệ nhân tạo, ứng dụng AI và thể sai khiến (chủ động và bị động).",
-      "duration_minutes": 300,
+      "description": "Artificial Intelligence: Active and passive causatives; luyện kỹ năng và vận dụng qua dự án.",
+      "duration_minutes": 435,
       "difficulty_level": "medium",
       "is_published": true,
       "thumbnail_url": "https://images.unsplash.com/photo-1677442136019-21780ecad995?q=80&w=2670&auto=format&fit=crop",
@@ -80,11 +80,31 @@
           "id": "anh12-unit-6-p7",
           "name": "Part 7: Writing",
           "slug": "p7-writing",
-          "description": "Viết bài luận về AI",
+          "description": "Write an essay (180–200 words) about advantages and disadvantages of home robots.",
           "duration_minutes": 60,
           "difficulty_level": "hard",
           "order": 7,
           "file": "anh12-unit-6-p7-writing.json"
+        },
+        {
+          "id": "anh12-unit-6-p8",
+          "name": "Part 8: Communication and Culture / CLIL",
+          "slug": "p8-communication-culture-clil",
+          "file": "anh12-unit-6-p8-communication-culture-clil.json",
+          "order": 8,
+          "duration_minutes": 45,
+          "difficulty_level": "medium",
+          "description": "Communication and Culture / CLIL: Artificial Intelligence"
+        },
+        {
+          "id": "anh12-unit-6-p9",
+          "name": "Part 9: Looking Back and Project",
+          "slug": "p9-looking-back-project",
+          "file": "anh12-unit-6-p9-looking-back-project.json",
+          "order": 9,
+          "duration_minutes": 45,
+          "difficulty_level": "medium",
+          "description": "Looking Back and Project: Artificial Intelligence"
         }
       ]
     }

@@ -271,6 +271,7 @@ const nextSubLesson = currentIndex < lesson.sub_lessons.length - 1 ? lesson.sub_
       const labels = ['A', 'B', 'C', 'D', 'E', 'F'];
       let idx = 0, correctCount = 0, answered = false;
       const total = practice.length;
+      const scoredTotal = practice.filter(p => p.type !== 'reading').length;
       const readingItem = practice.find(p => p.type === 'reading');
 
       const readingPanel = () => {
@@ -540,7 +541,7 @@ const nextSubLesson = currentIndex < lesson.sub_lessons.length - 1 ? lesson.sub_
           <div class="flex items-center gap-4 mb-5">
             <button id="play-btn" class="w-16 h-16 rounded-full bg-emerald-600 hover:bg-emerald-700 text-white text-3xl flex items-center justify-center shadow-lg transition-all">🔊</button>
             <audio id="au" src="${ex.audio || ''}" preload="none"></audio>
-            <span class="text-sm text-gray-500 dark:text-gray-400">Nhấn để nghe phát âm, sau đó chọn nghĩa.</span>
+            <span class="text-sm text-gray-500 dark:text-gray-400">Nhấn để nghe, sau đó chọn đáp án. Có thể nghe lại trước khi trả lời.</span>
           </div>
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-3" id="opts">
             ${ex.options.map((opt, oi) => `
@@ -640,13 +641,13 @@ const nextSubLesson = currentIndex < lesson.sub_lessons.length - 1 ? lesson.sub_
       }
 
       function showResult() {
-        const pct = Math.round((correctCount / total) * 100);
+        const pct = scoredTotal ? Math.round((correctCount / scoredTotal) * 100) : 100;
         const icon = pct === 100 ? '🏆' : pct >= 60 ? '🎉' : '💪';
-        const msg = pct === 100 ? 'Xuất sắc! Bạn đã nhớ chắc bộ từ vựng Unit 1.' : pct >= 60 ? 'Khá tốt! Ôn thêm một chút là hoàn hảo.' : 'Hãy xem lại lý thuyết và thử lại nhé.';
+        const msg = !scoredTotal ? 'Bạn đã hoàn thành phần đọc.' : pct === 100 ? 'Bạn đã hoàn thành đúng tất cả câu luyện tập!' : pct >= 60 ? 'Khá tốt! Hãy xem lại những câu chưa đúng.' : 'Hãy xem lại lý thuyết và thử lại nhé.';
         root.innerHTML = `
           <div class="text-center py-4">
             <div class="text-6xl mb-3">${icon}</div>
-            <h3 class="text-2xl font-bold text-gray-900 dark:text-gray-100 mb-2">Kết quả: ${correctCount}/${total}</h3>
+            <h3 class="text-2xl font-bold text-gray-900 dark:text-gray-100 mb-2">${scoredTotal ? `Kết quả: ${correctCount}/${scoredTotal}` : 'Hoàn thành'}</h3>
             <div class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-3 mb-4"><div class="h-full bg-gradient-to-r from-emerald-500 to-teal-500 rounded-full" style="width:${pct}%"></div></div>
             <p class="text-gray-600 dark:text-gray-400 mb-6">${msg}</p>
             <button id="restart-btn" class="bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-3 px-8 rounded-lg shadow transition-all">🔄 Làm lại</button>

@@ -2,6 +2,7 @@
 import '../styles/global.css';
 import DarkModeToggle from '@/components/DarkModeToggle.astro';
 import BackToTop from '@/components/BackToTop.astro';
+import { adsenseClient, adsenseEnabled } from '@/lib/adsense';
 
 interface Props {
   title: string;
@@ -29,6 +30,12 @@ const canonicalUrl = new URL(Astro.url.pathname, Astro.site ?? Astro.url.origin)
     <meta name="twitter:title" content={title} />
     <meta name="twitter:description" content={description} />
     <title>{title}</title>
+    {adsenseEnabled && (
+      <>
+        <meta name="google-adsense-account" content={adsenseClient} />
+        <script is:inline async crossorigin="anonymous" src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${adsenseClient}`}></script>
+      </>
+    )}
     <link rel="icon" type="image/svg+xml" href={`${base}favicon.svg`} />
 
     <!-- RSS Feeds -->

@@ -9,8 +9,8 @@
       "chapter": "Unit 7: The World of Mass Media",
       "chapter_id": "A12",
       "lesson_id": 7,
-      "description": "Học về phương tiện truyền thông đại chúng, ảnh hưởng và mệnh đề trạng ngữ chỉ cách thức và kết quả.",
-      "duration_minutes": 300,
+      "description": "The World of Mass Media: Adverbial clauses of manner and result; luyện kỹ năng và vận dụng qua dự án.",
+      "duration_minutes": 435,
       "difficulty_level": "medium",
       "is_published": true,
       "thumbnail_url": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?q=80&w=2670&auto=format&fit=crop",
@@ -80,11 +80,31 @@
           "id": "anh12-unit-7-p7",
           "name": "Part 7: Writing",
           "slug": "p7-writing",
-          "description": "Viết bài báo về truyền thông",
+          "description": "Describe a pie chart (150–180 words) for a fictional survey of 100 students’ preferred news source: online news sites 40%, social media 30%, television 20%, printed newspapers 10%.",
           "duration_minutes": 60,
           "difficulty_level": "hard",
           "order": 7,
           "file": "anh12-unit-7-p7-writing.json"
+        },
+        {
+          "id": "anh12-unit-7-p8",
+          "name": "Part 8: Communication and Culture / CLIL",
+          "slug": "p8-communication-culture-clil",
+          "file": "anh12-unit-7-p8-communication-culture-clil.json",
+          "order": 8,
+          "duration_minutes": 45,
+          "difficulty_level": "medium",
+          "description": "Communication and Culture / CLIL: The World of Mass Media"
+        },
+        {
+          "id": "anh12-unit-7-p9",
+          "name": "Part 9: Looking Back and Project",
+          "slug": "p9-looking-back-project",
+          "file": "anh12-unit-7-p9-looking-back-project.json",
+          "order": 9,
+          "duration_minutes": 45,
+          "difficulty_level": "medium",
+          "description": "Looking Back and Project: The World of Mass Media"
         }
       ]
     }

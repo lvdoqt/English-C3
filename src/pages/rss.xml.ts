@@ -2,8 +2,7 @@ import type { APIContext } from 'astro';
 import { getAllLessons } from '@/lib/lessons';
 import { getGrades, getSubjects } from '@/lib/lessons';
 
-const SITE = 'https://lop12.com';
-const BASE = '/anh/';
+const BASE = import.meta.env.BASE_URL;
 
 function escapeXml(input: string): string {
   return input
@@ -14,11 +13,13 @@ function escapeXml(input: string): string {
     .replace(/'/g, '&apos;');
 }
 
-function lessonUrl(id: string, subjectSlug: string, grade: number): string {
-  return `${SITE}${BASE}lessons/${subjectSlug}-${grade}/${id}`;
+function lessonUrl(site: URL, id: string, subjectSlug: string, grade: number): string {
+  return new URL(`${BASE}lessons/${subjectSlug}-${grade}/${id}`, site).href;
 }
 
-export function GET({}: APIContext) {
+export function GET({ site }: APIContext) {
+  if (!site) throw new Error('RSS requires Astro site configuration.');
+  const SITE = site.origin;
   const lessons = getAllLessons();
   const grades = getGrades();
   const subjects = getSubjects();
@@ -41,16 +42,17 @@ export function GET({}: APIContext) {
     })
     .slice(0, 50)
     .map(l => {
-      const url = lessonUrl(l.id, l.subject_slug || 'tieng-anh', l.conf_grade || 12);
+      const url = lessonUrl(site, l.id, l.subject_slug || 'tieng-anh', l.conf_grade || 12);
       const title = `${subjectName(l.subject_slug || 'tieng-anh')} ${gradeName(l.conf_grade || 12)} - ${l.name}`;
       const desc = l.description || l.name;
-      const pubDate = l.lastModified ? new Date(l.lastModified).toUTCString() : new Date().toUTCString();
+      const date = l.lastModified ? new Date(l.lastModified) : null;
+      const pubDate = date && Number.isFinite(date.getTime()) ? `<pubDate>${date.toUTCString()}</pubDate>` : '';
       return `<item>
     <title>${escapeXml(title)}</title>
-    <link>${url}</link>
-    <guid isPermaLink="true">${url}</guid>
+    <link>${escapeXml(url)}</link>
+    <guid isPermaLink="true">${escapeXml(url)}</guid>
     <description>${escapeXml(desc)}</description>
-    <pubDate>${pubDate}</pubDate>
+    ${pubDate}
   </item>`;
     })
     .join('\n  ');
@@ -69,6 +71,6 @@ export function GET({}: APIContext) {
 </rss>`;
 
   return new Response(rss, {
-    headers: { 'Content-Type': 'application/xml; charset=utf-8' },
+    headers: { 'Content-Type': 'application/rss+xml; charset=utf-8' },
   });
 }

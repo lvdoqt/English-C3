@@ -9,8 +9,8 @@
       "chapter": "Unit 3: Cities of the Future",
       "chapter_id": "A11",
       "lesson_id": 3,
-      "description": "Học về thành phố thông minh, phát triển đô thị bền vững, động từ trạng thái và động từ nối.",
-      "duration_minutes": 300,
+      "description": "Cities of the Future: Stative verbs in the continuous form; linking verbs; luyện kỹ năng và vận dụng qua dự án.",
+      "duration_minutes": 420,
       "difficulty_level": "medium",
       "is_published": true,
       "thumbnail_url": "https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?q=80&w=2670&auto=format&fit=crop",
@@ -20,19 +20,19 @@
           "id": "anh11-unit-3-p1",
           "name": "Part 1: Getting Started",
           "slug": "p1-getting-started",
-          "description": "Giới thiệu về thành phố thông minh và thành phố tương lai",
+          "description": "Getting Started: Cities of the Future",
           "duration_minutes": 45,
-          "difficulty_level": "easy",
+          "difficulty_level": "medium",
           "order": 1,
           "file": "anh11-unit-3-p1-getting-started.json"
         },
         {
           "id": "anh11-unit-3-p2",
-          "name": "Part 2: Language - Vocabulary",
+          "name": "Part 2: Language - Vocabulary and Pronunciation",
           "slug": "p2-vocabulary",
-          "description": "Từ vựng về thành phố thông minh và phát triển bền vững",
+          "description": "Language - Vocabulary and Pronunciation: Cities of the Future",
           "duration_minutes": 45,
-          "difficulty_level": "easy",
+          "difficulty_level": "medium",
           "order": 2,
           "file": "anh11-unit-3-p2-vocabulary.json"
         },
@@ -40,8 +40,8 @@
           "id": "anh11-unit-3-p3",
           "name": "Part 3: Language - Grammar",
           "slug": "p3-grammar",
-          "description": "Động từ trạng thái và động từ nối (Stative verbs and Linking verbs)",
-          "duration_minutes": 60,
+          "description": "Stative verbs in the continuous form; linking verbs",
+          "duration_minutes": 45,
           "difficulty_level": "medium",
           "order": 3,
           "file": "anh11-unit-3-p3-grammar.json"
@@ -50,7 +50,7 @@
           "id": "anh11-unit-3-p4",
           "name": "Part 4: Reading",
           "slug": "p4-reading",
-          "description": "Đọc hiểu về thành phố thông minh và cuộc sống đô thị tương lai",
+          "description": "Reading: Cities of the Future",
           "duration_minutes": 45,
           "difficulty_level": "medium",
           "order": 4,
@@ -60,7 +60,7 @@
           "id": "anh11-unit-3-p5",
           "name": "Part 5: Speaking",
           "slug": "p5-speaking",
-          "description": "Nói về thành phố tương lai và phát triển bền vững",
+          "description": "Speaking: Cities of the Future",
           "duration_minutes": 45,
           "difficulty_level": "medium",
           "order": 5,
@@ -70,7 +70,7 @@
           "id": "anh11-unit-3-p6",
           "name": "Part 6: Listening",
           "slug": "p6-listening",
-          "description": "Nghe về phát triển đô thị bền vững",
+          "description": "Listening: Cities of the Future",
           "duration_minutes": 45,
           "difficulty_level": "medium",
           "order": 6,
@@ -80,11 +80,31 @@
           "id": "anh11-unit-3-p7",
           "name": "Part 7: Writing",
           "slug": "p7-writing",
-          "description": "Viết về thành phố lý tưởng của tương lai",
+          "description": "Write an article (120–150 words) about advantages and disadvantages of living in a smart city.",
           "duration_minutes": 60,
           "difficulty_level": "hard",
           "order": 7,
           "file": "anh11-unit-3-p7-writing.json"
+        },
+        {
+          "id": "anh11-unit-3-p8",
+          "name": "Part 8: Communication and Culture / CLIL",
+          "slug": "p8-communication-culture-clil",
+          "file": "anh11-unit-3-p8-communication-culture-clil.json",
+          "order": 8,
+          "duration_minutes": 45,
+          "difficulty_level": "medium",
+          "description": "Communication and Culture / CLIL: Cities of the Future"
+        },
+        {
+          "id": "anh11-unit-3-p9",
+          "name": "Part 9: Looking Back and Project",
+          "slug": "p9-looking-back-project",
+          "file": "anh11-unit-3-p9-looking-back-project.json",
+          "order": 9,
+          "duration_minutes": 45,
+          "difficulty_level": "medium",
+          "description": "Looking Back and Project: Cities of the Future"
         }
       ],
       "question_types": [
@@ -158,7 +178,6 @@
           }
         ],
         "exercises": [
-
           {
             "id": "reading1",
             "type": "reading",
@@ -230,7 +249,12 @@
             "id": "mcq1",
             "type": "mcq",
             "question": "A ______ city uses technology to improve the quality of life.",
-            "options": ["smart", "smartly", "smarter", "smartness"],
+            "options": [
+              "smart",
+              "smartly",
+              "smarter",
+              "smartness"
+            ],
             "correct": 0,
             "explanation": "Smart city: thành phố thông minh (cần tính từ)."
           },
@@ -238,7 +262,12 @@
             "id": "mcq2",
             "type": "mcq",
             "question": "The plan ______ very practical and effective.",
-            "options": ["sounds", "is sounding", "sound", "sounded"],
+            "options": [
+              "sounds",
+              "is sounding",
+              "sound",
+              "sounded"
+            ],
             "correct": 0,
             "explanation": "Dùng 'sounds' (linking verb) ở thì hiện tại đơn, không dùng tiếp diễn."
           },
@@ -246,7 +275,12 @@
             "id": "mcq3",
             "type": "mcq",
             "question": "We need to develop ______ infrastructure for the city.",
-            "options": ["sustain", "sustainable", "sustainability", "sustainably"],
+            "options": [
+              "sustain",
+              "sustainable",
+              "sustainability",
+              "sustainably"
+            ],
             "correct": 1,
             "explanation": "Sustainable (adj): bền vững - cần tính từ bổ nghĩa cho danh từ 'infrastructure'."
           },
@@ -254,7 +288,12 @@
             "id": "mcq4",
             "type": "mcq",
             "question": "I ______ that smart cities are the future of urban development.",
-            "options": ["am believing", "believe", "believes", "believed"],
+            "options": [
+              "am believing",
+              "believe",
+              "believes",
+              "believed"
+            ],
             "correct": 1,
             "explanation": "Believe là stative verb, không dùng ở thì tiếp diễn."
           },
@@ -262,7 +301,12 @@
             "id": "mcq5",
             "type": "mcq",
             "question": "The city is becoming more ______.",
-            "options": ["liveable", "live", "living", "lively"],
+            "options": [
+              "liveable",
+              "live",
+              "living",
+              "lively"
+            ],
             "correct": 0,
             "explanation": "Liveable (adj): đáng sống - sau linking verb 'becoming' cần tính từ."
           },
@@ -270,7 +314,12 @@
             "id": "mcq6",
             "type": "mcq",
             "question": "This solution ______ good for reducing traffic congestion.",
-            "options": ["looks", "is looking", "look", "looking"],
+            "options": [
+              "looks",
+              "is looking",
+              "look",
+              "looking"
+            ],
             "correct": 0,
             "explanation": "Looks (linking verb) + adjective (good), không dùng tiếp diễn."
           },
@@ -278,7 +327,12 @@
             "id": "mcq7",
             "type": "mcq",
             "question": "The government wants to reduce air ______ in the city.",
-            "options": ["pollute", "pollution", "polluted", "polluting"],
+            "options": [
+              "pollute",
+              "pollution",
+              "polluted",
+              "polluting"
+            ],
             "correct": 1,
             "explanation": "Pollution (n): sự ô nhiễm - cần danh từ sau 'air'."
           },
@@ -286,7 +340,12 @@
             "id": "mcq8",
             "type": "mcq",
             "question": "The new technology ______ to many sensors and devices.",
-            "options": ["belongs", "is belonging", "belong", "belonged"],
+            "options": [
+              "belongs",
+              "is belonging",
+              "belong",
+              "belonged"
+            ],
             "correct": 0,
             "explanation": "Belong là stative verb, không dùng ở thì tiếp diễn."
           },
@@ -294,7 +353,12 @@
             "id": "mcq9",
             "type": "mcq",
             "question": "Cities need more green ______ for people to relax.",
-            "options": ["space", "spaces", "spacing", "spacious"],
+            "options": [
+              "space",
+              "spaces",
+              "spacing",
+              "spacious"
+            ],
             "correct": 1,
             "explanation": "Green spaces: không gian xanh (dùng số nhiều)."
           },
@@ -302,7 +366,12 @@
             "id": "mcq10",
             "type": "mcq",
             "question": "The future of cities ______ very exciting and promising.",
-            "options": ["seems", "is seeming", "seem", "seemed"],
+            "options": [
+              "seems",
+              "is seeming",
+              "seem",
+              "seemed"
+            ],
             "correct": 0,
             "explanation": "Seem là linking verb, không dùng ở thì tiếp diễn. Chủ ngữ 'future' là số ít."
           },
@@ -310,7 +379,10 @@
             "id": "msq1",
             "type": "msq",
             "question_text": "Stative verbs can be used in continuous tenses.",
-            "options": ["True", "False"],
+            "options": [
+              "True",
+              "False"
+            ],
             "correct": 1,
             "explanation": "Sai. Động từ trạng thái thường KHÔNG dùng ở thì tiếp diễn."
           },
@@ -318,7 +390,10 @@
             "id": "msq2",
             "type": "msq",
             "question_text": "After linking verbs, we use adjectives, not adverbs.",
-            "options": ["True", "False"],
+            "options": [
+              "True",
+              "False"
+            ],
             "correct": 0,
             "explanation": "Đúng. Sau động từ nối dùng tính từ (The city looks beautiful, NOT beautifully)."
           },
@@ -326,7 +401,10 @@
             "id": "msq3",
             "type": "msq",
             "question_text": "Smart cities use technology to collect data and improve services.",
-            "options": ["True", "False"],
+            "options": [
+              "True",
+              "False"
+            ],
             "correct": 0,
             "explanation": "Đúng. Thành phố thông minh sử dụng công nghệ để thu thập dữ liệu và cải thiện dịch vụ."
           },

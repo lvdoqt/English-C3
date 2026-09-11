@@ -9,8 +9,8 @@
       "chapter": "Unit 9: Career Paths",
       "chapter_id": "A12",
       "lesson_id": 9,
-      "description": "Học về con đường sự nghiệp, kỹ năng nghề nghiệp và cụm động từ có 3 từ.",
-      "duration_minutes": 300,
+      "description": "Career Paths: Three-word phrasal verbs; luyện kỹ năng và vận dụng qua dự án.",
+      "duration_minutes": 435,
       "difficulty_level": "medium",
       "is_published": true,
       "thumbnail_url": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?q=80&w=2670&auto=format&fit=crop",
@@ -80,11 +80,31 @@
           "id": "anh12-unit-9-p7",
           "name": "Part 7: Writing",
           "slug": "p7-writing",
-          "description": "Viết về kế hoạch nghề nghiệp",
+          "description": "Write a CV (150–180 words) for a fictional student applying to assist at a school event.",
           "duration_minutes": 60,
           "difficulty_level": "hard",
           "order": 7,
           "file": "anh12-unit-9-p7-writing.json"
+        },
+        {
+          "id": "anh12-unit-9-p8",
+          "name": "Part 8: Communication and Culture / CLIL",
+          "slug": "p8-communication-culture-clil",
+          "file": "anh12-unit-9-p8-communication-culture-clil.json",
+          "order": 8,
+          "duration_minutes": 45,
+          "difficulty_level": "medium",
+          "description": "Communication and Culture / CLIL: Career Paths"
+        },
+        {
+          "id": "anh12-unit-9-p9",
+          "name": "Part 9: Looking Back and Project",
+          "slug": "p9-looking-back-project",
+          "file": "anh12-unit-9-p9-looking-back-project.json",
+          "order": 9,
+          "duration_minutes": 45,
+          "difficulty_level": "medium",
+          "description": "Looking Back and Project: Career Paths"
         }
       ]
     }

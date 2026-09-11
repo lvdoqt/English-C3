@@ -1,0 +1,27 @@
+{
+  "id": "anh12-unit-1-p9",
+  "name": "Part 9: Looking Back and Project",
+  "content": {
+    "theory": {
+      "title": "Looking Back and Project: Life Stories We Admire",
+      "sections": [
+        {"heading":"1. Checklist ôn tập","content":"<div class='grid md:grid-cols-2 gap-4'><div class='p-4 bg-purple-50 dark:bg-purple-900/20 rounded-lg'><strong>Pronunciation</strong><ul class='list-disc pl-5 mt-2'><li>/eɪ/: make, name, translated</li><li>/əʊ/: role, wrote, hopeful</li></ul></div><div class='p-4 bg-purple-50 dark:bg-purple-900/20 rounded-lg'><strong>Vocabulary</strong><ul class='list-disc pl-5 mt-2'><li>attend school/college</li><li>have a difficult childhood / a long marriage</li><li>an impressive achievement</li><li>admire somebody for something</li></ul></div><div class='p-4 bg-purple-50 dark:bg-purple-900/20 rounded-lg'><strong>Grammar</strong><p class='mt-2'>Past simple: completed events and sequence. Past continuous: an action in progress at a past time. Use the two together for an interruption.</p></div><div class='p-4 bg-purple-50 dark:bg-purple-900/20 rounded-lg'><strong>Skills</strong><p class='mt-2'>Identify the life-event timeline, support an opinion with evidence, and organise a short biography chronologically.</p></div></div>"},
+        {"heading":"2. Dự án: A life story wall / digital profile","content":"<div class='bg-rose-50 dark:bg-rose-900/20 p-5 rounded-xl'><p><strong>Nhiệm vụ:</strong> Làm theo nhóm 3–4 em một poster hoặc trang trình chiếu về một người có câu chuyện cuộc đời đáng ngưỡng mộ.</p><ol class='list-decimal pl-6 mt-3 space-y-2'><li>Chọn nhân vật và kiểm tra nguồn đáng tin cậy.</li><li>Lập timeline 4–6 mốc quan trọng.</li><li>Viết phần giới thiệu 120–150 từ: background, challenges, achievements, legacy.</li><li>Thêm trích dẫn nguồn hoặc ghi rõ nguồn ảnh.</li><li>Trình bày trong 2 phút; mỗi thành viên nói ít nhất một phần.</li></ol></div>"},
+        {"heading":"3. Tiêu chí tự đánh giá","content":"<table class='min-w-full border-collapse'><thead><tr><th class='border p-2'>Tiêu chí</th><th class='border p-2'>Đạt</th></tr></thead><tbody><tr><td class='border p-2'>Thông tin chính xác, có nguồn</td><td class='border p-2'>/ 2</td></tr><tr><td class='border p-2'>Dùng từ vựng chủ đề và ngữ pháp phù hợp</td><td class='border p-2'>/ 3</td></tr><tr><td class='border p-2'>Bố cục rõ, có timeline/dẫn chứng</td><td class='border p-2'>/ 2</td></tr><tr><td class='border p-2'>Trình bày hợp tác, dễ hiểu</td><td class='border p-2'>/ 3</td></tr></tbody></table>"}
+      ]
+    },
+    "practice": [
+      {"type":"mcq","question":"Which word contains the /eɪ/ sound?","options":["made","role","doctor","volunteer"],"correct":0,"explanation":"‘made’ có nguyên âm đôi /eɪ/."},
+      {"type":"mcq","question":"Complete: 'While she _____ at the hospital, she _____ a diary.'","options":["worked / wrote","was working / wrote","was working / was wrote","worked / was writing"],"correct":1,"explanation":"Hành động đang diễn ra dùng past continuous; hành động xen vào/hoàn tất dùng past simple."},
+      {"type":"mcq","question":"Which project source is most suitable for a biographical fact?","options":["A museum or official archive","An anonymous social-media comment","A friend’s guess","An unverified quotation image"],"correct":0,"explanation":"Nguồn chính thống giúp kiểm tra độ chính xác của sự kiện."},
+      {"type":"mcq","question":"Choose the best order for a biography.","options":["legacy → childhood → achievements","childhood → challenges → achievements → legacy","achievements → birth → childhood","opinion → title → no evidence"],"correct":1,"explanation":"Trình tự thời gian giúp người đọc theo dõi câu chuyện rõ ràng."},
+      {"type":"mcq","question":"Which item is required in the project?","options":["A timeline of important events","A copied textbook page","Only a list of adjectives","No sources"],"correct":0,"explanation":"Timeline là một sản phẩm bắt buộc của dự án này."}
+    ],
+    "exercises": [
+      {"id":"p9-ex1","type":"mcq","question":"Choose the word with the /əʊ/ sound.","options":["wrote","made","war","admire"],"correct":0,"explanation":"‘wrote’ được phát âm với /əʊ/."},
+      {"id":"p9-ex2","type":"mcq","question":"Choose the correct form: 'They _____ the article after they _____ enough information.'","options":["published / collected","were publishing / collect","publish / were collecting","were published / collected"],"correct":0,"explanation":"Hai sự kiện hoàn tất theo trình tự trong quá khứ dùng past simple."},
+      {"id":"p9-ex3","type":"matching","question":"Match the phrase with its meaning.","pairs":[{"left":"attend college","right":"study at a college"},{"left":"impressive achievement","right":"a very remarkable success"},{"left":"be admired for courage","right":"be respected because of bravery"},{"left":"leave a legacy","right":"leave a lasting influence"}],"explanation":"Các cụm từ đều nằm trong chủ điểm Life Stories We Admire."},
+      {"id":"p9-ex4","type":"essay","question":"Create the content plan for your group project: name the person, list 4–6 timeline events, give two reliable sources to consult, and draft a 120–150-word biography. Mark two past simple verbs and one past continuous verb.","answer_guide":"Use headings: Person; Timeline; Sources; Draft. The draft should be chronological and distinguish facts from your own opinion. Cite source names/links in the final product.","explanation":"Bài làm được chấm theo checklist: accuracy, language, organisation, and collaboration."}
+    ]
+  }
+}

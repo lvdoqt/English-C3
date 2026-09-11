@@ -4,13 +4,13 @@
   "lessons": [
     {
       "id": "anh11-unit-7",
-      "name": "Unit 7: Education Options for School-Leavers",
+      "name": "Unit 7: Education Options for School-leavers",
       "slug": "unit-7-education-options",
-      "chapter": "Unit 7: Education Options for School-Leavers",
+      "chapter": "Unit 7: Education Options for School-leavers",
       "chapter_id": "A11",
-      "lesson_id": 7,
-      "description": "Học về các lựa chọn giáo dục và nghề nghiệp sau tốt nghiệp, danh động từ hoàn thành và mệnh đề phân từ hoàn thành.",
-      "duration_minutes": 300,
+      "lesson_id": 9,
+      "description": "Education Options for School-leavers: Perfect gerunds and perfect participle clauses; luyện kỹ năng và vận dụng qua dự án.",
+      "duration_minutes": 420,
       "difficulty_level": "medium",
       "is_published": true,
       "thumbnail_url": "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?q=80&w=2670&auto=format&fit=crop",
@@ -20,19 +20,19 @@
           "id": "anh11-unit-7-p1",
           "name": "Part 1: Getting Started",
           "slug": "p1-getting-started",
-          "description": "Giới thiệu về các lựa chọn giáo dục sau khi tốt nghiệp trung học",
+          "description": "Getting Started: Education Options for School-leavers",
           "duration_minutes": 45,
-          "difficulty_level": "easy",
+          "difficulty_level": "medium",
           "order": 1,
           "file": "anh11-unit-7-p1-getting-started.json"
         },
         {
           "id": "anh11-unit-7-p2",
-          "name": "Part 2: Language - Vocabulary",
+          "name": "Part 2: Language - Vocabulary and Pronunciation",
           "slug": "p2-vocabulary",
-          "description": "Từ vựng về giáo dục và lựa chọn nghề nghiệp",
+          "description": "Language - Vocabulary and Pronunciation: Education Options for School-leavers",
           "duration_minutes": 45,
-          "difficulty_level": "easy",
+          "difficulty_level": "medium",
           "order": 2,
           "file": "anh11-unit-7-p2-vocabulary.json"
         },
@@ -40,8 +40,8 @@
           "id": "anh11-unit-7-p3",
           "name": "Part 3: Language - Grammar",
           "slug": "p3-grammar",
-          "description": "Danh động từ hoàn thành và mệnh đề phân từ hoàn thành (Perfect Gerunds and Perfect Participle Clauses)",
-          "duration_minutes": 60,
+          "description": "Perfect gerunds and perfect participle clauses",
+          "duration_minutes": 45,
           "difficulty_level": "medium",
           "order": 3,
           "file": "anh11-unit-7-p3-grammar.json"
@@ -50,7 +50,7 @@
           "id": "anh11-unit-7-p4",
           "name": "Part 4: Reading",
           "slug": "p4-reading",
-          "description": "Đọc hiểu về lựa chọn giữa đại học và đào tạo nghề",
+          "description": "Reading: Education Options for School-leavers",
           "duration_minutes": 45,
           "difficulty_level": "medium",
           "order": 4,
@@ -60,7 +60,7 @@
           "id": "anh11-unit-7-p5",
           "name": "Part 5: Speaking",
           "slug": "p5-speaking",
-          "description": "Nói về kế hoạch giáo dục và nghề nghiệp",
+          "description": "Speaking: Education Options for School-leavers",
           "duration_minutes": 45,
           "difficulty_level": "medium",
           "order": 5,
@@ -70,7 +70,7 @@
           "id": "anh11-unit-7-p6",
           "name": "Part 6: Listening",
           "slug": "p6-listening",
-          "description": "Nghe về chương trình học nghề",
+          "description": "Listening: Education Options for School-leavers",
           "duration_minutes": 45,
           "difficulty_level": "medium",
           "order": 6,
@@ -80,11 +80,31 @@
           "id": "anh11-unit-7-p7",
           "name": "Part 7: Writing",
           "slug": "p7-writing",
-          "description": "Viết về kế hoạch học tập sau tốt nghiệp",
+          "description": "Write a request letter (120–150 words) asking about a vocational course.",
           "duration_minutes": 60,
           "difficulty_level": "hard",
           "order": 7,
           "file": "anh11-unit-7-p7-writing.json"
+        },
+        {
+          "id": "anh11-unit-7-p8",
+          "name": "Part 8: Communication and Culture / CLIL",
+          "slug": "p8-communication-culture-clil",
+          "file": "anh11-unit-7-p8-communication-culture-clil.json",
+          "order": 8,
+          "duration_minutes": 45,
+          "difficulty_level": "medium",
+          "description": "Communication and Culture / CLIL: Education Options for School-leavers"
+        },
+        {
+          "id": "anh11-unit-7-p9",
+          "name": "Part 9: Looking Back and Project",
+          "slug": "p9-looking-back-project",
+          "file": "anh11-unit-7-p9-looking-back-project.json",
+          "order": 9,
+          "duration_minutes": 45,
+          "difficulty_level": "medium",
+          "description": "Looking Back and Project: Education Options for School-leavers"
         }
       ],
       "question_types": [
@@ -233,7 +253,12 @@
             "id": "mcq1",
             "type": "mcq",
             "question": "______ completed the course, she received a certificate.",
-            "options": ["Have", "Having", "Has", "Had"],
+            "options": [
+              "Have",
+              "Having",
+              "Has",
+              "Had"
+            ],
             "correct": 1,
             "explanation": "Perfect participle clause: Having + V3/ed để rút gọn mệnh đề."
           },
@@ -241,7 +266,12 @@
             "id": "mcq2",
             "type": "mcq",
             "question": "He admitted ______ a mistake in his application.",
-            "options": ["make", "to make", "having made", "made"],
+            "options": [
+              "make",
+              "to make",
+              "having made",
+              "made"
+            ],
             "correct": 2,
             "explanation": "Sau 'admit' dùng perfect gerund (having + V3/ed) để nhấn mạnh hành động đã hoàn thành."
           },
@@ -249,7 +279,12 @@
             "id": "mcq3",
             "type": "mcq",
             "question": "______ studied science subjects helped me choose my degree.",
-            "options": ["Have", "Having", "Has", "Had"],
+            "options": [
+              "Have",
+              "Having",
+              "Has",
+              "Had"
+            ],
             "correct": 1,
             "explanation": "Perfect gerund làm chủ ngữ: Having + V3/ed + V(singular)."
           },
@@ -257,7 +292,12 @@
             "id": "mcq4",
             "type": "mcq",
             "question": "She wants to pursue a ______ in medicine.",
-            "options": ["career", "work", "job", "employment"],
+            "options": [
+              "career",
+              "work",
+              "job",
+              "employment"
+            ],
             "correct": 0,
             "explanation": "Pursue a career: theo đuổi sự nghiệp."
           },
@@ -265,7 +305,12 @@
             "id": "mcq5",
             "type": "mcq",
             "question": "______ training focuses on practical skills for specific jobs.",
-            "options": ["Academic", "Vocational", "Theoretical", "General"],
+            "options": [
+              "Academic",
+              "Vocational",
+              "Theoretical",
+              "General"
+            ],
             "correct": 1,
             "explanation": "Vocational training: đào tạo nghề, tập trung vào kỹ năng thực hành."
           },
@@ -273,7 +318,12 @@
             "id": "mcq6",
             "type": "mcq",
             "question": "______ finished school, he took a gap year to travel.",
-            "options": ["Have", "Having", "Has", "Had"],
+            "options": [
+              "Have",
+              "Having",
+              "Has",
+              "Had"
+            ],
             "correct": 1,
             "explanation": "Perfect participle clause: Having finished = After he had finished."
           },
@@ -281,7 +331,12 @@
             "id": "mcq7",
             "type": "mcq",
             "question": "You need certain ______ to apply for this job.",
-            "options": ["qualify", "qualifications", "qualified", "qualifying"],
+            "options": [
+              "qualify",
+              "qualifications",
+              "qualified",
+              "qualifying"
+            ],
             "correct": 1,
             "explanation": "Qualifications (n): bằng cấp, trình độ."
           },
@@ -289,7 +344,12 @@
             "id": "mcq8",
             "type": "mcq",
             "question": "She regretted ______ harder at school.",
-            "options": ["not study", "not to study", "not having studied", "not studied"],
+            "options": [
+              "not study",
+              "not to study",
+              "not having studied",
+              "not studied"
+            ],
             "correct": 2,
             "explanation": "Sau 'regret' dùng perfect gerund. Phủ định: not having + V3/ed."
           },
@@ -297,7 +357,12 @@
             "id": "mcq9",
             "type": "mcq",
             "question": "An ______ program allows you to learn while working.",
-            "options": ["apprentice", "apprenticeship", "apprenticed", "apprenticing"],
+            "options": [
+              "apprentice",
+              "apprenticeship",
+              "apprenticed",
+              "apprenticing"
+            ],
             "correct": 1,
             "explanation": "Apprenticeship (n): chương trình học nghề."
           },
@@ -305,7 +370,12 @@
             "id": "mcq10",
             "type": "mcq",
             "question": "______ gained practical experience, he found a job easily.",
-            "options": ["Have", "Having", "Has", "Had"],
+            "options": [
+              "Have",
+              "Having",
+              "Has",
+              "Had"
+            ],
             "correct": 1,
             "explanation": "Perfect participle clause: Having gained = Because he had gained."
           },
@@ -313,7 +383,10 @@
             "id": "msq1",
             "type": "msq",
             "question_text": "Perfect gerunds are used to emphasize actions completed before another action.",
-            "options": ["True", "False"],
+            "options": [
+              "True",
+              "False"
+            ],
             "correct": 0,
             "explanation": "Đúng. Perfect gerunds (having + V3/ed) nhấn mạnh hành động đã hoàn thành trước hành động khác."
           },
@@ -321,7 +394,10 @@
             "id": "msq2",
             "type": "msq",
             "question_text": "Vocational training focuses on theoretical knowledge rather than practical skills.",
-            "options": ["True", "False"],
+            "options": [
+              "True",
+              "False"
+            ],
             "correct": 1,
             "explanation": "Sai. Đào tạo nghề tập trung vào kỹ năng thực hành, không phải kiến thức lý thuyết."
           },
@@ -329,7 +405,10 @@
             "id": "msq3",
             "type": "msq",
             "question_text": "Perfect participle clauses can be used to reduce time and reason clauses.",
-            "options": ["True", "False"],
+            "options": [
+              "True",
+              "False"
+            ],
             "correct": 0,
             "explanation": "Đúng. Mệnh đề phân từ hoàn thành có thể rút gọn mệnh đề chỉ thời gian và nguyên nhân."
           },

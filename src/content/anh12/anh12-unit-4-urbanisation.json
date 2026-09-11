@@ -9,8 +9,8 @@
       "chapter": "Unit 4: Urbanisation",
       "chapter_id": "A12",
       "lesson_id": 4,
-      "description": "Học về đô thị hóa, thì hiện tại hoàn thành và so sánh kép.",
-      "duration_minutes": 300,
+      "description": "Urbanisation: Present perfect; double comparatives; luyện kỹ năng và vận dụng qua dự án.",
+      "duration_minutes": 435,
       "difficulty_level": "medium",
       "is_published": true,
       "thumbnail_url": "https://images.unsplash.com/photo-1449824913935-59a10b8d2000?q=80&w=2670&auto=format&fit=crop",
@@ -80,11 +80,31 @@
           "id": "anh12-unit-4-p7",
           "name": "Part 7: Writing",
           "slug": "p7-writing",
-          "description": "Viết bài luận về đô thị hóa",
+          "description": "Describe a line graph (150–180 words) of the urban population share in an imaginary town: 2000: 30%; 2010: 40%; 2020: 55%; 2025: 60%.",
           "duration_minutes": 60,
           "difficulty_level": "hard",
           "order": 7,
           "file": "anh12-unit-4-p7-writing.json"
+        },
+        {
+          "id": "anh12-unit-4-p8",
+          "name": "Part 8: Communication and Culture / CLIL",
+          "slug": "p8-communication-culture-clil",
+          "file": "anh12-unit-4-p8-communication-culture-clil.json",
+          "order": 8,
+          "duration_minutes": 45,
+          "difficulty_level": "medium",
+          "description": "Communication and Culture / CLIL: Urbanisation"
+        },
+        {
+          "id": "anh12-unit-4-p9",
+          "name": "Part 9: Looking Back and Project",
+          "slug": "p9-looking-back-project",
+          "file": "anh12-unit-4-p9-looking-back-project.json",
+          "order": 9,
+          "duration_minutes": 45,
+          "difficulty_level": "medium",
+          "description": "Looking Back and Project: Urbanisation"
         }
       ]
     }

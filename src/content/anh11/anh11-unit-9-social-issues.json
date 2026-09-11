@@ -8,9 +8,9 @@
       "slug": "unit-9-social-issues",
       "chapter": "Unit 9: Social Issues",
       "chapter_id": "A11",
-      "lesson_id": 9,
-      "description": "Học về các vấn đề xã hội ảnh hưởng đến thanh thiếu niên và từ/cụm từ nối để viết mạch lạc.",
-      "duration_minutes": 300,
+      "lesson_id": 12,
+      "description": "Social Issues: Linking words and phrases; luyện kỹ năng và vận dụng qua dự án.",
+      "duration_minutes": 420,
       "difficulty_level": "medium",
       "is_published": true,
       "thumbnail_url": "https://images.unsplash.com/photo-1529070538774-1843cb3265df?q=80&w=2670&auto=format&fit=crop",
@@ -20,19 +20,19 @@
           "id": "anh11-unit-9-p1",
           "name": "Part 1: Getting Started",
           "slug": "p1-getting-started",
-          "description": "Giới thiệu về các vấn đề xã hội ảnh hưởng đến thanh thiếu niên",
+          "description": "Getting Started: Social Issues",
           "duration_minutes": 45,
-          "difficulty_level": "easy",
+          "difficulty_level": "medium",
           "order": 1,
           "file": "anh11-unit-9-p1-getting-started.json"
         },
         {
           "id": "anh11-unit-9-p2",
-          "name": "Part 2: Language - Vocabulary",
+          "name": "Part 2: Language - Vocabulary and Pronunciation",
           "slug": "p2-vocabulary",
-          "description": "Từ vựng về các vấn đề xã hội",
+          "description": "Language - Vocabulary and Pronunciation: Social Issues",
           "duration_minutes": 45,
-          "difficulty_level": "easy",
+          "difficulty_level": "medium",
           "order": 2,
           "file": "anh11-unit-9-p2-vocabulary.json"
         },
@@ -40,8 +40,8 @@
           "id": "anh11-unit-9-p3",
           "name": "Part 3: Language - Grammar",
           "slug": "p3-grammar",
-          "description": "Từ và cụm từ nối (Linking Words and Phrases)",
-          "duration_minutes": 60,
+          "description": "Linking words and phrases",
+          "duration_minutes": 45,
           "difficulty_level": "medium",
           "order": 3,
           "file": "anh11-unit-9-p3-grammar.json"
@@ -50,7 +50,7 @@
           "id": "anh11-unit-9-p4",
           "name": "Part 4: Reading",
           "slug": "p4-reading",
-          "description": "Đọc hiểu về các thách thức xã hội",
+          "description": "Reading: Social Issues",
           "duration_minutes": 45,
           "difficulty_level": "medium",
           "order": 4,
@@ -60,7 +60,7 @@
           "id": "anh11-unit-9-p5",
           "name": "Part 5: Speaking",
           "slug": "p5-speaking",
-          "description": "Nói về giải pháp cho các vấn đề xã hội",
+          "description": "Speaking: Social Issues",
           "duration_minutes": 45,
           "difficulty_level": "medium",
           "order": 5,
@@ -70,7 +70,7 @@
           "id": "anh11-unit-9-p6",
           "name": "Part 6: Listening",
           "slug": "p6-listening",
-          "description": "Nghe về các chương trình xã hội",
+          "description": "Listening: Social Issues",
           "duration_minutes": 45,
           "difficulty_level": "medium",
           "order": 6,
@@ -80,11 +80,31 @@
           "id": "anh11-unit-9-p7",
           "name": "Part 7: Writing",
           "slug": "p7-writing",
-          "description": "Viết bài luận tranh luận về vấn đề xã hội",
+          "description": "Write a proposal (150–180 words) for a school campaign against cyberbullying.",
           "duration_minutes": 60,
           "difficulty_level": "hard",
           "order": 7,
           "file": "anh11-unit-9-p7-writing.json"
+        },
+        {
+          "id": "anh11-unit-9-p8",
+          "name": "Part 8: Communication and Culture / CLIL",
+          "slug": "p8-communication-culture-clil",
+          "file": "anh11-unit-9-p8-communication-culture-clil.json",
+          "order": 8,
+          "duration_minutes": 45,
+          "difficulty_level": "medium",
+          "description": "Communication and Culture / CLIL: Social Issues"
+        },
+        {
+          "id": "anh11-unit-9-p9",
+          "name": "Part 9: Looking Back and Project",
+          "slug": "p9-looking-back-project",
+          "file": "anh11-unit-9-p9-looking-back-project.json",
+          "order": 9,
+          "duration_minutes": 45,
+          "difficulty_level": "medium",
+          "description": "Looking Back and Project: Social Issues"
         }
       ],
       "question_types": [
@@ -233,7 +253,12 @@
             "id": "mcq1",
             "type": "mcq",
             "question": "Poverty is a serious problem. ______, it affects children's education.",
-            "options": ["However", "Moreover", "Although", "Despite"],
+            "options": [
+              "However",
+              "Moreover",
+              "Although",
+              "Despite"
+            ],
             "correct": 1,
             "explanation": "Moreover: hơn nữa (dùng để bổ sung thông tin)."
           },
@@ -241,7 +266,12 @@
             "id": "mcq2",
             "type": "mcq",
             "question": "______ bullying is common, we can prevent it.",
-            "options": ["Because", "Although", "Therefore", "Moreover"],
+            "options": [
+              "Because",
+              "Although",
+              "Therefore",
+              "Moreover"
+            ],
             "correct": 1,
             "explanation": "Although: mặc dù (dùng để chỉ sự đối lập)."
           },
@@ -249,7 +279,12 @@
             "id": "mcq3",
             "type": "mcq",
             "question": "He studied hard. ______, he passed the exam.",
-            "options": ["However", "Although", "Therefore", "Despite"],
+            "options": [
+              "However",
+              "Although",
+              "Therefore",
+              "Despite"
+            ],
             "correct": 2,
             "explanation": "Therefore: do đó (dùng để chỉ kết quả)."
           },
@@ -257,7 +292,12 @@
             "id": "mcq4",
             "type": "mcq",
             "question": "We raise ______ about social issues through campaigns.",
-            "options": ["aware", "awareness", "awaring", "awared"],
+            "options": [
+              "aware",
+              "awareness",
+              "awaring",
+              "awared"
+            ],
             "correct": 1,
             "explanation": "Raise awareness: nâng cao nhận thức (cần danh từ)."
           },
@@ -265,7 +305,12 @@
             "id": "mcq5",
             "type": "mcq",
             "question": "______ the difficulties, volunteers continue helping.",
-            "options": ["Although", "Despite", "However", "Because"],
+            "options": [
+              "Although",
+              "Despite",
+              "However",
+              "Because"
+            ],
             "correct": 1,
             "explanation": "Despite + noun: mặc dù."
           },
@@ -273,7 +318,12 @@
             "id": "mcq6",
             "type": "mcq",
             "question": "Schools must take action ______ bullying affects many students.",
-            "options": ["although", "however", "because", "moreover"],
+            "options": [
+              "although",
+              "however",
+              "because",
+              "moreover"
+            ],
             "correct": 2,
             "explanation": "Because: bởi vì (chỉ nguyên nhân)."
           },
@@ -281,7 +331,12 @@
             "id": "mcq7",
             "type": "mcq",
             "question": "We organize campaigns ______ raise awareness.",
-            "options": ["to", "for", "so", "because"],
+            "options": [
+              "to",
+              "for",
+              "so",
+              "because"
+            ],
             "correct": 0,
             "explanation": "To + V: để làm gì (chỉ mục đích)."
           },
@@ -289,7 +344,12 @@
             "id": "mcq8",
             "type": "mcq",
             "question": "Many social issues affect teens, ______ peer pressure and bullying.",
-            "options": ["however", "for example", "therefore", "although"],
+            "options": [
+              "however",
+              "for example",
+              "therefore",
+              "although"
+            ],
             "correct": 1,
             "explanation": "For example: ví dụ (dùng để đưa ra ví dụ)."
           },
@@ -297,7 +357,12 @@
             "id": "mcq9",
             "type": "mcq",
             "question": "______ is a serious problem affecting many teenagers.",
-            "options": ["Bully", "Bullying", "Bullied", "Bullies"],
+            "options": [
+              "Bully",
+              "Bullying",
+              "Bullied",
+              "Bullies"
+            ],
             "correct": 1,
             "explanation": "Bullying (n): sự bắt nạt."
           },
@@ -305,7 +370,12 @@
             "id": "mcq10",
             "type": "mcq",
             "question": "______, we must work together to solve social problems.",
-            "options": ["However", "In conclusion", "Moreover", "For example"],
+            "options": [
+              "However",
+              "In conclusion",
+              "Moreover",
+              "For example"
+            ],
             "correct": 1,
             "explanation": "In conclusion: kết luận (dùng để kết thúc bài viết)."
           },
@@ -313,7 +383,10 @@
             "id": "msq1",
             "type": "msq",
             "question_text": "Linking words help make writing more coherent and easier to understand.",
-            "options": ["True", "False"],
+            "options": [
+              "True",
+              "False"
+            ],
             "correct": 0,
             "explanation": "Đúng. Từ nối giúp bài viết mạch lạc và dễ hiểu hơn."
           },
@@ -321,7 +394,10 @@
             "id": "msq2",
             "type": "msq",
             "question_text": "We can use 'although' and 'but' together in the same sentence.",
-            "options": ["True", "False"],
+            "options": [
+              "True",
+              "False"
+            ],
             "correct": 1,
             "explanation": "Sai. Không dùng 'although' và 'but' cùng nhau trong một câu."
           },
@@ -329,7 +405,10 @@
             "id": "msq3",
             "type": "msq",
             "question_text": "Bullying only affects physical health, not mental health.",
-            "options": ["True", "False"],
+            "options": [
+              "True",
+              "False"
+            ],
             "correct": 1,
             "explanation": "Sai. Bắt nạt ảnh hưởng đến cả sức khỏe thể chất và tinh thần."
           },

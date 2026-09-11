@@ -9,8 +9,8 @@
       "chapter": "Unit 2: A Multicultural World",
       "chapter_id": "A12",
       "lesson_id": 2,
-      "description": "Học về thế giới đa văn hóa, mạo từ (a, an, the) và từ vựng liên quan đến văn hóa.",
-      "duration_minutes": 300,
+      "description": "A Multicultural World: Articles; luyện kỹ năng và vận dụng qua dự án.",
+      "duration_minutes": 435,
       "difficulty_level": "medium",
       "is_published": true,
       "thumbnail_url": "https://images.unsplash.com/photo-1523906834658-6e24ef2386f9?q=80&w=2664&auto=format&fit=crop",
@@ -80,11 +80,31 @@
           "id": "anh12-unit-2-p7",
           "name": "Part 7: Writing",
           "slug": "p7-writing",
-          "description": "Viết về trải nghiệm văn hóa",
+          "description": "Write an opinion essay (180–200 words) about the effects of international festivals on young people in Viet Nam.",
           "duration_minutes": 60,
           "difficulty_level": "hard",
           "order": 7,
           "file": "anh12-unit-2-p7-writing.json"
+        },
+        {
+          "id": "anh12-unit-2-p8",
+          "name": "Part 8: Communication and Culture / CLIL",
+          "slug": "p8-communication-culture-clil",
+          "file": "anh12-unit-2-p8-communication-culture-clil.json",
+          "order": 8,
+          "duration_minutes": 45,
+          "difficulty_level": "medium",
+          "description": "Communication and Culture / CLIL: A Multicultural World"
+        },
+        {
+          "id": "anh12-unit-2-p9",
+          "name": "Part 9: Looking Back and Project",
+          "slug": "p9-looking-back-project",
+          "file": "anh12-unit-2-p9-looking-back-project.json",
+          "order": 9,
+          "duration_minutes": 45,
+          "difficulty_level": "medium",
+          "description": "Looking Back and Project: A Multicultural World"
         }
       ]
     }

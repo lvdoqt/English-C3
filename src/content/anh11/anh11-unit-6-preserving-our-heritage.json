@@ -8,9 +8,9 @@
       "slug": "unit-6-preserving-our-heritage",
       "chapter": "Unit 6: Preserving Our Heritage",
       "chapter_id": "A11",
-      "lesson_id": 6,
-      "description": "Học về di sản văn hóa và thiên nhiên, phương pháp bảo tồn, và mệnh đề to-infinitive.",
-      "duration_minutes": 300,
+      "lesson_id": 8,
+      "description": "Preserving Our Heritage: To-infinitive clauses; luyện kỹ năng và vận dụng qua dự án.",
+      "duration_minutes": 420,
       "difficulty_level": "medium",
       "is_published": true,
       "thumbnail_url": "https://images.unsplash.com/photo-1548013146-72479768bada?q=80&w=2676&auto=format&fit=crop",
@@ -20,19 +20,19 @@
           "id": "anh11-unit-6-p1",
           "name": "Part 1: Getting Started",
           "slug": "p1-getting-started",
-          "description": "Giới thiệu về các di sản ở Việt Nam và hoạt động bảo tồn",
+          "description": "Getting Started: Preserving Our Heritage",
           "duration_minutes": 45,
-          "difficulty_level": "easy",
+          "difficulty_level": "medium",
           "order": 1,
           "file": "anh11-unit-6-p1-getting-started.json"
         },
         {
           "id": "anh11-unit-6-p2",
-          "name": "Part 2: Language - Vocabulary",
+          "name": "Part 2: Language - Vocabulary and Pronunciation",
           "slug": "p2-vocabulary",
-          "description": "Từ vựng về di sản và bảo tồn văn hóa",
+          "description": "Language - Vocabulary and Pronunciation: Preserving Our Heritage",
           "duration_minutes": 45,
-          "difficulty_level": "easy",
+          "difficulty_level": "medium",
           "order": 2,
           "file": "anh11-unit-6-p2-vocabulary.json"
         },
@@ -40,8 +40,8 @@
           "id": "anh11-unit-6-p3",
           "name": "Part 3: Language - Grammar",
           "slug": "p3-grammar",
-          "description": "Mệnh đề to-infinitive (To-infinitive clauses)",
-          "duration_minutes": 60,
+          "description": "To-infinitive clauses",
+          "duration_minutes": 45,
           "difficulty_level": "medium",
           "order": 3,
           "file": "anh11-unit-6-p3-grammar.json"
@@ -50,7 +50,7 @@
           "id": "anh11-unit-6-p4",
           "name": "Part 4: Reading",
           "slug": "p4-reading",
-          "description": "Đọc hiểu về ý tưởng của thanh thiếu niên về bảo tồn di sản",
+          "description": "Reading: Preserving Our Heritage",
           "duration_minutes": 45,
           "difficulty_level": "medium",
           "order": 4,
@@ -60,7 +60,7 @@
           "id": "anh11-unit-6-p5",
           "name": "Part 5: Speaking",
           "slug": "p5-speaking",
-          "description": "Nói về bảo tồn di sản văn hóa",
+          "description": "Speaking: Preserving Our Heritage",
           "duration_minutes": 45,
           "difficulty_level": "medium",
           "order": 5,
@@ -70,7 +70,7 @@
           "id": "anh11-unit-6-p6",
           "name": "Part 6: Listening",
           "slug": "p6-listening",
-          "description": "Nghe về chuyến tham quan Tràng An",
+          "description": "Listening: Preserving Our Heritage",
           "duration_minutes": 45,
           "difficulty_level": "medium",
           "order": 6,
@@ -80,11 +80,31 @@
           "id": "anh11-unit-6-p7",
           "name": "Part 7: Writing",
           "slug": "p7-writing",
-          "description": "Viết tờ rơi về bảo tồn di sản",
+          "description": "Write a leaflet (100–130 words) about preserving a heritage site such as Trang An.",
           "duration_minutes": 60,
           "difficulty_level": "hard",
           "order": 7,
           "file": "anh11-unit-6-p7-writing.json"
+        },
+        {
+          "id": "anh11-unit-6-p8",
+          "name": "Part 8: Communication and Culture / CLIL",
+          "slug": "p8-communication-culture-clil",
+          "file": "anh11-unit-6-p8-communication-culture-clil.json",
+          "order": 8,
+          "duration_minutes": 45,
+          "difficulty_level": "medium",
+          "description": "Communication and Culture / CLIL: Preserving Our Heritage"
+        },
+        {
+          "id": "anh11-unit-6-p9",
+          "name": "Part 9: Looking Back and Project",
+          "slug": "p9-looking-back-project",
+          "file": "anh11-unit-6-p9-looking-back-project.json",
+          "order": 9,
+          "duration_minutes": 45,
+          "difficulty_level": "medium",
+          "description": "Looking Back and Project: Preserving Our Heritage"
         }
       ],
       "question_types": [
@@ -233,7 +253,12 @@
             "id": "mcq1",
             "type": "mcq",
             "question": "We need to ______ ancient monuments for future generations.",
-            "options": ["preserve", "prevent", "present", "pretend"],
+            "options": [
+              "preserve",
+              "prevent",
+              "present",
+              "pretend"
+            ],
             "correct": 0,
             "explanation": "Preserve: bảo tồn, gìn giữ."
           },
@@ -241,7 +266,12 @@
             "id": "mcq2",
             "type": "mcq",
             "question": "Hoi An Ancient Town has many ______ houses built in traditional style.",
-            "options": ["good-preserved", "well-preserve", "well-preserved", "preserving-well"],
+            "options": [
+              "good-preserved",
+              "well-preserve",
+              "well-preserved",
+              "preserving-well"
+            ],
             "correct": 2,
             "explanation": "Well-preserved (adj): được bảo tồn tốt."
           },
@@ -249,7 +279,12 @@
             "id": "mcq3",
             "type": "mcq",
             "question": "The government plans to ______ the old temple damaged by the storm.",
-            "options": ["restore", "store", "destroy", "ignore"],
+            "options": [
+              "restore",
+              "store",
+              "destroy",
+              "ignore"
+            ],
             "correct": 0,
             "explanation": "Restore: phục hồi, tu bổ."
           },
@@ -257,7 +292,12 @@
             "id": "mcq4",
             "type": "mcq",
             "question": "We should raise ______ about the importance of preserving heritage.",
-            "options": ["aware", "awareness", "awaring", "awared"],
+            "options": [
+              "aware",
+              "awareness",
+              "awaring",
+              "awared"
+            ],
             "correct": 1,
             "explanation": "Raise awareness: nâng cao nhận thức (cần danh từ)."
           },
@@ -265,7 +305,12 @@
             "id": "mcq5",
             "type": "mcq",
             "question": "I went to Hue ______ the historical monuments there.",
-            "options": ["seeing", "to see", "see", "saw"],
+            "options": [
+              "seeing",
+              "to see",
+              "see",
+              "saw"
+            ],
             "correct": 1,
             "explanation": "To-infinitive diễn tả mục đích: đi để xem."
           },
@@ -273,7 +318,12 @@
             "id": "mcq6",
             "type": "mcq",
             "question": "She was the first student ______ the answer.",
-            "options": ["knowing", "to know", "know", "knew"],
+            "options": [
+              "knowing",
+              "to know",
+              "know",
+              "knew"
+            ],
             "correct": 1,
             "explanation": "Sau 'the first' dùng to-infinitive."
           },
@@ -281,7 +331,12 @@
             "id": "mcq7",
             "type": "mcq",
             "question": "This is the best place ______ about Vietnamese history.",
-            "options": ["learning", "to learn", "learn", "learned"],
+            "options": [
+              "learning",
+              "to learn",
+              "learn",
+              "learned"
+            ],
             "correct": 1,
             "explanation": "Sau so sánh nhất 'the best' dùng to-infinitive."
           },
@@ -289,7 +344,12 @@
             "id": "mcq8",
             "type": "mcq",
             "question": "The next thing ______ is to organize an eco-tour.",
-            "options": ["doing", "to do", "do", "done"],
+            "options": [
+              "doing",
+              "to do",
+              "do",
+              "done"
+            ],
             "correct": 1,
             "explanation": "Sau 'the next' dùng to-infinitive."
           },
@@ -297,7 +357,12 @@
             "id": "mcq9",
             "type": "mcq",
             "question": "______ music is an important part of our cultural heritage.",
-            "options": ["Folk", "Folks", "Folking", "Folked"],
+            "options": [
+              "Folk",
+              "Folks",
+              "Folking",
+              "Folked"
+            ],
             "correct": 0,
             "explanation": "Folk (adj): dân gian."
           },
@@ -305,7 +370,12 @@
             "id": "mcq10",
             "type": "mcq",
             "question": "We need to ______ heritage values on social media.",
-            "options": ["promote", "promotion", "promoting", "promoted"],
+            "options": [
+              "promote",
+              "promotion",
+              "promoting",
+              "promoted"
+            ],
             "correct": 0,
             "explanation": "Need to + V(nguyên thể). Promote: quảng bá."
           },
@@ -313,7 +383,10 @@
             "id": "msq1",
             "type": "msq",
             "question_text": "To-infinitive clauses can be used to express purpose.",
-            "options": ["True", "False"],
+            "options": [
+              "True",
+              "False"
+            ],
             "correct": 0,
             "explanation": "Đúng. Mệnh đề to-infinitive có thể diễn tả mục đích (để làm gì)."
           },
@@ -321,7 +394,10 @@
             "id": "msq2",
             "type": "msq",
             "question_text": "We use to-infinitive after superlatives like 'the best', 'the most beautiful'.",
-            "options": ["True", "False"],
+            "options": [
+              "True",
+              "False"
+            ],
             "correct": 0,
             "explanation": "Đúng. Sau so sánh nhất ta dùng to-infinitive để xác định danh từ."
           },
@@ -329,7 +405,10 @@
             "id": "msq3",
             "type": "msq",
             "question_text": "Heritage only includes tangible elements like buildings and monuments.",
-            "options": ["True", "False"],
+            "options": [
+              "True",
+              "False"
+            ],
             "correct": 1,
             "explanation": "Sai. Di sản bao gồm cả yếu tố hữu hình (tangible) và vô hình (intangible) như âm nhạc, múa dân gian."
           },

@@ -1,216 +1,77 @@
 {
-  "subject": "Tiếng Anh 12",
-  "subject_id": 42,
-  "lesson_id": "anh12-unit-10-p7",
+  "id": "anh12-unit-10-p7",
   "name": "Part 7: Writing",
-  "slug": "p7-writing",
-  "description": "Viết về kinh nghiệm học tập",
-  "duration_minutes": 60,
-  "difficulty_level": "hard",
-  "is_published": true,
   "content": {
     "theory": {
-      "title": "Writing: About Learning Experiences",
+      "title": "Writing: Lifelong Learning",
       "sections": [
         {
-          "heading": "1. Cấu trúc bài viết",
-          "content": "<div class='bg-gradient-to-r from-orange-50 to-red-50 dark:from-orange-900/20 dark:to-red-900/20 p-6 rounded-xl'><h4 class='font-bold text-lg mb-3'>Essay Structure:</h4><div class='space-y-4'><div class='bg-white dark:bg-gray-800 p-4 rounded-lg'><h5 class='font-bold mb-2'>Introduction:</h5><ul class='list-disc pl-5'><li>Introduce the importance of lifelong learning</li><li>State your learning experience</li></ul></div><div class='bg-white dark:bg-gray-800 p-4 rounded-lg'><h5 class='font-bold mb-2'>Body Paragraph 1:</h5><ul class='list-disc pl-5'><li>Describe what you learned</li><li>Use reported speech to mention advice received</li></ul></div><div class='bg-white dark:bg-gray-800 p-4 rounded-lg'><h5 class='font-bold mb-2'>Body Paragraph 2:</h5><ul class='list-disc pl-5'><li>Discuss challenges and how you overcame them</li><li>Mention support from others</li></ul></div><div class='bg-white dark:bg-gray-800 p-4 rounded-lg'><h5 class='font-bold mb-2'>Conclusion:</h5><ul class='list-disc pl-5'><li>Summarize benefits</li><li>Give advice to others</li></ul></div></div></div>"
+          "heading": "1. Mục tiêu và đề bài",
+          "content": "<p>Write an article (180–200 words) about benefits and challenges of lifelong learning, synthesising these notes: changing skills; curiosity; limited time; access to feedback; small goals.</p>"
         },
         {
-          "heading": "2. Sample Essay",
-          "content": "<div class='bg-white dark:bg-gray-800 p-6 rounded-lg'><h4 class='font-bold mb-3 text-center'>My Online Learning Journey</h4><p class='mb-4'>Lifelong learning has become essential in today's fast-paced world. Last year, I decided to enhance my skills by taking an online course in digital marketing, and this experience transformed my approach to learning and career development.</p><p class='mb-4'>My career counselor told me to explore online learning platforms and advised me to choose courses that aligned with my career goals. She recommended that I should start with Coursera, as it offers courses from top universities. I enrolled in a three-month digital marketing specialization. The instructor told us to dedicate at least two hours daily to studying and suggested creating a study schedule. He also offered to answer questions during weekly live sessions and volunteered to review our projects personally.</p><p class='mb-4'>The journey wasn't without challenges. Initially, I struggled with time management. My mentor warned me not to take on too many commitments simultaneously and advised me to prioritize my learning goals. She suggested using time-blocking techniques and offered to help me create a realistic schedule. The course community was incredibly supportive. Fellow learners asked me to join study groups, and we encouraged each other not to give up when facing difficulties. The platform administrators requested that we participate actively in discussions, which enhanced my learning experience significantly.</p><p class='mb-4'>This experience taught me valuable lessons about self-discipline and continuous learning. I successfully completed the course and earned a professional certificate. My manager was impressed and offered to support my future learning endeavors. He told me to share my knowledge with the team and suggested organizing internal training sessions.</p><p class='mb-4'>In conclusion, online learning has opened new doors for my career and personal growth. I would advise anyone interested in lifelong learning to start today. Choose courses wisely, stay consistent, and don't hesitate to seek support from mentors and peers. Remember, learning is a journey, not a destination.</p></div>"
+          "heading": "2. Lập dàn ý",
+          "content": "<p>Nhóm ghi chú thành lợi ích/khó khăn/giải pháp; diễn đạt lại và liên kết, không chép thành danh sách. Kết luận có ý chính, không thêm bằng chứng chưa nêu.</p>"
         },
         {
-          "heading": "3. Useful Language",
-          "content": "<div class='bg-blue-50 dark:bg-blue-900/20 p-5 rounded-lg'><h4 class='font-bold mb-3'>Reporting Speech:</h4><ul class='list-disc pl-5 space-y-2'><li>My teacher told me to...</li><li>She advised me to...</li><li>He asked me to...</li><li>They recommended that I should...</li><li>My mentor offered to...</li><li>The instructor suggested...</li><li>She warned me not to...</li><li>He encouraged me to...</li></ul><h4 class='font-bold mb-3 mt-4'>Describing Experiences:</h4><ul class='list-disc pl-5 space-y-2'><li>I decided to...</li><li>I enrolled in...</li><li>I struggled with...</li><li>I successfully completed...</li><li>This experience taught me...</li></ul></div>"
+          "heading": "Bài mẫu tự biên soạn",
+          "content": "<p>Lifelong Learning: Small Steps Beyond the Classroom</p><p>Learning does not have to end when a person leaves school. Continuing to learn can help people respond to changing skills and explore interests that make everyday life more rewarding. A worker may need to understand a new tool, while another learner may simply want to read about a subject that inspires curiosity.</p><p>However, lifelong learning also brings challenges. Work and family responsibilities can leave limited time for study. Learners may collect many resources without knowing which ones suit their needs. A lack of feedback can make it difficult to recognise misunderstandings or decide what to practise next.</p><p>A realistic routine can help. Instead of planning to master a whole subject immediately, a learner could set one small weekly goal and choose an activity that directly supports it. Discussing progress with a teacher, colleague or learning partner can provide useful feedback. If a plan proves too demanding, it can be adjusted rather than abandoned.</p><p>In conclusion, lifelong learning combines curiosity with practical choices. Small goals, suitable resources and regular reflection can make continued learning a manageable part of life rather than another source of pressure.</p>"
+        },
+        {
+          "heading": "Tự kiểm tra và sửa bài",
+          "content": "<p>Tự đánh giá, mỗi mục 0–2 điểm: hoàn thành đúng nhiệm vụ; ý có ví dụ/bằng chứng; bố cục và liên kết; dùng từ/ngữ pháp; trình bày rõ ràng (phát âm khi nói, chính tả khi viết). Tổng 10 điểm. Chấp nhận cách diễn đạt khác đúng nghĩa; phần mềm không tự chấm bài nói/viết.</p>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài bổ trợ tự biên soạn theo chủ đề và mục tiêu Global Success 12, Unit 10. Hội thoại, bài đọc, bài tập và bài mẫu không phải bản chép hay đáp án chính thức của SGK. Thời lượng là gợi ý tự học.</p><p><a href=\"https://thptdaosontay.hcm.edu.vn/sach-dien-tu/sach-tieng-anh-12-global-success-sach-hoc-sinh/ctmb/91401/524407\">SGK tham chiếu — Book Map, trang 4–7</a>; <a href=\"https://gs.hoclieu.vn/\">học liệu Global Success của nhà xuất bản</a>.</p>"
         }
       ]
     },
     "practice": [
-      {"type":"mcq","question":"What should the introduction of a learning experience essay include?","options":["Only the conclusion","The importance of learning and your experience","Unrelated personal stories","Only problems faced"],"correct":1,"explanation":"Mở bài nên có tầm quan trọng của học tập và kinh nghiệm cá nhân."},
-      {"type":"mcq","question":"Which tense is commonly used in a biography?","options":["Future tense","Past tense","Present continuous","Present perfect"],"correct":1,"explanation":"Thì quá khứ thường được dùng trong bài viết về kinh nghiệm học tập."},
-      {"type":"mcq","question":"What should Body Paragraph 1 describe?","options":["Discuss unrelated topics","What you learned and advice received","Skip details","Only state problems"],"correct":1,"explanation":"Thân bài 1 mô tả những gì bạn học và lời khuyên nhận được."},
-      {"type":"mcq","question":"Which linking word is used to add information?","options":["However","Moreover","Therefore","Nevertheless"],"correct":1,"explanation":"'Moreover' dùng để thêm thông tin trong bài viết."},
-      {"type":"mcq","question":"What should Body Paragraph 2 focus on?","options":["Introduction","Challenges and support","Conclusion","Title"],"correct":1,"explanation":"Thân bài 2 tập trung vào thách thức và sự hỗ trợ."},
-      {"type":"mcq","question":"Which linking word shows contrast?","options":["And","But","So","Because"],"correct":1,"explanation":"'But' diễn tả sự tương phản giữa các ý."},
-      {"type":"mcq","question":"What should the conclusion include?","options":["New ideas","Summary and advice to others","More challenges","Unrelated information"],"correct":1,"explanation":"Kết bài nên tóm tắt và đưa ra lời khuyên cho người khác."},
-      {"type":"mcq","question":"In the sample essay, what platform did the writer use?","options":["edX","Coursera","Udemy","Udacity"],"correct":1,"explanation":"Người viết sử dụng Coursera cho khóa học digital marketing."},
-      {"type":"mcq","question":"What challenge did the writer face in the sample essay?","options":["Financial problems","Time management","Language barriers","Lack of internet"],"correct":1,"explanation":"Người viết gặp khó khăn về quản lý thời gian ban đầu."},
-      {"type":"mcq","question":"Which linking word is used to show result?","options":["And","Therefore","But","Or"],"correct":1,"explanation":"'Therefore' dùng để chỉ kết quả hoặc kết luận."}
+      {
+        "type": "mcq",
+        "question": "Which approach best fulfils this writing task?",
+        "options": [
+          "Use the requested format and support relevant ideas with details.",
+          "Copy unrelated sentences to reach the word limit.",
+          "Invent statistics without labelling them.",
+          "Ignore the reader and purpose."
+        ],
+        "correct": 0,
+        "explanation": "Cần đúng dạng bài, đúng mục đích và có chi tiết liên quan; không bịa dữ liệu.",
+        "id": "anh12-unit-10-p7-practice1"
+      }
     ],
     "exercises": [
       {
-        "id": "writing-ex1",
         "type": "mcq",
-        "question": "What should the introduction include?",
-        "options": ["Nothing", "Importance of learning and your experience", "Only your name", "Unrelated topics"],
-        "correct": 1,
-        "explanation": "Mở bài nên có tầm quan trọng của học tập và kinh nghiệm của bạn."
-      },
-      {
-        "id": "writing-ex2",
-        "type": "mcq",
-        "question": "Which structure is correct for reporting advice?",
-        "options": ["She said me to study", "She advised me to study", "She advised to study", "She advised studying me"],
-        "correct": 1,
-        "explanation": "Advised + O + to V."
-      },
-      {
-        "id": "writing-ex3",
-        "type": "mcq",
-        "question": "What should Body Paragraph 1 describe?",
-        "options": ["Nothing", "What you learned and advice received", "Unrelated topics", "Only problems"],
-        "correct": 1,
-        "explanation": "Thân bài 1 mô tả những gì bạn học và lời khuyên nhận được."
-      },
-      {
-        "id": "writing-ex4",
-        "type": "mcq",
-        "question": "How do you report an offer?",
-        "options": ["She offered helping", "She offered to help", "She offered help", "She offered helped"],
-        "correct": 1,
-        "explanation": "Offered + to V."
-      },
-      {
-        "id": "writing-ex5",
-        "type": "mcq",
-        "question": "What should Body Paragraph 2 discuss?",
-        "options": ["Introduction", "Challenges and support", "Nothing", "Conclusion"],
-        "correct": 1,
-        "explanation": "Thân bài 2 thảo luận về thách thức và sự hỗ trợ."
-      },
-      {
-        "id": "writing-ex6",
-        "type": "mcq",
-        "question": "How do you report a warning?",
-        "options": ["She warned me to do", "She warned me not to do", "She warned doing", "She warned done"],
-        "correct": 1,
-        "explanation": "Warned + O + not to V."
-      },
-      {
-        "id": "writing-ex7",
-        "type": "mcq",
-        "question": "What should the conclusion include?",
-        "options": ["New topics", "Summary and advice to others", "Nothing", "Problems only"],
-        "correct": 1,
-        "explanation": "Kết bài nên có tóm tắt và lời khuyên cho người khác."
-      },
-      {
-        "id": "writing-ex8",
-        "type": "mcq",
-        "question": "In the sample essay, what platform did the writer use?",
-        "options": ["Facebook", "Coursera", "Instagram", "Twitter"],
-        "correct": 1,
-        "explanation": "Người viết sử dụng Coursera."
-      },
-      {
-        "id": "writing-ex9",
-        "type": "mcq",
-        "question": "What did the instructor offer to do?",
-        "options": ["Nothing", "Answer questions and review projects", "Give extra work", "Fail students"],
-        "correct": 1,
-        "explanation": "Giảng viên đề nghị trả lời câu hỏi và xem xét dự án."
-      },
-      {
-        "id": "writing-ex10",
-        "type": "mcq",
-        "question": "What challenge did the writer face?",
-        "options": ["None", "Time management", "Too much money", "Too easy"],
-        "correct": 1,
-        "explanation": "Người viết gặp khó khăn về quản lý thời gian."
-      },
-      {
-        "id": "writing-ex11",
-        "type": "msq",
-        "question_text": "Mark True or False about essay structure:",
+        "question": "Which approach best fulfils this writing task?",
         "options": [
-          "Introduction should state your experience.",
-          "Body paragraphs are not needed.",
-          "Conclusion should give advice.",
-          "You should not use reported speech."
+          "Use the requested format and support relevant ideas with details.",
+          "Copy unrelated sentences to reach the word limit.",
+          "Invent statistics without labelling them.",
+          "Ignore the reader and purpose."
         ],
-        "correct": [0, 2],
-        "explanation": "a) True. b) False - Cần thân bài. c) True. d) False - Nên dùng câu tường thuật."
+        "correct": 0,
+        "explanation": "Cần đúng dạng bài, đúng mục đích và có chi tiết liên quan; không bịa dữ liệu.",
+        "id": "anh12-unit-10-p7-ex1"
       },
       {
-        "id": "writing-ex12",
-        "type": "msq",
-        "question_text": "Decide True or False about reported speech:",
-        "options": [
-          "Use 'told + O + to V' for commands.",
-          "Use 'advised + O + to V' for advice.",
-          "Use 'offered + V-ing' for offers.",
-          "Use 'suggested + V-ing' for suggestions."
-        ],
-        "correct": [0, 1, 3],
-        "explanation": "a) True. b) True. c) False - offered + to V. d) True."
+        "type": "essay",
+        "question": "Write an article (180–200 words) about benefits and challenges of lifelong learning, synthesising these notes: changing skills; curiosity; limited time; access to feedback; small goals.",
+        "answer_guide": "Nhóm ghi chú thành lợi ích/khó khăn/giải pháp; diễn đạt lại và liên kết, không chép thành danh sách. Kết luận có ý chính, không thêm bằng chứng chưa nêu.",
+        "explanation": "Tự đánh giá, mỗi mục 0–2 điểm: hoàn thành đúng nhiệm vụ; ý có ví dụ/bằng chứng; bố cục và liên kết; dùng từ/ngữ pháp; trình bày rõ ràng (phát âm khi nói, chính tả khi viết). Tổng 10 điểm. Chấp nhận cách diễn đạt khác đúng nghĩa; phần mềm không tự chấm bài nói/viết.",
+        "id": "anh12-unit-10-p7-ex2"
       },
       {
-        "id": "writing-ex13",
-        "type": "msq",
-        "question_text": "Based on the sample essay, mark True or False:",
-        "options": [
-          "The writer completed the course successfully.",
-          "The writer gave up immediately.",
-          "Study groups were helpful.",
-          "The manager was not supportive."
-        ],
-        "correct": [0, 2],
-        "explanation": "a) True. b) False - Hoàn thành thành công. c) True. d) False - Quản lý hỗ trợ."
-      },
-      {
-        "id": "writing-ex14",
-        "type": "sa",
-        "question_text": "Complete: She _____ me to study. (told/said)",
-        "correct": "told",
-        "explanation": "Told + O + to V."
-      },
-      {
-        "id": "writing-ex15",
-        "type": "sa",
-        "question_text": "Complete: She _____ me to take the course. (advised/said)",
-        "correct": "advised",
-        "explanation": "Advised + O + to V."
-      },
-      {
-        "id": "writing-ex16",
-        "type": "sa",
-        "question_text": "Complete: She _____ to help me. (offered/asked)",
-        "correct": "offered",
-        "explanation": "Offered + to V."
-      },
-      {
-        "id": "writing-ex17",
-        "type": "mcq",
-        "question": "What did the mentor warn about?",
-        "options": ["Learning is bad", "Not to take on too many commitments", "Avoid all learning", "Give up"],
-        "correct": 1,
-        "explanation": "Người cố vấn cảnh báo không nên đảm nhận quá nhiều cam kết."
-      },
-      {
-        "id": "writing-ex18",
-        "type": "mcq",
-        "question": "What did the manager suggest?",
-        "options": ["Keep knowledge secret", "Organize internal training sessions", "Avoid sharing", "Stop learning"],
-        "correct": 1,
-        "explanation": "Quản lý gợi ý tổ chức các buổi đào tạo nội bộ."
-      },
-      {
-        "id": "writing-ex19",
-        "type": "mcq",
-        "question": "What is the final advice in the sample essay?",
-        "options": ["Never start", "Start today and stay consistent", "Give up", "Avoid learning"],
-        "correct": 1,
-        "explanation": "Lời khuyên cuối cùng là bắt đầu ngay hôm nay và duy trì nhất quán."
-      },
-      {
-        "id": "writing-ex20",
-        "type": "mcq",
-        "question": "What does the essay say about learning?",
-        "options": ["It's a destination", "It's a journey", "It's impossible", "It's boring"],
-        "correct": 1,
-        "explanation": "Bài viết nói học tập là một hành trình, không phải đích đến."
+        "type": "essay",
+        "question": "Revise your draft. Explain two changes that improve clarity or accuracy.",
+        "answer_guide": "Nêu câu trước/sau khi sửa và lý do. Có thể sửa mạo từ, liên kết, thì, lựa chọn từ hoặc số liệu.",
+        "explanation": "Tự đánh giá, mỗi mục 0–2 điểm: hoàn thành đúng nhiệm vụ; ý có ví dụ/bằng chứng; bố cục và liên kết; dùng từ/ngữ pháp; trình bày rõ ràng (phát âm khi nói, chính tả khi viết). Tổng 10 điểm. Chấp nhận cách diễn đạt khác đúng nghĩa; phần mềm không tự chấm bài nói/viết.",
+        "id": "anh12-unit-10-p7-ex3"
       }
-    ]
+    ],
+    "practice_heading": "Luyện tập có hướng dẫn",
+    "exercises_heading": "Tự luyện và vận dụng"
   }
 }

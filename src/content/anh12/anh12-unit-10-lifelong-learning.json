@@ -9,8 +9,8 @@
       "chapter": "Unit 10: Lifelong Learning",
       "chapter_id": "A12",
       "lesson_id": 10,
-      "description": "Học về học tập suốt đời và câu tường thuật cho mệnh lệnh, yêu cầu, lời đề nghị và lời khuyên.",
-      "duration_minutes": 300,
+      "description": "Lifelong Learning: Reported orders, requests, offers and advice; luyện kỹ năng và vận dụng qua dự án.",
+      "duration_minutes": 435,
       "difficulty_level": "medium",
       "is_published": true,
       "thumbnail_url": "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?q=80&w=2622&auto=format&fit=crop",
@@ -80,11 +80,31 @@
           "id": "anh12-unit-10-p7",
           "name": "Part 7: Writing",
           "slug": "p7-writing",
-          "description": "Viết về kinh nghiệm học tập",
+          "description": "Write an article (180–200 words) about benefits and challenges of lifelong learning, synthesising these notes: changing skills; curiosity; limited time; access to feedback; small goals.",
           "duration_minutes": 60,
           "difficulty_level": "hard",
           "order": 7,
           "file": "anh12-unit-10-p7-writing.json"
+        },
+        {
+          "id": "anh12-unit-10-p8",
+          "name": "Part 8: Communication and Culture / CLIL",
+          "slug": "p8-communication-culture-clil",
+          "file": "anh12-unit-10-p8-communication-culture-clil.json",
+          "order": 8,
+          "duration_minutes": 45,
+          "difficulty_level": "medium",
+          "description": "Communication and Culture / CLIL: Lifelong Learning"
+        },
+        {
+          "id": "anh12-unit-10-p9",
+          "name": "Part 9: Looking Back and Project",
+          "slug": "p9-looking-back-project",
+          "file": "anh12-unit-10-p9-looking-back-project.json",
+          "order": 9,
+          "duration_minutes": 45,
+          "difficulty_level": "medium",
+          "description": "Looking Back and Project: Lifelong Learning"
         }
       ]
     }

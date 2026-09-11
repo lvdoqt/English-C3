@@ -1,4 +1,5 @@
 ---
+import { adsenseClient, adsenseEnabled, defaultAdSlot } from '@/lib/adsense';
 interface Props {
   slot?: string;
   format?: 'auto' | 'rectangle' | 'horizontal' | 'vertical';
@@ -6,6 +7,8 @@ interface Props {
 }
 
 const { slot = '', format = 'auto', class: className = '' } = Astro.props;
+const adSlot = slot.trim() || defaultAdSlot;
+const showAd = adsenseEnabled && /^\d+$/.test(adSlot);
 
 const formatAttrs = {
   auto: { 'data-ad-format': 'auto' },
@@ -15,28 +18,23 @@ const formatAttrs = {
 }[format];
 ---
 
-<div class={`adsense-wrapper my-8 flex justify-center ${className}`}>
+{showAd && <div class={`adsense-wrapper my-8 w-full ${className}`}>
   <ins
     class="adsbygoogle"
     style="display:block"
-    data-ad-client="ca-pub-4789233598401236"
-    data-ad-slot={slot}
+    data-ad-client={adsenseClient}
+    data-ad-slot={adSlot}
     data-full-width-responsive="true"
     {...formatAttrs}
   ></ins>
   <script is:inline>
     (() => {
-      const loadAds = () => {
+      try {
         window.adsbygoogle = window.adsbygoogle || [];
         window.adsbygoogle.push({});
-      };
-      if (window.adsbygoogle) return loadAds();
-      const script = document.createElement('script');
-      script.async = true;
-      script.src = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4789233598401236';
-      script.crossOrigin = 'anonymous';
-      script.onload = loadAds;
-      document.head.appendChild(script);
+      } catch (error) {
+        console.warn('AdSense could not initialize this ad unit.', error);
+      }
     })();
   </script>
-</div>
+</div>}

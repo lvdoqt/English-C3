@@ -1,0 +1,40 @@
+{
+  "id": "anh12-unit-1-p8",
+  "name": "Part 8: Communication and Culture / CLIL",
+  "content": {
+    "theory": {
+      "title": "Communication and Culture / CLIL: Life Stories We Admire",
+      "sections": [
+        {
+          "heading": "1. Mục tiêu bài học",
+          "content": "<div class='bg-blue-50 dark:bg-blue-900/20 p-5 rounded-xl'><p>Sau bài học, em có thể hỏi và trả lời về một nhân vật truyền cảm hứng; nêu lí do ngưỡng mộ bằng dẫn chứng cụ thể; và trình bày ngắn gọn đóng góp, phẩm chất, ảnh hưởng của nhân vật đó.</p><p class='mt-3'><strong>Ngôn ngữ trọng tâm:</strong> admire somebody for + noun / V-ing; make a contribution to; be remembered for; have an impact on.</p></div>"
+        },
+        {
+          "heading": "2. Chức năng giao tiếp: nêu và phản hồi ý kiến",
+          "content": "<div class='space-y-3'><div class='p-4 rounded-lg bg-white dark:bg-gray-800 shadow'><p><strong>Hỏi:</strong> Who do you admire most? / What do you know about his or her life? / Why is this person inspiring?</p><p><strong>Nêu ý kiến:</strong> I really admire ... for ...; In my opinion, the most remarkable thing is ...; His/Her story shows that ...</p><p><strong>Phản hồi:</strong> I agree. / That is a good point. / I did not know that. / His/Her contribution is truly impressive.</p></div><div class='p-4 rounded-lg bg-amber-50 dark:bg-amber-900/20'><strong>Mẫu hội thoại:</strong><br/>A: I admire Đặng Thuỳ Trâm for her devotion to patients during the resistance war.<br/>B: I agree. Her diary helps us understand her courage and sense of duty.</div></div>"
+        },
+        {
+          "heading": "3. Culture / CLIL: đọc một tiểu sử có chọn lọc",
+          "content": "<div class='bg-green-50 dark:bg-green-900/20 p-5 rounded-xl'><p>Khi giới thiệu một nhân vật lịch sử hoặc văn hoá, hãy kiểm tra bốn ý: <strong>bối cảnh</strong> (when/where), <strong>đóng góp</strong> (what the person did), <strong>phẩm chất</strong> (why it matters), và <strong>di sản</strong> (how people remember the person).</p><p class='mt-3'>Ví dụ về cấu trúc trình bày: <em>Born in ..., [name] devoted his/her life to .... Despite ..., he/she .... Today, he/she is remembered for ...</em></p><p class='mt-3 text-sm'>Lưu ý: phân biệt fact (sự kiện có thể kiểm chứng) với opinion (nhận xét cá nhân). Dùng <em>in my view</em> hoặc <em>I find ... inspiring</em> cho ý kiến.</p></div>"
+        },
+        {
+          "heading": "4. Chiến lược nói và nghe",
+          "content": "<ul class='list-disc pl-6 space-y-2'><li>Ghi từ khoá thay vì học thuộc cả đoạn.</li><li>Dùng quá khứ đơn cho các mốc đời người; dùng quá khứ tiếp diễn khi một hành động đang xảy ra bị gián đoạn.</li><li>Luôn nêu ít nhất một chi tiết minh chứng sau lí do ngưỡng mộ.</li><li>Hỏi một câu theo sau để duy trì hội thoại: <em>What do you think was the biggest challenge?</em></li></ul>"
+        }
+      ]
+    },
+    "practice": [
+      {"type":"mcq","question":"Choose the best response: 'I admire her for her courage.'","options":["That is a good point.","She admire courage.","I am admire too.","Courage is yesterday."],"correct":0,"explanation":"‘That is a good point’ là phản hồi tự nhiên với một ý kiến."},
+      {"type":"mcq","question":"Which phrase correctly introduces a reason for admiration?","options":["admire somebody for","admire somebody to","admire somebody at","admire somebody with"],"correct":0,"explanation":"Cấu trúc đúng: admire somebody for + noun / V-ing."},
+      {"type":"mcq","question":"Which is an opinion rather than a verifiable fact?","options":["She was born in 1942.","She wrote a diary.","Her life story is deeply inspiring.","She worked as a doctor."],"correct":2,"explanation":"‘Deeply inspiring’ là nhận xét cá nhân."},
+      {"type":"mcq","question":"Choose the best follow-up question in a discussion.","options":["What challenge did she face?","She faced challenge.","A challenge yesterday?","Why you admire?"],"correct":0,"explanation":"Câu hỏi đúng ngữ pháp và giúp phát triển hội thoại."},
+      {"type":"mcq","question":"Complete: 'Her work had a lasting _____ on young people.'","options":["impact","duty","account","youth"],"correct":0,"explanation":"Collocation: have an impact on somebody/something."}
+    ],
+    "exercises": [
+      {"id":"p8-ex1","type":"matching","question":"Match each expression with its function.","pairs":[{"left":"I admire her for her determination.","right":"Giving a reason"},{"left":"I agree with you.","right":"Responding to an opinion"},{"left":"What did he contribute to society?","right":"Asking for information"},{"left":"In my view, her legacy is powerful.","right":"Giving a personal opinion"}],"explanation":"Các cụm trên là những chức năng giao tiếp thiết yếu khi thảo luận về nhân vật đáng ngưỡng mộ."},
+      {"id":"p8-ex2","type":"mcq","question":"Choose the sentence with the correct collocation.","options":["She made an important contribution to medicine.","She did an important contribution to medicine.","She made an important contribution for medicine.","She contributed an important contribution."],"correct":0,"explanation":"Dùng ‘make a contribution to + noun’."},
+      {"id":"p8-ex3","type":"mcq","question":"Which detail best supports the statement ‘She was devoted to helping others’?","options":["She was well-known.","She volunteered at a free clinic every weekend.","She was born in a city.","She liked reading biographies."],"correct":1,"explanation":"Việc tình nguyện ở phòng khám là bằng chứng trực tiếp cho sự tận tâm."},
+      {"id":"p8-ex4","type":"essay","question":"In 80–100 words, introduce a Vietnamese or international person you admire. Include the person's contribution, one admirable quality, and one reason their story matters to you. Use at least two expressions from this lesson.","answer_guide":"Suggested outline: (1) Name and role; (2) key contribution; (3) quality with evidence; (4) personal response. Example opening: ‘I admire ... for ... . He/She made a significant contribution to ... and is remembered for ... .’","explanation":"Bài viết cần có thông tin cụ thể, không chỉ liệt kê tính từ."}
+    ]
+  }
+}

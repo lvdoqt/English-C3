@@ -1,449 +1,148 @@
 {
   "id": "anh11-unit-1-p1",
-  "name": "Part 1: Getting Started - Living a Healthy Life",
+  "name": "Part 1: Getting Started",
   "content": {
     "theory": {
-      "title": "Getting Started: People We Admire",
+      "title": "Getting Started: A Long and Healthy Life",
       "sections": [
         {
-          "heading": "1. Warm-up Discussion",
-          "content": "<p><strong>Think about these questions:</strong></p><ul class='list-disc pl-6 space-y-2'><li>Who do you admire most in your life?</li><li>What makes someone admirable?</li><li>What qualities do great people have?</li></ul><div class='bg-blue-50 dark:bg-blue-900/20 p-4 rounded-lg mt-4'><p class='font-semibold text-blue-900 dark:text-blue-300'>💡 Key qualities of admirable people:</p><ul class='list-disc pl-6 mt-2 space-y-1'><li><strong>Determination</strong> (sự quyết tâm)</li><li><strong>Perseverance</strong> (sự kiên trì)</li><li><strong>Dedication</strong> (sự cống hiến)</li><li><strong>Courage</strong> (lòng dũng cảm)</li><li><strong>Compassion</strong> (lòng trắc ẩn)</li></ul></div>"
+          "heading": "1. Khởi động",
+          "content": "<p>Chủ đề: A Long and Healthy Life. Ghi ba điều đã biết và một câu hỏi muốn tìm hiểu.</p>"
         },
         {
-          "heading": "2. Dialogue: Talking About Inspiring People",
-          "content": "<div class='bg-gray-50 dark:bg-gray-800 p-6 rounded-xl'><p class='font-bold text-lg mb-4'>📖 Conversation between Mai and Nam</p><div class='space-y-3'><p><strong class='text-blue-600'>Mai:</strong> Have you heard about Marie Curie? I'm reading her biography for my project.</p><p><strong class='text-green-600'>Nam:</strong> Yes, she was a brilliant scientist. I really admire her dedication to science.</p><p><strong class='text-blue-600'>Mai:</strong> Me too! Despite facing discrimination as a woman in science, she never gave up on her dreams.</p><p><strong class='text-green-600'>Nam:</strong> That's right. She won two Nobel Prizes, which is remarkable! She's the only person to win Nobel Prizes in two different sciences.</p><p><strong class='text-blue-600'>Mai:</strong> Her story really inspires me to work hard and overcome any obstacles in my life.</p><p><strong class='text-green-600'>Nam:</strong> Absolutely. Her perseverance and passion for knowledge changed the world of science forever.</p></div></div>"
+          "heading": "2. Hội thoại tự biên soạn",
+          "content": "<p>Mai: You look more energetic. Have you changed your routine?</p><p>Nam: Yes. I joined a walking club last month, and I have walked with my neighbours since then.</p><p>Mai: Do you also change what you eat?</p><p>Nam: I try to have balanced meals. Would you like to join our walk on Saturday?</p><p>Mai: Yes, please. What time do you start?</p><p>Nam: At seven, near the school gate.</p>"
         },
         {
-          "heading": "3. Key Vocabulary from the Dialogue",
-          "content": "<div class='overflow-x-auto'><table class='min-w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-blue-100 dark:bg-blue-900/30'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Word</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Type & Pronunciation</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Vietnamese</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Example</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>admire</strong></td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>(v) /ədˈmaɪə(r)/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>ngưỡng mộ</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>I admire her courage.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>inspire</strong></td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>(v) /ɪnˈspaɪə(r)/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>truyền cảm hứng</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Her story inspires millions.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>dedication</strong></td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>(n) /ˌdedɪˈkeɪʃn/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>sự cống hiến</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>His dedication to work is amazing.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>discrimination</strong></td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>(n) /dɪˌskrɪmɪˈneɪʃn/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>sự phân biệt đối xử</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>She faced discrimination at work.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>remarkable</strong></td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>(adj) /rɪˈmɑːkəbl/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>đáng chú ý, xuất sắc</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>She made remarkable achievements.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>overcome</strong></td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>(v) /ˌəʊvəˈkʌm/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>vượt qua</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>He overcame many obstacles.</td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'><strong>perseverance</strong></td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>(n) /ˌpɜːsɪˈvɪərəns/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>sự kiên trì</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>Perseverance leads to success.</td></tr></tbody></table></div>"
+          "heading": "3. Khai thác hội thoại",
+          "content": "<p>Xác định người nói, vấn đề và hành động tiếp theo. Đọc lại, đánh dấu từ khóa rồi đóng vai và thay một chi tiết.</p>"
         },
         {
-          "heading": "4. Comprehension Questions",
-          "content": "<div class='bg-yellow-50 dark:bg-yellow-900/20 p-5 rounded-lg'><p class='font-semibold mb-3'>Answer these questions about the dialogue:</p><ol class='list-decimal pl-6 space-y-2'><li>What is Mai reading about?</li><li>Why does Nam admire Marie Curie?</li><li>What challenges did Marie Curie face?</li><li>How many Nobel Prizes did she win?</li><li>What does her story inspire Mai to do?</li></ol><div class='mt-4 p-4 bg-white dark:bg-gray-800 rounded'><p class='font-semibold text-green-700 dark:text-green-400'>✓ Answers:</p><ol class='list-decimal pl-6 space-y-1 mt-2'><li>She's reading Marie Curie's biography for her project.</li><li>Because of her dedication to science.</li><li>She faced discrimination as a woman in science.</li><li>She won two Nobel Prizes (in Physics and Chemistry).</li><li>It inspires her to work hard and overcome obstacles.</li></ol></div></div>"
+          "heading": "4. Ngôn ngữ trong Unit",
+          "content": "<p><strong>Past simple vs. present perfect</strong></p><p>balanced diet: chế độ ăn cân bằng; fitness: thể lực; nutrient: chất dinh dưỡng; habit: thói quen; work out: tập thể dục; life expectancy: tuổi thọ trung bình.</p><p><strong>Ví dụ:</strong> Nam <em>joined</em> a walking club last month. (mốc quá khứ đã kết thúc) / He <em>has walked</em> with his neighbours since then. (bắt đầu trước đây và còn tiếp diễn).</p>"
+        },
+        {
+          "heading": "5. Làm mẫu: trả lời bằng bằng chứng",
+          "content": "<p><strong>Question:</strong> Why does Nam look more energetic?</p><p><strong>Answer:</strong> Because he joined a walking club and walks with his neighbours. Đây là câu trả lời tốt vì nêu được hai chi tiết trong hội thoại, không chỉ nói <em>Because he is healthy.</em></p><p><strong>Nói theo cặp:</strong> Thay <em>walking club</em> bằng <em>badminton group</em>; thay <em>Saturday</em> bằng một ngày khác, rồi đọc lại hội thoại.</p>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài bổ trợ tự biên soạn theo chủ đề và mục tiêu Global Success 11, Unit 1. Hội thoại, bài đọc, bài tập và bài mẫu không phải bản chép hay đáp án chính thức của SGK. Thời lượng là gợi ý tự học.</p><p><a href=\"https://sqhx-hanoi.mediacdn.vn/91579363132710912/2025/11/18/5-tieng-anh-11-global-success-1763452730015508159992.pdf\">SGK tham chiếu — Book Map, trang 4–7</a>; <a href=\"https://gs.hoclieu.vn/\">học liệu Global Success của nhà xuất bản</a>.</p>"
         }
       ]
     },
     "practice": [
       {
-        "id": "p1-practice-1",
         "type": "mcq",
-        "question": "What does 'determination' mean?",
+        "question": "What does “balanced diet” mean in this unit?",
         "options": [
-          "Sự quyết tâm",
-          "Sự lười biếng",
-          "Sự sợ hãi",
-          "Sự do dự"
+          "chế độ ăn cân bằng",
+          "thể lực",
+          "chất dinh dưỡng",
+          "thói quen"
         ],
         "correct": 0,
-        "explanation": "'Determination' nghĩa là sự quyết tâm, một phẩm chất quan trọng của người thành công."
+        "explanation": "balanced diet: chế độ ăn cân bằng. Học theo cả cụm trong ngữ cảnh.",
+        "id": "anh11-unit-1-p1-practice1"
       },
       {
-        "id": "p1-practice-2",
         "type": "mcq",
-        "question": "In the dialogue, who is Mai reading about?",
+        "question": "What does “fitness” mean in this unit?",
         "options": [
-          "Albert Einstein",
-          "Marie Curie",
-          "Steve Jobs",
-          "Nelson Mandela"
+          "chế độ ăn cân bằng",
+          "thể lực",
+          "chất dinh dưỡng",
+          "thói quen"
         ],
         "correct": 1,
-        "explanation": "Mai đang đọc tiểu sử của Marie Curie cho bài tập dự án của mình."
+        "explanation": "fitness: thể lực. Học theo cả cụm trong ngữ cảnh.",
+        "id": "anh11-unit-1-p1-practice2"
       },
       {
-        "id": "p1-practice-3",
         "type": "mcq",
-        "question": "Which quality means 'sự kiên trì'?",
+        "question": "What does “nutrient” mean in this unit?",
         "options": [
-          "Courage",
-          "Dedication",
-          "Perseverance",
-          "Compassion"
+          "chế độ ăn cân bằng",
+          "thể lực",
+          "chất dinh dưỡng",
+          "thói quen"
         ],
         "correct": 2,
-        "explanation": "'Perseverance' nghĩa là sự kiên trì, tiếp tục cố gắng bất chấp khó khăn."
+        "explanation": "nutrient: chất dinh dưỡng. Học theo cả cụm trong ngữ cảnh.",
+        "id": "anh11-unit-1-p1-practice3"
       },
-      {
-        "id": "p1-practice-4",
-        "type": "mcq",
-        "question": "What challenge did Marie Curie face?",
-        "options": [
-          "She was too young",
-          "She faced discrimination as a woman in science",
-          "She didn't have a degree",
-          "She was poor"
-        ],
-        "correct": 1,
-        "explanation": "Marie Curie phải đối mặt với sự phân biệt đối xử vì là phụ nữ trong lĩnh vực khoa học."
-      },
-      {
-        "id": "p1-practice-5",
-        "type": "mcq",
-        "question": "What does 'admire' mean in Vietnamese?",
-        "options": [
-          "Ghét bỏ",
-          "Ngưỡng mộ",
-          "Thờ ơ",
-          "Phê bình"
-        ],
-        "correct": 1,
-        "explanation": "'Admire' nghĩa là ngưỡng mộ, tôn trọng ai đó vì phẩm chất hoặc thành tựu của họ."
-      },
-      {
-        "id": "p1-practice-6",
-        "type": "mcq",
-        "question": "Which of the following is NOT a quality mentioned in the warm-up discussion?",
-        "options": [
-          "Determination",
-          "Perseverance",
-          "Arrogance",
-          "Compassion"
-        ],
-        "correct": 2,
-        "explanation": "Arrogance (sự kiêu ngạo) không phải là phẩm chất tích cực và không được đề cập trong phần thảo luận."
-      },
-      {
-        "id": "p1-practice-7",
-        "type": "mcq",
-        "question": "What does Marie Curie's story inspire Mai to do?",
-        "options": [
-          "Give up on her dreams",
-          "Work hard and overcome obstacles",
-          "Study mathematics",
-          "Move to another country"
-        ],
-        "correct": 1,
-        "explanation": "Mai nói: 'Her story really inspires me to work hard and overcome any obstacles in my life.'"
-      },
-      {
-        "id": "p1-practice-8",
-        "type": "mcq",
-        "question": "'Dedication' (sự cống hiến) is closest in meaning to:",
-        "options": [
-          "Laziness",
-          "Commitment",
-          "Indifference",
-          "Carelessness"
-        ],
-        "correct": 1,
-        "explanation": "'Dedication' gần nghĩa nhất với 'commitment' (sự cam kết, cống hiến)."
-      },
-      {
-        "id": "p1-practice-9",
-        "type": "mcq",
-        "question": "Complete: 'She _____ two Nobel Prizes in different sciences.'",
-        "options": [
-          "win",
-          "wins",
-          "won",
-          "winning"
-        ],
-        "correct": 2,
-        "explanation": "'Won' là thì quá khứ đơn của 'win', phù hợp với sự kiện trong quá khứ."
-      },
-      {
-        "id": "p1-practice-10",
-        "type": "mcq",
-        "question": "What is the main topic of the dialogue?",
-        "options": [
-          "Famous scientists in history",
-          "Talking about inspiring people and their qualities",
-          "How to win Nobel Prizes",
-          "Life in Poland"
-        ],
-        "correct": 1,
-        "explanation": "Đoạn hội thoại chủ yếu nói về những người truyền cảm hứng và phẩm chất của họ."
-      }
+      { "type": "flashcard", "term": "balanced diet", "ipa": "/ˌbælənst ˈdaɪət/", "meaning": "chế độ ăn cân bằng", "example": "A balanced diet includes different food groups.", "example_vi": "Chế độ ăn cân bằng có nhiều nhóm thực phẩm.", "id": "anh11-unit-1-p1-practice4" },
+      { "type": "flashcard", "term": "work out", "ipa": "/wɜːk aʊt/", "meaning": "tập thể dục", "example": "My brother works out after school twice a week.", "example_vi": "Anh trai tôi tập sau giờ học hai lần một tuần.", "id": "anh11-unit-1-p1-practice5" },
+      { "type": "matching", "question": "Ghép từ/cụm từ với nghĩa phù hợp.", "pairs": [{ "left": "nutrient", "right": "chất dinh dưỡng" }, { "left": "fitness", "right": "thể lực" }, { "left": "habit", "right": "thói quen" }, { "left": "life expectancy", "right": "tuổi thọ trung bình" }], "explanation": "Hãy nhớ nghĩa trong cụm từ và câu ví dụ, không học từng từ rời.", "id": "anh11-unit-1-p1-practice6" },
+      { "type": "fib", "question_text": "Điền đúng dạng của từ trong ngoặc. Dựa vào dấu hiệu thời gian.", "sentences": ["Nam {0} (join) a walking club last month.", "He {1} (walk) with his neighbours since then.", "They have followed the routine {2} three weeks."], "blanks": ["joined", "has walked", "for"], "explanation": "last month → past simple; since then và for three weeks → present perfect.", "id": "anh11-unit-1-p1-practice7" },
+      { "type": "mcq", "question": "Why does Mai say Nam looks more energetic?", "options": ["Because he has changed his routine.", "Because he bought expensive sports equipment.", "Because he stopped walking to school.", "Because he is going on holiday."], "correct": 0, "explanation": "Câu mở đầu cho biết Mai nhận thấy Nam nhiều năng lượng hơn và hỏi về việc thay đổi thói quen.", "id": "anh11-unit-1-p1-practice8" },
+      { "type": "reading", "title": "Đọc to trước khi trả lời", "text": "Mai: You look more energetic. Have you changed your routine? Nam: Yes. I joined a walking club last month, and I have walked with my neighbours since then. Mai: Would you like to join our walk on Saturday? Nam: Yes, please. We start at seven near the school gate.", "id": "anh11-unit-1-p1-practice9" },
+      { "type": "audio", "term": "We start at seven near the school gate on Saturday.", "question": "Nghe câu và chọn thông tin đúng.", "options": ["The walk starts at 7 a.m. near the school gate.", "The walk starts at 7 p.m. at Nam's house.", "The walk starts on Sunday at the park.", "The walk starts after school on Friday."], "correct": 0, "explanation": "Câu nghe nêu đủ thời gian, địa điểm và ngày: at seven, near the school gate, on Saturday.", "id": "anh11-unit-1-p1-practice10" },
+      { "type": "mcq", "question": "Choose the best answer: “I ___ the walking club last month.”", "options": ["joined", "have joined", "have join", "am joined"], "correct": 0, "explanation": "last month là mốc quá khứ đã kết thúc nên dùng past simple: joined.", "id": "anh11-unit-1-p1-practice11" },
+      { "type": "fib", "question_text": "Hoàn thành lời đáp lịch sự trong tình huống mời bạn đi bộ.", "sentences": ["A: Would you like to join our walk? B: Yes, {0}.", "A: What time do you start? B: We start {1} seven.", "A: Where do you meet? B: {2} the school gate."], "blanks": ["please", "at", "Near"], "explanation": "Yes, please là lời nhận lời lịch sự. Dùng at với giờ và near để chỉ địa điểm gần cổng trường.", "id": "anh11-unit-1-p1-practice12" },
+      { "type": "mcq", "question": "Which answer gives evidence from the dialogue?", "options": ["Nam is healthier because he joined a walking club and walks with neighbours.", "Nam is healthy because exercise is always easy.", "Nam is the best student in the class.", "Nam will never eat unhealthy food."], "correct": 0, "explanation": "Đáp án đúng dùng hai chi tiết thực sự có trong hội thoại; ba đáp án còn lại thêm thông tin không được nêu.", "id": "anh11-unit-1-p1-practice13" }
     ],
     "exercises": [
       {
-        "id": "p1-ex1",
         "type": "mcq",
-        "question": "What does 'admire' mean?",
+        "question": "What does “habit” mean in this unit?",
         "options": [
-          "To hate someone",
-          "To respect and look up to someone",
-          "To ignore someone",
-          "To forget about someone"
+          "chế độ ăn cân bằng",
+          "thể lực",
+          "chất dinh dưỡng",
+          "thói quen"
         ],
-        "correct": 1,
-        "explanation": "'Admire' nghĩa là ngưỡng mộ, tôn trọng và ngưỡng vọng ai đó."
+        "correct": 3,
+        "explanation": "habit: thói quen. Học theo cả cụm trong ngữ cảnh.",
+        "id": "anh11-unit-1-p1-ex1"
       },
       {
-        "id": "p1-ex2",
         "type": "mcq",
-        "question": "Marie Curie won Nobel Prizes in which two sciences?",
+        "question": "What does “work out” mean in this unit?",
         "options": [
-          "Biology and Chemistry",
-          "Physics and Chemistry",
-          "Mathematics and Physics",
-          "Chemistry and Medicine"
-        ],
-        "correct": 1,
-        "explanation": "Marie Curie giành giải Nobel Vật lý (1903) và Hóa học (1911)."
-      },
-      {
-        "id": "p1-ex3",
-        "type": "mcq",
-        "question": "What challenge did Marie Curie face?",
-        "options": [
-          "She was too young",
-          "She faced discrimination as a woman",
-          "She didn't have money",
-          "She wasn't intelligent"
-        ],
-        "correct": 1,
-        "explanation": "Marie Curie phải đối mặt với sự phân biệt đối xử vì là phụ nữ trong lĩnh vực khoa học."
-      },
-      {
-        "id": "p1-ex4",
-        "type": "mcq",
-        "question": "Choose the correct word: 'Her _____ to science changed the world.'",
-        "options": [
-          "dedicate",
-          "dedicated",
-          "dedication",
-          "dedicating"
-        ],
-        "correct": 2,
-        "explanation": "'Dedication' (danh từ) là từ đúng trong câu này, nghĩa là sự cống hiến."
-      },
-      {
-        "id": "p1-ex5",
-        "type": "mcq",
-        "question": "What does 'perseverance' mean?",
-        "options": [
-          "Giving up easily",
-          "Being lazy",
-          "Continuing despite difficulties",
-          "Avoiding challenges"
-        ],
-        "correct": 2,
-        "explanation": "'Perseverance' nghĩa là sự kiên trì, tiếp tục cố gắng bất chấp khó khăn."
-      },
-      {
-        "id": "p1-ex6",
-        "type": "mcq",
-        "question": "Complete: 'She _____ many obstacles to achieve success.'",
-        "options": [
-          "overcome",
-          "overcame",
-          "overcoming",
-          "overcomes"
-        ],
-        "correct": 1,
-        "explanation": "'Overcame' là thì quá khứ đơn của 'overcome', phù hợp với ngữ cảnh câu."
-      },
-      {
-        "id": "p1-ex7",
-        "type": "mcq",
-        "question": "According to the dialogue, what is Mai doing?",
-        "options": [
-          "Writing a novel",
-          "Reading Marie Curie's biography for a project",
-          "Watching a documentary",
-          "Studying mathematics"
-        ],
-        "correct": 1,
-        "explanation": "Mai nói: 'I'm reading her biography for my project.'"
-      },
-      {
-        "id": "p1-ex8",
-        "type": "mcq",
-        "question": "What does 'inspire' mean in the dialogue?",
-        "options": [
-          "To make someone feel tired",
-          "To motivate or encourage someone",
-          "To confuse someone",
-          "To disappoint someone"
-        ],
-        "correct": 1,
-        "explanation": "'Inspire' nghĩa là truyền cảm hứng, động viên ai đó."
-      },
-      {
-        "id": "p1-ex9",
-        "type": "mcq",
-        "question": "Which quality is NOT mentioned in the warm-up discussion?",
-        "options": [
-          "Determination",
-          "Perseverance",
-          "Arrogance",
-          "Courage"
-        ],
-        "correct": 2,
-        "explanation": "Arrogance (sự kiêu ngạo) không phải là phẩm chất đáng ngưỡng mộ và không được đề cập."
-      },
-      {
-        "id": "p1-ex10",
-        "type": "mcq",
-        "question": "Complete the sentence: 'Her story really _____ me to work hard.'",
-        "options": [
-          "inspires",
-          "inspire",
-          "inspiring",
-          "inspired"
+          "tập thể dục",
+          "chế độ ăn cân bằng",
+          "thể lực",
+          "chất dinh dưỡng"
         ],
         "correct": 0,
-        "explanation": "'Inspires' (hiện tại đơn, ngôi thứ 3 số ít) là đúng với chủ ngữ 'Her story'."
+        "explanation": "work out: tập thể dục. Học theo cả cụm trong ngữ cảnh.",
+        "id": "anh11-unit-1-p1-ex2"
       },
       {
-        "id": "p1-ex11",
-        "type": "msq",
-        "question_text": "Read the dialogue and decide if these statements are True or False:",
-        "options": [
-          "Mai is reading about Marie Curie.",
-          "Nam doesn't admire Marie Curie.",
-          "Marie Curie won two Nobel Prizes.",
-          "Marie Curie gave up when facing discrimination."
-        ],
-        "correct": [
-          0,
-          2
-        ],
-        "explanation": "a) True - Mai đang đọc về Marie Curie. b) False - Nam ngưỡng mộ bà. c) True - Bà giành 2 giải Nobel. d) False - Bà không bao giờ từ bỏ."
-      },
-      {
-        "id": "p1-ex12",
-        "type": "msq",
-        "question_text": "Decide if these qualities are admirable (True) or not admirable (False):",
-        "options": [
-          "Determination (quyết tâm)",
-          "Laziness (lười biếng)",
-          "Compassion (lòng trắc ẩn)",
-          "Selfishness (ích kỷ)"
-        ],
-        "correct": [
-          0,
-          2
-        ],
-        "explanation": "a) True - Quyết tâm là phẩm chất tốt. b) False - Lười biếng không đáng ngưỡng mộ. c) True - Lòng trắc ẩn đáng quý. d) False - Ích kỷ không phải phẩm chất tốt."
-      },
-      {
-        "id": "p1-ex13",
-        "type": "msq",
-        "question_text": "Based on the vocabulary table, mark True or False:",
-        "options": [
-          "'Admire' is a verb.",
-          "'Discrimination' means equal treatment.",
-          "'Remarkable' means ordinary.",
-          "'Overcome' means to successfully deal with a problem."
-        ],
-        "correct": [
-          0,
-          3
-        ],
-        "explanation": "a) True - 'Admire' là động từ. b) False - 'Discrimination' là phân biệt đối xử. c) False - 'Remarkable' nghĩa là xuất sắc. d) True - 'Overcome' nghĩa là vượt qua."
-      },
-      {
-        "id": "p1-ex14",
-        "type": "reading",
-        "passage": "Rosa Parks (1913-2005) was an African American civil rights activist. On December 1, 1955, in Montgomery, Alabama, she refused to give up her bus seat to a white passenger. This act of courage sparked the Montgomery Bus Boycott, a pivotal event in the Civil Rights Movement. Parks faced arrest and threats, but her determination inspired millions. She became known as 'the mother of the civil rights movement.' Her simple act of defiance showed that one person's courage can change history. Parks received numerous honors, including the Presidential Medal of Freedom. She dedicated her life to fighting for equality and justice. Today, she is remembered as a symbol of dignity and strength in the face of injustice.",
-        "questions": [
-          {
-            "question": "What did Rosa Parks refuse to do?",
-            "options": [
-              "Pay bus fare",
-              "Give up her seat",
-              "Leave the bus",
-              "Talk to others"
-            ],
-            "correct": 1,
-            "explanation": "Rosa Parks từ chối nhường ghế của mình cho một hành khách da trắng."
-          },
-          {
-            "question": "When did this event happen?",
-            "options": [
-              "1913",
-              "1945",
-              "1955",
-              "2005"
-            ],
-            "correct": 2,
-            "explanation": "Sự kiện xảy ra vào ngày 1 tháng 12 năm 1955."
-          },
-          {
-            "question": "What did her action spark?",
-            "options": [
-              "A war",
-              "The Montgomery Bus Boycott",
-              "A celebration",
-              "A new law immediately"
-            ],
-            "correct": 1,
-            "explanation": "Hành động của bà đã châm ngòi cho Phong trào Tẩy chay Xe buýt Montgomery."
-          },
-          {
-            "question": "What is Rosa Parks known as?",
-            "options": [
-              "The mother of the civil rights movement",
-              "The first bus driver",
-              "A famous singer",
-              "A politician"
-            ],
-            "correct": 0,
-            "explanation": "Rosa Parks được biết đến với danh xưng 'người mẹ của phong trào dân quyền'."
-          },
-          {
-            "question": "What quality did Rosa Parks demonstrate?",
-            "options": [
-              "Fear",
-              "Courage",
-              "Indifference",
-              "Confusion"
-            ],
-            "correct": 1,
-            "explanation": "Rosa Parks thể hiện lòng dũng cảm (courage) trong hành động của mình."
-          }
-        ]
-      },
-      {
-        "id": "p1-ex15",
-        "type": "sa",
-        "question_text": "Complete the sentence: 'I really _____ people who help others.' (Use one word from the vocabulary list)",
-        "correct": "admire",
-        "explanation": "'Admire' (ngưỡng mộ) là từ phù hợp nhất trong ngữ cảnh này. Câu hoàn chỉnh: 'I really admire people who help others.'"
-      },
-      {
-        "id": "p1-ex16",
-        "type": "sa",
-        "question_text": "Fill in the blank: 'Her _____ to her work is amazing.' (dedication/determination)",
-        "correct": "dedication",
-        "explanation": "'Dedication' (sự cống hiến) là từ đúng. Câu hoàn chỉnh: 'Her dedication to her work is amazing.'"
-      },
-      {
-        "id": "p1-ex17",
-        "type": "sa",
-        "question_text": "What is the Vietnamese meaning of 'perseverance'? (Write in Vietnamese)",
-        "correct": "sự kiên trì",
-        "explanation": "'Perseverance' nghĩa là sự kiên trì, tiếp tục cố gắng bất chấp khó khăn."
-      },
-      {
-        "id": "p1-ex18",
-        "type": "sa",
-        "question_text": "Complete: 'She _____ many obstacles to achieve success.' (Use past tense of 'overcome')",
-        "correct": "overcame",
-        "explanation": "'Overcame' là thì quá khứ đơn của 'overcome'. Câu hoàn chỉnh: 'She overcame many obstacles to achieve success.'"
-      },
-      {
-        "id": "p1-ex19",
         "type": "mcq",
-        "question": "Choose the correct form: 'Her story _____ (inspire) me to work harder.'",
+        "question": "What does “life expectancy” mean in this unit?",
         "options": [
-          "inspire",
-          "inspires",
-          "inspiring",
-          "inspired"
+          "chế độ ăn cân bằng",
+          "tuổi thọ trung bình",
+          "thể lực",
+          "chất dinh dưỡng"
         ],
         "correct": 1,
-        "explanation": "'Inspires' là dạng đúng (hiện tại đơn, ngôi thứ 3 số ít) với chủ ngữ 'Her story'."
+        "explanation": "life expectancy: tuổi thọ trung bình. Học theo cả cụm trong ngữ cảnh.",
+        "id": "anh11-unit-1-p1-ex3"
       },
       {
-        "id": "p1-ex20",
         "type": "essay",
-        "question": "Writing Task: Write a short paragraph (80-100 words) about a person you admire. Include:\n\n• Who the person is (name and relationship to you)\n• What they do or have done\n• What qualities make them admirable\n• How they have inspired or influenced you\n\nUse at least 4 vocabulary words from this lesson (admire, inspire, dedication, perseverance, overcome, remarkable, etc.)",
-        "answer_guide": "Sample Answer:\n\nThe person I admire most is my grandmother. She is 75 years old and has lived through many difficult times. What makes her truly admirable is her perseverance and dedication to our family. Despite facing poverty when she was young, she worked hard to raise five children and give them a good education. She overcame many obstacles with courage and never complained. Her remarkable strength and kindness inspire me every day. She always helps others in our community and teaches me important values. Thanks to her example, I've learned that determination and compassion are more valuable than wealth. I hope to be as strong and caring as she is when I grow up.\n\n(Word count: 115 words)\n\nKey features:\n✓ Clear introduction of the person\n✓ Specific examples of their qualities\n✓ Use of vocabulary: admire, perseverance, dedication, overcame, remarkable, inspire, determination, compassion\n✓ Personal connection and influence\n✓ Well-structured with good flow",
-        "explanation": "Bài viết cần giới thiệu rõ người bạn ngưỡng mộ, mô tả phẩm chất và hành động của họ, sử dụng từ vựng đã học, và giải thích ảnh hưởng của họ đến bạn. Viết với cảm xúc chân thật và ví dụ cụ thể."
-      }
-    ]
+        "question": "Summarise the conversation: who is speaking, what is the issue, and what happens next?",
+        "answer_guide": "Tóm tắt bằng 3–4 câu, không thêm chi tiết không có trong hội thoại.",
+        "explanation": "Tự đánh giá, mỗi mục 0–2 điểm: hoàn thành đúng nhiệm vụ; ý có ví dụ/bằng chứng; bố cục và liên kết; dùng từ/ngữ pháp; trình bày rõ ràng (phát âm khi nói, chính tả khi viết). Tổng 10 điểm. Chấp nhận cách diễn đạt khác đúng nghĩa; phần mềm không tự chấm bài nói/viết.",
+        "id": "anh11-unit-1-p1-ex4"
+      },
+      {
+        "type": "essay",
+        "question": "Write a new four-turn conversation about the same topic.",
+        "answer_guide": "Dùng ít nhất hai cụm từ của Unit.",
+        "explanation": "Tự đánh giá, mỗi mục 0–2 điểm: hoàn thành đúng nhiệm vụ; ý có ví dụ/bằng chứng; bố cục và liên kết; dùng từ/ngữ pháp; trình bày rõ ràng (phát âm khi nói, chính tả khi viết). Tổng 10 điểm. Chấp nhận cách diễn đạt khác đúng nghĩa; phần mềm không tự chấm bài nói/viết.",
+        "id": "anh11-unit-1-p1-ex5"
+      },
+      { "type": "mcq", "question": "Which sentence is correct?", "options": ["Nam has walked with his neighbours since last month.", "Nam has walked with his neighbours last month.", "Nam did walked with his neighbours yesterday.", "Nam has walk with his neighbours since last month."], "correct": 0, "explanation": "since + mốc thời gian và hoạt động còn tiếp diễn → has walked. Không dùng present perfect với last month khi đó là mốc đã kết thúc.", "id": "anh11-unit-1-p1-ex6" },
+      { "type": "matching", "question": "Ghép câu hỏi với câu trả lời phù hợp trong một lời mời đi bộ.", "pairs": [{ "left": "Would you like to join us?", "right": "Yes, please. I'd love to." }, { "left": "What time do you start?", "right": "At seven in the morning." }, { "left": "Where do you meet?", "right": "Near the school gate." }], "explanation": "Một lời mời hiệu quả cần lời đáp, thời gian và địa điểm rõ ràng.", "id": "anh11-unit-1-p1-ex7" },
+      { "type": "fib", "mode": "hard", "question": "Điền từ thích hợp vào chỗ trống.", "sentences": ["Mai {0} Nam more energetic.", "Nam joined the club {1} month.", "He has walked with his neighbours {2} then."], "blanks": ["thinks", "last", "since"], "explanation": "Dùng thinks để diễn tả nhận xét hiện tại; last month là cụm thời gian quá khứ; since then nối từ quá khứ đến hiện tại.", "id": "anh11-unit-1-p1-ex8" },
+      { "type": "sa", "question": "Answer in 3–8 words: Where does the group start its walk?", "correct": "near the school gate", "explanation": "Đáp án cần nêu đúng địa điểm: near the school gate.", "id": "anh11-unit-1-p1-ex9" },
+      { "type": "essay", "question": "Viết một lời mời 4–5 câu rủ bạn thực hiện một hoạt động lành mạnh vào cuối tuần. Phải có: hoạt động, thời gian, địa điểm, một lời mời lịch sự và ít nhất một từ của Unit.", "answer_guide": "Ví dụ: Hi Lan, would you like to join me for a walk this Saturday? We will meet at 7 a.m. near the school gate. It is a simple way to work out and improve our fitness. Please let me know if you can come.", "explanation": "Tự kiểm: đủ 5 ý bắt buộc (mỗi ý 2 điểm). Dùng câu hoàn chỉnh và kiểm tra giới từ thời gian/địa điểm.", "id": "anh11-unit-1-p1-ex10" }
+    ],
+    "practice_heading": "Luyện tập có hướng dẫn",
+    "exercises_heading": "Tự luyện và vận dụng"
   }
 }
