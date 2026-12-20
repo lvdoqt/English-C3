@@ -23,72 +23,132 @@
       {
         "type": "mcq",
         "question": "Why does Minh usually skip breakfast?",
-        "options": ["Because he is always in a rush.", "Because he dislikes food.", "Because he wants to lose weight.", "Because he wakes up late."],
+        "options": [
+          "Because he is always in a rush.",
+          "Because he dislikes food.",
+          "Because he wants to lose weight.",
+          "Because he wakes up late."
+        ],
         "correct": 0,
-        "explanation": "Minh says: 'I usually skip breakfast because I'm always in a rush.'"
+        "explanation": "Minh says: 'I usually skip breakfast because I'm always in a rush.'",
+        "id": "anh9-unit-3-healthy-living-for-teens-p4-getting-started-p-1"
       },
       {
         "type": "mcq",
         "question": "If Minh skips breakfast, what may happen?",
-        "options": ["He may feel energetic.", "He may feel tired and unable to focus.", "He will pass all exams.", "He gets stronger."],
+        "options": [
+          "He may feel energetic.",
+          "He may feel tired and unable to focus.",
+          "He will pass all exams.",
+          "He gets stronger."
+        ],
         "correct": 1,
-        "explanation": "Lan says: 'If you skip breakfast, you may feel tired and unable to focus in class.'"
+        "explanation": "Lan says: 'If you skip breakfast, you may feel tired and unable to focus in class.'",
+        "id": "anh9-unit-3-healthy-living-for-teens-p4-getting-started-p-2"
       },
       {
         "type": "mcq",
         "question": "What bad habits does Minh have?",
-        "options": ["Doing yoga every morning", "Eating junk food and staying up late", "Drinking 2 litres of water daily", "Eating well-balanced meals"],
+        "options": [
+          "Doing yoga every morning",
+          "Eating junk food and staying up late",
+          "Drinking 2 litres of water daily",
+          "Eating well-balanced meals"
+        ],
         "correct": 1,
-        "explanation": "Minh mentions eating junk food and staying up late playing video games."
+        "explanation": "Minh mentions eating junk food and staying up late playing video games.",
+        "id": "anh9-unit-3-healthy-living-for-teens-p4-getting-started-p-3"
       },
       {
         "type": "mcq",
         "question": "Who does Lan suggest Minh talk to if he feels stressed?",
-        "options": ["The police officer", "The school counsellor", "The delivery person", "The artisan"],
+        "options": [
+          "The police officer",
+          "The school counsellor",
+          "The delivery person",
+          "The artisan"
+        ],
         "correct": 1,
-        "explanation": "Lan suggests talking to the school counsellor."
+        "explanation": "Lan suggests talking to the school counsellor.",
+        "id": "anh9-unit-3-healthy-living-for-teens-p4-getting-started-p-4"
       },
       {
         "type": "mcq",
         "question": "How long has Lan been following her healthy routine?",
-        "options": ["For a week", "For a month", "For a year", "For two days"],
+        "options": [
+          "For a week",
+          "For a month",
+          "For a year",
+          "For two days"
+        ],
         "correct": 1,
-        "explanation": "Lan says: 'I've been following a healthy routine for a month now.'"
+        "explanation": "Lan says: 'I've been following a healthy routine for a month now.'",
+        "id": "anh9-unit-3-healthy-living-for-teens-p4-getting-started-p-5"
       },
       {
         "type": "mcq",
         "question": "What activity does Lan do for 30 minutes every morning?",
-        "options": ["Yoga", "Running", "Swimming", "Cycling"],
+        "options": [
+          "Yoga",
+          "Running",
+          "Swimming",
+          "Cycling"
+        ],
         "correct": 0,
-        "explanation": "Lan says: 'I wake up early and do yoga for 30 minutes.'"
+        "explanation": "Lan says: 'I wake up early and do yoga for 30 minutes.'",
+        "id": "anh9-unit-3-healthy-living-for-teens-p4-getting-started-p-6"
       },
       {
         "type": "mcq",
         "question": "What does Lan eat for a well-balanced breakfast?",
-        "options": ["Junk food and soft drinks", "Fruits and whole grains", "Fast food", "Cakes and sweets"],
+        "options": [
+          "Junk food and soft drinks",
+          "Fruits and whole grains",
+          "Fast food",
+          "Cakes and sweets"
+        ],
         "correct": 1,
-        "explanation": "Lan says: 'I have a well-balanced breakfast with fruits and whole grains.'"
+        "explanation": "Lan says: 'I have a well-balanced breakfast with fruits and whole grains.'",
+        "id": "anh9-unit-3-healthy-living-for-teens-p4-getting-started-p-7"
       },
       {
         "type": "mcq",
         "question": "How much water does Lan recommend drinking every day?",
-        "options": ["At least 1 litre", "At least 2 litres", "5 litres", "Half a litre"],
+        "options": [
+          "At least 1 litre",
+          "At least 2 litres",
+          "5 litres",
+          "Half a litre"
+        ],
         "correct": 1,
-        "explanation": "Lan says: 'drink at least 2 litres of water a day'."
+        "explanation": "Lan says: 'drink at least 2 litres of water a day'.",
+        "id": "anh9-unit-3-healthy-living-for-teens-p4-getting-started-p-8"
       },
       {
         "type": "mcq",
         "question": "Who keeps telling Minh to change his bad habits?",
-        "options": ["His mum", "His teacher", "His doctor", "His friend"],
+        "options": [
+          "His mum",
+          "His teacher",
+          "His doctor",
+          "His friend"
+        ],
         "correct": 0,
-        "explanation": "Minh says: 'My mum keeps telling me to change my habits.'"
+        "explanation": "Minh says: 'My mum keeps telling me to change my habits.'",
+        "id": "anh9-unit-3-healthy-living-for-teens-p4-getting-started-p-9"
       },
       {
         "type": "mcq",
         "question": "How does Minh feel after listening to Lan's advice?",
-        "options": ["He feels bored.", "He feels inspired to live healthier.", "He feels angry.", "He feels sad."],
+        "options": [
+          "He feels bored.",
+          "He feels inspired to live healthier.",
+          "He feels angry.",
+          "He feels sad."
+        ],
         "correct": 1,
-        "explanation": "Minh says: 'You've inspired me to live healthier.'"
+        "explanation": "Minh says: 'You've inspired me to live healthier.'",
+        "id": "anh9-unit-3-healthy-living-for-teens-p4-getting-started-p-10"
       }
     ],
     "exercises": [
@@ -99,25 +159,45 @@
         "questions": [
           {
             "question": "How long has Lan been following a healthy routine?",
-            "options": ["For a week", "For a month", "For a year", "For two days"],
+            "options": [
+              "For a week",
+              "For a month",
+              "For a year",
+              "For two days"
+            ],
             "correct": 1,
             "explanation": "Lan says: 'I've been following a healthy routine for a month now.'"
           },
           {
             "question": "What does Lan do after waking up early?",
-            "options": ["She plays video games.", "She does yoga for 30 minutes.", "She goes to the cinema.", "She stays in bed."],
+            "options": [
+              "She plays video games.",
+              "She does yoga for 30 minutes.",
+              "She goes to the cinema.",
+              "She stays in bed."
+            ],
             "correct": 1,
             "explanation": "Lan says: 'I wake up early and do yoga for 30 minutes.'"
           },
           {
             "question": "What does Lan have for breakfast?",
-            "options": ["Junk food and soft drinks", "Fruits and whole grains", "Instant noodles", "Sweets and cakes"],
+            "options": [
+              "Junk food and soft drinks",
+              "Fruits and whole grains",
+              "Instant noodles",
+              "Sweets and cakes"
+            ],
             "correct": 1,
             "explanation": "Lan says: 'I have a well-balanced breakfast with fruits and whole grains.'"
           },
           {
             "question": "According to Lan, how much water should someone drink a day?",
-            "options": ["At least 1 litre", "At least 2 litres", "5 litres", "Half a litre"],
+            "options": [
+              "At least 1 litre",
+              "At least 2 litres",
+              "5 litres",
+              "Half a litre"
+            ],
             "correct": 1,
             "explanation": "Lan says: 'drink at least 2 litres of water a day'."
           }
@@ -127,7 +207,12 @@
         "id": "u3p4-mcq1",
         "type": "mcq",
         "question": "Minh says he usually skips breakfast because he is always in a _____.",
-        "options": ["rush", "hurry", "delay", "workout"],
+        "options": [
+          "rush",
+          "hurry",
+          "delay",
+          "workout"
+        ],
         "correct": 0,
         "explanation": "Minh says: 'because I'm always in a rush.'"
       },
@@ -135,7 +220,12 @@
         "id": "u3p4-mcq2",
         "type": "mcq",
         "question": "What does Lan call making health your most important goal?",
-        "options": ["Make health your priority", "Make health your workout", "Delay your health", "Skip your health"],
+        "options": [
+          "Make health your priority",
+          "Make health your workout",
+          "Delay your health",
+          "Skip your health"
+        ],
         "correct": 0,
         "explanation": "Lan says: 'You must make health your priority!'"
       },
@@ -144,11 +234,26 @@
         "type": "matching",
         "question": "Nối thói quen (bên trái) với tác động / Lời khuyên tương ứng (bên phải) dựa theo đoạn hội thoại:",
         "pairs": [
-          { "left": "Doing yoga 30 minutes daily", "right": "Helps you feel energetic" },
-          { "left": "Skipping breakfast", "right": "Makes you feel tired and lose focus" },
-          { "left": "Eating junk food & staying up late", "right": "Unhealthy habits of Minh" },
-          { "left": "Drinking 2 litres of water daily", "right": "Good advice for daily body hydration" },
-          { "left": "Feeling stressed", "right": "Talk to the school counsellor or exercise" }
+          {
+            "left": "Doing yoga 30 minutes daily",
+            "right": "Helps you feel energetic"
+          },
+          {
+            "left": "Skipping breakfast",
+            "right": "Makes you feel tired and lose focus"
+          },
+          {
+            "left": "Eating junk food & staying up late",
+            "right": "Unhealthy habits of Minh"
+          },
+          {
+            "left": "Drinking 2 litres of water daily",
+            "right": "Good advice for daily body hydration"
+          },
+          {
+            "left": "Feeling stressed",
+            "right": "Talk to the school counsellor or exercise"
+          }
         ],
         "explanation": "Ghép đúng thói quen với tác động hoặc lời khuyên tương ứng."
       },

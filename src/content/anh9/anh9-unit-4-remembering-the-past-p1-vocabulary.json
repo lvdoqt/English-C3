@@ -15,23 +15,41 @@
       {
         "type": "mcq",
         "question": "Walking with _____ was common among children in mountain villages long ago.",
-        "options": ["bare feet", "high heels", "leather boots", "sports shoes"],
+        "options": [
+          "bare feet",
+          "high heels",
+          "leather boots",
+          "sports shoes"
+        ],
         "correct": 0,
-        "explanation": "bare feet = chân trần."
+        "explanation": "bare feet = chân trần.",
+        "id": "anh9-unit-4-remembering-the-past-p1-vocabulary-p-1"
       },
       {
         "type": "mcq",
         "question": "Young generations should help _____ traditional cultural values.",
-        "options": ["destroy", "preserve", "ignore", "forget"],
+        "options": [
+          "destroy",
+          "preserve",
+          "ignore",
+          "forget"
+        ],
         "correct": 1,
-        "explanation": "preserve = bảo tồn, gìn giữ."
+        "explanation": "preserve = bảo tồn, gìn giữ.",
+        "id": "anh9-unit-4-remembering-the-past-p1-vocabulary-p-2"
       },
       {
         "type": "mcq",
         "question": "The rate of _____ increased significantly after new primary schools were built.",
-        "options": ["literacy", "anxiety", "counsellor", "workout"],
+        "options": [
+          "literacy",
+          "anxiety",
+          "counsellor",
+          "workout"
+        ],
         "correct": 0,
-        "explanation": "literacy = sự biết chữ (đọc, viết)."
+        "explanation": "literacy = sự biết chữ (đọc, viết).",
+        "id": "anh9-unit-4-remembering-the-past-p1-vocabulary-p-3"
       }
     ]
   }

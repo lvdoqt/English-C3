@@ -19,9 +19,15 @@
       {
         "type": "mcq",
         "question": "When was Ha Long Bay recognized by UNESCO as a World Natural Heritage Site?",
-        "options": ["In 1994", "In 2005", "In 1980", "In 2020"],
+        "options": [
+          "In 1994",
+          "In 2005",
+          "In 1980",
+          "In 2020"
+        ],
         "correct": 0,
-        "explanation": "Đoạn 1 nêu rõ: 'recognized by UNESCO as a World Natural Heritage Site in 1994'."
+        "explanation": "Đoạn 1 nêu rõ: 'recognized by UNESCO as a World Natural Heritage Site in 1994'.",
+        "id": "anh9-unit-7-natural-wonders-of-the-world-p8-skills-1-p-1"
       }
     ]
   }

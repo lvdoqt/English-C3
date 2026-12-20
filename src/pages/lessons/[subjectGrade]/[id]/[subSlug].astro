@@ -1,5 +1,7 @@
 ---
 import Layout from '@/layouts/Layout.astro';
+import SpeakingPractice from '@/components/SpeakingPractice.astro';
+import WritingWorkshop from '@/components/WritingWorkshop.astro';
 import { getAllLessons, getSubjectGradeCombinations, parseSubjectGrade } from '@/lib/lessons';
 import type { SubLesson } from '@/lib/lessons';
 
@@ -41,10 +43,69 @@ const practice = subLesson.content?.practice || [];
 const practiceHeading = subLesson.content?.practice_heading || 'Thực hành ngay';
 const exercisesHeading = subLesson.content?.exercises_heading || 'Thực hành ngay!';
 
+// Sort shallow copy to avoid mutating cached sub_lessons
+const sortedSubLessons: SubLesson[] = [...(lesson.sub_lessons || [])].sort((a: SubLesson, b: SubLesson) => a.order - b.order);
+const allSubProgressKeys = sortedSubLessons.map((sl: SubLesson) => `${lesson.id}/${sl.slug}`);
+const currentSubProgressKey = `${lesson.id}/${subLesson.slug}`;
+
 // Find current sub-lesson index for navigation
-const currentIndex = lesson.sub_lessons.findIndex((sl: SubLesson) => sl.slug === subLesson.slug);
-const previousSubLesson = currentIndex > 0 ? lesson.sub_lessons[currentIndex - 1] : null;
-const nextSubLesson = currentIndex < lesson.sub_lessons.length - 1 ? lesson.sub_lessons[currentIndex + 1] : null;
+const currentIndex = sortedSubLessons.findIndex((sl: SubLesson) => sl.slug === subLesson.slug);
+const previousSubLesson = currentIndex > 0 ? sortedSubLessons[currentIndex - 1] : null;
+const nextSubLesson = currentIndex < sortedSubLessons.length - 1 ? sortedSubLessons[currentIndex + 1] : null;
+
+const slugLower = subLesson.slug.toLowerCase();
+const isSpeakingLesson = slugLower.includes('speaking') || slugLower.includes('communication');
+const isWritingLesson = slugLower.includes('writing') || slugLower.includes('skills-2');
+const hasAudioPractice = practice.some((item: any) => item?.type === 'audio' || item?.type === 'reading' || item?.type === 'flashcard');
+
+function stripHtmlForText(html: string): string {
+  return String(html || '')
+    .replace(/<br\s*\/?>/gi, '\n')
+    .replace(/<\/p>|<\/li>/gi, '\n')
+    .replace(/<[^>]+>/g, ' ')
+    .replace(/&amp;/g, '&')
+    .replace(/&lt;/g, '<')
+    .replace(/&gt;/g, '>')
+    .replace(/&quot;/g, '"')
+    .replace(/&#39;|&apos;/g, "'")
+    .replace(/&nbsp;/g, ' ')
+    .replace(/[ \t]+/g, ' ')
+    .trim();
+}
+
+let speakingSentences: string[] = [];
+if (isSpeakingLesson && subLesson.content?.theory?.sections) {
+  const sections = subLesson.content.theory.sections;
+  const preferred = sections.filter(s => /model|mẫu|sample|dialogue|everyday|hội thoại|ví dụ/i.test(s.heading));
+  const pool = preferred.length > 0 ? preferred : sections.filter(s => !/nguồn|đánh giá|rubric/i.test(s.heading));
+  const candidates: string[] = [];
+  for (const sec of pool) {
+    const plain = stripHtmlForText(sec.content);
+    for (const part of plain.split(/(?<=[.!?])\s+|\n+/)) {
+      const s = part.replace(/^[A-Za-z]+:\s*/, '').trim();
+      // Keep clean English model sentences (avoid Vietnamese-heavy instruction lines)
+      if (s.length >= 18 && s.length <= 160 && /[a-zA-Z]/.test(s) && !/[ăâđêôơưàáảãạằắẳẵặầấẩẫậèéẻẽẹềếểễệìíỉĩịòóỏõọồốổỗộờớởỡợùúủũụừứửữựỳýỷỹỵ]/i.test(s)) {
+        candidates.push(s);
+      }
+    }
+  }
+  speakingSentences = Array.from(new Set(candidates)).slice(0, 6);
+}
+
+let writingPrompt = subLesson.description || '';
+let writingMinWords = 80;
+let writingMaxWords = 150;
+if (isWritingLesson && subLesson.content?.theory?.sections) {
+  const taskSec = subLesson.content.theory.sections.find(s => /đề bài|mục tiêu|task|prompt|nhiệm vụ/i.test(s.heading));
+  if (taskSec) {
+    writingPrompt = stripHtmlForText(taskSec.content);
+  }
+  const boundMatch = `${writingPrompt} ${subLesson.description || ''}`.match(/(\d{2,3})\s*[–\-]\s*(\d{2,3})\s*words/i);
+  if (boundMatch) {
+    writingMinWords = parseInt(boundMatch[1], 10);
+    writingMaxWords = parseInt(boundMatch[2], 10);
+  }
+}
 ---
 
 <Layout title={`${subLesson.name} - ${lesson.name}`}>
@@ -92,6 +153,21 @@ const nextSubLesson = currentIndex < lesson.sub_lessons.length - 1 ? lesson.sub_
       <!-- Sidebar -->
       <aside class="lg:w-72 flex-shrink-0">
         <div class="sticky top-24 space-y-4">
+          <!-- Sub-lesson Progress -->
+          <div class="bg-white dark:bg-gray-800 rounded-2xl shadow-soft border border-gray-100 dark:border-gray-700 p-5">
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="text-sm font-bold text-gray-900 dark:text-gray-100">Tiến độ phần học</span>
+              <span id="sub-unit-progress-text" class="text-xs font-semibold text-blue-600 dark:text-blue-400"></span>
+            </div>
+            <button
+              id="sub-complete-btn"
+              type="button"
+              class="w-full py-2.5 px-4 rounded-xl text-sm font-semibold bg-blue-600 hover:bg-blue-700 text-white transition-colors cursor-pointer"
+            >
+              ✓ Đánh dấu hoàn thành
+            </button>
+          </div>
+
           <!-- Sub-Lessons Navigation -->
           <div class="bg-white dark:bg-gray-800 rounded-2xl shadow-soft border border-gray-100 dark:border-gray-700 p-6">
             <h2 class="text-lg font-bold mb-4 text-gray-900 dark:text-gray-100 flex items-center">
@@ -101,7 +177,7 @@ const nextSubLesson = currentIndex < lesson.sub_lessons.length - 1 ? lesson.sub_
               Nội dung bài học
             </h2>
             <nav class="space-y-1">
-              {lesson.sub_lessons.sort((a: SubLesson, b: SubLesson) => a.order - b.order).map((sl: SubLesson) => (
+              {sortedSubLessons.map((sl: SubLesson) => (
                 <a
                   href={`${base}lessons/${subjectGradeSlug}/${lesson.id}/${sl.slug}`}
                   class={`block text-sm px-3 py-2.5 rounded-lg transition-colors ${
@@ -176,12 +252,30 @@ const nextSubLesson = currentIndex < lesson.sub_lessons.length - 1 ? lesson.sub_
           </section>
         )}
 
+        {isSpeakingLesson && speakingSentences.length > 0 && (
+          <SpeakingPractice sentences={speakingSentences} />
+        )}
+
+        {isWritingLesson && (
+          <WritingWorkshop
+            draftKey={currentSubProgressKey}
+            prompt={writingPrompt}
+            minWords={writingMinWords}
+            maxWords={writingMaxWords}
+            parentLessonId={lesson.id}
+            allSubProgressKeys={allSubProgressKeys}
+          />
+        )}
+
         <!-- Interactive Practice (inline, one-at-a-time) -->
         {practice.length > 0 && (
           <section class="mb-12">
-            <div class="flex items-center mb-6">
-              <div class="w-1 h-8 bg-gradient-to-b from-emerald-500 to-teal-500 rounded-full mr-4"></div>
-              <h2 class="text-3xl font-display font-bold text-gray-900 dark:text-gray-100">{practiceHeading}</h2>
+            <div class="flex flex-wrap items-center justify-between gap-3 mb-6">
+              <div class="flex items-center">
+                <div class="w-1 h-8 bg-gradient-to-b from-emerald-500 to-teal-500 rounded-full mr-4"></div>
+                <h2 class="text-3xl font-display font-bold text-gray-900 dark:text-gray-100">{practiceHeading}</h2>
+              </div>
+              <div id="practice-speech-toolbar"></div>
             </div>
             <div id="practice-root" class="bg-white dark:bg-gray-800 rounded-2xl shadow-soft border border-gray-100 dark:border-gray-700 p-8 min-h-[200px]"></div>
           </section>
@@ -264,10 +358,67 @@ const nextSubLesson = currentIndex < lesson.sub_lessons.length - 1 ? lesson.sub_
   </div>
   </Layout>
 
-  <script define:vars={{ practice }}>
+  <script define:vars={{ practice, subProgressKey: currentSubProgressKey, parentLessonId: lesson.id, allSubProgressKeys }}>
     (function () {
+      const STORAGE_KEY = 'lms_lesson_progress';
+      const readProgress = () => {
+        try {
+          const parsed = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}');
+          return parsed && typeof parsed === 'object' ? parsed : {};
+        } catch { return {}; }
+      };
+      const writeProgress = (p) => {
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(p));
+          window.dispatchEvent(new CustomEvent('progressUpdated', { detail: p }));
+        } catch {}
+      };
+      const markSubComplete = (done, score) => {
+        const p = readProgress();
+        const now = new Date().toISOString();
+        p[subProgressKey] = {
+          ...(p[subProgressKey] || {}),
+          completed: done,
+          lastVisited: now,
+          completedAt: done ? now : undefined,
+          ...(typeof score === 'number' ? { score } : {})
+        };
+        if (done && allSubProgressKeys.length > 0 && allSubProgressKeys.every(k => p[k]?.completed)) {
+          p[parentLessonId] = {
+            ...(p[parentLessonId] || {}),
+            completed: true,
+            lastVisited: now,
+            completedAt: now
+          };
+        }
+        writeProgress(p);
+      };
+      const syncSubButton = () => {
+        const p = readProgress();
+        const btn = document.getElementById('sub-complete-btn');
+        const txt = document.getElementById('sub-unit-progress-text');
+        const doneCount = allSubProgressKeys.filter(k => p[k]?.completed).length;
+        if (txt) txt.textContent = `${doneCount}/${allSubProgressKeys.length} phần`;
+        if (btn) {
+          const isDone = Boolean(p[subProgressKey]?.completed);
+          btn.textContent = isDone ? '✅ Đã hoàn thành' : '✓ Đánh dấu hoàn thành';
+          btn.className = isDone
+            ? 'w-full py-2.5 px-4 rounded-xl text-sm font-semibold bg-emerald-600 hover:bg-emerald-700 text-white transition-colors cursor-pointer'
+            : 'w-full py-2.5 px-4 rounded-xl text-sm font-semibold bg-blue-600 hover:bg-blue-700 text-white transition-colors cursor-pointer';
+        }
+      };
+      document.getElementById('sub-complete-btn')?.addEventListener('click', () => {
+        const p = readProgress();
+        markSubComplete(!p[subProgressKey]?.completed);
+      });
+      window.addEventListener('progressUpdated', syncSubButton);
+      syncSubButton();
+
       const root = document.getElementById('practice-root');
       if (!root || !practice || !practice.length) return;
+      const escapeHTML = (value) => String(value ?? '').replace(/[&<>"']/g, (ch) => ({
+        '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+      })[ch]);
       const labels = ['A', 'B', 'C', 'D', 'E', 'F'];
       let idx = 0, correctCount = 0, answered = false;
       const total = practice.length;
@@ -279,21 +430,32 @@ const nextSubLesson = currentIndex < lesson.sub_lessons.length - 1 ? lesson.sub_
         return `
           <div class="mb-5 rounded-xl border border-blue-200 dark:border-blue-700 bg-blue-50 dark:bg-blue-900/20 p-4">
             <div class="flex items-center justify-between gap-3 mb-2">
-              <h4 class="font-bold text-blue-800 dark:text-blue-300">${readingItem.title || 'Bài đọc'}</h4>
+              <h4 class="font-bold text-blue-800 dark:text-blue-300">${escapeHTML(readingItem.title || 'Bài đọc')}</h4>
               <button id="read-all" class="bg-blue-600 hover:bg-blue-700 text-white font-bold py-1.5 px-3 rounded-lg text-sm transition-all">🔊 Đọc toàn bộ</button>
             </div>
-            <div class="text-sm leading-relaxed text-gray-700 dark:text-gray-300">${readingItem.text}</div>
+            <div class="text-sm leading-relaxed text-gray-700 dark:text-gray-300 whitespace-pre-line">${escapeHTML(readingItem.text)}</div>
           </div>`;
       };
 
 
       const speak = (text) => {
         if (!text || typeof window === 'undefined' || !('speechSynthesis' in window)) return;
+        let accent = 'en-US';
+        let rate = 0.95;
+        try {
+          const prefs = JSON.parse(localStorage.getItem('lms_speech_prefs') || '{}');
+          if (prefs?.accent === 'en-GB') accent = 'en-GB';
+          if (Number.isFinite(Number(prefs?.rate)) && Number(prefs.rate) >= 0.5 && Number(prefs.rate) <= 1.5) {
+            rate = Number(prefs.rate);
+          }
+        } catch {}
         window.speechSynthesis.cancel();
         const u = new SpeechSynthesisUtterance(text);
-        u.lang = 'en-US';
-        u.rate = 0.9;
-        const en = window.speechSynthesis.getVoices().find(v => /en[-_]US/i.test(v.lang));
+        u.lang = accent;
+        u.rate = rate;
+        const exactRe = accent === 'en-GB' ? /^en[-_]GB/i : /^en[-_]US/i;
+        const en = window.speechSynthesis.getVoices().find(v => exactRe.test(v.lang))
+          || window.speechSynthesis.getVoices().find(v => /^en\b/i.test(v.lang));
         if (en) u.voice = en;
         window.speechSynthesis.speak(u);
       };
@@ -313,7 +475,7 @@ const nextSubLesson = currentIndex < lesson.sub_lessons.length - 1 ? lesson.sub_
         const last = idx === total - 1;
         return `<div class="p-4 rounded-xl ${ok ? 'bg-green-50 dark:bg-green-900/20 border-l-4 border-green-500' : 'bg-red-50 dark:bg-red-900/20 border-l-4 border-red-500'}">
             <p class="font-bold ${ok ? 'text-green-700 dark:text-green-300' : 'text-red-700 dark:text-red-300'} mb-1">${ok ? '✅ Chính xác!' : '❌ Chưa chính xác'}</p>
-            <p class="text-sm text-gray-700 dark:text-gray-300">${ex.explanation || ''}</p>
+            <p class="text-sm text-gray-700 dark:text-gray-300">${escapeHTML(ex.explanation || '')}</p>
           </div>
           <div class="mt-4 flex justify-end">
             <button id="next-btn" class="bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-2.5 px-6 rounded-lg shadow transition-all">${last ? '📊 Xem kết quả' : 'Làm tiếp →'}</button>
@@ -328,8 +490,106 @@ const nextSubLesson = currentIndex < lesson.sub_lessons.length - 1 ? lesson.sub_
         if (ex.type === 'audio') return renderAudio(ex);
         if (ex.type === 'reading') return renderReading(ex);
         if (ex.type === 'fib') return renderFib(ex);
+        if (ex.type === 'msq') return renderMsq(ex);
+        if (ex.type === 'fill_in_blank' || ex.type === 'sa') return renderShortAnswer(ex);
         if (ex.type === 'matching') return renderMatching(ex);
+        if (!Array.isArray(ex.options)) return renderUnsupported(ex);
         return renderMcq(ex);
+      }
+
+      function renderMsq(ex) {
+        answered = false;
+        const correctSet = Array.isArray(ex.correct) ? ex.correct : [];
+        const optLabels = ['a', 'b', 'c', 'd', 'e', 'f'];
+        const chosen = {};
+        root.innerHTML = progress() + `
+          <p class="text-lg font-bold text-gray-900 dark:text-gray-100 mb-4 leading-relaxed">${escapeHTML(ex.question || ex.question_text || '')}</p>
+          <p class="text-xs text-gray-500 dark:text-gray-400 mb-3">Chọn Đúng hoặc Sai cho từng nhận định:</p>
+          <div class="space-y-3">
+            ${(ex.options || []).map((opt, oi) => `
+              <div class="msq-p-row flex flex-wrap items-center gap-3 p-3.5 border-2 border-orange-200 dark:border-orange-700 rounded-xl bg-white dark:bg-gray-800" data-oi="${oi}">
+                <span class="flex-shrink-0 w-7 h-7 bg-orange-100 dark:bg-orange-900/40 text-orange-700 dark:text-orange-300 rounded-lg flex items-center justify-center font-bold text-sm">${optLabels[oi] || (oi + 1)})</span>
+                <span class="flex-1 text-sm text-gray-800 dark:text-gray-200 min-w-[160px]">${escapeHTML(opt)}</span>
+                <div class="flex items-center gap-2">
+                  <button type="button" class="msq-p-btn px-3 py-1 rounded-lg border-2 border-gray-200 dark:border-gray-600 text-xs font-bold text-gray-700 dark:text-gray-200 cursor-pointer" data-oi="${oi}" data-val="true">Đúng</button>
+                  <button type="button" class="msq-p-btn px-3 py-1 rounded-lg border-2 border-gray-200 dark:border-gray-600 text-xs font-bold text-gray-700 dark:text-gray-200 cursor-pointer" data-oi="${oi}" data-val="false">Sai</button>
+                </div>
+              </div>`).join('')}
+          </div>
+          <div class="mt-4 flex justify-end">
+            <button id="check-btn" class="bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-2.5 px-6 rounded-lg shadow transition-all">Kiểm tra</button>
+          </div>
+          <div id="feedback" class="mt-4"></div>`;
+        root.querySelectorAll('.msq-p-btn').forEach(btn => {
+          btn.addEventListener('click', () => {
+            if (answered) return;
+            const oi = btn.dataset.oi;
+            const val = btn.dataset.val === 'true';
+            chosen[oi] = val;
+            root.querySelectorAll(`.msq-p-btn[data-oi="${oi}"]`).forEach(b => {
+              b.classList.remove('border-green-500', 'bg-green-100', 'text-green-800', 'border-red-500', 'bg-red-100', 'text-red-800');
+            });
+            btn.classList.add(val ? 'border-green-500' : 'border-red-500', val ? 'bg-green-100' : 'bg-red-100', val ? 'text-green-800' : 'text-red-800');
+          });
+        });
+        root.querySelector('#check-btn').addEventListener('click', () => {
+          if (answered) return; answered = true;
+          let okCount = 0;
+          const opts = ex.options || [];
+          opts.forEach((_, oi) => {
+            const expected = correctSet.includes(oi);
+            const userVal = chosen[String(oi)];
+            const row = root.querySelector(`.msq-p-row[data-oi="${oi}"]`);
+            if (userVal === expected) {
+              okCount++;
+              row?.classList.add('border-green-500', 'bg-green-50', 'dark:bg-green-900/20');
+            } else {
+              row?.classList.add('border-red-500', 'bg-red-50', 'dark:bg-red-900/20');
+            }
+          });
+          const allOk = okCount === opts.length;
+          if (allOk) correctCount++;
+          root.querySelector('#feedback').innerHTML = feedbackBlock(allOk, ex);
+          root.querySelector('#next-btn').addEventListener('click', goNext);
+        });
+      }
+
+      function renderShortAnswer(ex) {
+        answered = false;
+        const prompt = ex.question || ex.question_text || 'Điền từ thích hợp:';
+        const expected = String(ex.answer ?? ex.correct ?? '').trim();
+        root.innerHTML = progress() + readingPanel() + `
+          <p class="text-lg font-bold text-gray-900 dark:text-gray-100 mb-4 leading-relaxed">${escapeHTML(prompt)}</p>
+          <div class="flex flex-wrap gap-3 items-center mb-3">
+            <input id="sa-in" type="text" class="flex-1 min-w-[200px] px-4 py-2.5 border-2 border-gray-300 dark:border-gray-600 rounded-xl dark:bg-gray-700 dark:text-gray-100 font-medium" placeholder="Nhập đáp án..." autocomplete="off" />
+            <button id="check-btn" class="bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-2.5 px-6 rounded-lg shadow transition-all">Kiểm tra</button>
+          </div>
+          <div id="feedback" class="mt-4"></div>`;
+        const ra = root.querySelector('#read-all');
+        if (ra) ra.addEventListener('click', () => speak(readingItem.text));
+        root.querySelector('#check-btn').addEventListener('click', () => {
+          if (answered) return; answered = true;
+          const inp = root.querySelector('#sa-in');
+          const ua = (inp.value || '').trim().toLowerCase();
+          const ok = expected !== '' && ua === expected.toLowerCase();
+          if (ok) correctCount++;
+          inp.disabled = true;
+          inp.classList.add(ok ? 'border-green-500' : 'border-red-500');
+          root.querySelector('#feedback').innerHTML = feedbackBlock(ok, {
+            ...ex,
+            explanation: ok ? (ex.explanation || '') : `Đáp án đúng: ${expected}. ${ex.explanation || ''}`
+          });
+          root.querySelector('#next-btn').addEventListener('click', goNext);
+        });
+      }
+
+      function renderUnsupported(ex) {
+        root.innerHTML = progress() + `
+          <p class="text-gray-700 dark:text-gray-300 mb-4">${escapeHTML(ex.question || 'Bài luyện tập đang được cập nhật.')}</p>
+          <div class="flex justify-end">
+            <button id="next-btn" class="bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-2.5 px-6 rounded-lg shadow transition-all">Làm tiếp →</button>
+          </div>`;
+        root.querySelector('#next-btn').addEventListener('click', goNext);
       }
 
       // ---- MATCHING (ghép nghĩa) ----
@@ -363,21 +623,21 @@ const nextSubLesson = currentIndex < lesson.sub_lessons.length - 1 ? lesson.sub_
         const matches = {};
 
         root.innerHTML = progress() + `
-          <p class="text-lg font-bold text-gray-900 dark:text-gray-100 mb-4 leading-relaxed">${ex.question || 'Ghép nghĩa tiếng Việt (bên trái) với từ vựng tiếng Anh tương ứng (bên phải):'}</p>
+          <p class="text-lg font-bold text-gray-900 dark:text-gray-100 mb-4 leading-relaxed">${escapeHTML(ex.question || 'Ghép nghĩa tiếng Việt (bên trái) với từ vựng tiếng Anh tương ứng (bên phải):')}</p>
           <div class="flex flex-col md:flex-row gap-6">
             <div class="flex-1">
-              <h4 class="text-sm font-semibold text-blue-800 dark:text-blue-300 mb-3 text-center uppercase tracking-wider">Nghĩa tiếng Việt</h4>
+              <h4 class="text-sm font-semibold text-blue-800 dark:text-blue-300 mb-3 text-center uppercase tracking-wider">Cột A</h4>
               <div class="space-y-3">
                 ${leftItems.map(item => `
-                  <div class="${[...leftBase, ...leftUnmatched].join(' ')}" data-li="${item.index}">${item.text}</div>
+                  <div class="${[...leftBase, ...leftUnmatched].join(' ')}" data-li="${item.index}">${escapeHTML(item.text)}</div>
                 `).join('')}
               </div>
             </div>
             <div class="flex-1">
-              <h4 class="text-sm font-semibold text-emerald-800 dark:text-emerald-300 mb-3 text-center uppercase tracking-wider">Từ vựng tiếng Anh</h4>
+              <h4 class="text-sm font-semibold text-emerald-800 dark:text-emerald-300 mb-3 text-center uppercase tracking-wider">Cột B</h4>
               <div class="space-y-3">
                 ${rightItems.map(item => `
-                  <div class="${[...rightBase, ...rightUnmatched].join(' ')}" data-ri="${item.originalIndex}">${item.text}</div>
+                  <div class="${[...rightBase, ...rightUnmatched].join(' ')}" data-ri="${item.originalIndex}">${escapeHTML(item.text)}</div>
                 `).join('')}
               </div>
             </div>
@@ -487,8 +747,8 @@ const nextSubLesson = currentIndex < lesson.sub_lessons.length - 1 ? lesson.sub_
       function renderReading(ex) {
         answered = false;
         root.innerHTML = progress() + `
-          <h3 class="text-xl font-bold text-gray-900 dark:text-gray-100 mb-3">${ex.title || 'Bài đọc'}</h3>
-          <div class="bg-gray-50 dark:bg-gray-700 rounded-xl p-5 text-sm leading-relaxed mb-4">${ex.text}</div>
+          <h3 class="text-xl font-bold text-gray-900 dark:text-gray-100 mb-3">${escapeHTML(ex.title || 'Bài đọc')}</h3>
+          <div class="bg-gray-50 dark:bg-gray-700 rounded-xl p-5 text-sm leading-relaxed mb-4 whitespace-pre-line">${escapeHTML(ex.text)}</div>
           <div class="flex items-center gap-3 mb-4">
             <button id="read-all" class="bg-blue-600 hover:bg-blue-700 text-white font-bold py-2.5 px-5 rounded-lg shadow transition-all">🔊 Đọc toàn bộ bài</button>
             <span class="text-sm text-gray-500 dark:text-gray-400">Nhấn để nghe phát âm toàn bộ bài đọc.</span>
@@ -504,12 +764,12 @@ const nextSubLesson = currentIndex < lesson.sub_lessons.length - 1 ? lesson.sub_
       function renderMcq(ex) {
         answered = false;
         root.innerHTML = progress() + `
-          <p class="text-lg font-bold text-gray-900 dark:text-gray-100 mb-5 leading-relaxed">${ex.question}</p>
+          <p class="text-lg font-bold text-gray-900 dark:text-gray-100 mb-5 leading-relaxed">${escapeHTML(ex.question)}</p>
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-3" id="opts">
             ${ex.options.map((opt, oi) => `
               <button class="practice-opt text-left flex items-center gap-3 p-4 border-2 border-gray-200 dark:border-gray-600 rounded-xl hover:border-emerald-400 hover:bg-emerald-50 dark:hover:bg-emerald-900/30 transition-all" data-i="${oi}">
                 <span class="flex-shrink-0 w-8 h-8 bg-gray-100 dark:bg-gray-700 rounded-lg flex items-center justify-center font-bold text-sm">${labels[oi]}</span>
-                <span class="flex-1 text-sm font-medium text-gray-800 dark:text-gray-200">${opt}</span>
+                <span class="flex-1 text-sm font-medium text-gray-800 dark:text-gray-200">${escapeHTML(opt)}</span>
               </button>`).join('')}
           </div>
           <div id="feedback" class="mt-4"></div>`;
@@ -537,17 +797,17 @@ const nextSubLesson = currentIndex < lesson.sub_lessons.length - 1 ? lesson.sub_
       function renderAudio(ex) {
         answered = false;
         root.innerHTML = progress() + `
-          <p class="text-lg font-bold text-gray-900 dark:text-gray-100 mb-4 leading-relaxed">${ex.question}</p>
+          <p class="text-lg font-bold text-gray-900 dark:text-gray-100 mb-4 leading-relaxed">${escapeHTML(ex.question)}</p>
           <div class="flex items-center gap-4 mb-5">
             <button id="play-btn" class="w-16 h-16 rounded-full bg-emerald-600 hover:bg-emerald-700 text-white text-3xl flex items-center justify-center shadow-lg transition-all">🔊</button>
-            <audio id="au" src="${ex.audio || ''}" preload="none"></audio>
+            <audio id="au" src="${escapeHTML(ex.audio || '')}" preload="none"></audio>
             <span class="text-sm text-gray-500 dark:text-gray-400">Nhấn để nghe, sau đó chọn đáp án. Có thể nghe lại trước khi trả lời.</span>
           </div>
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-3" id="opts">
-            ${ex.options.map((opt, oi) => `
+            ${(ex.options || []).map((opt, oi) => `
               <button class="practice-opt text-left flex items-center gap-3 p-4 border-2 border-gray-200 dark:border-gray-600 rounded-xl hover:border-emerald-400 hover:bg-emerald-50 dark:hover:bg-emerald-900/30 transition-all" data-i="${oi}">
                 <span class="flex-shrink-0 w-8 h-8 bg-gray-100 dark:bg-gray-700 rounded-lg flex items-center justify-center font-bold text-sm">${labels[oi]}</span>
-                <span class="flex-1 text-sm font-medium text-gray-800 dark:text-gray-200">${opt}</span>
+                <span class="flex-1 text-sm font-medium text-gray-800 dark:text-gray-200">${escapeHTML(opt)}</span>
               </button>`).join('')}
           </div>
           <div id="feedback" class="mt-4"></div>`;
@@ -560,18 +820,18 @@ const nextSubLesson = currentIndex < lesson.sub_lessons.length - 1 ? lesson.sub_
       // ---- FIB (cloze) ----
       function renderFib(ex) {
         answered = false;
-        const sentencesHTML = ex.sentences.map((s, si) => {
-          const parts = s.split(/\{(\d+)\}/);
+        const sentencesHTML = (ex.sentences || []).map((s, si) => {
+          const parts = String(s).split(/\{(\d+)\}/);
           let h = `<div class="p-3 bg-gray-50 dark:bg-gray-700 rounded-lg mb-2 text-sm"><span class="font-bold mr-1">${si + 1}.</span>`;
           parts.forEach((p, i) => {
-            if (i % 2 === 0) h += `<span>${p}</span>`;
+            if (i % 2 === 0) h += `<span>${escapeHTML(p)}</span>`;
             else h += `<input class="fib-in w-28 px-2 py-1 border-2 border-gray-300 dark:border-gray-600 rounded text-center mx-1 font-medium text-gray-800 dark:text-gray-200 dark:bg-gray-800" data-bi="${p}" placeholder="..." autocomplete="off">`;
           });
           h += `</div>`;
           return h;
         }).join('');
         root.innerHTML = progress() + readingPanel() + `
-          <p class="font-bold text-gray-900 dark:text-gray-100 mb-3">${ex.question_text || 'Điền từ thích hợp:'}</p>
+          <p class="font-bold text-gray-900 dark:text-gray-100 mb-3">${escapeHTML(ex.question_text || 'Điền từ thích hợp:')}</p>
           ${sentencesHTML}
           <div class="mt-3 flex justify-end">
             <button id="check-btn" class="bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-2.5 px-6 rounded-lg shadow transition-all">Kiểm tra</button>
@@ -608,15 +868,15 @@ const nextSubLesson = currentIndex < lesson.sub_lessons.length - 1 ? lesson.sub_
           <div class="flex flex-col items-center">
             <div id="fc-card" class="w-full max-w-md cursor-pointer select-none rounded-2xl border-2 border-emerald-200 dark:border-emerald-700 bg-gradient-to-br from-emerald-50 to-teal-50 dark:from-emerald-900/20 dark:to-teal-900/20 p-8 text-center min-h-[230px] flex flex-col justify-center transition-all">
               <div id="fc-front">
-                ${ex.image ? `<img src="${ex.image}" class="w-24 h-24 object-cover rounded-xl mx-auto mb-3" onerror="this.style.display='none'">` : ''}
-                <p class="text-2xl font-bold text-emerald-800 dark:text-emerald-200">${ex.term}</p>
-                <p class="text-sm text-gray-500 mt-1 font-mono">${ex.ipa || ''}</p>
+                ${ex.image ? `<img src="${escapeHTML(ex.image)}" class="w-24 h-24 object-cover rounded-xl mx-auto mb-3" onerror="this.style.display='none'">` : ''}
+                <p class="text-2xl font-bold text-emerald-800 dark:text-emerald-200">${escapeHTML(ex.term)}</p>
+                <p class="text-sm text-gray-500 mt-1 font-mono">${escapeHTML(ex.ipa || '')}</p>
                 <button id="fc-play" class="mt-3 text-2xl" title="Nghe phát âm">🔊</button>
               </div>
               <div id="fc-back" class="hidden">
-                <p class="text-xl font-bold text-gray-900 dark:text-gray-100">${ex.meaning}</p>
-                ${ex.example ? `<p class="text-sm text-gray-600 dark:text-gray-400 mt-2 italic">${ex.example}</p>` : ''}
-                ${ex.example_vi ? `<p class="text-xs text-gray-400 mt-1">${ex.example_vi}</p>` : ''}
+                <p class="text-xl font-bold text-gray-900 dark:text-gray-100">${escapeHTML(ex.meaning)}</p>
+                ${ex.example ? `<p class="text-sm text-gray-600 dark:text-gray-400 mt-2 italic">${escapeHTML(ex.example)}</p>` : ''}
+                ${ex.example_vi ? `<p class="text-xs text-gray-400 mt-1">${escapeHTML(ex.example_vi)}</p>` : ''}
               </div>
             </div>
             <p class="text-xs text-gray-400 mt-2">Nhấn thẻ để lật</p>
@@ -642,8 +902,11 @@ const nextSubLesson = currentIndex < lesson.sub_lessons.length - 1 ? lesson.sub_
 
       function showResult() {
         const pct = scoredTotal ? Math.round((correctCount / scoredTotal) * 100) : 100;
+        if (!scoredTotal || pct >= 70) {
+          markSubComplete(true, pct);
+        }
         const icon = pct === 100 ? '🏆' : pct >= 60 ? '🎉' : '💪';
-        const msg = !scoredTotal ? 'Bạn đã hoàn thành phần đọc.' : pct === 100 ? 'Bạn đã hoàn thành đúng tất cả câu luyện tập!' : pct >= 60 ? 'Khá tốt! Hãy xem lại những câu chưa đúng.' : 'Hãy xem lại lý thuyết và thử lại nhé.';
+        const msg = !scoredTotal ? 'Bạn đã hoàn thành phần đọc (đã lưu tiến độ).' : pct === 100 ? 'Bạn đã hoàn thành đúng tất cả câu luyện tập!' : pct >= 70 ? 'Khá tốt! Tiến độ phần học đã được lưu.' : pct >= 60 ? 'Khá tốt! Hãy đạt từ 70% trở lên để tự động đánh dấu hoàn thành.' : 'Hãy xem lại lý thuyết và thử lại nhé.';
         root.innerHTML = `
           <div class="text-center py-4">
             <div class="text-6xl mb-3">${icon}</div>
@@ -659,66 +922,23 @@ const nextSubLesson = currentIndex < lesson.sub_lessons.length - 1 ? lesson.sub_
     })();
   </script>
 
-  <script define:vars={{ subSlug: subLesson.slug }}>
-    (function () {
-      if (typeof window === 'undefined' || !('speechSynthesis' in window)) return;
-      if (!subSlug || !subSlug.toLowerCase().includes('vocab')) return;
-      const synth = window.speechSynthesis;
+  <div
+    id="lesson-enhance-meta"
+    class="hidden"
+    data-sub-slug={subLesson.slug}
+    data-lesson-id={lesson.id}
+    data-unit-name={lesson.name}
+    data-grade={String(lesson.conf_grade || '')}
+    data-has-audio={String(hasAudioPractice)}
+  ></div>
 
-      const speakWord = (text) => {
-        if (!text) return;
-        synth.cancel();
-        const u = new SpeechSynthesisUtterance(text);
-        u.lang = 'en-US';
-        u.rate = 0.9;
-        const en = synth.getVoices().find(v => /en[-_]US/i.test(v.lang));
-        if (en) u.voice = en;
-        synth.speak(u);
-      };
-
-      const wordCells = Array.from(document.querySelectorAll('.lesson-content table td.font-semibold'));
-      if (!wordCells.length) return;
-
-      const words = wordCells.map(c => c.textContent.trim()).filter(Boolean);
-
-      wordCells.forEach((cell) => {
-        const word = cell.textContent.trim();
-        if (!word) return;
-        const btn = document.createElement('button');
-        btn.type = 'button';
-        btn.textContent = '🔊';
-        btn.title = 'Nghe phát âm: ' + word;
-        btn.className = 'speaker-btn ml-2 align-middle';
-        btn.addEventListener('click', (e) => { e.preventDefault(); e.stopPropagation(); speakWord(word); });
-        cell.appendChild(btn);
-      });
-
-      const firstSection = document.getElementById('section-0');
-      if (firstSection) {
-        const allBtn = document.createElement('button');
-        allBtn.type = 'button';
-        allBtn.textContent = '🔊 Phát âm tất cả từ vựng';
-        allBtn.className = 'speaker-all mb-4 inline-flex items-center gap-2 bg-blue-600 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded-lg shadow transition-all';
-        allBtn.addEventListener('click', () => {
-          let i = 0;
-          const playNext = () => {
-            if (i >= words.length) return;
-            const w = words[i++];
-            synth.cancel();
-            const u = new SpeechSynthesisUtterance(w);
-            u.lang = 'en-US';
-            u.rate = 0.9;
-            const en = synth.getVoices().find(v => /en[-_]US/i.test(v.lang));
-            if (en) u.voice = en;
-            u.onend = () => setTimeout(playNext, 250);
-            synth.speak(u);
-          };
-          playNext();
-        });
-        const content = firstSection.querySelector('.lesson-content');
-        if (content) content.insertBefore(allBtn, content.firstChild);
-      }
-    })();
+  <script>
+    import { initLessonEnhancements } from '@/lib/lesson-enhancements';
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', initLessonEnhancements);
+    } else {
+      initLessonEnhancements();
+    }
   </script>
 
   <script>

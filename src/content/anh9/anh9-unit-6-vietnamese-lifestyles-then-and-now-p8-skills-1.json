@@ -19,9 +19,15 @@
       {
         "type": "mcq",
         "question": "What family model was very common in Viet Nam in the past?",
-        "options": ["Extended families", "Nuclear families", "Single-parent families", "Childless households"],
+        "options": [
+          "Extended families",
+          "Nuclear families",
+          "Single-parent families",
+          "Childless households"
+        ],
         "correct": 0,
-        "explanation": "Đoạn 1 nêu rõ: 'In the past, extended families were very common.'"
+        "explanation": "Đoạn 1 nêu rõ: 'In the past, extended families were very common.'",
+        "id": "anh9-unit-6-vietnamese-lifestyles-then-and-now-p8-skills-1-p-1"
       }
     ]
   }

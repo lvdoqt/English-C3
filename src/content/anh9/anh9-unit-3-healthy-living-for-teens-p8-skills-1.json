@@ -26,7 +26,8 @@
           "The best food recipes for teenagers."
         ],
         "correct": 0,
-        "explanation": "Đoạn văn nói về cách quản lý căng thẳng và duy trì lối sống lành mạnh cho tuổi teen."
+        "explanation": "Đoạn văn nói về cách quản lý căng thẳng và duy trì lối sống lành mạnh cho tuổi teen.",
+        "id": "anh9-unit-3-healthy-living-for-teens-p8-skills-1-p-1"
       },
       {
         "type": "mcq",
@@ -38,14 +39,21 @@
           "It improves their relationships."
         ],
         "correct": 0,
-        "explanation": "Đoạn 1 nêu rõ: 'it can negatively affect both their physical and mental health'."
+        "explanation": "Đoạn 1 nêu rõ: 'it can negatively affect both their physical and mental health'.",
+        "id": "anh9-unit-3-healthy-living-for-teens-p8-skills-1-p-2"
       },
       {
         "type": "mcq",
         "question": "How many hours of sleep each night do experts recommend for teenagers?",
-        "options": ["5 hours", "at least 8 hours", "10 to 12 hours", "4 hours"],
+        "options": [
+          "5 hours",
+          "at least 8 hours",
+          "10 to 12 hours",
+          "4 hours"
+        ],
         "correct": 1,
-        "explanation": "Đoạn 2 nêu rõ: 'get at least 8 hours of sleep each night'."
+        "explanation": "Đoạn 2 nêu rõ: 'get at least 8 hours of sleep each night'.",
+        "id": "anh9-unit-3-healthy-living-for-teens-p8-skills-1-p-3"
       },
       {
         "type": "mcq",
@@ -57,7 +65,8 @@
           "Play video games all night."
         ],
         "correct": 0,
-        "explanation": "Đoạn 2 nêu: 'prioritize your daily tasks so that you do not delay important homework'."
+        "explanation": "Đoạn 2 nêu: 'prioritize your daily tasks so that you do not delay important homework'.",
+        "id": "anh9-unit-3-healthy-living-for-teens-p8-skills-1-p-4"
       },
       {
         "type": "mcq",
@@ -69,7 +78,8 @@
           "Cakes and ice cream"
         ],
         "correct": 0,
-        "explanation": "Đoạn 2 nêu: 'fresh fruits, vegetables, and whole grains'."
+        "explanation": "Đoạn 2 nêu: 'fresh fruits, vegetables, and whole grains'.",
+        "id": "anh9-unit-3-healthy-living-for-teens-p8-skills-1-p-5"
       },
       {
         "type": "mcq",
@@ -81,7 +91,8 @@
           "Eating junk food"
         ],
         "correct": 0,
-        "explanation": "Đoạn 3 nêu: 'engaging in hobbies like music and yoga'."
+        "explanation": "Đoạn 3 nêu: 'engaging in hobbies like music and yoga'.",
+        "id": "anh9-unit-3-healthy-living-for-teens-p8-skills-1-p-6"
       },
       {
         "type": "mcq",
@@ -93,9 +104,103 @@
           "No one"
         ],
         "correct": 0,
-        "explanation": "Đoạn 3 nêu: 'talk to your parents, teachers, or a professional counsellor'."
+        "explanation": "Đoạn 3 nêu: 'talk to your parents, teachers, or a professional counsellor'.",
+        "id": "anh9-unit-3-healthy-living-for-teens-p8-skills-1-p-7"
       },
       {
+        "type": "mcq",
+        "question": "The word 'prioritize' in paragraph 2 means _____.",
+        "options": [
+          "sắp xếp theo thứ tự ưu tiên",
+          "trì hoãn công việc",
+          "bỏ qua nhiệm vụ",
+          "kéo dài thời gian"
+        ],
+        "correct": 0,
+        "explanation": "prioritize = đặt thứ tự ưu tiên.",
+        "id": "anh9-unit-3-healthy-living-for-teens-p8-skills-1-p-8"
+      },
+      {
+        "type": "mcq",
+        "question": "The word 'overwhelmed' in paragraph 3 is closest in meaning to _____.",
+        "options": [
+          "bị quá tải / ngợp bởi áp lực",
+          "thư giãn",
+          "vui vẻ",
+          "lạc quan"
+        ],
+        "correct": 0,
+        "explanation": "overwhelmed = choáng ngợp, bị quá tải do áp lực.",
+        "id": "anh9-unit-3-healthy-living-for-teens-p8-skills-1-p-9"
+      },
+      {
+        "type": "mcq",
+        "question": "Creating a well-balanced schedule helps teenagers _____.",
+        "options": [
+          "overcome daily stress",
+          "stay up later",
+          "skip more meals",
+          "waste time"
+        ],
+        "correct": 0,
+        "explanation": "Đoạn 2 nêu: 'To overcome stress, experts recommend creating a well-balanced schedule.'",
+        "id": "anh9-unit-3-healthy-living-for-teens-p8-skills-1-p-10"
+      }
+    ],
+    "exercises": [
+      {
+        "id": "u3p8-reading1",
+        "type": "reading",
+        "passage": "Teenage years can be exciting, but they can also bring a lot of stress from schoolwork, exams, and social relationships. If teenagers do not manage stress well, it can negatively affect both their physical and mental health.\n\nTo overcome stress, experts recommend creating a well-balanced schedule. First, prioritize your daily tasks so that you do not delay important homework until the last minute. Second, make sure to get at least 8 hours of sleep each night and maintain a healthy diet with fresh fruits, vegetables, and whole grains.\n\nFinally, stay active by doing regular physical exercise or engaging in hobbies like music and yoga. If you feel overwhelmed, do not hesitate to talk to your parents, teachers, or a professional counsellor for guidance.",
+        "questions": [
+          {
+            "question": "What is the main source of stress for teenagers mentioned in the text?",
+            "options": [
+              "Schoolwork, exams, and social relationships",
+              "Cooking meals and doing housework",
+              "Travelling to foreign countries",
+              "Shopping in malls"
+            ],
+            "correct": 0,
+            "explanation": "Đoạn 1 nêu: 'stress from schoolwork, exams, and social relationships'."
+          },
+          {
+            "question": "What should teenagers do first to manage their daily tasks according to experts?",
+            "options": [
+              "Prioritize tasks and avoid delaying homework",
+              "Stay up late studying",
+              "Skip breakfast to save time",
+              "Watch video games all night"
+            ],
+            "correct": 0,
+            "explanation": "Đoạn 2 nêu: 'prioritize your daily tasks so that you do not delay important homework'."
+          },
+          {
+            "question": "What hobbies are suggested in the passage to help teens stay active and relaxed?",
+            "options": [
+              "Music and yoga",
+              "Playing violent games",
+              "Eating fast food",
+              "Surfing social media late at night"
+            ],
+            "correct": 0,
+            "explanation": "Đoạn 3 nêu: 'engaging in hobbies like music and yoga'."
+          },
+          {
+            "question": "Who can teenagers talk to if they feel overwhelmed by stress?",
+            "options": [
+              "Parents, teachers, or a professional counsellor",
+              "Complete strangers",
+              "Only computer chatbots",
+              "No one"
+            ],
+            "correct": 0,
+            "explanation": "Đoạn 3 nêu: 'talk to your parents, teachers, or a professional counsellor'."
+          }
+        ]
+      },
+      {
+        "id": "u3p8-mcq1",
         "type": "mcq",
         "question": "The word 'prioritize' in paragraph 2 means _____.",
         "options": [
@@ -108,6 +213,7 @@
         "explanation": "prioritize = đặt thứ tự ưu tiên."
       },
       {
+        "id": "u3p8-mcq2",
         "type": "mcq",
         "question": "The word 'overwhelmed' in paragraph 3 is closest in meaning to _____.",
         "options": [
@@ -120,76 +226,30 @@
         "explanation": "overwhelmed = choáng ngợp, bị quá tải do áp lực."
       },
       {
-        "type": "mcq",
-        "question": "Creating a well-balanced schedule helps teenagers _____.",
-        "options": [
-          "overcome daily stress",
-          "stay up later",
-          "skip more meals",
-          "waste time"
-        ],
-        "correct": 0,
-        "explanation": "Đoạn 2 nêu: 'To overcome stress, experts recommend creating a well-balanced schedule.'"
-      }
-    ],
-    "exercises": [
-      {
-        "id": "u3p8-reading1",
-        "type": "reading",
-        "passage": "Teenage years can be exciting, but they can also bring a lot of stress from schoolwork, exams, and social relationships. If teenagers do not manage stress well, it can negatively affect both their physical and mental health.\n\nTo overcome stress, experts recommend creating a well-balanced schedule. First, prioritize your daily tasks so that you do not delay important homework until the last minute. Second, make sure to get at least 8 hours of sleep each night and maintain a healthy diet with fresh fruits, vegetables, and whole grains.\n\nFinally, stay active by doing regular physical exercise or engaging in hobbies like music and yoga. If you feel overwhelmed, do not hesitate to talk to your parents, teachers, or a professional counsellor for guidance.",
-        "questions": [
-          {
-            "question": "What is the main source of stress for teenagers mentioned in the text?",
-            "options": ["Schoolwork, exams, and social relationships", "Cooking meals and doing housework", "Travelling to foreign countries", "Shopping in malls"],
-            "correct": 0,
-            "explanation": "Đoạn 1 nêu: 'stress from schoolwork, exams, and social relationships'."
-          },
-          {
-            "question": "What should teenagers do first to manage their daily tasks according to experts?",
-            "options": ["Prioritize tasks and avoid delaying homework", "Stay up late studying", "Skip breakfast to save time", "Watch video games all night"],
-            "correct": 0,
-            "explanation": "Đoạn 2 nêu: 'prioritize your daily tasks so that you do not delay important homework'."
-          },
-          {
-            "question": "What hobbies are suggested in the passage to help teens stay active and relaxed?",
-            "options": ["Music and yoga", "Playing violent games", "Eating fast food", "Surfing social media late at night"],
-            "correct": 0,
-            "explanation": "Đoạn 3 nêu: 'engaging in hobbies like music and yoga'."
-          },
-          {
-            "question": "Who can teenagers talk to if they feel overwhelmed by stress?",
-            "options": ["Parents, teachers, or a professional counsellor", "Complete strangers", "Only computer chatbots", "No one"],
-            "correct": 0,
-            "explanation": "Đoạn 3 nêu: 'talk to your parents, teachers, or a professional counsellor'."
-          }
-        ]
-      },
-      {
-        "id": "u3p8-mcq1",
-        "type": "mcq",
-        "question": "The word 'prioritize' in paragraph 2 means _____.",
-        "options": ["sắp xếp theo thứ tự ưu tiên", "trì hoãn công việc", "bỏ qua nhiệm vụ", "kéo dài thời gian"],
-        "correct": 0,
-        "explanation": "prioritize = đặt thứ tự ưu tiên."
-      },
-      {
-        "id": "u3p8-mcq2",
-        "type": "mcq",
-        "question": "The word 'overwhelmed' in paragraph 3 is closest in meaning to _____.",
-        "options": ["bị quá tải / ngợp bởi áp lực", "thư giãn", "vui vẻ", "lạc quan"],
-        "correct": 0,
-        "explanation": "overwhelmed = choáng ngợp, bị quá tải do áp lực."
-      },
-      {
         "id": "u3p8-match1",
         "type": "matching",
         "question": "Nối biện pháp giảm căng thẳng (bên trái) với mục đích tương ứng (bên phải) dựa theo bài đọc:",
         "pairs": [
-          { "left": "Creating a well-balanced schedule", "right": "Helps overcome daily stress" },
-          { "left": "Getting at least 8 hours of sleep", "right": "Restores physical energy each night" },
-          { "left": "Eating fresh fruits & whole grains", "right": "Maintains a healthy nutritious diet" },
-          { "left": "Doing regular physical exercise", "right": "Keeps the body active and fit" },
-          { "left": "Talking to a professional counsellor", "right": "Provides guidance when feeling overwhelmed" }
+          {
+            "left": "Creating a well-balanced schedule",
+            "right": "Helps overcome daily stress"
+          },
+          {
+            "left": "Getting at least 8 hours of sleep",
+            "right": "Restores physical energy each night"
+          },
+          {
+            "left": "Eating fresh fruits & whole grains",
+            "right": "Maintains a healthy nutritious diet"
+          },
+          {
+            "left": "Doing regular physical exercise",
+            "right": "Keeps the body active and fit"
+          },
+          {
+            "left": "Talking to a professional counsellor",
+            "right": "Provides guidance when feeling overwhelmed"
+          }
         ],
         "explanation": "Ghép đúng giải pháp giảm stress với mục đích tác dụng."
       },

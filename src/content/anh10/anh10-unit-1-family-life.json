@@ -9,8 +9,8 @@
       "chapter": "Unit 1: Family Life",
       "chapter_id": "A10",
       "lesson_id": 1,
-      "description": "Học về cuộc sống gia đình, công việc nhà và thì hiện tại đơn, hiện tại tiếp diễn.",
-      "duration_minutes": 300,
+      "description": "Family Life: Present simple vs. present continuous; luyện từ vựng, phát âm và 4 kỹ năng.",
+      "duration_minutes": 330,
       "difficulty_level": "easy",
       "is_published": true,
       "thumbnail_url": "https://images.unsplash.com/photo-1511895426328-dc8714191300?q=80&w=2070&auto=format&fit=crop",
@@ -20,71 +20,71 @@
           "id": "anh10-unit-1-p1",
           "name": "Part 1: Getting Started",
           "slug": "p1-getting-started",
-          "description": "Giới thiệu về cuộc sống gia đình và phân chia công việc nhà",
-          "duration_minutes": 45,
-          "difficulty_level": "easy",
+          "file": "anh10-unit-1-p1-getting-started.json",
           "order": 1,
-          "file": "anh10-unit-1-p1-getting-started.json"
+          "duration_minutes": 45,
+          "difficulty_level": "medium",
+          "description": "Getting Started: Family Life"
         },
         {
           "id": "anh10-unit-1-p2",
-          "name": "Part 2: Language - Vocabulary",
+          "name": "Part 2: Language - Vocabulary and Pronunciation",
           "slug": "p2-vocabulary",
-          "description": "Từ vựng về công việc nhà và cuộc sống gia đình",
-          "duration_minutes": 45,
-          "difficulty_level": "easy",
+          "file": "anh10-unit-1-p2-vocabulary.json",
           "order": 2,
-          "file": "anh10-unit-1-p2-vocabulary.json"
+          "duration_minutes": 45,
+          "difficulty_level": "medium",
+          "description": "Language - Vocabulary and Pronunciation: Family Life"
         },
         {
           "id": "anh10-unit-1-p3",
           "name": "Part 3: Language - Grammar",
           "slug": "p3-grammar",
-          "description": "Thì hiện tại đơn và hiện tại tiếp diễn (Present Simple and Present Continuous)",
-          "duration_minutes": 60,
-          "difficulty_level": "medium",
+          "file": "anh10-unit-1-p3-grammar.json",
           "order": 3,
-          "file": "anh10-unit-1-p3-grammar.json"
+          "duration_minutes": 45,
+          "difficulty_level": "medium",
+          "description": "Present simple vs. present continuous"
         },
         {
           "id": "anh10-unit-1-p4",
           "name": "Part 4: Reading",
           "slug": "p4-reading",
-          "description": "Đọc hiểu về lợi ích của việc chia sẻ công việc nhà",
+          "file": "anh10-unit-1-p4-reading.json",
+          "order": 4,
           "duration_minutes": 45,
           "difficulty_level": "medium",
-          "order": 4,
-          "file": "anh10-unit-1-p4-reading.json"
+          "description": "Reading: Family Life"
         },
         {
           "id": "anh10-unit-1-p5",
           "name": "Part 5: Speaking",
           "slug": "p5-speaking",
-          "description": "Nói về công việc nhà trong gia đình",
+          "file": "anh10-unit-1-p5-speaking.json",
+          "order": 5,
           "duration_minutes": 45,
           "difficulty_level": "medium",
-          "order": 5,
-          "file": "anh10-unit-1-p5-speaking.json"
+          "description": "Speaking: Family Life"
         },
         {
           "id": "anh10-unit-1-p6",
           "name": "Part 6: Listening",
           "slug": "p6-listening",
-          "description": "Nghe về cuộc sống gia đình",
+          "file": "anh10-unit-1-p6-listening.json",
+          "order": 6,
           "duration_minutes": 45,
           "difficulty_level": "medium",
-          "order": 6,
-          "file": "anh10-unit-1-p6-listening.json"
+          "description": "Listening: Family Life"
         },
         {
           "id": "anh10-unit-1-p7",
           "name": "Part 7: Writing",
           "slug": "p7-writing",
-          "description": "Viết về công việc nhà trong gia đình bạn",
+          "file": "anh10-unit-1-p7-writing.json",
+          "order": 7,
           "duration_minutes": 60,
           "difficulty_level": "hard",
-          "order": 7,
-          "file": "anh10-unit-1-p7-writing.json"
+          "description": "Write a paragraph (120–150 words) about your family routines."
         }
       ],
       "question_types": [
@@ -363,36 +363,39 @@
           },
           {
             "id": "msq1",
-            "type": "msq",
+            "type": "mcq",
             "question_text": "Children should help with household chores to learn responsibility.",
             "options": [
               "True",
               "False"
             ],
             "correct": 0,
-            "explanation": "Đúng. Làm việc nhà giúp trẻ học được trách nhiệm."
+            "explanation": "Đúng. Làm việc nhà giúp trẻ học được trách nhiệm.",
+            "question": "Children should help with household chores to learn responsibility."
           },
           {
             "id": "msq2",
-            "type": "msq",
+            "type": "mcq",
             "question_text": "The present continuous tense is used for habits and routines.",
             "options": [
               "True",
               "False"
             ],
             "correct": 1,
-            "explanation": "Sai. Present continuous dùng cho hành động đang xảy ra, không phải thói quen."
+            "explanation": "Sai. Present continuous dùng cho hành động đang xảy ra, không phải thói quen.",
+            "question": "The present continuous tense is used for habits and routines."
           },
           {
             "id": "msq3",
-            "type": "msq",
+            "type": "mcq",
             "question_text": "Stative verbs like 'love' and 'know' can be used in continuous tenses.",
             "options": [
               "True",
               "False"
             ],
             "correct": 1,
-            "explanation": "Sai. Động từ trạng thái không dùng ở thì tiếp diễn."
+            "explanation": "Sai. Động từ trạng thái không dùng ở thì tiếp diễn.",
+            "question": "Stative verbs like 'love' and 'know' can be used in continuous tenses."
           },
           {
             "id": "sa1",

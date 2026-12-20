@@ -24,7 +24,12 @@
         "id": "p3-ex1",
         "type": "mcq",
         "question": "Modern robots ______ recognize faces.",
-        "options": ["can", "could", "will", "might"],
+        "options": [
+          "can",
+          "could",
+          "will",
+          "might"
+        ],
         "correct": 0,
         "explanation": "Khả năng ở hiện tại → 'can'."
       },
@@ -32,7 +37,12 @@
         "id": "p3-ex2",
         "type": "mcq",
         "question": "In the past, robots ______ only do simple things.",
-        "options": ["can", "could", "can't", "will"],
+        "options": [
+          "can",
+          "could",
+          "can't",
+          "will"
+        ],
         "correct": 1,
         "explanation": "Khả năng trong quá khứ → 'could'."
       },
@@ -40,7 +50,12 @@
         "id": "p3-ex3",
         "type": "mcq",
         "question": "Ten years ago, robots ______ recognize faces.",
-        "options": ["can't", "couldn't", "won't", "might not"],
+        "options": [
+          "can't",
+          "couldn't",
+          "won't",
+          "might not"
+        ],
         "correct": 1,
         "explanation": "Phủ định khả năng trong quá khứ → 'couldn't'."
       },
@@ -48,7 +63,12 @@
         "id": "p3-ex4",
         "type": "mcq",
         "question": "______ robots talk in the past?",
-        "options": ["Can", "Could", "Will", "Do"],
+        "options": [
+          "Can",
+          "Could",
+          "Will",
+          "Do"
+        ],
         "correct": 1,
         "explanation": "Câu hỏi về quá khứ → 'Could + S + V?'"
       },
@@ -56,7 +76,12 @@
         "id": "p3-ex5",
         "type": "mcq",
         "question": "Robots ______ understand people now.",
-        "options": ["can", "could", "will", "might"],
+        "options": [
+          "can",
+          "could",
+          "will",
+          "might"
+        ],
         "correct": 0,
         "explanation": "Khả năng hiện tại → 'can'."
       },
@@ -64,7 +89,12 @@
         "id": "p3-ex6",
         "type": "mcq",
         "question": "I ______ swim when I was five years old.",
-        "options": ["can", "could", "am", "was"],
+        "options": [
+          "can",
+          "could",
+          "am",
+          "was"
+        ],
         "correct": 1,
         "explanation": "Khả năng trong quá khứ (khi tôi 5 tuổi) → 'could'."
       },
@@ -72,7 +102,12 @@
         "id": "p3-ex7",
         "type": "mcq",
         "question": "Complete: 'A robot ______ lift heavy boxes.' (hiện tại)",
-        "options": ["can", "could", "is", "has"],
+        "options": [
+          "can",
+          "could",
+          "is",
+          "has"
+        ],
         "correct": 0,
         "explanation": "Khả năng hiện tại → 'can'."
       },
@@ -80,7 +115,12 @@
         "id": "p3-ex8",
         "type": "mcq",
         "question": "______ you play the guitar? - Yes, I can.",
-        "options": ["Can", "Could", "Will", "Do"],
+        "options": [
+          "Can",
+          "Could",
+          "Will",
+          "Do"
+        ],
         "correct": 0,
         "explanation": "Câu hỏi hiện tại → 'Can + S + V?'"
       },
@@ -94,7 +134,11 @@
           "He can drive a car now.",
           "They can built a robot."
         ],
-        "correct": [0, 1, 2],
+        "correct": [
+          0,
+          1,
+          2
+        ],
         "explanation": "a) Đúng. b) Đúng. c) Đúng. d) Sai - 'can build' mới đúng."
       },
       {
@@ -107,20 +151,29 @@
           "She can dance beautifully.",
           "Robots couldn't do many things in the past."
         ],
-        "correct": [0, 1, 3],
+        "correct": [
+          0,
+          1,
+          3
+        ],
         "explanation": "a) Đúng - quá khứ. b) Đúng - quá khứ. c) Sai - 'can' là hiện tại. d) Đúng - quá khứ phủ định."
       },
       {
         "id": "p3-ex11",
-        "type": "msq",
+        "type": "fib",
         "question_text": "Match the time expressions with the correct form:",
-        "options": [
-          "Now, robots ___ do many things.",
-          "In the past, robots ___ only do simple tasks.",
-          "Ten years ago, robots ___ understand speech.",
-          "Today, people ___ use robots at home."
+        "sentences": [
+          "Now, robots {0} do many things.",
+          "In the past, robots {1} only do simple tasks.",
+          "Ten years ago, robots {2} understand speech.",
+          "Today, people {3} use robots at home."
         ],
-        "correct": ["can", "could", "couldn't", "can"],
+        "blanks": [
+          "can",
+          "could",
+          "couldn't",
+          "can"
+        ],
         "explanation": "Now/Today → 'can'. In the past/Ten years ago → 'could/couldn't'."
       },
       {

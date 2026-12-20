@@ -15,16 +15,28 @@
       {
         "type": "mcq",
         "question": "Climbing to the mountain top was a huge _____ for our team.",
-        "options": ["accomplishment", "counsellor", "priority", "delay"],
+        "options": [
+          "accomplishment",
+          "counsellor",
+          "priority",
+          "delay"
+        ],
         "correct": 0,
-        "explanation": "accomplishment = thành tựu, thành quả."
+        "explanation": "accomplishment = thành tựu, thành quả.",
+        "id": "anh9-unit-5-our-experiences-p1-vocabulary-p-1"
       },
       {
         "type": "mcq",
         "question": "We booked an _____ to observe wild animals in their natural forest habitat.",
-        "options": ["eco-tour", "electrician", "artisan", "suburb"],
+        "options": [
+          "eco-tour",
+          "electrician",
+          "artisan",
+          "suburb"
+        ],
         "correct": 0,
-        "explanation": "eco-tour = chuyên du lịch sinh thái."
+        "explanation": "eco-tour = chuyên du lịch sinh thái.",
+        "id": "anh9-unit-5-our-experiences-p1-vocabulary-p-2"
       }
     ]
   }

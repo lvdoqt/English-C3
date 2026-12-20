@@ -2,7 +2,7 @@
 import Layout from '@/layouts/Layout.astro';
 import ProgressTracker from '@/components/ProgressTracker.astro';
 import Adsense from '@/components/Adsense.astro';
-import { getAllLessons, getLessonById, getAdjacentLessons, getLessonsByChapter, getLessonsBySubjectAndGrade, parseSubjectGrade, getSubjectGradeCombinations } from '@/lib/lessons';
+import { getAllLessons, getLessonsByChapter, getLessonsBySubjectAndGrade, parseSubjectGrade, getSubjectGradeCombinations } from '@/lib/lessons';
 
 const base = import.meta.env.BASE_URL;
 
@@ -30,10 +30,6 @@ export async function getStaticPaths() {
 }
 
 const { lesson } = Astro.props;
-const adjacentLessons = getAdjacentLessons(lesson.id);
-
-// Get all lessons for progress calculation
-const allLessons = getAllLessons();
 
 // Get all lessons in the same chapter
 const chapterLessons = getLessonsByChapter(lesson.chapter_id);
@@ -44,6 +40,7 @@ const parsed = parseSubjectGrade(subjectGradeSlug || '');
 
 // Get all lessons for this subject-grade to show in sidebar
 const subjectGradeLessons = parsed ? getLessonsBySubjectAndGrade(parsed.subjectId, parsed.gradeId) : [];
+const sortedSubLessons = lesson.sub_lessons ? [...lesson.sub_lessons].sort((a, b) => a.order - b.order) : [];
 
 // Group lessons by chapter for sidebar
 const lessonsByChapter = subjectGradeLessons.reduce((acc, currLesson) => {
@@ -157,11 +154,12 @@ const chapters = Object.values(lessonsByChapter);
               </div>
               
               <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                {lesson.sub_lessons.sort((a, b) => a.order - b.order).map((subLesson) => (
+                {sortedSubLessons.map((subLesson) => (
                   <a
                     href={`${base}lessons/${subjectGradeSlug}/${lesson.id}/${subLesson.slug}`}
-                    class="group bg-gradient-to-br from-blue-50 to-indigo-50 dark:from-blue-900/20 dark:to-indigo-900/20 rounded-xl p-6 border-2 border-blue-200 dark:border-blue-700 hover:border-blue-400 dark:hover:border-blue-500 hover:shadow-lg transition-all duration-300"
+                    class="group relative bg-gradient-to-br from-blue-50 to-indigo-50 dark:from-blue-900/20 dark:to-indigo-900/20 rounded-xl p-6 border-2 border-blue-200 dark:border-blue-700 hover:border-blue-400 dark:hover:border-blue-500 hover:shadow-lg transition-all duration-300"
                   >
+                    <span class="sub-progress-badge hidden absolute top-3 right-3 px-2 py-0.5 rounded-full text-xs font-bold bg-success-100 text-success-700 dark:bg-success-900/40 dark:text-success-300" data-sub-progress-id={`${lesson.id}/${subLesson.slug}`}>✓ Đã học</span>
                     <div class="flex items-start gap-4">
                       <div class="flex-shrink-0">
                         <div class="w-12 h-12 rounded-lg bg-gradient-to-br from-blue-600 to-indigo-600 text-white flex items-center justify-center font-bold text-lg shadow-md">
@@ -381,6 +379,11 @@ const chapters = Object.values(lessonsByChapter);
         <!-- Sidebar - Lesson List -->
         <aside class="lg:w-80 flex-shrink-0">
           <div class="sticky top-24 space-y-4">
+            <ProgressTracker
+              lessonId={lesson.id}
+              lessonIds={subjectGradeLessons.map(l => l.id)}
+              label="Tiến độ lớp học"
+            />
             <!-- All Lessons List -->
             <div class="bg-white dark:bg-gray-800 rounded-2xl shadow-soft border border-gray-100 dark:border-gray-700 overflow-hidden">
               <div class="p-4 bg-gradient-to-r from-primary-600 to-primary-700 text-white">
@@ -458,6 +461,25 @@ const chapters = Object.values(lessonsByChapter);
     </div>
   </div>
 </Layout>
+
+<script>
+  const STORAGE_KEY = 'lms_lesson_progress';
+  function updateSubBadges() {
+    try {
+      const raw = localStorage.getItem(STORAGE_KEY);
+      const progress = raw ? JSON.parse(raw) : {};
+      document.querySelectorAll<HTMLElement>('[data-sub-progress-id]').forEach(badge => {
+        const key = badge.getAttribute('data-sub-progress-id') || '';
+        const done = Boolean(progress && key && progress[key]?.completed);
+        badge.classList.toggle('hidden', !done);
+      });
+    } catch {
+      // ignore storage errors
+    }
+  }
+  updateSubBadges();
+  window.addEventListener('progressUpdated', updateSubBadges);
+</script>
 
 <style>
   /* Line clamp utility */

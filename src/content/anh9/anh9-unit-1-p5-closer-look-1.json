@@ -23,72 +23,132 @@
       {
         "type": "mcq",
         "question": "A _____ puts out fires and saves people from dangerous fires.",
-        "options": ["police officer", "firefighter", "electrician", "delivery person"],
+        "options": [
+          "police officer",
+          "firefighter",
+          "electrician",
+          "delivery person"
+        ],
         "correct": 1,
-        "explanation": "firefighter = lính cứu hỏa."
+        "explanation": "firefighter = lính cứu hỏa.",
+        "id": "anh9-unit-1-p5-closer-look-1-p-1"
       },
       {
         "type": "mcq",
         "question": "Which sound is different?",
-        "options": ["pack /pæk/", "park /pɑːk/", "chat /tʃæt/", "cattle /ˈkæt.əl/"],
+        "options": [
+          "pack /pæk/",
+          "park /pɑːk/",
+          "chat /tʃæt/",
+          "cattle /ˈkæt.əl/"
+        ],
         "correct": 1,
-        "explanation": "'park' có âm /ɑː/, các từ còn lại có âm /æ/."
+        "explanation": "'park' có âm /ɑː/, các từ còn lại có âm /æ/.",
+        "id": "anh9-unit-1-p5-closer-look-1-p-2"
       },
       {
         "type": "mcq",
         "question": "A skilled worker who makes traditional products by hand is called _____.",
-        "options": ["an artisan", "a doctor", "a teacher", "a driver"],
+        "options": [
+          "an artisan",
+          "a doctor",
+          "a teacher",
+          "a driver"
+        ],
         "correct": 0,
-        "explanation": "artisan = thợ thủ công, nghệ nhân."
+        "explanation": "artisan = thợ thủ công, nghệ nhân.",
+        "id": "anh9-unit-1-p5-closer-look-1-p-3"
       },
       {
         "type": "mcq",
         "question": "Which word has the sound /e/ as in 'kettle'?",
-        "options": ["marry", "merry", "garbage", "chart"],
+        "options": [
+          "marry",
+          "merry",
+          "garbage",
+          "chart"
+        ],
         "correct": 1,
-        "explanation": "'merry' /ˈmer.i/ có âm /e/. 'marry' có /æ/, 'garbage' có /ɑː/."
+        "explanation": "'merry' /ˈmer.i/ có âm /e/. 'marry' có /æ/, 'garbage' có /ɑː/.",
+        "id": "anh9-unit-1-p5-closer-look-1-p-4"
       },
       {
         "type": "mcq",
         "question": "Making fabric by crossing threads is called _____.",
-        "options": ["pottery", "weaving", "embroidery", "wood carving"],
+        "options": [
+          "pottery",
+          "weaving",
+          "embroidery",
+          "wood carving"
+        ],
         "correct": 1,
-        "explanation": "weaving = dệt vải."
+        "explanation": "weaving = dệt vải.",
+        "id": "anh9-unit-1-p5-closer-look-1-p-5"
       },
       {
         "type": "mcq",
         "question": "An _____ puts in, checks, and repairs electrical wires.",
-        "options": ["electrician", "artist", "engineer", "architect"],
+        "options": [
+          "electrician",
+          "artist",
+          "engineer",
+          "architect"
+        ],
         "correct": 0,
-        "explanation": "electrician = thợ điện."
+        "explanation": "electrician = thợ điện.",
+        "id": "anh9-unit-1-p5-closer-look-1-p-6"
       },
       {
         "type": "mcq",
         "question": "Which word means 'đặc sản ẩm thực'?",
-        "options": ["handicraft", "speciality food", "community helper", "facility"],
+        "options": [
+          "handicraft",
+          "speciality food",
+          "community helper",
+          "facility"
+        ],
         "correct": 1,
-        "explanation": "speciality food = đặc sản ẩm thực."
+        "explanation": "speciality food = đặc sản ẩm thực.",
+        "id": "anh9-unit-1-p5-closer-look-1-p-7"
       },
       {
         "type": "mcq",
         "question": "'Embroidery' is a craft that involves _____.",
-        "options": ["weaving threads", "decorating fabric with needles and thread", "shaping clay", "carving wood"],
+        "options": [
+          "weaving threads",
+          "decorating fabric with needles and thread",
+          "shaping clay",
+          "carving wood"
+        ],
         "correct": 1,
-        "explanation": "embroidery = thêu."
+        "explanation": "embroidery = thêu.",
+        "id": "anh9-unit-1-p5-closer-look-1-p-8"
       },
       {
         "type": "mcq",
         "question": "A delivery person _____ goods to people's houses or workplaces.",
-        "options": ["delivers", "sells", "makes", "buys"],
+        "options": [
+          "delivers",
+          "sells",
+          "makes",
+          "buys"
+        ],
         "correct": 0,
-        "explanation": "delivery person = người giao hàng."
+        "explanation": "delivery person = người giao hàng.",
+        "id": "anh9-unit-1-p5-closer-look-1-p-9"
       },
       {
         "type": "mcq",
         "question": "Which pair of words has the SAME vowel sound?",
-        "options": ["pack - park", "chat - cattle", "kettle - chart", "marry - merry"],
+        "options": [
+          "pack - park",
+          "chat - cattle",
+          "kettle - chart",
+          "marry - merry"
+        ],
         "correct": 1,
-        "explanation": "'chat' /tʃæt/ và 'cattle' /ˈkæt.əl/ đều có âm /æ/."
+        "explanation": "'chat' /tʃæt/ và 'cattle' /ˈkæt.əl/ đều có âm /æ/.",
+        "id": "anh9-unit-1-p5-closer-look-1-p-10"
       },
       {
         "type": "matching",
@@ -119,15 +179,15 @@
             "right": "makes traditional products by hand"
           }
         ],
-        "explanation": "Ghép đúng người phục vụ cộng đồng với trách nhiệm của họ."
+        "explanation": "Ghép đúng người phục vụ cộng đồng với trách nhiệm của họ.",
+        "id": "anh9-unit-1-p5-closer-look-1-p-11"
       }
     ],
     "exercises": [
       {
         "id": "acl1-ex1",
         "type": "matching",
-        "heading": "Bài 1: Match the community helpers with their responsibilities. (Nối những người phục vụ cộng đồng với trách nhiệm của họ.)",
-        "instructions": "Kéo thả hoặc chọn đáp án đúng cho mỗi người phục vụ cộng đồng.",
+        "question": "Bài 1: Match the community helpers with their responsibilities. (Nối những người phục vụ cộng đồng với trách nhiệm của họ.)",
         "pairs": [
           {
             "left": "police officer",
@@ -149,127 +209,164 @@
             "left": "delivery person",
             "right": "delivers goods to people's houses or workplaces"
           }
-        ]
+        ],
+        "explanation": "Ghép đúng mỗi người phục vụ cộng đồng với trách nhiệm tương ứng."
       },
       {
         "id": "acl1-ex2",
-        "type": "vocabulary-pictures",
-        "heading": "Bài 2: Write a word or phrase in the box under the correct picture. (Viết một từ hoặc cụm từ vào ô bên dưới bức tranh đúng.)",
-        "instructions": "Điền từ vựng phù hợp cho mỗi hình ảnh.",
-        "words": ["artisan", "handicraft", "speciality food", "pottery", "weaving", "embroidery", "wood carving", "silk-making", "conical hat making"],
-        "answers": {
-          "pic1": "artisan",
-          "pic2": "handicraft",
-          "pic3": "speciality food",
-          "pic4": "pottery",
-          "pic5": "weaving",
-          "pic6": "embroidery",
-          "pic7": "wood carving",
-          "pic8": "silk-making",
-          "pic9": "conical hat making"
-        }
+        "type": "matching",
+        "question": "Nối các từ vựng về làng nghề và cộng đồng (cột A) với nghĩa tiếng Việt tương ứng (cột B):",
+        "pairs": [
+          {
+            "left": "artisan",
+            "right": "nghệ nhân, thợ thủ công"
+          },
+          {
+            "left": "handicraft",
+            "right": "đồ thủ công mỹ nghệ"
+          },
+          {
+            "left": "speciality food",
+            "right": "đặc sản ẩm thực"
+          },
+          {
+            "left": "pottery",
+            "right": "đồ gốm"
+          },
+          {
+            "left": "weaving",
+            "right": "dệt vải"
+          },
+          {
+            "left": "embroidery",
+            "right": "thêu"
+          },
+          {
+            "left": "wood carving",
+            "right": "chạm khắc gỗ"
+          },
+          {
+            "left": "silk-making",
+            "right": "làm lụa"
+          },
+          {
+            "left": "conical hat making",
+            "right": "làm nón lá"
+          }
+        ],
+        "explanation": "Ôn lại nhóm từ vựng truyền thống và đồ thủ công mỹ nghệ trong Unit 1: Local Community."
       },
       {
         "id": "acl1-ex3",
-        "type": "fill-in-blanks",
-        "heading": "Bài 3: Fill in each blank with a word or phrase from the box. (Điền vào mỗi chỗ trống một từ hoặc cụm từ trong khung.)",
-        "instructions": "Sử dụng các từ: artisan, electrician, speciality food, garbage collector, handicrafts",
-        "box": ["artisan", "electrician", "speciality food", "garbage collector", "handicrafts"],
-        "questions": [
-          {
-            "id": "q1",
-            "sentence": "Skilled local _______ made these beautiful flower vases.",
-            "answer": "artisans",
-            "explanation": "artisan = nghệ nhân, thợ thủ công. Số nhiều: artisans."
-          },
-          {
-            "id": "q2",
-            "sentence": "The electrical wires in our neighbourhood broke down yesterday, so we had to call a(n) _______.",
-            "answer": "electrician",
-            "explanation": "electrician = điện công, người sửa điện."
-          },
-          {
-            "id": "q3",
-            "sentence": "Bun cha, pho, and hu tieu are examples of famous Vietnamese _______.",
-            "answer": "speciality food",
-            "explanation": "speciality food = đặc sản ẩm thực."
-          },
-          {
-            "id": "q4",
-            "sentence": "The _______ in our street usually comes at 6 p.m. to take the rubbish away.",
-            "answer": "garbage collector",
-            "explanation": "garbage collector = người thu gom rác."
-          },
-          {
-            "id": "q5",
-            "sentence": "Tourists to Hoi An usually buy traditional _______ such as lanterns as souvenirs.",
-            "answer": "handicrafts",
-            "explanation": "handicraft = đồ thủ công mỹ nghệ. Số nhiều: handicrafts."
-          }
-        ]
-      },
-      {
-        "id": "acl1-ex4",
-        "type": "listening-number",
-        "heading": "Bài 4: Listen and number the words you hear. Then listen again and repeat. (Nghe và đánh số những từ bạn nghe được. Sau đó nghe lại và nhắc lại.)",
-        "instructions": "Nghe audio và đánh số thứ tự các từ theo thứ tự nghe được.",
-        "words": [
-          {"word": "pack", "phonetic": "/pæk/", "number": 1},
-          {"word": "park", "phonetic": "/pɑːk/", "number": 2},
-          {"word": "kettle", "phonetic": "/ˈket.əl/", "number": 3},
-          {"word": "cattle", "phonetic": "/ˈkæt.əl/", "number": 4},
-          {"word": "marry", "phonetic": "/ˈmær.i/", "number": 5},
-          {"word": "merry", "phonetic": "/ˈmer.i/", "number": 6},
-          {"word": "chart", "phonetic": "/tʃɑːt/", "number": 7},
-          {"word": "chat", "phonetic": "/tʃæt/", "number": 8}
-        ]
-      },
-      {
-        "id": "acl1-ex5",
-        "type": "listening-pronunciation",
-        "heading": "Bài 5: Listen and practise the sentences. Underline the bold words with /æ/, circle the bold words with /ɑ:/, and tick the bold words with /e/. (Nghe và thực hành các câu. Gạch chân những từ in đậm bằng /æ/, khoanh tròn những từ in đậm bằng /ɑ:/, và đánh dấu vào những từ in đậm bằng /e/.)",
-        "instructions": "Nghe audio và phân loại các từ in đậm theo âm vị.",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Điền từ hoặc cụm từ thích hợp từ ngân hàng từ vào mỗi chỗ trống:",
         "sentences": [
-          {
-            "text": "Thanks to garbage collectors, our streets are clean.",
-            "words": [
-              {"word": "Thanks", "phonetic": "/θæŋks/", "sound": "/æ/"},
-              {"word": "garbage", "phonetic": "/ˈɡɑː.bɪdʒ/", "sound": "/ɑ:/"},
-              {"word": "collectors", "phonetic": "/kəˈlek.tərz/", "sound": "none"},
-              {"word": "streets", "phonetic": "/striːts/", "sound": "/e/"},
-              {"word": "clean", "phonetic": "/kliːn/", "sound": "none"}
-            ]
-          },
-          {
-            "text": "My grandmother is a well-known artist.",
-            "words": [
-              {"word": "grandmother", "phonetic": "/ˈɡræn.mʌð.ər/", "sound": "/æ/"},
-              {"word": "artist", "phonetic": "/ˈɑː.tɪst/", "sound": "/ɑ:/"}
-            ]
-          },
-          {
-            "text": "That bakery makes the best bread in our neighbourhood.",
-            "words": [
-              {"word": "bakery", "phonetic": "/ˈbeɪ.kər.i/", "sound": "/e/"},
-              {"word": "best", "phonetic": "/best/", "sound": "/e/"},
-              {"word": "bread", "phonetic": "/bred/", "sound": "/e/"}
-            ]
-          },
-          {
-            "text": "Do you know where to buy bamboo beds?",
-            "words": [
-              {"word": "bamboo", "phonetic": "/bæmˈbuː/", "sound": "/æ/"},
-              {"word": "beds", "phonetic": "/bedz/", "sound": "/e/"}
-            ]
-          },
-          {
-            "text": "We sometimes go to the park to relax.",
-            "words": [
-              {"word": "park", "phonetic": "/pɑːk/", "sound": "/ɑ:/"},
-              {"word": "relax", "phonetic": "/rɪˈlæks/", "sound": "/æ/"}
-            ]
-          }
-        ]
+          "Skilled local {0} made these beautiful flower vases.",
+          "The electrical wires in our neighbourhood broke down yesterday, so we had to call a(n) {1}.",
+          "Bun cha, pho, and hu tieu are examples of famous Vietnamese {2}.",
+          "The {3} in our street usually comes at 6 p.m. to take the rubbish away.",
+          "Tourists to Hoi An usually buy traditional {4} such as lanterns as souvenirs."
+        ],
+        "blanks": [
+          "artisans",
+          "electrician",
+          "speciality food",
+          "garbage collector",
+          "handicrafts"
+        ],
+        "explanation": "artisan = nghệ nhân, thợ thủ công. Số nhiều: artisans. electrician = điện công, người sửa điện. speciality food = đặc sản ẩm thực. garbage collector = người thu gom rác. handicraft = đồ thủ công mỹ nghệ. Số nhiều: handicrafts."
+      },
+      {
+        "id": "acl1-ex4-q1",
+        "type": "mcq",
+        "question": "Which word has the vowel sound /ɑː/ as in \"park\"?",
+        "options": [
+          "pack /pæk/",
+          "chart /tʃɑːt/",
+          "chat /tʃæt/",
+          "kettle /ˈket.əl/"
+        ],
+        "correct": 1,
+        "explanation": "\"chart\" /tʃɑːt/ và \"park\" /pɑːk/ đều có nguyên âm dài /ɑː/. \"pack\" và \"chat\" có âm /æ/; \"kettle\" có âm /e/."
+      },
+      {
+        "id": "acl1-ex4-q2",
+        "type": "mcq",
+        "question": "Choose the minimal pair where the first word has /æ/ and the second word has /e/.",
+        "options": [
+          "pack – park",
+          "chart – chat",
+          "marry – merry",
+          "park – chart"
+        ],
+        "correct": 2,
+        "explanation": "\"marry\" /ˈmær.i/ có âm /æ/, còn \"merry\" /ˈmer.i/ có âm /e/."
+      },
+      {
+        "id": "acl1-ex4-q3",
+        "type": "mcq",
+        "question": "Which word corresponds to the transcription /ˈkæt.əl/?",
+        "options": [
+          "kettle",
+          "cattle",
+          "chart",
+          "pack"
+        ],
+        "correct": 1,
+        "explanation": "/ˈkæt.əl/ là phiên âm của \"cattle\" (gia súc). \"kettle\" (ấm nước) có phiên âm /ˈket.əl/."
+      },
+      {
+        "id": "acl1-ex5-q1",
+        "type": "mcq",
+        "question": "In \"Thanks to garbage collectors, our streets are clean\", which word has the /æ/ sound?",
+        "options": [
+          "Thanks",
+          "garbage",
+          "streets",
+          "clean"
+        ],
+        "correct": 0,
+        "explanation": "\"Thanks\" /θæŋks/ có âm /æ/. \"garbage\" /ˈɡɑː.bɪdʒ/ có âm /ɑː/; \"streets\" và \"clean\" có âm /iː/."
+      },
+      {
+        "id": "acl1-ex5-q2",
+        "type": "mcq",
+        "question": "In \"My grandmother is a well-known artist\", which vowel sound is in \"artist\"?",
+        "options": [
+          "/æ/",
+          "/ɑː/",
+          "/e/",
+          "/iː/"
+        ],
+        "correct": 1,
+        "explanation": "\"artist\" /ˈɑː.tɪst/ có âm /ɑː/, còn \"grandmother\" /ˈɡræn.mʌð.ər/ có âm /æ/."
+      },
+      {
+        "id": "acl1-ex5-q3",
+        "type": "mcq",
+        "question": "In \"That bakery makes the best bread in our neighbourhood\", which two words both contain /e/?",
+        "options": [
+          "That, makes",
+          "best, bread",
+          "bakery, best",
+          "makes, bread"
+        ],
+        "correct": 1,
+        "explanation": "\"best\" /best/ và \"bread\" /bred/ đều có nguyên âm /e/."
+      },
+      {
+        "id": "acl1-ex5-q4",
+        "type": "mcq",
+        "question": "In \"We sometimes go to the park to relax\", the words \"park\" and \"relax\" have the sounds:",
+        "options": [
+          "/ɑː/ and /æ/",
+          "/æ/ and /e/",
+          "/e/ and /ɑː/",
+          "/ɑː/ and /e/"
+        ],
+        "correct": 0,
+        "explanation": "\"park\" /pɑːk/ có âm /ɑː/ và \"relax\" /rɪˈlæks/ có âm /æ/."
       },
       {
         "id": "acl1-mcq1",

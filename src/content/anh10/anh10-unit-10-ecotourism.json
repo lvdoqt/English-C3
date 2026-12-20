@@ -8,9 +8,9 @@
       "slug": "unit-10-ecotourism",
       "chapter": "Unit 10: Ecotourism",
       "chapter_id": "A10",
-      "lesson_id": 10,
-      "description": "Học về du lịch bền vững, lợi ích của du lịch sinh thái và câu điều kiện loại 1 và loại 2.",
-      "duration_minutes": 300,
+      "lesson_id": 13,
+      "description": "Ecotourism: Conditional sentences Type 1 and Type 2; luyện từ vựng, phát âm và 4 kỹ năng.",
+      "duration_minutes": 330,
       "difficulty_level": "easy",
       "is_published": true,
       "thumbnail_url": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?q=80&w=2670&auto=format&fit=crop",
@@ -20,71 +20,71 @@
           "id": "anh10-unit-10-p1",
           "name": "Part 1: Getting Started",
           "slug": "p1-getting-started",
-          "description": "Giới thiệu về du lịch sinh thái và tầm quan trọng của du lịch bền vững",
-          "duration_minutes": 45,
-          "difficulty_level": "easy",
+          "file": "anh10-unit-10-p1-getting-started.json",
           "order": 1,
-          "file": "anh10-unit-10-p1-getting-started.json"
+          "duration_minutes": 45,
+          "difficulty_level": "medium",
+          "description": "Getting Started: Ecotourism"
         },
         {
           "id": "anh10-unit-10-p2",
-          "name": "Part 2: Language - Vocabulary",
+          "name": "Part 2: Language - Vocabulary and Pronunciation",
           "slug": "p2-vocabulary",
-          "description": "Từ vựng về du lịch sinh thái và du lịch bền vững",
-          "duration_minutes": 45,
-          "difficulty_level": "easy",
+          "file": "anh10-unit-10-p2-vocabulary.json",
           "order": 2,
-          "file": "anh10-unit-10-p2-vocabulary.json"
+          "duration_minutes": 45,
+          "difficulty_level": "medium",
+          "description": "Language - Vocabulary and Pronunciation: Ecotourism"
         },
         {
           "id": "anh10-unit-10-p3",
           "name": "Part 3: Language - Grammar",
           "slug": "p3-grammar",
-          "description": "Câu điều kiện loại 1 và loại 2",
-          "duration_minutes": 60,
-          "difficulty_level": "medium",
+          "file": "anh10-unit-10-p3-grammar.json",
           "order": 3,
-          "file": "anh10-unit-10-p3-grammar.json"
+          "duration_minutes": 45,
+          "difficulty_level": "medium",
+          "description": "Conditional sentences Type 1 and Type 2"
         },
         {
           "id": "anh10-unit-10-p4",
           "name": "Part 4: Reading",
           "slug": "p4-reading",
-          "description": "Đọc hiểu về du lịch có trách nhiệm",
+          "file": "anh10-unit-10-p4-reading.json",
+          "order": 4,
           "duration_minutes": 45,
           "difficulty_level": "medium",
-          "order": 4,
-          "file": "anh10-unit-10-p4-reading.json"
+          "description": "Reading: Ecotourism"
         },
         {
           "id": "anh10-unit-10-p5",
           "name": "Part 5: Speaking",
           "slug": "p5-speaking",
-          "description": "Nói về du lịch sinh thái và du lịch có trách nhiệm",
+          "file": "anh10-unit-10-p5-speaking.json",
+          "order": 5,
           "duration_minutes": 45,
           "difficulty_level": "medium",
-          "order": 5,
-          "file": "anh10-unit-10-p5-speaking.json"
+          "description": "Speaking: Ecotourism"
         },
         {
           "id": "anh10-unit-10-p6",
           "name": "Part 6: Listening",
           "slug": "p6-listening",
-          "description": "Nghe về dự án du lịch sinh thái",
+          "file": "anh10-unit-10-p6-listening.json",
+          "order": 6,
           "duration_minutes": 45,
           "difficulty_level": "medium",
-          "order": 6,
-          "file": "anh10-unit-10-p6-listening.json"
+          "description": "Listening: Ecotourism"
         },
         {
           "id": "anh10-unit-10-p7",
           "name": "Part 7: Writing",
           "slug": "p7-writing",
-          "description": "Viết về lợi ích của du lịch sinh thái",
+          "file": "anh10-unit-10-p7-writing.json",
+          "order": 7,
           "duration_minutes": 60,
           "difficulty_level": "hard",
-          "order": 7,
-          "file": "anh10-unit-10-p7-writing.json"
+          "description": "Write a website advertisement (120–150 words) for an ecotour to a natural area in Viet Nam."
         }
       ],
       "question_types": [
@@ -233,7 +233,12 @@
             "id": "mcq1",
             "type": "mcq",
             "question": "______ helps protect the environment and supports local people.",
-            "options": ["Mass tourism", "Ecotourism", "Business travel", "Space tourism"],
+            "options": [
+              "Mass tourism",
+              "Ecotourism",
+              "Business travel",
+              "Space tourism"
+            ],
             "correct": 1,
             "explanation": "Ecotourism: du lịch sinh thái."
           },
@@ -241,7 +246,12 @@
             "id": "mcq2",
             "type": "mcq",
             "question": "If we ______ more trees, the air will be cleaner.",
-            "options": ["plant", "planted", "will plant", "planting"],
+            "options": [
+              "plant",
+              "planted",
+              "will plant",
+              "planting"
+            ],
             "correct": 0,
             "explanation": "Câu điều kiện loại 1 (If + hiện tại đơn)."
           },
@@ -249,7 +259,12 @@
             "id": "mcq3",
             "type": "mcq",
             "question": "The tourist ______ was damaged by the large number of visitors.",
-            "options": ["destined", "destination", "destiny", "destining"],
+            "options": [
+              "destined",
+              "destination",
+              "destiny",
+              "destining"
+            ],
             "correct": 1,
             "explanation": "Tourist destination: điểm đến du lịch."
           },
@@ -257,7 +272,12 @@
             "id": "mcq4",
             "type": "mcq",
             "question": "If I ______ you, I would choose an eco-friendly tour.",
-            "options": ["am", "was", "were", "be"],
+            "options": [
+              "am",
+              "was",
+              "were",
+              "be"
+            ],
             "correct": 2,
             "explanation": "Câu điều kiện loại 2 (If I were you)."
           },
@@ -265,7 +285,12 @@
             "id": "mcq5",
             "type": "mcq",
             "question": "We should minimize the negative ______ of tourism on local culture.",
-            "options": ["impact", "profit", "benefit", "result"],
+            "options": [
+              "impact",
+              "profit",
+              "benefit",
+              "result"
+            ],
             "correct": 0,
             "explanation": "Negative impact: tác động tiêu cực."
           },
@@ -273,7 +298,12 @@
             "id": "mcq6",
             "type": "mcq",
             "question": "If he ______ enough money, he would travel to the Amazon rainforest.",
-            "options": ["has", "had", "will have", "have"],
+            "options": [
+              "has",
+              "had",
+              "will have",
+              "have"
+            ],
             "correct": 1,
             "explanation": "Câu điều kiện loại 2 (vế If dùng quá khứ đơn)."
           },
@@ -281,7 +311,12 @@
             "id": "mcq7",
             "type": "mcq",
             "question": "Ecotourism encourages people to ______ the environment.",
-            "options": ["destroy", "pollute", "respect", "waste"],
+            "options": [
+              "destroy",
+              "pollute",
+              "respect",
+              "waste"
+            ],
             "correct": 2,
             "explanation": "Respect the environment: tôn trọng/bảo vệ môi trường."
           },
@@ -289,7 +324,12 @@
             "id": "mcq8",
             "type": "mcq",
             "question": "If you ______ a lot of trash, you will pollute the environment.",
-            "options": ["leave", "left", "will leave", "leaves"],
+            "options": [
+              "leave",
+              "left",
+              "will leave",
+              "leaves"
+            ],
             "correct": 0,
             "explanation": "Câu điều kiện loại 1."
           },
@@ -297,7 +337,12 @@
             "id": "mcq9",
             "type": "mcq",
             "question": "The ______ from ecotourism can be used for conservation projects.",
-            "options": ["profit", "loss", "cost", "price"],
+            "options": [
+              "profit",
+              "loss",
+              "cost",
+              "price"
+            ],
             "correct": 0,
             "explanation": "Profit: lợi nhuận."
           },
@@ -305,33 +350,50 @@
             "id": "mcq10",
             "type": "mcq",
             "question": "What ______ you ______ if you saw a rare animal?",
-            "options": ["will - do", "would - do", "do - do", "did - do"],
+            "options": [
+              "will - do",
+              "would - do",
+              "do - do",
+              "did - do"
+            ],
             "correct": 1,
             "explanation": "Câu điều kiện loại 2 (vế If dùng quá khứ đơn - saw)."
           },
           {
             "id": "msq1",
-            "type": "msq",
+            "type": "mcq",
             "question_text": "Conditional type 1 is used for real or possible situations in the present or future.",
-            "options": ["True", "False"],
+            "options": [
+              "True",
+              "False"
+            ],
             "correct": 0,
-            "explanation": "Đúng. Câu điều kiện loại 1 dùng cho tình huống có thể xảy ra ở hiện tại hoặc tương lai."
+            "explanation": "Đúng. Câu điều kiện loại 1 dùng cho tình huống có thể xảy ra ở hiện tại hoặc tương lai.",
+            "question": "Conditional type 1 is used for real or possible situations in the present or future."
           },
           {
             "id": "msq2",
-            "type": "msq",
+            "type": "mcq",
             "question_text": "Conditional type 2 uses 'will' in the main clause.",
-            "options": ["True", "False"],
+            "options": [
+              "True",
+              "False"
+            ],
             "correct": 1,
-            "explanation": "Sai. Câu điều kiện loại 2 dùng 'would' trong mệnh đề chính, không phải 'will'."
+            "explanation": "Sai. Câu điều kiện loại 2 dùng 'would' trong mệnh đề chính, không phải 'will'.",
+            "question": "Conditional type 2 uses 'will' in the main clause."
           },
           {
             "id": "msq3",
-            "type": "msq",
+            "type": "mcq",
             "question_text": "Ecotourism aims to minimize negative impacts on the environment.",
-            "options": ["True", "False"],
+            "options": [
+              "True",
+              "False"
+            ],
             "correct": 0,
-            "explanation": "Đúng. Du lịch sinh thái nhằm giảm thiểu tác động tiêu cực đến môi trường."
+            "explanation": "Đúng. Du lịch sinh thái nhằm giảm thiểu tác động tiêu cực đến môi trường.",
+            "question": "Ecotourism aims to minimize negative impacts on the environment."
           },
           {
             "id": "sa1",

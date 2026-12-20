@@ -381,36 +381,39 @@
           },
           {
             "id": "msq1",
-            "type": "msq",
+            "type": "mcq",
             "question_text": "Perfect gerunds are used to emphasize actions completed before another action.",
             "options": [
               "True",
               "False"
             ],
             "correct": 0,
-            "explanation": "Đúng. Perfect gerunds (having + V3/ed) nhấn mạnh hành động đã hoàn thành trước hành động khác."
+            "explanation": "Đúng. Perfect gerunds (having + V3/ed) nhấn mạnh hành động đã hoàn thành trước hành động khác.",
+            "question": "Perfect gerunds are used to emphasize actions completed before another action."
           },
           {
             "id": "msq2",
-            "type": "msq",
+            "type": "mcq",
             "question_text": "Vocational training focuses on theoretical knowledge rather than practical skills.",
             "options": [
               "True",
               "False"
             ],
             "correct": 1,
-            "explanation": "Sai. Đào tạo nghề tập trung vào kỹ năng thực hành, không phải kiến thức lý thuyết."
+            "explanation": "Sai. Đào tạo nghề tập trung vào kỹ năng thực hành, không phải kiến thức lý thuyết.",
+            "question": "Vocational training focuses on theoretical knowledge rather than practical skills."
           },
           {
             "id": "msq3",
-            "type": "msq",
+            "type": "mcq",
             "question_text": "Perfect participle clauses can be used to reduce time and reason clauses.",
             "options": [
               "True",
               "False"
             ],
             "correct": 0,
-            "explanation": "Đúng. Mệnh đề phân từ hoàn thành có thể rút gọn mệnh đề chỉ thời gian và nguyên nhân."
+            "explanation": "Đúng. Mệnh đề phân từ hoàn thành có thể rút gọn mệnh đề chỉ thời gian và nguyên nhân.",
+            "question": "Perfect participle clauses can be used to reduce time and reason clauses."
           },
           {
             "id": "sa1",

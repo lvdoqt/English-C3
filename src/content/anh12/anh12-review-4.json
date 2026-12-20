@@ -183,7 +183,12 @@
             "id": "mcq1",
             "type": "mcq",
             "question": "I'm really looking forward ______ my new job next month.",
-            "options": ["to start", "to starting", "start", "starting"],
+            "options": [
+              "to start",
+              "to starting",
+              "start",
+              "starting"
+            ],
             "correct": 1,
             "explanation": "Look forward to + V-ing (mong chờ làm gì)."
           },
@@ -191,7 +196,12 @@
             "id": "mcq2",
             "type": "mcq",
             "question": "\"Study harder!\" → She ______ me ______ harder.",
-            "options": ["told / to study", "told / study", "said / to study", "asked / study"],
+            "options": [
+              "told / to study",
+              "told / study",
+              "said / to study",
+              "asked / study"
+            ],
             "correct": 0,
             "explanation": "Tell + O + to V - tường thuật mệnh lệnh."
           },
@@ -199,7 +209,12 @@
             "id": "mcq3",
             "type": "mcq",
             "question": "She ______ a brilliant solution to the problem.",
-            "options": ["came up with", "came with up", "came up", "up came with"],
+            "options": [
+              "came up with",
+              "came with up",
+              "came up",
+              "up came with"
+            ],
             "correct": 0,
             "explanation": "Come up with = nghĩ ra, đưa ra (giải pháp, ý tưởng)."
           },
@@ -207,7 +222,12 @@
             "id": "mcq4",
             "type": "mcq",
             "question": "\"Please help me.\" → She ______ me ______ her.",
-            "options": ["told / to help", "asked / to help", "ordered / help", "said / to help"],
+            "options": [
+              "told / to help",
+              "asked / to help",
+              "ordered / help",
+              "said / to help"
+            ],
             "correct": 1,
             "explanation": "Ask + O + to V - tường thuật yêu cầu (có 'please')."
           },
@@ -215,7 +235,12 @@
             "id": "mcq5",
             "type": "mcq",
             "question": "I ______ my colleagues very well.",
-            "options": ["get with on", "get on with", "get on", "on get with"],
+            "options": [
+              "get with on",
+              "get on with",
+              "get on",
+              "on get with"
+            ],
             "correct": 1,
             "explanation": "Get on with = hòa hợp với, có quan hệ tốt với."
           },
@@ -223,7 +248,12 @@
             "id": "mcq6",
             "type": "mcq",
             "question": "\"Don't be late!\" → He ______ us ______ late.",
-            "options": ["told / not to be", "told / to not be", "said / not be", "asked / not be"],
+            "options": [
+              "told / not to be",
+              "told / to not be",
+              "said / not be",
+              "asked / not be"
+            ],
             "correct": 0,
             "explanation": "Tell + O + not to V - tường thuật mệnh lệnh phủ định."
           },
@@ -231,7 +261,12 @@
             "id": "mcq7",
             "type": "mcq",
             "question": "We need to ______ the latest technology trends.",
-            "options": ["keep up with", "keep with up", "keep up", "up keep with"],
+            "options": [
+              "keep up with",
+              "keep with up",
+              "keep up",
+              "up keep with"
+            ],
             "correct": 0,
             "explanation": "Keep up with = theo kịp, bắt kịp."
           },
@@ -239,7 +274,12 @@
             "id": "mcq8",
             "type": "mcq",
             "question": "\"I'll help you.\" → She ______ to help me.",
-            "options": ["told", "asked", "offered", "ordered"],
+            "options": [
+              "told",
+              "asked",
+              "offered",
+              "ordered"
+            ],
             "correct": 2,
             "explanation": "Offer + to V - tường thuật lời đề nghị."
           },
@@ -247,7 +287,12 @@
             "id": "mcq9",
             "type": "mcq",
             "question": "I can't ______ this stressful work environment anymore.",
-            "options": ["put with up", "put up with", "put up", "up put with"],
+            "options": [
+              "put with up",
+              "put up with",
+              "put up",
+              "up put with"
+            ],
             "correct": 1,
             "explanation": "Put up with = chịu đựng."
           },
@@ -255,7 +300,12 @@
             "id": "mcq10",
             "type": "mcq",
             "question": "\"You should take this course.\" → She ______ me ______ that course.",
-            "options": ["told / to take", "advised / to take", "ordered / take", "asked / take"],
+            "options": [
+              "told / to take",
+              "advised / to take",
+              "ordered / take",
+              "asked / take"
+            ],
             "correct": 1,
             "explanation": "Advise + O + to V - tường thuật lời khuyên."
           },
@@ -263,7 +313,12 @@
             "id": "mcq11",
             "type": "mcq",
             "question": "We're ______ time to finish the project.",
-            "options": ["running out of", "running of out", "running out", "out running of"],
+            "options": [
+              "running out of",
+              "running of out",
+              "running out",
+              "out running of"
+            ],
             "correct": 0,
             "explanation": "Run out of = hết, cạn kiệt."
           },
@@ -271,7 +326,12 @@
             "id": "mcq12",
             "type": "mcq",
             "question": "\"Let's study together.\" → She ______ studying together.",
-            "options": ["told", "asked", "suggested", "ordered"],
+            "options": [
+              "told",
+              "asked",
+              "suggested",
+              "ordered"
+            ],
             "correct": 2,
             "explanation": "Suggest + V-ing - tường thuật lời đề nghị."
           },
@@ -279,7 +339,12 @@
             "id": "mcq13",
             "type": "mcq",
             "question": "Young people ______ successful entrepreneurs.",
-            "options": ["look to up", "look up to", "look up", "up look to"],
+            "options": [
+              "look to up",
+              "look up to",
+              "look up",
+              "up look to"
+            ],
             "correct": 1,
             "explanation": "Look up to = kính trọng, ngưỡng mộ."
           },
@@ -287,7 +352,12 @@
             "id": "mcq14",
             "type": "mcq",
             "question": "\"Please don't tell anyone.\" → She ______ me ______ tell anyone.",
-            "options": ["asked / not to", "asked / to not", "told / not", "said / not to"],
+            "options": [
+              "asked / not to",
+              "asked / to not",
+              "told / not",
+              "said / not to"
+            ],
             "correct": 0,
             "explanation": "Ask + O + not to V - yêu cầu phủ định."
           },
@@ -295,7 +365,12 @@
             "id": "mcq15",
             "type": "mcq",
             "question": "You must ______ the challenges in your career.",
-            "options": ["face up to", "face to up", "face up", "up face to"],
+            "options": [
+              "face up to",
+              "face to up",
+              "face up",
+              "up face to"
+            ],
             "correct": 0,
             "explanation": "Face up to = đối mặt với."
           },
@@ -303,7 +378,12 @@
             "id": "mcq16",
             "type": "mcq",
             "question": "\"You shouldn't waste time.\" → She ______ me ______ waste time.",
-            "options": ["advised / not to", "advised / to not", "told / not", "asked / not"],
+            "options": [
+              "advised / not to",
+              "advised / to not",
+              "told / not",
+              "asked / not"
+            ],
             "correct": 0,
             "explanation": "Advise + O + not to V - lời khuyên phủ định."
           },
@@ -311,7 +391,12 @@
             "id": "mcq17",
             "type": "mcq",
             "question": "She always ______ her promises.",
-            "options": ["lives to up", "lives up to", "lives up", "up lives to"],
+            "options": [
+              "lives to up",
+              "lives up to",
+              "lives up",
+              "up lives to"
+            ],
             "correct": 1,
             "explanation": "Live up to = đáp ứng, sống theo (kỳ vọng, lời hứa)."
           },
@@ -319,7 +404,12 @@
             "id": "mcq18",
             "type": "mcq",
             "question": "\"Why don't you enroll?\" → He ______ me ______ enroll.",
-            "options": ["told / to", "asked / to", "recommended / to", "ordered / to"],
+            "options": [
+              "told / to",
+              "asked / to",
+              "recommended / to",
+              "ordered / to"
+            ],
             "correct": 2,
             "explanation": "Recommend + O + to V - tường thuật lời khuyên."
           },
@@ -327,7 +417,12 @@
             "id": "mcq19",
             "type": "mcq",
             "question": "Hard work can ______ lack of experience.",
-            "options": ["make for up", "make up for", "make up", "up make for"],
+            "options": [
+              "make for up",
+              "make up for",
+              "make up",
+              "up make for"
+            ],
             "correct": 1,
             "explanation": "Make up for = bù đắp."
           },
@@ -335,49 +430,74 @@
             "id": "mcq20",
             "type": "mcq",
             "question": "\"Would you like to join us?\" → She ______ me ______ join them.",
-            "options": ["told / to", "invited / to", "ordered / to", "asked / to"],
+            "options": [
+              "told / to",
+              "invited / to",
+              "ordered / to",
+              "asked / to"
+            ],
             "correct": 1,
             "explanation": "Invite + O + to V - tường thuật lời mời."
           },
           {
             "id": "msq1",
-            "type": "msq",
+            "type": "mcq",
             "question_text": "Three-word phrasal verbs cannot be separated.",
-            "options": ["True", "False"],
+            "options": [
+              "True",
+              "False"
+            ],
             "correct": 0,
-            "explanation": "Đúng. Cụm động từ có 3 từ không thể tách rời, tân ngữ luôn đứng sau."
+            "explanation": "Đúng. Cụm động từ có 3 từ không thể tách rời, tân ngữ luôn đứng sau.",
+            "question": "Three-word phrasal verbs cannot be separated."
           },
           {
             "id": "msq2",
-            "type": "msq",
+            "type": "mcq",
             "question_text": "We use 'tell' for commands and 'ask' for requests.",
-            "options": ["True", "False"],
+            "options": [
+              "True",
+              "False"
+            ],
             "correct": 0,
-            "explanation": "Đúng. Tell dùng cho mệnh lệnh, ask dùng cho yêu cầu."
+            "explanation": "Đúng. Tell dùng cho mệnh lệnh, ask dùng cho yêu cầu.",
+            "question": "We use 'tell' for commands and 'ask' for requests."
           },
           {
             "id": "msq3",
-            "type": "msq",
+            "type": "mcq",
             "question_text": "After 'look forward to', we use V-ing, not to-infinitive.",
-            "options": ["True", "False"],
+            "options": [
+              "True",
+              "False"
+            ],
             "correct": 0,
-            "explanation": "Đúng. Look forward to + V-ing (to là giới từ, không phải to-infinitive)."
+            "explanation": "Đúng. Look forward to + V-ing (to là giới từ, không phải to-infinitive).",
+            "question": "After 'look forward to', we use V-ing, not to-infinitive."
           },
           {
             "id": "msq4",
-            "type": "msq",
+            "type": "mcq",
             "question_text": "After 'suggest', we use to-infinitive.",
-            "options": ["True", "False"],
+            "options": [
+              "True",
+              "False"
+            ],
             "correct": 1,
-            "explanation": "Sai. Sau suggest dùng V-ing hoặc that + S + (should) + V, không dùng to-infinitive."
+            "explanation": "Sai. Sau suggest dùng V-ing hoặc that + S + (should) + V, không dùng to-infinitive.",
+            "question": "After 'suggest', we use to-infinitive."
           },
           {
             "id": "msq5",
-            "type": "msq",
+            "type": "mcq",
             "question_text": "'Look up to' and 'look down on' have opposite meanings.",
-            "options": ["True", "False"],
+            "options": [
+              "True",
+              "False"
+            ],
             "correct": 0,
-            "explanation": "Đúng. Look up to = ngưỡng mộ, look down on = coi thường (nghĩa trái ngược)."
+            "explanation": "Đúng. Look up to = ngưỡng mộ, look down on = coi thường (nghĩa trái ngược).",
+            "question": "'Look up to' and 'look down on' have opposite meanings."
           },
           {
             "id": "sa1",
@@ -419,28 +539,36 @@
             "type": "essay",
             "question_text": "Write a short paragraph (80-100 words) about your career and learning plans. Use three-word phrasal verbs and reported speech.",
             "sample_answer": "I'm looking forward to pursuing a career in software engineering. My career counselor told me to start planning early and advised me to develop both technical and soft skills. She recommended that I should take online courses and suggested joining professional networks. I came up with a learning plan that includes completing MOOCs on Coursera. I need to keep up with the latest programming languages and technologies. My mentor offered to help me and encouraged me not to give up when facing challenges. I look up to successful developers and want to live up to my potential. I know I must face up to difficulties, but I'm ready to make up for my lack of experience through hard work and continuous learning.",
-            "explanation": "Bài viết sử dụng: looking forward to, told me to, advised me to, recommended that I should, suggested, came up with, keep up with, offered to, encouraged me not to, look up to, live up to, face up to, make up for."
+            "explanation": "Bài viết sử dụng: looking forward to, told me to, advised me to, recommended that I should, suggested, came up with, keep up with, offered to, encouraged me not to, look up to, live up to, face up to, make up for.",
+            "question": "Write a short paragraph (80-100 words) about your career and learning plans. Use three-word phrasal verbs and reported speech.",
+            "answer_guide": "I'm looking forward to pursuing a career in software engineering. My career counselor told me to start planning early and advised me to develop both technical and soft skills. She recommended that I should take online courses and suggested joining professional networks. I came up with a learning plan that includes completing MOOCs on Coursera. I need to keep up with the latest programming languages and technologies. My mentor offered to help me and encouraged me not to give up when facing challenges. I look up to successful developers and want to live up to my potential. I know I must face up to difficulties, but I'm ready to make up for my lack of experience through hard work and continuous learning."
           },
           {
             "id": "essay2",
             "type": "essay",
             "question_text": "Write a short paragraph (80-100 words) about advice you received about career and learning. Use reported speech.",
             "sample_answer": "Throughout my education, I've received valuable advice about career and learning. My teacher told me to study regularly and advised me not to procrastinate. She recommended that I should develop time management skills and suggested joining study groups. My parents asked me to focus on both academic and practical skills. They encouraged me to pursue my interests and warned me not to choose a career just for money. A mentor offered to help me create a career plan and advised me to take online courses. He told me that lifelong learning is essential and suggested that I should earn professional certificates. This advice has shaped my approach to career planning and continuous education.",
-            "explanation": "Bài viết sử dụng: told me to, advised me not to, recommended that I should, suggested, asked me to, encouraged me to, warned me not to, offered to, told me that, suggested that I should."
+            "explanation": "Bài viết sử dụng: told me to, advised me not to, recommended that I should, suggested, asked me to, encouraged me to, warned me not to, offered to, told me that, suggested that I should.",
+            "question": "Write a short paragraph (80-100 words) about advice you received about career and learning. Use reported speech.",
+            "answer_guide": "Throughout my education, I've received valuable advice about career and learning. My teacher told me to study regularly and advised me not to procrastinate. She recommended that I should develop time management skills and suggested joining study groups. My parents asked me to focus on both academic and practical skills. They encouraged me to pursue my interests and warned me not to choose a career just for money. A mentor offered to help me create a career plan and advised me to take online courses. He told me that lifelong learning is essential and suggested that I should earn professional certificates. This advice has shaped my approach to career planning and continuous education."
           },
           {
             "id": "essay3",
             "type": "essay",
             "question_text": "Write a short paragraph (80-100 words) giving advice to someone starting their career. Use three-word phrasal verbs and commands/suggestions.",
             "sample_answer": "If you're starting your career, here's my advice. First, look forward to learning, not just earning. Come up with clear goals but stay flexible. Get on with people from different backgrounds - networking is crucial. Keep up with industry changes through continuous learning. Don't put up with jobs that make you miserable, but also don't look down on any honest work. Face up to your weaknesses and work to improve them. Look up to successful professionals and learn from them. Remember that you can make up for lack of experience with enthusiasm and dedication. Don't run out of patience - building a career takes time. Finally, live up to your commitments and never stop learning.",
-            "explanation": "Bài viết sử dụng các cụm động từ: look forward to, come up with, get on with, keep up with, put up with, look down on, face up to, look up to, make up for, run out of, live up to."
+            "explanation": "Bài viết sử dụng các cụm động từ: look forward to, come up with, get on with, keep up with, put up with, look down on, face up to, look up to, make up for, run out of, live up to.",
+            "question": "Write a short paragraph (80-100 words) giving advice to someone starting their career. Use three-word phrasal verbs and commands/suggestions.",
+            "answer_guide": "If you're starting your career, here's my advice. First, look forward to learning, not just earning. Come up with clear goals but stay flexible. Get on with people from different backgrounds - networking is crucial. Keep up with industry changes through continuous learning. Don't put up with jobs that make you miserable, but also don't look down on any honest work. Face up to your weaknesses and work to improve them. Look up to successful professionals and learn from them. Remember that you can make up for lack of experience with enthusiasm and dedication. Don't run out of patience - building a career takes time. Finally, live up to your commitments and never stop learning."
           },
           {
             "id": "essay4",
             "type": "essay",
             "question_text": "Write a short paragraph (80-100 words) about the importance of lifelong learning for career success. Use both three-word phrasal verbs and reported speech.",
             "sample_answer": "Lifelong learning is essential for career success in today's rapidly changing world. My professor once told me that education never stops and advised me to embrace continuous learning. He recommended that I should keep up with industry trends and suggested taking online courses regularly. Successful professionals emphasize that you need to come up with strategies for continuous development. They warn us not to run out of motivation and encourage us to face up to new challenges. Employers look up to workers who can adapt and learn. My mentor offered to help me create a learning plan and told me that those who live up to their learning commitments will succeed. Remember, you must make up for any skill gaps through dedicated learning.",
-            "explanation": "Bài viết kết hợp: told me that, advised me to, recommended that I should, suggested, keep up with, come up with, run out of, face up to, look up to, offered to, live up to, make up for."
+            "explanation": "Bài viết kết hợp: told me that, advised me to, recommended that I should, suggested, keep up with, come up with, run out of, face up to, look up to, offered to, live up to, make up for.",
+            "question": "Write a short paragraph (80-100 words) about the importance of lifelong learning for career success. Use both three-word phrasal verbs and reported speech.",
+            "answer_guide": "Lifelong learning is essential for career success in today's rapidly changing world. My professor once told me that education never stops and advised me to embrace continuous learning. He recommended that I should keep up with industry trends and suggested taking online courses regularly. Successful professionals emphasize that you need to come up with strategies for continuous development. They warn us not to run out of motivation and encourage us to face up to new challenges. Employers look up to workers who can adapt and learn. My mentor offered to help me create a learning plan and told me that those who live up to their learning commitments will succeed. Remember, you must make up for any skill gaps through dedicated learning."
           }
         ]
       }

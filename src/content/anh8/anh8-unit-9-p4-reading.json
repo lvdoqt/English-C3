@@ -16,7 +16,12 @@
         "id": "p4-ex1",
         "type": "mcq",
         "question": "What was Mai doing when the earthquake happened?",
-        "options": ["sleeping", "cooking", "watching TV", "studying"],
+        "options": [
+          "sleeping",
+          "cooking",
+          "watching TV",
+          "studying"
+        ],
         "correct": 2,
         "explanation": "Mai đang xem TV khi động đất xảy ra."
       },
@@ -24,7 +29,12 @@
         "id": "p4-ex2",
         "type": "mcq",
         "question": "What was Nam doing when the earthquake happened?",
-        "options": ["sleeping", "cooking", "watching TV", "studying"],
+        "options": [
+          "sleeping",
+          "cooking",
+          "watching TV",
+          "studying"
+        ],
         "correct": 0,
         "explanation": "Nam đang ngủ khi động đất xảy ra."
       },
@@ -32,7 +42,12 @@
         "id": "p4-ex3",
         "type": "mcq",
         "question": "How did Mai feel?",
-        "options": ["happy", "scared", "excited", "bored"],
+        "options": [
+          "happy",
+          "scared",
+          "excited",
+          "bored"
+        ],
         "correct": 1,
         "explanation": "Mai cảm thấy sợ hãi."
       },
@@ -40,7 +55,12 @@
         "id": "p4-ex4",
         "type": "mcq",
         "question": "What did Nam not feel at first?",
-        "options": ["fear", "the earthquake", "cold", "hunger"],
+        "options": [
+          "fear",
+          "the earthquake",
+          "cold",
+          "hunger"
+        ],
         "correct": 1,
         "explanation": "Nam không cảm thấy động đất lúc đầu."
       },
@@ -48,7 +68,12 @@
         "id": "p4-ex5",
         "type": "mcq",
         "question": "What should they prepare?",
-        "options": ["food", "emergency kit", "clothes", "money"],
+        "options": [
+          "food",
+          "emergency kit",
+          "clothes",
+          "money"
+        ],
         "correct": 1,
         "explanation": "Họ nên chuẩn bị bộ dụng cụ khẩn cấp."
       },
@@ -56,7 +81,12 @@
         "id": "p4-ex6",
         "type": "mcq",
         "question": "When did they decide to prepare the kit?",
-        "options": ["yesterday", "tomorrow", "today", "next week"],
+        "options": [
+          "yesterday",
+          "tomorrow",
+          "today",
+          "next week"
+        ],
         "correct": 2,
         "explanation": "Họ quyết định chuẩn bị hôm nay."
       },
@@ -64,7 +94,12 @@
         "id": "p4-ex7",
         "type": "mcq",
         "question": "The earthquake happened ______.",
-        "options": ["yesterday", "last week", "last month", "last year"],
+        "options": [
+          "yesterday",
+          "last week",
+          "last month",
+          "last year"
+        ],
         "correct": 0,
         "explanation": "Động đất xảy ra hôm qua."
       },
@@ -72,7 +107,12 @@
         "id": "p4-ex8",
         "type": "mcq",
         "question": "Mai was ______ when the earthquake happened.",
-        "options": ["sleeping", "cooking", "watching TV", "eating"],
+        "options": [
+          "sleeping",
+          "cooking",
+          "watching TV",
+          "eating"
+        ],
         "correct": 2,
         "explanation": "Mai đang xem TV."
       },
@@ -80,7 +120,12 @@
         "id": "p4-ex9",
         "type": "mcq",
         "question": "Nam was ______ when the earthquake happened.",
-        "options": ["sleeping", "cooking", "watching TV", "eating"],
+        "options": [
+          "sleeping",
+          "cooking",
+          "watching TV",
+          "eating"
+        ],
         "correct": 0,
         "explanation": "Nam đang ngủ."
       },
@@ -88,16 +133,22 @@
         "id": "p4-ex10",
         "type": "mcq",
         "question": "The house was ______.",
-        "options": ["shaking", "breaking", "falling", "burning"],
+        "options": [
+          "shaking",
+          "breaking",
+          "falling",
+          "burning"
+        ],
         "correct": 0,
         "explanation": "Ngôi nhà đang rung lắc."
       },
       {
         "id": "p4-ex11",
-        "type": "reading",
+        "type": "essay",
         "question_text": "Read the passage and answer: What were Mai and Nam doing when the earthquake happened?\n\nYesterday, there was a big earthquake in the city. Mai was watching TV when it happened. She was very scared. The house was shaking. Nam was sleeping at that time. He didn't feel the earthquake at first. They decided to prepare an emergency kit today.",
         "answer_guide": "Mai was watching TV. Nam was sleeping.",
-        "explanation": "Mai đang xem TV. Nam đang ngủ."
+        "explanation": "Mai đang xem TV. Nam đang ngủ.",
+        "question": "Read the passage and answer: What were Mai and Nam doing when the earthquake happened?\n\nYesterday, there was a big earthquake in the city. Mai was watching TV when it happened. She was very scared. The house was shaking. Nam was sleeping at that time. He didn't feel the earthquake at first. They decided to prepare an emergency kit today."
       },
       {
         "id": "p4-ex12",
@@ -117,7 +168,12 @@
         "id": "p4-ex14",
         "type": "mcq",
         "question": "The earthquake happened ______.",
-        "options": ["yesterday", "last week", "last month", "last year"],
+        "options": [
+          "yesterday",
+          "last week",
+          "last month",
+          "last year"
+        ],
         "correct": 0,
         "explanation": "Động đất xảy ra hôm qua."
       },
@@ -125,7 +181,12 @@
         "id": "p4-ex15",
         "type": "mcq",
         "question": "Mai was ______ scared.",
-        "options": ["very", "little", "not", "too"],
+        "options": [
+          "very",
+          "little",
+          "not",
+          "too"
+        ],
         "correct": 0,
         "explanation": "Mai rất sợ hãi."
       }

@@ -8,9 +8,9 @@
       "slug": "unit-8-new-ways-to-learn",
       "chapter": "Unit 8: New Ways to Learn",
       "chapter_id": "A10",
-      "lesson_id": 8,
-      "description": "Học về phương pháp học tập hiện đại, thiết bị kỹ thuật số trong giáo dục và mệnh đề quan hệ.",
-      "duration_minutes": 300,
+      "lesson_id": 10,
+      "description": "New Ways to Learn: Relative clauses (Defining and non-defining); luyện từ vựng, phát âm và 4 kỹ năng.",
+      "duration_minutes": 330,
       "difficulty_level": "easy",
       "is_published": true,
       "thumbnail_url": "https://images.unsplash.com/photo-1501504905252-473c47e087f8?q=80&w=2574&auto=format&fit=crop",
@@ -20,71 +20,71 @@
           "id": "anh10-unit-8-p1",
           "name": "Part 1: Getting Started",
           "slug": "p1-getting-started",
-          "description": "Giới thiệu về các phương pháp học tập hiện đại và công nghệ trong giáo dục",
-          "duration_minutes": 45,
-          "difficulty_level": "easy",
+          "file": "anh10-unit-8-p1-getting-started.json",
           "order": 1,
-          "file": "anh10-unit-8-p1-getting-started.json"
+          "duration_minutes": 45,
+          "difficulty_level": "medium",
+          "description": "Getting Started: New Ways to Learn"
         },
         {
           "id": "anh10-unit-8-p2",
-          "name": "Part 2: Language - Vocabulary",
+          "name": "Part 2: Language - Vocabulary and Pronunciation",
           "slug": "p2-vocabulary",
-          "description": "Từ vựng về công nghệ giáo dục và học tập hiện đại",
-          "duration_minutes": 45,
-          "difficulty_level": "easy",
+          "file": "anh10-unit-8-p2-vocabulary.json",
           "order": 2,
-          "file": "anh10-unit-8-p2-vocabulary.json"
+          "duration_minutes": 45,
+          "difficulty_level": "medium",
+          "description": "Language - Vocabulary and Pronunciation: New Ways to Learn"
         },
         {
           "id": "anh10-unit-8-p3",
           "name": "Part 3: Language - Grammar",
           "slug": "p3-grammar",
-          "description": "Mệnh đề quan hệ (xác định và không xác định)",
-          "duration_minutes": 60,
-          "difficulty_level": "medium",
+          "file": "anh10-unit-8-p3-grammar.json",
           "order": 3,
-          "file": "anh10-unit-8-p3-grammar.json"
+          "duration_minutes": 45,
+          "difficulty_level": "medium",
+          "description": "Relative clauses (Defining and non-defining)"
         },
         {
           "id": "anh10-unit-8-p4",
           "name": "Part 4: Reading",
           "slug": "p4-reading",
-          "description": "Đọc hiểu về công nghệ trong giáo dục",
+          "file": "anh10-unit-8-p4-reading.json",
+          "order": 4,
           "duration_minutes": 45,
           "difficulty_level": "medium",
-          "order": 4,
-          "file": "anh10-unit-8-p4-reading.json"
+          "description": "Reading: New Ways to Learn"
         },
         {
           "id": "anh10-unit-8-p5",
           "name": "Part 5: Speaking",
           "slug": "p5-speaking",
-          "description": "Nói về phương pháp học tập hiện đại và công nghệ",
+          "file": "anh10-unit-8-p5-speaking.json",
+          "order": 5,
           "duration_minutes": 45,
           "difficulty_level": "medium",
-          "order": 5,
-          "file": "anh10-unit-8-p5-speaking.json"
+          "description": "Speaking: New Ways to Learn"
         },
         {
           "id": "anh10-unit-8-p6",
           "name": "Part 6: Listening",
           "slug": "p6-listening",
-          "description": "Nghe về trải nghiệm học trực tuyến",
+          "file": "anh10-unit-8-p6-listening.json",
+          "order": 6,
           "duration_minutes": 45,
           "difficulty_level": "medium",
-          "order": 6,
-          "file": "anh10-unit-8-p6-listening.json"
+          "description": "Listening: New Ways to Learn"
         },
         {
           "id": "anh10-unit-8-p7",
           "name": "Part 7: Writing",
           "slug": "p7-writing",
-          "description": "Viết về lợi ích của học tập kết hợp",
+          "file": "anh10-unit-8-p7-writing.json",
+          "order": 7,
           "duration_minutes": 60,
           "difficulty_level": "hard",
-          "order": 7,
-          "file": "anh10-unit-8-p7-writing.json"
+          "description": "Write a paragraph (120–150 words) about the benefits of blended learning."
         }
       ],
       "question_types": [
@@ -233,7 +233,12 @@
             "id": "mcq1",
             "type": "mcq",
             "question": "______ learning allows students to learn at their own pace both at home and at school.",
-            "options": ["Traditional", "Blended", "Fixed", "Old"],
+            "options": [
+              "Traditional",
+              "Blended",
+              "Fixed",
+              "Old"
+            ],
             "correct": 1,
             "explanation": "Blended learning: học tập kết hợp."
           },
@@ -241,7 +246,12 @@
             "id": "mcq2",
             "type": "mcq",
             "question": "The laptop ______ I bought last week is very fast.",
-            "options": ["who", "which", "whose", "whom"],
+            "options": [
+              "who",
+              "which",
+              "whose",
+              "whom"
+            ],
             "correct": 1,
             "explanation": "Dùng 'which' cho vật (the laptop)."
           },
@@ -249,7 +259,12 @@
             "id": "mcq3",
             "type": "mcq",
             "question": "Digital ______ like tablets and smartphones are useful for learning.",
-            "options": ["devices", "methods", "materials", "ways"],
+            "options": [
+              "devices",
+              "methods",
+              "materials",
+              "ways"
+            ],
             "correct": 0,
             "explanation": "Digital devices: thiết bị kỹ thuật số."
           },
@@ -257,7 +272,12 @@
             "id": "mcq4",
             "type": "mcq",
             "question": "The teacher ______ teaches us English is very kind.",
-            "options": ["which", "who", "whose", "whom"],
+            "options": [
+              "which",
+              "who",
+              "whose",
+              "whom"
+            ],
             "correct": 1,
             "explanation": "Dùng 'who' cho người (the teacher)."
           },
@@ -265,7 +285,12 @@
             "id": "mcq5",
             "type": "mcq",
             "question": "Students can ______ a lot of useful information on the internet.",
-            "options": ["access", "interact", "flexible", "material"],
+            "options": [
+              "access",
+              "interact",
+              "flexible",
+              "material"
+            ],
             "correct": 0,
             "explanation": "Access information: truy cập thông tin."
           },
@@ -273,7 +298,12 @@
             "id": "mcq6",
             "type": "mcq",
             "question": "That is the girl ______ brother is a famous singer.",
-            "options": ["who", "which", "whose", "that"],
+            "options": [
+              "who",
+              "which",
+              "whose",
+              "that"
+            ],
             "correct": 2,
             "explanation": "Dùng 'whose' để chỉ sở hữu (anh trai của cô gái đó)."
           },
@@ -281,7 +311,12 @@
             "id": "mcq7",
             "type": "mcq",
             "question": "Online courses are very ______, so you can learn anytime.",
-            "options": ["fixed", "boring", "flexible", "hard"],
+            "options": [
+              "fixed",
+              "boring",
+              "flexible",
+              "hard"
+            ],
             "correct": 2,
             "explanation": "Flexible: linh hoạt."
           },
@@ -289,7 +324,12 @@
             "id": "mcq8",
             "type": "mcq",
             "question": "The book ______ is on the table belongs to me.",
-            "options": ["who", "that", "whose", "whom"],
+            "options": [
+              "who",
+              "that",
+              "whose",
+              "whom"
+            ],
             "correct": 1,
             "explanation": "Dùng 'that' (hoặc which) cho vật."
           },
@@ -297,7 +337,12 @@
             "id": "mcq9",
             "type": "mcq",
             "question": "Many students ______ in group activities to improve their communication skills.",
-            "options": ["access", "interact", "participate", "learn"],
+            "options": [
+              "access",
+              "interact",
+              "participate",
+              "learn"
+            ],
             "correct": 2,
             "explanation": "Participate in: tham gia vào."
           },
@@ -305,33 +350,50 @@
             "id": "mcq10",
             "type": "mcq",
             "question": "This is the school ______ my father used to study.",
-            "options": ["which", "where", "who", "that"],
+            "options": [
+              "which",
+              "where",
+              "who",
+              "that"
+            ],
             "correct": 1,
             "explanation": "Dùng 'where' để chỉ nơi chốn (trường học nơi mà...)."
           },
           {
             "id": "msq1",
-            "type": "msq",
+            "type": "mcq",
             "question_text": "Relative pronouns 'who' is used for people and 'which' is used for things.",
-            "options": ["True", "False"],
+            "options": [
+              "True",
+              "False"
+            ],
             "correct": 0,
-            "explanation": "Đúng. 'Who' dùng cho người và 'which' dùng cho vật."
+            "explanation": "Đúng. 'Who' dùng cho người và 'which' dùng cho vật.",
+            "question": "Relative pronouns 'who' is used for people and 'which' is used for things."
           },
           {
             "id": "msq2",
-            "type": "msq",
+            "type": "mcq",
             "question_text": "Blended learning only uses online methods without any classroom teaching.",
-            "options": ["True", "False"],
+            "options": [
+              "True",
+              "False"
+            ],
             "correct": 1,
-            "explanation": "Sai. Blended learning kết hợp cả phương pháp truyền thống và trực tuyến."
+            "explanation": "Sai. Blended learning kết hợp cả phương pháp truyền thống và trực tuyến.",
+            "question": "Blended learning only uses online methods without any classroom teaching."
           },
           {
             "id": "msq3",
-            "type": "msq",
+            "type": "mcq",
             "question_text": "'Whose' is used to show possession in relative clauses.",
-            "options": ["True", "False"],
+            "options": [
+              "True",
+              "False"
+            ],
             "correct": 0,
-            "explanation": "Đúng. 'Whose' dùng để chỉ sở hữu trong mệnh đề quan hệ."
+            "explanation": "Đúng. 'Whose' dùng để chỉ sở hữu trong mệnh đề quan hệ.",
+            "question": "'Whose' is used to show possession in relative clauses."
           },
           {
             "id": "sa1",

@@ -1,7 +1,7 @@
 import { defineConfig } from 'astro/config';
 import tailwindcss from '@tailwindcss/vite';
 import sitemap from '@astrojs/sitemap';
-import react from '@astrojs/react';
+
 export default defineConfig({
   output: 'static',
   site: 'https://lop12.com',
@@ -9,11 +9,13 @@ export default defineConfig({
   devToolbar: {
     enabled: false,
   },
-  integrations: [sitemap({
-    changefreq: 'weekly',
-    priority: 0.7,
-    filter: (page) => !page.includes('/quiz/'),
-  }), react()],
+  integrations: [
+    sitemap({
+      changefreq: 'weekly',
+      priority: 0.7,
+      filter: (page) => !page.includes('/quiz/'),
+    }),
+  ],
   vite: {
     plugins: [tailwindcss()],
   },

@@ -118,7 +118,12 @@
             "id": "mcq1",
             "type": "mcq",
             "question": "Pop music is ______ rock music.",
-            "options": ["like", "as", "from", "than"],
+            "options": [
+              "like",
+              "as",
+              "from",
+              "than"
+            ],
             "correct": 0,
             "explanation": "Giống nhau → like."
           },
@@ -126,7 +131,12 @@
             "id": "mcq2",
             "type": "mcq",
             "question": "I have ______ apples.",
-            "options": ["some", "any", "much", "many"],
+            "options": [
+              "some",
+              "any",
+              "much",
+              "many"
+            ],
             "correct": 0,
             "explanation": "Khẳng định + N đếm được → some."
           },
@@ -134,7 +144,12 @@
             "id": "mcq3",
             "type": "mcq",
             "question": "I go to school ______ 7 o'clock.",
-            "options": ["in", "on", "at", "to"],
+            "options": [
+              "in",
+              "on",
+              "at",
+              "to"
+            ],
             "correct": 2,
             "explanation": "Giờ → at."
           },
@@ -142,7 +157,12 @@
             "id": "mcq4",
             "type": "mcq",
             "question": "This song is ______ good ______ that one.",
-            "options": ["as/as", "as/than", "like/as", "from/as"],
+            "options": [
+              "as/as",
+              "as/than",
+              "like/as",
+              "from/as"
+            ],
             "correct": 0,
             "explanation": "Bằng nhau → as...as."
           },
@@ -150,7 +170,12 @@
             "id": "mcq5",
             "type": "mcq",
             "question": "She has ______ friends.",
-            "options": ["some", "a lot of", "much", "any"],
+            "options": [
+              "some",
+              "a lot of",
+              "much",
+              "any"
+            ],
             "correct": 1,
             "explanation": "Nhiều + N đếm được → a lot of."
           },
@@ -158,7 +183,12 @@
             "id": "mcq6",
             "type": "mcq",
             "question": "I have English ______ Monday.",
-            "options": ["in", "on", "at", "to"],
+            "options": [
+              "in",
+              "on",
+              "at",
+              "to"
+            ],
             "correct": 1,
             "explanation": "Ngày trong tuần → on."
           },
@@ -166,7 +196,12 @@
             "id": "mcq7",
             "type": "mcq",
             "question": "Classical music is ______ pop music.",
-            "options": ["like from", "different from", "as from", "than from"],
+            "options": [
+              "like from",
+              "different from",
+              "as from",
+              "than from"
+            ],
             "correct": 1,
             "explanation": "Khác nhau → different from."
           },
@@ -174,7 +209,12 @@
             "id": "mcq8",
             "type": "mcq",
             "question": "How ______ rice do you need?",
-            "options": ["much", "many", "some", "a lot"],
+            "options": [
+              "much",
+              "many",
+              "some",
+              "a lot"
+            ],
             "correct": 0,
             "explanation": "N không đếm được → much."
           },
@@ -182,7 +222,12 @@
             "id": "mcq9",
             "type": "mcq",
             "question": "We study ______ the morning.",
-            "options": ["in", "on", "at", "to"],
+            "options": [
+              "in",
+              "on",
+              "at",
+              "to"
+            ],
             "correct": 0,
             "explanation": "Buổi trong ngày → in."
           },
@@ -190,7 +235,12 @@
             "id": "mcq10",
             "type": "mcq",
             "question": "I like music. She likes music, ______.",
-            "options": ["too", "either", "neither", "so"],
+            "options": [
+              "too",
+              "either",
+              "neither",
+              "so"
+            ],
             "correct": 0,
             "explanation": "Câu khẳng định → too."
           },
@@ -198,7 +248,12 @@
             "id": "mcq11",
             "type": "mcq",
             "question": "I drink ______ water every day.",
-            "options": ["some", "a lot of", "many", "few"],
+            "options": [
+              "some",
+              "a lot of",
+              "many",
+              "few"
+            ],
             "correct": 1,
             "explanation": "Nhiều + N không đếm được → a lot of."
           },
@@ -206,7 +261,12 @@
             "id": "mcq12",
             "type": "mcq",
             "question": "My classroom is ______ the second floor.",
-            "options": ["in", "on", "at", "to"],
+            "options": [
+              "in",
+              "on",
+              "at",
+              "to"
+            ],
             "correct": 1,
             "explanation": "Tầng → on."
           },
@@ -214,7 +274,12 @@
             "id": "mcq13",
             "type": "mcq",
             "question": "She sings ______ well ______ a professional.",
-            "options": ["as/as", "as/than", "like/as", "from/as"],
+            "options": [
+              "as/as",
+              "as/than",
+              "like/as",
+              "from/as"
+            ],
             "correct": 0,
             "explanation": "Bằng nhau → as...as."
           },
@@ -222,7 +287,12 @@
             "id": "mcq14",
             "type": "mcq",
             "question": "Would you like ______ tea?",
-            "options": ["some", "any", "much", "many"],
+            "options": [
+              "some",
+              "any",
+              "much",
+              "many"
+            ],
             "correct": 0,
             "explanation": "Lời mời → some."
           },
@@ -230,7 +300,12 @@
             "id": "mcq15",
             "type": "mcq",
             "question": "I live ______ Vietnam.",
-            "options": ["in", "on", "at", "to"],
+            "options": [
+              "in",
+              "on",
+              "at",
+              "to"
+            ],
             "correct": 0,
             "explanation": "Địa điểm lớn → in."
           },
@@ -238,7 +313,12 @@
             "id": "mcq16",
             "type": "mcq",
             "question": "I don't like jazz. She doesn't like jazz, ______.",
-            "options": ["too", "either", "neither", "so"],
+            "options": [
+              "too",
+              "either",
+              "neither",
+              "so"
+            ],
             "correct": 1,
             "explanation": "Câu phủ định → either."
           },
@@ -246,7 +326,12 @@
             "id": "mcq17",
             "type": "mcq",
             "question": "How ______ eggs do you need?",
-            "options": ["much", "many", "some", "a lot"],
+            "options": [
+              "much",
+              "many",
+              "some",
+              "a lot"
+            ],
             "correct": 1,
             "explanation": "N đếm được → many."
           },
@@ -254,7 +339,12 @@
             "id": "mcq18",
             "type": "mcq",
             "question": "We have a holiday ______ summer.",
-            "options": ["in", "on", "at", "to"],
+            "options": [
+              "in",
+              "on",
+              "at",
+              "to"
+            ],
             "correct": 0,
             "explanation": "Mùa → in."
           },
@@ -262,7 +352,12 @@
             "id": "mcq19",
             "type": "mcq",
             "question": "My guitar is ______ yours.",
-            "options": ["the same as", "the same from", "same as", "same from"],
+            "options": [
+              "the same as",
+              "the same from",
+              "same as",
+              "same from"
+            ],
             "correct": 0,
             "explanation": "Hoàn toàn giống → the same as."
           },
@@ -270,69 +365,94 @@
             "id": "mcq20",
             "type": "mcq",
             "question": "I study ______ the library.",
-            "options": ["in", "on", "at", "to"],
+            "options": [
+              "in",
+              "on",
+              "at",
+              "to"
+            ],
             "correct": 0,
             "explanation": "Không gian kín → in."
           },
           {
             "id": "tf1",
-            "type": "true-false",
+            "type": "mcq",
             "question": "Vietnamese music uses instruments like đàn bầu and đàn tranh.",
-            "correct": true,
+            "options": [
+              "True (Đúng)",
+              "False (Sai)"
+            ],
+            "correct": 0,
             "explanation": "Đúng. Bài đọc nói 'It uses special instruments like the đàn bầu and đàn tranh'."
           },
           {
             "id": "tf2",
-            "type": "true-false",
+            "type": "mcq",
             "question": "The recipe for phở is very simple.",
-            "correct": false,
+            "options": [
+              "True (Đúng)",
+              "False (Sai)"
+            ],
+            "correct": 1,
             "explanation": "Sai. Bài đọc nói 'The recipe is not as simple as it looks'."
           },
           {
             "id": "tf3",
-            "type": "true-false",
+            "type": "mcq",
             "question": "The school has two buildings.",
-            "correct": false,
+            "options": [
+              "True (Đúng)",
+              "False (Sai)"
+            ],
+            "correct": 1,
             "explanation": "Sai. Bài đọc nói 'It's a big school with three buildings'."
           },
           {
             "id": "tf4",
-            "type": "true-false",
+            "type": "mcq",
             "question": "Students do experiments on Wednesdays and Fridays.",
-            "correct": true,
+            "options": [
+              "True (Đúng)",
+              "False (Sai)"
+            ],
+            "correct": 0,
             "explanation": "Đúng. Bài đọc nói 'we do experiments on Wednesdays and Fridays'."
           },
           {
             "id": "tf5",
-            "type": "true-false",
+            "type": "mcq",
             "question": "The writer's classroom is on the third floor.",
-            "correct": false,
+            "options": [
+              "True (Đúng)",
+              "False (Sai)"
+            ],
+            "correct": 1,
             "explanation": "Sai. Bài đọc nói 'My classroom is on the second floor'."
           },
           {
             "id": "short1",
-            "type": "short-answer",
+            "type": "sa",
             "question": "What instruments does Vietnamese music use?",
             "answer": "Đàn bầu and đàn tranh",
             "explanation": "Bài đọc nói 'It uses special instruments like the đàn bầu and đàn tranh'."
           },
           {
             "id": "short2",
-            "type": "short-answer",
+            "type": "sa",
             "question": "What do Vietnamese people usually eat at meals?",
             "answer": "Rice with meat, fish, and vegetables",
             "explanation": "Bài đọc nói 'we usually have rice with meat, fish, and vegetables'."
           },
           {
             "id": "short3",
-            "type": "short-answer",
+            "type": "sa",
             "question": "Where is the writer's classroom?",
             "answer": "On the second floor",
             "explanation": "Bài đọc nói 'My classroom is on the second floor'."
           },
           {
             "id": "short4",
-            "type": "short-answer",
+            "type": "sa",
             "question": "What is the writer's favourite subject?",
             "answer": "Music",
             "explanation": "Bài đọc nói 'My favourite subject is Music'."

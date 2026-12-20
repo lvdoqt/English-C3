@@ -192,7 +192,8 @@
                 "correct": 0,
                 "explanation": "Đoạn văn nêu: 'urbanization has led to the popularity of nuclear families living in high-rise apartments.'"
               }
-            ]
+            ],
+            "text": "Vietnam has experienced remarkable transformations in lifestyle over the past few decades. In the 1980s, most families lived in extended households where three generations shared a single thatched roof house. Daily life involved hard physical work, and people walked or rode bicycles everywhere. Today, urbanization has led to the popularity of nuclear families living in high-rise apartments. While modern electronic devices make daily tasks more convenient, many people still cherish old traditions and wish they could preserve Vietnamese cultural heritage for future generations."
           },
           {
             "question": "While my mother was cooking, I _____ my homework.",
@@ -204,7 +205,8 @@
             ],
             "correct": 0,
             "explanation": "Past continuous: was doing.",
-            "id": "anh9-review-2-mcq-1"
+            "id": "anh9-review-2-mcq-1",
+            "type": "mcq"
           },
           {
             "question": "I wish I _____ more free time to travel around Viet Nam.",
@@ -216,7 +218,8 @@
             ],
             "correct": 0,
             "explanation": "Wish + past simple: had.",
-            "id": "anh9-review-2-mcq-2"
+            "id": "anh9-review-2-mcq-2",
+            "type": "mcq"
           },
           {
             "question": "Have you ever _____ an eco-tour in Cuc Phuong National Park?",
@@ -228,7 +231,8 @@
             ],
             "correct": 0,
             "explanation": "Present perfect V3: been on.",
-            "id": "anh9-review-2-mcq-3"
+            "id": "anh9-review-2-mcq-3",
+            "type": "mcq"
           },
           {
             "question": "We decided _____ a Memory Book for our history project.",
@@ -240,7 +244,8 @@
             ],
             "correct": 0,
             "explanation": "decide + to-V: to make.",
-            "id": "anh9-review-2-mcq-4"
+            "id": "anh9-review-2-mcq-4",
+            "type": "mcq"
           },
           {
             "question": "When the phone rang, Nam _____ an article about ancient traditions.",
@@ -252,7 +257,8 @@
             ],
             "correct": 0,
             "explanation": "was reading.",
-            "id": "anh9-review-2-mcq-5"
+            "id": "anh9-review-2-mcq-5",
+            "type": "mcq"
           },
           {
             "question": "Phong wishes he _____ near his grandparents' village.",
@@ -264,7 +270,8 @@
             ],
             "correct": 0,
             "explanation": "Wish + past simple: lived.",
-            "id": "anh9-review-2-mcq-6"
+            "id": "anh9-review-2-mcq-6",
+            "type": "mcq"
           },
           {
             "question": "She _____ to Son Doong Cave last summer with her club.",
@@ -276,7 +283,8 @@
             ],
             "correct": 0,
             "explanation": "last summer ➜ went.",
-            "id": "anh9-review-2-mcq-7"
+            "id": "anh9-review-2-mcq-7",
+            "type": "mcq"
           },
           {
             "question": "Teenagers should avoid _____ too much time playing online games.",
@@ -288,7 +296,8 @@
             ],
             "correct": 0,
             "explanation": "avoid + V-ing: spending.",
-            "id": "anh9-review-2-mcq-8"
+            "id": "anh9-review-2-mcq-8",
+            "type": "mcq"
           },
           {
             "question": "My sister has lived in Hanoi _____ three years.",
@@ -300,7 +309,8 @@
             ],
             "correct": 0,
             "explanation": "for + khoảng thời gian.",
-            "id": "anh9-review-2-mcq-9"
+            "id": "anh9-review-2-mcq-9",
+            "type": "mcq"
           },
           {
             "question": "They promised _____ traditional cultural values for young generations.",
@@ -312,7 +322,8 @@
             ],
             "correct": 0,
             "explanation": "promise + to-V: to preserve.",
-            "id": "anh9-review-2-mcq-10"
+            "id": "anh9-review-2-mcq-10",
+            "type": "mcq"
           },
           {
             "type": "msq",

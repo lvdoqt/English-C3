@@ -15,16 +15,28 @@
       {
         "type": "mcq",
         "question": "Our _____ explained the historic story of the ancient temple to us.",
-        "options": ["tour guide", "electrician", "garbage collector", "counsellor"],
+        "options": [
+          "tour guide",
+          "electrician",
+          "garbage collector",
+          "counsellor"
+        ],
         "correct": 0,
-        "explanation": "tour guide = hướng dẫn viên du lịch."
+        "explanation": "tour guide = hướng dẫn viên du lịch.",
+        "id": "anh9-unit-8-tourism-p2-vocab-practice-p-1"
       },
       {
         "type": "mcq",
         "question": "Phu Quoc Island is one of the most famous beach _____ in Viet Nam.",
-        "options": ["destinations", "obstacles", "priorities", "delays"],
+        "options": [
+          "destinations",
+          "obstacles",
+          "priorities",
+          "delays"
+        ],
         "correct": 0,
-        "explanation": "beach destinations = điểm đến du lịch biển."
+        "explanation": "beach destinations = điểm đến du lịch biển.",
+        "id": "anh9-unit-8-tourism-p2-vocab-practice-p-2"
       }
     ]
   }

@@ -192,7 +192,8 @@
                 "correct": 0,
                 "explanation": "Đoạn văn ghi: 'The more pressure students face from exams, the more exhausted they feel.'"
               }
-            ]
+            ],
+            "text": "Living in a modern city offers many advantages, such as convenient public transport, modern sports facilities, and high-quality education. However, fast-paced city life can also cause high stress levels among teenagers. The more pressure students face from exams, the more exhausted they feel. To maintain a healthy lifestyle, experts recommend that teens should learn how to manage their time and prioritize physical exercise. If teenagers eat a well-balanced diet and get enough sleep, they can improve both their physical and mental health."
           },
           {
             "question": "She asked me _____ to get to the nearest bus station.",
@@ -204,7 +205,8 @@
             ],
             "correct": 0,
             "explanation": "how to get to = cách đi đến đâu.",
-            "id": "anh9-review-1-mcq-1"
+            "id": "anh9-review-1-mcq-1",
+            "type": "mcq"
           },
           {
             "question": "The busier the streets are, the _____ it takes to travel home.",
@@ -216,7 +218,8 @@
             ],
             "correct": 0,
             "explanation": "Double comparative: the longer.",
-            "id": "anh9-review-1-mcq-2"
+            "id": "anh9-review-1-mcq-2",
+            "type": "mcq"
           },
           {
             "question": "If you feel overwhelmed, you _____ talk to your teacher for guidance.",
@@ -228,7 +231,8 @@
             ],
             "correct": 0,
             "explanation": "Lời khuyên ➜ should.",
-            "id": "anh9-review-1-mcq-3"
+            "id": "anh9-review-1-mcq-3",
+            "type": "mcq"
           },
           {
             "question": "Our family has decided to _____ plastic packaging to protect the environment.",
@@ -240,7 +244,8 @@
             ],
             "correct": 0,
             "explanation": "cut down on = cắt giảm.",
-            "id": "anh9-review-1-mcq-4"
+            "id": "anh9-review-1-mcq-4",
+            "type": "mcq"
           },
           {
             "question": "I don't know _____ to choose between the red t-shirt and the blue one.",
@@ -252,7 +257,8 @@
             ],
             "correct": 0,
             "explanation": "which to choose = lựa chọn cái nào.",
-            "id": "anh9-review-1-mcq-5"
+            "id": "anh9-review-1-mcq-5",
+            "type": "mcq"
           },
           {
             "question": "The higher you climb up the mountain, the _____ cold it gets.",
@@ -264,7 +270,8 @@
             ],
             "correct": 0,
             "explanation": "the more cold / colder.",
-            "id": "anh9-review-1-mcq-6"
+            "id": "anh9-review-1-mcq-6",
+            "type": "mcq"
           },
           {
             "question": "If teenagers manage their time effectively, they _____ avoid staying up late.",
@@ -276,7 +283,8 @@
             ],
             "correct": 0,
             "explanation": "If 1 + modal verb: can avoid.",
-            "id": "anh9-review-1-mcq-7"
+            "id": "anh9-review-1-mcq-7",
+            "type": "mcq"
           },
           {
             "question": "She _____ her younger brother when their parents are at work.",
@@ -288,7 +296,8 @@
             ],
             "correct": 0,
             "explanation": "looks after = chăm sóc.",
-            "id": "anh9-review-1-mcq-8"
+            "id": "anh9-review-1-mcq-8",
+            "type": "mcq"
           },
           {
             "question": "My mother told me _____ to cook traditional bean soup.",
@@ -300,7 +309,8 @@
             ],
             "correct": 0,
             "explanation": "how to cook = cách nấu.",
-            "id": "anh9-review-1-mcq-9"
+            "id": "anh9-review-1-mcq-9",
+            "type": "mcq"
           },
           {
             "question": "The more balanced your diet is, the _____ energetic you will feel.",
@@ -312,7 +322,8 @@
             ],
             "correct": 0,
             "explanation": "the more energetic.",
-            "id": "anh9-review-1-mcq-10"
+            "id": "anh9-review-1-mcq-10",
+            "type": "mcq"
           },
           {
             "type": "msq",

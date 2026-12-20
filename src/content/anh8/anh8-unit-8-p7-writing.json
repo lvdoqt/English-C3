@@ -29,7 +29,12 @@
         "id": "p7-ex2",
         "type": "mcq",
         "question": "Complete: 'I ______ go shopping on weekends.'",
-        "options": ["am usually", "usually", "usually am", "be usually"],
+        "options": [
+          "am usually",
+          "usually",
+          "usually am",
+          "be usually"
+        ],
         "correct": 1,
         "explanation": "Trạng từ tần suất đứng trước động từ thường."
       },
@@ -37,7 +42,12 @@
         "id": "p7-ex3",
         "type": "mcq",
         "question": "Complete: 'I usually shop at the ______.'",
-        "options": ["library", "supermarket", "hospital", "school"],
+        "options": [
+          "library",
+          "supermarket",
+          "hospital",
+          "school"
+        ],
         "correct": 1,
         "explanation": "Siêu thị là nơi mua sắm."
       },
@@ -45,7 +55,12 @@
         "id": "p7-ex4",
         "type": "mcq",
         "question": "Complete: 'I always look for ______.'",
-        "options": ["sales", "books", "food", "clothes"],
+        "options": [
+          "sales",
+          "books",
+          "food",
+          "clothes"
+        ],
         "correct": 0,
         "explanation": "Mai luôn tìm kiếm khuyến mãi."
       },
@@ -53,7 +68,12 @@
         "id": "p7-ex5",
         "type": "mcq",
         "question": "Complete: 'I ______ buy expensive things.'",
-        "options": ["am never", "never", "never am", "be never"],
+        "options": [
+          "am never",
+          "never",
+          "never am",
+          "be never"
+        ],
         "correct": 1,
         "explanation": "Trạng từ tần suất đứng trước động từ thường."
       },
@@ -61,7 +81,12 @@
         "id": "p7-ex6",
         "type": "mcq",
         "question": "Complete: 'I sometimes buy things online.'",
-        "options": ["am sometimes", "sometimes", "sometimes am", "be sometimes"],
+        "options": [
+          "am sometimes",
+          "sometimes",
+          "sometimes am",
+          "be sometimes"
+        ],
         "correct": 1,
         "explanation": "Trạng từ tần suất đứng trước động từ thường."
       },
@@ -69,7 +94,12 @@
         "id": "p7-ex7",
         "type": "mcq",
         "question": "Complete: 'I rarely go to the ______.'",
-        "options": ["market", "supermarket", "mall", "store"],
+        "options": [
+          "market",
+          "supermarket",
+          "mall",
+          "store"
+        ],
         "correct": 0,
         "explanation": "Hiếm khi đi chợ."
       },
@@ -77,7 +107,12 @@
         "id": "p7-ex8",
         "type": "mcq",
         "question": "Complete: 'I always ______ on clothes before buying.'",
-        "options": ["try", "tries", "trying", "tried"],
+        "options": [
+          "try",
+          "tries",
+          "trying",
+          "tried"
+        ],
         "correct": 0,
         "explanation": "always + V."
       },
@@ -85,7 +120,12 @@
         "id": "p7-ex9",
         "type": "mcq",
         "question": "Complete: 'I usually pay by ______.'",
-        "options": ["cash", "card", "check", "money"],
+        "options": [
+          "cash",
+          "card",
+          "check",
+          "money"
+        ],
         "correct": 1,
         "explanation": "pay by card = trả bằng thẻ."
       },
@@ -93,7 +133,12 @@
         "id": "p7-ex10",
         "type": "mcq",
         "question": "Complete: 'I ______ shop around for the best price.'",
-        "options": ["am always", "always", "always am", "be always"],
+        "options": [
+          "am always",
+          "always",
+          "always am",
+          "be always"
+        ],
         "correct": 1,
         "explanation": "Trạng từ tần suất đứng trước động từ thường."
       },
@@ -127,10 +172,11 @@
       },
       {
         "id": "p7-ex15",
-        "type": "sa",
+        "type": "essay",
         "question_text": "Write a short paragraph (50-70 words) about your shopping habits. Use at least 3 adverbs of frequency.",
         "answer_guide": "Sample Answer:\n\nI usually go shopping on weekends. I always shop at the supermarket because it's convenient. I sometimes buy clothes at the shopping mall. I always look for sales before buying. I never buy expensive things. I rarely go to the market because I don't like bargaining. I sometimes shop online when I'm busy.\n\n(Word count: 56 words)\n\nKey features:\n✓ Clear introduction\n✓ Adverbs: usually, always, sometimes, never, rarely\n✓ Shopping places mentioned",
-        "explanation": "Bài viết cần sử dụng trạng từ tần suất và địa điểm mua sắm."
+        "explanation": "Bài viết cần sử dụng trạng từ tần suất và địa điểm mua sắm.",
+        "question": "Write a short paragraph (50-70 words) about your shopping habits. Use at least 3 adverbs of frequency."
       }
     ]
   }

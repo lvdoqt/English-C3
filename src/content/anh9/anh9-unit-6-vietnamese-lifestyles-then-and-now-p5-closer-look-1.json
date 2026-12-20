@@ -19,9 +19,15 @@
       {
         "type": "mcq",
         "question": "Which word has stress on the THIRD syllable?",
-        "options": ["generation", "traditional", "family", "nuclear"],
+        "options": [
+          "generation",
+          "traditional",
+          "family",
+          "nuclear"
+        ],
         "correct": 0,
-        "explanation": "generation /ˌdʒenəˈreɪʃn/ có trọng âm ở âm 3."
+        "explanation": "generation /ˌdʒenəˈreɪʃn/ có trọng âm ở âm 3.",
+        "id": "anh9-unit-6-vietnamese-lifestyles-then-and-now-p5-closer-look-1-p-1"
       }
     ]
   }

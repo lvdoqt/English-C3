@@ -191,7 +191,12 @@
             "id": "mcq1",
             "type": "mcq",
             "question": "Choose the word with different pronunciation: **br**own, **tr**ain, **br**ead, **br**other",
-            "options": ["brown", "train", "bread", "brother"],
+            "options": [
+              "brown",
+              "train",
+              "bread",
+              "brother"
+            ],
             "correct": 1,
             "explanation": "Train phát âm /tr/, các từ còn lại phát âm /br/."
           },
@@ -199,7 +204,12 @@
             "id": "mcq2",
             "type": "mcq",
             "question": "Choose the word with different stress: 'music, per'form, 'talent, 'singer",
-            "options": ["music", "perform", "talent", "singer"],
+            "options": [
+              "music",
+              "perform",
+              "talent",
+              "singer"
+            ],
             "correct": 1,
             "explanation": "Perform là động từ 2 âm tiết nên nhấn âm 2, các từ còn lại nhấn âm 1."
           },
@@ -207,7 +217,12 @@
             "id": "mcq3",
             "type": "mcq",
             "question": "In my family, my mother usually ______ the cooking.",
-            "options": ["does", "is doing", "do", "did"],
+            "options": [
+              "does",
+              "is doing",
+              "do",
+              "did"
+            ],
             "correct": 0,
             "explanation": "Thói quen ở hiện tại (usually) -> dùng hiện tại đơn."
           },
@@ -215,7 +230,12 @@
             "id": "mcq4",
             "type": "mcq",
             "question": "Be quiet! The baby ______ in the next room.",
-            "options": ["sleeps", "is sleeping", "slept", "sleep"],
+            "options": [
+              "sleeps",
+              "is sleeping",
+              "slept",
+              "sleep"
+            ],
             "correct": 1,
             "explanation": "Dấu hiệu 'Be quiet!' -> hiện tại tiếp diễn."
           },
@@ -223,7 +243,12 @@
             "id": "mcq5",
             "type": "mcq",
             "question": "We should ______ our carbon footprint to protect the environment.",
-            "options": ["increase", "reduce", "expand", "raise"],
+            "options": [
+              "increase",
+              "reduce",
+              "expand",
+              "raise"
+            ],
             "correct": 1,
             "explanation": "Reduce carbon footprint: giảm dấu chân carbon."
           },
@@ -231,7 +256,12 @@
             "id": "mcq6",
             "type": "mcq",
             "question": "The ______ cheered loudly after the performance.",
-            "options": ["audience", "composer", "judge", "participant"],
+            "options": [
+              "audience",
+              "composer",
+              "judge",
+              "participant"
+            ],
             "correct": 0,
             "explanation": "Audience: khán giả."
           },
@@ -239,7 +269,12 @@
             "id": "mcq7",
             "type": "mcq",
             "question": "A: The phone is ringing. - B: I ______ it.",
-            "options": ["will answer", "am going to answer", "answer", "answered"],
+            "options": [
+              "will answer",
+              "am going to answer",
+              "answer",
+              "answered"
+            ],
             "correct": 0,
             "explanation": "Quyết định tức thì -> dùng 'will'."
           },
@@ -247,7 +282,12 @@
             "id": "mcq8",
             "type": "mcq",
             "question": "Look at those dark clouds! It ______ soon.",
-            "options": ["will rain", "is going to rain", "rains", "rained"],
+            "options": [
+              "will rain",
+              "is going to rain",
+              "rains",
+              "rained"
+            ],
             "correct": 1,
             "explanation": "Dự đoán có căn cứ (dark clouds) -> dùng 'be going to'."
           },
@@ -255,7 +295,12 @@
             "id": "mcq9",
             "type": "mcq",
             "question": "She decided ______ for the singing contest.",
-            "options": ["apply", "to apply", "applying", "applied"],
+            "options": [
+              "apply",
+              "to apply",
+              "applying",
+              "applied"
+            ],
             "correct": 1,
             "explanation": "Decide + to-V: quyết định làm gì."
           },
@@ -263,7 +308,12 @@
             "id": "mcq10",
             "type": "mcq",
             "question": "My parents let me ______ to the concert.",
-            "options": ["go", "to go", "going", "went"],
+            "options": [
+              "go",
+              "to go",
+              "going",
+              "went"
+            ],
             "correct": 0,
             "explanation": "Let + O + V(bare): để cho ai làm gì."
           },
@@ -271,7 +321,12 @@
             "id": "mcq11",
             "type": "mcq",
             "question": "Sharing housework strengthens the ______ between family members.",
-            "options": ["bonds", "views", "chores", "routines"],
+            "options": [
+              "bonds",
+              "views",
+              "chores",
+              "routines"
+            ],
             "correct": 0,
             "explanation": "Strengthen bonds: củng cố sự gắn kết."
           },
@@ -279,7 +334,12 @@
             "id": "mcq12",
             "type": "mcq",
             "question": "The environment ______ by human activities.",
-            "options": ["pollutes", "is polluted", "polluted", "polluting"],
+            "options": [
+              "pollutes",
+              "is polluted",
+              "polluted",
+              "polluting"
+            ],
             "correct": 1,
             "explanation": "Câu bị động ở hiện tại đơn: S + is/are + V3/ed."
           },
@@ -287,7 +347,12 @@
             "id": "mcq13",
             "type": "mcq",
             "question": "I love rock music, ______ my sister prefers classical music.",
-            "options": ["and", "or", "but", "so"],
+            "options": [
+              "and",
+              "or",
+              "but",
+              "so"
+            ],
             "correct": 2,
             "explanation": "Dùng 'but' để chỉ sự đối lập."
           },
@@ -295,7 +360,12 @@
             "id": "mcq14",
             "type": "mcq",
             "question": "We need to buy some ______ for this week.",
-            "options": ["groceries", "rubbish", "laundry", "furniture"],
+            "options": [
+              "groceries",
+              "rubbish",
+              "laundry",
+              "furniture"
+            ],
             "correct": 0,
             "explanation": "Groceries: thực phẩm và tạp hóa."
           },
@@ -303,49 +373,74 @@
             "id": "mcq15",
             "type": "mcq",
             "question": "More trees ______ in the park next month.",
-            "options": ["will plant", "will be planted", "are planted", "plant"],
+            "options": [
+              "will plant",
+              "will be planted",
+              "are planted",
+              "plant"
+            ],
             "correct": 1,
             "explanation": "Câu bị động ở tương lai: S + will be + V3/ed."
           },
           {
             "id": "msq1",
-            "type": "msq",
+            "type": "mcq",
             "question_text": "Present Simple is used for habits and routines.",
-            "options": ["True", "False"],
+            "options": [
+              "True",
+              "False"
+            ],
             "correct": 0,
-            "explanation": "Đúng. Hiện tại đơn dùng để diễn tả thói quen và hoạt động thường xuyên."
+            "explanation": "Đúng. Hiện tại đơn dùng để diễn tả thói quen và hoạt động thường xuyên.",
+            "question": "Present Simple is used for habits and routines."
           },
           {
             "id": "msq2",
-            "type": "msq",
+            "type": "mcq",
             "question_text": "We use 'will' for decisions made at the moment of speaking.",
-            "options": ["True", "False"],
+            "options": [
+              "True",
+              "False"
+            ],
             "correct": 0,
-            "explanation": "Đúng. 'Will' dùng cho quyết định tức thì tại thời điểm nói."
+            "explanation": "Đúng. 'Will' dùng cho quyết định tức thì tại thời điểm nói.",
+            "question": "We use 'will' for decisions made at the moment of speaking."
           },
           {
             "id": "msq3",
-            "type": "msq",
+            "type": "mcq",
             "question_text": "Passive voice structure is: S + be + V-ing.",
-            "options": ["True", "False"],
+            "options": [
+              "True",
+              "False"
+            ],
             "correct": 1,
-            "explanation": "Sai. Cấu trúc bị động là: S + be + V3/ed, không phải V-ing."
+            "explanation": "Sai. Cấu trúc bị động là: S + be + V3/ed, không phải V-ing.",
+            "question": "Passive voice structure is: S + be + V-ing."
           },
           {
             "id": "msq4",
-            "type": "msq",
+            "type": "mcq",
             "question_text": "Compound sentences use conjunctions like 'and', 'but', 'or', 'so'.",
-            "options": ["True", "False"],
+            "options": [
+              "True",
+              "False"
+            ],
             "correct": 0,
-            "explanation": "Đúng. Câu ghép sử dụng các liên từ như 'and', 'but', 'or', 'so'."
+            "explanation": "Đúng. Câu ghép sử dụng các liên từ như 'and', 'but', 'or', 'so'.",
+            "question": "Compound sentences use conjunctions like 'and', 'but', 'or', 'so'."
           },
           {
             "id": "msq5",
-            "type": "msq",
+            "type": "mcq",
             "question_text": "After 'let' and 'make', we use to-infinitive.",
-            "options": ["True", "False"],
+            "options": [
+              "True",
+              "False"
+            ],
             "correct": 1,
-            "explanation": "Sai. Sau 'let' và 'make' dùng bare infinitive (không có 'to')."
+            "explanation": "Sai. Sau 'let' và 'make' dùng bare infinitive (không có 'to').",
+            "question": "After 'let' and 'make', we use to-infinitive."
           },
           {
             "id": "sa1",

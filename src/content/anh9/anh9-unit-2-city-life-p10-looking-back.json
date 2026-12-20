@@ -19,72 +19,132 @@
       {
         "type": "mcq",
         "question": "The _____ the city, the more crowded it becomes.",
-        "options": ["big", "bigger", "biggest", "more big"],
+        "options": [
+          "big",
+          "bigger",
+          "biggest",
+          "more big"
+        ],
         "correct": 1,
-        "explanation": "big → bigger (so sánh kép)."
+        "explanation": "big → bigger (so sánh kép).",
+        "id": "anh9-unit-2-city-life-p10-looking-back-p-1"
       },
       {
         "type": "mcq",
         "question": "Which is a phrasal verb meaning 'giải quyết'?",
-        "options": ["deal with", "get around", "grow up", "come back"],
+        "options": [
+          "deal with",
+          "get around",
+          "grow up",
+          "come back"
+        ],
         "correct": 0,
-        "explanation": "deal with = giải quyết."
+        "explanation": "deal with = giải quyết.",
+        "id": "anh9-unit-2-city-life-p10-looking-back-p-2"
       },
       {
         "type": "mcq",
         "question": "A _____ is a very tall building in a city.",
-        "options": ["skyscraper", "metro", "suburb", "facility"],
+        "options": [
+          "skyscraper",
+          "metro",
+          "suburb",
+          "facility"
+        ],
         "correct": 0,
-        "explanation": "skyscraper = nhà chọc trời."
+        "explanation": "skyscraper = nhà chọc trời.",
+        "id": "anh9-unit-2-city-life-p10-looking-back-p-3"
       },
       {
         "type": "mcq",
         "question": "The more you practise English, the _____ you speak.",
-        "options": ["good", "better", "best", "well"],
+        "options": [
+          "good",
+          "better",
+          "best",
+          "well"
+        ],
         "correct": 1,
-        "explanation": "good → better (bất quy tắc)."
+        "explanation": "good → better (bất quy tắc).",
+        "id": "anh9-unit-2-city-life-p10-looking-back-p-4"
       },
       {
         "type": "mcq",
         "question": "What does 'high cost of living' mean?",
-        "options": ["chi phí sinh hoạt cao", "ô nhiễm không khí", "kẹt xe", "tội phạm"],
+        "options": [
+          "chi phí sinh hoạt cao",
+          "ô nhiễm không khí",
+          "kẹt xe",
+          "tội phạm"
+        ],
         "correct": 0,
-        "explanation": "high cost of living = chi phí sinh hoạt cao."
+        "explanation": "high cost of living = chi phí sinh hoạt cao.",
+        "id": "anh9-unit-2-city-life-p10-looking-back-p-5"
       },
       {
         "type": "mcq",
         "question": "The phrasal verb 'take over' means _____.",
-        "options": ["tiếp quản", "cất cánh", "thành lập", "hết"],
+        "options": [
+          "tiếp quản",
+          "cất cánh",
+          "thành lập",
+          "hết"
+        ],
         "correct": 0,
-        "explanation": "take over = tiếp quản."
+        "explanation": "take over = tiếp quản.",
+        "id": "anh9-unit-2-city-life-p10-looking-back-p-6"
       },
       {
         "type": "mcq",
         "question": "Which is a city advantage?",
-        "options": ["traffic jam", "good education", "air pollution", "crime"],
+        "options": [
+          "traffic jam",
+          "good education",
+          "air pollution",
+          "crime"
+        ],
         "correct": 1,
-        "explanation": "Good education is an advantage of city life."
+        "explanation": "Good education is an advantage of city life.",
+        "id": "anh9-unit-2-city-life-p10-looking-back-p-7"
       },
       {
         "type": "mcq",
         "question": "The more I learn, the _____ I know.",
-        "options": ["more", "much", "many", "most"],
+        "options": [
+          "more",
+          "much",
+          "many",
+          "most"
+        ],
         "correct": 0,
-        "explanation": "The more I learn, the more I know."
+        "explanation": "The more I learn, the more I know.",
+        "id": "anh9-unit-2-city-life-p10-looking-back-p-8"
       },
       {
         "type": "mcq",
         "question": "Which word means 'phương tiện công cộng'?",
-        "options": ["traffic jam", "public transport", "skyscraper", "entertainment"],
+        "options": [
+          "traffic jam",
+          "public transport",
+          "skyscraper",
+          "entertainment"
+        ],
         "correct": 1,
-        "explanation": "public transport = phương tiện công cộng."
+        "explanation": "public transport = phương tiện công cộng.",
+        "id": "anh9-unit-2-city-life-p10-looking-back-p-9"
       },
       {
         "type": "mcq",
         "question": "The more we recycle, the _____ waste we produce.",
-        "options": ["more", "less", "many", "fewer"],
+        "options": [
+          "more",
+          "less",
+          "many",
+          "fewer"
+        ],
         "correct": 1,
-        "explanation": "less waste (less + danh từ không đếm được)."
+        "explanation": "less waste (less + danh từ không đếm được).",
+        "id": "anh9-unit-2-city-life-p10-looking-back-p-10"
       },
       {
         "type": "matching",
@@ -123,7 +183,8 @@
             "right": "tiếp quản"
           }
         ],
-        "explanation": "Ghép đúng nghĩa của từng cụm động từ đã học."
+        "explanation": "Ghép đúng nghĩa của từng cụm động từ đã học.",
+        "id": "anh9-unit-2-city-life-p10-looking-back-p-11"
       }
     ],
     "exercises": [

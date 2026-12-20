@@ -15,145 +15,170 @@
       {
         "type": "reading",
         "title": "Reading Comprehension Task",
-        "text": "English has become the most widely spoken language in the world. Today, more than 1.5 billion people speak English either as a first, second, or official language. In countries like Singapore, India, and Nigeria, English serves as a bridge for business and education. Different varieties of English have developed over time, including American English, British English, Australian English, and Singlish. Learning World Englishes helps students appreciate cultural diversity and communicate effectively across international borders."
+        "text": "English has become the most widely spoken language in the world. Today, more than 1.5 billion people speak English either as a first, second, or official language. In countries like Singapore, India, and Nigeria, English serves as a bridge for business and education. Different varieties of English have developed over time, including American English, British English, Australian English, and Singlish. Learning World Englishes helps students appreciate cultural diversity and communicate effectively across international borders.",
+        "id": "anh9-unit-9-world-englishes-p8-skills-1-p-1"
       },
       {
-        "q": "What is a language spoken as a native language by a person called?",
-        "opts": [
+        "type": "mcq",
+        "question": "What is a language spoken as a native language by a person called?",
+        "options": [
           "second language",
           "mother tongue",
           "foreign language",
           "accent"
         ],
-        "c": 1,
-        "exp": "mother tongue = tiếng mẹ đẻ."
+        "correct": 1,
+        "explanation": "mother tongue = tiếng mẹ đẻ.",
+        "id": "anh9-unit-9-world-englishes-p8-skills-1-p-2"
       },
       {
-        "q": "A person who can speak two languages fluently is _____.",
-        "opts": [
+        "type": "mcq",
+        "question": "A person who can speak two languages fluently is _____.",
+        "options": [
           "monolingual",
           "bilingual",
           "trilingual",
           "accented"
         ],
-        "c": 1,
-        "exp": "bilingual = song ngữ."
+        "correct": 1,
+        "explanation": "bilingual = song ngữ.",
+        "id": "anh9-unit-9-world-englishes-p8-skills-1-p-3"
       },
       {
-        "q": "The accent _____ he speaks with sounds like Australian English.",
-        "opts": [
+        "type": "mcq",
+        "question": "The accent _____ he speaks with sounds like Australian English.",
+        "options": [
           "which",
           "who",
           "whom",
           "whose"
         ],
-        "c": 0,
-        "exp": "Mệnh đề quan hệ chỉ vật (accent) ➜ dùng 'which'."
+        "correct": 0,
+        "explanation": "Mệnh đề quan hệ chỉ vật (accent) ➜ dùng 'which'.",
+        "id": "anh9-unit-9-world-englishes-p8-skills-1-p-4"
       },
       {
-        "q": "Children often _____ new words naturally while playing with foreign friends.",
-        "opts": [
+        "type": "mcq",
+        "question": "Children often _____ new words naturally while playing with foreign friends.",
+        "options": [
           "pick up",
           "look for",
           "stay up",
           "break down"
         ],
-        "c": 0,
-        "exp": "pick up = học lỏm, tiếp thu tự nhiên."
+        "correct": 0,
+        "explanation": "pick up = học lỏm, tiếp thu tự nhiên.",
+        "id": "anh9-unit-9-world-englishes-p8-skills-1-p-5"
       },
       {
-        "q": "English is an _____ language in India and Singapore.",
-        "opts": [
+        "type": "mcq",
+        "question": "English is an _____ language in India and Singapore.",
+        "options": [
           "official",
           "informal",
           "unofficial",
           "ancient"
         ],
-        "c": 0,
-        "exp": "official language = ngôn ngữ chính thức."
+        "correct": 0,
+        "explanation": "official language = ngôn ngữ chính thức.",
+        "id": "anh9-unit-9-world-englishes-p8-skills-1-p-6"
       },
       {
-        "q": "She has a very clear American _____.",
-        "opts": [
+        "type": "mcq",
+        "question": "She has a very clear American _____.",
+        "options": [
           "accent",
           "canyon",
           "thatched",
           "counsellor"
         ],
-        "c": 0,
-        "exp": "accent = giọng điệu."
+        "correct": 0,
+        "explanation": "accent = giọng điệu.",
+        "id": "anh9-unit-9-world-englishes-p8-skills-1-p-7"
       },
       {
-        "q": "The country _____ English is spoken as a first language includes the UK.",
-        "opts": [
+        "type": "mcq",
+        "question": "The country _____ English is spoken as a first language includes the UK.",
+        "options": [
           "where",
           "who",
           "which",
           "whose"
         ],
-        "c": 0,
-        "exp": "Trạng từ quan hệ chỉ nơi chốn (The country) ➜ dùng 'where'."
+        "correct": 0,
+        "explanation": "Trạng từ quan hệ chỉ nơi chốn (The country) ➜ dùng 'where'.",
+        "id": "anh9-unit-9-world-englishes-p8-skills-1-p-8"
       },
       {
-        "q": "He speaks English so _____ that everyone thinks he is a native speaker.",
-        "opts": [
+        "type": "mcq",
+        "question": "He speaks English so _____ that everyone thinks he is a native speaker.",
+        "options": [
           "fluently",
           "badly",
           "slowly",
           "hardly"
         ],
-        "c": 0,
-        "exp": "fluently = trôi chảy."
+        "correct": 0,
+        "explanation": "fluently = trôi chảy.",
+        "id": "anh9-unit-9-world-englishes-p8-skills-1-p-9"
       },
       {
-        "q": "There are many different _____ of English around the world.",
-        "opts": [
+        "type": "mcq",
+        "question": "There are many different _____ of English around the world.",
+        "options": [
           "varieties",
           "obstacles",
           "priorities",
           "trams"
         ],
-        "c": 0,
-        "exp": "varieties = các biến thể."
+        "correct": 0,
+        "explanation": "varieties = các biến thể.",
+        "id": "anh9-unit-9-world-englishes-p8-skills-1-p-10"
       },
       {
-        "q": "The teacher _____ teaches us English is from Canada.",
-        "opts": [
+        "type": "mcq",
+        "question": "The teacher _____ teaches us English is from Canada.",
+        "options": [
           "who",
           "which",
           "where",
           "whose"
         ],
-        "c": 0,
-        "exp": "who thay cho người làm chủ ngữ (The teacher)."
+        "correct": 0,
+        "explanation": "who thay cho người làm chủ ngữ (The teacher).",
+        "id": "anh9-unit-9-world-englishes-p8-skills-1-p-11"
       },
       {
-        "q": "Which of the following are varieties of English? (Select 2 correct answers)",
-        "opts": [
+        "type": "msq",
+        "question": "Which of the following are varieties of English? (Select 2 correct answers)",
+        "options": [
           "British English",
           "Spanish",
           "American English",
           "Japanese"
         ],
-        "c": [
+        "correct": [
           0,
           2
         ],
-        "exp": "British English và American English là 2 biến thể tiếng Anh."
+        "explanation": "British English và American English là 2 biến thể tiếng Anh.",
+        "id": "anh9-unit-9-world-englishes-p8-skills-1-p-12"
       },
       {
-        "q": "Which relative pronouns can be used for people? (Select 2 correct answers)",
-        "opts": [
+        "type": "msq",
+        "question": "Which relative pronouns can be used for people? (Select 2 correct answers)",
+        "options": [
           "who",
           "which",
           "that",
           "where"
         ],
-        "c": [
+        "correct": [
           0,
           2
         ],
-        "exp": "Who và That có thể dùng thay thế cho người."
+        "explanation": "Who và That có thể dùng thay thế cho người.",
+        "id": "anh9-unit-9-world-englishes-p8-skills-1-p-13"
       },
       {
         "type": "matching",
@@ -180,19 +205,32 @@
             "right": "học lỏm tự nhiên"
           }
         ],
-        "explanation": "Ghép đúng cặp từ vựng theo chủ đề bài học."
+        "explanation": "Ghép đúng cặp từ vựng theo chủ đề bài học.",
+        "id": "anh9-unit-9-world-englishes-p8-skills-1-p-14"
       },
       {
-        "type": "fill_in_blank",
-        "question": "She speaks English with an Australian _____. (accent/mother)",
-        "answer": "accent",
-        "explanation": "Australian accent = giọng Anh-Úc."
+        "type": "fib",
+        "question_text": "Điền từ thích hợp vào chỗ trống:",
+        "sentences": [
+          "She speaks English with an Australian {0}. (accent/mother)"
+        ],
+        "blanks": [
+          "accent"
+        ],
+        "explanation": "Australian accent = giọng Anh-Úc.",
+        "id": "anh9-unit-9-world-englishes-p8-skills-1-p-15"
       },
       {
-        "type": "fill_in_blank",
-        "question": "Vietnamese is my _____ tongue. (mother/official)",
-        "answer": "mother",
-        "explanation": "mother tongue = tiếng mẹ đẻ."
+        "type": "fib",
+        "question_text": "Điền từ thích hợp vào chỗ trống:",
+        "sentences": [
+          "Vietnamese is my {0} tongue. (mother/official)"
+        ],
+        "blanks": [
+          "mother"
+        ],
+        "explanation": "mother tongue = tiếng mẹ đẻ.",
+        "id": "anh9-unit-9-world-englishes-p8-skills-1-p-16"
       }
     ]
   }

@@ -19,23 +19,41 @@
       {
         "type": "mcq",
         "question": "The man _____ showed us the way to the bus station was very helpful.",
-        "options": ["who", "which", "where", "whose"],
+        "options": [
+          "who",
+          "which",
+          "where",
+          "whose"
+        ],
         "correct": 0,
-        "explanation": "Chỉ người (the man) làm chủ ngữ ➜ dùng 'who'."
+        "explanation": "Chỉ người (the man) làm chủ ngữ ➜ dùng 'who'.",
+        "id": "anh9-unit-8-tourism-p3-grammar-p-1"
       },
       {
         "type": "mcq",
         "question": "This is the resort _____ we spent our summer holiday last year.",
-        "options": ["where", "who", "which", "whose"],
+        "options": [
+          "where",
+          "who",
+          "which",
+          "whose"
+        ],
         "correct": 0,
-        "explanation": "Chỉ nơi chốn (the resort) ➜ dùng 'where'."
+        "explanation": "Chỉ nơi chốn (the resort) ➜ dùng 'where'.",
+        "id": "anh9-unit-8-tourism-p3-grammar-p-2"
       },
       {
         "type": "mcq",
         "question": "The eco-tour _____ we booked last week was amazing.",
-        "options": ["which", "who", "where", "whose"],
+        "options": [
+          "which",
+          "who",
+          "where",
+          "whose"
+        ],
         "correct": 0,
-        "explanation": "Chỉ vật/sự việc (the eco-tour) ➜ dùng 'which'."
+        "explanation": "Chỉ vật/sự việc (the eco-tour) ➜ dùng 'which'.",
+        "id": "anh9-unit-8-tourism-p3-grammar-p-3"
       }
     ]
   }

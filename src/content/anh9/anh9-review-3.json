@@ -192,7 +192,8 @@
                 "correct": 0,
                 "explanation": "Đoạn văn nêu: 'tour guides who are fluent in English can easily communicate with visitors from different countries.'"
               }
-            ]
+            ],
+            "text": "Tourism and global communication have transformed how people explore natural wonders and learn languages. Ha Long Bay, which was recognized by UNESCO in 1994, attracts millions of international tourists every year. Tourists who visit the bay often take package tours managed by local travel agents. Because English is spoken as a global language by over 1.5 billion people, tour guides who are fluent in English can easily communicate with visitors from different countries, promoting both sustainable tourism and cultural understanding."
           },
           {
             "question": "\"Do you want to see the waterfall?\" ➜ The guide asked us _____.",
@@ -204,7 +205,8 @@
             ],
             "correct": 0,
             "explanation": "Reported Yes/No: if we wanted.",
-            "id": "anh9-review-3-mcq-1"
+            "id": "anh9-review-3-mcq-1",
+            "type": "mcq"
           },
           {
             "question": "The resort _____ we spent our vacation had a breathtaking sea view.",
@@ -216,7 +218,8 @@
             ],
             "correct": 0,
             "explanation": "Chỉ nơi chốn: where.",
-            "id": "anh9-review-3-mcq-2"
+            "id": "anh9-review-3-mcq-2",
+            "type": "mcq"
           },
           {
             "question": "We booked a 5-day _____ tour to explore Phong Nha Cave.",
@@ -228,7 +231,8 @@
             ],
             "correct": 0,
             "explanation": "package tour = tour trọn gói.",
-            "id": "anh9-review-3-mcq-3"
+            "id": "anh9-review-3-mcq-3",
+            "type": "mcq"
           },
           {
             "question": "English is an _____ language in Singapore and India.",
@@ -240,7 +244,8 @@
             ],
             "correct": 0,
             "explanation": "official language = ngôn ngữ chính thức.",
-            "id": "anh9-review-3-mcq-4"
+            "id": "anh9-review-3-mcq-4",
+            "type": "mcq"
           },
           {
             "question": "The tourist _____ luggage was lost called the hotel receptionist.",
@@ -252,7 +257,8 @@
             ],
             "correct": 0,
             "explanation": "Chỉ sở hữu: whose.",
-            "id": "anh9-review-3-mcq-5"
+            "id": "anh9-review-3-mcq-5",
+            "type": "mcq"
           },
           {
             "question": "Nam asked me if I _____ visited Mount Everest before.",
@@ -264,7 +270,8 @@
             ],
             "correct": 0,
             "explanation": "Past Perfect: had visited.",
-            "id": "anh9-review-3-mcq-6"
+            "id": "anh9-review-3-mcq-6",
+            "type": "mcq"
           },
           {
             "question": "The woman _____ recommended this eco-tour is a travel blogger.",
@@ -276,7 +283,8 @@
             ],
             "correct": 0,
             "explanation": "who thay cho người.",
-            "id": "anh9-review-3-mcq-7"
+            "id": "anh9-review-3-mcq-7",
+            "type": "mcq"
           },
           {
             "question": "He speaks English with an Australian _____.",
@@ -288,7 +296,8 @@
             ],
             "correct": 0,
             "explanation": "accent = giọng điệu.",
-            "id": "anh9-review-3-mcq-8"
+            "id": "anh9-review-3-mcq-8",
+            "type": "mcq"
           },
           {
             "question": "We bought souvenirs at the local _____ shop near the harbour.",
@@ -300,7 +309,8 @@
             ],
             "correct": 0,
             "explanation": "souvenir shop.",
-            "id": "anh9-review-3-mcq-9"
+            "id": "anh9-review-3-mcq-9",
+            "type": "mcq"
           },
           {
             "question": "She is _____ in both Vietnamese and English.",
@@ -312,7 +322,8 @@
             ],
             "correct": 0,
             "explanation": "bilingual = song ngữ.",
-            "id": "anh9-review-3-mcq-10"
+            "id": "anh9-review-3-mcq-10",
+            "type": "mcq"
           },
           {
             "type": "msq",

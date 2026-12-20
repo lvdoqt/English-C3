@@ -29,7 +29,12 @@
         "id": "p7-ex2",
         "type": "mcq",
         "question": "Complete: 'I ______ sleeping when the earthquake happened.'",
-        "options": ["was", "were", "am", "is"],
+        "options": [
+          "was",
+          "were",
+          "am",
+          "is"
+        ],
         "correct": 0,
         "explanation": "I + was + V-ing."
       },
@@ -37,7 +42,12 @@
         "id": "p7-ex3",
         "type": "mcq",
         "question": "Complete: 'The house was ______.'",
-        "options": ["shake", "shaking", "shook", "shaken"],
+        "options": [
+          "shake",
+          "shaking",
+          "shook",
+          "shaken"
+        ],
         "correct": 1,
         "explanation": "was + V-ing."
       },
@@ -45,7 +55,12 @@
         "id": "p7-ex4",
         "type": "mcq",
         "question": "Complete: 'I was very ______.'",
-        "options": ["scared", "happy", "excited", "bored"],
+        "options": [
+          "scared",
+          "happy",
+          "excited",
+          "bored"
+        ],
         "correct": 0,
         "explanation": "scared = sợ hãi."
       },
@@ -53,7 +68,12 @@
         "id": "p7-ex5",
         "type": "mcq",
         "question": "Complete: 'She ______ watching TV when it happened.'",
-        "options": ["was", "were", "is", "are"],
+        "options": [
+          "was",
+          "were",
+          "is",
+          "are"
+        ],
         "correct": 0,
         "explanation": "She + was + V-ing."
       },
@@ -61,7 +81,12 @@
         "id": "p7-ex6",
         "type": "mcq",
         "question": "Complete: 'We should prepare an ______ kit.'",
-        "options": ["emergency", "urgency", "important", "necessary"],
+        "options": [
+          "emergency",
+          "urgency",
+          "important",
+          "necessary"
+        ],
         "correct": 0,
         "explanation": "emergency kit = bộ dụng cụ khẩn cấp."
       },
@@ -69,7 +94,12 @@
         "id": "p7-ex7",
         "type": "mcq",
         "question": "Complete: 'They ______ playing when the storm started.'",
-        "options": ["was", "were", "are", "is"],
+        "options": [
+          "was",
+          "were",
+          "are",
+          "is"
+        ],
         "correct": 1,
         "explanation": "They + were + V-ing."
       },
@@ -77,7 +107,12 @@
         "id": "p7-ex8",
         "type": "mcq",
         "question": "Complete: 'I ______ not feel the earthquake at first.'",
-        "options": ["was", "were", "did", "does"],
+        "options": [
+          "was",
+          "were",
+          "did",
+          "does"
+        ],
         "correct": 0,
         "explanation": "was not + V-ing."
       },
@@ -85,7 +120,12 @@
         "id": "p7-ex9",
         "type": "mcq",
         "question": "Complete: 'The earthquake happened ______.'",
-        "options": ["yesterday", "tomorrow", "next week", "next month"],
+        "options": [
+          "yesterday",
+          "tomorrow",
+          "next week",
+          "next month"
+        ],
         "correct": 0,
         "explanation": "Động đất xảy ra hôm qua."
       },
@@ -93,7 +133,12 @@
         "id": "p7-ex10",
         "type": "mcq",
         "question": "Complete: 'I learned to ______ for disasters.'",
-        "options": ["prepare", "prepares", "preparing", "prepared"],
+        "options": [
+          "prepare",
+          "prepares",
+          "preparing",
+          "prepared"
+        ],
         "correct": 0,
         "explanation": "learn to + V."
       },
@@ -127,10 +172,11 @@
       },
       {
         "id": "p7-ex15",
-        "type": "sa",
+        "type": "essay",
         "question_text": "Write a short paragraph (50-70 words) about a natural disaster experience. Use past continuous tense.",
         "answer_guide": "Sample Answer:\n\nYesterday, there was a big earthquake in my city. I was sleeping when it happened. My house was shaking. I was very scared. My sister was watching TV when the earthquake started. She was also scared. We decided to prepare an emergency kit today. I learned that we should always be prepared for natural disasters.\n\n(Word count: 62 words)\n\nKey features:\n✓ Clear introduction with time\n✓ Past continuous tense: was sleeping, was shaking, was watching\n✓ Feelings and lesson learned",
-        "explanation": "Bài viết cần sử dụng thì quá khứ tiếp diễn và mô tả trải nghiệm."
+        "explanation": "Bài viết cần sử dụng thì quá khứ tiếp diễn và mô tả trải nghiệm.",
+        "question": "Write a short paragraph (50-70 words) about a natural disaster experience. Use past continuous tense."
       }
     ]
   }

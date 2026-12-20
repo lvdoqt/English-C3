@@ -15,23 +15,41 @@
       {
         "type": "mcq",
         "question": "Life in the past was hard because people had to rely mostly on manual and _____ work.",
-        "options": ["physical", "mental", "digital", "automatic"],
+        "options": [
+          "physical",
+          "mental",
+          "digital",
+          "automatic"
+        ],
         "correct": 0,
-        "explanation": "physical work = lao động chân tay."
+        "explanation": "physical work = lao động chân tay.",
+        "id": "anh9-unit-4-remembering-the-past-p2-vocab-practice-p-1"
       },
       {
         "type": "mcq",
         "question": "The historic town was recognized as a National Cultural _____ site.",
-        "options": ["Heritage", "Nutrient", "Priority", "Counsellor"],
+        "options": [
+          "Heritage",
+          "Nutrient",
+          "Priority",
+          "Counsellor"
+        ],
         "correct": 0,
-        "explanation": "Cultural Heritage = Di sản văn hóa."
+        "explanation": "Cultural Heritage = Di sản văn hóa.",
+        "id": "anh9-unit-4-remembering-the-past-p2-vocab-practice-p-2"
       },
       {
         "type": "mcq",
         "question": "My grandfather keeps many fond _____ of his youth in the countryside.",
-        "options": ["memories", "anxieties", "delays", "priorities"],
+        "options": [
+          "memories",
+          "anxieties",
+          "delays",
+          "priorities"
+        ],
         "correct": 0,
-        "explanation": "fond memories = những kỷ niệm đẹp."
+        "explanation": "fond memories = những kỷ niệm đẹp.",
+        "id": "anh9-unit-4-remembering-the-past-p2-vocab-practice-p-3"
       }
     ]
   }

@@ -1,0 +1,120 @@
+---
+import Layout from '@/layouts/Layout.astro';
+import { getAllExams, type ExamSet } from '@/lib/exams';
+
+export async function getStaticPaths() {
+  const base = import.meta.env.BASE_URL;
+  const exams = getAllExams(base);
+  return exams.map(exam => ({
+    params: { examId: exam.id },
+    props: { exam },
+  }));
+}
+
+const { exam } = Astro.props as { exam: ExamSet };
+const base = import.meta.env.BASE_URL;
+const safeJson = JSON.stringify(exam).replace(/<\/script/gi, '<\\/script');
+const uniqueSkills = Array.from(new Set(exam.questions.map(q => q.skill)));
+---
+
+<Layout title={`${exam.title} — Luyện Thi Tiếng Anh`} description={exam.description}>
+  <section class="bg-gradient-to-r from-violet-700 via-indigo-700 to-blue-600 text-white pt-28 pb-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <a href={`${base}luyen-thi`} class="inline-flex items-center text-sm text-white/85 hover:text-white mb-4">
+        ← Quay lại Phòng Luyện Thi
+      </a>
+      <h1 class="text-2xl sm:text-4xl font-display font-black mb-2">{exam.title}</h1>
+      <p class="text-white/85 text-sm sm:text-base max-w-3xl">{exam.subtitle}</p>
+    </div>
+  </section>
+
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+    <!-- Pre-start banner -->
+    <div id="exam-start-banner" class="max-w-2xl mx-auto bg-white dark:bg-gray-800 rounded-3xl border border-gray-200 dark:border-gray-700 shadow-lg p-8 text-center space-y-5">
+      <div class="text-5xl">⏱️</div>
+      <h2 class="text-2xl font-display font-bold text-gray-900 dark:text-gray-100">Sẵn sàng làm bài?</h2>
+      <p class="text-sm text-gray-600 dark:text-gray-400 leading-relaxed">{exam.description}</p>
+      <div class="grid grid-cols-3 gap-3 text-center">
+        <div class="p-3 rounded-xl bg-blue-50 dark:bg-blue-900/30">
+          <div class="text-xl font-black text-blue-700 dark:text-blue-300">{exam.questions.length}</div>
+          <div class="text-xs text-gray-500 dark:text-gray-400">Câu hỏi</div>
+        </div>
+        <div class="p-3 rounded-xl bg-indigo-50 dark:bg-indigo-900/30">
+          <div class="text-xl font-black text-indigo-700 dark:text-indigo-300">{exam.durationMinutes}p</div>
+          <div class="text-xs text-gray-500 dark:text-gray-400">Thời gian</div>
+        </div>
+        <div class="p-3 rounded-xl bg-emerald-50 dark:bg-emerald-900/30">
+          <div class="text-xl font-black text-emerald-700 dark:text-emerald-300">10</div>
+          <div class="text-xs text-gray-500 dark:text-gray-400">Thang điểm</div>
+        </div>
+      </div>
+      <div class="flex flex-wrap justify-center gap-1.5">
+        {uniqueSkills.map(skill => (
+          <span class="px-2.5 py-1 rounded-full text-xs font-semibold bg-gray-100 dark:bg-gray-700 text-gray-700 dark:text-gray-300">{skill}</span>
+        ))}
+      </div>
+      <button
+        id="exam-start-btn"
+        type="button"
+        class="px-8 py-4 rounded-2xl bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-700 hover:to-indigo-700 text-white font-bold text-base shadow-lg cursor-pointer transition-transform hover:scale-105"
+      >
+        🚀 Bắt đầu tính giờ &amp; Làm bài
+      </button>
+    </div>
+
+    <!-- Active Exam Workspace -->
+    <div id="exam-workspace" class="hidden space-y-6">
+      <div id="exam-results" class="hidden"></div>
+
+      <div class="flex flex-col lg:flex-row gap-6 items-start">
+        <div id="exam-questions" class="flex-1 min-w-0 w-full space-y-5"></div>
+
+        <!-- Sticky Navigator -->
+        <aside class="w-full lg:w-72 flex-shrink-0 lg:sticky lg:top-24">
+          <div class="bg-white dark:bg-gray-800 rounded-2xl border border-gray-200 dark:border-gray-700 shadow-sm p-5 space-y-4">
+            <div class="text-center pb-3 border-b border-gray-100 dark:border-gray-700">
+              <p class="text-xs font-semibold uppercase tracking-wider text-gray-500 dark:text-gray-400">Thời gian còn lại</p>
+              <p id="exam-timer" class="text-3xl font-mono font-black text-blue-600 dark:text-blue-400 mt-1">00:00</p>
+              <p id="exam-answered-count" class="text-xs text-gray-500 dark:text-gray-400 mt-1">0/{exam.questions.length} câu đã làm</p>
+            </div>
+
+            <div id="exam-nav-grid" class="grid grid-cols-6 sm:grid-cols-10 lg:grid-cols-5 gap-2"></div>
+
+            <div class="flex flex-wrap gap-2 text-[11px] text-gray-500 dark:text-gray-400 pt-2 border-t border-gray-100 dark:border-gray-700">
+              <span>⬜ Chưa làm</span>
+              <span>🟦 Đã làm</span>
+              <span>🟨 Đánh dấu</span>
+            </div>
+
+            <div class="space-y-2 pt-2">
+              <button
+                id="exam-submit-btn"
+                type="button"
+                class="w-full py-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm shadow cursor-pointer transition-colors"
+              >
+                ✅ Nộp bài &amp; Chấm điểm
+              </button>
+              <button
+                id="exam-pause-btn"
+                type="button"
+                class="w-full py-2.5 rounded-xl bg-gray-100 dark:bg-gray-700 text-gray-700 dark:text-gray-200 hover:bg-gray-200 font-semibold text-xs cursor-pointer transition-colors"
+              >
+                ⏸ Tạm dừng
+              </button>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </div>
+
+  <script type="application/json" id="exam-data" set:html={safeJson}></script>
+  <script>
+    import { initExamEngine } from '@/lib/exam-engine';
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', initExamEngine);
+    } else {
+      initExamEngine();
+    }
+  </script>
+</Layout>

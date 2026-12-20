@@ -19,9 +19,15 @@
       {
         "type": "mcq",
         "question": "What did the elderly man in the listening text love doing during childhood summers?",
-        "options": ["Flying kites in the fields", "Playing video games", "Surfing the internet", "Driving cars"],
+        "options": [
+          "Flying kites in the fields",
+          "Playing video games",
+          "Surfing the internet",
+          "Driving cars"
+        ],
         "correct": 0,
-        "explanation": "Kỷ niệm tuổi thơ yêu thích của ông là thả diều trên cánh đồng."
+        "explanation": "Kỷ niệm tuổi thơ yêu thích của ông là thả diều trên cánh đồng.",
+        "id": "anh9-unit-4-remembering-the-past-p9-skills-2-p-1"
       }
     ]
   }

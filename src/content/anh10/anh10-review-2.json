@@ -8,7 +8,7 @@
       "slug": "review-1-units-4-5",
       "chapter": "Review 2",
       "chapter_id": "A10",
-      "lesson_id": 6,
+      "lesson_id": 7,
       "description": "Ôn tập từ vựng và ngữ pháp từ Unit 4 và 5 (Tiếng Anh 10 - Global Success).",
       "duration_minutes": 90,
       "difficulty_level": "medium",
@@ -179,7 +179,12 @@
             "id": "mcq1",
             "type": "mcq",
             "question": "While I ______ for the bus, I saw a famous inventor.",
-            "options": ["wait", "was waiting", "waited", "am waiting"],
+            "options": [
+              "wait",
+              "was waiting",
+              "waited",
+              "am waiting"
+            ],
             "correct": 1,
             "explanation": "Hành động đang diễn ra (was waiting) thì hành động khác xen vào (saw)."
           },
@@ -187,7 +192,12 @@
             "id": "mcq2",
             "type": "mcq",
             "question": "The ______ work has helped many people in the local community.",
-            "options": ["volunteer", "volunteered", "volunteers", "volunteering"],
+            "options": [
+              "volunteer",
+              "volunteered",
+              "volunteers",
+              "volunteering"
+            ],
             "correct": 0,
             "explanation": "Volunteer work: công việc tình nguyện."
           },
@@ -195,7 +205,12 @@
             "id": "mcq3",
             "type": "mcq",
             "question": "They ______ this technology since last year.",
-            "options": ["used", "have used", "use", "are using"],
+            "options": [
+              "used",
+              "have used",
+              "use",
+              "are using"
+            ],
             "correct": 1,
             "explanation": "Dấu hiệu 'since' -> dùng hiện tại hoàn thành."
           },
@@ -203,7 +218,12 @@
             "id": "mcq4",
             "type": "mcq",
             "question": "She ______ a lot of money to the charity yesterday.",
-            "options": ["donates", "donated", "has donated", "is donating"],
+            "options": [
+              "donates",
+              "donated",
+              "has donated",
+              "is donating"
+            ],
             "correct": 1,
             "explanation": "Dấu hiệu 'yesterday' -> dùng quá khứ đơn."
           },
@@ -211,7 +231,12 @@
             "id": "mcq5",
             "type": "mcq",
             "question": "The smartphone is a ______ device that can do many things.",
-            "options": ["heavy", "fixed", "versatile", "useless"],
+            "options": [
+              "heavy",
+              "fixed",
+              "versatile",
+              "useless"
+            ],
             "correct": 2,
             "explanation": "Versatile: đa năng."
           },
@@ -219,7 +244,12 @@
             "id": "mcq6",
             "type": "mcq",
             "question": "I ______ my laptop, so I can't log in.",
-            "options": ["lost", "have lost", "lose", "was losing"],
+            "options": [
+              "lost",
+              "have lost",
+              "lose",
+              "was losing"
+            ],
             "correct": 1,
             "explanation": "Hành động vừa xảy ra để lại kết quả ở hiện tại -> hiện tại hoàn thành."
           },
@@ -227,7 +257,12 @@
             "id": "mcq7",
             "type": "mcq",
             "question": "When the teacher came into the classroom, the students ______ noise.",
-            "options": ["made", "were making", "are making", "make"],
+            "options": [
+              "made",
+              "were making",
+              "are making",
+              "make"
+            ],
             "correct": 1,
             "explanation": "Hành động đang diễn ra (were making) thì hành động khác xen vào (came)."
           },
@@ -235,7 +270,12 @@
             "id": "mcq8",
             "type": "mcq",
             "question": "E-books have ______ popular among young people.",
-            "options": ["become", "became", "becoming", "becomes"],
+            "options": [
+              "become",
+              "became",
+              "becoming",
+              "becomes"
+            ],
             "correct": 0,
             "explanation": "Sau 'have' dùng V3 (become - became - become)."
           },
@@ -243,7 +283,12 @@
             "id": "mcq9",
             "type": "mcq",
             "question": "The local council ______ to build a new community center.",
-            "options": ["decide", "has decided", "deciding", "was deciding"],
+            "options": [
+              "decide",
+              "has decided",
+              "deciding",
+              "was deciding"
+            ],
             "correct": 1,
             "explanation": "Hội đồng địa phương đã quyết định (diễn tả sự việc vừa mới xảy ra)."
           },
@@ -251,7 +296,12 @@
             "id": "mcq10",
             "type": "mcq",
             "question": "My father ______ in this factory for 20 years before he retired.",
-            "options": ["worked", "has worked", "works", "is working"],
+            "options": [
+              "worked",
+              "has worked",
+              "works",
+              "is working"
+            ],
             "correct": 0,
             "explanation": "Dùng quá khứ đơn vì hành động đã kết thúc hoàn toàn (before he retired)."
           },
@@ -259,7 +309,12 @@
             "id": "mcq11",
             "type": "mcq",
             "question": "We ______ to help disadvantaged children when we were students.",
-            "options": ["volunteer", "volunteered", "have volunteered", "are volunteering"],
+            "options": [
+              "volunteer",
+              "volunteered",
+              "have volunteered",
+              "are volunteering"
+            ],
             "correct": 1,
             "explanation": "Dấu hiệu 'when we were students' -> quá khứ đơn."
           },
@@ -267,7 +322,12 @@
             "id": "mcq12",
             "type": "mcq",
             "question": "______ you ever ______ a 3D printer?",
-            "options": ["Did - see", "Have - seen", "Do - see", "Are - seeing"],
+            "options": [
+              "Did - see",
+              "Have - seen",
+              "Do - see",
+              "Are - seeing"
+            ],
             "correct": 1,
             "explanation": "Hỏi về trải nghiệm (Have you ever + V3?)."
           },
@@ -275,7 +335,12 @@
             "id": "mcq13",
             "type": "mcq",
             "question": "The invention of the internet ______ the world dramatically.",
-            "options": ["changes", "changed", "has changed", "is changing"],
+            "options": [
+              "changes",
+              "changed",
+              "has changed",
+              "is changing"
+            ],
             "correct": 2,
             "explanation": "Hành động trong quá khứ có ảnh hưởng đến hiện tại -> hiện tại hoàn thành."
           },
@@ -283,7 +348,12 @@
             "id": "mcq14",
             "type": "mcq",
             "question": "While they ______ the park, it started to rain.",
-            "options": ["clean", "cleaned", "were cleaning", "have cleaned"],
+            "options": [
+              "clean",
+              "cleaned",
+              "were cleaning",
+              "have cleaned"
+            ],
             "correct": 2,
             "explanation": "Sau 'while' dùng quá khứ tiếp diễn."
           },
@@ -291,49 +361,74 @@
             "id": "mcq15",
             "type": "mcq",
             "question": "This device is very ______, you can carry it anywhere.",
-            "options": ["heavy", "portable", "fixed", "large"],
+            "options": [
+              "heavy",
+              "portable",
+              "fixed",
+              "large"
+            ],
             "correct": 1,
             "explanation": "Portable: có thể mang theo."
           },
           {
             "id": "msq1",
-            "type": "msq",
+            "type": "mcq",
             "question_text": "Past Continuous is used for actions happening at a specific time in the past.",
-            "options": ["True", "False"],
+            "options": [
+              "True",
+              "False"
+            ],
             "correct": 0,
-            "explanation": "Đúng. Quá khứ tiếp diễn dùng cho hành động đang diễn ra tại thời điểm cụ thể trong quá khứ."
+            "explanation": "Đúng. Quá khứ tiếp diễn dùng cho hành động đang diễn ra tại thời điểm cụ thể trong quá khứ.",
+            "question": "Past Continuous is used for actions happening at a specific time in the past."
           },
           {
             "id": "msq2",
-            "type": "msq",
+            "type": "mcq",
             "question_text": "Present Perfect is used with 'yesterday' and 'last week'.",
-            "options": ["True", "False"],
+            "options": [
+              "True",
+              "False"
+            ],
             "correct": 1,
-            "explanation": "Sai. Hiện tại hoàn thành không dùng với thời gian xác định như 'yesterday', 'last week'."
+            "explanation": "Sai. Hiện tại hoàn thành không dùng với thời gian xác định như 'yesterday', 'last week'.",
+            "question": "Present Perfect is used with 'yesterday' and 'last week'."
           },
           {
             "id": "msq3",
-            "type": "msq",
+            "type": "mcq",
             "question_text": "When + Past Simple, Past Continuous shows an action interrupted by another.",
-            "options": ["True", "False"],
+            "options": [
+              "True",
+              "False"
+            ],
             "correct": 0,
-            "explanation": "Đúng. When + quá khứ đơn, quá khứ tiếp diễn chỉ hành động bị xen vào."
+            "explanation": "Đúng. When + quá khứ đơn, quá khứ tiếp diễn chỉ hành động bị xen vào.",
+            "question": "When + Past Simple, Past Continuous shows an action interrupted by another."
           },
           {
             "id": "msq4",
-            "type": "msq",
+            "type": "mcq",
             "question_text": "Volunteering only benefits the people who receive help.",
-            "options": ["True", "False"],
+            "options": [
+              "True",
+              "False"
+            ],
             "correct": 1,
-            "explanation": "Sai. Tình nguyện có lợi cho cả người giúp và người được giúp."
+            "explanation": "Sai. Tình nguyện có lợi cho cả người giúp và người được giúp.",
+            "question": "Volunteering only benefits the people who receive help."
           },
           {
             "id": "msq5",
-            "type": "msq",
+            "type": "mcq",
             "question_text": "Smartphones are portable devices.",
-            "options": ["True", "False"],
+            "options": [
+              "True",
+              "False"
+            ],
             "correct": 0,
-            "explanation": "Đúng. Smartphone là thiết bị di động có thể mang theo."
+            "explanation": "Đúng. Smartphone là thiết bị di động có thể mang theo.",
+            "question": "Smartphones are portable devices."
           },
           {
             "id": "sa1",

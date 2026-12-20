@@ -8,9 +8,9 @@
       "slug": "unit-5-inventions",
       "chapter": "Unit 5: Inventions",
       "chapter_id": "A10",
-      "lesson_id": 5,
-      "description": "Học về các phát minh vĩ đại, công nghệ hiện đại và thì hiện tại hoàn thành.",
-      "duration_minutes": 300,
+      "lesson_id": 6,
+      "description": "Inventions: Present perfect; Gerunds and to-infinitives; luyện từ vựng, phát âm và 4 kỹ năng.",
+      "duration_minutes": 330,
       "difficulty_level": "easy",
       "is_published": true,
       "thumbnail_url": "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?q=80&w=2670&auto=format&fit=crop",
@@ -20,71 +20,71 @@
           "id": "anh10-unit-5-p1",
           "name": "Part 1: Getting Started",
           "slug": "p1-getting-started",
-          "description": "Giới thiệu về các phát minh quan trọng và công nghệ hiện đại",
-          "duration_minutes": 45,
-          "difficulty_level": "easy",
+          "file": "anh10-unit-5-p1-getting-started.json",
           "order": 1,
-          "file": "anh10-unit-5-p1-getting-started.json"
+          "duration_minutes": 45,
+          "difficulty_level": "medium",
+          "description": "Getting Started: Inventions"
         },
         {
           "id": "anh10-unit-5-p2",
-          "name": "Part 2: Language - Vocabulary",
+          "name": "Part 2: Language - Vocabulary and Pronunciation",
           "slug": "p2-vocabulary",
-          "description": "Từ vựng về phát minh và công nghệ",
-          "duration_minutes": 45,
-          "difficulty_level": "easy",
+          "file": "anh10-unit-5-p2-vocabulary.json",
           "order": 2,
-          "file": "anh10-unit-5-p2-vocabulary.json"
+          "duration_minutes": 45,
+          "difficulty_level": "medium",
+          "description": "Language - Vocabulary and Pronunciation: Inventions"
         },
         {
           "id": "anh10-unit-5-p3",
           "name": "Part 3: Language - Grammar",
           "slug": "p3-grammar",
-          "description": "Thì hiện tại hoàn thành và động từ nguyên thể có 'to' và V-ing",
-          "duration_minutes": 60,
-          "difficulty_level": "medium",
+          "file": "anh10-unit-5-p3-grammar.json",
           "order": 3,
-          "file": "anh10-unit-5-p3-grammar.json"
+          "duration_minutes": 45,
+          "difficulty_level": "medium",
+          "description": "Present perfect; Gerunds and to-infinitives"
         },
         {
           "id": "anh10-unit-5-p4",
           "name": "Part 4: Reading",
           "slug": "p4-reading",
-          "description": "Đọc hiểu về các phát minh đã thay đổi cuộc sống",
+          "file": "anh10-unit-5-p4-reading.json",
+          "order": 4,
           "duration_minutes": 45,
           "difficulty_level": "medium",
-          "order": 4,
-          "file": "anh10-unit-5-p4-reading.json"
+          "description": "Reading: Inventions"
         },
         {
           "id": "anh10-unit-5-p5",
           "name": "Part 5: Speaking",
           "slug": "p5-speaking",
-          "description": "Nói về các phát minh và lợi ích của chúng",
+          "file": "anh10-unit-5-p5-speaking.json",
+          "order": 5,
           "duration_minutes": 45,
           "difficulty_level": "medium",
-          "order": 5,
-          "file": "anh10-unit-5-p5-speaking.json"
+          "description": "Speaking: Inventions"
         },
         {
           "id": "anh10-unit-5-p6",
           "name": "Part 6: Listening",
           "slug": "p6-listening",
-          "description": "Nghe về nhà phát minh nổi tiếng",
+          "file": "anh10-unit-5-p6-listening.json",
+          "order": 6,
           "duration_minutes": 45,
           "difficulty_level": "medium",
-          "order": 6,
-          "file": "anh10-unit-5-p6-listening.json"
+          "description": "Listening: Inventions"
         },
         {
           "id": "anh10-unit-5-p7",
           "name": "Part 7: Writing",
           "slug": "p7-writing",
-          "description": "Viết về một phát minh quan trọng",
+          "file": "anh10-unit-5-p7-writing.json",
+          "order": 7,
           "duration_minutes": 60,
           "difficulty_level": "hard",
-          "order": 7,
-          "file": "anh10-unit-5-p7-writing.json"
+          "description": "Write a paragraph (120–150 words) about the benefits of a useful invention."
         }
       ],
       "question_types": [
@@ -233,7 +233,12 @@
             "id": "mcq1",
             "type": "mcq",
             "question": "The ______ is one of the most important inventions in human history.",
-            "options": ["wheel", "pen", "paper", "computer"],
+            "options": [
+              "wheel",
+              "pen",
+              "paper",
+              "computer"
+            ],
             "correct": 3,
             "explanation": "Máy tính (computer) là một trong những phát minh quan trọng nhất."
           },
@@ -241,7 +246,12 @@
             "id": "mcq2",
             "type": "mcq",
             "question": "I ______ this smartphone for two years.",
-            "options": ["had", "have had", "am having", "has had"],
+            "options": [
+              "had",
+              "have had",
+              "am having",
+              "has had"
+            ],
             "correct": 1,
             "explanation": "Dấu hiệu 'for two years' -> dùng hiện tại hoàn thành."
           },
@@ -249,7 +259,12 @@
             "id": "mcq3",
             "type": "mcq",
             "question": "Laptops are ______; you can carry them everywhere.",
-            "options": ["heavy", "portable", "fixed", "broken"],
+            "options": [
+              "heavy",
+              "portable",
+              "fixed",
+              "broken"
+            ],
             "correct": 1,
             "explanation": "Portable: có thể mang đi được."
           },
@@ -257,7 +272,12 @@
             "id": "mcq4",
             "type": "mcq",
             "question": "She ______ to many foreign countries since she was young.",
-            "options": ["has been", "was", "is", "have been"],
+            "options": [
+              "has been",
+              "was",
+              "is",
+              "have been"
+            ],
             "correct": 0,
             "explanation": "Dấu hiệu 'since' -> dùng hiện tại hoàn thành (She đi với 'has')."
           },
@@ -265,7 +285,12 @@
             "id": "mcq5",
             "type": "mcq",
             "question": "This ______ helps us connect to the internet quickly.",
-            "options": ["device", "inventor", "experiment", "discovery"],
+            "options": [
+              "device",
+              "inventor",
+              "experiment",
+              "discovery"
+            ],
             "correct": 0,
             "explanation": "Device: thiết bị."
           },
@@ -273,7 +298,12 @@
             "id": "mcq6",
             "type": "mcq",
             "question": "We ______ any experiments today.",
-            "options": ["haven't done", "didn't do", "don't do", "hasn't done"],
+            "options": [
+              "haven't done",
+              "didn't do",
+              "don't do",
+              "hasn't done"
+            ],
             "correct": 0,
             "explanation": "Diễn tả hành động chưa xảy ra tính đến thời điểm hiện tại."
           },
@@ -281,7 +311,12 @@
             "id": "mcq7",
             "type": "mcq",
             "question": "Modern ______ has changed the way we live and work.",
-            "options": ["technology", "technological", "technician", "technique"],
+            "options": [
+              "technology",
+              "technological",
+              "technician",
+              "technique"
+            ],
             "correct": 0,
             "explanation": "Technology: công nghệ (danh từ làm chủ ngữ)."
           },
@@ -289,7 +324,12 @@
             "id": "mcq8",
             "type": "mcq",
             "question": "______ you ever ______ a robot?",
-            "options": ["Did - see", "Have - seen", "Has - seen", "Do - see"],
+            "options": [
+              "Did - see",
+              "Have - seen",
+              "Has - seen",
+              "Do - see"
+            ],
             "correct": 1,
             "explanation": "Hỏi về trải nghiệm (Have you ever + V3?)."
           },
@@ -297,7 +337,12 @@
             "id": "mcq9",
             "type": "mcq",
             "question": "Smartphones are used for ______ and entertainment.",
-            "options": ["communicate", "communication", "communicating", "communicative"],
+            "options": [
+              "communicate",
+              "communication",
+              "communicating",
+              "communicative"
+            ],
             "correct": 1,
             "explanation": "Sau giới từ 'for' cần một danh từ (communication)."
           },
@@ -305,33 +350,50 @@
             "id": "mcq10",
             "type": "mcq",
             "question": "They ______ the new software yet.",
-            "options": ["haven't installed", "didn't install", "hasn't installed", "don't install"],
+            "options": [
+              "haven't installed",
+              "didn't install",
+              "hasn't installed",
+              "don't install"
+            ],
             "correct": 0,
             "explanation": "Dấu hiệu 'yet' dùng trong câu phủ định của hiện tại hoàn thành."
           },
           {
             "id": "msq1",
-            "type": "msq",
+            "type": "mcq",
             "question_text": "Present Perfect is used for actions that started in the past and continue to the present.",
-            "options": ["True", "False"],
+            "options": [
+              "True",
+              "False"
+            ],
             "correct": 0,
-            "explanation": "Đúng. Hiện tại hoàn thành dùng cho hành động bắt đầu trong quá khứ và kéo dài đến hiện tại."
+            "explanation": "Đúng. Hiện tại hoàn thành dùng cho hành động bắt đầu trong quá khứ và kéo dài đến hiện tại.",
+            "question": "Present Perfect is used for actions that started in the past and continue to the present."
           },
           {
             "id": "msq2",
-            "type": "msq",
+            "type": "mcq",
             "question_text": "We use 'since' with a period of time and 'for' with a point in time.",
-            "options": ["True", "False"],
+            "options": [
+              "True",
+              "False"
+            ],
             "correct": 1,
-            "explanation": "Sai. 'Since' dùng với mốc thời gian (since 2020), 'for' dùng với khoảng thời gian (for 2 years)."
+            "explanation": "Sai. 'Since' dùng với mốc thời gian (since 2020), 'for' dùng với khoảng thời gian (for 2 years).",
+            "question": "We use 'since' with a period of time and 'for' with a point in time."
           },
           {
             "id": "msq3",
-            "type": "msq",
+            "type": "mcq",
             "question_text": "Smartphones are portable devices that can be carried easily.",
-            "options": ["True", "False"],
+            "options": [
+              "True",
+              "False"
+            ],
             "correct": 0,
-            "explanation": "Đúng. Smartphone là thiết bị di động có thể mang theo dễ dàng."
+            "explanation": "Đúng. Smartphone là thiết bị di động có thể mang theo dễ dàng.",
+            "question": "Smartphones are portable devices that can be carried easily."
           },
           {
             "id": "sa1",

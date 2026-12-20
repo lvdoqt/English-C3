@@ -99,7 +99,12 @@
             "id": "mcq1",
             "type": "mcq",
             "question": "I live ______ Vietnam.",
-            "options": ["in", "on", "at", "to"],
+            "options": [
+              "in",
+              "on",
+              "at",
+              "to"
+            ],
             "correct": 0,
             "explanation": "Quốc gia → in"
           },
@@ -107,7 +112,12 @@
             "id": "mcq2",
             "type": "mcq",
             "question": "The meeting is ______ Monday.",
-            "options": ["in", "on", "at", "to"],
+            "options": [
+              "in",
+              "on",
+              "at",
+              "to"
+            ],
             "correct": 1,
             "explanation": "Thứ → on"
           },
@@ -115,7 +125,12 @@
             "id": "mcq3",
             "type": "mcq",
             "question": "I wake up ______ 6 o'clock.",
-            "options": ["in", "on", "at", "to"],
+            "options": [
+              "in",
+              "on",
+              "at",
+              "to"
+            ],
             "correct": 2,
             "explanation": "Giờ → at"
           },
@@ -123,7 +138,12 @@
             "id": "mcq4",
             "type": "mcq",
             "question": "This is my phone. That is ______.",
-            "options": ["my", "mine", "yours", "your"],
+            "options": [
+              "my",
+              "mine",
+              "yours",
+              "your"
+            ],
             "correct": 2,
             "explanation": "your phone → yours"
           },
@@ -131,7 +151,12 @@
             "id": "mcq5",
             "type": "mcq",
             "question": "My car is red, but ______ is blue.",
-            "options": ["her", "hers", "she", "his"],
+            "options": [
+              "her",
+              "hers",
+              "she",
+              "his"
+            ],
             "correct": 1,
             "explanation": "her car → hers"
           },
@@ -139,7 +164,12 @@
             "id": "mcq6",
             "type": "mcq",
             "question": "\"I like science.\" → He said he ______ science.",
-            "options": ["like", "likes", "liked", "liking"],
+            "options": [
+              "like",
+              "likes",
+              "liked",
+              "liking"
+            ],
             "correct": 2,
             "explanation": "Present Simple → Past Simple"
           },
@@ -147,7 +177,12 @@
             "id": "mcq7",
             "type": "mcq",
             "question": "\"I will help.\" → She said she ______ help.",
-            "options": ["will", "would", "can", "could"],
+            "options": [
+              "will",
+              "would",
+              "can",
+              "could"
+            ],
             "correct": 1,
             "explanation": "will → would"
           },
@@ -155,7 +190,12 @@
             "id": "mcq8",
             "type": "mcq",
             "question": "\"I am here.\" → He said he was ______.",
-            "options": ["here", "there", "this", "that"],
+            "options": [
+              "here",
+              "there",
+              "this",
+              "that"
+            ],
             "correct": 1,
             "explanation": "here → there"
           },
@@ -163,7 +203,12 @@
             "id": "mcq9",
             "type": "mcq",
             "question": "\"I am tired.\" → He ______ he was tired.",
-            "options": ["said", "told", "say", "tell"],
+            "options": [
+              "said",
+              "told",
+              "say",
+              "tell"
+            ],
             "correct": 0,
             "explanation": "Không có tân ngữ → said"
           },
@@ -171,7 +216,12 @@
             "id": "mcq10",
             "type": "mcq",
             "question": "\"I am tired.\" → He ______ me he was tired.",
-            "options": ["said", "told", "say", "tell"],
+            "options": [
+              "said",
+              "told",
+              "say",
+              "tell"
+            ],
             "correct": 1,
             "explanation": "Có tân ngữ → told"
           },
@@ -179,7 +229,12 @@
             "id": "mcq11",
             "type": "mcq",
             "question": "\"Do you like space?\" → He asked me ______ I liked space.",
-            "options": ["that", "if", "what", "where"],
+            "options": [
+              "that",
+              "if",
+              "what",
+              "where"
+            ],
             "correct": 1,
             "explanation": "Yes/No question → if/whether"
           },
@@ -187,7 +242,12 @@
             "id": "mcq12",
             "type": "mcq",
             "question": "\"Where do you live?\" → He asked me where I ______.",
-            "options": ["live", "lived", "living", "lives"],
+            "options": [
+              "live",
+              "lived",
+              "living",
+              "lives"
+            ],
             "correct": 1,
             "explanation": "do you live → I lived (lùi thì)"
           },
@@ -195,7 +255,12 @@
             "id": "mcq13",
             "type": "mcq",
             "question": "\"Can you help?\" → She asked me ______ I could help.",
-            "options": ["that", "if", "what", "who"],
+            "options": [
+              "that",
+              "if",
+              "what",
+              "who"
+            ],
             "correct": 1,
             "explanation": "Can you → if/whether I could"
           },
@@ -203,7 +268,12 @@
             "id": "mcq14",
             "type": "mcq",
             "question": "\"What are you doing?\" → She asked him what he ______.",
-            "options": ["is doing", "was doing", "does", "did"],
+            "options": [
+              "is doing",
+              "was doing",
+              "does",
+              "did"
+            ],
             "correct": 1,
             "explanation": "are you doing → he was doing"
           },
@@ -211,7 +281,12 @@
             "id": "mcq15",
             "type": "mcq",
             "question": "The book is ______ the table.",
-            "options": ["in", "on", "at", "to"],
+            "options": [
+              "in",
+              "on",
+              "at",
+              "to"
+            ],
             "correct": 1,
             "explanation": "Bề mặt → on"
           },
@@ -219,7 +294,12 @@
             "id": "mcq16",
             "type": "mcq",
             "question": "I was born ______ May.",
-            "options": ["in", "on", "at", "to"],
+            "options": [
+              "in",
+              "on",
+              "at",
+              "to"
+            ],
             "correct": 0,
             "explanation": "Tháng → in"
           },
@@ -227,7 +307,12 @@
             "id": "mcq17",
             "type": "mcq",
             "question": "Our house is big, but ______ is small.",
-            "options": ["their", "theirs", "they", "them"],
+            "options": [
+              "their",
+              "theirs",
+              "they",
+              "them"
+            ],
             "correct": 1,
             "explanation": "their house → theirs"
           },
@@ -235,7 +320,12 @@
             "id": "mcq18",
             "type": "mcq",
             "question": "\"I will come tomorrow.\" → She said she would come ______.",
-            "options": ["tomorrow", "the next day", "yesterday", "today"],
+            "options": [
+              "tomorrow",
+              "the next day",
+              "yesterday",
+              "today"
+            ],
             "correct": 1,
             "explanation": "tomorrow → the next day"
           },
@@ -243,7 +333,12 @@
             "id": "mcq19",
             "type": "mcq",
             "question": "\"Did you see the UFO?\" → He asked me if I ______ the UFO.",
-            "options": ["see", "saw", "had seen", "have seen"],
+            "options": [
+              "see",
+              "saw",
+              "had seen",
+              "have seen"
+            ],
             "correct": 2,
             "explanation": "Did you see → I had seen"
           },
@@ -251,58 +346,89 @@
             "id": "mcq20",
             "type": "mcq",
             "question": "\"Where did you go?\" → She asked him where he ______.",
-            "options": ["go", "went", "had gone", "have gone"],
+            "options": [
+              "go",
+              "went",
+              "had gone",
+              "have gone"
+            ],
             "correct": 2,
             "explanation": "did you go → he had gone"
           },
           {
             "id": "msq1",
-            "type": "multiple-select",
+            "type": "msq",
             "question": "Which prepositions are used for TIME? (Select all that apply)",
-            "options": ["in the morning", "on Monday", "at 6 o'clock", "on the table"],
-            "correct": [0, 1, 2],
+            "options": [
+              "in the morning",
+              "on Monday",
+              "at 6 o'clock",
+              "on the table"
+            ],
+            "correct": [
+              0,
+              1,
+              2
+            ],
             "explanation": "in the morning, on Monday, at 6 o'clock là giới từ chỉ thời gian. 'on the table' là giới từ chỉ địa điểm."
           },
           {
             "id": "msq2",
-            "type": "multiple-select",
+            "type": "msq",
             "question": "Which are correct reported speech transformations? (Select all that apply)",
-            "options": ["\"I like it.\" → He said he liked it.", "\"I will go.\" → She said she would go.", "\"I can help.\" → He said he can help.", "\"I am here.\" → She said she was there."],
-            "correct": [0, 1, 3],
+            "options": [
+              "\"I like it.\" → He said he liked it.",
+              "\"I will go.\" → She said she would go.",
+              "\"I can help.\" → He said he can help.",
+              "\"I am here.\" → She said she was there."
+            ],
+            "correct": [
+              0,
+              1,
+              3
+            ],
             "explanation": "Đúng: liked, would go, was there. Sai: can → could (không phải can)"
           },
           {
             "id": "msq3",
-            "type": "multiple-select",
+            "type": "msq",
             "question": "Which are correct reported questions? (Select all that apply)",
-            "options": ["He asked if I liked space.", "She asked where did I live.", "He asked what I was doing.", "She asked if could I help."],
-            "correct": [0, 2],
+            "options": [
+              "He asked if I liked space.",
+              "She asked where did I live.",
+              "He asked what I was doing.",
+              "She asked if could I help."
+            ],
+            "correct": [
+              0,
+              2
+            ],
             "explanation": "Đúng: if I liked, what I was doing. Sai: where did I live (không đảo), if could I (sai thứ tự)"
           },
           {
             "id": "sa1",
-            "type": "short-answer",
+            "type": "sa",
             "question": "Fill in: The meeting is ______ Monday ______ 3 p.m.",
             "answer": "on, at",
             "explanation": "Thứ → on; Giờ → at"
           },
           {
             "id": "sa2",
-            "type": "short-answer",
+            "type": "sa",
             "question": "Replace with possessive pronoun: This is my phone. That is your phone. → This is ______, that is ______.",
             "answer": "mine, yours",
             "explanation": "my phone → mine; your phone → yours"
           },
           {
             "id": "sa3",
-            "type": "short-answer",
+            "type": "sa",
             "question": "Transform: \"I like robots.\" → He said ______.",
             "answer": "he liked robots / (that) he liked robots",
             "explanation": "like → liked; I → he"
           },
           {
             "id": "sa4",
-            "type": "short-answer",
+            "type": "sa",
             "question": "Transform: \"Do you believe in aliens?\" → He asked me ______.",
             "answer": "if/whether I believed in aliens / if I believed in aliens / whether I believed in aliens",
             "explanation": "Do you believe → if/whether I believed"

@@ -27,72 +27,132 @@
       {
         "type": "mcq",
         "question": "A _____ is a system of buses, trains, etc. for public travel.",
-        "options": ["traffic jam", "public transport", "skyscraper", "suburb"],
+        "options": [
+          "traffic jam",
+          "public transport",
+          "skyscraper",
+          "suburb"
+        ],
         "correct": 1,
-        "explanation": "public transport = phương tiện công cộng."
+        "explanation": "public transport = phương tiện công cộng.",
+        "id": "anh9-unit-2-city-life-p5-closer-look-1-p-1"
       },
       {
         "type": "mcq",
         "question": "Which is NOT a city problem?",
-        "options": ["air pollution", "overcrowding", "good healthcare", "traffic jam"],
+        "options": [
+          "air pollution",
+          "overcrowding",
+          "good healthcare",
+          "traffic jam"
+        ],
         "correct": 2,
-        "explanation": "Good healthcare is an advantage, not a problem."
+        "explanation": "Good healthcare is an advantage, not a problem.",
+        "id": "anh9-unit-2-city-life-p5-closer-look-1-p-2"
       },
       {
         "type": "mcq",
         "question": "The word 'opportunity' has stress on which syllable?",
-        "options": ["First", "Second", "Third", "Fourth"],
+        "options": [
+          "First",
+          "Second",
+          "Third",
+          "Fourth"
+        ],
         "correct": 2,
-        "explanation": "opportunity → op-por-TUN-i-ty, trọng âm rơi vào âm tiết thứ ba."
+        "explanation": "opportunity → op-por-TUN-i-ty, trọng âm rơi vào âm tiết thứ ba.",
+        "id": "anh9-unit-2-city-life-p5-closer-look-1-p-3"
       },
       {
         "type": "mcq",
         "question": "What does 'modern' mean?",
-        "options": ["cổ điển", "hiện đại", "thuận tiện", "đông đúc"],
+        "options": [
+          "cổ điển",
+          "hiện đại",
+          "thuận tiện",
+          "đông đúc"
+        ],
         "correct": 1,
-        "explanation": "modern = hiện đại."
+        "explanation": "modern = hiện đại.",
+        "id": "anh9-unit-2-city-life-p5-closer-look-1-p-4"
       },
       {
         "type": "mcq",
         "question": "Which infrastructure helps people travel underground?",
-        "options": ["highway", "metro", "bridge", "tunnel"],
+        "options": [
+          "highway",
+          "metro",
+          "bridge",
+          "tunnel"
+        ],
         "correct": 1,
-        "explanation": "Metro / subway is an underground train system."
+        "explanation": "Metro / subway is an underground train system.",
+        "id": "anh9-unit-2-city-life-p5-closer-look-1-p-5"
       },
       {
         "type": "mcq",
         "question": "The word 'crime' means _____.",
-        "options": ["tội phạm", "tai nạn", "ô nhiễm", "bệnh tật"],
+        "options": [
+          "tội phạm",
+          "tai nạn",
+          "ô nhiễm",
+          "bệnh tật"
+        ],
         "correct": 0,
-        "explanation": "crime = tội phạm."
+        "explanation": "crime = tội phạm.",
+        "id": "anh9-unit-2-city-life-p5-closer-look-1-p-6"
       },
       {
         "type": "mcq",
         "question": "What is the stress rule for words ending in '-ion'?",
-        "options": ["stress on first syllable", "stress on syllable before '-ion'", "stress on last syllable", "stress on second syllable"],
+        "options": [
+          "stress on first syllable",
+          "stress on syllable before '-ion'",
+          "stress on last syllable",
+          "stress on second syllable"
+        ],
         "correct": 1,
-        "explanation": "Từ kết thúc bằng -ion thường có trọng âm rơi vào âm tiết liền trước -ion."
+        "explanation": "Từ kết thúc bằng -ion thường có trọng âm rơi vào âm tiết liền trước -ion.",
+        "id": "anh9-unit-2-city-life-p5-closer-look-1-p-7"
       },
       {
         "type": "mcq",
         "question": "Which word is a city advantage?",
-        "options": ["traffic jam", "crime", "job opportunities", "noise pollution"],
+        "options": [
+          "traffic jam",
+          "crime",
+          "job opportunities",
+          "noise pollution"
+        ],
         "correct": 2,
-        "explanation": "Job opportunities (cơ hội việc làm) is an advantage."
+        "explanation": "Job opportunities (cơ hội việc làm) is an advantage.",
+        "id": "anh9-unit-2-city-life-p5-closer-look-1-p-8"
       },
       {
         "type": "mcq",
         "question": "The word 'infrastructure' has stress on which syllable?",
-        "options": ["First", "Second", "Third", "Fourth"],
+        "options": [
+          "First",
+          "Second",
+          "Third",
+          "Fourth"
+        ],
         "correct": 0,
-        "explanation": "infrastructure → IN-fra-struc-ture, trọng âm rơi vào âm tiết thứ nhất."
+        "explanation": "infrastructure → IN-fra-struc-ture, trọng âm rơi vào âm tiết thứ nhất.",
+        "id": "anh9-unit-2-city-life-p5-closer-look-1-p-9"
       },
       {
         "type": "mcq",
         "question": "Healthcare in the city is usually _____.",
-        "options": ["poor", "excellent", "limited", "expensive but low quality"],
+        "options": [
+          "poor",
+          "excellent",
+          "limited",
+          "expensive but low quality"
+        ],
         "correct": 1,
-        "explanation": "Healthcare services in cities are usually excellent."
+        "explanation": "Healthcare services in cities are usually excellent.",
+        "id": "anh9-unit-2-city-life-p5-closer-look-1-p-10"
       },
       {
         "type": "matching",
@@ -131,7 +191,8 @@
             "right": "tội phạm"
           }
         ],
-        "explanation": "Ghép đúng nghĩa giữa từ vựng về thành phố và nghĩa tiếng Việt."
+        "explanation": "Ghép đúng nghĩa giữa từ vựng về thành phố và nghĩa tiếng Việt.",
+        "id": "anh9-unit-2-city-life-p5-closer-look-1-p-11"
       }
     ],
     "exercises": [

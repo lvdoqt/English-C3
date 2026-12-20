@@ -19,30 +19,54 @@
       {
         "type": "mcq",
         "question": "My grandparents decided _____ in an extended family house.",
-        "options": ["to stay", "staying", "stay", "stayed"],
+        "options": [
+          "to stay",
+          "staying",
+          "stay",
+          "stayed"
+        ],
         "correct": 0,
-        "explanation": "decide + to-V ➜ 'to stay'."
+        "explanation": "decide + to-V ➜ 'to stay'.",
+        "id": "anh9-unit-6-vietnamese-lifestyles-then-and-now-p3-grammar-p-1"
       },
       {
         "type": "mcq",
         "question": "Younger generations enjoy _____ short videos on social media.",
-        "options": ["watching", "to watch", "watch", "watched"],
+        "options": [
+          "watching",
+          "to watch",
+          "watch",
+          "watched"
+        ],
         "correct": 0,
-        "explanation": "enjoy + V-ing ➜ 'watching'."
+        "explanation": "enjoy + V-ing ➜ 'watching'.",
+        "id": "anh9-unit-6-vietnamese-lifestyles-then-and-now-p3-grammar-p-2"
       },
       {
         "type": "mcq",
         "question": "We should avoid _____ too much time on mobile phones during dinner.",
-        "options": ["spending", "to spend", "spend", "spent"],
+        "options": [
+          "spending",
+          "to spend",
+          "spend",
+          "spent"
+        ],
         "correct": 0,
-        "explanation": "avoid + V-ing ➜ 'spending'."
+        "explanation": "avoid + V-ing ➜ 'spending'.",
+        "id": "anh9-unit-6-vietnamese-lifestyles-then-and-now-p3-grammar-p-3"
       },
       {
         "type": "mcq",
         "question": "The local council promised _____ the old tram station for tourism.",
-        "options": ["to restore", "restoring", "restore", "restored"],
+        "options": [
+          "to restore",
+          "restoring",
+          "restore",
+          "restored"
+        ],
         "correct": 0,
-        "explanation": "promise + to-V ➜ 'to restore'."
+        "explanation": "promise + to-V ➜ 'to restore'.",
+        "id": "anh9-unit-6-vietnamese-lifestyles-then-and-now-p3-grammar-p-4"
       }
     ]
   }

@@ -381,36 +381,39 @@
           },
           {
             "id": "msq1",
-            "type": "msq",
+            "type": "mcq",
             "question_text": "Cleft sentences are used to emphasize a specific part of a sentence.",
             "options": [
               "True",
               "False"
             ],
             "correct": 0,
-            "explanation": "Đúng. Câu chẻ được dùng để nhấn mạnh một phần cụ thể trong câu."
+            "explanation": "Đúng. Câu chẻ được dùng để nhấn mạnh một phần cụ thể trong câu.",
+            "question": "Cleft sentences are used to emphasize a specific part of a sentence."
           },
           {
             "id": "msq2",
-            "type": "msq",
+            "type": "mcq",
             "question_text": "We use 'who' when emphasizing things or events in cleft sentences.",
             "options": [
               "True",
               "False"
             ],
             "correct": 1,
-            "explanation": "Sai. Dùng 'who' khi nhấn mạnh người. Dùng 'that' khi nhấn mạnh vật hoặc sự việc."
+            "explanation": "Sai. Dùng 'who' khi nhấn mạnh người. Dùng 'that' khi nhấn mạnh vật hoặc sự việc.",
+            "question": "We use 'who' when emphasizing things or events in cleft sentences."
           },
           {
             "id": "msq3",
-            "type": "msq",
+            "type": "mcq",
             "question_text": "Learning life skills helps teenagers become more independent.",
             "options": [
               "True",
               "False"
             ],
             "correct": 0,
-            "explanation": "Đúng. Học các kỹ năng sống giúp thanh thiếu niên trở nên độc lập hơn."
+            "explanation": "Đúng. Học các kỹ năng sống giúp thanh thiếu niên trở nên độc lập hơn.",
+            "question": "Learning life skills helps teenagers become more independent."
           },
           {
             "id": "sa1",

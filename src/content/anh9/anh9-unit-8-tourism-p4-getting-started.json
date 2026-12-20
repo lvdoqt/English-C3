@@ -23,9 +23,15 @@
       {
         "type": "mcq",
         "question": "Where is Mi's family going for their summer holiday?",
-        "options": ["Da Lat", "Da Nang", "Ha Long Bay", "Sa Pa"],
+        "options": [
+          "Da Lat",
+          "Da Nang",
+          "Ha Long Bay",
+          "Sa Pa"
+        ],
         "correct": 0,
-        "explanation": "Mi says: 'My family is planning a package tour to Da Lat.'"
+        "explanation": "Mi says: 'My family is planning a package tour to Da Lat.'",
+        "id": "anh9-unit-8-tourism-p4-getting-started-p-1"
       }
     ]
   }

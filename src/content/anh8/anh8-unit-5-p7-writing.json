@@ -29,7 +29,12 @@
         "id": "p7-ex2",
         "type": "mcq",
         "question": "Complete: 'We should ______ our elders.'",
-        "options": ["respect", "hate", "ignore", "bully"],
+        "options": [
+          "respect",
+          "hate",
+          "ignore",
+          "bully"
+        ],
         "correct": 0,
         "explanation": "should + V nguyên形."
       },
@@ -50,7 +55,12 @@
         "id": "p7-ex4",
         "type": "mcq",
         "question": "Complete: 'This ______ shows respect.'",
-        "options": ["custom", "customs", "costume", "customer"],
+        "options": [
+          "custom",
+          "customs",
+          "costume",
+          "customer"
+        ],
         "correct": 0,
         "explanation": "This custom shows respect."
       },
@@ -71,7 +81,12 @@
         "id": "p7-ex6",
         "type": "mcq",
         "question": "Complete: 'It's important to keep ______ alive.'",
-        "options": ["traditions", "tradition", "traditional", "traditionally"],
+        "options": [
+          "traditions",
+          "tradition",
+          "traditional",
+          "traditionally"
+        ],
         "correct": 0,
         "explanation": "traditions (số nhiều)."
       },
@@ -79,7 +94,12 @@
         "id": "p7-ex7",
         "type": "mcq",
         "question": "Complete: 'We make ______ to our ancestors.'",
-        "options": ["offerings", "offering", "offered", "offers"],
+        "options": [
+          "offerings",
+          "offering",
+          "offered",
+          "offers"
+        ],
         "correct": 0,
         "explanation": "make offerings."
       },
@@ -87,7 +107,12 @@
         "id": "p7-ex8",
         "type": "mcq",
         "question": "Complete: 'We ______ our grandparents during Tet.'",
-        "options": ["visit", "visits", "visiting", "visited"],
+        "options": [
+          "visit",
+          "visits",
+          "visiting",
+          "visited"
+        ],
         "correct": 0,
         "explanation": "We visit (ngôi thứ 1 số nhiều)."
       },
@@ -95,7 +120,12 @@
         "id": "p7-ex9",
         "type": "mcq",
         "question": "Which transition word shows importance?",
-        "options": ["but", "so", "importantly", "and"],
+        "options": [
+          "but",
+          "so",
+          "importantly",
+          "and"
+        ],
         "correct": 2,
         "explanation": "'importantly' (quan trọng) dùng để nhấn mạnh."
       },
@@ -103,7 +133,12 @@
         "id": "p7-ex10",
         "type": "mcq",
         "question": "Complete: '______ customs are part of our culture.'",
-        "options": ["This", "These", "That", "Those"],
+        "options": [
+          "This",
+          "These",
+          "That",
+          "Those"
+        ],
         "correct": 1,
         "explanation": "These customs (số nhiều)."
       },
@@ -137,10 +172,11 @@
       },
       {
         "id": "p7-ex15",
-        "type": "sa",
+        "type": "essay",
         "question_text": "Write a short paragraph (50-70 words) about a Vietnamese custom. Include what the custom is, how people do it, and why it's important.",
         "answer_guide": "Sample Answer:\n\nOne important Vietnamese custom is respecting elders. We always show respect to our grandparents and parents. We use both hands when giving or receiving things. We also bow to greet elders. This custom is important because it teaches us to be grateful and polite. It has been passed down through many generations. I think we should keep this tradition alive.\n\n(Word count: 58 words)\n\nKey features:\n✓ Clear introduction of the custom\n✓ Description of how people do it\n✓ Why it's important\n✓ Good conclusion",
-        "explanation": "Bài viết cần mô tả rõ phong tục, cách thực hiện, và tại sao nó quan trọng."
+        "explanation": "Bài viết cần mô tả rõ phong tục, cách thực hiện, và tại sao nó quan trọng.",
+        "question": "Write a short paragraph (50-70 words) about a Vietnamese custom. Include what the custom is, how people do it, and why it's important."
       }
     ]
   }

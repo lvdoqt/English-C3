@@ -9,8 +9,8 @@
       "chapter": "Unit 1: Hobbies",
       "chapter_id": "A7",
       "lesson_id": 1,
-      "description": "Learn about hobbies and leisure activities using present simple tense.",
-      "duration_minutes": 45,
+      "description": "Hobbies: Present simple; Verbs of liking and disliking + V-ing; luyện từ vựng, phát âm và 4 kỹ năng.",
+      "duration_minutes": 330,
       "difficulty_level": "easy",
       "is_published": true,
       "thumbnail_url": "https://images.unsplash.com/photo-1452421822248-d4c2b47f0c81?q=80&w=2670&auto=format&fit=crop",
@@ -20,71 +20,71 @@
           "id": "anh7-unit-1-p1",
           "name": "Part 1: Getting Started",
           "slug": "p1-getting-started",
-          "description": "Introduction to hobbies and people we admire",
-          "duration_minutes": 45,
-          "difficulty_level": "easy",
+          "file": "anh7-unit-1-p1-getting-started.json",
           "order": 1,
-          "file": "anh7-unit-1-p1-getting-started.json"
+          "duration_minutes": 45,
+          "difficulty_level": "medium",
+          "description": "Getting Started: Hobbies"
         },
         {
           "id": "anh7-unit-1-p2",
-          "name": "Part 2: Vocabulary",
+          "name": "Part 2: Language - Vocabulary and Pronunciation",
           "slug": "p2-vocabulary",
-          "description": "Key words and phrases about hobbies",
-          "duration_minutes": 45,
-          "difficulty_level": "easy",
+          "file": "anh7-unit-1-p2-vocabulary.json",
           "order": 2,
-          "file": "anh7-unit-1-p2-vocabulary.json"
+          "duration_minutes": 45,
+          "difficulty_level": "medium",
+          "description": "Language - Vocabulary and Pronunciation: Hobbies"
         },
         {
           "id": "anh7-unit-1-p3",
-          "name": "Part 3: Grammar",
+          "name": "Part 3: Language - Grammar",
           "slug": "p3-grammar",
-          "description": "Language focus - present simple tense",
-          "duration_minutes": 60,
-          "difficulty_level": "medium",
+          "file": "anh7-unit-1-p3-grammar.json",
           "order": 3,
-          "file": "anh7-unit-1-p3-grammar.json"
+          "duration_minutes": 45,
+          "difficulty_level": "medium",
+          "description": "Present simple; Verbs of liking and disliking + V-ing"
         },
         {
           "id": "anh7-unit-1-p4",
           "name": "Part 4: Reading",
           "slug": "p4-reading",
-          "description": "Reading comprehension about admirable people",
+          "file": "anh7-unit-1-p4-reading.json",
+          "order": 4,
           "duration_minutes": 45,
           "difficulty_level": "medium",
-          "order": 4,
-          "file": "anh7-unit-1-p4-reading.json"
+          "description": "Reading: Hobbies"
         },
         {
           "id": "anh7-unit-1-p5",
           "name": "Part 5: Speaking",
           "slug": "p5-speaking",
-          "description": "Communication skills about hobbies",
+          "file": "anh7-unit-1-p5-speaking.json",
+          "order": 5,
           "duration_minutes": 45,
           "difficulty_level": "medium",
-          "order": 5,
-          "file": "anh7-unit-1-p5-speaking.json"
+          "description": "Speaking: Hobbies"
         },
         {
           "id": "anh7-unit-1-p6",
           "name": "Part 6: Listening",
           "slug": "p6-listening",
-          "description": "Audio skills and listening practice",
+          "file": "anh7-unit-1-p6-listening.json",
+          "order": 6,
           "duration_minutes": 45,
           "difficulty_level": "medium",
-          "order": 6,
-          "file": "anh7-unit-1-p6-listening.json"
+          "description": "Listening: Hobbies"
         },
         {
           "id": "anh7-unit-1-p7",
           "name": "Part 7: Writing",
           "slug": "p7-writing",
-          "description": "Composition about people you admire",
+          "file": "anh7-unit-1-p7-writing.json",
+          "order": 7,
           "duration_minutes": 60,
           "difficulty_level": "hard",
-          "order": 7,
-          "file": "anh7-unit-1-p7-writing.json"
+          "description": "Write a paragraph (70–90 words) about your hobby."
         }
       ],
       "question_types": [
@@ -224,7 +224,12 @@
             "id": "mcq1",
             "type": "mcq",
             "question": "She ______ stamps every week.",
-            "options": ["collect", "collects", "collecting", "collected"],
+            "options": [
+              "collect",
+              "collects",
+              "collecting",
+              "collected"
+            ],
             "correct": 1,
             "explanation": "She (ngôi thứ 3) + hiện tại đơn → collects."
           },
@@ -232,7 +237,12 @@
             "id": "mcq2",
             "type": "mcq",
             "question": "I like ______ books.",
-            "options": ["read", "reads", "reading", "to reading"],
+            "options": [
+              "read",
+              "reads",
+              "reading",
+              "to reading"
+            ],
             "correct": 2,
             "explanation": "Like + V-ing → reading."
           },
@@ -240,7 +250,12 @@
             "id": "mcq3",
             "type": "mcq",
             "question": "They ______ to school every day.",
-            "options": ["cycle", "cycles", "cycling", "cycled"],
+            "options": [
+              "cycle",
+              "cycles",
+              "cycling",
+              "cycled"
+            ],
             "correct": 0,
             "explanation": "They (số nhiều) + hiện tại đơn → cycle."
           },
@@ -248,7 +263,12 @@
             "id": "mcq4",
             "type": "mcq",
             "question": "He doesn't ______ jogging.",
-            "options": ["like", "likes", "liking", "liked"],
+            "options": [
+              "like",
+              "likes",
+              "liking",
+              "liked"
+            ],
             "correct": 0,
             "explanation": "Doesn't + V nguyên mẫu → like."
           },
@@ -256,7 +276,12 @@
             "id": "mcq5",
             "type": "mcq",
             "question": "She enjoys ______ pictures.",
-            "options": ["paint", "paints", "painting", "painted"],
+            "options": [
+              "paint",
+              "paints",
+              "painting",
+              "painted"
+            ],
             "correct": 2,
             "explanation": "Enjoy + V-ing → painting."
           },
@@ -264,7 +289,12 @@
             "id": "mcq6",
             "type": "mcq",
             "question": "______ you collect stamps?",
-            "options": ["Do", "Does", "Is", "Are"],
+            "options": [
+              "Do",
+              "Does",
+              "Is",
+              "Are"
+            ],
             "correct": 0,
             "explanation": "You → Do + S + V?"
           },
@@ -272,7 +302,12 @@
             "id": "mcq7",
             "type": "mcq",
             "question": "He ______ (not) garden on weekends.",
-            "options": ["don't", "doesn't", "isn't", "aren't"],
+            "options": [
+              "don't",
+              "doesn't",
+              "isn't",
+              "aren't"
+            ],
             "correct": 1,
             "explanation": "He (ngôi thứ 3) → doesn't."
           },
@@ -280,7 +315,12 @@
             "id": "mcq8",
             "type": "mcq",
             "question": "I ______ (love) painting.",
-            "options": ["love", "loves", "loving", "loved"],
+            "options": [
+              "love",
+              "loves",
+              "loving",
+              "loved"
+            ],
             "correct": 0,
             "explanation": "I + hiện tại đơn → love."
           },
@@ -288,7 +328,12 @@
             "id": "mcq9",
             "type": "mcq",
             "question": "She ______ models in her free time.",
-            "options": ["build", "builds", "building", "built"],
+            "options": [
+              "build",
+              "builds",
+              "building",
+              "built"
+            ],
             "correct": 1,
             "explanation": "She (ngôi thứ 3) + hiện tại đơn → builds."
           },
@@ -296,7 +341,12 @@
             "id": "mcq10",
             "type": "mcq",
             "question": "We ______ books every evening.",
-            "options": ["read", "reads", "reading", "readed"],
+            "options": [
+              "read",
+              "reads",
+              "reading",
+              "readed"
+            ],
             "correct": 0,
             "explanation": "We (số nhiều) + hiện tại đơn → read."
           },
@@ -304,7 +354,12 @@
             "id": "mcq11",
             "type": "mcq",
             "question": "He ______ (hate) doing homework.",
-            "options": ["hate", "hates", "hating", "hated"],
+            "options": [
+              "hate",
+              "hates",
+              "hating",
+              "hated"
+            ],
             "correct": 1,
             "explanation": "He (ngôi thứ 3) + hiện tại đơn → hates."
           },
@@ -312,7 +367,12 @@
             "id": "mcq12",
             "type": "mcq",
             "question": "They prefer ______ to watching TV.",
-            "options": ["read", "reads", "reading", "to reading"],
+            "options": [
+              "read",
+              "reads",
+              "reading",
+              "to reading"
+            ],
             "correct": 2,
             "explanation": "Prefer + V-ing → reading."
           },
@@ -320,7 +380,12 @@
             "id": "mcq13",
             "type": "mcq",
             "question": "______ she enjoy gardening?",
-            "options": ["Do", "Does", "Is", "Are"],
+            "options": [
+              "Do",
+              "Does",
+              "Is",
+              "Are"
+            ],
             "correct": 1,
             "explanation": "She (ngôi thứ 3) → Does + S + V?"
           },
@@ -328,7 +393,12 @@
             "id": "mcq14",
             "type": "mcq",
             "question": "I ______ (jog) every morning.",
-            "options": ["jog", "jogs", "jogging", "jogged"],
+            "options": [
+              "jog",
+              "jogs",
+              "jogging",
+              "jogged"
+            ],
             "correct": 0,
             "explanation": "I + hiện tại đơn → jog."
           },
@@ -336,7 +406,12 @@
             "id": "mcq15",
             "type": "mcq",
             "question": "Reading ______ relaxing.",
-            "options": ["is", "are", "am", "be"],
+            "options": [
+              "is",
+              "are",
+              "am",
+              "be"
+            ],
             "correct": 0,
             "explanation": "Chủ ngữ V-ing số ít → is."
           },
@@ -344,7 +419,12 @@
             "id": "mcq16",
             "type": "mcq",
             "question": "He ______ (not) like swimming.",
-            "options": ["don't", "doesn't", "isn't", "aren't"],
+            "options": [
+              "don't",
+              "doesn't",
+              "isn't",
+              "aren't"
+            ],
             "correct": 1,
             "explanation": "He (ngôi thứ 3) → doesn't."
           },
@@ -352,7 +432,12 @@
             "id": "mcq17",
             "type": "mcq",
             "question": "She ______ (be) creative.",
-            "options": ["am", "is", "are", "be"],
+            "options": [
+              "am",
+              "is",
+              "are",
+              "be"
+            ],
             "correct": 1,
             "explanation": "She (ngôi thứ 3) + to be → is."
           },
@@ -360,7 +445,12 @@
             "id": "mcq18",
             "type": "mcq",
             "question": "We ______ (plant) flowers in the garden.",
-            "options": ["plant", "plants", "planting", "planted"],
+            "options": [
+              "plant",
+              "plants",
+              "planting",
+              "planted"
+            ],
             "correct": 0,
             "explanation": "We (số nhiều) + hiện tại đơn → plant."
           },
@@ -368,7 +458,12 @@
             "id": "mcq19",
             "type": "mcq",
             "question": "He ______ football on Sundays.",
-            "options": ["play", "plays", "playing", "played"],
+            "options": [
+              "play",
+              "plays",
+              "playing",
+              "played"
+            ],
             "correct": 1,
             "explanation": "He (ngôi thứ 3) + hiện tại đơn → plays."
           },
@@ -376,69 +471,94 @@
             "id": "mcq20",
             "type": "mcq",
             "question": "______ they collect coins?",
-            "options": ["Do", "Does", "Is", "Are"],
+            "options": [
+              "Do",
+              "Does",
+              "Is",
+              "Are"
+            ],
             "correct": 0,
             "explanation": "They (số nhiều) → Do + S + V?"
           },
           {
             "id": "tf1",
-            "type": "true-false",
+            "type": "mcq",
             "question": "She collects stamps every week.",
-            "correct": true,
+            "options": [
+              "True (Đúng)",
+              "False (Sai)"
+            ],
+            "correct": 0,
             "explanation": "Đúng. Ngôi thứ 3 số ít thêm s."
           },
           {
             "id": "tf2",
-            "type": "true-false",
+            "type": "mcq",
             "question": "He don't like jogging.",
-            "correct": false,
+            "options": [
+              "True (Đúng)",
+              "False (Sai)"
+            ],
+            "correct": 1,
             "explanation": "Sai. Phải là doesn't like (ngôi thứ 3)."
           },
           {
             "id": "tf3",
-            "type": "true-false",
+            "type": "mcq",
             "question": "I enjoy reading books.",
-            "correct": true,
+            "options": [
+              "True (Đúng)",
+              "False (Sai)"
+            ],
+            "correct": 0,
             "explanation": "Đúng. Enjoy + V-ing."
           },
           {
             "id": "tf4",
-            "type": "true-false",
+            "type": "mcq",
             "question": "They gardens on weekends.",
-            "correct": false,
+            "options": [
+              "True (Đúng)",
+              "False (Sai)"
+            ],
+            "correct": 1,
             "explanation": "Sai. They (số nhiều) → garden (không thêm s)."
           },
           {
             "id": "tf5",
-            "type": "true-false",
+            "type": "mcq",
             "question": "She loves painting pictures.",
-            "correct": true,
+            "options": [
+              "True (Đúng)",
+              "False (Sai)"
+            ],
+            "correct": 0,
             "explanation": "Đúng. Love + V-ing."
           },
           {
             "id": "short1",
-            "type": "short-answer",
+            "type": "sa",
             "question": "What is the third person singular form of 'collect'?",
             "answer": "collects",
             "explanation": "Ngôi thứ 3 số ít thêm s → collects."
           },
           {
             "id": "short2",
-            "type": "short-answer",
+            "type": "sa",
             "question": "Fill in: I enjoy ______ (read) comics.",
             "answer": "reading",
             "explanation": "Enjoy + V-ing → reading."
           },
           {
             "id": "short3",
-            "type": "short-answer",
+            "type": "sa",
             "question": "Make negative: She likes swimming. → She ______ swimming.",
             "answer": "doesn't like",
             "explanation": "Phủ định ngôi thứ 3 → doesn't like."
           },
           {
             "id": "short4",
-            "type": "short-answer",
+            "type": "sa",
             "question": "What sound is in the word 'clean'?",
             "answer": "/i:/",
             "explanation": "Clean phát âm là /kliːn/, có âm dài /i:/."

@@ -21,7 +21,7 @@ const base = import.meta.env.BASE_URL;
         A
       </div>
       <div class="floating-letter" style="top:70%;left:5%;animation-delay:1.5s">
-        英
+        En
       </div>
       <div
         class="floating-letter"
@@ -164,8 +164,8 @@ const base = import.meta.env.BASE_URL;
         </div>
         <div class="w-px bg-white/20 self-stretch"></div>
         <div class="text-center">
-          <p class="text-3xl font-black text-white drop-shadow">AI</p>
-          <p class="text-xs text-white/70 font-medium mt-0.5">Hỗ trợ</p>
+          <p class="text-3xl font-black text-white drop-shadow">4</p>
+          <p class="text-xs text-white/70 font-medium mt-0.5">Kỹ năng</p>
         </div>
         <div class="w-px bg-white/20 self-stretch"></div>
         <div class="text-center">
@@ -327,6 +327,43 @@ const base = import.meta.env.BASE_URL;
     </div>
   </section>
 
+  <!-- ========== STUDY TOOLS SECTION (PHASE 2) ========== -->
+  <section class="py-14 bg-gradient-to-b from-blue-50/60 to-white dark:from-[#0f1324] dark:to-gray-900">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <a href={`${base}tu-vung`} class="group relative overflow-hidden rounded-3xl bg-gradient-to-br from-indigo-600 to-cyan-600 p-8 text-white shadow-lg hover:shadow-2xl transition-all hover:-translate-y-1">
+          <div class="relative z-10 space-y-3">
+            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/20 text-xs font-bold">
+              🧠 Active Recall · SM-2
+            </span>
+            <h2 class="text-2xl sm:text-3xl font-display font-black">Kho Từ Vựng &amp; Sổ Từ SRS</h2>
+            <p class="text-white/85 text-sm sm:text-base leading-relaxed">
+              Lưu từ khó theo từng Unit lớp 6–12, nghe giọng Anh–Anh / Anh–Mỹ, ôn Flashcard lặp lại ngắt quãng, trắc nghiệm nghĩa và nghe chép chính tả.
+            </p>
+            <span class="inline-flex items-center gap-2 pt-2 font-bold text-sm">
+              Mở sổ từ vựng <span class="group-hover:translate-x-1 transition-transform">→</span>
+            </span>
+          </div>
+        </a>
+
+        <a href={`${base}luyen-thi`} class="group relative overflow-hidden rounded-3xl bg-gradient-to-br from-violet-700 to-rose-600 p-8 text-white shadow-lg hover:shadow-2xl transition-all hover:-translate-y-1">
+          <div class="relative z-10 space-y-3">
+            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/20 text-xs font-bold">
+              ⏱️ 37 Đề thi &amp; Kiểm tra
+            </span>
+            <h2 class="text-2xl sm:text-3xl font-display font-black">Phòng Luyện Thi Bấm Giờ</h2>
+            <p class="text-white/85 text-sm sm:text-base leading-relaxed">
+              Đề thi thử Tốt nghiệp THPT (2025–2026), thi vào lớp 10, đề ôn 45 phút và kiểm tra nhanh 15 phút — tự chấm thang 10 và chỉ ra kỹ năng cần ôn lại.
+            </p>
+            <span class="inline-flex items-center gap-2 pt-2 font-bold text-sm">
+              Vào phòng luyện thi <span class="group-hover:translate-x-1 transition-transform">→</span>
+            </span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
   <!-- ========== FEATURES SECTION ========== -->
   <section class="py-20 bg-white dark:bg-gray-900" id="features">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -425,11 +462,11 @@ const base = import.meta.env.BASE_URL;
             </svg>
           </div>
           <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-2">
-            Trợ lý AI thông minh
+            Phát âm & Luyện nghe
           </h3>
           <p class="text-gray-500 dark:text-gray-400 text-sm leading-relaxed">
-            AI hỗ trợ giải đáp thắc mắc 24/7. Từ ngữ pháp, từ vựng đến phát âm —
-            mọi câu hỏi đều có lời giải thích tức thì.
+            Hỗ trợ đọc mẫu từ vựng, hội thoại và bài đọc giúp học sinh luyện
+            phát âm và kỹ năng nghe ngay trên trình duyệt.
           </p>
           <div class="feature-arrow">→</div>
         </div>
@@ -457,8 +494,8 @@ const base = import.meta.env.BASE_URL;
             Học mọi lúc, mọi nơi
           </h3>
           <p class="text-gray-500 dark:text-gray-400 text-sm leading-relaxed">
-            Tương thích hoàn hảo trên điện thoại, máy tính bảng và máy tính. Học
-            offline khi cần thiết.
+            Tương thích hoàn hảo trên điện thoại, máy tính bảng và máy tính.
+            Giao diện hỗ trợ cả chế độ sáng và tối giúp học lâu không mỏi mắt.
           </p>
           <div class="feature-arrow">→</div>
         </div>
@@ -483,11 +520,11 @@ const base = import.meta.env.BASE_URL;
             </svg>
           </div>
           <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-2">
-            Thi đua & Bảng xếp hạng
+            Theo dõi tiến độ học tập
           </h3>
           <p class="text-gray-500 dark:text-gray-400 text-sm leading-relaxed">
-            Hệ thống thi đua thú vị với bảng xếp hạng, giúp học sinh có động lực
-            học tập mỗi ngày.
+            Tự động lưu bài đã học và kết quả làm bài tập trên trình duyệt, giúp
+            học sinh nắm rõ tiến độ từng Unit.
           </p>
           <div class="feature-arrow">→</div>
         </div>
@@ -700,19 +737,18 @@ const base = import.meta.env.BASE_URL;
           >
         </div>
 
-        <!-- Trend 6: AI Learning -->
-        <div class="trend-card group border-2 border-white/20" id="trend-ai">
+        <!-- Trend 6: Interactive Learning -->
+        <div class="trend-card group border-2 border-white/20" id="trend-interactive">
           <div
             class="trend-tag bg-cyan-500/20 text-cyan-300 border-cyan-500/30"
           >
-            🤖 AI mới nhất
+            ⚡ Tương tác
           </div>
           <div class="trend-icon">⚡</div>
-          <h3 class="trend-title">Học cùng AI</h3>
+          <h3 class="trend-title">Tự học tương tác chủ động</h3>
           <p class="trend-desc">
-            Xu hướng học tiếng Anh kết hợp AI đang bùng nổ! Nhận phản hồi ngay
-            lập tức, được giải thích cá nhân hóa theo trình độ của từng học
-            sinh.
+            Ôn tập sinh động với Flashcard, ghép cặp từ vựng, điền từ vào chỗ
+            trống và bài trắc nghiệm chấm điểm tức thì kèm giải thích chi tiết.
           </p>
           <div class="trend-bar">
             <div
@@ -722,12 +758,12 @@ const base = import.meta.env.BASE_URL;
             </div>
           </div>
           <div class="flex justify-between text-xs text-white/50 mt-1 mb-4">
-            <span>Tăng trưởng 2026</span><span>🔥 97%</span>
+            <span>Mức độ hiệu quả</span><span>97%</span>
           </div>
           <a
-            href={`${base}huong-dan`}
+            href={`${base}lessons`}
             class="trend-link text-cyan-400 hover:text-cyan-300"
-            >Tìm hiểu thêm →</a
+            >Khám phá ngay →</a
           >
         </div>
       </div>

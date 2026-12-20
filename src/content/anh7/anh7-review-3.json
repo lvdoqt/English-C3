@@ -103,7 +103,12 @@
             "id": "mcq1",
             "type": "mcq",
             "question": "______ is 5 km from my house to school.",
-            "options": ["It", "There", "This", "That"],
+            "options": [
+              "It",
+              "There",
+              "This",
+              "That"
+            ],
             "correct": 0,
             "explanation": "Khoảng cách → It."
           },
@@ -111,7 +116,12 @@
             "id": "mcq2",
             "type": "mcq",
             "question": "You ______ wear a helmet.",
-            "options": ["should", "shouldn't", "can", "must"],
+            "options": [
+              "should",
+              "shouldn't",
+              "can",
+              "must"
+            ],
             "correct": 0,
             "explanation": "Lời khuyên tích cực → should."
           },
@@ -119,7 +129,12 @@
             "id": "mcq3",
             "type": "mcq",
             "question": "______ the film was long, it was interesting.",
-            "options": ["Although", "However", "But", "Because"],
+            "options": [
+              "Although",
+              "However",
+              "But",
+              "Because"
+            ],
             "correct": 0,
             "explanation": "Một câu → Although."
           },
@@ -127,7 +142,12 @@
             "id": "mcq4",
             "type": "mcq",
             "question": "The film was long. ______, it was interesting.",
-            "options": ["Although", "However", "Though", "Because"],
+            "options": [
+              "Although",
+              "However",
+              "Though",
+              "Because"
+            ],
             "correct": 1,
             "explanation": "Hai câu → However."
           },
@@ -135,7 +155,12 @@
             "id": "mcq5",
             "type": "mcq",
             "question": "______ you like festivals?",
-            "options": ["Is", "Are", "Do", "Does"],
+            "options": [
+              "Is",
+              "Are",
+              "Do",
+              "Does"
+            ],
             "correct": 2,
             "explanation": "You + động từ thường → Do."
           },
@@ -143,7 +168,12 @@
             "id": "mcq6",
             "type": "mcq",
             "question": "______ is your favourite festival?",
-            "options": ["What", "When", "Where", "Who"],
+            "options": [
+              "What",
+              "When",
+              "Where",
+              "Who"
+            ],
             "correct": 0,
             "explanation": "Hỏi về vật → What."
           },
@@ -151,7 +181,12 @@
             "id": "mcq7",
             "type": "mcq",
             "question": "______ is it from Hanoi to Hai Phong?",
-            "options": ["How far", "How long", "How much", "How many"],
+            "options": [
+              "How far",
+              "How long",
+              "How much",
+              "How many"
+            ],
             "correct": 0,
             "explanation": "Hỏi khoảng cách → How far."
           },
@@ -159,7 +194,12 @@
             "id": "mcq8",
             "type": "mcq",
             "question": "You ______ drive fast in the city.",
-            "options": ["should", "shouldn't", "can", "must"],
+            "options": [
+              "should",
+              "shouldn't",
+              "can",
+              "must"
+            ],
             "correct": 1,
             "explanation": "Lời khuyên tiêu cực → shouldn't."
           },
@@ -167,7 +207,12 @@
             "id": "mcq9",
             "type": "mcq",
             "question": "______ he is young, he is talented.",
-            "options": ["Although", "However", "But", "Because"],
+            "options": [
+              "Although",
+              "However",
+              "But",
+              "Because"
+            ],
             "correct": 0,
             "explanation": "Một câu → Although."
           },
@@ -175,7 +220,12 @@
             "id": "mcq10",
             "type": "mcq",
             "question": "______ is the festival?",
-            "options": ["What", "When", "Where", "Who"],
+            "options": [
+              "What",
+              "When",
+              "Where",
+              "Who"
+            ],
             "correct": 1,
             "explanation": "Hỏi về thời gian → When."
           },
@@ -183,7 +233,12 @@
             "id": "mcq11",
             "type": "mcq",
             "question": "______ she celebrate Tet?",
-            "options": ["Is", "Are", "Do", "Does"],
+            "options": [
+              "Is",
+              "Are",
+              "Do",
+              "Does"
+            ],
             "correct": 3,
             "explanation": "She + động từ thường → Does."
           },
@@ -191,7 +246,12 @@
             "id": "mcq12",
             "type": "mcq",
             "question": "The film was boring. ______, I watched it.",
-            "options": ["Although", "However", "Though", "Because"],
+            "options": [
+              "Although",
+              "However",
+              "Though",
+              "Because"
+            ],
             "correct": 1,
             "explanation": "Hai câu → However."
           },
@@ -199,7 +259,12 @@
             "id": "mcq13",
             "type": "mcq",
             "question": "You ______ obey traffic rules.",
-            "options": ["should", "shouldn't", "can't", "mustn't"],
+            "options": [
+              "should",
+              "shouldn't",
+              "can't",
+              "mustn't"
+            ],
             "correct": 0,
             "explanation": "Lời khuyên tuân theo luật → should."
           },
@@ -207,7 +272,12 @@
             "id": "mcq14",
             "type": "mcq",
             "question": "______ do people celebrate it?",
-            "options": ["What", "When", "Where", "Why"],
+            "options": [
+              "What",
+              "When",
+              "Where",
+              "Why"
+            ],
             "correct": 3,
             "explanation": "Hỏi về lý do → Why."
           },
@@ -215,7 +285,12 @@
             "id": "mcq15",
             "type": "mcq",
             "question": "______ the plot was simple, the film was moving.",
-            "options": ["Although", "However", "But", "Because"],
+            "options": [
+              "Although",
+              "However",
+              "But",
+              "Because"
+            ],
             "correct": 0,
             "explanation": "Một câu → Although."
           },
@@ -223,7 +298,12 @@
             "id": "mcq16",
             "type": "mcq",
             "question": "It ______ far from here to the airport.",
-            "options": ["is", "are", "am", "be"],
+            "options": [
+              "is",
+              "are",
+              "am",
+              "be"
+            ],
             "correct": 0,
             "explanation": "It (số ít) → is."
           },
@@ -231,7 +311,12 @@
             "id": "mcq17",
             "type": "mcq",
             "question": "______ they wear costumes?",
-            "options": ["Is", "Are", "Do", "Does"],
+            "options": [
+              "Is",
+              "Are",
+              "Do",
+              "Does"
+            ],
             "correct": 2,
             "explanation": "They + động từ thường → Do."
           },
@@ -239,7 +324,12 @@
             "id": "mcq18",
             "type": "mcq",
             "question": "He is young. ______, he is talented.",
-            "options": ["Although", "However", "Though", "Because"],
+            "options": [
+              "Although",
+              "However",
+              "Though",
+              "Because"
+            ],
             "correct": 1,
             "explanation": "Hai câu → However."
           },
@@ -247,7 +337,12 @@
             "id": "mcq19",
             "type": "mcq",
             "question": "You ______ use your phone while driving.",
-            "options": ["should", "shouldn't", "can", "must"],
+            "options": [
+              "should",
+              "shouldn't",
+              "can",
+              "must"
+            ],
             "correct": 1,
             "explanation": "Lời khuyên tiêu cực về an toàn → shouldn't."
           },
@@ -255,69 +350,94 @@
             "id": "mcq20",
             "type": "mcq",
             "question": "______ is the festival held?",
-            "options": ["What", "When", "Where", "Who"],
+            "options": [
+              "What",
+              "When",
+              "Where",
+              "Who"
+            ],
             "correct": 2,
             "explanation": "Hỏi về địa điểm → Where."
           },
           {
             "id": "tf1",
-            "type": "true-false",
+            "type": "mcq",
             "question": "Helmets are about 80% effective in preventing serious head injuries.",
-            "correct": true,
+            "options": [
+              "True (Đúng)",
+              "False (Sai)"
+            ],
+            "correct": 0,
             "explanation": "Đúng. Bài đọc nói 'It is about 80% effective in preventing serious head injuries'."
           },
           {
             "id": "tf2",
-            "type": "true-false",
+            "type": "mcq",
             "question": "You should cross the street when the light is red.",
-            "correct": false,
+            "options": [
+              "True (Đúng)",
+              "False (Sai)"
+            ],
+            "correct": 1,
             "explanation": "Sai. Bài đọc nói 'You shouldn't cross the street when the light is red'."
           },
           {
             "id": "tf3",
-            "type": "true-false",
+            "type": "mcq",
             "question": "All people like the same type of film.",
-            "correct": false,
+            "options": [
+              "True (Đúng)",
+              "False (Sai)"
+            ],
+            "correct": 1,
             "explanation": "Sai. Bài đọc nói 'not everyone likes the same type of film'."
           },
           {
             "id": "tf4",
-            "type": "true-false",
+            "type": "mcq",
             "question": "Tet is celebrated in January or February.",
-            "correct": true,
+            "options": [
+              "True (Đúng)",
+              "False (Sai)"
+            ],
+            "correct": 0,
             "explanation": "Đúng. Bài đọc nói 'It's in January or February'."
           },
           {
             "id": "tf5",
-            "type": "true-false",
+            "type": "mcq",
             "question": "Seatbelts are only necessary for long trips.",
-            "correct": false,
+            "options": [
+              "True (Đúng)",
+              "False (Sai)"
+            ],
+            "correct": 1,
             "explanation": "Sai. Bài đọc nói 'they should always wear them'."
           },
           {
             "id": "short1",
-            "type": "short-answer",
+            "type": "sa",
             "question": "Why should you wear a helmet?",
             "answer": "Because it can save your life / prevent serious head injuries",
             "explanation": "Bài đọc nói 'they can save your life' và 'preventing serious head injuries'."
           },
           {
             "id": "short2",
-            "type": "short-answer",
+            "type": "sa",
             "question": "What should you do when the traffic light is red?",
             "answer": "You must stop / You shouldn't cross the street",
             "explanation": "Bài đọc nói 'When the light is red, you must stop'."
           },
           {
             "id": "short3",
-            "type": "short-answer",
+            "type": "sa",
             "question": "When is Tet celebrated?",
             "answer": "In January or February",
             "explanation": "Bài đọc nói 'It's in January or February'."
           },
           {
             "id": "short4",
-            "type": "short-answer",
+            "type": "sa",
             "question": "What can films make us feel?",
             "answer": "They can make us laugh, cry, or feel excited",
             "explanation": "Bài đọc nói 'they can make us laugh, cry, or feel excited'."

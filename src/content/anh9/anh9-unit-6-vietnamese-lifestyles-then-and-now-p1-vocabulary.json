@@ -15,16 +15,28 @@
       {
         "type": "mcq",
         "question": "An _____ usually includes grandparents, parents, children, and aunts living together.",
-        "options": ["extended family", "nuclear family", "single family", "small household"],
+        "options": [
+          "extended family",
+          "nuclear family",
+          "single family",
+          "small household"
+        ],
         "correct": 0,
-        "explanation": "extended family = gia đình nhiều thế hệ."
+        "explanation": "extended family = gia đình nhiều thế hệ.",
+        "id": "anh9-unit-6-vietnamese-lifestyles-then-and-now-p1-vocabulary-p-1"
       },
       {
         "type": "mcq",
         "question": "In the 20th century, Hanoi residents used to travel around the city by _____, a loud electric street vehicle.",
-        "options": ["tram", "airplane", "subway", "rocket"],
+        "options": [
+          "tram",
+          "airplane",
+          "subway",
+          "rocket"
+        ],
         "correct": 0,
-        "explanation": "tram = xe điện mặt đất cũ ở Hà Nội."
+        "explanation": "tram = xe điện mặt đất cũ ở Hà Nội.",
+        "id": "anh9-unit-6-vietnamese-lifestyles-then-and-now-p1-vocabulary-p-2"
       }
     ]
   }

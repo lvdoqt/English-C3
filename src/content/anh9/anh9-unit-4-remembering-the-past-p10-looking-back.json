@@ -15,16 +15,28 @@
       {
         "type": "mcq",
         "question": "While we _____ in the village courtyard, it started to rain heavily.",
-        "options": ["were playing", "played", "are playing", "play"],
+        "options": [
+          "were playing",
+          "played",
+          "are playing",
+          "play"
+        ],
         "correct": 0,
-        "explanation": "Thì Quá khứ tiếp diễn với 'while'."
+        "explanation": "Thì Quá khứ tiếp diễn với 'while'.",
+        "id": "anh9-unit-4-remembering-the-past-p10-looking-back-p-1"
       },
       {
         "type": "mcq",
         "question": "I wish our town _____ more trees and ancient parks like in the past.",
-        "options": ["had", "has", "will have", "have"],
+        "options": [
+          "had",
+          "has",
+          "will have",
+          "have"
+        ],
         "correct": 0,
-        "explanation": "Câu ước hiện tại: wish + S + V2/ed."
+        "explanation": "Câu ước hiện tại: wish + S + V2/ed.",
+        "id": "anh9-unit-4-remembering-the-past-p10-looking-back-p-2"
       }
     ]
   }

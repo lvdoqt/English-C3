@@ -377,36 +377,39 @@
           },
           {
             "id": "msq1",
-            "type": "msq",
+            "type": "mcq",
             "question_text": "Gerunds can be used as subjects in sentences.",
             "options": [
               "True",
               "False"
             ],
             "correct": 0,
-            "explanation": "Đúng. Danh động từ có thể làm chủ ngữ (Joining ASEAN brings benefits)."
+            "explanation": "Đúng. Danh động từ có thể làm chủ ngữ (Joining ASEAN brings benefits).",
+            "question": "Gerunds can be used as subjects in sentences."
           },
           {
             "id": "msq2",
-            "type": "msq",
+            "type": "mcq",
             "question_text": "After prepositions, we always use gerunds, not infinitives.",
             "options": [
               "True",
               "False"
             ],
             "correct": 0,
-            "explanation": "Đúng. Sau giới từ luôn dùng gerund (interested in learning, good at speaking)."
+            "explanation": "Đúng. Sau giới từ luôn dùng gerund (interested in learning, good at speaking).",
+            "question": "After prepositions, we always use gerunds, not infinitives."
           },
           {
             "id": "msq3",
-            "type": "msq",
+            "type": "mcq",
             "question_text": "ASEAN was established in 1995.",
             "options": [
               "True",
               "False"
             ],
             "correct": 1,
-            "explanation": "Sai. ASEAN được thành lập năm 1967. Việt Nam gia nhập năm 1995."
+            "explanation": "Sai. ASEAN được thành lập năm 1967. Việt Nam gia nhập năm 1995.",
+            "question": "ASEAN was established in 1995."
           },
           {
             "id": "sa1",

@@ -19,9 +19,15 @@
       {
         "type": "mcq",
         "question": "Which word has stress on the THIRD syllable?",
-        "options": ["unforgettable", "experience", "accomplishment", "obstacle"],
+        "options": [
+          "unforgettable",
+          "experience",
+          "accomplishment",
+          "obstacle"
+        ],
         "correct": 0,
-        "explanation": "unforgettable /ˌʌnfəˈɡetəbl/ có trọng âm ở âm tiết thứ 3."
+        "explanation": "unforgettable /ˌʌnfəˈɡetəbl/ có trọng âm ở âm tiết thứ 3.",
+        "id": "anh9-unit-5-our-experiences-p5-closer-look-1-p-1"
       }
     ]
   }

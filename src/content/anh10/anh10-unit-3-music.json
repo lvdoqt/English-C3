@@ -9,8 +9,8 @@
       "chapter": "Unit 3: Music",
       "chapter_id": "A10",
       "lesson_id": 3,
-      "description": "Học về âm nhạc, ca sĩ nổi tiếng, câu ghép và động từ nguyên thể có 'to' và không 'to'.",
-      "duration_minutes": 300,
+      "description": "Music: Compound sentences; To-infinitives and bare infinitives; luyện từ vựng, phát âm và 4 kỹ năng.",
+      "duration_minutes": 330,
       "difficulty_level": "easy",
       "is_published": true,
       "thumbnail_url": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?q=80&w=2670&auto=format&fit=crop",
@@ -20,71 +20,71 @@
           "id": "anh10-unit-3-p1",
           "name": "Part 1: Getting Started",
           "slug": "p1-getting-started",
-          "description": "Giới thiệu về âm nhạc và các chương trình tài năng âm nhạc",
-          "duration_minutes": 45,
-          "difficulty_level": "easy",
+          "file": "anh10-unit-3-p1-getting-started.json",
           "order": 1,
-          "file": "anh10-unit-3-p1-getting-started.json"
+          "duration_minutes": 45,
+          "difficulty_level": "medium",
+          "description": "Getting Started: Music"
         },
         {
           "id": "anh10-unit-3-p2",
-          "name": "Part 2: Language - Vocabulary",
+          "name": "Part 2: Language - Vocabulary and Pronunciation",
           "slug": "p2-vocabulary",
-          "description": "Từ vựng về âm nhạc và các chương trình biểu diễn",
-          "duration_minutes": 45,
-          "difficulty_level": "easy",
+          "file": "anh10-unit-3-p2-vocabulary.json",
           "order": 2,
-          "file": "anh10-unit-3-p2-vocabulary.json"
+          "duration_minutes": 45,
+          "difficulty_level": "medium",
+          "description": "Language - Vocabulary and Pronunciation: Music"
         },
         {
           "id": "anh10-unit-3-p3",
           "name": "Part 3: Language - Grammar",
           "slug": "p3-grammar",
-          "description": "Câu ghép và động từ nguyên thể có 'to' và không 'to'",
-          "duration_minutes": 60,
-          "difficulty_level": "medium",
+          "file": "anh10-unit-3-p3-grammar.json",
           "order": 3,
-          "file": "anh10-unit-3-p3-grammar.json"
+          "duration_minutes": 45,
+          "difficulty_level": "medium",
+          "description": "Compound sentences; To-infinitives and bare infinitives"
         },
         {
           "id": "anh10-unit-3-p4",
           "name": "Part 4: Reading",
           "slug": "p4-reading",
-          "description": "Đọc hiểu về các chương trình tài năng âm nhạc",
+          "file": "anh10-unit-3-p4-reading.json",
+          "order": 4,
           "duration_minutes": 45,
           "difficulty_level": "medium",
-          "order": 4,
-          "file": "anh10-unit-3-p4-reading.json"
+          "description": "Reading: Music"
         },
         {
           "id": "anh10-unit-3-p5",
           "name": "Part 5: Speaking",
           "slug": "p5-speaking",
-          "description": "Nói về âm nhạc và ca sĩ yêu thích",
+          "file": "anh10-unit-3-p5-speaking.json",
+          "order": 5,
           "duration_minutes": 45,
           "difficulty_level": "medium",
-          "order": 5,
-          "file": "anh10-unit-3-p5-speaking.json"
+          "description": "Speaking: Music"
         },
         {
           "id": "anh10-unit-3-p6",
           "name": "Part 6: Listening",
           "slug": "p6-listening",
-          "description": "Nghe phỏng vấn ca sĩ nổi tiếng",
+          "file": "anh10-unit-3-p6-listening.json",
+          "order": 6,
           "duration_minutes": 45,
           "difficulty_level": "medium",
-          "order": 6,
-          "file": "anh10-unit-3-p6-listening.json"
+          "description": "Listening: Music"
         },
         {
           "id": "anh10-unit-3-p7",
           "name": "Part 7: Writing",
           "slug": "p7-writing",
-          "description": "Viết về nhạc sĩ hoặc ca sĩ nổi tiếng",
+          "file": "anh10-unit-3-p7-writing.json",
+          "order": 7,
           "duration_minutes": 60,
           "difficulty_level": "hard",
-          "order": 7,
-          "file": "anh10-unit-3-p7-writing.json"
+          "description": "Write a blog post (120–150 words) sharing your experience at a music event."
         }
       ],
       "question_types": [
@@ -233,7 +233,12 @@
             "id": "mcq1",
             "type": "mcq",
             "question": "The ______ cheered loudly after the amazing performance.",
-            "options": ["audience", "composer", "instrument", "judge"],
+            "options": [
+              "audience",
+              "composer",
+              "instrument",
+              "judge"
+            ],
             "correct": 0,
             "explanation": "Audience: khán giả."
           },
@@ -241,7 +246,12 @@
             "id": "mcq2",
             "type": "mcq",
             "question": "She is a very ______ musician; she can play four instruments.",
-            "options": ["bad", "talented", "boring", "slow"],
+            "options": [
+              "bad",
+              "talented",
+              "boring",
+              "slow"
+            ],
             "correct": 1,
             "explanation": "Talented: tài năng."
           },
@@ -249,7 +259,12 @@
             "id": "mcq3",
             "type": "mcq",
             "question": "Beethoven was a famous ______ who wrote many classical pieces.",
-            "options": ["singer", "composer", "dancer", "actor"],
+            "options": [
+              "singer",
+              "composer",
+              "dancer",
+              "actor"
+            ],
             "correct": 1,
             "explanation": "Composer: nhà soạn nhạc."
           },
@@ -257,7 +272,12 @@
             "id": "mcq4",
             "type": "mcq",
             "question": "The band's ______ was broadcast live on TV.",
-            "options": ["perform", "performer", "performance", "performing"],
+            "options": [
+              "perform",
+              "performer",
+              "performance",
+              "performing"
+            ],
             "correct": 2,
             "explanation": "Cần danh từ 'performance' (buổi biểu diễn)."
           },
@@ -265,7 +285,12 @@
             "id": "mcq5",
             "type": "mcq",
             "question": "She decided ______ for the singing contest.",
-            "options": ["apply", "to apply", "applying", "applied"],
+            "options": [
+              "apply",
+              "to apply",
+              "applying",
+              "applied"
+            ],
             "correct": 1,
             "explanation": "Decide + to-V: quyết định làm gì."
           },
@@ -273,7 +298,12 @@
             "id": "mcq6",
             "type": "mcq",
             "question": "My parents let me ______ to the pop concert.",
-            "options": ["go", "to go", "going", "went"],
+            "options": [
+              "go",
+              "to go",
+              "going",
+              "went"
+            ],
             "correct": 0,
             "explanation": "Let + O + V(bare): để cho ai làm gì."
           },
@@ -281,7 +311,12 @@
             "id": "mcq7",
             "type": "mcq",
             "question": "I love rock music, ______ my sister prefers classical music.",
-            "options": ["and", "or", "but", "so"],
+            "options": [
+              "and",
+              "or",
+              "but",
+              "so"
+            ],
             "correct": 2,
             "explanation": "Dùng 'but' để chỉ sự đối lập."
           },
@@ -289,7 +324,12 @@
             "id": "mcq8",
             "type": "mcq",
             "question": "The music was too loud, ______ we had to leave early.",
-            "options": ["but", "or", "so", "and"],
+            "options": [
+              "but",
+              "or",
+              "so",
+              "and"
+            ],
             "correct": 2,
             "explanation": "Dùng 'so' để chỉ kết quả."
           },
@@ -297,7 +337,12 @@
             "id": "mcq9",
             "type": "mcq",
             "question": "He made us ______ for over an hour.",
-            "options": ["wait", "to wait", "waiting", "waited"],
+            "options": [
+              "wait",
+              "to wait",
+              "waiting",
+              "waited"
+            ],
             "correct": 0,
             "explanation": "Make + O + V(bare): bắt ai làm gì."
           },
@@ -305,33 +350,50 @@
             "id": "mcq10",
             "type": "mcq",
             "question": "She can ______ the piano very well.",
-            "options": ["play", "to play", "playing", "played"],
+            "options": [
+              "play",
+              "to play",
+              "playing",
+              "played"
+            ],
             "correct": 0,
             "explanation": "Modal verb (can) + V(bare)."
           },
           {
             "id": "msq1",
-            "type": "msq",
+            "type": "mcq",
             "question_text": "Compound sentences use conjunctions like 'and', 'but', 'or', and 'so'.",
-            "options": ["True", "False"],
+            "options": [
+              "True",
+              "False"
+            ],
             "correct": 0,
-            "explanation": "Đúng. Câu ghép sử dụng các liên từ kết hợp."
+            "explanation": "Đúng. Câu ghép sử dụng các liên từ kết hợp.",
+            "question": "Compound sentences use conjunctions like 'and', 'but', 'or', and 'so'."
           },
           {
             "id": "msq2",
-            "type": "msq",
+            "type": "mcq",
             "question_text": "To-infinitives are used after modal verbs like 'can' and 'must'.",
-            "options": ["True", "False"],
+            "options": [
+              "True",
+              "False"
+            ],
             "correct": 1,
-            "explanation": "Sai. Sau modal verbs dùng bare infinitive (không 'to')."
+            "explanation": "Sai. Sau modal verbs dùng bare infinitive (không 'to').",
+            "question": "To-infinitives are used after modal verbs like 'can' and 'must'."
           },
           {
             "id": "msq3",
-            "type": "msq",
+            "type": "mcq",
             "question_text": "The word 'perform' (verb) has stress on the second syllable.",
-            "options": ["True", "False"],
+            "options": [
+              "True",
+              "False"
+            ],
             "correct": 0,
-            "explanation": "Đúng. Động từ 2 âm tiết thường nhấn âm 2: per'form."
+            "explanation": "Đúng. Động từ 2 âm tiết thường nhấn âm 2: per'form.",
+            "question": "The word 'perform' (verb) has stress on the second syllable."
           },
           {
             "id": "sa1",

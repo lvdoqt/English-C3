@@ -103,7 +103,12 @@
             "id": "mcq1",
             "type": "mcq",
             "question": "We ______ solar panels next month.",
-            "options": ["install", "are installing", "installed", "will install"],
+            "options": [
+              "install",
+              "are installing",
+              "installed",
+              "will install"
+            ],
             "correct": 1,
             "explanation": "Kế hoạch đã sắp xếp → present continuous."
           },
@@ -111,7 +116,12 @@
             "id": "mcq2",
             "type": "mcq",
             "question": "Cars ______ fly in the future.",
-            "options": ["will", "won't", "do", "does"],
+            "options": [
+              "will",
+              "won't",
+              "do",
+              "does"
+            ],
             "correct": 0,
             "explanation": "Dự đoán tương lai → will."
           },
@@ -119,7 +129,12 @@
             "id": "mcq3",
             "type": "mcq",
             "question": "Your car is old, but ______ is new.",
-            "options": ["my", "mine", "I", "me"],
+            "options": [
+              "my",
+              "mine",
+              "I",
+              "me"
+            ],
             "correct": 1,
             "explanation": "Đại từ sở hữu → mine."
           },
@@ -127,7 +142,12 @@
             "id": "mcq4",
             "type": "mcq",
             "question": "I live in ______ Vietnam.",
-            "options": ["a", "an", "the", "no article"],
+            "options": [
+              "a",
+              "an",
+              "the",
+              "no article"
+            ],
             "correct": 3,
             "explanation": "Tên quốc gia thông thường không dùng mạo từ."
           },
@@ -135,7 +155,12 @@
             "id": "mcq5",
             "type": "mcq",
             "question": "______ USA is a big country.",
-            "options": ["A", "An", "The", "No article"],
+            "options": [
+              "A",
+              "An",
+              "The",
+              "No article"
+            ],
             "correct": 2,
             "explanation": "USA có 'States' → the."
           },
@@ -143,7 +168,12 @@
             "id": "mcq6",
             "type": "mcq",
             "question": "Solar energy is ______.",
-            "options": ["renewable", "non-renewable", "dirty", "expensive"],
+            "options": [
+              "renewable",
+              "non-renewable",
+              "dirty",
+              "expensive"
+            ],
             "correct": 0,
             "explanation": "Năng lượng mặt trời có thể tái tạo."
           },
@@ -151,7 +181,12 @@
             "id": "mcq7",
             "type": "mcq",
             "question": "I ______ the engineer tomorrow.",
-            "options": ["meet", "am meeting", "met", "will meet"],
+            "options": [
+              "meet",
+              "am meeting",
+              "met",
+              "will meet"
+            ],
             "correct": 1,
             "explanation": "Kế hoạch đã sắp xếp → present continuous."
           },
@@ -159,7 +194,12 @@
             "id": "mcq8",
             "type": "mcq",
             "question": "She is ______ teacher.",
-            "options": ["a", "an", "the", "no article"],
+            "options": [
+              "a",
+              "an",
+              "the",
+              "no article"
+            ],
             "correct": 0,
             "explanation": "Teacher bắt đầu bằng phụ âm → a."
           },
@@ -167,7 +207,12 @@
             "id": "mcq9",
             "type": "mcq",
             "question": "A car without a driver is ______.",
-            "options": ["flying", "driverless", "modern", "fast"],
+            "options": [
+              "flying",
+              "driverless",
+              "modern",
+              "fast"
+            ],
             "correct": 1,
             "explanation": "Xe không người lái → driverless."
           },
@@ -175,7 +220,12 @@
             "id": "mcq10",
             "type": "mcq",
             "question": "We should ______ energy.",
-            "options": ["waste", "save", "pollute", "destroy"],
+            "options": [
+              "waste",
+              "save",
+              "pollute",
+              "destroy"
+            ],
             "correct": 1,
             "explanation": "Tiết kiệm năng lượng → save."
           },
@@ -183,7 +233,12 @@
             "id": "mcq11",
             "type": "mcq",
             "question": "______ sun is hot.",
-            "options": ["A", "An", "The", "No article"],
+            "options": [
+              "A",
+              "An",
+              "The",
+              "No article"
+            ],
             "correct": 2,
             "explanation": "Mặt trời là vật duy nhất → the."
           },
@@ -191,7 +246,12 @@
             "id": "mcq12",
             "type": "mcq",
             "question": "Her car is fast, but ______ is faster.",
-            "options": ["my", "mine", "I", "me"],
+            "options": [
+              "my",
+              "mine",
+              "I",
+              "me"
+            ],
             "correct": 1,
             "explanation": "Đại từ sở hữu → mine."
           },
@@ -199,7 +259,12 @@
             "id": "mcq13",
             "type": "mcq",
             "question": "People ______ by spaceship in the future.",
-            "options": ["travel", "will travel", "travelled", "are travelling"],
+            "options": [
+              "travel",
+              "will travel",
+              "travelled",
+              "are travelling"
+            ],
             "correct": 1,
             "explanation": "Dự đoán tương lai → will."
           },
@@ -207,7 +272,12 @@
             "id": "mcq14",
             "type": "mcq",
             "question": "Coal is ______.",
-            "options": ["renewable", "clean", "non-renewable", "eco-friendly"],
+            "options": [
+              "renewable",
+              "clean",
+              "non-renewable",
+              "eco-friendly"
+            ],
             "correct": 2,
             "explanation": "Than đá không thể tái tạo."
           },
@@ -215,7 +285,12 @@
             "id": "mcq15",
             "type": "mcq",
             "question": "London is in ______ United Kingdom.",
-            "options": ["a", "an", "the", "no article"],
+            "options": [
+              "a",
+              "an",
+              "the",
+              "no article"
+            ],
             "correct": 2,
             "explanation": "United Kingdom có 'Kingdom' → the."
           },
@@ -223,7 +298,12 @@
             "id": "mcq16",
             "type": "mcq",
             "question": "They ______ a meeting about energy tomorrow.",
-            "options": ["have", "are having", "had", "will have"],
+            "options": [
+              "have",
+              "are having",
+              "had",
+              "will have"
+            ],
             "correct": 1,
             "explanation": "Kế hoạch đã sắp xếp → present continuous."
           },
@@ -231,7 +311,12 @@
             "id": "mcq17",
             "type": "mcq",
             "question": "I saw ______ elephant.",
-            "options": ["a", "an", "the", "no article"],
+            "options": [
+              "a",
+              "an",
+              "the",
+              "no article"
+            ],
             "correct": 1,
             "explanation": "Elephant bắt đầu bằng nguyên âm → an."
           },
@@ -239,7 +324,12 @@
             "id": "mcq18",
             "type": "mcq",
             "question": "This car is ______. It doesn't pollute.",
-            "options": ["dirty", "expensive", "eco-friendly", "slow"],
+            "options": [
+              "dirty",
+              "expensive",
+              "eco-friendly",
+              "slow"
+            ],
             "correct": 2,
             "explanation": "Không gây ô nhiễm → eco-friendly."
           },
@@ -247,7 +337,12 @@
             "id": "mcq19",
             "type": "mcq",
             "question": "I play ______ piano.",
-            "options": ["a", "an", "the", "no article"],
+            "options": [
+              "a",
+              "an",
+              "the",
+              "no article"
+            ],
             "correct": 2,
             "explanation": "Nhạc cụ → the."
           },
@@ -255,69 +350,94 @@
             "id": "mcq20",
             "type": "mcq",
             "question": "Oil will ______ in the future.",
-            "options": ["run out", "run in", "run up", "run down"],
+            "options": [
+              "run out",
+              "run in",
+              "run up",
+              "run down"
+            ],
             "correct": 0,
             "explanation": "Cạn kiệt → run out."
           },
           {
             "id": "tf1",
-            "type": "true-false",
+            "type": "mcq",
             "question": "Non-renewable energy sources will run out in the future.",
-            "correct": true,
+            "options": [
+              "True (Đúng)",
+              "False (Sai)"
+            ],
+            "correct": 0,
             "explanation": "Đúng. Bài đọc nói 'These sources will run out in the future'."
           },
           {
             "id": "tf2",
-            "type": "true-false",
+            "type": "mcq",
             "question": "Solar energy pollutes the environment.",
-            "correct": false,
+            "options": [
+              "True (Đúng)",
+              "False (Sai)"
+            ],
+            "correct": 1,
             "explanation": "Sai. Bài đọc nói solar energy 'It's clean'."
           },
           {
             "id": "tf3",
-            "type": "true-false",
+            "type": "mcq",
             "question": "Flying cars will fly above the traffic.",
-            "correct": true,
+            "options": [
+              "True (Đúng)",
+              "False (Sai)"
+            ],
+            "correct": 0,
             "explanation": "Đúng. Bài đọc nói 'These vehicles will fly above the traffic'."
           },
           {
             "id": "tf4",
-            "type": "true-false",
+            "type": "mcq",
             "question": "The capital of Australia is Sydney.",
-            "correct": false,
+            "options": [
+              "True (Đúng)",
+              "False (Sai)"
+            ],
+            "correct": 1,
             "explanation": "Sai. Bài đọc nói 'The capital is Canberra'."
           },
           {
             "id": "tf5",
-            "type": "true-false",
+            "type": "mcq",
             "question": "English is the official language in all English-speaking countries mentioned.",
-            "correct": true,
+            "options": [
+              "True (Đúng)",
+              "False (Sai)"
+            ],
+            "correct": 0,
             "explanation": "Đúng. Bài đọc nói 'English is the official language in all of them'."
           },
           {
             "id": "short1",
-            "type": "short-answer",
+            "type": "sa",
             "question": "Why are non-renewable energy sources a problem?",
             "answer": "Because they will run out and they pollute the environment",
             "explanation": "Bài đọc nói 'These sources will run out' và 'they pollute the environment'."
           },
           {
             "id": "short2",
-            "type": "short-answer",
+            "type": "sa",
             "question": "What are three types of renewable energy mentioned?",
             "answer": "Solar energy, wind energy, and hydro energy",
             "explanation": "Bài đọc đề cập đến solar, wind, và hydro energy."
           },
           {
             "id": "short3",
-            "type": "short-answer",
+            "type": "sa",
             "question": "What is the capital of the United Kingdom?",
             "answer": "London",
             "explanation": "Bài đọc nói 'The capital is London'."
           },
           {
             "id": "short4",
-            "type": "short-answer",
+            "type": "sa",
             "question": "What is the national symbol of Canada?",
             "answer": "The maple leaf",
             "explanation": "Bài đọc nói 'The maple leaf is the national symbol'."

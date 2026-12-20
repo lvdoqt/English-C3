@@ -19,72 +19,132 @@
       {
         "type": "mcq",
         "question": "The _____ the traffic, the more frustrated drivers become.",
-        "options": ["bad", "worse", "worst", "more bad"],
+        "options": [
+          "bad",
+          "worse",
+          "worst",
+          "more bad"
+        ],
         "correct": 1,
-        "explanation": "bad → worse (bất quy tắc)."
+        "explanation": "bad → worse (bất quy tắc).",
+        "id": "anh9-unit-2-city-life-p6-closer-look-2-p-1"
       },
       {
         "type": "mcq",
         "question": "Please _____ your work. (tiếp tục)",
-        "options": ["go on with", "go on at", "go on for", "go on about"],
+        "options": [
+          "go on with",
+          "go on at",
+          "go on for",
+          "go on about"
+        ],
         "correct": 0,
-        "explanation": "go on with = tiếp tục."
+        "explanation": "go on with = tiếp tục.",
+        "id": "anh9-unit-2-city-life-p6-closer-look-2-p-2"
       },
       {
         "type": "mcq",
         "question": "The more buses the city has, the _____ people drive cars.",
-        "options": ["more", "fewer", "less", "many"],
+        "options": [
+          "more",
+          "fewer",
+          "less",
+          "many"
+        ],
         "correct": 1,
-        "explanation": "fewer people = ít người hơn (fewer + danh từ đếm được)."
+        "explanation": "fewer people = ít người hơn (fewer + danh từ đếm được).",
+        "id": "anh9-unit-2-city-life-p6-closer-look-2-p-3"
       },
       {
         "type": "mcq",
         "question": "He _____ his shoes before entering the house. (cởi)",
-        "options": ["took off", "took in", "took on", "took up"],
+        "options": [
+          "took off",
+          "took in",
+          "took on",
+          "took up"
+        ],
         "correct": 0,
-        "explanation": "take off = cởi (giày, áo)."
+        "explanation": "take off = cởi (giày, áo).",
+        "id": "anh9-unit-2-city-life-p6-closer-look-2-p-4"
       },
       {
         "type": "mcq",
         "question": "The more you practise, the _____ you become.",
-        "options": ["good", "better", "best", "more good"],
+        "options": [
+          "good",
+          "better",
+          "best",
+          "more good"
+        ],
         "correct": 1,
-        "explanation": "good → better (bất quy tắc)."
+        "explanation": "good → better (bất quy tắc).",
+        "id": "anh9-unit-2-city-life-p6-closer-look-2-p-5"
       },
       {
         "type": "mcq",
         "question": "I can't _____ the new technology. (theo kịp)",
-        "options": ["keep up with", "keep on", "keep in", "keep at"],
+        "options": [
+          "keep up with",
+          "keep on",
+          "keep in",
+          "keep at"
+        ],
         "correct": 0,
-        "explanation": "keep up with = theo kịp."
+        "explanation": "keep up with = theo kịp.",
+        "id": "anh9-unit-2-city-life-p6-closer-look-2-p-6"
       },
       {
         "type": "mcq",
         "question": "The _____ the salary, the harder people work.",
-        "options": ["high", "higher", "highest", "more high"],
+        "options": [
+          "high",
+          "higher",
+          "highest",
+          "more high"
+        ],
         "correct": 1,
-        "explanation": "high → higher."
+        "explanation": "high → higher.",
+        "id": "anh9-unit-2-city-life-p6-closer-look-2-p-7"
       },
       {
         "type": "mcq",
         "question": "We have _____ milk. Please buy some more. (hết)",
-        "options": ["run out of", "run out", "run off", "run in"],
+        "options": [
+          "run out of",
+          "run out",
+          "run off",
+          "run in"
+        ],
         "correct": 0,
-        "explanation": "run out of = hết, cạn kiệt."
+        "explanation": "run out of = hết, cạn kiệt.",
+        "id": "anh9-unit-2-city-life-p6-closer-look-2-p-8"
       },
       {
         "type": "mcq",
         "question": "The more trees we plant, the _____ the air becomes.",
-        "options": ["clean", "cleaner", "cleanest", "more clean"],
+        "options": [
+          "clean",
+          "cleaner",
+          "cleanest",
+          "more clean"
+        ],
         "correct": 1,
-        "explanation": "clean → cleaner (tính từ ngắn)."
+        "explanation": "clean → cleaner (tính từ ngắn).",
+        "id": "anh9-unit-2-city-life-p6-closer-look-2-p-9"
       },
       {
         "type": "mcq",
         "question": "She wants to _____ a new hobby. (bắt đầu)",
-        "options": ["take up", "take off", "take in", "take on"],
+        "options": [
+          "take up",
+          "take off",
+          "take in",
+          "take on"
+        ],
         "correct": 0,
-        "explanation": "take up = bắt đầu (một sở thích)."
+        "explanation": "take up = bắt đầu (một sở thích).",
+        "id": "anh9-unit-2-city-life-p6-closer-look-2-p-10"
       },
       {
         "type": "matching",
@@ -119,7 +179,8 @@
             "right": "đi lại, di chuyển"
           }
         ],
-        "explanation": "Ghép đúng nghĩa của từng cụm động từ trong bài."
+        "explanation": "Ghép đúng nghĩa của từng cụm động từ trong bài.",
+        "id": "anh9-unit-2-city-life-p6-closer-look-2-p-11"
       }
     ],
     "exercises": [

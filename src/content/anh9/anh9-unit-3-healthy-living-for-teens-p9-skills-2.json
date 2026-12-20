@@ -19,9 +19,15 @@
       {
         "type": "mcq",
         "question": "What is the recommended duration for daily physical workout according to Dr. Mark?",
-        "options": ["10 minutes", "at least 30 minutes", "2 hours", "1 hour"],
+        "options": [
+          "10 minutes",
+          "at least 30 minutes",
+          "2 hours",
+          "1 hour"
+        ],
         "correct": 1,
-        "explanation": "Dr. Mark recommends doing at least 30 minutes of physical workout daily."
+        "explanation": "Dr. Mark recommends doing at least 30 minutes of physical workout daily.",
+        "id": "anh9-unit-3-healthy-living-for-teens-p9-skills-2-p-1"
       },
       {
         "type": "mcq",
@@ -33,7 +39,8 @@
           "My school has a very large playground."
         ],
         "correct": 1,
-        "explanation": "Câu nêu rõ chủ đề về cách xây dựng lối sống lành mạnh."
+        "explanation": "Câu nêu rõ chủ đề về cách xây dựng lối sống lành mạnh.",
+        "id": "anh9-unit-3-healthy-living-for-teens-p9-skills-2-p-2"
       },
       {
         "type": "mcq",
@@ -45,7 +52,8 @@
           "Play video games all night"
         ],
         "correct": 0,
-        "explanation": "Lời khuyên thứ 1 của Dr. Mark: Stop staying up late."
+        "explanation": "Lời khuyên thứ 1 của Dr. Mark: Stop staying up late.",
+        "id": "anh9-unit-3-healthy-living-for-teens-p9-skills-2-p-3"
       },
       {
         "type": "mcq",
@@ -57,21 +65,34 @@
           "Boiled eggs and salad"
         ],
         "correct": 0,
-        "explanation": "Dr. Mark khuyên nên tránh junk food và soft drinks."
+        "explanation": "Dr. Mark khuyên nên tránh junk food và soft drinks.",
+        "id": "anh9-unit-3-healthy-living-for-teens-p9-skills-2-p-4"
       },
       {
         "type": "mcq",
         "question": "Which linking word is commonly used to introduce the first point in a paragraph?",
-        "options": ["First of all", "In conclusion", "Finally", "However"],
+        "options": [
+          "First of all",
+          "In conclusion",
+          "Finally",
+          "However"
+        ],
         "correct": 0,
-        "explanation": "'First of all' dùng để mở đầu ý đầu tiên."
+        "explanation": "'First of all' dùng để mở đầu ý đầu tiên.",
+        "id": "anh9-unit-3-healthy-living-for-teens-p9-skills-2-p-5"
       },
       {
         "type": "mcq",
         "question": "Which word introduces the concluding sentence of a paragraph?",
-        "options": ["In conclusion", "First", "Second", "For example"],
+        "options": [
+          "In conclusion",
+          "First",
+          "Second",
+          "For example"
+        ],
         "correct": 0,
-        "explanation": "'In conclusion' dùng để tổng kết đoạn văn."
+        "explanation": "'In conclusion' dùng để tổng kết đoạn văn.",
+        "id": "anh9-unit-3-healthy-living-for-teens-p9-skills-2-p-6"
       },
       {
         "type": "mcq",
@@ -83,14 +104,21 @@
           "Play video games non-stop"
         ],
         "correct": 0,
-        "explanation": "Nói chuyện với chuyên gia tư vấn hoặc tập yoga để giảm lo âu."
+        "explanation": "Nói chuyện với chuyên gia tư vấn hoặc tập yoga để giảm lo âu.",
+        "id": "anh9-unit-3-healthy-living-for-teens-p9-skills-2-p-7"
       },
       {
         "type": "mcq",
         "question": "How many words should a short paragraph on healthy habits typically be?",
-        "options": ["100 - 120 words", "10 - 20 words", "500 words", "1000 words"],
+        "options": [
+          "100 - 120 words",
+          "10 - 20 words",
+          "500 words",
+          "1000 words"
+        ],
         "correct": 0,
-        "explanation": "Đoạn văn tiêu chuẩn cho học sinh THCS từ 100 - 120 từ."
+        "explanation": "Đoạn văn tiêu chuẩn cho học sinh THCS từ 100 - 120 từ.",
+        "id": "anh9-unit-3-healthy-living-for-teens-p9-skills-2-p-8"
       },
       {
         "type": "mcq",
@@ -102,7 +130,8 @@
           "To gain weight rapidly"
         ],
         "correct": 0,
-        "explanation": "Giúp tránh mệt mỏi và khôi phục năng lượng thể chất."
+        "explanation": "Giúp tránh mệt mỏi và khôi phục năng lượng thể chất.",
+        "id": "anh9-unit-3-healthy-living-for-teens-p9-skills-2-p-9"
       },
       {
         "type": "mcq",
@@ -114,7 +143,8 @@
           "financial loss"
         ],
         "correct": 0,
-        "explanation": "Coi trọng sức khỏe mang lại hạnh phúc dài lâu."
+        "explanation": "Coi trọng sức khỏe mang lại hạnh phúc dài lâu.",
+        "id": "anh9-unit-3-healthy-living-for-teens-p9-skills-2-p-10"
       }
     ],
     "exercises": [
@@ -142,7 +172,12 @@
         "id": "u3p9-mcq2",
         "type": "mcq",
         "question": "Which transition word is used to introduce the concluding sentence of a paragraph?",
-        "options": ["In conclusion", "First", "Second", "For example"],
+        "options": [
+          "In conclusion",
+          "First",
+          "Second",
+          "For example"
+        ],
         "correct": 0,
         "explanation": "'In conclusion' dùng để kết bài / kết đoạn văn."
       },
@@ -151,11 +186,26 @@
         "type": "matching",
         "question": "Nối các phần của dàn bài (bên trái) với nội dung minh họa tương ứng (bên phải):",
         "pairs": [
-          { "left": "Topic Sentence", "right": "There are several simple ways teenagers can maintain a healthy lifestyle." },
-          { "left": "Diet Tip", "right": "First, you should eat more fruits, vegetables, and whole grains." },
-          { "left": "Exercise Tip", "right": "Second, it is essential to do at least 30 minutes of physical workout daily." },
-          { "left": "Stress Tip", "right": "Third, talk to your school counsellor if you feel anxious before exams." },
-          { "left": "Concluding Sentence", "right": "In conclusion, making health your priority will make your life happier." }
+          {
+            "left": "Topic Sentence",
+            "right": "There are several simple ways teenagers can maintain a healthy lifestyle."
+          },
+          {
+            "left": "Diet Tip",
+            "right": "First, you should eat more fruits, vegetables, and whole grains."
+          },
+          {
+            "left": "Exercise Tip",
+            "right": "Second, it is essential to do at least 30 minutes of physical workout daily."
+          },
+          {
+            "left": "Stress Tip",
+            "right": "Third, talk to your school counsellor if you feel anxious before exams."
+          },
+          {
+            "left": "Concluding Sentence",
+            "right": "In conclusion, making health your priority will make your life happier."
+          }
         ],
         "explanation": "Ghép đúng các thành phần cấu trúc đoạn văn với câu ví dụ minh họa."
       },

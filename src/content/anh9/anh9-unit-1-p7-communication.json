@@ -34,70 +34,125 @@
           "I want you to carry this suitcase."
         ],
         "correct": 0,
-        "explanation": "'Do you mind + V-ing?' là cách nhờ giúp đỡ lịch sự."
+        "explanation": "'Do you mind + V-ing?' là cách nhờ giúp đỡ lịch sự.",
+        "id": "anh9-unit-1-p7-communication-p-1"
       },
       {
         "type": "mcq",
         "question": "What is a polite way to respond when someone asks for help?",
-        "options": ["No!", "Not at all.", "Go away.", "I'm busy."],
+        "options": [
+          "No!",
+          "Not at all.",
+          "Go away.",
+          "I'm busy."
+        ],
         "correct": 1,
-        "explanation": "'Not at all' là cách trả lời lịch sự khi được nhờ giúp đỡ."
+        "explanation": "'Not at all' là cách trả lời lịch sự khi được nhờ giúp đỡ.",
+        "id": "anh9-unit-1-p7-communication-p-2"
       },
       {
         "type": "mcq",
         "question": "'Could you show me how to open this gate, please?' The phrase 'Could you' is used to _____.",
-        "options": ["give an order", "make a polite request", "express surprise", "ask for permission"],
+        "options": [
+          "give an order",
+          "make a polite request",
+          "express surprise",
+          "ask for permission"
+        ],
         "correct": 1,
-        "explanation": "'Could you + V...?' dùng để yêu cầu lịch sự."
+        "explanation": "'Could you + V...?' dùng để yêu cầu lịch sự.",
+        "id": "anh9-unit-1-p7-communication-p-3"
       },
       {
         "type": "mcq",
         "question": "Which is a polite way to REFUSE a request?",
-        "options": ["No, I won't.", "I'm afraid I can't.", "Not possible.", "Never."],
+        "options": [
+          "No, I won't.",
+          "I'm afraid I can't.",
+          "Not possible.",
+          "Never."
+        ],
         "correct": 1,
-        "explanation": "'I'm afraid I can't' là cách từ chối lịch sự."
+        "explanation": "'I'm afraid I can't' là cách từ chối lịch sự.",
+        "id": "anh9-unit-1-p7-communication-p-4"
       },
       {
         "type": "mcq",
         "question": "The dialogue practice: 'Do you mind lending me your pen?' - '_____. Here you are.'",
-        "options": ["Yes, I do", "Not at all", "I'm afraid I can't", "No thanks"],
+        "options": [
+          "Yes, I do",
+          "Not at all",
+          "I'm afraid I can't",
+          "No thanks"
+        ],
         "correct": 1,
-        "explanation": "'Not at all' là câu trả lời phù hợp khi đồng ý cho mượn."
+        "explanation": "'Not at all' là câu trả lời phù hợp khi đồng ý cho mượn.",
+        "id": "anh9-unit-1-p7-communication-p-5"
       },
       {
         "type": "mcq",
         "question": "What does 'pedestrian street' mean?",
-        "options": ["đường cao tốc", "phố đi bộ", "đường một chiều", "ngõ cụt"],
+        "options": [
+          "đường cao tốc",
+          "phố đi bộ",
+          "đường một chiều",
+          "ngõ cụt"
+        ],
         "correct": 1,
-        "explanation": "pedestrian street = phố đi bộ."
+        "explanation": "pedestrian street = phố đi bộ.",
+        "id": "anh9-unit-1-p7-communication-p-6"
       },
       {
         "type": "mcq",
         "question": "Binh goes to Nguyen Hue Pedestrian Street every _____.",
-        "options": ["day", "Sunday", "month", "year"],
+        "options": [
+          "day",
+          "Sunday",
+          "month",
+          "year"
+        ],
         "correct": 1,
-        "explanation": "Binh goes there every Sunday (according to the listening)."
+        "explanation": "Binh goes there every Sunday (according to the listening).",
+        "id": "anh9-unit-1-p7-communication-p-7"
       },
       {
         "type": "mcq",
         "question": "How far is the Sydney Opera House from Mira's house?",
-        "options": ["2 km", "5 km", "10 km", "15 km"],
+        "options": [
+          "2 km",
+          "5 km",
+          "10 km",
+          "15 km"
+        ],
         "correct": 1,
-        "explanation": "The Sydney Opera House is 5 km from Mira's house."
+        "explanation": "The Sydney Opera House is 5 km from Mira's house.",
+        "id": "anh9-unit-1-p7-communication-p-8"
       },
       {
         "type": "mcq",
         "question": "What do Mira's children do at the Sydney Opera House?",
-        "options": ["sing and dance", "run up and down the stairs and feed seagulls", "take photos", "buy souvenirs"],
+        "options": [
+          "sing and dance",
+          "run up and down the stairs and feed seagulls",
+          "take photos",
+          "buy souvenirs"
+        ],
         "correct": 1,
-        "explanation": "Her children run up and down the stairs and feed seagulls."
+        "explanation": "Her children run up and down the stairs and feed seagulls.",
+        "id": "anh9-unit-1-p7-communication-p-9"
       },
       {
         "type": "mcq",
         "question": "Which question is appropriate to ask about someone's favourite place?",
-        "options": ["What is your favourite place of interest?", "How old are you?", "What is your job?", "Where do you work?"],
+        "options": [
+          "What is your favourite place of interest?",
+          "How old are you?",
+          "What is your job?",
+          "Where do you work?"
+        ],
         "correct": 0,
-        "explanation": "'What is your favourite place of interest?' là câu hỏi phù hợp về địa điểm yêu thích."
+        "explanation": "'What is your favourite place of interest?' là câu hỏi phù hợp về địa điểm yêu thích.",
+        "id": "anh9-unit-1-p7-communication-p-10"
       },
       {
         "type": "matching",
@@ -124,7 +179,8 @@
             "right": "I'm afraid I can't."
           }
         ],
-        "explanation": "Ghép đúng cách nhờ giúp đỡ với cách đáp lại lịch sự tương ứng."
+        "explanation": "Ghép đúng cách nhờ giúp đỡ với cách đáp lại lịch sự tương ứng.",
+        "id": "anh9-unit-1-p7-communication-p-11"
       }
     ],
     "exercises": [

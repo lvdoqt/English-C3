@@ -19,16 +19,28 @@
       {
         "type": "mcq",
         "question": "Which word ends in -ion and has stress on the syllable right before it?",
-        "options": ["tradition", "historic", "bare", "preserve"],
+        "options": [
+          "tradition",
+          "historic",
+          "bare",
+          "preserve"
+        ],
         "correct": 0,
-        "explanation": "tradition /trəˈdɪʃn/ có trọng âm ở âm dɪ ngay trước -tion."
+        "explanation": "tradition /trəˈdɪʃn/ có trọng âm ở âm dɪ ngay trước -tion.",
+        "id": "anh9-unit-4-remembering-the-past-p5-closer-look-1-p-1"
       },
       {
         "type": "mcq",
         "question": "Building temples and pagodas is a _____ practice in Vietnamese history.",
-        "options": ["historic", "bare", "physical", "delay"],
+        "options": [
+          "historic",
+          "bare",
+          "physical",
+          "delay"
+        ],
         "correct": 0,
-        "explanation": "historic practice = tập tục có giá trị lịch sử."
+        "explanation": "historic practice = tập tục có giá trị lịch sử.",
+        "id": "anh9-unit-4-remembering-the-past-p5-closer-look-1-p-2"
       }
     ]
   }

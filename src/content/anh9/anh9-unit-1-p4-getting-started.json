@@ -23,77 +23,138 @@
       {
         "type": "reading",
         "title": "1. Listen and Read",
-        "text": "Ann: Hi, Mi. Long time no see. How're you doing?\nMi: I'm fine, thanks. By the way, we moved to a new house in a suburb last month.\nAnn: Oh, that's why I haven't seen you in the Reading Club very often.\nMi: Yes. We're still busy moving in, you know.\nAnn: How's your new neighbourhood?\nMi: It's much bigger than our old one. The streets are wider, and there are fewer people.\nAnn: What about the facilities?\nMi: It has all the things we need: shopping malls, parks, and hospitals. And there's a craft village near our house.\nAnn: Great! How're your new neighbours?\nMi: They're nice. Last Sunday when I was looking for the way to the bus station, a lady came and showed me the way. I think we will get on with them.\nAnn: That reminds me of the time our family moved to Viet Nam. We didn't know where to buy stuff for our house, and the new neighbours in the community gave us useful advice.\nMi: Sure. I really love where I live now."
+        "text": "Ann: Hi, Mi. Long time no see. How're you doing?\nMi: I'm fine, thanks. By the way, we moved to a new house in a suburb last month.\nAnn: Oh, that's why I haven't seen you in the Reading Club very often.\nMi: Yes. We're still busy moving in, you know.\nAnn: How's your new neighbourhood?\nMi: It's much bigger than our old one. The streets are wider, and there are fewer people.\nAnn: What about the facilities?\nMi: It has all the things we need: shopping malls, parks, and hospitals. And there's a craft village near our house.\nAnn: Great! How're your new neighbours?\nMi: They're nice. Last Sunday when I was looking for the way to the bus station, a lady came and showed me the way. I think we will get on with them.\nAnn: That reminds me of the time our family moved to Viet Nam. We didn't know where to buy stuff for our house, and the new neighbours in the community gave us useful advice.\nMi: Sure. I really love where I live now.",
+        "id": "anh9-unit-1-p4-getting-started-p-1"
       },
       {
         "type": "mcq",
         "question": "Mi's family moved to a new house in a _____.",
-        "options": ["city centre", "suburb", "village", "town"],
+        "options": [
+          "city centre",
+          "suburb",
+          "village",
+          "town"
+        ],
         "correct": 1,
-        "explanation": "Mi's family moved to a new house in a suburb."
+        "explanation": "Mi's family moved to a new house in a suburb.",
+        "id": "anh9-unit-1-p4-getting-started-p-2"
       },
       {
         "type": "mcq",
         "question": "What did a lady do when Mi was looking for the bus station?",
-        "options": ["She ignored Mi.", "She showed Mi the way.", "She called a taxi.", "She walked away."],
+        "options": [
+          "She ignored Mi.",
+          "She showed Mi the way.",
+          "She called a taxi.",
+          "She walked away."
+        ],
         "correct": 1,
-        "explanation": "A lady came and showed Mi the way to the bus station."
+        "explanation": "A lady came and showed Mi the way to the bus station.",
+        "id": "anh9-unit-1-p4-getting-started-p-3"
       },
       {
         "type": "mcq",
         "question": "Ann's family moved to Viet Nam because _____.",
-        "options": ["they wanted to travel", "they didn't know where to buy stuff", "they got useful advice", "the text doesn't say exactly"],
+        "options": [
+          "they wanted to travel",
+          "they didn't know where to buy stuff",
+          "they got useful advice",
+          "the text doesn't say exactly"
+        ],
         "correct": 3,
-        "explanation": "Ann mentioned her family moved to Viet Nam but didn't give the exact reason in the dialogue."
+        "explanation": "Ann mentioned her family moved to Viet Nam but didn't give the exact reason in the dialogue.",
+        "id": "anh9-unit-1-p4-getting-started-p-4"
       },
       {
         "type": "mcq",
         "question": "The new neighbours gave Ann's family _____.",
-        "options": ["money", "useful advice", "food", "furniture"],
+        "options": [
+          "money",
+          "useful advice",
+          "food",
+          "furniture"
+        ],
         "correct": 1,
-        "explanation": "The new neighbours gave them useful advice."
+        "explanation": "The new neighbours gave them useful advice.",
+        "id": "anh9-unit-1-p4-getting-started-p-5"
       },
       {
         "type": "mcq",
         "question": "In the dialogue, Mi says the streets in her new neighbourhood are _____.",
-        "options": ["narrower", "wider", "dirtier", "quieter"],
+        "options": [
+          "narrower",
+          "wider",
+          "dirtier",
+          "quieter"
+        ],
         "correct": 1,
-        "explanation": "Mi said 'The streets are wider' in her new neighbourhood."
+        "explanation": "Mi said 'The streets are wider' in her new neighbourhood.",
+        "id": "anh9-unit-1-p4-getting-started-p-6"
       },
       {
         "type": "mcq",
         "question": "There is a _____ near Mi's new house.",
-        "options": ["shopping mall", "cinema", "craft village", "museum"],
+        "options": [
+          "shopping mall",
+          "cinema",
+          "craft village",
+          "museum"
+        ],
         "correct": 2,
-        "explanation": "There's a craft village near Mi's house."
+        "explanation": "There's a craft village near Mi's house.",
+        "id": "anh9-unit-1-p4-getting-started-p-7"
       },
       {
         "type": "mcq",
         "question": "How does Mi feel about her new place?",
-        "options": ["She doesn't like it.", "She loves it.", "She feels neutral.", "She wants to move again."],
+        "options": [
+          "She doesn't like it.",
+          "She loves it.",
+          "She feels neutral.",
+          "She wants to move again."
+        ],
         "correct": 1,
-        "explanation": "Mi said 'I really love where I live now.'"
+        "explanation": "Mi said 'I really love where I live now.'",
+        "id": "anh9-unit-1-p4-getting-started-p-8"
       },
       {
         "type": "mcq",
         "question": "What facilities does Mi's new neighbourhood have?",
-        "options": ["parks and cinemas", "shopping malls, parks, and hospitals", "schools and restaurants", "libraries and theatres"],
+        "options": [
+          "parks and cinemas",
+          "shopping malls, parks, and hospitals",
+          "schools and restaurants",
+          "libraries and theatres"
+        ],
         "correct": 1,
-        "explanation": "Mi's new neighbourhood has shopping malls, parks, and hospitals."
+        "explanation": "Mi's new neighbourhood has shopping malls, parks, and hospitals.",
+        "id": "anh9-unit-1-p4-getting-started-p-9"
       },
       {
         "type": "mcq",
         "question": "The phrase 'get on with' in the dialogue means _____.",
-        "options": ["có quan hệ tốt", "lên xe", "tiếp tục", "mặc vào"],
+        "options": [
+          "có quan hệ tốt",
+          "lên xe",
+          "tiếp tục",
+          "mặc vào"
+        ],
         "correct": 0,
-        "explanation": "get on with = có mối quan hệ tốt với ai."
+        "explanation": "get on with = có mối quan hệ tốt với ai.",
+        "id": "anh9-unit-1-p4-getting-started-p-10"
       },
       {
         "type": "mcq",
         "question": "Ann said 'That reminds me of the time our family moved...' The phrasal verb 'remind...of' means _____.",
-        "options": ["gợi nhớ", "quên đi", "nhắc nhở", "kể lại"],
+        "options": [
+          "gợi nhớ",
+          "quên đi",
+          "nhắc nhở",
+          "kể lại"
+        ],
         "correct": 0,
-        "explanation": "remind...of = gợi nhớ cho ai về điều gì."
+        "explanation": "remind...of = gợi nhớ cho ai về điều gì.",
+        "id": "anh9-unit-1-p4-getting-started-p-11"
       },
       {
         "type": "matching",
@@ -132,7 +193,8 @@
             "right": "show the way"
           }
         ],
-        "explanation": "Ghép đúng nghĩa giữa từ vựng tiếng Anh trong đoạn hội thoại và nghĩa tiếng Việt."
+        "explanation": "Ghép đúng nghĩa giữa từ vựng tiếng Anh trong đoạn hội thoại và nghĩa tiếng Việt.",
+        "id": "anh9-unit-1-p4-getting-started-p-12"
       }
     ],
     "exercises": [

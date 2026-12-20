@@ -1,40 +1,47 @@
 ---
 interface Props {
-  current: number;
-  total: number;
   lessonId: string;
+  lessonIds?: string[];
+  label?: string;
 }
 
-const { current, total, lessonId } = Astro.props;
-const percentage = Math.round((current / total) * 100);
+const { lessonId, lessonIds = [], label = 'Tiến độ học tập' } = Astro.props;
+const trackedIds = lessonIds.length > 0 ? lessonIds : [lessonId];
 ---
 
-<div class="bg-white rounded-xl shadow-soft border border-gray-100 p-6">
+<div
+  class="bg-white dark:bg-gray-800 rounded-xl shadow-soft border border-gray-100 dark:border-gray-700 p-6"
+  data-progress-tracker
+  data-lesson-id={lessonId}
+  data-tracked-ids={JSON.stringify(trackedIds)}
+>
   <div class="flex items-center justify-between mb-4">
-    <h3 class="text-sm font-bold text-gray-900 flex items-center">
-      <svg class="w-5 h-5 mr-2 text-primary-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+    <h3 class="text-sm font-bold text-gray-900 dark:text-gray-100 flex items-center">
+      <svg class="w-5 h-5 mr-2 text-primary-600 dark:text-primary-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
       </svg>
-      Tiến độ học tập
+      {label}
     </h3>
-    <span class="text-2xl font-bold text-primary-600">{percentage}%</span>
+    <span data-progress-percent class="text-2xl font-bold text-primary-600 dark:text-primary-400">0%</span>
   </div>
 
   <div class="relative">
-    <div class="h-3 bg-gray-200 rounded-full overflow-hidden">
+    <div class="h-3 bg-gray-200 dark:bg-gray-700 rounded-full overflow-hidden">
       <div
+        data-progress-bar
         class="h-full bg-gradient-to-r from-primary-500 to-secondary-500 rounded-full transition-all duration-500"
-        style={`width: ${percentage}%`}
+        style="width: 0%"
       ></div>
     </div>
   </div>
 
-  <div class="mt-3 flex items-center justify-between text-xs text-gray-600">
-    <span>{current}/{total} bài đã học</span>
+  <div class="mt-4 flex flex-wrap items-center justify-between gap-2 text-xs text-gray-600 dark:text-gray-400">
+    <span data-progress-count>0/{trackedIds.length} bài đã học</span>
     <button
       id="mark-complete-btn"
+      type="button"
       data-lesson-id={lessonId}
-      class="px-3 py-1.5 bg-primary-600 text-white rounded-lg hover:bg-primary-700 transition-colors font-medium text-sm flex items-center"
+      class="px-3 py-1.5 bg-primary-600 text-white rounded-lg hover:bg-primary-700 transition-colors font-medium text-sm flex items-center cursor-pointer"
     >
       <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
@@ -45,117 +52,150 @@ const percentage = Math.round((current / total) * 100);
 </div>
 
 <script>
-  // Progress tracking with localStorage
   const STORAGE_KEY = 'lms_lesson_progress';
 
-  interface LessonProgress {
-    [lessonId: string]: {
-      completed: boolean;
-      lastVisited: string;
-      completedAt?: string;
-    };
+  interface LessonProgressEntry {
+    completed: boolean;
+    lastVisited: string;
+    completedAt?: string;
+    score?: number;
   }
 
-  function getProgress(): LessonProgress {
-    const stored = localStorage.getItem(STORAGE_KEY);
-    return stored ? JSON.parse(stored) : {};
-  }
+  type LessonProgressMap = Record<string, LessonProgressEntry>;
 
-  function saveProgress(progress: LessonProgress) {
-    localStorage.setItem(STORAGE_KEY, JSON.stringify(progress));
-  }
-
-  function markLessonComplete(lessonId: string) {
-    const progress = getProgress();
-    progress[lessonId] = {
-      completed: true,
-      lastVisited: new Date().toISOString(),
-      completedAt: new Date().toISOString(),
-    };
-    saveProgress(progress);
-
-    // Dispatch custom event for progress update
-    window.dispatchEvent(new CustomEvent('progressUpdated', { detail: progress }));
-  }
-
-  function trackVisit(lessonId: string) {
-    const progress = getProgress();
-    if (!progress[lessonId]) {
-      progress[lessonId] = {
-        completed: false,
-        lastVisited: new Date().toISOString(),
-      };
-    } else {
-      progress[lessonId].lastVisited = new Date().toISOString();
+  function getProgress(): LessonProgressMap {
+    try {
+      const stored = localStorage.getItem(STORAGE_KEY);
+      const parsed = stored ? JSON.parse(stored) : {};
+      return parsed && typeof parsed === 'object' ? parsed : {};
+    } catch {
+      return {};
     }
-    saveProgress(progress);
   }
 
-  // Initialize on page load
-  document.addEventListener('DOMContentLoaded', () => {
-    const btn = document.getElementById('mark-complete-btn');
-    if (btn) {
-      const lessonId = btn.getAttribute('data-lesson-id');
-      if (lessonId) {
-        // Track visit
-        trackVisit(lessonId);
+  function saveProgress(progress: LessonProgressMap) {
+    try {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(progress));
+      window.dispatchEvent(new CustomEvent('progressUpdated', { detail: progress }));
+    } catch {
+      // Ignore storage quota/security errors
+    }
+  }
 
-        // Check if already completed
-        const progress = getProgress();
-        if (progress[lessonId]?.completed) {
-          btn.innerHTML = `
-            <svg class="w-4 h-4 mr-1" fill="currentColor" viewBox="0 0 24 24">
-              <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
-            </svg>
-            Đã hoàn thành
-          `;
-          btn.classList.remove('bg-primary-600', 'hover:bg-primary-700');
-          btn.classList.add('bg-success-600', 'hover:bg-success-700');
-        }
+  function showToast(text: string, isComplete: boolean) {
+    const message = document.createElement('div');
+    message.className = `fixed top-20 right-4 ${isComplete ? 'bg-success-600' : 'bg-gray-700'} text-white px-5 py-3 rounded-lg shadow-lg z-50 animate-fade-in text-sm font-medium`;
+    message.textContent = text;
+    document.body.appendChild(message);
+    setTimeout(() => message.remove(), 2500);
+  }
 
-        // Add click handler
-        btn.addEventListener('click', () => {
-          markLessonComplete(lessonId);
-          btn.innerHTML = `
-            <svg class="w-4 h-4 mr-1" fill="currentColor" viewBox="0 0 24 24">
-              <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
-            </svg>
-            Đã hoàn thành
-          `;
-          btn.classList.remove('bg-primary-600', 'hover:bg-primary-700');
-          btn.classList.add('bg-success-600', 'hover:bg-success-700');
+  function renderTracker(container: HTMLElement, progress: LessonProgressMap) {
+    const lessonId = container.getAttribute('data-lesson-id') || '';
+    let trackedIds: string[] = [];
+    try {
+      const raw = container.getAttribute('data-tracked-ids');
+      const parsed = raw ? JSON.parse(raw) : [];
+      if (Array.isArray(parsed)) trackedIds = parsed;
+    } catch {
+      trackedIds = lessonId ? [lessonId] : [];
+    }
 
-          // Show success message
-          const message = document.createElement('div');
-          message.className = 'fixed top-4 right-4 bg-success-600 text-white px-6 py-3 rounded-lg shadow-lg z-50 animate-fade-in';
-          message.innerHTML = `
-            <div class="flex items-center">
-              <svg class="w-5 h-5 mr-2" fill="currentColor" viewBox="0 0 24 24">
-                <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
-              </svg>
-              Đã đánh dấu hoàn thành bài học!
-            </div>
-          `;
-          document.body.appendChild(message);
-          setTimeout(() => message.remove(), 3000);
-        });
+    const total = trackedIds.length || 1;
+    const completedCount = trackedIds.filter(id => Boolean(progress[id]?.completed)).length;
+    const pct = Math.round((completedCount / total) * 100);
+
+    const pctEl = container.querySelector('[data-progress-percent]');
+    const barEl = container.querySelector<HTMLElement>('[data-progress-bar]');
+    const countEl = container.querySelector('[data-progress-count]');
+    const btn = container.querySelector<HTMLButtonElement>('#mark-complete-btn');
+
+    if (pctEl) pctEl.textContent = `${pct}%`;
+    if (barEl) barEl.style.width = `${pct}%`;
+    if (countEl) countEl.textContent = `${completedCount}/${trackedIds.length} bài đã học`;
+
+    if (btn && lessonId) {
+      const isCompleted = Boolean(progress[lessonId]?.completed);
+      if (isCompleted) {
+        btn.innerHTML = `
+          <svg class="w-4 h-4 mr-1" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+          </svg>
+          Đã hoàn thành
+        `;
+        btn.classList.remove('bg-primary-600', 'hover:bg-primary-700');
+        btn.classList.add('bg-success-600', 'hover:bg-success-700');
+      } else {
+        btn.innerHTML = `
+          <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+          </svg>
+          Đánh dấu hoàn thành
+        `;
+        btn.classList.remove('bg-success-600', 'hover:bg-success-700');
+        btn.classList.add('bg-primary-600', 'hover:bg-primary-700');
       }
     }
-  });
+  }
+
+  function initProgressTrackers() {
+    const containers = document.querySelectorAll<HTMLElement>('[data-progress-tracker]');
+    if (!containers.length) return;
+
+    containers.forEach(container => {
+      const lessonId = container.getAttribute('data-lesson-id') || '';
+      if (lessonId) {
+        const progress = getProgress();
+        if (!progress[lessonId]) {
+          progress[lessonId] = { completed: false, lastVisited: new Date().toISOString() };
+        } else {
+          progress[lessonId].lastVisited = new Date().toISOString();
+        }
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(progress));
+        } catch {
+          // ignore
+        }
+        renderTracker(container, progress);
+      }
+
+      const btn = container.querySelector<HTMLButtonElement>('#mark-complete-btn');
+      btn?.addEventListener('click', () => {
+        if (!lessonId) return;
+        const progress = getProgress();
+        const nextCompleted = !progress[lessonId]?.completed;
+        progress[lessonId] = {
+          ...(progress[lessonId] || {}),
+          completed: nextCompleted,
+          lastVisited: new Date().toISOString(),
+          completedAt: nextCompleted ? new Date().toISOString() : undefined,
+        };
+        saveProgress(progress);
+        showToast(
+          nextCompleted ? '✓ Đã đánh dấu hoàn thành bài học!' : 'Đã bỏ đánh dấu hoàn thành',
+          nextCompleted
+        );
+      });
+    });
+
+    window.addEventListener('progressUpdated', () => {
+      const progress = getProgress();
+      containers.forEach(container => renderTracker(container, progress));
+    });
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initProgressTrackers);
+  } else {
+    initProgressTrackers();
+  }
 </script>
 
 <style>
   @keyframes fade-in {
-    from {
-      opacity: 0;
-      transform: translateY(-10px);
-    }
-    to {
-      opacity: 1;
-      transform: translateY(0);
-    }
+    from { opacity: 0; transform: translateY(-10px); }
+    to { opacity: 1; transform: translateY(0); }
   }
-
   .animate-fade-in {
     animation: fade-in 0.3s ease-out;
   }

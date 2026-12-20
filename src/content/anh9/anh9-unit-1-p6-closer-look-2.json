@@ -19,72 +19,132 @@
       {
         "type": "mcq",
         "question": "Complete: 'I don't know _____ to do.'",
-        "options": ["what", "why", "which", "whose"],
+        "options": [
+          "what",
+          "why",
+          "which",
+          "whose"
+        ],
         "correct": 0,
-        "explanation": "what to do = làm gì."
+        "explanation": "what to do = làm gì.",
+        "id": "anh9-unit-1-p6-closer-look-2-p-1"
       },
       {
         "type": "mcq",
         "question": "She asked me _____ to go.",
-        "options": ["what", "why", "where", "who"],
+        "options": [
+          "what",
+          "why",
+          "where",
+          "who"
+        ],
         "correct": 2,
-        "explanation": "where to go = đi đâu."
+        "explanation": "where to go = đi đâu.",
+        "id": "anh9-unit-1-p6-closer-look-2-p-2"
       },
       {
         "type": "mcq",
         "question": "Which question word CANNOT be used with 'to-infinitive'?",
-        "options": ["what", "where", "why", "how"],
+        "options": [
+          "what",
+          "where",
+          "why",
+          "how"
+        ],
         "correct": 2,
-        "explanation": "'why' không được dùng trong cấu trúc 'Wh-word + to-infinitive'."
+        "explanation": "'why' không được dùng trong cấu trúc 'Wh-word + to-infinitive'.",
+        "id": "anh9-unit-1-p6-closer-look-2-p-3"
       },
       {
         "type": "mcq",
         "question": "The phrasal verb 'look after' means _____.",
-        "options": ["tìm kiếm", "chăm sóc", "nhìn vào", "chờ đợi"],
+        "options": [
+          "tìm kiếm",
+          "chăm sóc",
+          "nhìn vào",
+          "chờ đợi"
+        ],
         "correct": 1,
-        "explanation": "look after = chăm sóc."
+        "explanation": "look after = chăm sóc.",
+        "id": "anh9-unit-1-p6-closer-look-2-p-4"
       },
       {
         "type": "mcq",
         "question": "They _____ a new community centre in our suburb last year.",
-        "options": ["set off", "set up", "set out", "set in"],
+        "options": [
+          "set off",
+          "set up",
+          "set out",
+          "set in"
+        ],
         "correct": 1,
-        "explanation": "set up = thành lập."
+        "explanation": "set up = thành lập.",
+        "id": "anh9-unit-1-p6-closer-look-2-p-5"
       },
       {
         "type": "mcq",
         "question": "He showed me _____ to use this machine.",
-        "options": ["what", "how", "where", "when"],
+        "options": [
+          "what",
+          "how",
+          "where",
+          "when"
+        ],
         "correct": 1,
-        "explanation": "how to use = cách sử dụng."
+        "explanation": "how to use = cách sử dụng.",
+        "id": "anh9-unit-1-p6-closer-look-2-p-6"
       },
       {
         "type": "mcq",
         "question": "The phrasal verb 'carry out' means _____.",
-        "options": ["thực hiện", "mang đi", "tiếp tục", "thành lập"],
+        "options": [
+          "thực hiện",
+          "mang đi",
+          "tiếp tục",
+          "thành lập"
+        ],
         "correct": 0,
-        "explanation": "carry out = thực hiện."
+        "explanation": "carry out = thực hiện.",
+        "id": "anh9-unit-1-p6-closer-look-2-p-7"
       },
       {
         "type": "mcq",
         "question": "I wonder _____ to ask for help.",
-        "options": ["when", "where", "who", "what"],
+        "options": [
+          "when",
+          "where",
+          "who",
+          "what"
+        ],
         "correct": 2,
-        "explanation": "who to ask = hỏi ai."
+        "explanation": "who to ask = hỏi ai.",
+        "id": "anh9-unit-1-p6-closer-look-2-p-8"
       },
       {
         "type": "mcq",
         "question": "Traditional skills are _____ down from generation to generation.",
-        "options": ["handed", "turned", "cut", "broken"],
+        "options": [
+          "handed",
+          "turned",
+          "cut",
+          "broken"
+        ],
         "correct": 0,
-        "explanation": "hand down = truyền lại (thế hệ này sang thế hệ khác)."
+        "explanation": "hand down = truyền lại (thế hệ này sang thế hệ khác).",
+        "id": "anh9-unit-1-p6-closer-look-2-p-9"
       },
       {
         "type": "mcq",
         "question": "Tell me _____ to start the project.",
-        "options": ["what", "why", "when", "which"],
+        "options": [
+          "what",
+          "why",
+          "when",
+          "which"
+        ],
         "correct": 2,
-        "explanation": "when to start = khi nào bắt đầu."
+        "explanation": "when to start = khi nào bắt đầu.",
+        "id": "anh9-unit-1-p6-closer-look-2-p-10"
       },
       {
         "type": "matching",
@@ -115,7 +175,8 @@
             "right": "chọn cái nào"
           }
         ],
-        "explanation": "Ghép đúng nghĩa của cấu trúc từ để hỏi + động từ nguyên mẫu có to."
+        "explanation": "Ghép đúng nghĩa của cấu trúc từ để hỏi + động từ nguyên mẫu có to.",
+        "id": "anh9-unit-1-p6-closer-look-2-p-11"
       }
     ],
     "exercises": [

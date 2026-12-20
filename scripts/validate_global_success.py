@@ -20,7 +20,9 @@ def check_questions(items, location, practice=False):
         require(identifier and identifier not in ids, f'{location}: missing/duplicate exercise id')
         ids.add(identifier)
         kind = q.get('type')
-        require(kind in ({'mcq', 'audio', 'flashcard', 'reading'} if practice else {'mcq', 'reading', 'essay'}), f'{location}: unsupported {kind}')
+        allowed = ({'mcq', 'audio', 'flashcard', 'reading', 'matching', 'fib', 'sa'}
+                   if practice else {'mcq', 'reading', 'essay', 'matching', 'fib', 'sa'})
+        require(kind in allowed, f'{location}: unsupported {kind}')
         if kind in {'mcq', 'audio'}:
             require(q.get('question') and q.get('explanation'), f'{location}: missing question/explanation')
             options = q.get('options', [])
@@ -37,6 +39,13 @@ def check_questions(items, location, practice=False):
                 check_questions([{**sub, 'type': 'mcq', 'id': str(i)} for i, sub in enumerate(q['questions'])], location)
         elif kind == 'essay':
             require(q.get('question') and q.get('answer_guide') and q.get('explanation'), f'{location}: incomplete open task')
+        elif kind == 'matching':
+            require(isinstance(q.get('pairs'), list) and len(q['pairs']) > 0, f'{location}: missing pairs')
+        elif kind == 'fib':
+            require(isinstance(q.get('sentences'), list) and isinstance(q.get('blanks'), list) and len(q['blanks']) > 0,
+                    f'{location}: incomplete fib')
+        elif kind == 'sa':
+            require(q.get('correct') is not None or q.get('answer') is not None, f'{location}: missing sa answer')
 
 
 def main():

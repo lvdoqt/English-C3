@@ -19,72 +19,132 @@
       {
         "type": "mcq",
         "question": "If you want to be healthy, you _____ eat more vegetables.",
-        "options": ["should", "would", "could have", "must to"],
+        "options": [
+          "should",
+          "would",
+          "could have",
+          "must to"
+        ],
         "correct": 0,
-        "explanation": "Dùng 'should' đưa ra lời khuyên trong câu điều kiện loại 1."
+        "explanation": "Dùng 'should' đưa ra lời khuyên trong câu điều kiện loại 1.",
+        "id": "anh9-unit-3-healthy-living-for-teens-p3-grammar-p-1"
       },
       {
         "type": "mcq",
         "question": "If Minh _____ up late, he will feel sleepy in class tomorrow.",
-        "options": ["stays", "stayed", "will stay", "has stayed"],
+        "options": [
+          "stays",
+          "stayed",
+          "will stay",
+          "has stayed"
+        ],
         "correct": 0,
-        "explanation": "Mệnh đề If dùng thì Hiện tại đơn: 'If Minh stays'."
+        "explanation": "Mệnh đề If dùng thì Hiện tại đơn: 'If Minh stays'.",
+        "id": "anh9-unit-3-healthy-living-for-teens-p3-grammar-p-2"
       },
       {
         "type": "mcq",
         "question": "If you don't manage your time well, you _____ run out of time for homework.",
-        "options": ["might", "would", "should have", "must to"],
+        "options": [
+          "might",
+          "would",
+          "should have",
+          "must to"
+        ],
         "correct": 0,
-        "explanation": "might + V-inf chỉ khả năng có thể xảy ra ở hiện tại/tương lai."
+        "explanation": "might + V-inf chỉ khả năng có thể xảy ra ở hiện tại/tương lai.",
+        "id": "anh9-unit-3-healthy-living-for-teens-p3-grammar-p-3"
       },
       {
         "type": "mcq",
         "question": "Chọn từ có trọng âm khác với các từ còn lại:",
-        "options": ["counsellor", "priority", "optimistic", "nutrition"],
+        "options": [
+          "counsellor",
+          "priority",
+          "optimistic",
+          "nutrition"
+        ],
         "correct": 0,
-        "explanation": "'counsellor' có trọng âm 1 /ˈkaʊnsələ/. Ba từ còn lại: priority (âm 2), optimistic (âm 3), nutrition (âm 2)."
+        "explanation": "'counsellor' có trọng âm 1 /ˈkaʊnsələ/. Ba từ còn lại: priority (âm 2), optimistic (âm 3), nutrition (âm 2).",
+        "id": "anh9-unit-3-healthy-living-for-teens-p3-grammar-p-4"
       },
       {
         "type": "mcq",
         "question": "If you experience severe stress, you _____ talk to a counsellor immediately.",
-        "options": ["must", "would", "did", "were"],
+        "options": [
+          "must",
+          "would",
+          "did",
+          "were"
+        ],
         "correct": 0,
-        "explanation": "'must' thể hiện sự cần thiết / bắt buộc trong câu điều kiện loại 1."
+        "explanation": "'must' thể hiện sự cần thiết / bắt buộc trong câu điều kiện loại 1.",
+        "id": "anh9-unit-3-healthy-living-for-teens-p3-grammar-p-5"
       },
       {
         "type": "mcq",
         "question": "If you eat too many sweets, you _____ develop toothache.",
-        "options": ["may", "would", "must to", "did"],
+        "options": [
+          "may",
+          "would",
+          "must to",
+          "did"
+        ],
         "correct": 0,
-        "explanation": "'may' chỉ khả năng có thể xảy ra."
+        "explanation": "'may' chỉ khả năng có thể xảy ra.",
+        "id": "anh9-unit-3-healthy-living-for-teens-p3-grammar-p-6"
       },
       {
         "type": "mcq",
         "question": "If we _____ time management skills, we can reduce exam stress.",
-        "options": ["learn", "learned", "will learn", "has learned"],
+        "options": [
+          "learn",
+          "learned",
+          "will learn",
+          "has learned"
+        ],
         "correct": 0,
-        "explanation": "Mệnh đề IF dùng thì Hiện tại đơn: 'If we learn'."
+        "explanation": "Mệnh đề IF dùng thì Hiện tại đơn: 'If we learn'.",
+        "id": "anh9-unit-3-healthy-living-for-teens-p3-grammar-p-7"
       },
       {
         "type": "mcq",
         "question": "Which 3-syllable word has stress on the FIRST syllable?",
-        "options": ["exercise", "priority", "nutrition", "anxiety"],
+        "options": [
+          "exercise",
+          "priority",
+          "nutrition",
+          "anxiety"
+        ],
         "correct": 0,
-        "explanation": "'exercise' (/ˈeksəsaɪz/) có trọng âm ở âm tiết thứ 1."
+        "explanation": "'exercise' (/ˈeksəsaɪz/) có trọng âm ở âm tiết thứ 1.",
+        "id": "anh9-unit-3-healthy-living-for-teens-p3-grammar-p-8"
       },
       {
         "type": "mcq",
         "question": "If you feel sick, you _____ stay at home and rest.",
-        "options": ["should", "would", "did", "were"],
+        "options": [
+          "should",
+          "would",
+          "did",
+          "were"
+        ],
         "correct": 0,
-        "explanation": "'should' đưa ra lời khuyên hợp lý."
+        "explanation": "'should' đưa ra lời khuyên hợp lý.",
+        "id": "anh9-unit-3-healthy-living-for-teens-p3-grammar-p-9"
       },
       {
         "type": "mcq",
         "question": "If teenagers make health their priority, they _____ live happier lives.",
-        "options": ["can", "would", "must to", "could have"],
+        "options": [
+          "can",
+          "would",
+          "must to",
+          "could have"
+        ],
         "correct": 0,
-        "explanation": "'can' thể hiện khả năng đạt được lối sống hạnh phúc hơn."
+        "explanation": "'can' thể hiện khả năng đạt được lối sống hạnh phúc hơn.",
+        "id": "anh9-unit-3-healthy-living-for-teens-p3-grammar-p-10"
       }
     ],
     "exercises": [
@@ -92,7 +152,12 @@
         "id": "u3p3-mcq1",
         "type": "mcq",
         "question": "If you eat too much fast food, you _____ gain weight easily.",
-        "options": ["may", "would", "must to", "did"],
+        "options": [
+          "may",
+          "would",
+          "must to",
+          "did"
+        ],
         "correct": 0,
         "explanation": "'may' chỉ khả năng có thể xảy ra ở hiện tại/tương lai."
       },
@@ -100,7 +165,12 @@
         "id": "u3p3-mcq2",
         "type": "mcq",
         "question": "If Linh _____ yoga every morning, she can reduce her daily stress.",
-        "options": ["practices", "practiced", "will practice", "has practiced"],
+        "options": [
+          "practices",
+          "practiced",
+          "will practice",
+          "has practiced"
+        ],
         "correct": 0,
         "explanation": "Mệnh đề IF dùng thì Hiện tại đơn: 'practices'."
       },
@@ -108,7 +178,12 @@
         "id": "u3p3-mcq3",
         "type": "mcq",
         "question": "If you want to have strong muscles, you _____ do regular exercise.",
-        "options": ["should", "would", "had to", "could have"],
+        "options": [
+          "should",
+          "would",
+          "had to",
+          "could have"
+        ],
         "correct": 0,
         "explanation": "'should' đưa ra lời khuyên phù hợp."
       },
@@ -116,7 +191,12 @@
         "id": "u3p3-mcq4",
         "type": "mcq",
         "question": "If he doesn't sleep well tonight, he _____ feel exhausted tomorrow.",
-        "options": ["might", "would", "were", "did"],
+        "options": [
+          "might",
+          "would",
+          "were",
+          "did"
+        ],
         "correct": 0,
         "explanation": "'might' chỉ khả năng xảy ra kết quả."
       },
@@ -124,7 +204,12 @@
         "id": "u3p3-mcq5",
         "type": "mcq",
         "question": "Which 3-syllable word has stress on the SECOND syllable?",
-        "options": ["priority", "counsellor", "exercise", "physical"],
+        "options": [
+          "priority",
+          "counsellor",
+          "exercise",
+          "physical"
+        ],
         "correct": 0,
         "explanation": "pri-O-ri-ty (4 âm tiết, trọng âm 2) / nu-TRI-tion (3 âm tiết, trọng âm 2). Trong các lựa chọn: priority (/praɪˈɒrəti/ trọng âm 2)."
       },
@@ -132,7 +217,12 @@
         "id": "u3p3-mcq6",
         "type": "mcq",
         "question": "Which word has a different stress pattern from the others?",
-        "options": ["optimistic", "counsellor", "exercise", "physical"],
+        "options": [
+          "optimistic",
+          "counsellor",
+          "exercise",
+          "physical"
+        ],
         "correct": 0,
         "explanation": "optimistic (/ˌɒptɪˈmɪstɪk/ trọng âm 3), các từ còn lại trọng âm 1."
       },
@@ -140,7 +230,12 @@
         "id": "u3p3-mcq7",
         "type": "mcq",
         "question": "If students manage their time well, they _____ finish all assignments on time.",
-        "options": ["can", "would", "must to", "were"],
+        "options": [
+          "can",
+          "would",
+          "must to",
+          "were"
+        ],
         "correct": 0,
         "explanation": "'can' chỉ khả năng hoàn thành nhiệm vụ."
       },
@@ -148,7 +243,12 @@
         "id": "u3p3-mcq8",
         "type": "mcq",
         "question": "If you feel sick, you _____ stay at home and rest.",
-        "options": ["must", "would", "did", "were"],
+        "options": [
+          "must",
+          "would",
+          "did",
+          "were"
+        ],
         "correct": 0,
         "explanation": "'must' thể hiện sự cần thiết bắt buộc để hồi phục sức khỏe."
       },
@@ -157,11 +257,26 @@
         "type": "matching",
         "question": "Nối mệnh đề IF (bên trái) với mệnh đề chính sử dụng động từ khuyết thiếu tương ứng (bên phải):",
         "pairs": [
-          { "left": "If you feel tired,", "right": "you should go to bed early." },
-          { "left": "If you want to stay fit,", "right": "you can join a sports club." },
-          { "left": "If you experience severe stress,", "right": "you must talk to a counsellor." },
-          { "left": "If it rains tomorrow,", "right": "we might cancel the outdoor workout." },
-          { "left": "If you skip breakfast,", "right": "you may lack energy in class." }
+          {
+            "left": "If you feel tired,",
+            "right": "you should go to bed early."
+          },
+          {
+            "left": "If you want to stay fit,",
+            "right": "you can join a sports club."
+          },
+          {
+            "left": "If you experience severe stress,",
+            "right": "you must talk to a counsellor."
+          },
+          {
+            "left": "If it rains tomorrow,",
+            "right": "we might cancel the outdoor workout."
+          },
+          {
+            "left": "If you skip breakfast,",
+            "right": "you may lack energy in class."
+          }
         ],
         "explanation": "Ghép đúng mệnh đề câu điều kiện loại 1 với động từ khuyết thiếu phù hợp."
       },

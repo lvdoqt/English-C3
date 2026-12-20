@@ -15,16 +15,28 @@
       {
         "type": "mcq",
         "question": "Have you ever _____ an ancient cave before?",
-        "options": ["explored", "explore", "exploring", "explores"],
+        "options": [
+          "explored",
+          "explore",
+          "exploring",
+          "explores"
+        ],
         "correct": 0,
-        "explanation": "Cấu trúc Have you ever + V3 ➜ 'explored'."
+        "explanation": "Cấu trúc Have you ever + V3 ➜ 'explored'.",
+        "id": "anh9-unit-5-our-experiences-p10-looking-back-p-1"
       },
       {
         "type": "mcq",
         "question": "She _____ a gold medal in the regional swimming competition last month.",
-        "options": ["won", "has won", "win", "wins"],
+        "options": [
+          "won",
+          "has won",
+          "win",
+          "wins"
+        ],
         "correct": 0,
-        "explanation": "Có mốc thời gian cụ thể trong quá khứ ('last month') ➜ Quá khứ đơn: 'won'."
+        "explanation": "Có mốc thời gian cụ thể trong quá khứ ('last month') ➜ Quá khứ đơn: 'won'.",
+        "id": "anh9-unit-5-our-experiences-p10-looking-back-p-2"
       }
     ]
   }

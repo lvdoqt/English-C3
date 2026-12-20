@@ -15,72 +15,132 @@
       {
         "type": "mcq",
         "question": "If you want to reduce stress, you _____ try meditation.",
-        "options": ["should", "would", "must to", "could have"],
+        "options": [
+          "should",
+          "would",
+          "must to",
+          "could have"
+        ],
         "correct": 0,
-        "explanation": "'should' thể hiện lời khuyên hợp lý nhất."
+        "explanation": "'should' thể hiện lời khuyên hợp lý nhất.",
+        "id": "anh9-unit-3-healthy-living-for-teens-p6-closer-look-2-p-1"
       },
       {
         "type": "mcq",
         "question": "If we _____ now, we can arrive at the sports centre on time.",
-        "options": ["leave", "left", "will leave", "leaving"],
+        "options": [
+          "leave",
+          "left",
+          "will leave",
+          "leaving"
+        ],
         "correct": 0,
-        "explanation": "Mệnh đề If dùng thì Hiện tại đơn: 'leave'."
+        "explanation": "Mệnh đề If dùng thì Hiện tại đơn: 'leave'.",
+        "id": "anh9-unit-3-healthy-living-for-teens-p6-closer-look-2-p-2"
       },
       {
         "type": "mcq",
         "question": "If you feel sick, you _____ go out in the cold rain.",
-        "options": ["mustn't", "don't have", "shouldn't", "wouldn't"],
+        "options": [
+          "mustn't",
+          "don't have",
+          "shouldn't",
+          "wouldn't"
+        ],
         "correct": 2,
-        "explanation": "'shouldn't' = không nên ra ngoài mưa lạnh."
+        "explanation": "'shouldn't' = không nên ra ngoài mưa lạnh.",
+        "id": "anh9-unit-3-healthy-living-for-teens-p6-closer-look-2-p-3"
       },
       {
         "type": "mcq",
         "question": "If you don't sleep well tonight, you _____ feel exhausted tomorrow.",
-        "options": ["might", "would", "did", "were"],
+        "options": [
+          "might",
+          "would",
+          "did",
+          "were"
+        ],
         "correct": 0,
-        "explanation": "'might' chỉ khả năng có thể bị kiệt sức vào ngày mai."
+        "explanation": "'might' chỉ khả năng có thể bị kiệt sức vào ngày mai.",
+        "id": "anh9-unit-3-healthy-living-for-teens-p6-closer-look-2-p-4"
       },
       {
         "type": "mcq",
         "question": "If teenagers make health their priority, they _____ live happier lives.",
-        "options": ["can", "would", "must to", "could have"],
+        "options": [
+          "can",
+          "would",
+          "must to",
+          "could have"
+        ],
         "correct": 0,
-        "explanation": "'can' thể hiện khả năng đạt được lối sống hạnh phúc hơn."
+        "explanation": "'can' thể hiện khả năng đạt được lối sống hạnh phúc hơn.",
+        "id": "anh9-unit-3-healthy-living-for-teens-p6-closer-look-2-p-5"
       },
       {
         "type": "mcq",
         "question": "If you want to maintain good health, you _____ skip your morning workouts.",
-        "options": ["shouldn't", "must", "can", "may"],
+        "options": [
+          "shouldn't",
+          "must",
+          "can",
+          "may"
+        ],
         "correct": 0,
-        "explanation": "'shouldn't' = không nên bỏ tập thể dục sáng."
+        "explanation": "'shouldn't' = không nên bỏ tập thể dục sáng.",
+        "id": "anh9-unit-3-healthy-living-for-teens-p6-closer-look-2-p-6"
       },
       {
         "type": "mcq",
         "question": "If Nam _____ fast food every day, he may gain weight easily.",
-        "options": ["eats", "ate", "will eat", "has eaten"],
+        "options": [
+          "eats",
+          "ate",
+          "will eat",
+          "has eaten"
+        ],
         "correct": 0,
-        "explanation": "Mệnh đề IF dùng thì Hiện tại đơn: 'eats'."
+        "explanation": "Mệnh đề IF dùng thì Hiện tại đơn: 'eats'.",
+        "id": "anh9-unit-3-healthy-living-for-teens-p6-closer-look-2-p-7"
       },
       {
         "type": "mcq",
         "question": "If we don't manage our time well, we _____ delay our school projects.",
-        "options": ["may", "would", "must to", "did"],
+        "options": [
+          "may",
+          "would",
+          "must to",
+          "did"
+        ],
         "correct": 0,
-        "explanation": "'may' chỉ khả năng có thể xảy ra."
+        "explanation": "'may' chỉ khả năng có thể xảy ra.",
+        "id": "anh9-unit-3-healthy-living-for-teens-p6-closer-look-2-p-8"
       },
       {
         "type": "mcq",
         "question": "If you experience severe stress, you _____ seek help immediately.",
-        "options": ["must", "would", "did", "were"],
+        "options": [
+          "must",
+          "would",
+          "did",
+          "were"
+        ],
         "correct": 0,
-        "explanation": "'must' chỉ sự cần thiết bắt buộc."
+        "explanation": "'must' chỉ sự cần thiết bắt buộc.",
+        "id": "anh9-unit-3-healthy-living-for-teens-p6-closer-look-2-p-9"
       },
       {
         "type": "mcq",
         "question": "If you drink at least 2 litres of water a day, you _____ feel more energetic.",
-        "options": ["can", "would", "must to", "could have"],
+        "options": [
+          "can",
+          "would",
+          "must to",
+          "could have"
+        ],
         "correct": 0,
-        "explanation": "'can' chỉ khả năng thể chất cảm thấy tràn đầy năng lượng hơn."
+        "explanation": "'can' chỉ khả năng thể chất cảm thấy tràn đầy năng lượng hơn.",
+        "id": "anh9-unit-3-healthy-living-for-teens-p6-closer-look-2-p-10"
       }
     ],
     "exercises": [
@@ -88,7 +148,12 @@
         "id": "u3p6-mcq1",
         "type": "mcq",
         "question": "If you want to have good physical health, you _____ skip your daily workouts.",
-        "options": ["shouldn't", "must", "can", "may"],
+        "options": [
+          "shouldn't",
+          "must",
+          "can",
+          "may"
+        ],
         "correct": 0,
         "explanation": "'shouldn't' = không nên bỏ tập luyện hàng ngày."
       },
@@ -96,7 +161,12 @@
         "id": "u3p6-mcq2",
         "type": "mcq",
         "question": "If Mai _____ enough sleep, she will not feel tired in class.",
-        "options": ["gets", "got", "will get", "has got"],
+        "options": [
+          "gets",
+          "got",
+          "will get",
+          "has got"
+        ],
         "correct": 0,
         "explanation": "Mệnh đề IF dùng thì Hiện tại đơn: 'If Mai gets'."
       },
@@ -104,7 +174,12 @@
         "id": "u3p6-mcq3",
         "type": "mcq",
         "question": "If you experience severe anxiety, you _____ talk to your parents or a counsellor.",
-        "options": ["must", "would", "did", "were"],
+        "options": [
+          "must",
+          "would",
+          "did",
+          "were"
+        ],
         "correct": 0,
         "explanation": "'must' thể hiện sự cần thiết quan trọng."
       },
@@ -112,7 +187,12 @@
         "id": "u3p6-mcq4",
         "type": "mcq",
         "question": "If we practice time management, we _____ complete our projects before the deadline.",
-        "options": ["can", "would", "must to", "did"],
+        "options": [
+          "can",
+          "would",
+          "must to",
+          "did"
+        ],
         "correct": 0,
         "explanation": "'can' chỉ khả năng thực hiện."
       },
@@ -120,7 +200,12 @@
         "id": "u3p6-mcq5",
         "type": "mcq",
         "question": "If Nam eats too much junk food, he _____ suffer from stomach ache.",
-        "options": ["may", "would", "must to", "did"],
+        "options": [
+          "may",
+          "would",
+          "must to",
+          "did"
+        ],
         "correct": 0,
         "explanation": "'may' chỉ khả năng có thể xảy ra."
       },
@@ -128,7 +213,12 @@
         "id": "u3p6-mcq6",
         "type": "mcq",
         "question": "If you don't drink enough water, you _____ get headaches easily.",
-        "options": ["might", "would", "had", "were"],
+        "options": [
+          "might",
+          "would",
+          "had",
+          "were"
+        ],
         "correct": 0,
         "explanation": "'might' chỉ khả năng phát sinh cơn đau đầu."
       },
@@ -137,11 +227,26 @@
         "type": "matching",
         "question": "Nối mệnh đề IF (bên trái) với mệnh đề chính chứa Modal Verb tương ứng (bên phải):",
         "pairs": [
-          { "left": "If you feel stressed about exams,", "right": "you should talk to the school counsellor." },
-          { "left": "If you wake up early,", "right": "you can do morning yoga." },
-          { "left": "If you want to keep fit,", "right": "you must exercise regularly." },
-          { "left": "If you eat too many sweets,", "right": "you may damage your teeth." },
-          { "left": "If you stay up late tonight,", "right": "you might feel exhausted tomorrow." }
+          {
+            "left": "If you feel stressed about exams,",
+            "right": "you should talk to the school counsellor."
+          },
+          {
+            "left": "If you wake up early,",
+            "right": "you can do morning yoga."
+          },
+          {
+            "left": "If you want to keep fit,",
+            "right": "you must exercise regularly."
+          },
+          {
+            "left": "If you eat too many sweets,",
+            "right": "you may damage your teeth."
+          },
+          {
+            "left": "If you stay up late tonight,",
+            "right": "you might feel exhausted tomorrow."
+          }
         ],
         "explanation": "Ghép đúng vế IF với mệnh đề chính sử dụng các động từ khuyết thiếu should, can, must, may, might."
       },

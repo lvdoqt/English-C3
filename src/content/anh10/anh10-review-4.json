@@ -179,7 +179,12 @@
             "id": "mcq1",
             "type": "mcq",
             "question": "He said that they ______ a volunteer campaign the next day.",
-            "options": ["start", "will start", "would start", "started"],
+            "options": [
+              "start",
+              "will start",
+              "would start",
+              "started"
+            ],
             "correct": 2,
             "explanation": "Câu gián tiếp lùi thì 'will' thành 'would' (the next day)."
           },
@@ -187,7 +192,12 @@
             "id": "mcq2",
             "type": "mcq",
             "question": "If people ______ awareness of the environment, the planet will be better.",
-            "options": ["have", "had", "will have", "having"],
+            "options": [
+              "have",
+              "had",
+              "will have",
+              "having"
+            ],
             "correct": 0,
             "explanation": "Câu điều kiện loại 1."
           },
@@ -195,7 +205,12 @@
             "id": "mcq3",
             "type": "mcq",
             "question": "Ecotourism can provide ______ benefits to the local community.",
-            "options": ["economic", "economy", "economically", "economical"],
+            "options": [
+              "economic",
+              "economy",
+              "economically",
+              "economical"
+            ],
             "correct": 0,
             "explanation": "Economic benefits: lợi ích kinh tế."
           },
@@ -203,7 +218,12 @@
             "id": "mcq4",
             "type": "mcq",
             "question": "If I ______ more time, I would join the environmental club.",
-            "options": ["have", "had", "will have", "am having"],
+            "options": [
+              "have",
+              "had",
+              "will have",
+              "am having"
+            ],
             "correct": 1,
             "explanation": "Câu điều kiện loại 2."
           },
@@ -211,7 +231,12 @@
             "id": "mcq5",
             "type": "mcq",
             "question": "Many animals are losing their natural ______ due to deforestation.",
-            "options": ["habitat", "habit", "habitation", "habitant"],
+            "options": [
+              "habitat",
+              "habit",
+              "habitation",
+              "habitant"
+            ],
             "correct": 0,
             "explanation": "Natural habitat: môi trường sống tự nhiên."
           },
@@ -219,7 +244,12 @@
             "id": "mcq6",
             "type": "mcq",
             "question": "She told me that she ______ to an ecotourism destination before.",
-            "options": ["goes", "went", "has gone", "had gone"],
+            "options": [
+              "goes",
+              "went",
+              "has gone",
+              "had gone"
+            ],
             "correct": 3,
             "explanation": "Câu gián tiếp lùi thì quá khứ đơn/hiện tại hoàn thành thành quá khứ hoàn thành."
           },
@@ -227,7 +257,12 @@
             "id": "mcq7",
             "type": "mcq",
             "question": "The ______ of endangered species is a global priority.",
-            "options": ["preserve", "preservation", "preservative", "preserved"],
+            "options": [
+              "preserve",
+              "preservation",
+              "preservative",
+              "preserved"
+            ],
             "correct": 1,
             "explanation": "The preservation: sự bảo tồn."
           },
@@ -235,7 +270,12 @@
             "id": "mcq8",
             "type": "mcq",
             "question": "If you ______ a lot of plastic, it will take hundreds of years to decompose.",
-            "options": ["use", "used", "will use", "uses"],
+            "options": [
+              "use",
+              "used",
+              "will use",
+              "uses"
+            ],
             "correct": 0,
             "explanation": "Câu điều kiện loại 1."
           },
@@ -243,7 +283,12 @@
             "id": "mcq9",
             "type": "mcq",
             "question": "They asked me ______ I liked traveling to remote areas.",
-            "options": ["if", "that", "what", "which"],
+            "options": [
+              "if",
+              "that",
+              "what",
+              "which"
+            ],
             "correct": 0,
             "explanation": "Câu gián tiếp dạng câu hỏi Yes/No (dùng if/whether)."
           },
@@ -251,7 +296,12 @@
             "id": "mcq10",
             "type": "mcq",
             "question": "We should encourage ______ travel to protect the ecosystem.",
-            "options": ["sustainable", "harmful", "mass", "fast"],
+            "options": [
+              "sustainable",
+              "harmful",
+              "mass",
+              "fast"
+            ],
             "correct": 0,
             "explanation": "Sustainable travel: du lịch bền vững."
           },
@@ -259,7 +309,12 @@
             "id": "mcq11",
             "type": "mcq",
             "question": "The scientist explained that global warming ______ a serious threat.",
-            "options": ["is", "was", "has been", "will be"],
+            "options": [
+              "is",
+              "was",
+              "has been",
+              "will be"
+            ],
             "correct": 1,
             "explanation": "Câu gián tiếp lùi thì hiện tại đơn thành quá khứ đơn."
           },
@@ -267,7 +322,12 @@
             "id": "mcq12",
             "type": "mcq",
             "question": "If we ______ more trees, we would have cleaner air.",
-            "options": ["plant", "planted", "will plant", "plants"],
+            "options": [
+              "plant",
+              "planted",
+              "will plant",
+              "plants"
+            ],
             "correct": 1,
             "explanation": "Câu điều kiện loại 2 (trái với thực tế hiện tại)."
           },
@@ -275,7 +335,12 @@
             "id": "mcq13",
             "type": "mcq",
             "question": "She said that she ______ never ______ such beautiful scenery.",
-            "options": ["has - seen", "had - seen", "have - seen", "was - seeing"],
+            "options": [
+              "has - seen",
+              "had - seen",
+              "have - seen",
+              "was - seeing"
+            ],
             "correct": 1,
             "explanation": "Câu gián tiếp lùi thì hiện tại hoàn thành thành quá khứ hoàn thành."
           },
@@ -283,7 +348,12 @@
             "id": "mcq14",
             "type": "mcq",
             "question": "If tourists ______ the rules, natural areas will be preserved.",
-            "options": ["follow", "followed", "will follow", "follows"],
+            "options": [
+              "follow",
+              "followed",
+              "will follow",
+              "follows"
+            ],
             "correct": 0,
             "explanation": "Câu điều kiện loại 1."
           },
@@ -291,49 +361,74 @@
             "id": "mcq15",
             "type": "mcq",
             "question": "The guide told us that we ______ feed the wild animals.",
-            "options": ["must not", "mustn't", "shouldn't", "couldn't"],
+            "options": [
+              "must not",
+              "mustn't",
+              "shouldn't",
+              "couldn't"
+            ],
             "correct": 2,
             "explanation": "Trong câu gián tiếp, 'must not' thường chuyển thành 'shouldn't' hoặc giữ nguyên."
           },
           {
             "id": "msq1",
-            "type": "msq",
+            "type": "mcq",
             "question_text": "In reported speech, 'will' changes to 'would'.",
-            "options": ["True", "False"],
+            "options": [
+              "True",
+              "False"
+            ],
             "correct": 0,
-            "explanation": "Đúng. Trong câu gián tiếp, 'will' lùi thành 'would'."
+            "explanation": "Đúng. Trong câu gián tiếp, 'will' lùi thành 'would'.",
+            "question": "In reported speech, 'will' changes to 'would'."
           },
           {
             "id": "msq2",
-            "type": "msq",
+            "type": "mcq",
             "question_text": "Conditional type 1 uses 'would' in the main clause.",
-            "options": ["True", "False"],
+            "options": [
+              "True",
+              "False"
+            ],
             "correct": 1,
-            "explanation": "Sai. Câu điều kiện loại 1 dùng 'will' trong mệnh đề chính, không phải 'would'."
+            "explanation": "Sai. Câu điều kiện loại 1 dùng 'will' trong mệnh đề chính, không phải 'would'.",
+            "question": "Conditional type 1 uses 'would' in the main clause."
           },
           {
             "id": "msq3",
-            "type": "msq",
+            "type": "mcq",
             "question_text": "Conditional type 2 describes unreal or hypothetical situations in the present.",
-            "options": ["True", "False"],
+            "options": [
+              "True",
+              "False"
+            ],
             "correct": 0,
-            "explanation": "Đúng. Câu điều kiện loại 2 mô tả tình huống không có thật ở hiện tại."
+            "explanation": "Đúng. Câu điều kiện loại 2 mô tả tình huống không có thật ở hiện tại.",
+            "question": "Conditional type 2 describes unreal or hypothetical situations in the present."
           },
           {
             "id": "msq4",
-            "type": "msq",
+            "type": "mcq",
             "question_text": "Deforestation helps protect biodiversity.",
-            "options": ["True", "False"],
+            "options": [
+              "True",
+              "False"
+            ],
             "correct": 1,
-            "explanation": "Sai. Phá rừng làm giảm đa dạng sinh học, không bảo vệ nó."
+            "explanation": "Sai. Phá rừng làm giảm đa dạng sinh học, không bảo vệ nó.",
+            "question": "Deforestation helps protect biodiversity."
           },
           {
             "id": "msq5",
-            "type": "msq",
+            "type": "mcq",
             "question_text": "Ecotourism aims to minimize negative environmental impacts.",
-            "options": ["True", "False"],
+            "options": [
+              "True",
+              "False"
+            ],
             "correct": 0,
-            "explanation": "Đúng. Du lịch sinh thái nhằm giảm thiểu tác động tiêu cực đến môi trường."
+            "explanation": "Đúng. Du lịch sinh thái nhằm giảm thiểu tác động tiêu cực đến môi trường.",
+            "question": "Ecotourism aims to minimize negative environmental impacts."
           },
           {
             "id": "sa1",

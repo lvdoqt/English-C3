@@ -22,7 +22,8 @@
           "Exams are easy."
         ],
         "correct": 0,
-        "explanation": "Đưa ra lời khuyên lịch sự và hữu ích: 'Why don't you take a short break...'."
+        "explanation": "Đưa ra lời khuyên lịch sự và hữu ích: 'Why don't you take a short break...'.",
+        "id": "anh9-unit-3-healthy-living-for-teens-p7-communication-p-1"
       },
       {
         "type": "mcq",
@@ -34,7 +35,8 @@
           "Sleep during class then."
         ],
         "correct": 0,
-        "explanation": "Lời khuyên hợp lý: 'If I were you, I would go to bed earlier...'."
+        "explanation": "Lời khuyên hợp lý: 'If I were you, I would go to bed earlier...'.",
+        "id": "anh9-unit-3-healthy-living-for-teens-p7-communication-p-2"
       },
       {
         "type": "mcq",
@@ -46,7 +48,8 @@
           "Stay up all night."
         ],
         "correct": 0,
-        "explanation": "'It's a good idea to...' đưa ra gợi ý nâng cao sự tập trung."
+        "explanation": "'It's a good idea to...' đưa ra gợi ý nâng cao sự tập trung.",
+        "id": "anh9-unit-3-healthy-living-for-teens-p7-communication-p-3"
       },
       {
         "type": "mcq",
@@ -58,7 +61,8 @@
           "Sleep 15 hours a day."
         ],
         "correct": 0,
-        "explanation": "'You ought to...' đưa ra lời khuyên duy trì thể lực."
+        "explanation": "'You ought to...' đưa ra lời khuyên duy trì thể lực.",
+        "id": "anh9-unit-3-healthy-living-for-teens-p7-communication-p-4"
       },
       {
         "type": "mcq",
@@ -70,7 +74,8 @@
           "Don't talk to anyone."
         ],
         "correct": 0,
-        "explanation": "'Why don't you...' đưa ra gợi ý giải quyết quá tải công việc."
+        "explanation": "'Why don't you...' đưa ra gợi ý giải quyết quá tải công việc.",
+        "id": "anh9-unit-3-healthy-living-for-teens-p7-communication-p-5"
       },
       {
         "type": "mcq",
@@ -82,7 +87,8 @@
           "Goodbye forever."
         ],
         "correct": 0,
-        "explanation": "Đáp lại lời cảm ơn một cách lịch sự."
+        "explanation": "Đáp lại lời cảm ơn một cách lịch sự.",
+        "id": "anh9-unit-3-healthy-living-for-teens-p7-communication-p-6"
       },
       {
         "type": "mcq",
@@ -94,7 +100,8 @@
           "Don't drink water."
         ],
         "correct": 0,
-        "explanation": "'If I were you, I would...' đưa ra lời khuyên về thói quen ăn uống & vận động."
+        "explanation": "'If I were you, I would...' đưa ra lời khuyên về thói quen ăn uống & vận động.",
+        "id": "anh9-unit-3-healthy-living-for-teens-p7-communication-p-7"
       },
       {
         "type": "mcq",
@@ -106,7 +113,8 @@
           "Will you come..."
         ],
         "correct": 0,
-        "explanation": "'If I were you, I would...' là mẫu câu chuẩn để đưa ra lời khuyên."
+        "explanation": "'If I were you, I would...' là mẫu câu chuẩn để đưa ra lời khuyên.",
+        "id": "anh9-unit-3-healthy-living-for-teens-p7-communication-p-8"
       },
       {
         "type": "mcq",
@@ -118,7 +126,8 @@
           "Yoga is not a word."
         ],
         "correct": 0,
-        "explanation": "Đồng ý nhận lời đề xuất rèn luyện sức khỏe một cách tích cực."
+        "explanation": "Đồng ý nhận lời đề xuất rèn luyện sức khỏe một cách tích cực.",
+        "id": "anh9-unit-3-healthy-living-for-teens-p7-communication-p-9"
       },
       {
         "type": "mcq",
@@ -130,7 +139,8 @@
           "Forget everything."
         ],
         "correct": 0,
-        "explanation": "'It's a good idea to...' đưa ra giải pháp quản lý thời gian."
+        "explanation": "'It's a good idea to...' đưa ra giải pháp quản lý thời gian.",
+        "id": "anh9-unit-3-healthy-living-for-teens-p7-communication-p-10"
       }
     ],
     "exercises": [
@@ -191,11 +201,26 @@
         "type": "matching",
         "question": "Nối vấn đề sức khỏe (bên trái) với lời khuyên giao tiếp phù hợp (bên phải):",
         "pairs": [
-          { "left": "I feel tired in the morning.", "right": "If I were you, I would go to bed before 10 p.m." },
-          { "left": "I get stressed before exams.", "right": "Why don't you practice deep breathing or yoga?" },
-          { "left": "I often feel thirsty and weak.", "right": "You should drink at least 2 litres of water daily." },
-          { "left": "I struggle to balance study and play.", "right": "It's a good idea to create a weekly schedule." },
-          { "left": "I gain weight rapidly.", "right": "You ought to cut down on fast food and soft drinks." }
+          {
+            "left": "I feel tired in the morning.",
+            "right": "If I were you, I would go to bed before 10 p.m."
+          },
+          {
+            "left": "I get stressed before exams.",
+            "right": "Why don't you practice deep breathing or yoga?"
+          },
+          {
+            "left": "I often feel thirsty and weak.",
+            "right": "You should drink at least 2 litres of water daily."
+          },
+          {
+            "left": "I struggle to balance study and play.",
+            "right": "It's a good idea to create a weekly schedule."
+          },
+          {
+            "left": "I gain weight rapidly.",
+            "right": "You ought to cut down on fast food and soft drinks."
+          }
         ],
         "explanation": "Ghép đúng từng vấn đề sức khỏe với cấu trúc lời khuyên tương ứng."
       },

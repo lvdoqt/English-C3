@@ -23,37 +23,67 @@
       {
         "type": "mcq",
         "question": "While my grandfather _____ old stories, we were sitting around the fireplace.",
-        "options": ["was telling", "is telling", "tells", "has told"],
+        "options": [
+          "was telling",
+          "is telling",
+          "tells",
+          "has told"
+        ],
         "correct": 0,
-        "explanation": "Thì quá khứ tiếp diễn với 'while': 'was telling'."
+        "explanation": "Thì quá khứ tiếp diễn với 'while': 'was telling'.",
+        "id": "anh9-unit-4-remembering-the-past-p3-grammar-p-1"
       },
       {
         "type": "mcq",
         "question": "When the teacher walked into the classroom yesterday, the students _____ about past traditions.",
-        "options": ["were discussing", "discussed", "are discussing", "discuss"],
+        "options": [
+          "were discussing",
+          "discussed",
+          "are discussing",
+          "discuss"
+        ],
         "correct": 0,
-        "explanation": "Hành động đang diễn ra trong quá khứ khi hành động khác chen vào: 'were discussing'."
+        "explanation": "Hành động đang diễn ra trong quá khứ khi hành động khác chen vào: 'were discussing'.",
+        "id": "anh9-unit-4-remembering-the-past-p3-grammar-p-2"
       },
       {
         "type": "mcq",
         "question": "I wish my village _____ more historic buildings to visit.",
-        "options": ["had", "has", "will have", "have"],
+        "options": [
+          "had",
+          "has",
+          "will have",
+          "have"
+        ],
         "correct": 0,
-        "explanation": "Câu ước ở hiện tại 'Wish + S + V2/ed' ➜ 'had'."
+        "explanation": "Câu ước ở hiện tại 'Wish + S + V2/ed' ➜ 'had'.",
+        "id": "anh9-unit-4-remembering-the-past-p3-grammar-p-3"
       },
       {
         "type": "mcq",
         "question": "Phong wishes he _____ lived in the 19th century.",
-        "options": ["were", "is", "was", "be"],
+        "options": [
+          "were",
+          "is",
+          "was",
+          "be"
+        ],
         "correct": 0,
-        "explanation": "Với động từ to be trong câu ước hiện tại, chuẩn dùng 'were' cho tất cả chủ ngữ."
+        "explanation": "Với động từ to be trong câu ước hiện tại, chuẩn dùng 'were' cho tất cả chủ ngữ.",
+        "id": "anh9-unit-4-remembering-the-past-p3-grammar-p-4"
       },
       {
         "type": "mcq",
         "question": "Trong từ 'historic', trọng âm rơi vào âm tiết nào?",
-        "options": ["Âm tiết thứ 2 (sto)", "Âm tiết thứ 1 (his)", "Âm tiết thứ 3 (ric)", "Không có trọng âm"],
+        "options": [
+          "Âm tiết thứ 2 (sto)",
+          "Âm tiết thứ 1 (his)",
+          "Âm tiết thứ 3 (ric)",
+          "Không có trọng âm"
+        ],
         "correct": 0,
-        "explanation": "historic /hɪˈstɒrɪk/ có trọng âm ở âm tiết thứ 2 (ngay trước đuôi -ic)."
+        "explanation": "historic /hɪˈstɒrɪk/ có trọng âm ở âm tiết thứ 2 (ngay trước đuôi -ic).",
+        "id": "anh9-unit-4-remembering-the-past-p3-grammar-p-5"
       }
     ]
   }

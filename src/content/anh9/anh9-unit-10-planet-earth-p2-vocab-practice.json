@@ -15,145 +15,170 @@
       {
         "type": "reading",
         "title": "Reading Comprehension Task",
-        "text": "Planet Earth is home to millions of plant and animal species living in balanced ecosystems. Forests, oceans, and wetlands provide essential clean air, fresh water, and natural resources. However, human activities such as deforestation, industrial pollution, and over-hunting threaten global biodiversity. Severe consequences like climate change and extreme weather events are becoming more frequent. Protecting endangered species and establishing national conservation parks are vital steps to safeguard our planet for future generations."
+        "text": "Planet Earth is home to millions of plant and animal species living in balanced ecosystems. Forests, oceans, and wetlands provide essential clean air, fresh water, and natural resources. However, human activities such as deforestation, industrial pollution, and over-hunting threaten global biodiversity. Severe consequences like climate change and extreme weather events are becoming more frequent. Protecting endangered species and establishing national conservation parks are vital steps to safeguard our planet for future generations.",
+        "id": "anh9-unit-10-planet-earth-p2-vocab-practice-p-1"
       },
       {
-        "q": "What is the natural environment in which an animal lives called?",
-        "opts": [
+        "type": "mcq",
+        "question": "What is the natural environment in which an animal lives called?",
+        "options": [
           "habitat",
           "accent",
           "itinerary",
           "counsellor"
         ],
-        "c": 0,
-        "exp": "habitat = môi trường sống tự nhiên."
+        "correct": 0,
+        "explanation": "habitat = môi trường sống tự nhiên.",
+        "id": "anh9-unit-10-planet-earth-p2-vocab-practice-p-2"
       },
       {
-        "q": "Species that are at risk of disappearing forever are _____ species.",
-        "opts": [
+        "type": "mcq",
+        "question": "Species that are at risk of disappearing forever are _____ species.",
+        "options": [
           "endangered",
           "official",
           "bilingual",
           "bare"
         ],
-        "c": 0,
-        "exp": "endangered species = loài có nguy cơ tuyệt chủng."
+        "correct": 0,
+        "explanation": "endangered species = loài có nguy cơ tuyệt chủng.",
+        "id": "anh9-unit-10-planet-earth-p2-vocab-practice-p-3"
       },
       {
-        "q": "The Earth is the planet on _____ we live.",
-        "opts": [
+        "type": "mcq",
+        "question": "The Earth is the planet on _____ we live.",
+        "options": [
           "which",
           "where",
           "whom",
           "whose"
         ],
-        "c": 0,
-        "exp": "Giới từ + which: 'on which we live'."
+        "correct": 0,
+        "explanation": "Giới từ + which: 'on which we live'.",
+        "id": "anh9-unit-10-planet-earth-p2-vocab-practice-p-4"
       },
       {
-        "q": "Reforestation helps stop _____ and soil erosion.",
-        "opts": [
+        "type": "mcq",
+        "question": "Reforestation helps stop _____ and soil erosion.",
+        "options": [
           "deforestation",
           "bilingualism",
           "accent",
           "itinerary"
         ],
-        "c": 0,
-        "exp": "deforestation = nạn phá rừng."
+        "correct": 0,
+        "explanation": "deforestation = nạn phá rừng.",
+        "id": "anh9-unit-10-planet-earth-p2-vocab-practice-p-5"
       },
       {
-        "q": "The scientist for _____ I worked is an environmental expert.",
-        "opts": [
+        "type": "mcq",
+        "question": "The scientist for _____ I worked is an environmental expert.",
+        "options": [
           "whom",
           "which",
           "where",
           "whose"
         ],
-        "c": 0,
-        "exp": "Giới từ 'for' + whom (chỉ người)."
+        "correct": 0,
+        "explanation": "Giới từ 'for' + whom (chỉ người).",
+        "id": "anh9-unit-10-planet-earth-p2-vocab-practice-p-6"
       },
       {
-        "q": "Rationing water and electricity helps reduce our carbon _____.",
-        "opts": [
+        "type": "mcq",
+        "question": "Rationing water and electricity helps reduce our carbon _____.",
+        "options": [
           "footprint",
           "habitat",
           "priority",
           "eco-tour"
         ],
-        "c": 0,
-        "exp": "carbon footprint = dấu chân cacbon."
+        "correct": 0,
+        "explanation": "carbon footprint = dấu chân cacbon.",
+        "id": "anh9-unit-10-planet-earth-p2-vocab-practice-p-7"
       },
       {
-        "q": "Marine _____ are severely polluted by plastic waste.",
-        "opts": [
+        "type": "mcq",
+        "question": "Marine _____ are severely polluted by plastic waste.",
+        "options": [
           "ecosystems",
           "thatched houses",
           "trams",
           "suburbs"
         ],
-        "c": 0,
-        "exp": "ecosystems = các hệ sinh thái."
+        "correct": 0,
+        "explanation": "ecosystems = các hệ sinh thái.",
+        "id": "anh9-unit-10-planet-earth-p2-vocab-practice-p-8"
       },
       {
-        "q": "We must increase efforts for wildlife _____.",
-        "opts": [
+        "type": "mcq",
+        "question": "We must increase efforts for wildlife _____.",
+        "options": [
           "conservation",
           "anxiety",
           "delay",
           "gap"
         ],
-        "c": 0,
-        "exp": "conservation = sự bảo tồn."
+        "correct": 0,
+        "explanation": "conservation = sự bảo tồn.",
+        "id": "anh9-unit-10-planet-earth-p2-vocab-practice-p-9"
       },
       {
-        "q": "Global _____ is causing sea levels to rise.",
-        "opts": [
+        "type": "mcq",
+        "question": "Global _____ is causing sea levels to rise.",
+        "options": [
           "warming",
           "feet",
           "tongue",
           "canyon"
         ],
-        "c": 0,
-        "exp": "Global warming = sự nóng lên toàn cầu."
+        "correct": 0,
+        "explanation": "Global warming = sự nóng lên toàn cầu.",
+        "id": "anh9-unit-10-planet-earth-p2-vocab-practice-p-10"
       },
       {
-        "q": "The national park in _____ rare birds live is strictly protected.",
-        "opts": [
+        "type": "mcq",
+        "question": "The national park in _____ rare birds live is strictly protected.",
+        "options": [
           "which",
           "where",
           "who",
           "whose"
         ],
-        "c": 0,
-        "exp": "in which = nơi mà."
+        "correct": 0,
+        "explanation": "in which = nơi mà.",
+        "id": "anh9-unit-10-planet-earth-p2-vocab-practice-p-11"
       },
       {
-        "q": "Which of the following cause environmental pollution? (Select 2 correct answers)",
-        "opts": [
+        "type": "msq",
+        "question": "Which of the following cause environmental pollution? (Select 2 correct answers)",
+        "options": [
           "Industrial emissions",
           "Reforestation",
           "Plastic waste",
           "Using solar energy"
         ],
-        "c": [
+        "correct": [
           0,
           2
         ],
-        "exp": "Khí thải công nghiệp và rác thải nhựa gây ô nhiễm môi trường."
+        "explanation": "Khí thải công nghiệp và rác thải nhựa gây ô nhiễm môi trường.",
+        "id": "anh9-unit-10-planet-earth-p2-vocab-practice-p-12"
       },
       {
-        "q": "Which prepositions can go directly before 'which' in relative clauses? (Select 2 correct answers)",
-        "opts": [
+        "type": "msq",
+        "question": "Which prepositions can go directly before 'which' in relative clauses? (Select 2 correct answers)",
+        "options": [
           "in",
           "that",
           "on",
           "who"
         ],
-        "c": [
+        "correct": [
           0,
           2
         ],
-        "exp": "in which, on which là dạng giới từ + đại từ quan hệ hợp lệ."
+        "explanation": "in which, on which là dạng giới từ + đại từ quan hệ hợp lệ.",
+        "id": "anh9-unit-10-planet-earth-p2-vocab-practice-p-13"
       },
       {
         "type": "matching",
@@ -180,19 +205,32 @@
             "right": "sự nóng lên toàn cầu"
           }
         ],
-        "explanation": "Ghép đúng cặp từ vựng theo chủ đề bài học."
+        "explanation": "Ghép đúng cặp từ vựng theo chủ đề bài học.",
+        "id": "anh9-unit-10-planet-earth-p2-vocab-practice-p-14"
       },
       {
-        "type": "fill_in_blank",
-        "question": "Cutting down trees destroys natural _____. (habitats/accents)",
-        "answer": "habitats",
-        "explanation": "habitats = môi trường sống."
+        "type": "fib",
+        "question_text": "Điền từ thích hợp vào chỗ trống:",
+        "sentences": [
+          "Cutting down trees destroys natural {0}. (habitats/accents)"
+        ],
+        "blanks": [
+          "habitats"
+        ],
+        "explanation": "habitats = môi trường sống.",
+        "id": "anh9-unit-10-planet-earth-p2-vocab-practice-p-15"
       },
       {
-        "type": "fill_in_blank",
-        "question": "We need forest _____ to save wild animals. (conservation/priority)",
-        "answer": "conservation",
-        "explanation": "conservation = bảo tồn."
+        "type": "fib",
+        "question_text": "Điền từ thích hợp vào chỗ trống:",
+        "sentences": [
+          "We need forest {0} to save wild animals. (conservation/priority)"
+        ],
+        "blanks": [
+          "conservation"
+        ],
+        "explanation": "conservation = bảo tồn.",
+        "id": "anh9-unit-10-planet-earth-p2-vocab-practice-p-16"
       }
     ]
   }

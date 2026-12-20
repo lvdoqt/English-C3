@@ -19,72 +19,132 @@
       {
         "type": "mcq",
         "question": "Which is the correct structure: 'I don't know _____'?",
-        "options": ["why to do", "what to do", "what doing", "what done"],
+        "options": [
+          "why to do",
+          "what to do",
+          "what doing",
+          "what done"
+        ],
         "correct": 1,
-        "explanation": "'what to do' là cấu trúc Wh-word + to-infinitive đúng."
+        "explanation": "'what to do' là cấu trúc Wh-word + to-infinitive đúng.",
+        "id": "anh9-unit-1-p10-looking-back-p-1"
       },
       {
         "type": "mcq",
         "question": "The phrasal verb 'cut down on' means _____.",
-        "options": ["chặt cây", "cắt giảm", "ngừng", "phá hủy"],
+        "options": [
+          "chặt cây",
+          "cắt giảm",
+          "ngừng",
+          "phá hủy"
+        ],
         "correct": 1,
-        "explanation": "cut down on = cắt giảm."
+        "explanation": "cut down on = cắt giảm.",
+        "id": "anh9-unit-1-p10-looking-back-p-2"
       },
       {
         "type": "mcq",
         "question": "A _____ is a person who makes or mends wooden objects.",
-        "options": ["tradesperson", "carpenter", "electrician", "mechanic"],
+        "options": [
+          "tradesperson",
+          "carpenter",
+          "electrician",
+          "mechanic"
+        ],
         "correct": 1,
-        "explanation": "carpenter = thợ mộc."
+        "explanation": "carpenter = thợ mộc.",
+        "id": "anh9-unit-1-p10-looking-back-p-3"
       },
       {
         "type": "mcq",
         "question": "The phrase 'look forward to' means _____.",
-        "options": ["mong đợi", "tìm kiếm", "nhìn về phía trước", "chăm sóc"],
+        "options": [
+          "mong đợi",
+          "tìm kiếm",
+          "nhìn về phía trước",
+          "chăm sóc"
+        ],
         "correct": 0,
-        "explanation": "look forward to = mong đợi (một điều gì đó)."
+        "explanation": "look forward to = mong đợi (một điều gì đó).",
+        "id": "anh9-unit-1-p10-looking-back-p-4"
       },
       {
         "type": "mcq",
         "question": "Which verb cannot be followed by 'Wh-word + to-infinitive'?",
-        "options": ["know", "tell", "eat", "learn"],
+        "options": [
+          "know",
+          "tell",
+          "eat",
+          "learn"
+        ],
         "correct": 2,
-        "explanation": "'Eat' là động từ hành động, không dùng với cấu trúc Wh-word + to-infinitive."
+        "explanation": "'Eat' là động từ hành động, không dùng với cấu trúc Wh-word + to-infinitive.",
+        "id": "anh9-unit-1-p10-looking-back-p-5"
       },
       {
         "type": "mcq",
         "question": "Conical hat making is a traditional _____ in Viet Nam.",
-        "options": ["handicraft", "dish", "dance", "song"],
+        "options": [
+          "handicraft",
+          "dish",
+          "dance",
+          "song"
+        ],
         "correct": 0,
-        "explanation": "conical hat making = làm nón lá (một nghề thủ công truyền thống)."
+        "explanation": "conical hat making = làm nón lá (một nghề thủ công truyền thống).",
+        "id": "anh9-unit-1-p10-looking-back-p-6"
       },
       {
         "type": "mcq",
         "question": "The phrasal verb 'turn down' means _____.",
-        "options": ["bật lên", "từ chối", "xây dựng", "lật đổ"],
+        "options": [
+          "bật lên",
+          "từ chối",
+          "xây dựng",
+          "lật đổ"
+        ],
         "correct": 1,
-        "explanation": "turn down = từ chối."
+        "explanation": "turn down = từ chối.",
+        "id": "anh9-unit-1-p10-looking-back-p-7"
       },
       {
         "type": "mcq",
         "question": "Which word is NOT a community helper?",
-        "options": ["nurse", "postman", "artisan", "tradesperson"],
+        "options": [
+          "nurse",
+          "postman",
+          "artisan",
+          "tradesperson"
+        ],
         "correct": 2,
-        "explanation": "artisan = nghệ nhân (thuộc nhóm handicraft, không phải community helper)."
+        "explanation": "artisan = nghệ nhân (thuộc nhóm handicraft, không phải community helper).",
+        "id": "anh9-unit-1-p10-looking-back-p-8"
       },
       {
         "type": "mcq",
         "question": "'Find out' means to _____.",
-        "options": ["discover or learn something", "lose something", "hide something", "buy something"],
+        "options": [
+          "discover or learn something",
+          "lose something",
+          "hide something",
+          "buy something"
+        ],
         "correct": 0,
-        "explanation": "find out = tìm ra, khám phá."
+        "explanation": "find out = tìm ra, khám phá.",
+        "id": "anh9-unit-1-p10-looking-back-p-9"
       },
       {
         "type": "mcq",
         "question": "Which is a traditional handicraft?",
-        "options": ["smartphone", "embroidery", "computer", "television"],
+        "options": [
+          "smartphone",
+          "embroidery",
+          "computer",
+          "television"
+        ],
         "correct": 1,
-        "explanation": "embroidery = thêu (một nghề thủ công truyền thống)."
+        "explanation": "embroidery = thêu (một nghề thủ công truyền thống).",
+        "id": "anh9-unit-1-p10-looking-back-p-10"
       },
       {
         "type": "matching",
@@ -119,7 +179,8 @@
             "right": "embroidery"
           }
         ],
-        "explanation": "Ghép đúng nghĩa của từng từ vựng ôn tập Unit 1."
+        "explanation": "Ghép đúng nghĩa của từng từ vựng ôn tập Unit 1.",
+        "id": "anh9-unit-1-p10-looking-back-p-11"
       }
     ],
     "exercises": [

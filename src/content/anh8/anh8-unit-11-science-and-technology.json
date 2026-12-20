@@ -9,8 +9,8 @@
       "chapter": "Unit 11: Science and Technology",
       "chapter_id": "A8",
       "lesson_id": 11,
-      "description": "Learn about science and technology with reported speech (statements).",
-      "duration_minutes": 45,
+      "description": "Science and Technology: Reported speech (Statements); luyện từ vựng, phát âm và 4 kỹ năng.",
+      "duration_minutes": 330,
       "difficulty_level": "medium",
       "is_published": true,
       "thumbnail_url": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=2672&auto=format&fit=crop",
@@ -20,71 +20,71 @@
           "id": "anh8-unit-11-p1",
           "name": "Part 1: Getting Started",
           "slug": "p1-getting-started",
-          "description": "Giới thiệu về khoa học và công nghệ",
-          "duration_minutes": 45,
-          "difficulty_level": "easy",
+          "file": "anh8-unit-11-p1-getting-started.json",
           "order": 1,
-          "file": "anh8-unit-11-p1-getting-started.json"
+          "duration_minutes": 45,
+          "difficulty_level": "medium",
+          "description": "Getting Started: Science and Technology"
         },
         {
           "id": "anh8-unit-11-p2",
-          "name": "Part 2: Vocabulary",
+          "name": "Part 2: Language - Vocabulary and Pronunciation",
           "slug": "p2-vocabulary",
-          "description": "Từ vựng về khoa học",
-          "duration_minutes": 45,
-          "difficulty_level": "easy",
+          "file": "anh8-unit-11-p2-vocabulary.json",
           "order": 2,
-          "file": "anh8-unit-11-p2-vocabulary.json"
+          "duration_minutes": 45,
+          "difficulty_level": "medium",
+          "description": "Language - Vocabulary and Pronunciation: Science and Technology"
         },
         {
           "id": "anh8-unit-11-p3",
-          "name": "Part 3: Grammar",
+          "name": "Part 3: Language - Grammar",
           "slug": "p3-grammar",
-          "description": "Câu tường thuật",
-          "duration_minutes": 60,
-          "difficulty_level": "medium",
+          "file": "anh8-unit-11-p3-grammar.json",
           "order": 3,
-          "file": "anh8-unit-11-p3-grammar.json"
+          "duration_minutes": 45,
+          "difficulty_level": "medium",
+          "description": "Reported speech (Statements)"
         },
         {
           "id": "anh8-unit-11-p4",
           "name": "Part 4: Reading",
           "slug": "p4-reading",
-          "description": "Đọc hiểu về khoa học",
+          "file": "anh8-unit-11-p4-reading.json",
+          "order": 4,
           "duration_minutes": 45,
           "difficulty_level": "medium",
-          "order": 4,
-          "file": "anh8-unit-11-p4-reading.json"
+          "description": "Reading: Science and Technology"
         },
         {
           "id": "anh8-unit-11-p5",
           "name": "Part 5: Speaking",
           "slug": "p5-speaking",
-          "description": "Nói về khoa học",
+          "file": "anh8-unit-11-p5-speaking.json",
+          "order": 5,
           "duration_minutes": 45,
           "difficulty_level": "medium",
-          "order": 5,
-          "file": "anh8-unit-11-p5-speaking.json"
+          "description": "Speaking: Science and Technology"
         },
         {
           "id": "anh8-unit-11-p6",
           "name": "Part 6: Listening",
           "slug": "p6-listening",
-          "description": "Nghe về khoa học",
+          "file": "anh8-unit-11-p6-listening.json",
+          "order": 6,
           "duration_minutes": 45,
           "difficulty_level": "medium",
-          "order": 6,
-          "file": "anh8-unit-11-p6-listening.json"
+          "description": "Listening: Science and Technology"
         },
         {
           "id": "anh8-unit-11-p7",
           "name": "Part 7: Writing",
           "slug": "p7-writing",
-          "description": "Viết về khoa học",
+          "file": "anh8-unit-11-p7-writing.json",
+          "order": 7,
           "duration_minutes": 60,
           "difficulty_level": "hard",
-          "order": 7,
-          "file": "anh8-unit-11-p7-writing.json"
+          "description": "Write a paragraph (80–100 words) stating whether you agree that robots will improve our lives."
         }
       ],
       "question_types": [
@@ -208,7 +208,12 @@
             "id": "mcq1",
             "type": "mcq",
             "question": "\"I like science.\" → He said he ______ science.",
-            "options": ["like", "likes", "liked", "liking"],
+            "options": [
+              "like",
+              "likes",
+              "liked",
+              "liking"
+            ],
             "correct": 2,
             "explanation": "Present Simple → Past Simple"
           },
@@ -216,7 +221,12 @@
             "id": "mcq2",
             "type": "mcq",
             "question": "\"I am studying.\" → She said she ______ studying.",
-            "options": ["am", "is", "was", "were"],
+            "options": [
+              "am",
+              "is",
+              "was",
+              "were"
+            ],
             "correct": 2,
             "explanation": "am → was"
           },
@@ -224,7 +234,12 @@
             "id": "mcq3",
             "type": "mcq",
             "question": "\"I will help.\" → She said she ______ help.",
-            "options": ["will", "would", "can", "could"],
+            "options": [
+              "will",
+              "would",
+              "can",
+              "could"
+            ],
             "correct": 1,
             "explanation": "will → would"
           },
@@ -232,7 +247,12 @@
             "id": "mcq4",
             "type": "mcq",
             "question": "\"I can do it.\" → He said he ______ do it.",
-            "options": ["can", "could", "will", "would"],
+            "options": [
+              "can",
+              "could",
+              "will",
+              "would"
+            ],
             "correct": 1,
             "explanation": "can → could"
           },
@@ -240,7 +260,12 @@
             "id": "mcq5",
             "type": "mcq",
             "question": "\"I am tired.\" → He ______ he was tired.",
-            "options": ["said", "told", "say", "tell"],
+            "options": [
+              "said",
+              "told",
+              "say",
+              "tell"
+            ],
             "correct": 0,
             "explanation": "Không có tân ngữ → said"
           },
@@ -248,7 +273,12 @@
             "id": "mcq6",
             "type": "mcq",
             "question": "\"I am tired.\" → He ______ me he was tired.",
-            "options": ["said", "told", "say", "tell"],
+            "options": [
+              "said",
+              "told",
+              "say",
+              "tell"
+            ],
             "correct": 1,
             "explanation": "Có tân ngữ → told"
           },
@@ -256,7 +286,12 @@
             "id": "mcq7",
             "type": "mcq",
             "question": "\"I am here.\" → He said he was ______.",
-            "options": ["here", "there", "this", "that"],
+            "options": [
+              "here",
+              "there",
+              "this",
+              "that"
+            ],
             "correct": 1,
             "explanation": "here → there"
           },
@@ -264,7 +299,12 @@
             "id": "mcq8",
             "type": "mcq",
             "question": "\"I will come tomorrow.\" → She said she would come ______.",
-            "options": ["tomorrow", "the next day", "yesterday", "today"],
+            "options": [
+              "tomorrow",
+              "the next day",
+              "yesterday",
+              "today"
+            ],
             "correct": 1,
             "explanation": "tomorrow → the next day"
           },
@@ -272,7 +312,12 @@
             "id": "mcq9",
             "type": "mcq",
             "question": "\"We love robots.\" → They said they ______ robots.",
-            "options": ["love", "loves", "loved", "loving"],
+            "options": [
+              "love",
+              "loves",
+              "loved",
+              "loving"
+            ],
             "correct": 2,
             "explanation": "love → loved"
           },
@@ -280,58 +325,90 @@
             "id": "mcq10",
             "type": "mcq",
             "question": "\"I saw him yesterday.\" → He said he ______ him the day before.",
-            "options": ["see", "saw", "had seen", "have seen"],
+            "options": [
+              "see",
+              "saw",
+              "had seen",
+              "have seen"
+            ],
             "correct": 2,
             "explanation": "saw → had seen"
           },
           {
             "id": "msq1",
-            "type": "multiple-select",
+            "type": "msq",
             "question": "Which are correct reported speech transformations? (Select all that apply)",
-            "options": ["\"I like it.\" → He said he liked it.", "\"I will go.\" → She said she would go.", "\"I can help.\" → He said he can help.", "\"I am here.\" → She said she was there."],
-            "correct": [0, 1, 3],
+            "options": [
+              "\"I like it.\" → He said he liked it.",
+              "\"I will go.\" → She said she would go.",
+              "\"I can help.\" → He said he can help.",
+              "\"I am here.\" → She said she was there."
+            ],
+            "correct": [
+              0,
+              1,
+              3
+            ],
             "explanation": "Đúng: liked, would go, was there. Sai: can → could (không phải can)"
           },
           {
             "id": "msq2",
-            "type": "multiple-select",
+            "type": "msq",
             "question": "Which time expressions change in reported speech? (Select all that apply)",
-            "options": ["tomorrow → the next day", "yesterday → the day before", "now → then", "always → always"],
-            "correct": [0, 1, 2],
+            "options": [
+              "tomorrow → the next day",
+              "yesterday → the day before",
+              "now → then",
+              "always → always"
+            ],
+            "correct": [
+              0,
+              1,
+              2
+            ],
             "explanation": "tomorrow, yesterday, now đều thay đổi. 'always' không đổi."
           },
           {
             "id": "msq3",
-            "type": "multiple-select",
+            "type": "msq",
             "question": "Which sentences use 'told' correctly? (Select all that apply)",
-            "options": ["He told me he was tired.", "She told that she liked it.", "They told us they would come.", "I told him I could help."],
-            "correct": [0, 2, 3],
+            "options": [
+              "He told me he was tired.",
+              "She told that she liked it.",
+              "They told us they would come.",
+              "I told him I could help."
+            ],
+            "correct": [
+              0,
+              2,
+              3
+            ],
             "explanation": "told + tân ngữ. Câu 2 sai vì 'told that' (thiếu tân ngữ)."
           },
           {
             "id": "sa1",
-            "type": "short-answer",
+            "type": "sa",
             "question": "Transform: \"I like science.\" → He said ______.",
             "answer": "he liked science / (that) he liked science",
             "explanation": "like → liked; I → he"
           },
           {
             "id": "sa2",
-            "type": "short-answer",
+            "type": "sa",
             "question": "Transform: \"I will help you.\" → She told me ______.",
             "answer": "she would help me / (that) she would help me",
             "explanation": "will → would; I → she; you → me"
           },
           {
             "id": "sa3",
-            "type": "short-answer",
+            "type": "sa",
             "question": "Transform: \"I am here now.\" → He said ______.",
             "answer": "he was there then / (that) he was there then",
             "explanation": "am → was; here → there; now → then"
           },
           {
             "id": "sa4",
-            "type": "short-answer",
+            "type": "sa",
             "question": "Choose: He ______ (said/told) me he was tired.",
             "answer": "told",
             "explanation": "Có tân ngữ 'me' → told"

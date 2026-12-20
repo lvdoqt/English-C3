@@ -381,36 +381,39 @@
           },
           {
             "id": "msq1",
-            "type": "msq",
+            "type": "mcq",
             "question_text": "Linking words help make writing more coherent and easier to understand.",
             "options": [
               "True",
               "False"
             ],
             "correct": 0,
-            "explanation": "Đúng. Từ nối giúp bài viết mạch lạc và dễ hiểu hơn."
+            "explanation": "Đúng. Từ nối giúp bài viết mạch lạc và dễ hiểu hơn.",
+            "question": "Linking words help make writing more coherent and easier to understand."
           },
           {
             "id": "msq2",
-            "type": "msq",
+            "type": "mcq",
             "question_text": "We can use 'although' and 'but' together in the same sentence.",
             "options": [
               "True",
               "False"
             ],
             "correct": 1,
-            "explanation": "Sai. Không dùng 'although' và 'but' cùng nhau trong một câu."
+            "explanation": "Sai. Không dùng 'although' và 'but' cùng nhau trong một câu.",
+            "question": "We can use 'although' and 'but' together in the same sentence."
           },
           {
             "id": "msq3",
-            "type": "msq",
+            "type": "mcq",
             "question_text": "Bullying only affects physical health, not mental health.",
             "options": [
               "True",
               "False"
             ],
             "correct": 1,
-            "explanation": "Sai. Bắt nạt ảnh hưởng đến cả sức khỏe thể chất và tinh thần."
+            "explanation": "Sai. Bắt nạt ảnh hưởng đến cả sức khỏe thể chất và tinh thần.",
+            "question": "Bullying only affects physical health, not mental health."
           },
           {
             "id": "sa1",

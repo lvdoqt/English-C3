@@ -30,14 +30,21 @@
           "He was watching TV."
         ],
         "correct": 0,
-        "explanation": "Phong says: 'My grandfather was showing me pictures of our village 50 years ago.'"
+        "explanation": "Phong says: 'My grandfather was showing me pictures of our village 50 years ago.'",
+        "id": "anh9-unit-4-remembering-the-past-p4-getting-started-p-1"
       },
       {
         "type": "mcq",
         "question": "Nick says: 'I wish I _____ experience living in a traditional village like that.'",
-        "options": ["could", "can", "will", "do"],
+        "options": [
+          "could",
+          "can",
+          "will",
+          "do"
+        ],
         "correct": 0,
-        "explanation": "Câu ước cho hiện tại/tương lai dùng 'could + V-inf'."
+        "explanation": "Câu ước cho hiện tại/tương lai dùng 'could + V-inf'.",
+        "id": "anh9-unit-4-remembering-the-past-p4-getting-started-p-2"
       }
     ]
   }

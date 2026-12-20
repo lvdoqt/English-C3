@@ -15,72 +15,132 @@
       {
         "type": "mcq",
         "question": "If you _____ breakfast, you won't have enough energy for the morning.",
-        "options": ["skip", "eat", "cook", "prepare"],
+        "options": [
+          "skip",
+          "eat",
+          "cook",
+          "prepare"
+        ],
         "correct": 0,
-        "explanation": "skip breakfast = bỏ bữa sáng."
+        "explanation": "skip breakfast = bỏ bữa sáng.",
+        "id": "anh9-unit-3-healthy-living-for-teens-p2-vocab-practice-p-1"
       },
       {
         "type": "mcq",
         "question": "Doing regular physical exercises helps improve your _____ health.",
-        "options": ["mental", "physical", "social", "financial"],
+        "options": [
+          "mental",
+          "physical",
+          "social",
+          "financial"
+        ],
         "correct": 1,
-        "explanation": "physical health = sức khỏe thể chất."
+        "explanation": "physical health = sức khỏe thể chất.",
+        "id": "anh9-unit-3-healthy-living-for-teens-p2-vocab-practice-p-2"
       },
       {
         "type": "mcq",
         "question": "Don't _____ about exams. Just do your best and stay calm.",
-        "options": ["stress out", "keep up", "give up", "look for"],
+        "options": [
+          "stress out",
+          "keep up",
+          "give up",
+          "look for"
+        ],
         "correct": 0,
-        "explanation": "stress out = bị căng thẳng."
+        "explanation": "stress out = bị căng thẳng.",
+        "id": "anh9-unit-3-healthy-living-for-teens-p2-vocab-practice-p-3"
       },
       {
         "type": "mcq",
         "question": "She feels very _____ after sleeping 8 hours last night.",
-        "options": ["tired", "energetic", "stressed", "anxious"],
+        "options": [
+          "tired",
+          "energetic",
+          "stressed",
+          "anxious"
+        ],
         "correct": 1,
-        "explanation": "energetic = tràn đầy năng lượng."
+        "explanation": "energetic = tràn đầy năng lượng.",
+        "id": "anh9-unit-3-healthy-living-for-teens-p2-vocab-practice-p-4"
       },
       {
         "type": "mcq",
         "question": "Students should learn how to _____ their time effectively to balance study and play.",
-        "options": ["delay", "manage", "waste", "lose"],
+        "options": [
+          "delay",
+          "manage",
+          "waste",
+          "lose"
+        ],
         "correct": 1,
-        "explanation": "manage time = quản lý thời gian."
+        "explanation": "manage time = quản lý thời gian.",
+        "id": "anh9-unit-3-healthy-living-for-teens-p2-vocab-practice-p-5"
       },
       {
         "type": "mcq",
         "question": "Eating too much fast food and drinking soft drinks is bad for your _____.",
-        "options": ["nutrition", "counsellor", "priority", "schedule"],
+        "options": [
+          "nutrition",
+          "counsellor",
+          "priority",
+          "schedule"
+        ],
         "correct": 0,
-        "explanation": "nutrition = dinh dưỡng."
+        "explanation": "nutrition = dinh dưỡng.",
+        "id": "anh9-unit-3-healthy-living-for-teens-p2-vocab-practice-p-6"
       },
       {
         "type": "mcq",
         "question": "An _____ attitude can help you overcome difficult challenges in life.",
-        "options": ["optimistic", "anxious", "angry", "upset"],
+        "options": [
+          "optimistic",
+          "anxious",
+          "angry",
+          "upset"
+        ],
         "correct": 0,
-        "explanation": "optimistic = lạc quan."
+        "explanation": "optimistic = lạc quan.",
+        "id": "anh9-unit-3-healthy-living-for-teens-p2-vocab-practice-p-7"
       },
       {
         "type": "mcq",
         "question": "If you have personal problems, you can talk to a professional _____.",
-        "options": ["counsellor", "artisan", "electrician", "collector"],
+        "options": [
+          "counsellor",
+          "artisan",
+          "electrician",
+          "collector"
+        ],
         "correct": 0,
-        "explanation": "counsellor = chuyên gia tư vấn."
+        "explanation": "counsellor = chuyên gia tư vấn.",
+        "id": "anh9-unit-3-healthy-living-for-teens-p2-vocab-practice-p-8"
       },
       {
         "type": "mcq",
         "question": "Drinking plenty of water and getting enough sleep will help you stay _____ throughout the day.",
-        "options": ["energetic", "anxious", "tired", "stressed"],
+        "options": [
+          "energetic",
+          "anxious",
+          "tired",
+          "stressed"
+        ],
         "correct": 0,
-        "explanation": "energetic = tràn đầy năng lượng."
+        "explanation": "energetic = tràn đầy năng lượng.",
+        "id": "anh9-unit-3-healthy-living-for-teens-p2-vocab-practice-p-9"
       },
       {
         "type": "mcq",
         "question": "You should not _____ your tasks until late at night, as it causes unnecessary stress.",
-        "options": ["delay", "manage", "improve", "prioritize"],
+        "options": [
+          "delay",
+          "manage",
+          "improve",
+          "prioritize"
+        ],
         "correct": 0,
-        "explanation": "delay = trì hoãn."
+        "explanation": "delay = trì hoãn.",
+        "id": "anh9-unit-3-healthy-living-for-teens-p2-vocab-practice-p-10"
       }
     ],
     "exercises": [
@@ -88,7 +148,12 @@
         "id": "u3p2-mcq1",
         "type": "mcq",
         "question": "A _____ routine usually includes going to bed early, eating healthy food, and exercising daily.",
-        "options": ["healthy", "harmful", "boring", "stressful"],
+        "options": [
+          "healthy",
+          "harmful",
+          "boring",
+          "stressful"
+        ],
         "correct": 0,
         "explanation": "healthy routine = thói quen lành mạnh."
       },
@@ -96,7 +161,12 @@
         "id": "u3p2-mcq2",
         "type": "mcq",
         "question": "Drinking at least 2 litres of water daily is good for your _____.",
-        "options": ["digestion", "anxiety", "delay", "counsellor"],
+        "options": [
+          "digestion",
+          "anxiety",
+          "delay",
+          "counsellor"
+        ],
         "correct": 0,
         "explanation": "digestion = sự tiêu hóa."
       },
@@ -104,7 +174,12 @@
         "id": "u3p2-mcq3",
         "type": "mcq",
         "question": "She feels _____ before the English speaking test because she hasn't prepared well.",
-        "options": ["anxious", "optimistic", "energetic", "relaxed"],
+        "options": [
+          "anxious",
+          "optimistic",
+          "energetic",
+          "relaxed"
+        ],
         "correct": 0,
         "explanation": "anxious = lo lắng, hồi hộp."
       },
@@ -112,7 +187,12 @@
         "id": "u3p2-mcq4",
         "type": "mcq",
         "question": "To avoid fatigue, you should not _____ up late watching TV.",
-        "options": ["stay", "wake", "get", "stand"],
+        "options": [
+          "stay",
+          "wake",
+          "get",
+          "stand"
+        ],
         "correct": 0,
         "explanation": "stay up late = thức khuya."
       },
@@ -120,7 +200,12 @@
         "id": "u3p2-mcq5",
         "type": "mcq",
         "question": "Fast food contains high amounts of fat and salt, which is bad for your _____.",
-        "options": ["health", "counsellor", "priority", "schedule"],
+        "options": [
+          "health",
+          "counsellor",
+          "priority",
+          "schedule"
+        ],
         "correct": 0,
         "explanation": "health = sức khỏe."
       },
@@ -128,7 +213,12 @@
         "id": "u3p2-mcq6",
         "type": "mcq",
         "question": "Good time management skills can help students reduce exam _____.",
-        "options": ["stress", "workout", "priority", "nutrition"],
+        "options": [
+          "stress",
+          "workout",
+          "priority",
+          "nutrition"
+        ],
         "correct": 0,
         "explanation": "reduce exam stress = giảm căng thẳng thi cử."
       },
@@ -136,7 +226,12 @@
         "id": "u3p2-mcq7",
         "type": "mcq",
         "question": "He does a 45-minute _____ at the gym three times a week.",
-        "options": ["workout", "anxiety", "delay", "priority"],
+        "options": [
+          "workout",
+          "anxiety",
+          "delay",
+          "priority"
+        ],
         "correct": 0,
         "explanation": "workout = buổi tập thể thao/thể hình."
       },
@@ -144,7 +239,12 @@
         "id": "u3p2-mcq8",
         "type": "mcq",
         "question": "Fresh fruits and vegetables provide essential _____ for growing teens.",
-        "options": ["vitamins", "stress", "anxiety", "delays"],
+        "options": [
+          "vitamins",
+          "stress",
+          "anxiety",
+          "delays"
+        ],
         "correct": 0,
         "explanation": "vitamins = các vitamin."
       },
@@ -153,12 +253,30 @@
         "type": "matching",
         "question": "Nối từ / cụm từ tiếng Anh (bên trái) với định nghĩa tiếng Việt (bên phải):",
         "pairs": [
-          { "left": "skip breakfast", "right": "bỏ bữa sáng" },
-          { "left": "physical health", "right": "sức khỏe thể chất" },
-          { "left": "stress out", "right": "bị căng thẳng" },
-          { "left": "manage time", "right": "quản lý thời gian" },
-          { "left": "nutrition", "right": "dinh dưỡng" },
-          { "left": "workout", "right": "buổi tập thể dục" }
+          {
+            "left": "skip breakfast",
+            "right": "bỏ bữa sáng"
+          },
+          {
+            "left": "physical health",
+            "right": "sức khỏe thể chất"
+          },
+          {
+            "left": "stress out",
+            "right": "bị căng thẳng"
+          },
+          {
+            "left": "manage time",
+            "right": "quản lý thời gian"
+          },
+          {
+            "left": "nutrition",
+            "right": "dinh dưỡng"
+          },
+          {
+            "left": "workout",
+            "right": "buổi tập thể dục"
+          }
         ],
         "explanation": "Ghép đúng từ vựng về chủ đề chăm sóc sức khỏe và thói quen sinh hoạt."
       },

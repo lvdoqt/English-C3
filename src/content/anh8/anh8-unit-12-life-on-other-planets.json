@@ -9,8 +9,8 @@
       "chapter": "Unit 12: Life on Other Planets",
       "chapter_id": "A8",
       "lesson_id": 12,
-      "description": "Learn about life on other planets with reported speech (questions).",
-      "duration_minutes": 45,
+      "description": "Life on Other Planets: Reported speech (Questions); luyện từ vựng, phát âm và 4 kỹ năng.",
+      "duration_minutes": 330,
       "difficulty_level": "medium",
       "is_published": true,
       "thumbnail_url": "https://images.unsplash.com/photo-1614732414444-096e5f1122d5?q=80&w=2574&auto=format&fit=crop",
@@ -20,71 +20,71 @@
           "id": "anh8-unit-12-p1",
           "name": "Part 1: Getting Started",
           "slug": "p1-getting-started",
-          "description": "Giới thiệu về sự sống trên hành tinh khác",
-          "duration_minutes": 45,
-          "difficulty_level": "easy",
+          "file": "anh8-unit-12-p1-getting-started.json",
           "order": 1,
-          "file": "anh8-unit-12-p1-getting-started.json"
+          "duration_minutes": 45,
+          "difficulty_level": "medium",
+          "description": "Getting Started: Life on Other Planets"
         },
         {
           "id": "anh8-unit-12-p2",
-          "name": "Part 2: Vocabulary",
+          "name": "Part 2: Language - Vocabulary and Pronunciation",
           "slug": "p2-vocabulary",
-          "description": "Từ vựng về vũ trụ",
-          "duration_minutes": 45,
-          "difficulty_level": "easy",
+          "file": "anh8-unit-12-p2-vocabulary.json",
           "order": 2,
-          "file": "anh8-unit-12-p2-vocabulary.json"
+          "duration_minutes": 45,
+          "difficulty_level": "medium",
+          "description": "Language - Vocabulary and Pronunciation: Life on Other Planets"
         },
         {
           "id": "anh8-unit-12-p3",
-          "name": "Part 3: Grammar",
+          "name": "Part 3: Language - Grammar",
           "slug": "p3-grammar",
-          "description": "Câu tường thuật - câu hỏi",
-          "duration_minutes": 60,
-          "difficulty_level": "medium",
+          "file": "anh8-unit-12-p3-grammar.json",
           "order": 3,
-          "file": "anh8-unit-12-p3-grammar.json"
+          "duration_minutes": 45,
+          "difficulty_level": "medium",
+          "description": "Reported speech (Questions)"
         },
         {
           "id": "anh8-unit-12-p4",
           "name": "Part 4: Reading",
           "slug": "p4-reading",
-          "description": "Đọc hiểu về sự sống ngoài trái đất",
+          "file": "anh8-unit-12-p4-reading.json",
+          "order": 4,
           "duration_minutes": 45,
           "difficulty_level": "medium",
-          "order": 4,
-          "file": "anh8-unit-12-p4-reading.json"
+          "description": "Reading: Life on Other Planets"
         },
         {
           "id": "anh8-unit-12-p5",
           "name": "Part 5: Speaking",
           "slug": "p5-speaking",
-          "description": "Nói về sự sống ngoài trái đất",
+          "file": "anh8-unit-12-p5-speaking.json",
+          "order": 5,
           "duration_minutes": 45,
           "difficulty_level": "medium",
-          "order": 5,
-          "file": "anh8-unit-12-p5-speaking.json"
+          "description": "Speaking: Life on Other Planets"
         },
         {
           "id": "anh8-unit-12-p6",
           "name": "Part 6: Listening",
           "slug": "p6-listening",
-          "description": "Nghe về sự sống ngoài trái đất",
+          "file": "anh8-unit-12-p6-listening.json",
+          "order": 6,
           "duration_minutes": 45,
           "difficulty_level": "medium",
-          "order": 6,
-          "file": "anh8-unit-12-p6-listening.json"
+          "description": "Listening: Life on Other Planets"
         },
         {
           "id": "anh8-unit-12-p7",
           "name": "Part 7: Writing",
           "slug": "p7-writing",
-          "description": "Viết về sự sống ngoài trái đất",
+          "file": "anh8-unit-12-p7-writing.json",
+          "order": 7,
           "duration_minutes": 60,
           "difficulty_level": "hard",
-          "order": 7,
-          "file": "anh8-unit-12-p7-writing.json"
+          "description": "Write a paragraph (80–100 words) describing an imaginary planet or saying why Earth is special."
         }
       ],
       "question_types": [
@@ -208,7 +208,12 @@
             "id": "mcq1",
             "type": "mcq",
             "question": "\"Do you like space?\" → He asked me ______ I liked space.",
-            "options": ["that", "if", "what", "where"],
+            "options": [
+              "that",
+              "if",
+              "what",
+              "where"
+            ],
             "correct": 1,
             "explanation": "Yes/No question → if/whether"
           },
@@ -216,7 +221,12 @@
             "id": "mcq2",
             "type": "mcq",
             "question": "\"Where do you live?\" → He asked me where I ______.",
-            "options": ["live", "lived", "living", "lives"],
+            "options": [
+              "live",
+              "lived",
+              "living",
+              "lives"
+            ],
             "correct": 1,
             "explanation": "do you live → I lived (lùi thì)"
           },
@@ -224,7 +234,12 @@
             "id": "mcq3",
             "type": "mcq",
             "question": "\"Are you an astronaut?\" → She asked him ______ he was an astronaut.",
-            "options": ["that", "if", "what", "who"],
+            "options": [
+              "that",
+              "if",
+              "what",
+              "who"
+            ],
             "correct": 1,
             "explanation": "Yes/No question → if/whether"
           },
@@ -232,7 +247,12 @@
             "id": "mcq4",
             "type": "mcq",
             "question": "\"What are you doing?\" → She asked him what he ______.",
-            "options": ["is doing", "was doing", "does", "did"],
+            "options": [
+              "is doing",
+              "was doing",
+              "does",
+              "did"
+            ],
             "correct": 1,
             "explanation": "are you doing → he was doing"
           },
@@ -240,7 +260,12 @@
             "id": "mcq5",
             "type": "mcq",
             "question": "\"Can you see the stars?\" → He asked me ______ I could see the stars.",
-            "options": ["that", "if", "what", "where"],
+            "options": [
+              "that",
+              "if",
+              "what",
+              "where"
+            ],
             "correct": 1,
             "explanation": "Can you → if/whether I could"
           },
@@ -248,7 +273,12 @@
             "id": "mcq6",
             "type": "mcq",
             "question": "\"When will you go?\" → He asked me when I ______ go.",
-            "options": ["will", "would", "can", "could"],
+            "options": [
+              "will",
+              "would",
+              "can",
+              "could"
+            ],
             "correct": 1,
             "explanation": "will you → I would (will → would)"
           },
@@ -256,7 +286,12 @@
             "id": "mcq7",
             "type": "mcq",
             "question": "\"Did you see the UFO?\" → He asked me if I ______ the UFO.",
-            "options": ["see", "saw", "had seen", "have seen"],
+            "options": [
+              "see",
+              "saw",
+              "had seen",
+              "have seen"
+            ],
             "correct": 2,
             "explanation": "Did you see → I had seen"
           },
@@ -264,7 +299,12 @@
             "id": "mcq8",
             "type": "mcq",
             "question": "\"Where did you go?\" → She asked him where he ______.",
-            "options": ["go", "went", "had gone", "have gone"],
+            "options": [
+              "go",
+              "went",
+              "had gone",
+              "have gone"
+            ],
             "correct": 2,
             "explanation": "did you go → he had gone"
           },
@@ -272,7 +312,12 @@
             "id": "mcq9",
             "type": "mcq",
             "question": "\"Are you here now?\" → He asked me if I was ______ ______.",
-            "options": ["here now", "there then", "here then", "there now"],
+            "options": [
+              "here now",
+              "there then",
+              "here then",
+              "there now"
+            ],
             "correct": 1,
             "explanation": "here → there; now → then"
           },
@@ -280,58 +325,88 @@
             "id": "mcq10",
             "type": "mcq",
             "question": "\"Where is your spaceship?\" → She asked him where ______ spaceship was.",
-            "options": ["your", "his", "my", "her"],
+            "options": [
+              "your",
+              "his",
+              "my",
+              "her"
+            ],
             "correct": 1,
             "explanation": "your → his (he)"
           },
           {
             "id": "msq1",
-            "type": "multiple-select",
+            "type": "msq",
             "question": "Which are correct reported questions? (Select all that apply)",
-            "options": ["He asked if I liked space.", "She asked where did I live.", "He asked what I was doing.", "She asked if could I help."],
-            "correct": [0, 2],
+            "options": [
+              "He asked if I liked space.",
+              "She asked where did I live.",
+              "He asked what I was doing.",
+              "She asked if could I help."
+            ],
+            "correct": [
+              0,
+              2
+            ],
             "explanation": "Đúng: if I liked, what I was doing. Sai: where did I live (không đảo), if could I (sai thứ tự)"
           },
           {
             "id": "msq2",
-            "type": "multiple-select",
+            "type": "msq",
             "question": "Which words can introduce Yes/No reported questions? (Select all that apply)",
-            "options": ["if", "whether", "that", "what"],
-            "correct": [0, 1],
+            "options": [
+              "if",
+              "whether",
+              "that",
+              "what"
+            ],
+            "correct": [
+              0,
+              1
+            ],
             "explanation": "Yes/No questions dùng if hoặc whether. 'that' cho statements, 'what' cho Wh-questions."
           },
           {
             "id": "msq3",
-            "type": "multiple-select",
+            "type": "msq",
             "question": "Which transformations are correct? (Select all that apply)",
-            "options": ["\"Can you help?\" → if I could help", "\"Where do you live?\" → where I lived", "\"Did you go?\" → if I had gone", "\"Are you here?\" → if I am here"],
-            "correct": [0, 1, 2],
+            "options": [
+              "\"Can you help?\" → if I could help",
+              "\"Where do you live?\" → where I lived",
+              "\"Did you go?\" → if I had gone",
+              "\"Are you here?\" → if I am here"
+            ],
+            "correct": [
+              0,
+              1,
+              2
+            ],
             "explanation": "Đúng: could help, I lived, had gone. Sai: if I am here (phải là 'was there')"
           },
           {
             "id": "sa1",
-            "type": "short-answer",
+            "type": "sa",
             "question": "Transform: \"Do you like space?\" → He asked me ______.",
             "answer": "if/whether I liked space / if I liked space / whether I liked space",
             "explanation": "Do you like → if/whether I liked"
           },
           {
             "id": "sa2",
-            "type": "short-answer",
+            "type": "sa",
             "question": "Transform: \"Where do you live?\" → He asked me ______.",
             "answer": "where I lived",
             "explanation": "Where do you live → where I lived (không đảo)"
           },
           {
             "id": "sa3",
-            "type": "short-answer",
+            "type": "sa",
             "question": "Transform: \"Did you see the UFO?\" → He asked me ______.",
             "answer": "if/whether I had seen the UFO / if I had seen the UFO / whether I had seen the UFO",
             "explanation": "Did you see → if/whether I had seen"
           },
           {
             "id": "sa4",
-            "type": "short-answer",
+            "type": "sa",
             "question": "Transform: \"Are you here now?\" → He asked me ______.",
             "answer": "if/whether I was there then / if I was there then / whether I was there then",
             "explanation": "Are you here now → if/whether I was there then"

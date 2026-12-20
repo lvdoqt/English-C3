@@ -19,72 +19,132 @@
       {
         "type": "mcq",
         "question": "The _____ you study, the better your results will be.",
-        "options": ["hard", "harder", "hardest", "more hard"],
+        "options": [
+          "hard",
+          "harder",
+          "hardest",
+          "more hard"
+        ],
         "correct": 1,
-        "explanation": "hard → harder (tính từ ngắn)."
+        "explanation": "hard → harder (tính từ ngắn).",
+        "id": "anh9-unit-2-city-life-p3-grammar-p-1"
       },
       {
         "type": "mcq",
         "question": "The more people move to the city, the _____ it becomes.",
-        "options": ["crowded", "more crowded", "most crowded", "crowdeder"],
+        "options": [
+          "crowded",
+          "more crowded",
+          "most crowded",
+          "crowdeder"
+        ],
         "correct": 1,
-        "explanation": "crowded (dài) → more crowded."
+        "explanation": "crowded (dài) → more crowded.",
+        "id": "anh9-unit-2-city-life-p3-grammar-p-2"
       },
       {
         "type": "mcq",
         "question": "She _____ in a small town. (lớn lên)",
-        "options": ["grew up", "grew down", "grow up", "growing up"],
+        "options": [
+          "grew up",
+          "grew down",
+          "grow up",
+          "growing up"
+        ],
         "correct": 0,
-        "explanation": "grow up = lớn lên (quá khứ: grew up)."
+        "explanation": "grow up = lớn lên (quá khứ: grew up).",
+        "id": "anh9-unit-2-city-life-p3-grammar-p-3"
       },
       {
         "type": "mcq",
         "question": "The _____ the city, the more expensive the cost of living is.",
-        "options": ["big", "bigger", "biggest", "more big"],
+        "options": [
+          "big",
+          "bigger",
+          "biggest",
+          "more big"
+        ],
         "correct": 1,
-        "explanation": "big → bigger (nhân đôi phụ âm)."
+        "explanation": "big → bigger (nhân đôi phụ âm).",
+        "id": "anh9-unit-2-city-life-p3-grammar-p-4"
       },
       {
         "type": "mcq",
         "question": "We need to _____ the problem before it gets worse.",
-        "options": ["deal with", "deal in", "deal on", "deal at"],
+        "options": [
+          "deal with",
+          "deal in",
+          "deal on",
+          "deal at"
+        ],
         "correct": 0,
-        "explanation": "deal with = giải quyết."
+        "explanation": "deal with = giải quyết.",
+        "id": "anh9-unit-2-city-life-p3-grammar-p-5"
       },
       {
         "type": "mcq",
         "question": "The more carefully you drive, the _____ accidents you cause.",
-        "options": ["fewer", "more", "less", "many"],
+        "options": [
+          "fewer",
+          "more",
+          "less",
+          "many"
+        ],
         "correct": 0,
-        "explanation": "fewer accidents = ít tai nạn hơn (fewer + danh từ đếm được)."
+        "explanation": "fewer accidents = ít tai nạn hơn (fewer + danh từ đếm được).",
+        "id": "anh9-unit-2-city-life-p3-grammar-p-6"
       },
       {
         "type": "mcq",
         "question": "The plane will _____ at 8 a.m. (cất cánh)",
-        "options": ["take off", "take on", "take in", "take up"],
+        "options": [
+          "take off",
+          "take on",
+          "take in",
+          "take up"
+        ],
         "correct": 0,
-        "explanation": "take off = cất cánh."
+        "explanation": "take off = cất cánh.",
+        "id": "anh9-unit-2-city-life-p3-grammar-p-7"
       },
       {
         "type": "mcq",
         "question": "The _____ I learn English, the more I enjoy it.",
-        "options": ["more", "much", "many", "most"],
+        "options": [
+          "more",
+          "much",
+          "many",
+          "most"
+        ],
         "correct": 0,
-        "explanation": "The more + S + V = càng..."
+        "explanation": "The more + S + V = càng...",
+        "id": "anh9-unit-2-city-life-p3-grammar-p-8"
       },
       {
         "type": "mcq",
         "question": "They decided to _____ a new company. (thành lập)",
-        "options": ["set up", "grow up", "get around", "come back"],
+        "options": [
+          "set up",
+          "grow up",
+          "get around",
+          "come back"
+        ],
         "correct": 0,
-        "explanation": "set up = thành lập."
+        "explanation": "set up = thành lập.",
+        "id": "anh9-unit-2-city-life-p3-grammar-p-9"
       },
       {
         "type": "mcq",
         "question": "The more pollution there is, the _____ people's health becomes.",
-        "options": ["bad", "worse", "worst", "more bad"],
+        "options": [
+          "bad",
+          "worse",
+          "worst",
+          "more bad"
+        ],
         "correct": 1,
-        "explanation": "bad → worse (bất quy tắc)."
+        "explanation": "bad → worse (bất quy tắc).",
+        "id": "anh9-unit-2-city-life-p3-grammar-p-10"
       },
       {
         "type": "matching",
@@ -123,7 +183,8 @@
             "right": "hết, cạn kiệt"
           }
         ],
-        "explanation": "Ghép đúng nghĩa của từng cụm động từ trong bài."
+        "explanation": "Ghép đúng nghĩa của từng cụm động từ trong bài.",
+        "id": "anh9-unit-2-city-life-p3-grammar-p-11"
       }
     ],
     "exercises": [

@@ -22,14 +22,21 @@
           "Did / ate"
         ],
         "correct": 0,
-        "explanation": "Câu hỏi kinh nghiệm chung dùng Present Perfect ('Have you ever eaten'). Câu trả lời có mốc thời gian cụ thể ('last summer') dùng Past Simple ('ate')."
+        "explanation": "Câu hỏi kinh nghiệm chung dùng Present Perfect ('Have you ever eaten'). Câu trả lời có mốc thời gian cụ thể ('last summer') dùng Past Simple ('ate').",
+        "id": "anh9-unit-5-our-experiences-p6-closer-look-2-p-1"
       },
       {
         "type": "mcq",
         "question": "My father _____ to 15 different countries so far.",
-        "options": ["has traveled", "traveled", "travels", "is traveling"],
+        "options": [
+          "has traveled",
+          "traveled",
+          "travels",
+          "is traveling"
+        ],
         "correct": 0,
-        "explanation": "'so far' (cho đến nay) ➜ Present Perfect: 'has traveled'."
+        "explanation": "'so far' (cho đến nay) ➜ Present Perfect: 'has traveled'.",
+        "id": "anh9-unit-5-our-experiences-p6-closer-look-2-p-2"
       }
     ]
   }

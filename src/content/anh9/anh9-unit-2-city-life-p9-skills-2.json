@@ -19,77 +19,138 @@
       {
         "type": "reading",
         "title": "Listening passage: Life in Ho Chi Minh City",
-        "text": "My name is Lan. I moved to Ho Chi Minh City three years ago for university. At first, I was overwhelmed by the fast pace of life. The streets were always crowded and noisy. However, I quickly adapted. Now I really enjoy living here. The city has excellent facilities: modern shopping malls, beautiful parks, and great restaurants. The public transport is convenient, so it's easy to get around. I have made many friends and I love the energy of the city. The more time I spend here, the more I appreciate city life. Living in a big city has taught me to be independent and confident. I believe that the bigger the city is, the more opportunities it offers."
+        "text": "My name is Lan. I moved to Ho Chi Minh City three years ago for university. At first, I was overwhelmed by the fast pace of life. The streets were always crowded and noisy. However, I quickly adapted. Now I really enjoy living here. The city has excellent facilities: modern shopping malls, beautiful parks, and great restaurants. The public transport is convenient, so it's easy to get around. I have made many friends and I love the energy of the city. The more time I spend here, the more I appreciate city life. Living in a big city has taught me to be independent and confident. I believe that the bigger the city is, the more opportunities it offers.",
+        "id": "anh9-unit-2-city-life-p9-skills-2-p-1"
       },
       {
         "type": "mcq",
         "question": "How long has Lan lived in Ho Chi Minh City?",
-        "options": ["two years", "three years", "four years", "five years"],
+        "options": [
+          "two years",
+          "three years",
+          "four years",
+          "five years"
+        ],
         "correct": 1,
-        "explanation": "Lan moved to Ho Chi Minh City three years ago."
+        "explanation": "Lan moved to Ho Chi Minh City three years ago.",
+        "id": "anh9-unit-2-city-life-p9-skills-2-p-2"
       },
       {
         "type": "mcq",
         "question": "What overwhelmed Lan at first?",
-        "options": ["the expensive cost", "the fast pace of life", "the unfriendly people", "the bad weather"],
+        "options": [
+          "the expensive cost",
+          "the fast pace of life",
+          "the unfriendly people",
+          "the bad weather"
+        ],
         "correct": 1,
-        "explanation": "Lan was overwhelmed by the fast pace of life."
+        "explanation": "Lan was overwhelmed by the fast pace of life.",
+        "id": "anh9-unit-2-city-life-p9-skills-2-p-3"
       },
       {
         "type": "mcq",
         "question": "City life has taught Lan to be _____.",
-        "options": ["careful with money", "independent and confident", "a good driver", "a good cook"],
+        "options": [
+          "careful with money",
+          "independent and confident",
+          "a good driver",
+          "a good cook"
+        ],
         "correct": 1,
-        "explanation": "City life taught Lan to be independent and confident."
+        "explanation": "City life taught Lan to be independent and confident.",
+        "id": "anh9-unit-2-city-life-p9-skills-2-p-4"
       },
       {
         "type": "mcq",
         "question": "What does Lan believe about big cities?",
-        "options": ["the bigger, the more dangerous", "the bigger, the more opportunities", "the bigger, the more polluted", "the bigger, the lonelier"],
+        "options": [
+          "the bigger, the more dangerous",
+          "the bigger, the more opportunities",
+          "the bigger, the more polluted",
+          "the bigger, the lonelier"
+        ],
         "correct": 1,
-        "explanation": "Lan believes the bigger the city, the more opportunities it offers."
+        "explanation": "Lan believes the bigger the city, the more opportunities it offers.",
+        "id": "anh9-unit-2-city-life-p9-skills-2-p-5"
       },
       {
         "type": "mcq",
         "question": "In a paragraph about city life, what should the topic sentence do?",
-        "options": ["give examples", "introduce city life in general", "list disadvantages", "conclude"],
+        "options": [
+          "give examples",
+          "introduce city life in general",
+          "list disadvantages",
+          "conclude"
+        ],
         "correct": 1,
-        "explanation": "The topic sentence introduces the topic of city life in general or a specific city."
+        "explanation": "The topic sentence introduces the topic of city life in general or a specific city.",
+        "id": "anh9-unit-2-city-life-p9-skills-2-p-6"
       },
       {
         "type": "mcq",
         "question": "Which is a useful phrase for describing city advantages?",
-        "options": ["crowded and noisy", "convenient and modern", "expensive and stressful", "polluted and dangerous"],
+        "options": [
+          "crowded and noisy",
+          "convenient and modern",
+          "expensive and stressful",
+          "polluted and dangerous"
+        ],
         "correct": 1,
-        "explanation": "Convenient and modern are useful for describing city advantages."
+        "explanation": "Convenient and modern are useful for describing city advantages.",
+        "id": "anh9-unit-2-city-life-p9-skills-2-p-7"
       },
       {
         "type": "mcq",
         "question": "What did Lan enjoy about Ho Chi Minh City?",
-        "options": ["nothing", "the facilities and public transport", "the quiet streets", "the cheap housing"],
+        "options": [
+          "nothing",
+          "the facilities and public transport",
+          "the quiet streets",
+          "the cheap housing"
+        ],
         "correct": 1,
-        "explanation": "Lan enjoys excellent facilities and convenient public transport."
+        "explanation": "Lan enjoys excellent facilities and convenient public transport.",
+        "id": "anh9-unit-2-city-life-p9-skills-2-p-8"
       },
       {
         "type": "mcq",
         "question": "The sample paragraph uses the structure: topic sentence → advantages → _____ → conclusion.",
-        "options": ["disadvantages", "more advantages", "story", "questions"],
+        "options": [
+          "disadvantages",
+          "more advantages",
+          "story",
+          "questions"
+        ],
         "correct": 0,
-        "explanation": "The structure is: topic sentence → advantages → disadvantages → conclusion."
+        "explanation": "The structure is: topic sentence → advantages → disadvantages → conclusion.",
+        "id": "anh9-unit-2-city-life-p9-skills-2-p-9"
       },
       {
         "type": "mcq",
         "question": "What double comparative does Lan use in the listening passage?",
-        "options": ["the older... the wiser", "the more time... the more I appreciate", "the faster... the better", "the sooner... the better"],
+        "options": [
+          "the older... the wiser",
+          "the more time... the more I appreciate",
+          "the faster... the better",
+          "the sooner... the better"
+        ],
         "correct": 1,
-        "explanation": "Lan said: 'The more time I spend here, the more I appreciate city life.'"
+        "explanation": "Lan said: 'The more time I spend here, the more I appreciate city life.'",
+        "id": "anh9-unit-2-city-life-p9-skills-2-p-10"
       },
       {
         "type": "mcq",
         "question": "When writing a paragraph, the concluding sentence should _____.",
-        "options": ["introduce new ideas", "give your opinion about city life", "list all problems", "ask a question"],
+        "options": [
+          "introduce new ideas",
+          "give your opinion about city life",
+          "list all problems",
+          "ask a question"
+        ],
         "correct": 1,
-        "explanation": "The concluding sentence should contain your opinion about city life."
+        "explanation": "The concluding sentence should contain your opinion about city life.",
+        "id": "anh9-unit-2-city-life-p9-skills-2-p-11"
       },
       {
         "type": "matching",
@@ -120,7 +181,8 @@
             "right": "tự tin"
           }
         ],
-        "explanation": "Ghép đúng nghĩa của từ vựng xuất hiện trong đoạn nghe."
+        "explanation": "Ghép đúng nghĩa của từ vựng xuất hiện trong đoạn nghe.",
+        "id": "anh9-unit-2-city-life-p9-skills-2-p-12"
       }
     ],
     "exercises": [

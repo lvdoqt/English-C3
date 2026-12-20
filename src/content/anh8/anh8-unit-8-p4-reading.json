@@ -16,7 +16,12 @@
         "id": "p4-ex1",
         "type": "mcq",
         "question": "Nam usually goes shopping on ______.",
-        "options": ["Mondays", "Sundays", "Fridays", "Tuesdays"],
+        "options": [
+          "Mondays",
+          "Sundays",
+          "Fridays",
+          "Tuesdays"
+        ],
         "correct": 1,
         "explanation": "Nam thường đi mua sắm vào Chủ nhật."
       },
@@ -24,7 +29,12 @@
         "id": "p4-ex2",
         "type": "mcq",
         "question": "Mai ______ shops online.",
-        "options": ["always", "never", "sometimes", "rarely"],
+        "options": [
+          "always",
+          "never",
+          "sometimes",
+          "rarely"
+        ],
         "correct": 2,
         "explanation": "Mai thỉnh thoảng mua hàng online."
       },
@@ -32,7 +42,12 @@
         "id": "p4-ex3",
         "type": "mcq",
         "question": "Nam ______ bargains when he shops.",
-        "options": ["always", "sometimes", "rarely", "never"],
+        "options": [
+          "always",
+          "sometimes",
+          "rarely",
+          "never"
+        ],
         "correct": 3,
         "explanation": "Nam không bao giờ mặc cả."
       },
@@ -40,7 +55,12 @@
         "id": "p4-ex4",
         "type": "mcq",
         "question": "Mai ______ buys expensive clothes.",
-        "options": ["always", "often", "sometimes", "never"],
+        "options": [
+          "always",
+          "often",
+          "sometimes",
+          "never"
+        ],
         "correct": 3,
         "explanation": "Mai không bao giờ mua quần áo đắt tiền."
       },
@@ -48,7 +68,12 @@
         "id": "p4-ex5",
         "type": "mcq",
         "question": "Nam ______ pays by cash.",
-        "options": ["always", "usually", "sometimes", "rarely"],
+        "options": [
+          "always",
+          "usually",
+          "sometimes",
+          "rarely"
+        ],
         "correct": 3,
         "explanation": "Nam hiếm khi trả tiền mặt."
       },
@@ -56,7 +81,12 @@
         "id": "p4-ex6",
         "type": "mcq",
         "question": "Mai usually goes to the ______.",
-        "options": ["market", "supermarket", "boutique", "flea market"],
+        "options": [
+          "market",
+          "supermarket",
+          "boutique",
+          "flea market"
+        ],
         "correct": 1,
         "explanation": "Mai thường đến siêu thị."
       },
@@ -64,7 +94,12 @@
         "id": "p4-ex7",
         "type": "mcq",
         "question": "Nam never buys ______ products.",
-        "options": ["cheap", "quality", "branded", "new"],
+        "options": [
+          "cheap",
+          "quality",
+          "branded",
+          "new"
+        ],
         "correct": 2,
         "explanation": "Nam không bao giờ mua sản phẩm có thương hiệu."
       },
@@ -72,7 +107,12 @@
         "id": "p4-ex8",
         "type": "mcq",
         "question": "Mai always looks for ______.",
-        "options": ["sales", "prices", "brands", "sizes"],
+        "options": [
+          "sales",
+          "prices",
+          "brands",
+          "sizes"
+        ],
         "correct": 0,
         "explanation": "Mai luôn tìm kiếm khuyến mãi."
       },
@@ -80,7 +120,12 @@
         "id": "p4-ex9",
         "type": "mcq",
         "question": "Nam shops ______ at the mall.",
-        "options": ["alone", "together", "online", "locally"],
+        "options": [
+          "alone",
+          "together",
+          "online",
+          "locally"
+        ],
         "correct": 1,
         "explanation": "Nam mua sắm cùng nhau tại trung tâm."
       },
@@ -88,16 +133,22 @@
         "id": "p4-ex10",
         "type": "mcq",
         "question": "Mai ______ tries on clothes before buying.",
-        "options": ["never", "rarely", "sometimes", "always"],
+        "options": [
+          "never",
+          "rarely",
+          "sometimes",
+          "always"
+        ],
         "correct": 3,
         "explanation": "Mai luôn thử quần áo trước khi mua."
       },
       {
         "id": "p4-ex11",
-        "type": "reading",
+        "type": "essay",
         "question_text": "Read the passage and answer: What do Mai and Nam like to buy?\n\nMai and Nam often go shopping together on weekends. Mai usually buys books and clothes at the shopping mall. She always looks for sales and tries on clothes before buying. Nam sometimes buys electronics and games. He rarely goes to the market because he doesn't like bargaining. They both enjoy shopping at the supermarket for food. The supermarket has a big sale next month.",
         "answer_guide": "Mai buys books and clothes. Nam buys electronics and games. They both buy food at the supermarket.",
-        "explanation": "Mai mua sách và quần áo. Nam mua điện tử và trò chơi. Cả hai mua thức ăn ở siêu thị."
+        "explanation": "Mai mua sách và quần áo. Nam mua điện tử và trò chơi. Cả hai mua thức ăn ở siêu thị.",
+        "question": "Read the passage and answer: What do Mai and Nam like to buy?\n\nMai and Nam often go shopping together on weekends. Mai usually buys books and clothes at the shopping mall. She always looks for sales and tries on clothes before buying. Nam sometimes buys electronics and games. He rarely goes to the market because he doesn't like bargaining. They both enjoy shopping at the supermarket for food. The supermarket has a big sale next month."
       },
       {
         "id": "p4-ex12",
@@ -117,7 +168,12 @@
         "id": "p4-ex14",
         "type": "mcq",
         "question": "Mai usually goes to the ______.",
-        "options": ["market", "supermarket", "boutique", "flea market"],
+        "options": [
+          "market",
+          "supermarket",
+          "boutique",
+          "flea market"
+        ],
         "correct": 1,
         "explanation": "Mai thường đến siêu thị."
       },
@@ -125,7 +181,12 @@
         "id": "p4-ex15",
         "type": "mcq",
         "question": "Nam ______ buys expensive things.",
-        "options": ["always", "usually", "sometimes", "never"],
+        "options": [
+          "always",
+          "usually",
+          "sometimes",
+          "never"
+        ],
         "correct": 3,
         "explanation": "Nam không bao giờ mua thứ đắt tiền."
       }

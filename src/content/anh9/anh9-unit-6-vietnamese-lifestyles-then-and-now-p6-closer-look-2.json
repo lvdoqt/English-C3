@@ -15,16 +15,28 @@
       {
         "type": "mcq",
         "question": "Many young people in urban areas avoid _____ in large extended family houses.",
-        "options": ["living", "to live", "live", "lived"],
+        "options": [
+          "living",
+          "to live",
+          "live",
+          "lived"
+        ],
         "correct": 0,
-        "explanation": "avoid + V-ing ➜ 'living'."
+        "explanation": "avoid + V-ing ➜ 'living'.",
+        "id": "anh9-unit-6-vietnamese-lifestyles-then-and-now-p6-closer-look-2-p-1"
       },
       {
         "type": "mcq",
         "question": "They plan _____ a documentary about Hanoi's old tram lines.",
-        "options": ["to make", "making", "make", "made"],
+        "options": [
+          "to make",
+          "making",
+          "make",
+          "made"
+        ],
         "correct": 0,
-        "explanation": "plan + to-V ➜ 'to make'."
+        "explanation": "plan + to-V ➜ 'to make'.",
+        "id": "anh9-unit-6-vietnamese-lifestyles-then-and-now-p6-closer-look-2-p-2"
       }
     ]
   }

@@ -15,65 +15,119 @@
       {
         "type": "mcq",
         "question": "If you experience exam stress, you _____ talk to a school counsellor.",
-        "options": ["should", "would", "must to", "did"],
+        "options": [
+          "should",
+          "would",
+          "must to",
+          "did"
+        ],
         "correct": 0,
-        "explanation": "Dùng 'should' đưa ra lời khuyên."
+        "explanation": "Dùng 'should' đưa ra lời khuyên.",
+        "id": "anh9-unit-3-healthy-living-for-teens-p10-looking-back-p-1"
       },
       {
         "type": "mcq",
         "question": "She feels very _____ because she gets enough sleep and eats well-balanced meals.",
-        "options": ["energetic", "stressed out", "tired", "anxious"],
+        "options": [
+          "energetic",
+          "stressed out",
+          "tired",
+          "anxious"
+        ],
         "correct": 0,
-        "explanation": "energetic = tràn đầy năng lượng."
+        "explanation": "energetic = tràn đầy năng lượng.",
+        "id": "anh9-unit-3-healthy-living-for-teens-p10-looking-back-p-2"
       },
       {
         "type": "mcq",
         "question": "If you don't manage your schedule, you _____ delay important assignments.",
-        "options": ["may", "would", "were", "did"],
+        "options": [
+          "may",
+          "would",
+          "were",
+          "did"
+        ],
         "correct": 0,
-        "explanation": "'may' chỉ khả năng có thể diễn ra."
+        "explanation": "'may' chỉ khả năng có thể diễn ra.",
+        "id": "anh9-unit-3-healthy-living-for-teens-p10-looking-back-p-3"
       },
       {
         "type": "mcq",
         "question": "Don't _____ your homework until the last minute.",
-        "options": ["delay", "manage", "focus", "improve"],
+        "options": [
+          "delay",
+          "manage",
+          "focus",
+          "improve"
+        ],
         "correct": 0,
-        "explanation": "delay = trì hoãn."
+        "explanation": "delay = trì hoãn.",
+        "id": "anh9-unit-3-healthy-living-for-teens-p10-looking-back-p-4"
       },
       {
         "type": "mcq",
         "question": "Eating _____ grains like oats and brown rice is good for digestion.",
-        "options": ["whole", "fast", "sugary", "junk"],
+        "options": [
+          "whole",
+          "fast",
+          "sugary",
+          "junk"
+        ],
         "correct": 0,
-        "explanation": "whole grains = ngũ cốc nguyên hạt."
+        "explanation": "whole grains = ngũ cốc nguyên hạt.",
+        "id": "anh9-unit-3-healthy-living-for-teens-p10-looking-back-p-5"
       },
       {
         "type": "mcq",
         "question": "If teenagers _____ physical exercise daily, they will stay healthy and fit.",
-        "options": ["do", "did", "will do", "have done"],
+        "options": [
+          "do",
+          "did",
+          "will do",
+          "have done"
+        ],
         "correct": 0,
-        "explanation": "Mệnh đề IF hiện tại đơn: 'do'."
+        "explanation": "Mệnh đề IF hiện tại đơn: 'do'.",
+        "id": "anh9-unit-3-healthy-living-for-teens-p10-looking-back-p-6"
       },
       {
         "type": "mcq",
         "question": "Which word has stress on the FIRST syllable?",
-        "options": ["counsellor", "priority", "optimistic", "nutrition"],
+        "options": [
+          "counsellor",
+          "priority",
+          "optimistic",
+          "nutrition"
+        ],
         "correct": 0,
-        "explanation": "'counsellor' (/ˈkaʊnsələ/) có trọng âm 1."
+        "explanation": "'counsellor' (/ˈkaʊnsələ/) có trọng âm 1.",
+        "id": "anh9-unit-3-healthy-living-for-teens-p10-looking-back-p-7"
       },
       {
         "type": "mcq",
         "question": "If you don't drink enough water, you _____ get headaches in hot weather.",
-        "options": ["might", "would", "were", "did"],
+        "options": [
+          "might",
+          "would",
+          "were",
+          "did"
+        ],
         "correct": 0,
-        "explanation": "'might' chỉ khả năng có thể xảy ra."
+        "explanation": "'might' chỉ khả năng có thể xảy ra.",
+        "id": "anh9-unit-3-healthy-living-for-teens-p10-looking-back-p-8"
       },
       {
         "type": "mcq",
         "question": "Teenagers must make their physical and mental health a top _____.",
-        "options": ["priority", "delay", "anxiety", "routine"],
+        "options": [
+          "priority",
+          "delay",
+          "anxiety",
+          "routine"
+        ],
         "correct": 0,
-        "explanation": "top priority = sự ưu tiên hàng đầu."
+        "explanation": "top priority = sự ưu tiên hàng đầu.",
+        "id": "anh9-unit-3-healthy-living-for-teens-p10-looking-back-p-9"
       },
       {
         "type": "mcq",
@@ -85,7 +139,8 @@
           "Tests are not important."
         ],
         "correct": 0,
-        "explanation": "'If I were you, I would...' đưa ra lời khuyên hợp lý."
+        "explanation": "'If I were you, I would...' đưa ra lời khuyên hợp lý.",
+        "id": "anh9-unit-3-healthy-living-for-teens-p10-looking-back-p-10"
       }
     ],
     "exercises": [
@@ -93,7 +148,12 @@
         "id": "u3p10-mcq1",
         "type": "mcq",
         "question": "If teenagers _____ physical exercise daily, they will stay healthy and strong.",
-        "options": ["do", "did", "will do", "have done"],
+        "options": [
+          "do",
+          "did",
+          "will do",
+          "have done"
+        ],
         "correct": 0,
         "explanation": "Mệnh đề IF hiện tại đơn: 'do'."
       },
@@ -101,7 +161,12 @@
         "id": "u3p10-mcq2",
         "type": "mcq",
         "question": "If you suffer from high exam stress, you _____ seek advice from the school counsellor.",
-        "options": ["should", "would", "must to", "did"],
+        "options": [
+          "should",
+          "would",
+          "must to",
+          "did"
+        ],
         "correct": 0,
         "explanation": "'should' đưa ra lời khuyên hữu ích."
       },
@@ -109,7 +174,12 @@
         "id": "u3p10-mcq3",
         "type": "mcq",
         "question": "A person who always stays _____ copes better with difficulties in life.",
-        "options": ["optimistic", "anxious", "stressed", "tired"],
+        "options": [
+          "optimistic",
+          "anxious",
+          "stressed",
+          "tired"
+        ],
         "correct": 0,
         "explanation": "optimistic = giữ thói quen lạc quan."
       },
@@ -117,7 +187,12 @@
         "id": "u3p10-mcq4",
         "type": "mcq",
         "question": "Don't _____ your homework until late at night.",
-        "options": ["delay", "manage", "focus", "improve"],
+        "options": [
+          "delay",
+          "manage",
+          "focus",
+          "improve"
+        ],
         "correct": 0,
         "explanation": "delay = trì hoãn."
       },
@@ -125,7 +200,12 @@
         "id": "u3p10-mcq5",
         "type": "mcq",
         "question": "Eating _____ grains provides fiber and essential nutrients for digestion.",
-        "options": ["whole", "fast", "sugary", "junk"],
+        "options": [
+          "whole",
+          "fast",
+          "sugary",
+          "junk"
+        ],
         "correct": 0,
         "explanation": "whole grains = ngũ cốc nguyên hạt."
       },
@@ -133,7 +213,12 @@
         "id": "u3p10-mcq6",
         "type": "mcq",
         "question": "Which word has stress on a DIFFERENT syllable from the others?",
-        "options": ["optimistic", "counsellor", "physical", "exercise"],
+        "options": [
+          "optimistic",
+          "counsellor",
+          "physical",
+          "exercise"
+        ],
         "correct": 0,
         "explanation": "'optimistic' có trọng âm 3 (/ˌɒptɪˈmɪstɪk/), các từ khác trọng âm 1."
       },
@@ -141,7 +226,12 @@
         "id": "u3p10-mcq7",
         "type": "mcq",
         "question": "If you don't drink enough water, you _____ get dizzy in hot weather.",
-        "options": ["might", "would", "were", "did"],
+        "options": [
+          "might",
+          "would",
+          "were",
+          "did"
+        ],
         "correct": 0,
         "explanation": "'might' chỉ khả năng có thể bị chóng mặt."
       },
@@ -149,7 +239,12 @@
         "id": "u3p10-mcq8",
         "type": "mcq",
         "question": "Teenagers must make their physical and mental health a top _____.",
-        "options": ["priority", "delay", "anxiety", "routine"],
+        "options": [
+          "priority",
+          "delay",
+          "anxiety",
+          "routine"
+        ],
         "correct": 0,
         "explanation": "top priority = sự ưu tiên hàng đầu."
       },
@@ -170,7 +265,12 @@
         "id": "u3p10-mcq10",
         "type": "mcq",
         "question": "Doing a 30-minute _____ every morning boosts your metabolism and mood.",
-        "options": ["workout", "delay", "anxiety", "counsellor"],
+        "options": [
+          "workout",
+          "delay",
+          "anxiety",
+          "counsellor"
+        ],
         "correct": 0,
         "explanation": "workout = bài tập thể lực."
       },
@@ -179,11 +279,26 @@
         "type": "matching",
         "question": "Nối khái niệm Unit 3 (bên trái) với giải thích tương ứng (bên phải):",
         "pairs": [
-          { "left": "well-balanced diet", "right": "Chế độ ăn đầy đủ dinh dưỡng và năng lượng" },
-          { "left": "school counsellor", "right": "Chuyên gia hỗ trợ tư vấn tâm lý học đường" },
-          { "left": "time management", "right": "Kỹ năng sắp xếp thời gian hợp lý và tránh trì hoãn" },
-          { "left": "optimistic attitude", "right": "Thái độ sống tích cực, luôn nhìn vào mặt tốt" },
-          { "left": "conditional type 1 with modal verbs", "right": "Cấu trúc If + S + V(pres), S + modal verb + V-inf" }
+          {
+            "left": "well-balanced diet",
+            "right": "Chế độ ăn đầy đủ dinh dưỡng và năng lượng"
+          },
+          {
+            "left": "school counsellor",
+            "right": "Chuyên gia hỗ trợ tư vấn tâm lý học đường"
+          },
+          {
+            "left": "time management",
+            "right": "Kỹ năng sắp xếp thời gian hợp lý và tránh trì hoãn"
+          },
+          {
+            "left": "optimistic attitude",
+            "right": "Thái độ sống tích cực, luôn nhìn vào mặt tốt"
+          },
+          {
+            "left": "conditional type 1 with modal verbs",
+            "right": "Cấu trúc If + S + V(pres), S + modal verb + V-inf"
+          }
         ],
         "explanation": "Ghép đúng các khái niệm tổng quan của Unit 3 với giải thích."
       },

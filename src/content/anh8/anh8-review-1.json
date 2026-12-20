@@ -79,7 +79,12 @@
             "id": "mcq1",
             "type": "mcq",
             "question": "I enjoy ______ books.",
-            "options": ["read", "reading", "to read", "reads"],
+            "options": [
+              "read",
+              "reading",
+              "to read",
+              "reads"
+            ],
             "correct": 1,
             "explanation": "enjoy + V-ing"
           },
@@ -87,7 +92,12 @@
             "id": "mcq2",
             "type": "mcq",
             "question": "He runs ______ than me.",
-            "options": ["fast", "faster", "more fast", "more faster"],
+            "options": [
+              "fast",
+              "faster",
+              "more fast",
+              "more faster"
+            ],
             "correct": 1,
             "explanation": "fast → faster"
           },
@@ -95,7 +105,12 @@
             "id": "mcq3",
             "type": "mcq",
             "question": "I like music, ______ she likes art.",
-            "options": ["for", "and", "but", "so"],
+            "options": [
+              "for",
+              "and",
+              "but",
+              "so"
+            ],
             "correct": 1,
             "explanation": "Thêm thông tin → and"
           },
@@ -103,7 +118,12 @@
             "id": "mcq4",
             "type": "mcq",
             "question": "I want ______ out.",
-            "options": ["go", "going", "to go", "goes"],
+            "options": [
+              "go",
+              "going",
+              "to go",
+              "goes"
+            ],
             "correct": 2,
             "explanation": "want + to V"
           },
@@ -111,7 +131,12 @@
             "id": "mcq5",
             "type": "mcq",
             "question": "She sings ______ than me.",
-            "options": ["well", "good", "better", "more well"],
+            "options": [
+              "well",
+              "good",
+              "better",
+              "more well"
+            ],
             "correct": 2,
             "explanation": "well → better"
           },
@@ -119,7 +144,12 @@
             "id": "mcq6",
             "type": "mcq",
             "question": "I'm tired, ______ I must study.",
-            "options": ["and", "but", "or", "so"],
+            "options": [
+              "and",
+              "but",
+              "or",
+              "so"
+            ],
             "correct": 1,
             "explanation": "Đối lập → but"
           },
@@ -127,7 +157,12 @@
             "id": "mcq7",
             "type": "mcq",
             "question": "Remember ______ the door.",
-            "options": ["lock", "locking", "to lock", "locks"],
+            "options": [
+              "lock",
+              "locking",
+              "to lock",
+              "locks"
+            ],
             "correct": 2,
             "explanation": "remember + to V (nhớ phải làm)"
           },
@@ -135,7 +170,12 @@
             "id": "mcq8",
             "type": "mcq",
             "question": "Drive ______ than that.",
-            "options": ["careful", "carefully", "more carefully", "more careful"],
+            "options": [
+              "careful",
+              "carefully",
+              "more carefully",
+              "more careful"
+            ],
             "correct": 2,
             "explanation": "carefully → more carefully"
           },
@@ -143,7 +183,12 @@
             "id": "mcq9",
             "type": "mcq",
             "question": "I was tired, ______ I slept.",
-            "options": ["and", "but", "or", "so"],
+            "options": [
+              "and",
+              "but",
+              "or",
+              "so"
+            ],
             "correct": 3,
             "explanation": "Kết quả → so"
           },
@@ -151,7 +196,12 @@
             "id": "mcq10",
             "type": "mcq",
             "question": "I'm interested in ______ English.",
-            "options": ["learn", "learning", "to learn", "learns"],
+            "options": [
+              "learn",
+              "learning",
+              "to learn",
+              "learns"
+            ],
             "correct": 1,
             "explanation": "be interested in + V-ing"
           },
@@ -159,7 +209,12 @@
             "id": "mcq11",
             "type": "mcq",
             "question": "I get up ______ than you.",
-            "options": ["early", "earlier", "more early", "more earlier"],
+            "options": [
+              "early",
+              "earlier",
+              "more early",
+              "more earlier"
+            ],
             "correct": 1,
             "explanation": "early → earlier"
           },
@@ -167,7 +222,12 @@
             "id": "mcq12",
             "type": "mcq",
             "question": "Study hard, ______ you'll fail.",
-            "options": ["and", "but", "or", "so"],
+            "options": [
+              "and",
+              "but",
+              "or",
+              "so"
+            ],
             "correct": 2,
             "explanation": "Lựa chọn/cảnh báo → or"
           },
@@ -175,7 +235,12 @@
             "id": "mcq13",
             "type": "mcq",
             "question": "I dislike ______ housework.",
-            "options": ["do", "doing", "to do", "does"],
+            "options": [
+              "do",
+              "doing",
+              "to do",
+              "does"
+            ],
             "correct": 1,
             "explanation": "dislike + V-ing"
           },
@@ -183,7 +248,12 @@
             "id": "mcq14",
             "type": "mcq",
             "question": "She works ______ than before.",
-            "options": ["hard", "harder", "more hard", "more harder"],
+            "options": [
+              "hard",
+              "harder",
+              "more hard",
+              "more harder"
+            ],
             "correct": 1,
             "explanation": "hard → harder"
           },
@@ -191,7 +261,12 @@
             "id": "mcq15",
             "type": "mcq",
             "question": "I called him, ______ he didn't answer.",
-            "options": ["and", "but", "or", "so"],
+            "options": [
+              "and",
+              "but",
+              "or",
+              "so"
+            ],
             "correct": 1,
             "explanation": "Đối lập → but"
           },
@@ -199,7 +274,12 @@
             "id": "mcq16",
             "type": "mcq",
             "question": "She decided ______ harder.",
-            "options": ["study", "studying", "to study", "studies"],
+            "options": [
+              "study",
+              "studying",
+              "to study",
+              "studies"
+            ],
             "correct": 2,
             "explanation": "decide + to V"
           },
@@ -207,7 +287,12 @@
             "id": "mcq17",
             "type": "mcq",
             "question": "He walks ______ than her.",
-            "options": ["slow", "slowly", "more slowly", "more slow"],
+            "options": [
+              "slow",
+              "slowly",
+              "more slowly",
+              "more slow"
+            ],
             "correct": 2,
             "explanation": "slowly → more slowly"
           },
@@ -215,7 +300,12 @@
             "id": "mcq18",
             "type": "mcq",
             "question": "It rained, ______ we stayed inside.",
-            "options": ["and", "but", "or", "so"],
+            "options": [
+              "and",
+              "but",
+              "or",
+              "so"
+            ],
             "correct": 3,
             "explanation": "Kết quả → so"
           },
@@ -223,7 +313,12 @@
             "id": "mcq19",
             "type": "mcq",
             "question": "I like ______ music.",
-            "options": ["listen", "listening to", "to listen", "listens"],
+            "options": [
+              "listen",
+              "listening to",
+              "to listen",
+              "listens"
+            ],
             "correct": 1,
             "explanation": "like + V-ing"
           },
@@ -231,69 +326,94 @@
             "id": "mcq20",
             "type": "mcq",
             "question": "They play ______ than us.",
-            "options": ["bad", "badly", "worse", "more badly"],
+            "options": [
+              "bad",
+              "badly",
+              "worse",
+              "more badly"
+            ],
             "correct": 2,
             "explanation": "badly → worse"
           },
           {
             "id": "tf1",
-            "type": "true-false",
+            "type": "mcq",
             "question": "Minh lives in the city.",
-            "correct": false,
+            "options": [
+              "True (Đúng)",
+              "False (Sai)"
+            ],
+            "correct": 1,
             "explanation": "Sai. Minh lives in the countryside."
           },
           {
             "id": "tf2",
-            "type": "true-false",
+            "type": "mcq",
             "question": "Countryside people are more hospitable than city people.",
-            "correct": true,
+            "options": [
+              "True (Đúng)",
+              "False (Sai)"
+            ],
+            "correct": 0,
             "explanation": "Đúng. Bài đọc nói 'they are more hospitable'."
           },
           {
             "id": "tf3",
-            "type": "true-false",
+            "type": "mcq",
             "question": "Teenagers don't face any problems.",
-            "correct": false,
+            "options": [
+              "True (Đúng)",
+              "False (Sai)"
+            ],
+            "correct": 1,
             "explanation": "Sai. Teenagers face many problems."
           },
           {
             "id": "tf4",
-            "type": "true-false",
+            "type": "mcq",
             "question": "Social media can distract teenagers from schoolwork.",
-            "correct": true,
+            "options": [
+              "True (Đúng)",
+              "False (Sai)"
+            ],
+            "correct": 0,
             "explanation": "Đúng. Bài đọc nói 'This distracts them from their schoolwork'."
           },
           {
             "id": "tf5",
-            "type": "true-false",
+            "type": "mcq",
             "question": "Life in the countryside is more convenient than in the city.",
-            "correct": false,
+            "options": [
+              "True (Đúng)",
+              "False (Sai)"
+            ],
+            "correct": 1,
             "explanation": "Sai. 'the countryside is less convenient'."
           },
           {
             "id": "short1",
-            "type": "short-answer",
+            "type": "sa",
             "question": "What does Minh enjoy doing in his leisure time?",
             "answer": "Hanging out with friends, playing sports, making crafts, and doing DIY projects",
             "explanation": "Bài đọc đề cập các hoạt động này."
           },
           {
             "id": "short2",
-            "type": "short-answer",
+            "type": "sa",
             "question": "How is countryside life different from city life?",
             "answer": "It's more peaceful, less convenient, fresher air, and people live more slowly",
             "explanation": "Bài đọc so sánh hai nơi."
           },
           {
             "id": "short3",
-            "type": "short-answer",
+            "type": "sa",
             "question": "What problems do teenagers face?",
             "answer": "School pressure, peer pressure, stress, social media addiction, and bullying",
             "explanation": "Bài đọc liệt kê các vấn đề."
           },
           {
             "id": "short4",
-            "type": "short-answer",
+            "type": "sa",
             "question": "What should teenagers do to solve their problems?",
             "answer": "Talk to counsellors or parents, be optimistic, and manage time better",
             "explanation": "Bài đọc đưa ra giải pháp."

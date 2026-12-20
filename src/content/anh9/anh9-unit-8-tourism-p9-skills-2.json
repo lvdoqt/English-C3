@@ -19,9 +19,15 @@
       {
         "type": "mcq",
         "question": "What activity is planned for the morning of Day 2 in Trang An according to the listening text?",
-        "options": ["A boat tour", "A mountain climbing contest", "A helicopter ride", "A shopping mall tour"],
+        "options": [
+          "A boat tour",
+          "A mountain climbing contest",
+          "A helicopter ride",
+          "A shopping mall tour"
+        ],
         "correct": 0,
-        "explanation": "Lịch trình buổi sáng là đi thuyền tham quan Tràng An (boat tour)."
+        "explanation": "Lịch trình buổi sáng là đi thuyền tham quan Tràng An (boat tour).",
+        "id": "anh9-unit-8-tourism-p9-skills-2-p-1"
       }
     ]
   }

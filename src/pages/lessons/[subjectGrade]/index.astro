@@ -74,7 +74,14 @@ const lessons = getLessonsBySubjectAndGrade(subjectId, gradeId);
             const colorScheme = colors[lessonIndex % 3];
 
             return (
-              <a href={`${base}lessons/${subjectGrade.slug}/${lesson.id}`} class="block group">
+              <a
+                href={`${base}lessons/${subjectGrade.slug}/${lesson.id}`}
+                class="block group"
+                data-lesson-card
+                data-lesson-id={lesson.id}
+                data-difficulty={lesson.difficulty_level}
+                data-chapter={lesson.chapter}
+              >
                 <div class={`bg-white rounded-2xl shadow-soft hover:shadow-soft-lg transition-all duration-300 overflow-hidden h-full border-2 ${colorScheme.border} ${colorScheme.hover}`}>
                   {/* Card Header */}
                   <div class={`h-32 bg-gradient-to-br ${colorScheme.gradient} relative overflow-hidden`}>
@@ -147,6 +154,15 @@ const lessons = getLessonsBySubjectAndGrade(subjectId, gradeId);
             );
           })}
         </div>
+        <div id="search-empty-state" class="hidden text-center py-16">
+          <div class="w-24 h-24 bg-gray-100 dark:bg-gray-800 rounded-full flex items-center justify-center mx-auto mb-4">
+            <svg class="w-12 h-12 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+            </svg>
+          </div>
+          <h3 class="text-xl font-semibold text-gray-900 dark:text-gray-100 mb-2">Không tìm thấy kết quả</h3>
+          <p class="text-gray-600 dark:text-gray-400">Thử điều chỉnh bộ lọc hoặc từ khóa tìm kiếm</p>
+        </div>
       </>
     ) : (
       <div class="text-center py-16">
@@ -165,22 +181,26 @@ const lessons = getLessonsBySubjectAndGrade(subjectId, gradeId);
 <script>
   // Show progress indicators on lesson cards
   const STORAGE_KEY = 'lms_lesson_progress';
-  const progressData = localStorage.getItem(STORAGE_KEY);
-
-  if (progressData) {
-    const progress = JSON.parse(progressData);
-    const indicators = document.querySelectorAll('.lesson-progress-indicator');
-
-    indicators.forEach((indicator) => {
-      const lessonId = indicator.getAttribute('data-lesson-id');
-      if (lessonId && progress[lessonId]?.completed) {
-        indicator.innerHTML = `
-          <svg class="w-6 h-6 text-success-600" fill="currentColor" viewBox="0 0 24 24">
-            <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
-          </svg>
-        `;
+  try {
+    const progressData = localStorage.getItem(STORAGE_KEY);
+    if (progressData) {
+      const progress = JSON.parse(progressData);
+      if (progress && typeof progress === 'object') {
+        const indicators = document.querySelectorAll('.lesson-progress-indicator');
+        indicators.forEach((indicator) => {
+          const lessonId = indicator.getAttribute('data-lesson-id');
+          if (lessonId && progress[lessonId]?.completed) {
+            indicator.innerHTML = `
+              <svg class="w-6 h-6 text-success-600 dark:text-success-400" fill="currentColor" viewBox="0 0 24 24" aria-label="Đã hoàn thành">
+                <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+              </svg>
+            `;
+          }
+        });
       }
-    });
+    }
+  } catch {
+    // Ignore invalid localStorage state
   }
 </script>
 

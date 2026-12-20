@@ -23,30 +23,54 @@
       {
         "type": "mcq",
         "question": "Have you ever _____ to an eco-tour in Phong Nha Cave?",
-        "options": ["been", "went", "go", "going"],
+        "options": [
+          "been",
+          "went",
+          "go",
+          "going"
+        ],
         "correct": 0,
-        "explanation": "Cấu trúc 'Have you ever + V3' ➜ 'been'."
+        "explanation": "Cấu trúc 'Have you ever + V3' ➜ 'been'.",
+        "id": "anh9-unit-5-our-experiences-p3-grammar-p-1"
       },
       {
         "type": "mcq",
         "question": "I _____ a high mountain peak last year with my uncle.",
-        "options": ["climbed", "have climbed", "climb", "was climbing"],
+        "options": [
+          "climbed",
+          "have climbed",
+          "climb",
+          "was climbing"
+        ],
         "correct": 0,
-        "explanation": "Có mốc thời gian cụ thể trong quá khứ ('last year') ➜ Quá khứ đơn: 'climbed'."
+        "explanation": "Có mốc thời gian cụ thể trong quá khứ ('last year') ➜ Quá khứ đơn: 'climbed'.",
+        "id": "anh9-unit-5-our-experiences-p3-grammar-p-2"
       },
       {
         "type": "mcq",
         "question": "Mai _____ finished her project about world landmarks yet.",
-        "options": ["hasn't", "haven't", "didn't", "isn't"],
+        "options": [
+          "hasn't",
+          "haven't",
+          "didn't",
+          "isn't"
+        ],
         "correct": 0,
-        "explanation": "Dấu hiệu 'yet' ở cuối câu phủ định ➜ 'hasn't'."
+        "explanation": "Dấu hiệu 'yet' ở cuối câu phủ định ➜ 'hasn't'.",
+        "id": "anh9-unit-5-our-experiences-p3-grammar-p-3"
       },
       {
         "type": "mcq",
         "question": "They have lived in Hanoi _____ 2018.",
-        "options": ["since", "for", "ago", "in"],
+        "options": [
+          "since",
+          "for",
+          "ago",
+          "in"
+        ],
         "correct": 0,
-        "explanation": "Mốc thời gian năm 2018 ➜ dùng 'since'."
+        "explanation": "Mốc thời gian năm 2018 ➜ dùng 'since'.",
+        "id": "anh9-unit-5-our-experiences-p3-grammar-p-4"
       }
     ]
   }

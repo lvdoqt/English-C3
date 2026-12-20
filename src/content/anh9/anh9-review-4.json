@@ -192,7 +192,8 @@
                 "correct": 0,
                 "explanation": "Đoạn văn ghi: 'tell high school students to develop soft skills and technical qualifications.'"
               }
-            ]
+            ],
+            "text": "Technology and career opportunities in the 21st century are closely linked to environmental sustainability. Electronic devices powered by Artificial Intelligence (AI) are now used by scientists to monitor endangered species and protect forest ecosystems. As a result, new occupations such as environmental data analyst and green technology engineer are being created. Career advisors tell high school students to develop soft skills and technical qualifications so that they can adapt to future job markets."
           },
           {
             "question": "The Earth is the planet on _____ we live.",
@@ -204,7 +205,8 @@
             ],
             "correct": 0,
             "explanation": "on + which.",
-            "id": "anh9-review-4-mcq-1"
+            "id": "anh9-review-4-mcq-1",
+            "type": "mcq"
           },
           {
             "question": "Smartphones _____ by millions of teenagers every day.",
@@ -216,7 +218,8 @@
             ],
             "correct": 0,
             "explanation": "Passive voice: are used.",
-            "id": "anh9-review-4-mcq-2"
+            "id": "anh9-review-4-mcq-2",
+            "type": "mcq"
           },
           {
             "question": "My mother told me _____ my phone battery before going out.",
@@ -228,7 +231,8 @@
             ],
             "correct": 0,
             "explanation": "told me + to V: to recharge.",
-            "id": "anh9-review-4-mcq-3"
+            "id": "anh9-review-4-mcq-3",
+            "type": "mcq"
           },
           {
             "question": "Teaching is a noble _____ that requires patience.",
@@ -240,7 +244,8 @@
             ],
             "correct": 0,
             "explanation": "occupation = nghề nghiệp.",
-            "id": "anh9-review-4-mcq-4"
+            "id": "anh9-review-4-mcq-4",
+            "type": "mcq"
           },
           {
             "question": "The scientist for _____ she works is an expert in AI.",
@@ -252,7 +257,8 @@
             ],
             "correct": 0,
             "explanation": "for + whom.",
-            "id": "anh9-review-4-mcq-5"
+            "id": "anh9-review-4-mcq-5",
+            "type": "mcq"
           },
           {
             "question": "The new smart tablet _____ last month in Hanoi.",
@@ -264,7 +270,8 @@
             ],
             "correct": 0,
             "explanation": "Past passive: was launched.",
-            "id": "anh9-review-4-mcq-6"
+            "id": "anh9-review-4-mcq-6",
+            "type": "mcq"
           },
           {
             "question": "He said that he _____ preparing his resume for the interview.",
@@ -276,7 +283,8 @@
             ],
             "correct": 0,
             "explanation": "Lùi 'is' ➜ 'was'.",
-            "id": "anh9-review-4-mcq-7"
+            "id": "anh9-review-4-mcq-7",
+            "type": "mcq"
           },
           {
             "question": "Tigers and pandas are classified as _____ species.",
@@ -288,7 +296,8 @@
             ],
             "correct": 0,
             "explanation": "endangered species = loài nguy cấp.",
-            "id": "anh9-review-4-mcq-8"
+            "id": "anh9-review-4-mcq-8",
+            "type": "mcq"
           },
           {
             "question": "All assignments must _____ online before midnight.",
@@ -300,7 +309,8 @@
             ],
             "correct": 0,
             "explanation": "Modal passive: must be submitted.",
-            "id": "anh9-review-4-mcq-9"
+            "id": "anh9-review-4-mcq-9",
+            "type": "mcq"
           },
           {
             "question": "The advisor asked the student _____ their personal passion.",
@@ -312,7 +322,8 @@
             ],
             "correct": 0,
             "explanation": "asked someone + to V: to follow.",
-            "id": "anh9-review-4-mcq-10"
+            "id": "anh9-review-4-mcq-10",
+            "type": "mcq"
           },
           {
             "type": "msq",

@@ -8,9 +8,9 @@
       "slug": "unit-4-better-community",
       "chapter": "Unit 4: For a Better Community",
       "chapter_id": "A10",
-      "lesson_id": 4,
-      "description": "Học về công việc tình nguyện, hoạt động cộng đồng và phân biệt thì quá khứ đơn và quá khứ tiếp diễn.",
-      "duration_minutes": 300,
+      "lesson_id": 5,
+      "description": "For a Better Community: Past simple vs. past continuous with when and while; luyện từ vựng, phát âm và 4 kỹ năng.",
+      "duration_minutes": 330,
       "difficulty_level": "easy",
       "is_published": true,
       "thumbnail_url": "https://images.unsplash.com/photo-1559027615-cd99c59630d6?q=80&w=2670&auto=format&fit=crop",
@@ -20,71 +20,71 @@
           "id": "anh10-unit-4-p1",
           "name": "Part 1: Getting Started",
           "slug": "p1-getting-started",
-          "description": "Giới thiệu về công việc tình nguyện và hoạt động cộng đồng",
-          "duration_minutes": 45,
-          "difficulty_level": "easy",
+          "file": "anh10-unit-4-p1-getting-started.json",
           "order": 1,
-          "file": "anh10-unit-4-p1-getting-started.json"
+          "duration_minutes": 45,
+          "difficulty_level": "medium",
+          "description": "Getting Started: For a Better Community"
         },
         {
           "id": "anh10-unit-4-p2",
-          "name": "Part 2: Language - Vocabulary",
+          "name": "Part 2: Language - Vocabulary and Pronunciation",
           "slug": "p2-vocabulary",
-          "description": "Từ vựng về công việc tình nguyện và dịch vụ cộng đồng",
-          "duration_minutes": 45,
-          "difficulty_level": "easy",
+          "file": "anh10-unit-4-p2-vocabulary.json",
           "order": 2,
-          "file": "anh10-unit-4-p2-vocabulary.json"
+          "duration_minutes": 45,
+          "difficulty_level": "medium",
+          "description": "Language - Vocabulary and Pronunciation: For a Better Community"
         },
         {
           "id": "anh10-unit-4-p3",
           "name": "Part 3: Language - Grammar",
           "slug": "p3-grammar",
-          "description": "Thì quá khứ đơn và quá khứ tiếp diễn với when và while",
-          "duration_minutes": 60,
-          "difficulty_level": "medium",
+          "file": "anh10-unit-4-p3-grammar.json",
           "order": 3,
-          "file": "anh10-unit-4-p3-grammar.json"
+          "duration_minutes": 45,
+          "difficulty_level": "medium",
+          "description": "Past simple vs. past continuous with when and while"
         },
         {
           "id": "anh10-unit-4-p4",
           "name": "Part 4: Reading",
           "slug": "p4-reading",
-          "description": "Đọc hiểu về công việc tình nguyện và tác động đến cộng đồng",
+          "file": "anh10-unit-4-p4-reading.json",
+          "order": 4,
           "duration_minutes": 45,
           "difficulty_level": "medium",
-          "order": 4,
-          "file": "anh10-unit-4-p4-reading.json"
+          "description": "Reading: For a Better Community"
         },
         {
           "id": "anh10-unit-4-p5",
           "name": "Part 5: Speaking",
           "slug": "p5-speaking",
-          "description": "Nói về các hoạt động tình nguyện và dịch vụ cộng đồng",
+          "file": "anh10-unit-4-p5-speaking.json",
+          "order": 5,
           "duration_minutes": 45,
           "difficulty_level": "medium",
-          "order": 5,
-          "file": "anh10-unit-4-p5-speaking.json"
+          "description": "Speaking: For a Better Community"
         },
         {
           "id": "anh10-unit-4-p6",
           "name": "Part 6: Listening",
           "slug": "p6-listening",
-          "description": "Nghe về dự án tình nguyện",
+          "file": "anh10-unit-4-p6-listening.json",
+          "order": 6,
           "duration_minutes": 45,
           "difficulty_level": "medium",
-          "order": 6,
-          "file": "anh10-unit-4-p6-listening.json"
+          "description": "Listening: For a Better Community"
         },
         {
           "id": "anh10-unit-4-p7",
           "name": "Part 7: Writing",
           "slug": "p7-writing",
-          "description": "Viết về trải nghiệm tình nguyện",
+          "file": "anh10-unit-4-p7-writing.json",
+          "order": 7,
           "duration_minutes": 60,
           "difficulty_level": "hard",
-          "order": 7,
-          "file": "anh10-unit-4-p7-writing.json"
+          "description": "Write an application letter (120–150 words) for a volunteer position."
         }
       ],
       "question_types": [
@@ -233,7 +233,12 @@
             "id": "mcq1",
             "type": "mcq",
             "question": "Many young people like to ______ for charity organizations during summer.",
-            "options": ["volunteer", "work", "job", "career"],
+            "options": [
+              "volunteer",
+              "work",
+              "job",
+              "career"
+            ],
             "correct": 0,
             "explanation": "Volunteer for: làm tình nguyện cho."
           },
@@ -241,7 +246,12 @@
             "id": "mcq2",
             "type": "mcq",
             "question": "The organization provides help for ______ children in rural areas.",
-            "options": ["advantaged", "rich", "disadvantaged", "lucky"],
+            "options": [
+              "advantaged",
+              "rich",
+              "disadvantaged",
+              "lucky"
+            ],
             "correct": 2,
             "explanation": "Disadvantaged children: trẻ em có hoàn cảnh khó khăn."
           },
@@ -249,7 +259,12 @@
             "id": "mcq3",
             "type": "mcq",
             "question": "Giving a small ______ can make a big difference to someone in need.",
-            "options": ["donation", "donating", "donor", "donate"],
+            "options": [
+              "donation",
+              "donating",
+              "donor",
+              "donate"
+            ],
             "correct": 0,
             "explanation": "Cần danh từ 'donation' (sự quyên góp) sau tính từ 'small'."
           },
@@ -257,7 +272,12 @@
             "id": "mcq4",
             "type": "mcq",
             "question": "They organized a concert to ______ money for charity.",
-            "options": ["rise", "raise", "arise", "rose"],
+            "options": [
+              "rise",
+              "raise",
+              "arise",
+              "rose"
+            ],
             "correct": 1,
             "explanation": "Raise money: gây quỹ."
           },
@@ -265,7 +285,12 @@
             "id": "mcq5",
             "type": "mcq",
             "question": "I ______ my homework when the lights went out.",
-            "options": ["did", "was doing", "am doing", "do"],
+            "options": [
+              "did",
+              "was doing",
+              "am doing",
+              "do"
+            ],
             "correct": 1,
             "explanation": "Hành động đang diễn ra (was doing) thì hành động khác xen vào (went out)."
           },
@@ -273,7 +298,12 @@
             "id": "mcq6",
             "type": "mcq",
             "question": "While we ______ in the park, it started to rain.",
-            "options": ["walk", "are walking", "were walking", "walked"],
+            "options": [
+              "walk",
+              "are walking",
+              "were walking",
+              "walked"
+            ],
             "correct": 2,
             "explanation": "Sau 'while' dùng quá khứ tiếp diễn để chỉ hành động đang diễn ra."
           },
@@ -281,7 +311,12 @@
             "id": "mcq7",
             "type": "mcq",
             "question": "When I ______ home, my mother was cooking dinner.",
-            "options": ["arrive", "arrived", "was arriving", "am arriving"],
+            "options": [
+              "arrive",
+              "arrived",
+              "was arriving",
+              "am arriving"
+            ],
             "correct": 1,
             "explanation": "When + Past Simple (hành động ngắn), Past Continuous (hành động dài)."
           },
@@ -289,7 +324,12 @@
             "id": "mcq8",
             "type": "mcq",
             "question": "They were singing ______ we were dancing.",
-            "options": ["when", "while", "during", "since"],
+            "options": [
+              "when",
+              "while",
+              "during",
+              "since"
+            ],
             "correct": 1,
             "explanation": "Hai hành động xảy ra song song trong quá khứ dùng 'while'."
           },
@@ -297,7 +337,12 @@
             "id": "mcq9",
             "type": "mcq",
             "question": "He ______ his leg while he was playing football.",
-            "options": ["breaks", "broke", "was breaking", "is breaking"],
+            "options": [
+              "breaks",
+              "broke",
+              "was breaking",
+              "is breaking"
+            ],
             "correct": 1,
             "explanation": "Hành động ngắn (broke) xảy ra trong khi hành động dài đang diễn ra (was playing)."
           },
@@ -305,33 +350,50 @@
             "id": "mcq10",
             "type": "mcq",
             "question": "Volunteering helps you make a ______ in your community.",
-            "options": ["different", "differ", "difference", "differently"],
+            "options": [
+              "different",
+              "differ",
+              "difference",
+              "differently"
+            ],
             "correct": 2,
             "explanation": "Make a difference: tạo ra sự khác biệt (cần danh từ)."
           },
           {
             "id": "msq1",
-            "type": "msq",
+            "type": "mcq",
             "question_text": "Past Simple is used for actions that were happening at a specific time in the past.",
-            "options": ["True", "False"],
+            "options": [
+              "True",
+              "False"
+            ],
             "correct": 1,
-            "explanation": "Sai. Past Continuous dùng cho hành động đang diễn ra tại thời điểm cụ thể trong quá khứ. Past Simple dùng cho hành động đã hoàn thành."
+            "explanation": "Sai. Past Continuous dùng cho hành động đang diễn ra tại thời điểm cụ thể trong quá khứ. Past Simple dùng cho hành động đã hoàn thành.",
+            "question": "Past Simple is used for actions that were happening at a specific time in the past."
           },
           {
             "id": "msq2",
-            "type": "msq",
+            "type": "mcq",
             "question_text": "We use 'while' with Past Continuous to show two actions happening at the same time.",
-            "options": ["True", "False"],
+            "options": [
+              "True",
+              "False"
+            ],
             "correct": 0,
-            "explanation": "Đúng. While + Past Continuous để chỉ hai hành động xảy ra song song."
+            "explanation": "Đúng. While + Past Continuous để chỉ hai hành động xảy ra song song.",
+            "question": "We use 'while' with Past Continuous to show two actions happening at the same time."
           },
           {
             "id": "msq3",
-            "type": "msq",
+            "type": "mcq",
             "question_text": "Volunteering only benefits the people who receive help.",
-            "options": ["True", "False"],
+            "options": [
+              "True",
+              "False"
+            ],
             "correct": 1,
-            "explanation": "Sai. Tình nguyện có lợi cho cả người giúp và người được giúp."
+            "explanation": "Sai. Tình nguyện có lợi cho cả người giúp và người được giúp.",
+            "question": "Volunteering only benefits the people who receive help."
           },
           {
             "id": "sa1",

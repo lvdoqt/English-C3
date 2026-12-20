@@ -1,0 +1,38 @@
+---
+interface Props {
+  sentences: string[];
+}
+
+const { sentences } = Astro.props;
+const safeJson = JSON.stringify({ sentences }).replace(/<\/script/gi, '<\\/script');
+---
+
+{sentences.length > 0 && (
+  <section class="mb-12">
+    <div class="flex items-center justify-between flex-wrap gap-3 mb-6">
+      <div class="flex items-center">
+        <div class="w-1 h-8 bg-gradient-to-b from-indigo-500 to-violet-500 rounded-full mr-4"></div>
+        <div>
+          <h2 class="text-2xl sm:text-3xl font-display font-bold text-gray-900 dark:text-gray-100">Luyện nói Shadowing</h2>
+          <p class="text-sm text-gray-500 dark:text-gray-400">Nghe câu mẫu theo giọng Anh–Mỹ / Anh–Anh và bấm micro để đọc theo.</p>
+        </div>
+      </div>
+      <div id="speaking-speech-toolbar"></div>
+    </div>
+
+    <div
+      id="speaking-practice-root"
+      class="bg-white dark:bg-gray-800 rounded-2xl shadow-soft border border-gray-100 dark:border-gray-700 p-6 sm:p-8"
+    ></div>
+
+    <script type="application/json" id="speaking-data" set:html={safeJson}></script>
+    <script>
+      import { initSpeakingPractice } from '@/lib/speaking-practice';
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', initSpeakingPractice);
+      } else {
+        initSpeakingPractice();
+      }
+    </script>
+  </section>
+)}

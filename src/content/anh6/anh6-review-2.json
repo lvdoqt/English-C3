@@ -183,7 +183,12 @@
             "id": "mcq1",
             "type": "mcq",
             "question": "My house is ______ than yours.",
-            "options": ["big", "bigger", "more big", "biggest"],
+            "options": [
+              "big",
+              "bigger",
+              "more big",
+              "biggest"
+            ],
             "correct": 1,
             "explanation": "So sánh hơn với tính từ ngắn: adj + er + than → bigger."
           },
@@ -191,7 +196,12 @@
             "id": "mcq2",
             "type": "mcq",
             "question": "The city is ______ than the countryside.",
-            "options": ["crowded", "more crowded", "most crowded", "the most crowded"],
+            "options": [
+              "crowded",
+              "more crowded",
+              "most crowded",
+              "the most crowded"
+            ],
             "correct": 1,
             "explanation": "So sánh hơn với tính từ dài: more + adj + than → more crowded."
           },
@@ -199,7 +209,12 @@
             "id": "mcq3",
             "type": "mcq",
             "question": "Fansipan is ______ mountain in Vietnam.",
-            "options": ["high", "higher", "the highest", "highest"],
+            "options": [
+              "high",
+              "higher",
+              "the highest",
+              "highest"
+            ],
             "correct": 2,
             "explanation": "So sánh nhất với tính từ ngắn: the + adj + est → the highest."
           },
@@ -207,7 +222,12 @@
             "id": "mcq4",
             "type": "mcq",
             "question": "Ha Long Bay is ______ place in Vietnam.",
-            "options": ["beautiful", "more beautiful", "the most beautiful", "most beautiful"],
+            "options": [
+              "beautiful",
+              "more beautiful",
+              "the most beautiful",
+              "most beautiful"
+            ],
             "correct": 2,
             "explanation": "So sánh nhất với tính từ dài: the most + adj → the most beautiful."
           },
@@ -215,7 +235,12 @@
             "id": "mcq5",
             "type": "mcq",
             "question": "You ______ bring water for the trip.",
-            "options": ["can", "must", "may", "should"],
+            "options": [
+              "can",
+              "must",
+              "may",
+              "should"
+            ],
             "correct": 1,
             "explanation": "Bắt buộc, cần thiết → dùng 'must'."
           },
@@ -223,7 +248,12 @@
             "id": "mcq6",
             "type": "mcq",
             "question": "You ______ swim in this river. It's dangerous.",
-            "options": ["must", "mustn't", "should", "can"],
+            "options": [
+              "must",
+              "mustn't",
+              "should",
+              "can"
+            ],
             "correct": 1,
             "explanation": "Cấm đoán → dùng 'mustn't'."
           },
@@ -231,7 +261,12 @@
             "id": "mcq7",
             "type": "mcq",
             "question": "You ______ visit your grandparents at Tet.",
-            "options": ["can", "should", "may", "will"],
+            "options": [
+              "can",
+              "should",
+              "may",
+              "will"
+            ],
             "correct": 1,
             "explanation": "Lời khuyên nên làm → dùng 'should'."
           },
@@ -239,7 +274,12 @@
             "id": "mcq8",
             "type": "mcq",
             "question": "You ______ break things at Tet.",
-            "options": ["should", "shouldn't", "must", "can"],
+            "options": [
+              "should",
+              "shouldn't",
+              "must",
+              "can"
+            ],
             "correct": 1,
             "explanation": "Lời khuyên không nên làm → dùng 'shouldn't'."
           },
@@ -247,7 +287,12 @@
             "id": "mcq9",
             "type": "mcq",
             "question": "I have ______ flowers for decoration.",
-            "options": ["some", "any", "much", "many"],
+            "options": [
+              "some",
+              "any",
+              "much",
+              "many"
+            ],
             "correct": 0,
             "explanation": "Câu khẳng định → dùng 'some'."
           },
@@ -255,7 +300,12 @@
             "id": "mcq10",
             "type": "mcq",
             "question": "Do you have ______ money?",
-            "options": ["some", "any", "much", "many"],
+            "options": [
+              "some",
+              "any",
+              "much",
+              "many"
+            ],
             "correct": 1,
             "explanation": "Câu hỏi → dùng 'any'."
           },
@@ -263,7 +313,12 @@
             "id": "mcq11",
             "type": "mcq",
             "question": "Excuse me, ______ is the bank?",
-            "options": ["what", "where", "when", "who"],
+            "options": [
+              "what",
+              "where",
+              "when",
+              "who"
+            ],
             "correct": 1,
             "explanation": "Hỏi về vị trí dùng 'where'."
           },
@@ -271,7 +326,12 @@
             "id": "mcq12",
             "type": "mcq",
             "question": "______ left at the traffic lights.",
-            "options": ["Go", "Turn", "Cross", "Take"],
+            "options": [
+              "Go",
+              "Turn",
+              "Cross",
+              "Take"
+            ],
             "correct": 1,
             "explanation": "Chỉ đường: Turn left/right (rẽ trái/phải)."
           },
@@ -279,7 +339,12 @@
             "id": "mcq13",
             "type": "mcq",
             "question": "This restaurant is ______ than that one.",
-            "options": ["good", "gooder", "better", "best"],
+            "options": [
+              "good",
+              "gooder",
+              "better",
+              "best"
+            ],
             "correct": 2,
             "explanation": "Tính từ 'good' bất quy tắc → better."
           },
@@ -287,7 +352,12 @@
             "id": "mcq14",
             "type": "mcq",
             "question": "This is ______ restaurant in town.",
-            "options": ["good", "better", "the best", "best"],
+            "options": [
+              "good",
+              "better",
+              "the best",
+              "best"
+            ],
             "correct": 2,
             "explanation": "So sánh nhất với tính từ bất quy tắc: good → the best."
           },
@@ -295,7 +365,12 @@
             "id": "mcq15",
             "type": "mcq",
             "question": "We have ______ flowers in the garden.",
-            "options": ["much", "many", "a little", "little"],
+            "options": [
+              "much",
+              "many",
+              "a little",
+              "little"
+            ],
             "correct": 1,
             "explanation": "Flowers là danh từ đếm được → dùng 'many'."
           },
@@ -303,7 +378,12 @@
             "id": "mcq16",
             "type": "mcq",
             "question": "I need ______ water.",
-            "options": ["much", "many", "a few", "few"],
+            "options": [
+              "much",
+              "many",
+              "a few",
+              "few"
+            ],
             "correct": 0,
             "explanation": "Water là danh từ không đếm được → dùng 'much'."
           },
@@ -311,7 +391,12 @@
             "id": "mcq17",
             "type": "mcq",
             "question": "The post office is ______ the cinema.",
-            "options": ["opposite", "between", "under", "on"],
+            "options": [
+              "opposite",
+              "between",
+              "under",
+              "on"
+            ],
             "correct": 0,
             "explanation": "Opposite: đối diện."
           },
@@ -319,7 +404,12 @@
             "id": "mcq18",
             "type": "mcq",
             "question": "______ straight and you will see the museum.",
-            "options": ["Turn", "Go", "Cross", "Take"],
+            "options": [
+              "Turn",
+              "Go",
+              "Cross",
+              "Take"
+            ],
             "correct": 1,
             "explanation": "Chỉ đường: Go straight (đi thẳng)."
           },
@@ -327,7 +417,12 @@
             "id": "mcq19",
             "type": "mcq",
             "question": "Would you like ______ tea?",
-            "options": ["some", "any", "much", "many"],
+            "options": [
+              "some",
+              "any",
+              "much",
+              "many"
+            ],
             "correct": 0,
             "explanation": "Câu hỏi mời/đề nghị → dùng 'some'."
           },
@@ -335,49 +430,74 @@
             "id": "mcq20",
             "type": "mcq",
             "question": "There aren't ______ apples left.",
-            "options": ["some", "any", "much", "a little"],
+            "options": [
+              "some",
+              "any",
+              "much",
+              "a little"
+            ],
             "correct": 1,
             "explanation": "Câu phủ định → dùng 'any'."
           },
           {
             "id": "msq1",
-            "type": "msq",
+            "type": "mcq",
             "question_text": "Comparative adjectives are used to compare two things.",
-            "options": ["True", "False"],
+            "options": [
+              "True",
+              "False"
+            ],
             "correct": 0,
-            "explanation": "Đúng. So sánh hơn dùng để so sánh hai người/vật."
+            "explanation": "Đúng. So sánh hơn dùng để so sánh hai người/vật.",
+            "question": "Comparative adjectives are used to compare two things."
           },
           {
             "id": "msq2",
-            "type": "msq",
+            "type": "mcq",
             "question_text": "Superlative adjectives are used to compare three or more things.",
-            "options": ["True", "False"],
+            "options": [
+              "True",
+              "False"
+            ],
             "correct": 0,
-            "explanation": "Đúng. So sánh nhất dùng để so sánh ba người/vật trở lên."
+            "explanation": "Đúng. So sánh nhất dùng để so sánh ba người/vật trở lên.",
+            "question": "Superlative adjectives are used to compare three or more things."
           },
           {
             "id": "msq3",
-            "type": "msq",
+            "type": "mcq",
             "question_text": "'Must' is stronger than 'should'.",
-            "options": ["True", "False"],
+            "options": [
+              "True",
+              "False"
+            ],
             "correct": 0,
-            "explanation": "Đúng. Must (bắt buộc) mạnh hơn should (lời khuyên)."
+            "explanation": "Đúng. Must (bắt buộc) mạnh hơn should (lời khuyên).",
+            "question": "'Must' is stronger than 'should'."
           },
           {
             "id": "msq4",
-            "type": "msq",
+            "type": "mcq",
             "question_text": "We use 'some' in negative sentences.",
-            "options": ["True", "False"],
+            "options": [
+              "True",
+              "False"
+            ],
             "correct": 1,
-            "explanation": "Sai. Dùng 'any' trong câu phủ định, 'some' trong câu khẳng định."
+            "explanation": "Sai. Dùng 'any' trong câu phủ định, 'some' trong câu khẳng định.",
+            "question": "We use 'some' in negative sentences."
           },
           {
             "id": "msq5",
-            "type": "msq",
+            "type": "mcq",
             "question_text": "Uncountable nouns have plural forms.",
-            "options": ["True", "False"],
+            "options": [
+              "True",
+              "False"
+            ],
             "correct": 1,
-            "explanation": "Sai. Danh từ không đếm được chỉ có dạng số ít."
+            "explanation": "Sai. Danh từ không đếm được chỉ có dạng số ít.",
+            "question": "Uncountable nouns have plural forms."
           },
           {
             "id": "sa1",
@@ -412,28 +532,36 @@
             "type": "essay",
             "question_text": "Write a short paragraph (50-70 words) about your neighbourhood. Use comparative adjectives.",
             "sample_answer": "I live in a quiet neighbourhood. My neighbourhood is smaller than the city centre, but it is more peaceful. There is a park near my house. The park is bigger than the playground at school. There is also a supermarket. It is more modern than the old market. My neighbourhood is cleaner and quieter than the city centre. I think my neighbourhood is better than other places because it is convenient and safe. I love living here.",
-            "explanation": "Bài viết sử dụng: Comparative adjectives (smaller than, more peaceful, bigger than, more modern than, cleaner and quieter than, better than), Present Simple tense, There is/are."
+            "explanation": "Bài viết sử dụng: Comparative adjectives (smaller than, more peaceful, bigger than, more modern than, cleaner and quieter than, better than), Present Simple tense, There is/are.",
+            "question": "Write a short paragraph (50-70 words) about your neighbourhood. Use comparative adjectives.",
+            "answer_guide": "I live in a quiet neighbourhood. My neighbourhood is smaller than the city centre, but it is more peaceful. There is a park near my house. The park is bigger than the playground at school. There is also a supermarket. It is more modern than the old market. My neighbourhood is cleaner and quieter than the city centre. I think my neighbourhood is better than other places because it is convenient and safe. I love living here."
           },
           {
             "id": "essay2",
             "type": "essay",
             "question_text": "Write a short paragraph (50-70 words) about a natural wonder in Vietnam. Use superlative adjectives and must/mustn't.",
             "sample_answer": "Ha Long Bay is one of the most beautiful places in Vietnam. It is in Quang Ninh Province. Ha Long Bay has the most amazing islands and caves. It is the most popular tourist destination in the country. When you visit Ha Long Bay, you must bring a camera because the view is spectacular. You must also bring water and sun cream. You mustn't throw rubbish in the water. You mustn't damage the caves. We must protect this wonderful place.",
-            "explanation": "Bài viết sử dụng: Superlative adjectives (the most beautiful, the most amazing, the most popular), Must/Mustn't (must bring, must protect, mustn't throw, mustn't damage)."
+            "explanation": "Bài viết sử dụng: Superlative adjectives (the most beautiful, the most amazing, the most popular), Must/Mustn't (must bring, must protect, mustn't throw, mustn't damage).",
+            "question": "Write a short paragraph (50-70 words) about a natural wonder in Vietnam. Use superlative adjectives and must/mustn't.",
+            "answer_guide": "Ha Long Bay is one of the most beautiful places in Vietnam. It is in Quang Ninh Province. Ha Long Bay has the most amazing islands and caves. It is the most popular tourist destination in the country. When you visit Ha Long Bay, you must bring a camera because the view is spectacular. You must also bring water and sun cream. You mustn't throw rubbish in the water. You mustn't damage the caves. We must protect this wonderful place."
           },
           {
             "id": "essay3",
             "type": "essay",
             "question_text": "Write a short paragraph (50-70 words) about Tet holiday. Use should/shouldn't and some/any.",
             "sample_answer": "Tet is the most important festival in Vietnam. Before Tet, we should clean our house and buy some new clothes. We should also buy some flowers and food. At Tet, we visit our relatives and give them lucky money. Children receive some lucky money from adults. We should wish each other good luck and happiness. We shouldn't break things because it brings bad luck. We shouldn't fight or say bad words. Tet is a special time for family gathering.",
-            "explanation": "Bài viết sử dụng: Should/Shouldn't (should clean, should buy, should wish, shouldn't break, shouldn't fight), Some/Any (some new clothes, some flowers, some lucky money), Superlative (the most important)."
+            "explanation": "Bài viết sử dụng: Should/Shouldn't (should clean, should buy, should wish, shouldn't break, shouldn't fight), Some/Any (some new clothes, some flowers, some lucky money), Superlative (the most important).",
+            "question": "Write a short paragraph (50-70 words) about Tet holiday. Use should/shouldn't and some/any.",
+            "answer_guide": "Tet is the most important festival in Vietnam. Before Tet, we should clean our house and buy some new clothes. We should also buy some flowers and food. At Tet, we visit our relatives and give them lucky money. Children receive some lucky money from adults. We should wish each other good luck and happiness. We shouldn't break things because it brings bad luck. We shouldn't fight or say bad words. Tet is a special time for family gathering."
           },
           {
             "id": "essay4",
             "type": "essay",
             "question_text": "Write a short paragraph (50-70 words) comparing your neighbourhood with the city centre. Use both comparative and superlative adjectives.",
             "sample_answer": "My neighbourhood is smaller than the city centre, but I think it is better. The city centre is noisier and more crowded than my neighbourhood. My neighbourhood is quieter and more peaceful. It has the most beautiful park in the area. The park is bigger than any other park nearby. The air is cleaner than in the city centre. My neighbourhood also has the best restaurants. Although the city centre is more modern, my neighbourhood is the most comfortable place to live. I prefer living here.",
-            "explanation": "Bài viết kết hợp: Comparative adjectives (smaller than, noisier and more crowded than, quieter and more peaceful, bigger than, cleaner than, more modern), Superlative adjectives (the most beautiful, the best, the most comfortable)."
+            "explanation": "Bài viết kết hợp: Comparative adjectives (smaller than, noisier and more crowded than, quieter and more peaceful, bigger than, cleaner than, more modern), Superlative adjectives (the most beautiful, the best, the most comfortable).",
+            "question": "Write a short paragraph (50-70 words) comparing your neighbourhood with the city centre. Use both comparative and superlative adjectives.",
+            "answer_guide": "My neighbourhood is smaller than the city centre, but I think it is better. The city centre is noisier and more crowded than my neighbourhood. My neighbourhood is quieter and more peaceful. It has the most beautiful park in the area. The park is bigger than any other park nearby. The air is cleaner than in the city centre. My neighbourhood also has the best restaurants. Although the city centre is more modern, my neighbourhood is the most comfortable place to live. I prefer living here."
           }
         ]
       }

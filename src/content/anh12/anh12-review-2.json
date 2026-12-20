@@ -111,8 +111,7 @@
                 "explanation": "Một giải pháp là quy hoạch đô thị tốt hơn và đầu tư vào cơ sở hạ tầng."
               }
             ]
-          }
-,
+          },
           {
             "id": "reading2",
             "type": "reading",
@@ -184,7 +183,12 @@
             "id": "mcq1",
             "type": "mcq",
             "question": "Urbanisation ______ rapidly over the past decade.",
-            "options": ["increased", "has increased", "is increasing", "increases"],
+            "options": [
+              "increased",
+              "has increased",
+              "is increasing",
+              "increases"
+            ],
             "correct": 1,
             "explanation": "Has increased (Present Perfect) - hành động bắt đầu trong quá khứ và liên quan đến hiện tại, có 'over the past decade'."
           },
@@ -192,7 +196,12 @@
             "id": "mcq2",
             "type": "mcq",
             "question": "______ bigger the city, ______ more crowded it becomes.",
-            "options": ["A / a", "The / the", "A / the", "The / a"],
+            "options": [
+              "A / a",
+              "The / the",
+              "A / the",
+              "The / a"
+            ],
             "correct": 1,
             "explanation": "The...the... (Double Comparative) - cấu trúc so sánh kép."
           },
@@ -200,7 +209,12 @@
             "id": "mcq3",
             "type": "mcq",
             "question": "I applied for the job, ______ they called me for an interview.",
-            "options": ["but", "and", "or", "so"],
+            "options": [
+              "but",
+              "and",
+              "or",
+              "so"
+            ],
             "correct": 1,
             "explanation": "And: nối hai mệnh đề độc lập trong câu ghép (compound sentence)."
           },
@@ -208,7 +222,12 @@
             "id": "mcq4",
             "type": "mcq",
             "question": "______ it's challenging, I enjoy my work.",
-            "options": ["Because", "Although", "If", "When"],
+            "options": [
+              "Because",
+              "Although",
+              "If",
+              "When"
+            ],
             "correct": 1,
             "explanation": "Although: mặc dù - tạo câu phức (complex sentence) với mệnh đề nhượng bộ."
           },
@@ -216,7 +235,12 @@
             "id": "mcq5",
             "type": "mcq",
             "question": "She ______ in this city for five years.",
-            "options": ["lives", "lived", "has lived", "is living"],
+            "options": [
+              "lives",
+              "lived",
+              "has lived",
+              "is living"
+            ],
             "correct": 2,
             "explanation": "Has lived (Present Perfect) - hành động bắt đầu trong quá khứ và tiếp tục đến hiện tại, có 'for five years'."
           },
@@ -224,7 +248,12 @@
             "id": "mcq6",
             "type": "mcq",
             "question": "______ more people migrate to cities, ______ more problems arise.",
-            "options": ["The / the", "A / a", "The / a", "A / the"],
+            "options": [
+              "The / the",
+              "A / a",
+              "The / a",
+              "A / the"
+            ],
             "correct": 0,
             "explanation": "The...the... (Double Comparative) - càng nhiều người di cư, càng nhiều vấn đề phát sinh."
           },
@@ -232,7 +261,12 @@
             "id": "mcq7",
             "type": "mcq",
             "question": "I want to work in marketing ______ I'm creative.",
-            "options": ["but", "because", "although", "or"],
+            "options": [
+              "but",
+              "because",
+              "although",
+              "or"
+            ],
             "correct": 1,
             "explanation": "Because: bởi vì - chỉ lý do trong câu phức."
           },
@@ -240,7 +274,12 @@
             "id": "mcq8",
             "type": "mcq",
             "question": "Traffic congestion ______ worse in recent years.",
-            "options": ["got", "has got", "gets", "is getting"],
+            "options": [
+              "got",
+              "has got",
+              "gets",
+              "is getting"
+            ],
             "correct": 1,
             "explanation": "Has got (Present Perfect) - tình trạng thay đổi từ quá khứ đến hiện tại, có 'in recent years'."
           },
@@ -248,7 +287,12 @@
             "id": "mcq9",
             "type": "mcq",
             "question": "She studied hard, ______ she passed the exam.",
-            "options": ["but", "or", "so", "yet"],
+            "options": [
+              "but",
+              "or",
+              "so",
+              "yet"
+            ],
             "correct": 2,
             "explanation": "So: vì vậy - chỉ kết quả trong câu ghép."
           },
@@ -256,7 +300,12 @@
             "id": "mcq10",
             "type": "mcq",
             "question": "______ I finish my degree, I'll look for a job.",
-            "options": ["When", "But", "And", "Or"],
+            "options": [
+              "When",
+              "But",
+              "And",
+              "Or"
+            ],
             "correct": 0,
             "explanation": "When: khi - tạo câu phức với mệnh đề thời gian."
           },
@@ -264,7 +313,12 @@
             "id": "mcq11",
             "type": "mcq",
             "question": "They ______ never ______ to such a big city before.",
-            "options": ["have / been", "has / been", "had / been", "are / being"],
+            "options": [
+              "have / been",
+              "has / been",
+              "had / been",
+              "are / being"
+            ],
             "correct": 0,
             "explanation": "Have been (Present Perfect) - kinh nghiệm đến hiện tại, có 'never' và 'before'."
           },
@@ -272,7 +326,12 @@
             "id": "mcq12",
             "type": "mcq",
             "question": "______ more money invested, ______ better the infrastructure.",
-            "options": ["The / the", "A / the", "The / a", "A / a"],
+            "options": [
+              "The / the",
+              "A / the",
+              "The / a",
+              "A / a"
+            ],
             "correct": 0,
             "explanation": "The...the... (Double Comparative) - càng đầu tư nhiều tiền, cơ sở hạ tầng càng tốt."
           },
@@ -280,7 +339,12 @@
             "id": "mcq13",
             "type": "mcq",
             "question": "I like the job ______ the salary is low.",
-            "options": ["because", "although", "so", "and"],
+            "options": [
+              "because",
+              "although",
+              "so",
+              "and"
+            ],
             "correct": 1,
             "explanation": "Although: mặc dù - chỉ sự tương phản trong câu phức."
           },
@@ -288,7 +352,12 @@
             "id": "mcq14",
             "type": "mcq",
             "question": "He ______ his CV to five companies already.",
-            "options": ["sent", "has sent", "sends", "is sending"],
+            "options": [
+              "sent",
+              "has sent",
+              "sends",
+              "is sending"
+            ],
             "correct": 1,
             "explanation": "Has sent (Present Perfect) - hành động đã hoàn thành đến hiện tại, có 'already'."
           },
@@ -296,7 +365,12 @@
             "id": "mcq15",
             "type": "mcq",
             "question": "I work hard ______ I want a promotion.",
-            "options": ["but", "because", "or", "so"],
+            "options": [
+              "but",
+              "because",
+              "or",
+              "so"
+            ],
             "correct": 1,
             "explanation": "Because: bởi vì - chỉ lý do."
           },
@@ -304,7 +378,12 @@
             "id": "mcq16",
             "type": "mcq",
             "question": "The city ______ a lot since I was a child.",
-            "options": ["changed", "has changed", "changes", "is changing"],
+            "options": [
+              "changed",
+              "has changed",
+              "changes",
+              "is changing"
+            ],
             "correct": 1,
             "explanation": "Has changed (Present Perfect) - thay đổi từ quá khứ đến hiện tại, có 'since'."
           },
@@ -312,7 +391,12 @@
             "id": "mcq17",
             "type": "mcq",
             "question": "______ you prepare well, you'll do well in the interview.",
-            "options": ["If", "But", "Or", "And"],
+            "options": [
+              "If",
+              "But",
+              "Or",
+              "And"
+            ],
             "correct": 0,
             "explanation": "If: nếu - tạo câu phức với mệnh đề điều kiện."
           },
@@ -320,7 +404,12 @@
             "id": "mcq18",
             "type": "mcq",
             "question": "______ harder you study, ______ better your results will be.",
-            "options": ["A / the", "The / a", "The / the", "A / a"],
+            "options": [
+              "A / the",
+              "The / a",
+              "The / the",
+              "A / a"
+            ],
             "correct": 2,
             "explanation": "The...the... (Double Comparative) - càng học chăm, kết quả càng tốt."
           },
@@ -328,7 +417,12 @@
             "id": "mcq19",
             "type": "mcq",
             "question": "She wants to be a doctor, ______ she's studying medicine.",
-            "options": ["but", "or", "so", "yet"],
+            "options": [
+              "but",
+              "or",
+              "so",
+              "yet"
+            ],
             "correct": 2,
             "explanation": "So: vì vậy - chỉ kết quả trong câu ghép."
           },
@@ -336,49 +430,74 @@
             "id": "mcq20",
             "type": "mcq",
             "question": "We ______ three job offers so far.",
-            "options": ["received", "have received", "receive", "are receiving"],
+            "options": [
+              "received",
+              "have received",
+              "receive",
+              "are receiving"
+            ],
             "correct": 1,
             "explanation": "Have received (Present Perfect) - hành động đến hiện tại, có 'so far'."
           },
           {
             "id": "msq1",
-            "type": "msq",
+            "type": "mcq",
             "question_text": "Present Perfect is used with 'for', 'since', 'already', 'yet', 'just'.",
-            "options": ["True", "False"],
+            "options": [
+              "True",
+              "False"
+            ],
             "correct": 0,
-            "explanation": "Đúng. Present Perfect thường đi với các từ này để chỉ thời gian."
+            "explanation": "Đúng. Present Perfect thường đi với các từ này để chỉ thời gian.",
+            "question": "Present Perfect is used with 'for', 'since', 'already', 'yet', 'just'."
           },
           {
             "id": "msq2",
-            "type": "msq",
+            "type": "mcq",
             "question_text": "Double comparatives use the structure: The + comparative..., the + comparative...",
-            "options": ["True", "False"],
+            "options": [
+              "True",
+              "False"
+            ],
             "correct": 0,
-            "explanation": "Đúng. Cấu trúc so sánh kép: The bigger..., the better..."
+            "explanation": "Đúng. Cấu trúc so sánh kép: The bigger..., the better...",
+            "question": "Double comparatives use the structure: The + comparative..., the + comparative..."
           },
           {
             "id": "msq3",
-            "type": "msq",
+            "type": "mcq",
             "question_text": "A compound sentence has one independent clause and one dependent clause.",
-            "options": ["True", "False"],
+            "options": [
+              "True",
+              "False"
+            ],
             "correct": 1,
-            "explanation": "Sai. Câu ghép có 2+ mệnh đề độc lập. Câu phức mới có mệnh đề độc lập + mệnh đề phụ thuộc."
+            "explanation": "Sai. Câu ghép có 2+ mệnh đề độc lập. Câu phức mới có mệnh đề độc lập + mệnh đề phụ thuộc.",
+            "question": "A compound sentence has one independent clause and one dependent clause."
           },
           {
             "id": "msq4",
-            "type": "msq",
+            "type": "mcq",
             "question_text": "FANBOYS stands for: for, and, nor, but, or, yet, so.",
-            "options": ["True", "False"],
+            "options": [
+              "True",
+              "False"
+            ],
             "correct": 0,
-            "explanation": "Đúng. FANBOYS là các liên từ nối trong câu ghép."
+            "explanation": "Đúng. FANBOYS là các liên từ nối trong câu ghép.",
+            "question": "FANBOYS stands for: for, and, nor, but, or, yet, so."
           },
           {
             "id": "msq5",
-            "type": "msq",
+            "type": "mcq",
             "question_text": "Complex sentences use subordinating conjunctions like 'when', 'because', 'if', 'although'.",
-            "options": ["True", "False"],
+            "options": [
+              "True",
+              "False"
+            ],
             "correct": 0,
-            "explanation": "Đúng. Câu phức sử dụng các liên từ phụ thuộc này."
+            "explanation": "Đúng. Câu phức sử dụng các liên từ phụ thuộc này.",
+            "question": "Complex sentences use subordinating conjunctions like 'when', 'because', 'if', 'although'."
           },
           {
             "id": "sa1",
@@ -420,35 +539,45 @@
             "type": "essay",
             "question_text": "Write a short paragraph (80-100 words) about the advantages and disadvantages of urbanisation. Use Present Perfect and Double Comparatives.",
             "sample_answer": "Urbanisation has brought both benefits and challenges to modern society. On the positive side, cities have become centers of economic opportunity. People have gained access to better jobs, education, and healthcare. The more developed cities become, the more opportunities they offer. However, rapid urbanisation has also created serious problems. The bigger cities grow, the more crowded they become. Traffic congestion has worsened, and housing has become increasingly expensive. Many people have struggled to find affordable accommodation. In conclusion, while urbanisation has improved living standards, cities need better planning to manage growth effectively.",
-            "explanation": "Bài viết sử dụng Present Perfect (has brought, have become, have gained, has worsened) và Double Comparatives (The more...the more, The bigger...the more)."
+            "explanation": "Bài viết sử dụng Present Perfect (has brought, have become, have gained, has worsened) và Double Comparatives (The more...the more, The bigger...the more).",
+            "question": "Write a short paragraph (80-100 words) about the advantages and disadvantages of urbanisation. Use Present Perfect and Double Comparatives.",
+            "answer_guide": "Urbanisation has brought both benefits and challenges to modern society. On the positive side, cities have become centers of economic opportunity. People have gained access to better jobs, education, and healthcare. The more developed cities become, the more opportunities they offer. However, rapid urbanisation has also created serious problems. The bigger cities grow, the more crowded they become. Traffic congestion has worsened, and housing has become increasingly expensive. Many people have struggled to find affordable accommodation. In conclusion, while urbanisation has improved living standards, cities need better planning to manage growth effectively."
           },
           {
             "id": "essay2",
             "type": "essay",
             "question_text": "Write a short paragraph (80-100 words) about your career plans. Use different sentence structures (simple, compound, complex).",
             "sample_answer": "I have clear plans for my future career. I want to become a software engineer because I'm passionate about technology. Although the field is competitive, I'm determined to succeed. I'm currently studying computer science at university, and I'm also learning programming languages independently. When I graduate, I'll apply for internships to gain practical experience. I know the job market is challenging, but I believe my skills will help me. The more I learn now, the better prepared I'll be. I'm excited about my future, and I'm ready to work hard to achieve my goals.",
-            "explanation": "Bài viết kết hợp: Simple (I have clear plans), Compound (I'm studying..., and I'm learning...), Complex (because I'm passionate, Although the field is competitive, When I graduate)."
+            "explanation": "Bài viết kết hợp: Simple (I have clear plans), Compound (I'm studying..., and I'm learning...), Complex (because I'm passionate, Although the field is competitive, When I graduate).",
+            "question": "Write a short paragraph (80-100 words) about your career plans. Use different sentence structures (simple, compound, complex).",
+            "answer_guide": "I have clear plans for my future career. I want to become a software engineer because I'm passionate about technology. Although the field is competitive, I'm determined to succeed. I'm currently studying computer science at university, and I'm also learning programming languages independently. When I graduate, I'll apply for internships to gain practical experience. I know the job market is challenging, but I believe my skills will help me. The more I learn now, the better prepared I'll be. I'm excited about my future, and I'm ready to work hard to achieve my goals."
           },
           {
             "id": "essay3",
             "type": "essay",
             "question_text": "Write a short paragraph (80-100 words) about how cities have changed in your country. Use Present Perfect.",
             "sample_answer": "Cities in Vietnam have changed dramatically over the past two decades. Ho Chi Minh City and Hanoi have grown rapidly and become major economic centers. The government has invested heavily in infrastructure, and new roads, bridges, and metro systems have been built. Many international companies have opened offices here, creating thousands of jobs. However, urbanisation has also brought challenges. Traffic congestion has become worse, and air pollution has increased significantly. Housing prices have risen sharply, making it difficult for young people to buy homes. Despite these problems, cities have continued to attract people seeking better opportunities.",
-            "explanation": "Bài viết sử dụng Present Perfect để mô tả những thay đổi từ quá khứ đến hiện tại: have changed, have grown, has invested, have been built, have opened, has become, has increased, have risen, have continued."
+            "explanation": "Bài viết sử dụng Present Perfect để mô tả những thay đổi từ quá khứ đến hiện tại: have changed, have grown, has invested, have been built, have opened, has become, has increased, have risen, have continued.",
+            "question": "Write a short paragraph (80-100 words) about how cities have changed in your country. Use Present Perfect.",
+            "answer_guide": "Cities in Vietnam have changed dramatically over the past two decades. Ho Chi Minh City and Hanoi have grown rapidly and become major economic centers. The government has invested heavily in infrastructure, and new roads, bridges, and metro systems have been built. Many international companies have opened offices here, creating thousands of jobs. However, urbanisation has also brought challenges. Traffic congestion has become worse, and air pollution has increased significantly. Housing prices have risen sharply, making it difficult for young people to buy homes. Despite these problems, cities have continued to attract people seeking better opportunities."
           },
           {
             "id": "essay4",
             "type": "essay",
             "question_text": "Write a short paragraph (80-100 words) giving advice to someone preparing for a job interview. Use compound and complex sentences.",
             "sample_answer": "Preparing for a job interview requires careful planning. First, research the company thoroughly, and learn about their products and values. Although you might feel nervous, try to stay calm and confident. Practice answering common interview questions, but don't memorize responses because you'll sound unnatural. Prepare questions to ask the interviewer, and this shows you're genuinely interested. Dress professionally, and arrive 10-15 minutes early. When you answer questions, be honest and specific. If you don't know something, admit it rather than making up answers. Remember that interviews are learning experiences, so don't worry if you make mistakes.",
-            "explanation": "Bài viết sử dụng Compound sentences (research..., and learn; Prepare..., and this shows) và Complex sentences (Although you might feel nervous; because you'll sound unnatural; When you answer; If you don't know)."
+            "explanation": "Bài viết sử dụng Compound sentences (research..., and learn; Prepare..., and this shows) và Complex sentences (Although you might feel nervous; because you'll sound unnatural; When you answer; If you don't know).",
+            "question": "Write a short paragraph (80-100 words) giving advice to someone preparing for a job interview. Use compound and complex sentences.",
+            "answer_guide": "Preparing for a job interview requires careful planning. First, research the company thoroughly, and learn about their products and values. Although you might feel nervous, try to stay calm and confident. Practice answering common interview questions, but don't memorize responses because you'll sound unnatural. Prepare questions to ask the interviewer, and this shows you're genuinely interested. Dress professionally, and arrive 10-15 minutes early. When you answer questions, be honest and specific. If you don't know something, admit it rather than making up answers. Remember that interviews are learning experiences, so don't worry if you make mistakes."
           },
           {
             "id": "essay5",
             "type": "essay",
             "question_text": "Write a short paragraph (80-100 words) comparing life in urban and rural areas. Use double comparatives and various sentence structures.",
             "sample_answer": "Urban and rural areas offer very different lifestyles, and each has unique advantages. Cities provide more job opportunities, but rural areas offer a peaceful environment. The bigger the city, the more facilities it has, yet the more stressful life becomes. Although cities have better infrastructure and services, they're often crowded and polluted. In contrast, rural areas have clean air and strong communities. However, they lack modern amenities. The more people move to cities, the more rural areas lose their young population. In my opinion, the ideal solution is balanced development because both urban and rural areas are important for society.",
-            "explanation": "Bài viết kết hợp Double Comparatives (The bigger...the more, The more...the more), Compound sentences (Cities provide..., but rural areas offer), và Complex sentences (Although cities have, because both areas are important)."
+            "explanation": "Bài viết kết hợp Double Comparatives (The bigger...the more, The more...the more), Compound sentences (Cities provide..., but rural areas offer), và Complex sentences (Although cities have, because both areas are important).",
+            "question": "Write a short paragraph (80-100 words) comparing life in urban and rural areas. Use double comparatives and various sentence structures.",
+            "answer_guide": "Urban and rural areas offer very different lifestyles, and each has unique advantages. Cities provide more job opportunities, but rural areas offer a peaceful environment. The bigger the city, the more facilities it has, yet the more stressful life becomes. Although cities have better infrastructure and services, they're often crowded and polluted. In contrast, rural areas have clean air and strong communities. However, they lack modern amenities. The more people move to cities, the more rural areas lose their young population. In my opinion, the ideal solution is balanced development because both urban and rural areas are important for society."
           }
         ]
       }

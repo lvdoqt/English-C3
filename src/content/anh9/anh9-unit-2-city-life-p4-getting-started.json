@@ -23,77 +23,138 @@
       {
         "type": "reading",
         "title": "1. Listen and Read",
-        "text": "Tom: Hi, Phong. You look happy today.\nPhong: Yes, my family moved to a new flat in the city centre last week.\nTom: Oh, really? How do you like city life?\nPhong: I love it! It's much more exciting than living in the suburb. Everything is convenient. There are shopping malls, cinemas, and restaurants nearby.\nTom: What about the transport?\nPhong: It's easy to get around. There are many buses and the metro is fast. The more the city develops, the better the public transport becomes.\nTom: Sounds great! But isn't it noisy and crowded?\nPhong: Well, the bigger the city is, the more crowded it gets. But I don't mind. I enjoy the busy atmosphere.\nTom: I think I should visit your new place sometime.\nPhong: Sure! I can show you around."
+        "text": "Tom: Hi, Phong. You look happy today.\nPhong: Yes, my family moved to a new flat in the city centre last week.\nTom: Oh, really? How do you like city life?\nPhong: I love it! It's much more exciting than living in the suburb. Everything is convenient. There are shopping malls, cinemas, and restaurants nearby.\nTom: What about the transport?\nPhong: It's easy to get around. There are many buses and the metro is fast. The more the city develops, the better the public transport becomes.\nTom: Sounds great! But isn't it noisy and crowded?\nPhong: Well, the bigger the city is, the more crowded it gets. But I don't mind. I enjoy the busy atmosphere.\nTom: I think I should visit your new place sometime.\nPhong: Sure! I can show you around.",
+        "id": "anh9-unit-2-city-life-p4-getting-started-p-1"
       },
       {
         "type": "mcq",
         "question": "Where did Phong's family move to?",
-        "options": ["a suburb", "the city centre", "a village", "another country"],
+        "options": [
+          "a suburb",
+          "the city centre",
+          "a village",
+          "another country"
+        ],
         "correct": 1,
-        "explanation": "Phong said they moved to a new flat in the city centre."
+        "explanation": "Phong said they moved to a new flat in the city centre.",
+        "id": "anh9-unit-2-city-life-p4-getting-started-p-2"
       },
       {
         "type": "mcq",
         "question": "How does Phong describe city life compared to the suburb?",
-        "options": ["more boring", "more exciting", "more expensive", "more peaceful"],
+        "options": [
+          "more boring",
+          "more exciting",
+          "more expensive",
+          "more peaceful"
+        ],
         "correct": 1,
-        "explanation": "Phong said: 'It's much more exciting than living in the suburb.'"
+        "explanation": "Phong said: 'It's much more exciting than living in the suburb.'",
+        "id": "anh9-unit-2-city-life-p4-getting-started-p-3"
       },
       {
         "type": "mcq",
         "question": "What does Phong say about the metro?",
-        "options": ["it's slow", "it's fast", "it's expensive", "it's crowded"],
+        "options": [
+          "it's slow",
+          "it's fast",
+          "it's expensive",
+          "it's crowded"
+        ],
         "correct": 1,
-        "explanation": "Phong said the metro is fast."
+        "explanation": "Phong said the metro is fast.",
+        "id": "anh9-unit-2-city-life-p4-getting-started-p-4"
       },
       {
         "type": "mcq",
         "question": "The phrase 'show someone around' means _____.",
-        "options": ["dẫn đi tham quan", "chỉ đường", "gặp gỡ", "giới thiệu"],
+        "options": [
+          "dẫn đi tham quan",
+          "chỉ đường",
+          "gặp gỡ",
+          "giới thiệu"
+        ],
         "correct": 0,
-        "explanation": "show around = dẫn đi tham quan."
+        "explanation": "show around = dẫn đi tham quan.",
+        "id": "anh9-unit-2-city-life-p4-getting-started-p-5"
       },
       {
         "type": "mcq",
         "question": "What does Phong enjoy about the city?",
-        "options": ["the quiet streets", "the busy atmosphere", "the fresh air", "the cheap food"],
+        "options": [
+          "the quiet streets",
+          "the busy atmosphere",
+          "the fresh air",
+          "the cheap food"
+        ],
         "correct": 1,
-        "explanation": "Phong said: 'I enjoy the busy atmosphere.'"
+        "explanation": "Phong said: 'I enjoy the busy atmosphere.'",
+        "id": "anh9-unit-2-city-life-p4-getting-started-p-6"
       },
       {
         "type": "mcq",
         "question": "The word 'convenient' in the dialogue means _____.",
-        "options": ["thuận tiện", "đắt đỏ", "ồn ào", "xa xôi"],
+        "options": [
+          "thuận tiện",
+          "đắt đỏ",
+          "ồn ào",
+          "xa xôi"
+        ],
         "correct": 0,
-        "explanation": "convenient = thuận tiện."
+        "explanation": "convenient = thuận tiện.",
+        "id": "anh9-unit-2-city-life-p4-getting-started-p-7"
       },
       {
         "type": "mcq",
         "question": "How does city life change as the city develops according to Phong?",
-        "options": ["transport gets worse", "public transport gets better", "everything gets more expensive", "people move away"],
+        "options": [
+          "transport gets worse",
+          "public transport gets better",
+          "everything gets more expensive",
+          "people move away"
+        ],
         "correct": 1,
-        "explanation": "Phong said: 'The more the city develops, the better the public transport becomes.'"
+        "explanation": "Phong said: 'The more the city develops, the better the public transport becomes.'",
+        "id": "anh9-unit-2-city-life-p4-getting-started-p-8"
       },
       {
         "type": "mcq",
         "question": "What does 'public transport' include?",
-        "options": ["cars and motorbikes", "buses and metro", "bicycles", "taxis only"],
+        "options": [
+          "cars and motorbikes",
+          "buses and metro",
+          "bicycles",
+          "taxis only"
+        ],
         "correct": 1,
-        "explanation": "Public transport includes buses and metro."
+        "explanation": "Public transport includes buses and metro.",
+        "id": "anh9-unit-2-city-life-p4-getting-started-p-9"
       },
       {
         "type": "mcq",
         "question": "Tom says 'Isn't it noisy and crowded?' - This shows _____.",
-        "options": ["excitement", "concern about city problems", "happiness", "surprise"],
+        "options": [
+          "excitement",
+          "concern about city problems",
+          "happiness",
+          "surprise"
+        ],
         "correct": 1,
-        "explanation": "Tom is concerned about noise and crowds — common city problems."
+        "explanation": "Tom is concerned about noise and crowds — common city problems.",
+        "id": "anh9-unit-2-city-life-p4-getting-started-p-10"
       },
       {
         "type": "mcq",
         "question": "Phong's attitude toward city life is _____.",
-        "options": ["negative", "positive", "neutral", "worried"],
+        "options": [
+          "negative",
+          "positive",
+          "neutral",
+          "worried"
+        ],
         "correct": 1,
-        "explanation": "Phong loves city life and finds it exciting."
+        "explanation": "Phong loves city life and finds it exciting.",
+        "id": "anh9-unit-2-city-life-p4-getting-started-p-11"
       },
       {
         "type": "matching",
@@ -128,7 +189,8 @@
             "right": "show around"
           }
         ],
-        "explanation": "Ghép đúng nghĩa giữa từ vựng tiếng Anh trong đoạn hội thoại và nghĩa tiếng Việt."
+        "explanation": "Ghép đúng nghĩa giữa từ vựng tiếng Anh trong đoạn hội thoại và nghĩa tiếng Việt.",
+        "id": "anh9-unit-2-city-life-p4-getting-started-p-12"
       }
     ],
     "exercises": [

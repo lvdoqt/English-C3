@@ -381,36 +381,39 @@
           },
           {
             "id": "msq1",
-            "type": "msq",
+            "type": "mcq",
             "question_text": "Compound nouns always have stress on the first word.",
             "options": [
               "True",
               "False"
             ],
             "correct": 0,
-            "explanation": "Đúng. Danh từ ghép thường có trọng âm ở từ đầu tiên."
+            "explanation": "Đúng. Danh từ ghép thường có trọng âm ở từ đầu tiên.",
+            "question": "Compound nouns always have stress on the first word."
           },
           {
             "id": "msq2",
-            "type": "msq",
+            "type": "mcq",
             "question_text": "Rainforests cover more than 50% of Earth's surface.",
             "options": [
               "True",
               "False"
             ],
             "correct": 1,
-            "explanation": "Sai. Rừng mưa nhiệt đới chỉ chiếm khoảng 6% bề mặt Trái Đất."
+            "explanation": "Sai. Rừng mưa nhiệt đới chỉ chiếm khoảng 6% bề mặt Trái Đất.",
+            "question": "Rainforests cover more than 50% of Earth's surface."
           },
           {
             "id": "msq3",
-            "type": "msq",
+            "type": "mcq",
             "question_text": "Deforestation is a major threat to biodiversity.",
             "options": [
               "True",
               "False"
             ],
             "correct": 0,
-            "explanation": "Đúng. Phá rừng là mối đe dọa lớn đối với đa dạng sinh học."
+            "explanation": "Đúng. Phá rừng là mối đe dọa lớn đối với đa dạng sinh học.",
+            "question": "Deforestation is a major threat to biodiversity."
           },
           {
             "id": "sa1",

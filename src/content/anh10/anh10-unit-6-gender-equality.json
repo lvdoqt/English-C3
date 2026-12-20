@@ -8,9 +8,9 @@
       "slug": "unit-6-gender-equality",
       "chapter": "Unit 6: Gender Equality",
       "chapter_id": "A10",
-      "lesson_id": 6,
-      "description": "Học về bình đẳng giới, quyền phụ nữ và câu bị động với động từ khuyết thiếu.",
-      "duration_minutes": 300,
+      "lesson_id": 8,
+      "description": "Gender Equality: Passive voice with modals; luyện từ vựng, phát âm và 4 kỹ năng.",
+      "duration_minutes": 330,
       "difficulty_level": "easy",
       "is_published": true,
       "thumbnail_url": "https://images.unsplash.com/photo-1573164713988-8665fc963095?q=80&w=2669&auto=format&fit=crop",
@@ -20,71 +20,71 @@
           "id": "anh10-unit-6-p1",
           "name": "Part 1: Getting Started",
           "slug": "p1-getting-started",
-          "description": "Giới thiệu về bình đẳng giới và các vấn đề liên quan",
-          "duration_minutes": 45,
-          "difficulty_level": "easy",
+          "file": "anh10-unit-6-p1-getting-started.json",
           "order": 1,
-          "file": "anh10-unit-6-p1-getting-started.json"
+          "duration_minutes": 45,
+          "difficulty_level": "medium",
+          "description": "Getting Started: Gender Equality"
         },
         {
           "id": "anh10-unit-6-p2",
-          "name": "Part 2: Language - Vocabulary",
+          "name": "Part 2: Language - Vocabulary and Pronunciation",
           "slug": "p2-vocabulary",
-          "description": "Từ vựng về bình đẳng giới và quyền phụ nữ",
-          "duration_minutes": 45,
-          "difficulty_level": "easy",
+          "file": "anh10-unit-6-p2-vocabulary.json",
           "order": 2,
-          "file": "anh10-unit-6-p2-vocabulary.json"
+          "duration_minutes": 45,
+          "difficulty_level": "medium",
+          "description": "Language - Vocabulary and Pronunciation: Gender Equality"
         },
         {
           "id": "anh10-unit-6-p3",
           "name": "Part 3: Language - Grammar",
           "slug": "p3-grammar",
-          "description": "Câu bị động với động từ khuyết thiếu",
-          "duration_minutes": 60,
-          "difficulty_level": "medium",
+          "file": "anh10-unit-6-p3-grammar.json",
           "order": 3,
-          "file": "anh10-unit-6-p3-grammar.json"
+          "duration_minutes": 45,
+          "difficulty_level": "medium",
+          "description": "Passive voice with modals"
         },
         {
           "id": "anh10-unit-6-p4",
           "name": "Part 4: Reading",
           "slug": "p4-reading",
-          "description": "Đọc hiểu về tiến bộ và thách thức trong bình đẳng giới",
+          "file": "anh10-unit-6-p4-reading.json",
+          "order": 4,
           "duration_minutes": 45,
           "difficulty_level": "medium",
-          "order": 4,
-          "file": "anh10-unit-6-p4-reading.json"
+          "description": "Reading: Gender Equality"
         },
         {
           "id": "anh10-unit-6-p5",
           "name": "Part 5: Speaking",
           "slug": "p5-speaking",
-          "description": "Nói về các vấn đề bình đẳng giới",
+          "file": "anh10-unit-6-p5-speaking.json",
+          "order": 5,
           "duration_minutes": 45,
           "difficulty_level": "medium",
-          "order": 5,
-          "file": "anh10-unit-6-p5-speaking.json"
+          "description": "Speaking: Gender Equality"
         },
         {
           "id": "anh10-unit-6-p6",
           "name": "Part 6: Listening",
           "slug": "p6-listening",
-          "description": "Nghe về thành tựu của phụ nữ",
+          "file": "anh10-unit-6-p6-listening.json",
+          "order": 6,
           "duration_minutes": 45,
           "difficulty_level": "medium",
-          "order": 6,
-          "file": "anh10-unit-6-p6-listening.json"
+          "description": "Listening: Gender Equality"
         },
         {
           "id": "anh10-unit-6-p7",
           "name": "Part 7: Writing",
           "slug": "p7-writing",
-          "description": "Viết về bình đẳng giới",
+          "file": "anh10-unit-6-p7-writing.json",
+          "order": 7,
           "duration_minutes": 60,
           "difficulty_level": "hard",
-          "order": 7,
-          "file": "anh10-unit-6-p7-writing.json"
+          "description": "Write a paragraph (120–150 words) about the surgeon's or pilot's job and why both genders can do it."
         }
       ],
       "question_types": [
@@ -233,7 +233,12 @@
             "id": "mcq1",
             "type": "mcq",
             "question": "______ means that men and women have the same rights and opportunities.",
-            "options": ["Gender gap", "Gender equality", "Gender role", "Gender difference"],
+            "options": [
+              "Gender gap",
+              "Gender equality",
+              "Gender role",
+              "Gender difference"
+            ],
             "correct": 1,
             "explanation": "Gender equality: bình đẳng giới."
           },
@@ -241,7 +246,12 @@
             "id": "mcq2",
             "type": "mcq",
             "question": "Domestic violence ______ by everyone in society.",
-            "options": ["must stop", "must be stopped", "should stop", "is stopping"],
+            "options": [
+              "must stop",
+              "must be stopped",
+              "should stop",
+              "is stopping"
+            ],
             "correct": 1,
             "explanation": "Bạo lực gia đình 'phải được' ngăn chặn (bị động với động từ khuyết thiếu)."
           },
@@ -249,7 +259,12 @@
             "id": "mcq3",
             "type": "mcq",
             "question": "Women should be given more ______ to succeed in their careers.",
-            "options": ["obstacles", "problems", "opportunities", "challenges"],
+            "options": [
+              "obstacles",
+              "problems",
+              "opportunities",
+              "challenges"
+            ],
             "correct": 2,
             "explanation": "Opportunities: cơ hội."
           },
@@ -257,7 +272,12 @@
             "id": "mcq4",
             "type": "mcq",
             "question": "This law ______ to protect women's rights.",
-            "options": ["can used", "can be used", "could use", "can using"],
+            "options": [
+              "can used",
+              "can be used",
+              "could use",
+              "can using"
+            ],
             "correct": 1,
             "explanation": "Luật này 'có thể được' sử dụng (bị động)."
           },
@@ -265,7 +285,12 @@
             "id": "mcq5",
             "type": "mcq",
             "question": "We need to ______ gender discrimination in the workplace.",
-            "options": ["increase", "encourage", "eliminate", "support"],
+            "options": [
+              "increase",
+              "encourage",
+              "eliminate",
+              "support"
+            ],
             "correct": 2,
             "explanation": "Eliminate: loại bỏ."
           },
@@ -273,7 +298,12 @@
             "id": "mcq6",
             "type": "mcq",
             "question": "Equal wages ______ to both male and female workers.",
-            "options": ["should pay", "should be paid", "must pay", "will pay"],
+            "options": [
+              "should pay",
+              "should be paid",
+              "must pay",
+              "will pay"
+            ],
             "correct": 1,
             "explanation": "Tiền lương công bằng 'nên được' chi trả (bị động)."
           },
@@ -281,7 +311,12 @@
             "id": "mcq7",
             "type": "mcq",
             "question": "In the past, women were often ______ against.",
-            "options": ["discriminated", "discrimination", "discriminating", "discriminates"],
+            "options": [
+              "discriminated",
+              "discrimination",
+              "discriminating",
+              "discriminates"
+            ],
             "correct": 0,
             "explanation": "Be discriminated against: bị phân biệt đối xử."
           },
@@ -289,7 +324,12 @@
             "id": "mcq8",
             "type": "mcq",
             "question": "Both men and women ______ to do the housework.",
-            "options": ["should encourage", "should be encouraged", "must encourage", "encourage"],
+            "options": [
+              "should encourage",
+              "should be encouraged",
+              "must encourage",
+              "encourage"
+            ],
             "correct": 1,
             "explanation": "Cả nam và nữ 'nên được' khuyến khích (bị động)."
           },
@@ -297,7 +337,12 @@
             "id": "mcq9",
             "type": "mcq",
             "question": "Gender ______ remains a serious issue in some parts of the world.",
-            "options": ["equality", "inequality", "equal", "unequally"],
+            "options": [
+              "equality",
+              "inequality",
+              "equal",
+              "unequally"
+            ],
             "correct": 1,
             "explanation": "Gender inequality: bất bình đẳng giới."
           },
@@ -305,33 +350,50 @@
             "id": "mcq10",
             "type": "mcq",
             "question": "New policies ______ to support female entrepreneurs.",
-            "options": ["will create", "will be created", "create", "creating"],
+            "options": [
+              "will create",
+              "will be created",
+              "create",
+              "creating"
+            ],
             "correct": 1,
             "explanation": "Các chính sách mới 'sẽ được' tạo ra (bị động)."
           },
           {
             "id": "msq1",
-            "type": "msq",
+            "type": "mcq",
             "question_text": "Passive voice with modals uses the structure: modal + be + V3/ed.",
-            "options": ["True", "False"],
+            "options": [
+              "True",
+              "False"
+            ],
             "correct": 0,
-            "explanation": "Đúng. Cấu trúc bị động với động từ khuyết thiếu: modal + be + V3/ed."
+            "explanation": "Đúng. Cấu trúc bị động với động từ khuyết thiếu: modal + be + V3/ed.",
+            "question": "Passive voice with modals uses the structure: modal + be + V3/ed."
           },
           {
             "id": "msq2",
-            "type": "msq",
+            "type": "mcq",
             "question_text": "Gender equality means women have more rights than men.",
-            "options": ["True", "False"],
+            "options": [
+              "True",
+              "False"
+            ],
             "correct": 1,
-            "explanation": "Sai. Bình đẳng giới có nghĩa là nam và nữ có quyền lợi ngang nhau, không phải nhiều hơn."
+            "explanation": "Sai. Bình đẳng giới có nghĩa là nam và nữ có quyền lợi ngang nhau, không phải nhiều hơn.",
+            "question": "Gender equality means women have more rights than men."
           },
           {
             "id": "msq3",
-            "type": "msq",
+            "type": "mcq",
             "question_text": "The wage gap is an example of gender discrimination.",
-            "options": ["True", "False"],
+            "options": [
+              "True",
+              "False"
+            ],
             "correct": 0,
-            "explanation": "Đúng. Khoảng cách về tiền lương là một ví dụ về phân biệt đối xử giới tính."
+            "explanation": "Đúng. Khoảng cách về tiền lương là một ví dụ về phân biệt đối xử giới tính.",
+            "question": "The wage gap is an example of gender discrimination."
           },
           {
             "id": "sa1",

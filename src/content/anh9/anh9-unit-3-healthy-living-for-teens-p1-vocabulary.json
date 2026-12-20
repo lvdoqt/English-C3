@@ -15,72 +15,132 @@
       {
         "type": "mcq",
         "question": "Which phrase means 'thức khuya' in English?",
-        "options": ["wake up early", "stay up late", "sleep early", "take a nap"],
+        "options": [
+          "wake up early",
+          "stay up late",
+          "sleep early",
+          "take a nap"
+        ],
         "correct": 1,
-        "explanation": "stay up late = thức khuya."
+        "explanation": "stay up late = thức khuya.",
+        "id": "anh9-unit-3-healthy-living-for-teens-p1-vocabulary-p-1"
       },
       {
         "type": "mcq",
         "question": "A person who is _____ always looks on the bright side of things.",
-        "options": ["stressed", "optimistic", "tired", "pessimistic"],
+        "options": [
+          "stressed",
+          "optimistic",
+          "tired",
+          "pessimistic"
+        ],
         "correct": 1,
-        "explanation": "optimistic = lạc quan."
+        "explanation": "optimistic = lạc quan.",
+        "id": "anh9-unit-3-healthy-living-for-teens-p1-vocabulary-p-2"
       },
       {
         "type": "mcq",
         "question": "You can ask the school _____ when you have mental stress.",
-        "options": ["counsellor", "electrician", "artisan", "garbage collector"],
+        "options": [
+          "counsellor",
+          "electrician",
+          "artisan",
+          "garbage collector"
+        ],
         "correct": 0,
-        "explanation": "school counsellor = chuyên gia tư vấn tâm lý học đường."
+        "explanation": "school counsellor = chuyên gia tư vấn tâm lý học đường.",
+        "id": "anh9-unit-3-healthy-living-for-teens-p1-vocabulary-p-3"
       },
       {
         "type": "mcq",
         "question": "Health should be your top _____.",
-        "options": ["delay", "priority", "anxiety", "workout"],
+        "options": [
+          "delay",
+          "priority",
+          "anxiety",
+          "workout"
+        ],
         "correct": 1,
-        "explanation": "priority = sự ưu tiên."
+        "explanation": "priority = sự ưu tiên.",
+        "id": "anh9-unit-3-healthy-living-for-teens-p1-vocabulary-p-4"
       },
       {
         "type": "mcq",
         "question": "If you don't _____ your time well, you will run out of time for homework.",
-        "options": ["delay", "manage", "skip", "stress"],
+        "options": [
+          "delay",
+          "manage",
+          "skip",
+          "stress"
+        ],
         "correct": 1,
-        "explanation": "manage time = quản lý thời gian."
+        "explanation": "manage time = quản lý thời gian.",
+        "id": "anh9-unit-3-healthy-living-for-teens-p1-vocabulary-p-5"
       },
       {
         "type": "mcq",
         "question": "Eating a _____ diet gives you essential nutrients to stay healthy.",
-        "options": ["well-balanced", "junk", "unhealthy", "fatty"],
+        "options": [
+          "well-balanced",
+          "junk",
+          "unhealthy",
+          "fatty"
+        ],
         "correct": 0,
-        "explanation": "well-balanced diet = chế độ ăn uống cân bằng."
+        "explanation": "well-balanced diet = chế độ ăn uống cân bằng.",
+        "id": "anh9-unit-3-healthy-living-for-teens-p1-vocabulary-p-6"
       },
       {
         "type": "mcq",
         "question": "If you _____ breakfast, you may feel tired and hungry before lunchtime.",
-        "options": ["skip", "eat", "enjoy", "cook"],
+        "options": [
+          "skip",
+          "eat",
+          "enjoy",
+          "cook"
+        ],
         "correct": 0,
-        "explanation": "skip breakfast = bỏ bữa sáng."
+        "explanation": "skip breakfast = bỏ bữa sáng.",
+        "id": "anh9-unit-3-healthy-living-for-teens-p1-vocabulary-p-7"
       },
       {
         "type": "mcq",
         "question": "Doing a 30-minute _____ every day helps improve your physical fitness.",
-        "options": ["workout", "delay", "anxiety", "counsellor"],
+        "options": [
+          "workout",
+          "delay",
+          "anxiety",
+          "counsellor"
+        ],
         "correct": 0,
-        "explanation": "workout = bài tập thể lực."
+        "explanation": "workout = bài tập thể lực.",
+        "id": "anh9-unit-3-healthy-living-for-teens-p1-vocabulary-p-8"
       },
       {
         "type": "mcq",
         "question": "Try not to _____ your homework until the last minute.",
-        "options": ["delay", "manage", "focus", "balance"],
+        "options": [
+          "delay",
+          "manage",
+          "focus",
+          "balance"
+        ],
         "correct": 0,
-        "explanation": "delay = trì hoãn."
+        "explanation": "delay = trì hoãn.",
+        "id": "anh9-unit-3-healthy-living-for-teens-p1-vocabulary-p-9"
       },
       {
         "type": "mcq",
         "question": "Whole _____ like oats and brown rice are rich in fiber and good for digestion.",
-        "options": ["grains", "foods", "drinks", "sweets"],
+        "options": [
+          "grains",
+          "foods",
+          "drinks",
+          "sweets"
+        ],
         "correct": 0,
-        "explanation": "whole grains = ngũ cốc nguyên hạt."
+        "explanation": "whole grains = ngũ cốc nguyên hạt.",
+        "id": "anh9-unit-3-healthy-living-for-teens-p1-vocabulary-p-10"
       }
     ],
     "exercises": [
@@ -88,7 +148,12 @@
         "id": "u3p1-mcq1",
         "type": "mcq",
         "question": "Which word describes someone who always expects good things to happen?",
-        "options": ["pessimistic", "optimistic", "anxious", "stressed"],
+        "options": [
+          "pessimistic",
+          "optimistic",
+          "anxious",
+          "stressed"
+        ],
         "correct": 1,
         "explanation": "optimistic = lạc quan, luôn tin vào những điều tốt đẹp."
       },
@@ -96,7 +161,12 @@
         "id": "u3p1-mcq2",
         "type": "mcq",
         "question": "Having a _____ diet with enough protein, vitamins, and minerals keeps your body healthy.",
-        "options": ["well-balanced", "junk", "unhealthy", "fatty"],
+        "options": [
+          "well-balanced",
+          "junk",
+          "unhealthy",
+          "fatty"
+        ],
         "correct": 0,
         "explanation": "well-balanced diet = chế độ ăn uống cân bằng."
       },
@@ -104,7 +174,12 @@
         "id": "u3p1-mcq3",
         "type": "mcq",
         "question": "If you experience severe stress, you should talk to a school _____.",
-        "options": ["counsellor", "artisan", "electrician", "collector"],
+        "options": [
+          "counsellor",
+          "artisan",
+          "electrician",
+          "collector"
+        ],
         "correct": 0,
         "explanation": "counsellor = chuyên gia tư vấn."
       },
@@ -112,7 +187,12 @@
         "id": "u3p1-mcq4",
         "type": "mcq",
         "question": "You shouldn't _____ late playing games before an important test.",
-        "options": ["wake up", "stay up", "get up", "stand up"],
+        "options": [
+          "wake up",
+          "stay up",
+          "get up",
+          "stand up"
+        ],
         "correct": 1,
         "explanation": "stay up late = thức khuya."
       },
@@ -120,7 +200,12 @@
         "id": "u3p1-mcq5",
         "type": "mcq",
         "question": "Teenagers should make health their top _____ in life.",
-        "options": ["priority", "delay", "anxiety", "routine"],
+        "options": [
+          "priority",
+          "delay",
+          "anxiety",
+          "routine"
+        ],
         "correct": 0,
         "explanation": "priority = sự ưu tiên hàng đầu."
       },
@@ -128,7 +213,12 @@
         "id": "u3p1-mcq6",
         "type": "mcq",
         "question": "Doing a 30-minute _____ every morning helps you feel energetic all day.",
-        "options": ["workout", "delay", "anxiety", "counsellor"],
+        "options": [
+          "workout",
+          "delay",
+          "anxiety",
+          "counsellor"
+        ],
         "correct": 0,
         "explanation": "workout = buổi tập thể dục."
       },
@@ -136,7 +226,12 @@
         "id": "u3p1-mcq7",
         "type": "mcq",
         "question": "Don't _____ important homework until the last minute.",
-        "options": ["delay", "manage", "focus", "balance"],
+        "options": [
+          "delay",
+          "manage",
+          "focus",
+          "balance"
+        ],
         "correct": 0,
         "explanation": "delay = trì hoãn."
       },
@@ -144,7 +239,12 @@
         "id": "u3p1-mcq8",
         "type": "mcq",
         "question": "Eating _____ like oats and brown rice is good for digestion.",
-        "options": ["whole grains", "junk food", "sweets", "fast food"],
+        "options": [
+          "whole grains",
+          "junk food",
+          "sweets",
+          "fast food"
+        ],
         "correct": 0,
         "explanation": "whole grains = ngũ cốc nguyên hạt."
       },
@@ -152,7 +252,12 @@
         "id": "u3p1-mcq9",
         "type": "mcq",
         "question": "If you _____ breakfast, you may lack energy for morning lessons.",
-        "options": ["skip", "eat", "enjoy", "prepare"],
+        "options": [
+          "skip",
+          "eat",
+          "enjoy",
+          "prepare"
+        ],
         "correct": 0,
         "explanation": "skip breakfast = bỏ bữa sáng."
       },
@@ -160,7 +265,12 @@
         "id": "u3p1-mcq10",
         "type": "mcq",
         "question": "Regular exercise improves both your _____ and mental health.",
-        "options": ["physical", "financial", "digital", "artificial"],
+        "options": [
+          "physical",
+          "financial",
+          "digital",
+          "artificial"
+        ],
         "correct": 0,
         "explanation": "physical health = sức khỏe thể chất."
       },
@@ -169,12 +279,30 @@
         "type": "matching",
         "question": "Nối từ vựng tiếng Anh (bên trái) với nghĩa tiếng Việt tương ứng (bên phải):",
         "pairs": [
-          { "left": "well-balanced", "right": "cân bằng, hợp lý" },
-          { "left": "energetic", "right": "tràn đầy năng lượng" },
-          { "left": "stay up late", "right": "thức khuya" },
-          { "left": "counsellor", "right": "người tư vấn tâm lý" },
-          { "left": "priority", "right": "sự ưu tiên hàng đầu" },
-          { "left": "optimistic", "right": "lạc quan" }
+          {
+            "left": "well-balanced",
+            "right": "cân bằng, hợp lý"
+          },
+          {
+            "left": "energetic",
+            "right": "tràn đầy năng lượng"
+          },
+          {
+            "left": "stay up late",
+            "right": "thức khuya"
+          },
+          {
+            "left": "counsellor",
+            "right": "người tư vấn tâm lý"
+          },
+          {
+            "left": "priority",
+            "right": "sự ưu tiên hàng đầu"
+          },
+          {
+            "left": "optimistic",
+            "right": "lạc quan"
+          }
         ],
         "explanation": "Ghép đúng nghĩa của các từ vựng trọng tâm Unit 3."
       },

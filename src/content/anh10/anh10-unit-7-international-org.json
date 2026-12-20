@@ -8,9 +8,9 @@
       "slug": "unit-7-viet-nam-and-international-organisations",
       "chapter": "Unit 7: Viet Nam and International Organisations",
       "chapter_id": "A10",
-      "lesson_id": 7,
-      "description": "Học về các tổ chức quốc tế như UN, UNICEF, WTO và tính từ so sánh hơn, so sánh nhất.",
-      "duration_minutes": 300,
+      "lesson_id": 9,
+      "description": "Viet Nam and International Organisations: Comparative and superlative adjectives; luyện từ vựng, phát âm và 4 kỹ năng.",
+      "duration_minutes": 330,
       "difficulty_level": "easy",
       "is_published": true,
       "thumbnail_url": "https://images.unsplash.com/photo-1541872703-74c5e443d1f5?q=80&w=2673&auto=format&fit=crop",
@@ -20,71 +20,71 @@
           "id": "anh10-unit-7-p1",
           "name": "Part 1: Getting Started",
           "slug": "p1-getting-started",
-          "description": "Giới thiệu về các tổ chức quốc tế và vai trò của Việt Nam",
-          "duration_minutes": 45,
-          "difficulty_level": "easy",
+          "file": "anh10-unit-7-p1-getting-started.json",
           "order": 1,
-          "file": "anh10-unit-7-p1-getting-started.json"
+          "duration_minutes": 45,
+          "difficulty_level": "medium",
+          "description": "Getting Started: Viet Nam and International Organisations"
         },
         {
           "id": "anh10-unit-7-p2",
-          "name": "Part 2: Language - Vocabulary",
+          "name": "Part 2: Language - Vocabulary and Pronunciation",
           "slug": "p2-vocabulary",
-          "description": "Từ vựng về các tổ chức quốc tế và hợp tác quốc tế",
-          "duration_minutes": 45,
-          "difficulty_level": "easy",
+          "file": "anh10-unit-7-p2-vocabulary.json",
           "order": 2,
-          "file": "anh10-unit-7-p2-vocabulary.json"
+          "duration_minutes": 45,
+          "difficulty_level": "medium",
+          "description": "Language - Vocabulary and Pronunciation: Viet Nam and International Organisations"
         },
         {
           "id": "anh10-unit-7-p3",
           "name": "Part 3: Language - Grammar",
           "slug": "p3-grammar",
-          "description": "Tính từ so sánh hơn và so sánh nhất",
-          "duration_minutes": 60,
-          "difficulty_level": "medium",
+          "file": "anh10-unit-7-p3-grammar.json",
           "order": 3,
-          "file": "anh10-unit-7-p3-grammar.json"
+          "duration_minutes": 45,
+          "difficulty_level": "medium",
+          "description": "Comparative and superlative adjectives"
         },
         {
           "id": "anh10-unit-7-p4",
           "name": "Part 4: Reading",
           "slug": "p4-reading",
-          "description": "Đọc hiểu về Việt Nam và các tổ chức quốc tế",
+          "file": "anh10-unit-7-p4-reading.json",
+          "order": 4,
           "duration_minutes": 45,
           "difficulty_level": "medium",
-          "order": 4,
-          "file": "anh10-unit-7-p4-reading.json"
+          "description": "Reading: Viet Nam and International Organisations"
         },
         {
           "id": "anh10-unit-7-p5",
           "name": "Part 5: Speaking",
           "slug": "p5-speaking",
-          "description": "Nói về các tổ chức quốc tế và lợi ích của chúng",
+          "file": "anh10-unit-7-p5-speaking.json",
+          "order": 5,
           "duration_minutes": 45,
           "difficulty_level": "medium",
-          "order": 5,
-          "file": "anh10-unit-7-p5-speaking.json"
+          "description": "Speaking: Viet Nam and International Organisations"
         },
         {
           "id": "anh10-unit-7-p6",
           "name": "Part 6: Listening",
           "slug": "p6-listening",
-          "description": "Nghe về sự tham gia của Việt Nam trong các tổ chức quốc tế",
+          "file": "anh10-unit-7-p6-listening.json",
+          "order": 6,
           "duration_minutes": 45,
           "difficulty_level": "medium",
-          "order": 6,
-          "file": "anh10-unit-7-p6-listening.json"
+          "description": "Listening: Viet Nam and International Organisations"
         },
         {
           "id": "anh10-unit-7-p7",
           "name": "Part 7: Writing",
           "slug": "p7-writing",
-          "description": "Viết về lợi ích của việc gia nhập tổ chức quốc tế",
+          "file": "anh10-unit-7-p7-writing.json",
+          "order": 7,
           "duration_minutes": 60,
           "difficulty_level": "hard",
-          "order": 7,
-          "file": "anh10-unit-7-p7-writing.json"
+          "description": "Write a paragraph (120–150 words) about the benefits for Viet Nam as a member of international organisations."
         }
       ],
       "question_types": [
@@ -233,7 +233,12 @@
             "id": "mcq1",
             "type": "mcq",
             "question": "Viet Nam has become a(n) ______ of several international organisations.",
-            "options": ["member", "organizer", "leader", "founder"],
+            "options": [
+              "member",
+              "organizer",
+              "leader",
+              "founder"
+            ],
             "correct": 0,
             "explanation": "Member: thành viên."
           },
@@ -241,7 +246,12 @@
             "id": "mcq2",
             "type": "mcq",
             "question": "The UN is the ______ international organisation in the world.",
-            "options": ["largest", "larger", "large", "as large as"],
+            "options": [
+              "largest",
+              "larger",
+              "large",
+              "as large as"
+            ],
             "correct": 0,
             "explanation": "Dùng so sánh nhất (the largest) để nói về tổ chức lớn nhất thế giới."
           },
@@ -249,7 +259,12 @@
             "id": "mcq3",
             "type": "mcq",
             "question": "UNICEF helps children in ______ countries get better education.",
-            "options": ["developed", "developing", "rich", "wealthy"],
+            "options": [
+              "developed",
+              "developing",
+              "rich",
+              "wealthy"
+            ],
             "correct": 1,
             "explanation": "Developing countries: các nước đang phát triển."
           },
@@ -257,7 +272,12 @@
             "id": "mcq4",
             "type": "mcq",
             "question": "Life in the city is ______ than in the countryside.",
-            "options": ["more expensive", "expensive", "most expensive", "as expensive"],
+            "options": [
+              "more expensive",
+              "expensive",
+              "most expensive",
+              "as expensive"
+            ],
             "correct": 0,
             "explanation": "So sánh hơn của tính từ dài (more expensive than)."
           },
@@ -265,7 +285,12 @@
             "id": "mcq5",
             "type": "mcq",
             "question": "Joining international organisations brings ______ benefits to Viet Nam.",
-            "options": ["economical", "economic", "economy", "economically"],
+            "options": [
+              "economical",
+              "economic",
+              "economy",
+              "economically"
+            ],
             "correct": 1,
             "explanation": "Economic benefits: lợi ích kinh tế."
           },
@@ -273,7 +298,12 @@
             "id": "mcq6",
             "type": "mcq",
             "question": "The new project is ______ than the previous one.",
-            "options": ["important", "more important", "most important", "as important"],
+            "options": [
+              "important",
+              "more important",
+              "most important",
+              "as important"
+            ],
             "correct": 1,
             "explanation": "So sánh hơn của tính từ dài."
           },
@@ -281,7 +311,12 @@
             "id": "mcq7",
             "type": "mcq",
             "question": "Viet Nam is ______ committed to cooperating with its partners.",
-            "options": ["strongly", "strong", "stronger", "strongest"],
+            "options": [
+              "strongly",
+              "strong",
+              "stronger",
+              "strongest"
+            ],
             "correct": 0,
             "explanation": "Dùng trạng từ (strongly) để bổ nghĩa cho động từ/tính từ committed."
           },
@@ -289,7 +324,12 @@
             "id": "mcq8",
             "type": "mcq",
             "question": "Learning English is ______ than it used to be.",
-            "options": ["easy", "easier", "easiest", "more easy"],
+            "options": [
+              "easy",
+              "easier",
+              "easiest",
+              "more easy"
+            ],
             "correct": 1,
             "explanation": "So sánh hơn của tính từ ngắn (easier than)."
           },
@@ -297,7 +337,12 @@
             "id": "mcq9",
             "type": "mcq",
             "question": "The WTO helps countries improve their international ______.",
-            "options": ["trade", "trading", "trader", "trades"],
+            "options": [
+              "trade",
+              "trading",
+              "trader",
+              "trades"
+            ],
             "correct": 0,
             "explanation": "International trade: thương mại quốc tế."
           },
@@ -305,33 +350,50 @@
             "id": "mcq10",
             "type": "mcq",
             "question": "This lesson is ______ than the one we had yesterday.",
-            "options": ["difficult", "more difficult", "most difficult", "as difficult"],
+            "options": [
+              "difficult",
+              "more difficult",
+              "most difficult",
+              "as difficult"
+            ],
             "correct": 1,
             "explanation": "So sánh hơn của tính từ dài."
           },
           {
             "id": "msq1",
-            "type": "msq",
+            "type": "mcq",
             "question_text": "Comparative adjectives are used to compare two things.",
-            "options": ["True", "False"],
+            "options": [
+              "True",
+              "False"
+            ],
             "correct": 0,
-            "explanation": "Đúng. So sánh hơn dùng để so sánh hai đối tượng."
+            "explanation": "Đúng. So sánh hơn dùng để so sánh hai đối tượng.",
+            "question": "Comparative adjectives are used to compare two things."
           },
           {
             "id": "msq2",
-            "type": "msq",
+            "type": "mcq",
             "question_text": "The superlative form of 'good' is 'gooder'.",
-            "options": ["True", "False"],
+            "options": [
+              "True",
+              "False"
+            ],
             "correct": 1,
-            "explanation": "Sai. So sánh nhất của 'good' là 'the best' (bất quy tắc)."
+            "explanation": "Sai. So sánh nhất của 'good' là 'the best' (bất quy tắc).",
+            "question": "The superlative form of 'good' is 'gooder'."
           },
           {
             "id": "msq3",
-            "type": "msq",
+            "type": "mcq",
             "question_text": "Viet Nam joined the WTO in 2007.",
-            "options": ["True", "False"],
+            "options": [
+              "True",
+              "False"
+            ],
             "correct": 0,
-            "explanation": "Đúng. Việt Nam gia nhập WTO năm 2007."
+            "explanation": "Đúng. Việt Nam gia nhập WTO năm 2007.",
+            "question": "Viet Nam joined the WTO in 2007."
           },
           {
             "id": "sa1",

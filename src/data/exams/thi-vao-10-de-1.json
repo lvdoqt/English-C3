@@ -1,0 +1,287 @@
+{
+  "id": "thi-vao-10-de-1",
+  "title": "Đề thi thử Tiếng Anh vào lớp 10 — Đề số 1",
+  "subtitle": "Cấu trúc tuyển sinh lớp 10 THCS (30 câu · 60 phút)",
+  "category": "vao-10",
+  "grade": 9,
+  "durationMinutes": 60,
+  "description": "Đề tự biên soạn bám sát cấu trúc thi tuyển sinh vào lớp 10: Phát âm & Trọng âm, Ngữ pháp, Từ vựng, Giao tiếp và Đọc hiểu.",
+  "questions": [
+    {
+      "id": "v10-q1",
+      "skill": "Phát âm & Trọng âm",
+      "question": "Choose the word whose underlined part is pronounced differently: [c]at, [c]ity, [c]ook, [c]lean.",
+      "options": ["cat", "city", "cook", "clean"],
+      "correct": 1,
+      "explanation": "Chữ 'c' trong 'city' phát âm là /s/, trong khi 'cat', 'cook', 'clean' phát âm là /k/.",
+      "reviewHref": "lessons/tieng-anh-9/anh9-unit-1-local-community"
+    },
+    {
+      "id": "v10-q2",
+      "skill": "Phát âm & Trọng âm",
+      "question": "Choose the word whose vowel sound differs from the others.",
+      "options": ["park", "chart", "pack", "garbage"],
+      "correct": 2,
+      "explanation": "'pack' /pæk/ có âm /æ/, các từ còn lại ('park', 'chart', 'garbage') có nguyên âm dài /ɑː/.",
+      "reviewHref": "lessons/tieng-anh-9/anh9-unit-1-local-community"
+    },
+    {
+      "id": "v10-q3",
+      "skill": "Phát âm & Trọng âm",
+      "question": "Choose the word whose main stress is placed differently from the others.",
+      "options": ["artisan", "pottery", "community", "handicraft"],
+      "correct": 2,
+      "explanation": "'community' nhấn âm 2 (/kəˈmjuːnəti/), ba từ còn lại nhấn âm 1.",
+      "reviewHref": "lessons/tieng-anh-9/anh9-unit-1-local-community"
+    },
+    {
+      "id": "v10-q4",
+      "skill": "Phát âm & Trọng âm",
+      "question": "Choose the word whose main stress is placed differently from the others.",
+      "options": ["explore", "promote", "reduce", "habitat"],
+      "correct": 3,
+      "explanation": "'habitat' nhấn âm 1 (/ˈhæbɪtæt/), các động từ còn lại nhấn âm 2.",
+      "reviewHref": "lessons/tieng-anh-9/anh9-unit-10-planet-earth"
+    },
+    {
+      "id": "v10-q5",
+      "skill": "Phát âm & Trọng âm",
+      "question": "Which word has the /e/ sound as in 'kettle'?",
+      "options": ["marry", "merry", "cattle", "thanks"],
+      "correct": 1,
+      "explanation": "'merry' /ˈmer.i/ có âm /e/, ba từ còn lại đều có âm /æ/.",
+      "reviewHref": "lessons/tieng-anh-9/anh9-unit-1-local-community"
+    },
+    {
+      "id": "v10-q6",
+      "skill": "Phát âm & Trọng âm",
+      "question": "Choose the word with the stress on the third syllable.",
+      "options": ["domestic", "electronic", "tourism", "natural"],
+      "correct": 1,
+      "explanation": "'electronic' /ˌel.ekˈtrɒn.ɪk/ nhấn âm tiết thứ ba (ngay trước đuôi -ic).",
+      "reviewHref": "lessons/tieng-anh-9/anh9-unit-11-electronic-devices"
+    },
+    {
+      "id": "v10-q7",
+      "skill": "Ngữ pháp",
+      "question": "She asked the police officer how ___ to the nearest train station.",
+      "options": ["get", "to get", "getting", "got"],
+      "correct": 1,
+      "explanation": "Cấu trúc question word + to-infinitive: how to get to = cách đi đến đâu.",
+      "reviewHref": "lessons/tieng-anh-9/anh9-unit-1-local-community"
+    },
+    {
+      "id": "v10-q8",
+      "skill": "Ngữ pháp",
+      "question": "The more crowded the city becomes, ___ the traffic gets.",
+      "options": ["worse", "the worst", "the worse", "more bad"],
+      "correct": 2,
+      "explanation": "Cấu trúc so sánh kép: The + so sánh hơn ..., the + so sánh hơn ... ('bad' → 'worse').",
+      "reviewHref": "lessons/tieng-anh-9/anh9-unit-2-city-life"
+    },
+    {
+      "id": "v10-q9",
+      "skill": "Ngữ pháp",
+      "question": "If you want to stay healthy, you ___ sleep at least eight hours a night.",
+      "options": ["should", "would", "did", "mustn't"],
+      "correct": 0,
+      "explanation": "Mệnh đề chính đưa ra lời khuyên hợp lý trong câu điều kiện loại 1 dùng 'should + V'.",
+      "reviewHref": "lessons/tieng-anh-9/anh9-unit-3-healthy-living-for-teens"
+    },
+    {
+      "id": "v10-q10",
+      "skill": "Ngữ pháp",
+      "question": "My grandfather wishes he ___ closer to the peaceful countryside.",
+      "options": ["lives", "lived", "will live", "is living"],
+      "correct": 1,
+      "explanation": "Câu ước ở hiện tại: S + wish(es) + S + V2/ed (lived).",
+      "reviewHref": "lessons/tieng-anh-9/anh9-unit-4-remembering-the-past"
+    },
+    {
+      "id": "v10-q11",
+      "skill": "Ngữ pháp",
+      "question": "They ___ Ha Long Bay twice, and they still want to return.",
+      "options": ["visited", "visit", "have visited", "are visiting"],
+      "correct": 2,
+      "explanation": "Trải nghiệm không nêu mốc thời gian cụ thể + 'twice' dùng thì hiện tại hoàn thành.",
+      "reviewHref": "lessons/tieng-anh-9/anh9-unit-5-our-experiences"
+    },
+    {
+      "id": "v10-q12",
+      "skill": "Ngữ pháp",
+      "question": "The tour guide ___ showed us around the ancient town spoke fluent English.",
+      "options": ["which", "whose", "who", "where"],
+      "correct": 2,
+      "explanation": "Thay thế cho danh từ chỉ người 'the tour guide' làm chủ ngữ → dùng đại từ quan hệ 'who'.",
+      "reviewHref": "lessons/tieng-anh-9/anh9-unit-8-tourism"
+    },
+    {
+      "id": "v10-q13",
+      "skill": "Từ vựng",
+      "question": "We should ___ down on plastic bags to protect our local environment.",
+      "options": ["cut", "take", "turn", "put"],
+      "correct": 0,
+      "explanation": "Cụm động từ 'cut down on' = cắt giảm (rác thải, đường, chi tiêu...).",
+      "reviewHref": "lessons/tieng-anh-9/anh9-unit-2-city-life"
+    },
+    {
+      "id": "v10-q14",
+      "skill": "Từ vựng",
+      "question": "Skilled local ___ made these colourful ceramic vases by hand.",
+      "options": ["electricians", "artisans", "passengers", "judges"],
+      "correct": 1,
+      "explanation": "'artisan' = nghệ nhân, thợ thủ công lành nghề.",
+      "reviewHref": "lessons/tieng-anh-9/anh9-unit-1-local-community"
+    },
+    {
+      "id": "v10-q15",
+      "skill": "Từ vựng",
+      "question": "A balanced diet and regular exercise help teenagers manage exam ___.",
+      "options": ["souvenir", "stress", "accent", "fare"],
+      "correct": 1,
+      "explanation": "'manage stress' = kiểm soát căng thẳng.",
+      "reviewHref": "lessons/tieng-anh-9/anh9-unit-3-healthy-living-for-teens"
+    },
+    {
+      "id": "v10-q16",
+      "skill": "Từ vựng",
+      "question": "The travel agency gave us a detailed ___ for our three-day trip to Sa Pa.",
+      "options": ["itinerary", "habitat", "gadget", "uniform"],
+      "correct": 0,
+      "explanation": "'itinerary' = lịch trình chuyến đi chi tiết.",
+      "reviewHref": "lessons/tieng-anh-9/anh9-unit-8-tourism"
+    },
+    {
+      "id": "v10-q17",
+      "skill": "Từ vựng",
+      "question": "English is spoken as a second language by people from many different ___.",
+      "options": ["cultures", "appliances", "bridges", "batteries"],
+      "correct": 0,
+      "explanation": "'many different cultures' = nhiều nền văn hóa khác nhau.",
+      "reviewHref": "lessons/tieng-anh-9/anh9-unit-9-world-englishes"
+    },
+    {
+      "id": "v10-q18",
+      "skill": "Từ vựng",
+      "question": "A good ___ should be patient, responsible, and willing to keep learning.",
+      "options": ["employee", "pollution", "traffic", "desert"],
+      "correct": 0,
+      "explanation": "'employee' = nhân viên; các từ còn lại không chỉ người.",
+      "reviewHref": "lessons/tieng-anh-9/anh9-unit-12-career-choices"
+    },
+    {
+      "id": "v10-q19",
+      "skill": "Giao tiếp",
+      "question": "Mai: 'Would you mind helping me carry these books to the library?' — Nam: '___'",
+      "options": ["Yes, I love books.", "Not at all. Let me take them.", "I am sorry, I got a 9.", "You are welcome yesterday."],
+      "correct": 1,
+      "explanation": "Đáp lại lời nhờ vả 'Would you mind + V-ing?' theo hướng đồng ý: 'Not at all.' (Không phiền chút nào).",
+      "reviewHref": "lessons/tieng-anh-9/anh9-unit-1-local-community"
+    },
+    {
+      "id": "v10-q20",
+      "skill": "Giao tiếp",
+      "question": "Lan: 'Congratulations on winning the English speaking contest!' — Khoa: '___'",
+      "options": ["Thank you. That's very kind of you.", "No, I didn't buy it.", "Same to you tomorrow.", "I don't mind waiting."],
+      "correct": 0,
+      "explanation": "Đáp lại lời chúc mừng một cách lịch sự: 'Thank you. That's very kind of you.'",
+      "reviewHref": "lessons/tieng-anh-9/anh9-unit-5-our-experiences"
+    },
+    {
+      "id": "v10-q21",
+      "skill": "Giao tiếp",
+      "question": "Student: 'Thank you for explaining the grammar rule, Ms Hoa.' — Teacher: '___'",
+      "options": ["You're welcome. Feel free to ask anytime.", "Never mind the bus.", "Congratulations!", "No, I prefer tea."],
+      "correct": 0,
+      "explanation": "Đáp lại lời cảm ơn: 'You're welcome.'",
+      "reviewHref": "lessons/tieng-anh-9/anh9-unit-3-healthy-living-for-teens"
+    },
+    {
+      "id": "v10-q22",
+      "skill": "Giao tiếp",
+      "question": "Minh: 'How about going cycling around the lake this Sunday?' — An: '___'",
+      "options": ["Yes, I went yesterday.", "That sounds like a great idea!", "I'm afraid the library is closed.", "Here is your ticket."],
+      "correct": 1,
+      "explanation": "Đáp lại lời rủ/đề xuất 'How about + V-ing?': 'That sounds like a great idea!'",
+      "reviewHref": "lessons/tieng-anh-9/anh9-unit-2-city-life"
+    },
+    {
+      "id": "v10-q23",
+      "skill": "Giao tiếp",
+      "question": "Tourist: 'Excuse me, could you tell me where the bus stop is?' — Local: '___'",
+      "options": ["Go straight and turn left at the corner.", "I think English is useful.", "I bought it last week.", "That's a nice hat."],
+      "correct": 0,
+      "explanation": "Chỉ đường ngắn gọn, lịch sự cho câu hỏi đường.",
+      "reviewHref": "lessons/tieng-anh-9/anh9-unit-8-tourism"
+    },
+    {
+      "id": "v10-q24",
+      "skill": "Giao tiếp",
+      "question": "Hoa: 'I'm worried about my presentation tomorrow.' — Linh: '___'",
+      "options": ["You should stop studying English.", "Don't worry! You've prepared very well.", "It rained heavily last night.", "I hate public transport."],
+      "correct": 1,
+      "explanation": "Câu động viên tự nhiên khi bạn lo lắng trước bài thuyết trình.",
+      "reviewHref": "lessons/tieng-anh-9/anh9-unit-3-healthy-living-for-teens"
+    },
+    {
+      "id": "v10-q25",
+      "skill": "Đọc hiểu",
+      "passage": "Craft villages have played an important role in Vietnamese culture for centuries. In many villages outside big cities, families still pass traditional skills such as pottery, weaving, and bamboo basket making from one generation to the next. Today, eco-friendly tourism gives artisans a new way to earn a living. Visitors do not just buy souvenirs; they also join short workshops to learn how products are shaped and painted by hand. However, village leaders say that protecting the local environment is just as important as attracting tourists, so clean water and proper waste collection remain top priorities.",
+      "question": "What is the main idea of the passage?",
+      "options": ["Big cities no longer sell souvenirs", "Craft villages combine tradition, tourism, and environmental care", "Bamboo baskets are replaced by plastic factories", "Tourists are banned from joining workshops"],
+      "correct": 1,
+      "explanation": "Đoạn văn nói về làng nghề giữ gìn kỹ năng truyền thống, kết hợp du lịch trải nghiệm và ưu tiên bảo vệ môi trường.",
+      "reviewHref": "lessons/tieng-anh-9/anh9-unit-1-local-community"
+    },
+    {
+      "id": "v10-q26",
+      "skill": "Đọc hiểu",
+      "passage": "Craft villages have played an important role in Vietnamese culture for centuries. In many villages outside big cities, families still pass traditional skills such as pottery, weaving, and bamboo basket making from one generation to the next. Today, eco-friendly tourism gives artisans a new way to earn a living. Visitors do not just buy souvenirs; they also join short workshops to learn how products are shaped and painted by hand. However, village leaders say that protecting the local environment is just as important as attracting tourists, so clean water and proper waste collection remain top priorities.",
+      "question": "How are traditional skills kept alive in many craft villages?",
+      "options": ["Families pass them from generation to generation", "Tourists invent them online", "Only robots produce them", "Schools ban hand-made goods"],
+      "correct": 0,
+      "explanation": "Câu 2 nêu rõ: families still pass traditional skills ... from one generation to the next.",
+      "reviewHref": "lessons/tieng-anh-9/anh9-unit-1-local-community"
+    },
+    {
+      "id": "v10-q27",
+      "skill": "Đọc hiểu",
+      "passage": "Craft villages have played an important role in Vietnamese culture for centuries. In many villages outside big cities, families still pass traditional skills such as pottery, weaving, and bamboo basket making from one generation to the next. Today, eco-friendly tourism gives artisans a new way to earn a living. Visitors do not just buy souvenirs; they also join short workshops to learn how products are shaped and painted by hand. However, village leaders say that protecting the local environment is just as important as attracting tourists, so clean water and proper waste collection remain top priorities.",
+      "question": "What do visitors do besides buying souvenirs?",
+      "options": ["Build new factories", "Join short workshops to learn craft making", "Teach at local primary schools", "Replace village leaders"],
+      "correct": 1,
+      "explanation": "Đoạn văn nêu: they also join short workshops to learn how products are shaped and painted by hand.",
+      "reviewHref": "lessons/tieng-anh-9/anh9-unit-8-tourism"
+    },
+    {
+      "id": "v10-q28",
+      "skill": "Đọc hiểu",
+      "passage": "Craft villages have played an important role in Vietnamese culture for centuries. In many villages outside big cities, families still pass traditional skills such as pottery, weaving, and bamboo basket making from one generation to the next. Today, eco-friendly tourism gives artisans a new way to earn a living. Visitors do not just buy souvenirs; they also join short workshops to learn how products are shaped and painted by hand. However, village leaders say that protecting the local environment is just as important as attracting tourists, so clean water and proper waste collection remain top priorities.",
+      "question": "What does the phrase 'earn a living' mean in this passage?",
+      "options": ["Sleep for a long time", "Make money to support life", "Move to another country", "Study history exams"],
+      "correct": 1,
+      "explanation": "'earn a living' = kiếm sống, tạo thu nhập để trang trải cuộc sống.",
+      "reviewHref": "lessons/tieng-anh-9/anh9-unit-12-career-choices"
+    },
+    {
+      "id": "v10-q29",
+      "skill": "Đọc hiểu",
+      "passage": "Craft villages have played an important role in Vietnamese culture for centuries. In many villages outside big cities, families still pass traditional skills such as pottery, weaving, and bamboo basket making from one generation to the next. Today, eco-friendly tourism gives artisans a new way to earn a living. Visitors do not just buy souvenirs; they also join short workshops to learn how products are shaped and painted by hand. However, village leaders say that protecting the local environment is just as important as attracting tourists, so clean water and proper waste collection remain top priorities.",
+      "question": "According to village leaders, what remains a top priority?",
+      "options": ["Increasing plastic waste", "Clean water and proper waste collection", "Closing all homestays", "Removing traditional crafts"],
+      "correct": 1,
+      "explanation": "Câu cuối khẳng định: clean water and proper waste collection remain top priorities.",
+      "reviewHref": "lessons/tieng-anh-9/anh9-unit-10-planet-earth"
+    },
+    {
+      "id": "v10-q30",
+      "skill": "Đọc hiểu",
+      "passage": "Craft villages have played an important role in Vietnamese culture for centuries. In many villages outside big cities, families still pass traditional skills such as pottery, weaving, and bamboo basket making from one generation to the next. Today, eco-friendly tourism gives artisans a new way to earn a living. Visitors do not just buy souvenirs; they also join short workshops to learn how products are shaped and painted by hand. However, village leaders say that protecting the local environment is just as important as attracting tourists, so clean water and proper waste collection remain top priorities.",
+      "question": "Which statement is NOT true according to the passage?",
+      "options": ["Pottery and weaving are traditional village skills", "Craft workshops attract visitors", "Leaders ignore environmental protection", "Eco-friendly tourism supports artisans"],
+      "correct": 2,
+      "explanation": "Trái với bài đọc vì lãnh đạo làng nghề coi trọng bảo vệ môi trường ngang với thu hút du khách.",
+      "reviewHref": "lessons/tieng-anh-9/anh9-unit-10-planet-earth"
+    }
+  ]
+}

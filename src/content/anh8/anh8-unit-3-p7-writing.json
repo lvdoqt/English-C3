@@ -29,7 +29,12 @@
         "id": "p7-ex2",
         "type": "mcq",
         "question": "Complete: 'I feel stressed ______ too much homework.'",
-        "options": ["and", "but", "so", "because"],
+        "options": [
+          "and",
+          "but",
+          "so",
+          "because"
+        ],
         "correct": 3,
         "explanation": "'because' (bởi vì) dùng để nêu lý do."
       },
@@ -50,7 +55,12 @@
         "id": "p7-ex4",
         "type": "mcq",
         "question": "Complete: '______ the stress, I try to stay positive.'",
-        "options": ["Because", "Although", "So", "And"],
+        "options": [
+          "Because",
+          "Although",
+          "So",
+          "And"
+        ],
         "correct": 1,
         "explanation": "'Although' (mặc dù) dùng để nêu sự tương phản."
       },
@@ -58,7 +68,12 @@
         "id": "p7-ex5",
         "type": "mcq",
         "question": "Which shows contrast?",
-        "options": ["and", "so", "but", "for"],
+        "options": [
+          "and",
+          "so",
+          "but",
+          "for"
+        ],
         "correct": 2,
         "explanation": "'but' (nhưng) chỉ sự tương phản."
       },
@@ -66,7 +81,12 @@
         "id": "p7-ex6",
         "type": "mcq",
         "question": "Complete: 'I think teenagers ______ talk to their parents.'",
-        "options": ["can", "should", "will", "would"],
+        "options": [
+          "can",
+          "should",
+          "will",
+          "would"
+        ],
         "correct": 1,
         "explanation": "'should' (nên) dùng để đưa lời khuyên."
       },
@@ -87,7 +107,12 @@
         "id": "p7-ex8",
         "type": "mcq",
         "question": "Complete: 'Teenagers should manage their ______ better.'",
-        "options": ["money", "time", "friends", "games"],
+        "options": [
+          "money",
+          "time",
+          "friends",
+          "games"
+        ],
         "correct": 1,
         "explanation": "Quản lý thời gian (manage time) tốt hơn."
       },
@@ -95,7 +120,12 @@
         "id": "p7-ex9",
         "type": "mcq",
         "question": "I feel ______ about my grades.",
-        "options": ["stress", "stressed", "stressing", "stressest"],
+        "options": [
+          "stress",
+          "stressed",
+          "stressing",
+          "stressest"
+        ],
         "correct": 1,
         "explanation": "feel + adjective: feel stressed."
       },
@@ -103,7 +133,12 @@
         "id": "p7-ex10",
         "type": "mcq",
         "question": "______ you study hard, you will pass.",
-        "options": ["If", "But", "So", "And"],
+        "options": [
+          "If",
+          "But",
+          "So",
+          "And"
+        ],
         "correct": 0,
         "explanation": "'If' (nếu) dùng để nêu điều kiện."
       },
@@ -137,10 +172,11 @@
       },
       {
         "id": "p7-ex15",
-        "type": "sa",
+        "type": "essay",
         "question_text": "Write a short paragraph (50-70 words) about a teenager's problem. Use at least 3 sentences with FANBOYS conjunctions.",
         "answer_guide": "Sample Answer:\n\nMany teenagers feel stressed because of school pressure. They have too much homework and exams. I feel stressed too, but I try to manage my time better. I should concentrate on my study and avoid distractions. However, peer pressure is also a problem. Friends want me to play games, so I need to be strong. I think teenagers should talk to someone when they feel stressed. Be optimistic, for problems are temporary.\n\n(Word count: 68 words)\n\nKey features:\n✓ Clear problem statement\n✓ FANBOYS: but, so, for\n✓ Transition word: However\n✓ Solutions included\n✓ Positive conclusion",
-        "explanation": "Bài viết cần n rõ vấn đề, nguyên nhân, giải pháp, và sử dụng câu ghép."
+        "explanation": "Bài viết cần n rõ vấn đề, nguyên nhân, giải pháp, và sử dụng câu ghép.",
+        "question": "Write a short paragraph (50-70 words) about a teenager's problem. Use at least 3 sentences with FANBOYS conjunctions."
       }
     ]
   }

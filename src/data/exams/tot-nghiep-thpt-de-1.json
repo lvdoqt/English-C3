@@ -1,0 +1,306 @@
+{
+  "id": "tot-nghiep-thpt-de-1",
+  "title": "Đề thi thử Tốt nghiệp THPT Tiếng Anh — Đề số 1 (Cấu trúc 2025–2026)",
+  "subtitle": "Ma trận mới: Đọc điền tờ rơi/thông báo, Sắp xếp đoạn, Điền mệnh đề, Đọc hiểu (30 câu · 50 phút)",
+  "category": "thpt",
+  "grade": 12,
+  "durationMinutes": 50,
+  "description": "Đề tự biên soạn theo định dạng mới kỳ thi Tốt nghiệp THPT môn Tiếng Anh, tập trung tư duy đọc hiểu học thuật, liên kết mạch văn và từ vựng ngữ cảnh.",
+  "questions": [
+    {
+      "id": "thpt-q1",
+      "skill": "Đọc điền thông báo/tờ rơi",
+      "passage": "SCHOOL GREEN WEEK ANNOUNCEMENT\nJoin our annual Green Week from May 10 to May 16! Every class is encouraged (1) ___ a short poster about reducing plastic waste. Students who bring (2) ___ water bottles every day will receive green points for their team. Please drop old notebooks (3) ___ the collection box near the library gate. Together, we can build a cleaner and more (4) ___ campus.",
+      "question": "Choose the best option for blank (1):",
+      "options": ["design", "to design", "designing", "designed"],
+      "correct": 1,
+      "explanation": "Cấu trúc bị động 'be encouraged + to-infinitive' → 'to design'.",
+      "reviewHref": "lessons/tieng-anh-12/anh12-unit-3"
+    },
+    {
+      "id": "thpt-q2",
+      "skill": "Đọc điền thông báo/tờ rơi",
+      "passage": "SCHOOL GREEN WEEK ANNOUNCEMENT\nJoin our annual Green Week from May 10 to May 16! Every class is encouraged (1) ___ a short poster about reducing plastic waste. Students who bring (2) ___ water bottles every day will receive green points for their team. Please drop old notebooks (3) ___ the collection box near the library gate. Together, we can build a cleaner and more (4) ___ campus.",
+      "question": "Choose the best option for blank (2):",
+      "options": ["reusable", "disposable", "harmful", "careless"],
+      "correct": 0,
+      "explanation": "'reusable water bottles' = bình nước tái sử dụng, phù hợp chủ đề sống xanh.",
+      "reviewHref": "lessons/tieng-anh-12/anh12-unit-3"
+    },
+    {
+      "id": "thpt-q3",
+      "skill": "Đọc điền thông báo/tờ rơi",
+      "passage": "SCHOOL GREEN WEEK ANNOUNCEMENT\nJoin our annual Green Week from May 10 to May 16! Every class is encouraged (1) ___ a short poster about reducing plastic waste. Students who bring (2) ___ water bottles every day will receive green points for their team. Please drop old notebooks (3) ___ the collection box near the library gate. Together, we can build a cleaner and more (4) ___ campus.",
+      "question": "Choose the best option for blank (3):",
+      "options": ["into", "across", "beyond", "without"],
+      "correct": 0,
+      "explanation": "'drop ... into the collection box' = bỏ vào thùng thu gom.",
+      "reviewHref": "lessons/tieng-anh-12/anh12-unit-3"
+    },
+    {
+      "id": "thpt-q4",
+      "skill": "Đọc điền thông báo/tờ rơi",
+      "passage": "SCHOOL GREEN WEEK ANNOUNCEMENT\nJoin our annual Green Week from May 10 to May 16! Every class is encouraged (1) ___ a short poster about reducing plastic waste. Students who bring (2) ___ water bottles every day will receive green points for their team. Please drop old notebooks (3) ___ the collection box near the library gate. Together, we can build a cleaner and more (4) ___ campus.",
+      "question": "Choose the best option for blank (4):",
+      "options": ["sustain", "sustainability", "sustainable", "sustainably"],
+      "correct": 2,
+      "explanation": "Trước danh từ 'campus' cần tính từ 'sustainable' (bền vững).",
+      "reviewHref": "lessons/tieng-anh-12/anh12-unit-3"
+    },
+    {
+      "id": "thpt-q5",
+      "skill": "Đọc điền thông báo/tờ rơi",
+      "passage": "CAREER SKILLS WORKSHOP\nAre you preparing for university or your first job? Attend our free Saturday workshop! Experienced speakers will show you how to write a clear CV and (5) ___ confident answers in interviews. Participants will also take part in (6) ___ practice sessions with feedback from mentors. Because seats are limited, please register early to avoid (7) ___ out. Certificates will be awarded to those who (8) ___ all three sessions.",
+      "question": "Choose the best option for blank (5):",
+      "options": ["do", "give", "take", "make sure"],
+      "correct": 1,
+      "explanation": "Collocation 'give confident answers' = đưa ra câu trả lời tự tin.",
+      "reviewHref": "lessons/tieng-anh-12/anh12-unit-9"
+    },
+    {
+      "id": "thpt-q6",
+      "skill": "Đọc điền thông báo/tờ rơi",
+      "passage": "CAREER SKILLS WORKSHOP\nAre you preparing for university or your first job? Attend our free Saturday workshop! Experienced speakers will show you how to write a clear CV and (5) ___ confident answers in interviews. Participants will also take part in (6) ___ practice sessions with feedback from mentors. Because seats are limited, please register early to avoid (7) ___ out. Certificates will be awarded to those who (8) ___ all three sessions.",
+      "question": "Choose the best option for blank (6):",
+      "options": ["hands-on", "old-fashioned", "narrow-minded", "short-sighted"],
+      "correct": 0,
+      "explanation": "'hands-on practice sessions' = các buổi thực hành trực tiếp.",
+      "reviewHref": "lessons/tieng-anh-12/anh12-unit-5"
+    },
+    {
+      "id": "thpt-q7",
+      "skill": "Đọc điền thông báo/tờ rơi",
+      "passage": "CAREER SKILLS WORKSHOP\nAre you preparing for university or your first job? Attend our free Saturday workshop! Experienced speakers will show you how to write a clear CV and (5) ___ confident answers in interviews. Participants will also take part in (6) ___ practice sessions with feedback from mentors. Because seats are limited, please register early to avoid (7) ___ out. Certificates will be awarded to those who (8) ___ all three sessions.",
+      "question": "Choose the best option for blank (7):",
+      "options": ["miss", "to miss", "missing", "missed"],
+      "correct": 2,
+      "explanation": "Sau 'avoid' dùng V-ing: avoid missing out (tránh bỏ lỡ).",
+      "reviewHref": "lessons/tieng-anh-12/anh12-unit-9"
+    },
+    {
+      "id": "thpt-q8",
+      "skill": "Đọc điền thông báo/tờ rơi",
+      "passage": "CAREER SKILLS WORKSHOP\nAre you preparing for university or your first job? Attend our free Saturday workshop! Experienced speakers will show you how to write a clear CV and (5) ___ confident answers in interviews. Participants will also take part in (6) ___ practice sessions with feedback from mentors. Because seats are limited, please register early to avoid (7) ___ out. Certificates will be awarded to those who (8) ___ all three sessions.",
+      "question": "Choose the best option for blank (8):",
+      "options": ["complete", "completed", "completing", "have been completed"],
+      "correct": 0,
+      "explanation": "Mệnh đề quan hệ chỉ điều kiện tổng quát ở hiện tại đơn: those who complete all three sessions.",
+      "reviewHref": "lessons/tieng-anh-12/anh12-unit-10"
+    },
+    {
+      "id": "thpt-q9",
+      "skill": "Sắp xếp hội thoại/đoạn văn",
+      "question": "Choose the best order to make a natural dialogue:\na. Lan: I try to review twenty minutes every evening instead of cramming.\nb. Minh: How do you remember so much vocabulary before tests?\nc. Minh: That sounds much less stressful than studying all night!",
+      "options": ["a – b – c", "b – a – c", "c – a – b", "b – c – a"],
+      "correct": 1,
+      "explanation": "Minh hỏi (b) → Lan trả lời cách học (a) → Minh phản hồi (c).",
+      "reviewHref": "lessons/tieng-anh-12/anh12-unit-10"
+    },
+    {
+      "id": "thpt-q10",
+      "skill": "Sắp xếp hội thoại/đoạn văn",
+      "question": "Choose the best order to make a natural dialogue:\na. Hoa: Yes, please! Could you show me how to read this pie chart?\nb. Tuan: Do you need any help with the writing assignment?\nc. Tuan: Sure. Start with the largest slice and compare the smaller ones.\nd. Hoa: Oh, that makes the overview much easier to write.",
+      "options": ["b – a – c – d", "a – b – c – d", "b – c – a – d", "c – a – b – d"],
+      "correct": 0,
+      "explanation": "Đề nghị giúp (b) → đồng ý và hỏi cụ thể (a) → hướng dẫn (c) → cảm ơn/nhận xét (d).",
+      "reviewHref": "lessons/tieng-anh-12/anh12-unit-7"
+    },
+    {
+      "id": "thpt-q11",
+      "skill": "Sắp xếp hội thoại/đoạn văn",
+      "question": "Choose the best order for a short formal email:\na. I am writing to apply for the volunteer guide position at the museum.\nb. Dear Sir or Madam,\nc. I would be grateful for an interview and look forward to your reply.\nd. Yours faithfully, Nguyen An\ne. Last summer, I led weekend tours for visiting students at my school.",
+      "options": ["b – a – e – c – d", "b – e – a – c – d", "a – b – e – c – d", "b – a – c – e – d"],
+      "correct": 0,
+      "explanation": "Thứ tự chuẩn thư ứng tuyển: Lời chào (b) → Mục đích (a) → Kinh nghiệm (e) → Mong phản hồi (c) → Ký tên (d).",
+      "reviewHref": "lessons/tieng-anh-12/anh12-unit-5"
+    },
+    {
+      "id": "thpt-q12",
+      "skill": "Sắp xếp hội thoại/đoạn văn",
+      "question": "Choose the best order for a cohesive paragraph about urbanisation:\na. Consequently, cities must invest more in public buses and green parks.\nb. Over the past two decades, many young workers have moved to large cities for jobs.\nc. In conclusion, thoughtful planning helps cities stay both dynamic and liveable.\nd. This rapid shift increases demand for housing, transport, and clean water.",
+      "options": ["b – d – a – c", "d – b – a – c", "b – a – d – c", "a – b – d – c"],
+      "correct": 0,
+      "explanation": "Giới thiệu xu hướng (b) → hệ quả trực tiếp (d) → giải pháp tương ứng (a) → kết luận (c).",
+      "reviewHref": "lessons/tieng-anh-12/anh12-unit-4"
+    },
+    {
+      "id": "thpt-q13",
+      "skill": "Sắp xếp hội thoại/đoạn văn",
+      "question": "Choose the best order for a paragraph about lifelong learning:\na. First, it keeps workers adaptable as technology changes job requirements.\nb. Lifelong learning brings significant advantages in the modern world.\nc. Moreover, learning new languages or hobbies builds confidence at any age.\nd. For these reasons, curiosity should continue long after graduation.",
+      "options": ["a – b – c – d", "b – a – c – d", "b – c – d – a", "c – a – b – d"],
+      "correct": 1,
+      "explanation": "Câu chủ đề (b) → ý 1 'First' (a) → ý 2 'Moreover' (c) → câu kết 'For these reasons' (d).",
+      "reviewHref": "lessons/tieng-anh-12/anh12-unit-10"
+    },
+    {
+      "id": "thpt-q14",
+      "skill": "Đọc điền mệnh đề",
+      "passage": "Artificial intelligence is transforming modern education. Many apps can now explain difficult grammar points instantly, (14) ___. However, educators warn that technology cannot replace active thinking. Students (15) ___ often forget the material quickly during exams. To benefit most from digital tools, learners should treat them as guides (16) ___. In addition, classroom discussions remain vital (17) ___.",
+      "question": "Choose the best clause for blank (14):",
+      "options": ["which saves students valuable study time", "who refused to open their notebooks", "so homework was invented in 1900", "because pencils stopped working"],
+      "correct": 0,
+      "explanation": "Mệnh đề quan hệ 'which' thay thế cho cả mệnh đề trước, diễn tả lợi ích logic.",
+      "reviewHref": "lessons/tieng-anh-12/anh12-unit-6"
+    },
+    {
+      "id": "thpt-q15",
+      "skill": "Đọc điền mệnh đề",
+      "passage": "Artificial intelligence is transforming modern education. Many apps can now explain difficult grammar points instantly, (14) ___. However, educators warn that technology cannot replace active thinking. Students (15) ___ often forget the material quickly during exams. To benefit most from digital tools, learners should treat them as guides (16) ___. In addition, classroom discussions remain vital (17) ___.",
+      "question": "Choose the best clause for blank (15):",
+      "options": ["who copy automated answers without thinking", "which are made of recycled glass", "when the bus arrives on time", "where rare birds build nests"],
+      "correct": 0,
+      "explanation": "Mệnh đề quan hệ xác định bổ nghĩa cho 'Students', ăn khớp với cảnh báo 'cannot replace active thinking'.",
+      "reviewHref": "lessons/tieng-anh-12/anh12-unit-6"
+    },
+    {
+      "id": "thpt-q16",
+      "skill": "Đọc điền mệnh đề",
+      "passage": "Artificial intelligence is transforming modern education. Many apps can now explain difficult grammar points instantly, (14) ___. However, educators warn that technology cannot replace active thinking. Students (15) ___ often forget the material quickly during exams. To benefit most from digital tools, learners should treat them as guides (16) ___. In addition, classroom discussions remain vital (17) ___.",
+      "question": "Choose the best phrase for blank (16):",
+      "options": ["rather than substitutes for their own effort", "in spite of buying expensive shoes", "to prevent teachers from reading", "by ignoring every grammar rule"],
+      "correct": 0,
+      "explanation": "'rather than substitutes for their own effort' = thay vì là công cụ thay thế nỗ lực cá nhân.",
+      "reviewHref": "lessons/tieng-anh-12/anh12-unit-6"
+    },
+    {
+      "id": "thpt-q17",
+      "skill": "Đọc điền mệnh đề",
+      "passage": "Artificial intelligence is transforming modern education. Many apps can now explain difficult grammar points instantly, (14) ___. However, educators warn that technology cannot replace active thinking. Students (15) ___ often forget the material quickly during exams. To benefit most from digital tools, learners should treat them as guides (16) ___. In addition, classroom discussions remain vital (17) ___.",
+      "question": "Choose the best clause for blank (17):",
+      "options": ["because they build empathy, teamwork, and speaking confidence", "although desks are painted blue", "unless students forget their umbrellas", "until bicycles become cheaper"],
+      "correct": 0,
+      "explanation": "Giải thích hợp lý vì sao thảo luận trên lớp vẫn thiết yếu.",
+      "reviewHref": "lessons/tieng-anh-12/anh12-unit-6"
+    },
+    {
+      "id": "thpt-q18",
+      "skill": "Đọc điền mệnh đề",
+      "passage": "Urban green spaces do more than beautify crowded neighbourhoods. Trees absorb heat and filter air pollution, (18) ___. Meanwhile, safe walking paths encourage residents to exercise regularly (19) ___. Cities that protect parks and riverside trails often report stronger community ties (20) ___.",
+      "question": "Choose the best clause for blank (18):",
+      "options": ["making city streets cooler on hot summer days", "forcing cars to drive inside libraries", "reducing the height of all mountains", "stopping rain from falling completely"],
+      "correct": 0,
+      "explanation": "Cụm phân từ rút gọn chỉ kết quả tự nhiên của việc cây hấp thụ nhiệt và lọc khí ô nhiễm.",
+      "reviewHref": "lessons/tieng-anh-12/anh12-unit-4"
+    },
+    {
+      "id": "thpt-q19",
+      "skill": "Đọc điền mệnh đề",
+      "passage": "Urban green spaces do more than beautify crowded neighbourhoods. Trees absorb heat and filter air pollution, (18) ___. Meanwhile, safe walking paths encourage residents to exercise regularly (19) ___. Cities that protect parks and riverside trails often report stronger community ties (20) ___.",
+      "question": "Choose the best phrase for blank (19):",
+      "options": ["without needing expensive gym memberships", "by avoiding sunlight forever", "instead of drinking clean water", "to increase traffic noise"],
+      "correct": 0,
+      "explanation": "Đường đi bộ an toàn giúp cư dân tập thể dục không tốn phí phòng tập đắt đỏ.",
+      "reviewHref": "lessons/tieng-anh-12/anh12-unit-4"
+    },
+    {
+      "id": "thpt-q20",
+      "skill": "Đọc điền mệnh đề",
+      "passage": "Urban green spaces do more than beautify crowded neighbourhoods. Trees absorb heat and filter air pollution, (18) ___. Meanwhile, safe walking paths encourage residents to exercise regularly (19) ___. Cities that protect parks and riverside trails often report stronger community ties (20) ___.",
+      "question": "Choose the best clause for blank (20):",
+      "options": ["as neighbours meet and talk outdoors every day", "if airports remove all signs", "since smartphones never break", "though winters always last a year"],
+      "correct": 0,
+      "explanation": "Mệnh đề nguyên nhân phù hợp với 'stronger community ties'.",
+      "reviewHref": "lessons/tieng-anh-12/anh12-unit-4"
+    },
+    {
+      "id": "thpt-q21",
+      "skill": "Đọc hiểu",
+      "passage": "Over the last decade, how young adults consume news has shifted dramatically. According to a hypothetical student media survey, online news websites accounted for 40% of respondents' primary news source, followed by social media platforms at 30%. Traditional television still served 20%, while printed newspapers fell to just 10%. Researchers note that speed and convenience drive the popularity of digital platforms, yet they caution readers about misinformation. Because short social media posts often omit important context, media literacy—the ability to check sources, compare multiple reports, and distinguish facts from opinions—has become an essential life skill for modern citizens.",
+      "question": "Which source was the largest primary news channel in the hypothetical survey?",
+      "options": ["Printed newspapers", "Television", "Social media platforms", "Online news websites"],
+      "correct": 3,
+      "explanation": "Bài nêu rõ: online news websites accounted for 40%.",
+      "reviewHref": "lessons/tieng-anh-12/anh12-unit-7"
+    },
+    {
+      "id": "thpt-q22",
+      "skill": "Đọc hiểu",
+      "passage": "Over the last decade, how young adults consume news has shifted dramatically. According to a hypothetical student media survey, online news websites accounted for 40% of respondents' primary news source, followed by social media platforms at 30%. Traditional television still served 20%, while printed newspapers fell to just 10%. Researchers note that speed and convenience drive the popularity of digital platforms, yet they caution readers about misinformation. Because short social media posts often omit important context, media literacy—the ability to check sources, compare multiple reports, and distinguish facts from opinions—has become an essential life skill for modern citizens.",
+      "question": "What combined percentage came from television and printed newspapers?",
+      "options": ["20%", "30%", "50%", "70%"],
+      "correct": 1,
+      "explanation": "Television 20% + printed newspapers 10% = 30%.",
+      "reviewHref": "lessons/tieng-anh-12/anh12-unit-7"
+    },
+    {
+      "id": "thpt-q23",
+      "skill": "Đọc hiểu",
+      "passage": "Over the last decade, how young adults consume news has shifted dramatically. According to a hypothetical student media survey, online news websites accounted for 40% of respondents' primary news source, followed by social media platforms at 30%. Traditional television still served 20%, while printed newspapers fell to just 10%. Researchers note that speed and convenience drive the popularity of digital platforms, yet they caution readers about misinformation. Because short social media posts often omit important context, media literacy—the ability to check sources, compare multiple reports, and distinguish facts from opinions—has become an essential life skill for modern citizens.",
+      "question": "The word 'omit' in the passage is closest in meaning to:",
+      "options": ["include", "leave out", "translate", "publish"],
+      "correct": 1,
+      "explanation": "'omit' = bỏ sót, lược bỏ (= leave out).",
+      "reviewHref": "lessons/tieng-anh-12/anh12-unit-7"
+    },
+    {
+      "id": "thpt-q24",
+      "skill": "Đọc hiểu",
+      "passage": "Over the last decade, how young adults consume news has shifted dramatically. According to a hypothetical student media survey, online news websites accounted for 40% of respondents' primary news source, followed by social media platforms at 30%. Traditional television still served 20%, while printed newspapers fell to just 10%. Researchers note that speed and convenience drive the popularity of digital platforms, yet they caution readers about misinformation. Because short social media posts often omit important context, media literacy—the ability to check sources, compare multiple reports, and distinguish facts from opinions—has become an essential life skill for modern citizens.",
+      "question": "What does 'media literacy' involve according to the passage?",
+      "options": ["Checking sources and separating facts from opinions", "Sharing every headline immediately", "Reading only printed books", "Avoiding all news permanently"],
+      "correct": 0,
+      "explanation": "Định nghĩa trực tiếp trong đoạn đọc: check sources, compare multiple reports, and distinguish facts from opinions.",
+      "reviewHref": "lessons/tieng-anh-12/anh12-unit-7"
+    },
+    {
+      "id": "thpt-q25",
+      "skill": "Đọc hiểu",
+      "passage": "Over the last decade, how young adults consume news has shifted dramatically. According to a hypothetical student media survey, online news websites accounted for 40% of respondents' primary news source, followed by social media platforms at 30%. Traditional television still served 20%, while printed newspapers fell to just 10%. Researchers note that speed and convenience drive the popularity of digital platforms, yet they caution readers about misinformation. Because short social media posts often omit important context, media literacy—the ability to check sources, compare multiple reports, and distinguish facts from opinions—has become an essential life skill for modern citizens.",
+      "question": "Which attitude best describes the researchers' view of digital news?",
+      "options": ["Completely negative", "Cautious but aware of its convenience", "Unconcerned about accuracy", "Indifferent to young adults"],
+      "correct": 1,
+      "explanation": "Các nhà nghiên cứu thừa nhận tốc độ/tiện lợi nhưng đồng thời cảnh báo về tin sai lệch.",
+      "reviewHref": "lessons/tieng-anh-12/anh12-unit-7"
+    },
+    {
+      "id": "thpt-q26",
+      "skill": "Đọc hiểu",
+      "passage": "Wildlife conservation succeeds only when natural habitats and local livelihoods are considered together. Protecting a single endangered species in isolation rarely works if surrounding forests continue to shrink. In several successful reserves, rangers collaborate with nearby communities by training local guides and encouraging low-impact ecotourism. When residents earn stable incomes from healthy ecosystems, illegal hunting and logging drop sharply. Scientists emphasise that combining legal protection, reliable monitoring data, and community respect produces far more durable results than relying on fences alone.",
+      "question": "What is the main argument of the passage?",
+      "options": ["Fences alone always save wildlife", "Effective conservation links habitat protection with local community support", "Ecotourism harms every national park", "Monitoring data is unnecessary"],
+      "correct": 1,
+      "explanation": "Luận điểm xuyên suốt là bảo tồn bền vững cần kết hợp giữ môi trường sống và lợi ích cộng đồng địa phương.",
+      "reviewHref": "lessons/tieng-anh-12/anh12-unit-8"
+    },
+    {
+      "id": "thpt-q27",
+      "skill": "Đọc hiểu",
+      "passage": "Wildlife conservation succeeds only when natural habitats and local livelihoods are considered together. Protecting a single endangered species in isolation rarely works if surrounding forests continue to shrink. In several successful reserves, rangers collaborate with nearby communities by training local guides and encouraging low-impact ecotourism. When residents earn stable incomes from healthy ecosystems, illegal hunting and logging drop sharply. Scientists emphasise that combining legal protection, reliable monitoring data, and community respect produces far more durable results than relying on fences alone.",
+      "question": "What happens when residents earn stable incomes from healthy ecosystems?",
+      "options": ["Forests shrink faster", "Illegal hunting and logging drop sharply", "Tourism disappears", "Rangers lose their jobs"],
+      "correct": 1,
+      "explanation": "Đoạn văn nêu rõ: illegal hunting and logging drop sharply.",
+      "reviewHref": "lessons/tieng-anh-12/anh12-unit-8"
+    },
+    {
+      "id": "thpt-q28",
+      "skill": "Đọc hiểu",
+      "passage": "Wildlife conservation succeeds only when natural habitats and local livelihoods are considered together. Protecting a single endangered species in isolation rarely works if surrounding forests continue to shrink. In several successful reserves, rangers collaborate with nearby communities by training local guides and encouraging low-impact ecotourism. When residents earn stable incomes from healthy ecosystems, illegal hunting and logging drop sharply. Scientists emphasise that combining legal protection, reliable monitoring data, and community respect produces far more durable results than relying on fences alone.",
+      "question": "The word 'durable' is closest in meaning to:",
+      "options": ["temporary", "long-lasting", "fragile", "accidental"],
+      "correct": 1,
+      "explanation": "'durable' = bền vững, lâu dài (= long-lasting).",
+      "reviewHref": "lessons/tieng-anh-12/anh12-unit-8"
+    },
+    {
+      "id": "thpt-q29",
+      "skill": "Đọc hiểu",
+      "passage": "Wildlife conservation succeeds only when natural habitats and local livelihoods are considered together. Protecting a single endangered species in isolation rarely works if surrounding forests continue to shrink. In several successful reserves, rangers collaborate with nearby communities by training local guides and encouraging low-impact ecotourism. When residents earn stable incomes from healthy ecosystems, illegal hunting and logging drop sharply. Scientists emphasise that combining legal protection, reliable monitoring data, and community respect produces far more durable results than relying on fences alone.",
+      "question": "Why does protecting a single species in isolation rarely work?",
+      "options": ["Animals dislike rangers", "Surrounding forests may continue to shrink", "Guides cannot speak English", "Monitoring cameras stop working in rain"],
+      "correct": 1,
+      "explanation": "Câu 2 nêu rõ: if surrounding forests continue to shrink.",
+      "reviewHref": "lessons/tieng-anh-12/anh12-unit-8"
+    },
+    {
+      "id": "thpt-q30",
+      "skill": "Đọc hiểu",
+      "passage": "Wildlife conservation succeeds only when natural habitats and local livelihoods are considered together. Protecting a single endangered species in isolation rarely works if surrounding forests continue to shrink. In several successful reserves, rangers collaborate with nearby communities by training local guides and encouraging low-impact ecotourism. When residents earn stable incomes from healthy ecosystems, illegal hunting and logging drop sharply. Scientists emphasise that combining legal protection, reliable monitoring data, and community respect produces far more durable results than relying on fences alone.",
+      "question": "Which combination do scientists recommend?",
+      "options": ["Legal protection, monitoring data, and community respect", "High fences, zero tourism, and no data", "Replacing forests with factories", "Hiring only foreign managers"],
+      "correct": 0,
+      "explanation": "Câu cuối liệt kê 3 yếu tố: legal protection, reliable monitoring data, and community respect.",
+      "reviewHref": "lessons/tieng-anh-12/anh12-unit-8"
+    }
+  ]
+}

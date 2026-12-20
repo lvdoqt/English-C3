@@ -70,43 +70,51 @@
 <script>
   const STORAGE_KEY = 'lms_lesson_progress';
 
+  function getProgress(): Record<string, { completed?: boolean }> {
+    try {
+      const stored = localStorage.getItem(STORAGE_KEY);
+      const parsed = stored ? JSON.parse(stored) : {};
+      return parsed && typeof parsed === 'object' ? parsed : {};
+    } catch {
+      return {};
+    }
+  }
+
   function initSearch() {
-    const searchInput = document.getElementById('lesson-search') as HTMLInputElement;
-    const difficultyFilter = document.getElementById('difficulty-filter') as HTMLSelectElement;
-    const chapterFilter = document.getElementById('chapter-filter') as HTMLSelectElement;
-    const progressFilter = document.getElementById('progress-filter') as HTMLSelectElement;
+    const searchInput = document.getElementById('lesson-search') as HTMLInputElement | null;
+    const difficultyFilter = document.getElementById('difficulty-filter') as HTMLSelectElement | null;
+    const chapterFilter = document.getElementById('chapter-filter') as HTMLSelectElement | null;
+    const progressFilter = document.getElementById('progress-filter') as HTMLSelectElement | null;
     const clearButton = document.getElementById('clear-filters');
     const resultsInfo = document.getElementById('search-results-info');
     const resultsCount = document.getElementById('results-count');
+    const emptyState = document.getElementById('search-empty-state');
 
-    // Get all lesson cards
-    const lessonCards = document.querySelectorAll('a.block.group');
-
-    // Populate chapter filter
-    const chapters = new Set<string>();
-    lessonCards.forEach(card => {
-      const chapterBadge = card.querySelector('span.inline-block.px-3.py-1.rounded-lg');
-      if (chapterBadge?.textContent) {
-        chapters.add(chapterBadge.textContent.trim());
-      }
-    });
-
-    chapters.forEach(chapter => {
-      const option = document.createElement('option');
-      option.value = chapter;
-      option.textContent = chapter;
-      chapterFilter?.appendChild(option);
-    });
-
-    // Get progress data
-    function getProgress() {
-      const stored = localStorage.getItem(STORAGE_KEY);
-      return stored ? JSON.parse(stored) : {};
+    let lessonCards = document.querySelectorAll<HTMLElement>('[data-lesson-card]');
+    if (lessonCards.length === 0) {
+      lessonCards = document.querySelectorAll<HTMLElement>('a.block.group');
     }
 
-    // Filter function
+    // Populate chapter filter (avoid duplicates)
+    const chapters = new Set<string>();
+    lessonCards.forEach(card => {
+      const attrChapter = card.getAttribute('data-chapter')?.trim();
+      const badgeChapter = card.querySelector('span.inline-block.px-3.py-1.rounded-lg')?.textContent?.trim();
+      const chapter = attrChapter || badgeChapter;
+      if (chapter) chapters.add(chapter);
+    });
+
+    if (chapterFilter) {
+      chapters.forEach(chapter => {
+        const option = document.createElement('option');
+        option.value = chapter;
+        option.textContent = chapter;
+        chapterFilter.appendChild(option);
+      });
+    }
+
     function filterLessons() {
-      const searchTerm = searchInput?.value.toLowerCase() || '';
+      const searchTerm = (searchInput?.value || '').trim().toLowerCase();
       const difficulty = difficultyFilter?.value || '';
       const chapter = chapterFilter?.value || '';
       const progressStatus = progressFilter?.value || '';
@@ -115,56 +123,45 @@
       let visibleCount = 0;
 
       lessonCards.forEach(card => {
-        const lessonId = card.querySelector('.lesson-progress-indicator')?.getAttribute('data-lesson-id');
+        const lessonId =
+          card.getAttribute('data-lesson-id') ||
+          card.querySelector('.lesson-progress-indicator')?.getAttribute('data-lesson-id') ||
+          '';
         const title = card.querySelector('h3')?.textContent?.toLowerCase() || '';
-        const description = card.querySelector('p.text-gray-600')?.textContent?.toLowerCase() || '';
-        const lessonDifficulty = card.querySelector('span.px-3.py-1.rounded-full')?.textContent?.toLowerCase() || '';
-        const lessonChapter = card.querySelector('span.inline-block.px-3.py-1.rounded-lg')?.textContent?.trim() || '';
+        const description = card.querySelector('p')?.textContent?.toLowerCase() || '';
+        const lessonDifficulty = (card.getAttribute('data-difficulty') || '').toLowerCase();
+        const lessonChapter = (
+          card.getAttribute('data-chapter') ||
+          card.querySelector('span.inline-block.px-3.py-1.rounded-lg')?.textContent ||
+          ''
+        ).trim();
 
-        // Check filters
         const matchesSearch = !searchTerm || title.includes(searchTerm) || description.includes(searchTerm);
-        const matchesDifficulty = !difficulty || lessonDifficulty.includes(difficulty);
+        const matchesDifficulty = !difficulty || lessonDifficulty === difficulty;
         const matchesChapter = !chapter || lessonChapter === chapter;
 
         let matchesProgress = true;
         if (progressStatus && lessonId) {
-          const isCompleted = progress[lessonId]?.completed || false;
+          const isCompleted = Boolean(progress[lessonId]?.completed);
           matchesProgress = progressStatus === 'completed' ? isCompleted : !isCompleted;
+        } else if (progressStatus) {
+          matchesProgress = progressStatus === 'not-completed';
         }
 
         const shouldShow = matchesSearch && matchesDifficulty && matchesChapter && matchesProgress;
-
-        if (shouldShow) {
-          card.classList.remove('hidden');
-          visibleCount++;
-        } else {
-          card.classList.add('hidden');
-        }
+        card.classList.toggle('hidden', !shouldShow);
+        if (shouldShow) visibleCount++;
       });
 
-      // Update results info
-      if (searchTerm || difficulty || chapter || progressStatus) {
-        resultsInfo?.classList.remove('hidden');
-        if (resultsCount) resultsCount.textContent = visibleCount.toString();
-      } else {
-        resultsInfo?.classList.add('hidden');
-      }
+      const hasActiveFilter = Boolean(searchTerm || difficulty || chapter || progressStatus);
+      resultsInfo?.classList.toggle('hidden', !hasActiveFilter);
+      if (resultsCount) resultsCount.textContent = String(visibleCount);
 
-      // Show/hide empty state
-      const tabContent = document.querySelector('.tab-content:not(.hidden)');
-      const emptyState = tabContent?.querySelector('.text-center.py-16');
       if (emptyState) {
-        if (visibleCount === 0) {
-          emptyState.classList.remove('hidden');
-          emptyState.querySelector('h3')!.textContent = 'Không tìm thấy kết quả';
-          emptyState.querySelector('p')!.textContent = 'Thử điều chỉnh bộ lọc hoặc từ khóa tìm kiếm';
-        } else {
-          emptyState.classList.add('hidden');
-        }
+        emptyState.classList.toggle('hidden', visibleCount > 0);
       }
     }
 
-    // Clear filters
     function clearFilters() {
       if (searchInput) searchInput.value = '';
       if (difficultyFilter) difficultyFilter.value = '';
@@ -173,22 +170,17 @@
       filterLessons();
     }
 
-    // Event listeners
     searchInput?.addEventListener('input', filterLessons);
     difficultyFilter?.addEventListener('change', filterLessons);
     chapterFilter?.addEventListener('change', filterLessons);
     progressFilter?.addEventListener('change', filterLessons);
     clearButton?.addEventListener('click', clearFilters);
-
-    // Listen for tab changes to re-filter
-    const tabButtons = document.querySelectorAll('.tab-button');
-    tabButtons.forEach(button => {
-      button.addEventListener('click', () => {
-        setTimeout(filterLessons, 100);
-      });
-    });
+    window.addEventListener('progressUpdated', filterLessons);
   }
 
-  // Initialize on page load
-  document.addEventListener('DOMContentLoaded', initSearch);
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initSearch);
+  } else {
+    initSearch();
+  }
 </script>

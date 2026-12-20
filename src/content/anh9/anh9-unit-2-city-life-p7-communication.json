@@ -34,70 +34,125 @@
           "You must show me the way."
         ],
         "correct": 1,
-        "explanation": "Excuse me, could you tell me how to get to...? là cách hỏi lịch sự."
+        "explanation": "Excuse me, could you tell me how to get to...? là cách hỏi lịch sự.",
+        "id": "anh9-unit-2-city-life-p7-communication-p-1"
       },
       {
         "type": "mcq",
         "question": "When giving directions, 'Go straight ahead' means _____.",
-        "options": ["rẽ trái", "đi thẳng", "rẽ phải", "dừng lại"],
+        "options": [
+          "rẽ trái",
+          "đi thẳng",
+          "rẽ phải",
+          "dừng lại"
+        ],
         "correct": 1,
-        "explanation": "Go straight ahead = đi thẳng."
+        "explanation": "Go straight ahead = đi thẳng.",
+        "id": "anh9-unit-2-city-life-p7-communication-p-2"
       },
       {
         "type": "mcq",
         "question": "If a place is 'opposite' the park, it is _____.",
-        "options": ["bên cạnh công viên", "đối diện công viên", "trong công viên", "sau công viên"],
+        "options": [
+          "bên cạnh công viên",
+          "đối diện công viên",
+          "trong công viên",
+          "sau công viên"
+        ],
         "correct": 1,
-        "explanation": "opposite = đối diện."
+        "explanation": "opposite = đối diện.",
+        "id": "anh9-unit-2-city-life-p7-communication-p-3"
       },
       {
         "type": "mcq",
         "question": "The listening passage says that in Ha Noi, Mai can easily get around by _____.",
-        "options": ["taxi", "bus or metro", "bicycle", "motorbike"],
+        "options": [
+          "taxi",
+          "bus or metro",
+          "bicycle",
+          "motorbike"
+        ],
         "correct": 1,
-        "explanation": "Mai can easily get around by bus or metro."
+        "explanation": "Mai can easily get around by bus or metro.",
+        "id": "anh9-unit-2-city-life-p7-communication-p-4"
       },
       {
         "type": "mcq",
         "question": "What is a good solution for noise pollution?",
-        "options": ["drive faster", "use soundproof glass", "build more roads", "play loud music"],
+        "options": [
+          "drive faster",
+          "use soundproof glass",
+          "build more roads",
+          "play loud music"
+        ],
         "correct": 1,
-        "explanation": "Using soundproof glass helps reduce noise pollution."
+        "explanation": "Using soundproof glass helps reduce noise pollution.",
+        "id": "anh9-unit-2-city-life-p7-communication-p-5"
       },
       {
         "type": "mcq",
         "question": "'Excuse me, how far is it from here?' asks about _____.",
-        "options": ["hướng đi", "khoảng cách", "thời gian", "giá cả"],
+        "options": [
+          "hướng đi",
+          "khoảng cách",
+          "thời gian",
+          "giá cả"
+        ],
         "correct": 1,
-        "explanation": "How far...? hỏi về khoảng cách."
+        "explanation": "How far...? hỏi về khoảng cách.",
+        "id": "anh9-unit-2-city-life-p7-communication-p-6"
       },
       {
         "type": "mcq",
         "question": "The more people use public transport, the _____ traffic jams there are.",
-        "options": ["more", "fewer", "worse", "less"],
+        "options": [
+          "more",
+          "fewer",
+          "worse",
+          "less"
+        ],
         "correct": 1,
-        "explanation": "fewer traffic jams = ít kẹt xe hơn."
+        "explanation": "fewer traffic jams = ít kẹt xe hơn.",
+        "id": "anh9-unit-2-city-life-p7-communication-p-7"
       },
       {
         "type": "mcq",
         "question": "In the speaking section, what solution is suggested for overcrowding?",
-        "options": ["build more houses in the city centre", "develop suburbs and improve infrastructure", "close the city", "increase public transport fares"],
+        "options": [
+          "build more houses in the city centre",
+          "develop suburbs and improve infrastructure",
+          "close the city",
+          "increase public transport fares"
+        ],
         "correct": 1,
-        "explanation": "Developing suburbs and improving infrastructure helps reduce overcrowding."
+        "explanation": "Developing suburbs and improving infrastructure helps reduce overcrowding.",
+        "id": "anh9-unit-2-city-life-p7-communication-p-8"
       },
       {
         "type": "mcq",
         "question": "The phrase 'next to' means _____.",
-        "options": ["bên cạnh", "đối diện", "phía trước", "phía sau"],
+        "options": [
+          "bên cạnh",
+          "đối diện",
+          "phía trước",
+          "phía sau"
+        ],
         "correct": 0,
-        "explanation": "next to = bên cạnh."
+        "explanation": "next to = bên cạnh.",
+        "id": "anh9-unit-2-city-life-p7-communication-p-9"
       },
       {
         "type": "mcq",
         "question": "When asked 'Is there a metro station near here?', you should _____.",
-        "options": ["say yes/no and give location", "walk away", "ask for money", "ignore the person"],
+        "options": [
+          "say yes/no and give location",
+          "walk away",
+          "ask for money",
+          "ignore the person"
+        ],
         "correct": 0,
-        "explanation": "You should answer yes/no and provide the location politely."
+        "explanation": "You should answer yes/no and provide the location politely.",
+        "id": "anh9-unit-2-city-life-p7-communication-p-10"
       },
       {
         "type": "matching",
@@ -128,7 +183,8 @@
             "right": "Nó đối diện công viên"
           }
         ],
-        "explanation": "Ghép đúng câu hỏi/chỉ đường với mục đích hoặc nghĩa tương ứng."
+        "explanation": "Ghép đúng câu hỏi/chỉ đường với mục đích hoặc nghĩa tương ứng.",
+        "id": "anh9-unit-2-city-life-p7-communication-p-11"
       }
     ],
     "exercises": [

@@ -29,7 +29,12 @@
         "id": "p7-ex2",
         "type": "mcq",
         "question": "Complete: 'When I see litter, I ______ it up.'",
-        "options": ["pick", "picks", "picking", "picked"],
+        "options": [
+          "pick",
+          "picks",
+          "picking",
+          "picked"
+        ],
         "correct": 0,
         "explanation": "When + S + V, S + V."
       },
@@ -50,7 +55,12 @@
         "id": "p7-ex4",
         "type": "mcq",
         "question": "Complete: 'Before you leave, ______ off the lights.'",
-        "options": ["turn", "turns", "turning", "turned"],
+        "options": [
+          "turn",
+          "turns",
+          "turning",
+          "turned"
+        ],
         "correct": 0,
         "explanation": "Before + S + V, V (mệnh đề chính)."
       },
@@ -58,7 +68,12 @@
         "id": "p7-ex5",
         "type": "mcq",
         "question": "Complete: 'After we finish, we can ______.'",
-        "options": ["recycle", "recycles", "recycling", "recycled"],
+        "options": [
+          "recycle",
+          "recycles",
+          "recycling",
+          "recycled"
+        ],
         "correct": 0,
         "explanation": "After + S + V, S + can + V."
       },
@@ -66,7 +81,12 @@
         "id": "p7-ex6",
         "type": "mcq",
         "question": "Complete: 'As soon as I ______ home, I will call you.'",
-        "options": ["get", "gets", "getting", "got"],
+        "options": [
+          "get",
+          "gets",
+          "getting",
+          "got"
+        ],
         "correct": 0,
         "explanation": "as soon as + S + V (hiện tại đơn)."
       },
@@ -74,7 +94,12 @@
         "id": "p7-ex7",
         "type": "mcq",
         "question": "Complete: 'I will wait until you ______.'",
-        "options": ["come", "comes", "coming", "came"],
+        "options": [
+          "come",
+          "comes",
+          "coming",
+          "came"
+        ],
         "correct": 0,
         "explanation": "until + S + V (hiện tại đơn)."
       },
@@ -82,7 +107,12 @@
         "id": "p7-ex8",
         "type": "mcq",
         "question": "Complete: 'We should protect the ______.'",
-        "options": ["environment", "pollution", "waste", "damage"],
+        "options": [
+          "environment",
+          "pollution",
+          "waste",
+          "damage"
+        ],
         "correct": 0,
         "explanation": "Chúng ta nên bảo vệ môi trường."
       },
@@ -90,7 +120,12 @@
         "id": "p7-ex9",
         "type": "mcq",
         "question": "Complete: 'When we plant trees, we ______ the air.'",
-        "options": ["clean", "cleans", "cleaning", "cleaned"],
+        "options": [
+          "clean",
+          "cleans",
+          "cleaning",
+          "cleaned"
+        ],
         "correct": 0,
         "explanation": "When + S + V, S + V."
       },
@@ -98,7 +133,12 @@
         "id": "p7-ex10",
         "type": "mcq",
         "question": "Complete: 'We should reduce ______.'",
-        "options": ["waste", "trees", "water", "energy"],
+        "options": [
+          "waste",
+          "trees",
+          "water",
+          "energy"
+        ],
         "correct": 0,
         "explanation": "Chúng ta nên giảm rác thải."
       },
@@ -132,10 +172,11 @@
       },
       {
         "id": "p7-ex15",
-        "type": "sa",
+        "type": "essay",
         "question_text": "Write a short paragraph (50-70 words) about environmental protection. Use at least 2 time clauses.",
         "answer_guide": "Sample Answer:\n\nEnvironmental protection is important for our future. When I see litter, I pick it up. Before I go shopping, I bring my own bags. After we finish using water, we should turn off the tap. When we plant trees, we clean the air. If everyone helps, we can protect our environment. Let's start today!\n\n(Word count: 55 words)\n\nKey features:\n✓ Clear introduction\n✓ Time clauses: When, Before, After\n✓ Good conclusion with call to action",
-        "explanation": "Bài viết cần sử dụng mệnh đề thời gian và lời kêu gọi hành động."
+        "explanation": "Bài viết cần sử dụng mệnh đề thời gian và lời kêu gọi hành động.",
+        "question": "Write a short paragraph (50-70 words) about environmental protection. Use at least 2 time clauses."
       }
     ]
   }

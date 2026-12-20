@@ -19,72 +19,132 @@
       {
         "type": "mcq",
         "question": "Which word has stress on the FIRST syllable?",
-        "options": ["priority", "counsellor", "optimistic", "nutrition"],
+        "options": [
+          "priority",
+          "counsellor",
+          "optimistic",
+          "nutrition"
+        ],
         "correct": 1,
-        "explanation": "'counsellor' has stress on the first syllable (/ˈkaʊnsələ/)."
+        "explanation": "'counsellor' has stress on the first syllable (/ˈkaʊnsələ/).",
+        "id": "anh9-unit-3-healthy-living-for-teens-p5-closer-look-1-p-1"
       },
       {
         "type": "mcq",
         "question": "Which word has stress on the THIRD syllable?",
-        "options": ["energetic", "priority", "physical", "workout"],
+        "options": [
+          "energetic",
+          "priority",
+          "physical",
+          "workout"
+        ],
         "correct": 0,
-        "explanation": "'energetic' (/ˌenəˈdʒetɪk/) has stress on the third syllable."
+        "explanation": "'energetic' (/ˌenəˈdʒetɪk/) has stress on the third syllable.",
+        "id": "anh9-unit-3-healthy-living-for-teens-p5-closer-look-1-p-2"
       },
       {
         "type": "mcq",
         "question": "Doing a 30-minute _____ every day keeps your body fit.",
-        "options": ["workout", "priority", "anxiety", "counsellor"],
+        "options": [
+          "workout",
+          "priority",
+          "anxiety",
+          "counsellor"
+        ],
         "correct": 0,
-        "explanation": "workout = buổi tập luyện."
+        "explanation": "workout = buổi tập luyện.",
+        "id": "anh9-unit-3-healthy-living-for-teens-p5-closer-look-1-p-3"
       },
       {
         "type": "mcq",
         "question": "Staying _____ helps you cope with difficulty and stress.",
-        "options": ["optimistic", "stressed", "tired", "anxious"],
+        "options": [
+          "optimistic",
+          "stressed",
+          "tired",
+          "anxious"
+        ],
         "correct": 0,
-        "explanation": "optimistic = giữ thái độ lạc quan."
+        "explanation": "optimistic = giữ thái độ lạc quan.",
+        "id": "anh9-unit-3-healthy-living-for-teens-p5-closer-look-1-p-4"
       },
       {
         "type": "mcq",
         "question": "Experiencing severe _____ can lead to mental exhaustion in teens.",
-        "options": ["anxiety", "workout", "priority", "counsellor"],
+        "options": [
+          "anxiety",
+          "workout",
+          "priority",
+          "counsellor"
+        ],
         "correct": 0,
-        "explanation": "anxiety = sự lo âu, mệt mỏi tinh thần."
+        "explanation": "anxiety = sự lo âu, mệt mỏi tinh thần.",
+        "id": "anh9-unit-3-healthy-living-for-teens-p5-closer-look-1-p-5"
       },
       {
         "type": "mcq",
         "question": "Eating a _____ diet provides all essential nutrients for growth.",
-        "options": ["well-balanced", "junk", "unhealthy", "fatty"],
+        "options": [
+          "well-balanced",
+          "junk",
+          "unhealthy",
+          "fatty"
+        ],
         "correct": 0,
-        "explanation": "well-balanced = cân bằng, đầy đủ chất."
+        "explanation": "well-balanced = cân bằng, đầy đủ chất.",
+        "id": "anh9-unit-3-healthy-living-for-teens-p5-closer-look-1-p-6"
       },
       {
         "type": "mcq",
         "question": "Health should be your number one _____ in life.",
-        "options": ["priority", "delay", "anxiety", "routine"],
+        "options": [
+          "priority",
+          "delay",
+          "anxiety",
+          "routine"
+        ],
         "correct": 0,
-        "explanation": "priority = sự ưu tiên hàng đầu."
+        "explanation": "priority = sự ưu tiên hàng đầu.",
+        "id": "anh9-unit-3-healthy-living-for-teens-p5-closer-look-1-p-7"
       },
       {
         "type": "mcq",
         "question": "Which word has stress on the SECOND syllable?",
-        "options": ["priority", "counsellor", "physical", "workout"],
+        "options": [
+          "priority",
+          "counsellor",
+          "physical",
+          "workout"
+        ],
         "correct": 0,
-        "explanation": "'priority' (/praɪˈɒrəti/) có trọng âm ở âm tiết thứ 2."
+        "explanation": "'priority' (/praɪˈɒrəti/) có trọng âm ở âm tiết thứ 2.",
+        "id": "anh9-unit-3-healthy-living-for-teens-p5-closer-look-1-p-8"
       },
       {
         "type": "mcq",
         "question": "You can seek help from a school _____ when feeling overwhelmed by schoolwork.",
-        "options": ["counsellor", "artisan", "electrician", "collector"],
+        "options": [
+          "counsellor",
+          "artisan",
+          "electrician",
+          "collector"
+        ],
         "correct": 0,
-        "explanation": "counsellor = người tư vấn tâm lý."
+        "explanation": "counsellor = người tư vấn tâm lý.",
+        "id": "anh9-unit-3-healthy-living-for-teens-p5-closer-look-1-p-9"
       },
       {
         "type": "mcq",
         "question": "Which word has the same stress pattern as 'physical' (stress on the 1st syllable)?",
-        "options": ["exercise", "priority", "nutrition", "optimistic"],
+        "options": [
+          "exercise",
+          "priority",
+          "nutrition",
+          "optimistic"
+        ],
         "correct": 0,
-        "explanation": "'exercise' (/ˈeksəsaɪz/) cũng có trọng âm ở âm tiết thứ 1 giống 'physical'."
+        "explanation": "'exercise' (/ˈeksəsaɪz/) cũng có trọng âm ở âm tiết thứ 1 giống 'physical'.",
+        "id": "anh9-unit-3-healthy-living-for-teens-p5-closer-look-1-p-10"
       }
     ],
     "exercises": [
@@ -92,7 +152,12 @@
         "id": "u3p5-mcq1",
         "type": "mcq",
         "question": "Which of the following words has the stress on the FIRST syllable?",
-        "options": ["counsellor", "priority", "optimistic", "nutrition"],
+        "options": [
+          "counsellor",
+          "priority",
+          "optimistic",
+          "nutrition"
+        ],
         "correct": 0,
         "explanation": "'counsellor' (/ˈkaʊnsələ/) có trọng âm rơi vào âm tiết đầu tiên."
       },
@@ -100,7 +165,12 @@
         "id": "u3p5-mcq2",
         "type": "mcq",
         "question": "Which word has stress on the THIRD syllable?",
-        "options": ["energetic", "counsellor", "priority", "physical"],
+        "options": [
+          "energetic",
+          "counsellor",
+          "priority",
+          "physical"
+        ],
         "correct": 0,
         "explanation": "'energetic' (/ˌenəˈdʒetɪk/) có trọng âm ở âm tiết thứ 3."
       },
@@ -108,7 +178,12 @@
         "id": "u3p5-mcq3",
         "type": "mcq",
         "question": "Experiencing constant _____ can lead to mental health problems in teenagers.",
-        "options": ["anxiety", "workout", "priority", "counsellor"],
+        "options": [
+          "anxiety",
+          "workout",
+          "priority",
+          "counsellor"
+        ],
         "correct": 0,
         "explanation": "anxiety = sự lo âu, lo lắng kéo dài."
       },
@@ -116,7 +191,12 @@
         "id": "u3p5-mcq4",
         "type": "mcq",
         "question": "Eating a _____ diet gives you enough nutrition for daily activities.",
-        "options": ["well-balanced", "fatty", "sugary", "junk"],
+        "options": [
+          "well-balanced",
+          "fatty",
+          "sugary",
+          "junk"
+        ],
         "correct": 0,
         "explanation": "well-balanced diet = khẩu phần ăn cân đối hợp lý."
       },
@@ -124,7 +204,12 @@
         "id": "u3p5-mcq5",
         "type": "mcq",
         "question": "A daily 30-minute _____ keeps your heart and lungs healthy.",
-        "options": ["workout", "priority", "counsellor", "delay"],
+        "options": [
+          "workout",
+          "priority",
+          "counsellor",
+          "delay"
+        ],
         "correct": 0,
         "explanation": "workout = bài tập rèn luyện thể lực."
       },
@@ -132,7 +217,12 @@
         "id": "u3p5-mcq6",
         "type": "mcq",
         "question": "Which word has a different stress pattern from 'physical'?",
-        "options": ["nutrition", "counsellor", "exercise", "suitable"],
+        "options": [
+          "nutrition",
+          "counsellor",
+          "exercise",
+          "suitable"
+        ],
         "correct": 0,
         "explanation": "'physical' (/ˈfɪzɪkl/) trọng âm 1; 'nutrition' (/njuːˈtrɪʃn/) trọng âm 2."
       },
@@ -141,11 +231,26 @@
         "type": "matching",
         "question": "Nối từ vựng (bên trái) với trọng âm tương ứng (bên phải):",
         "pairs": [
-          { "left": "counsellor", "right": "Trọng âm 1 (/ˈkaʊnsələ/)" },
-          { "left": "priority", "right": "Trọng âm 2 (/praɪˈɒrəti/)" },
-          { "left": "optimistic", "right": "Trọng âm 3 (/ˌɒptɪˈmɪstɪk/)" },
-          { "left": "physical", "right": "Trọng âm 1 (/ˈfɪzɪkl/)" },
-          { "left": "nutrition", "right": "Trọng âm 2 (/njuːˈtrɪʃn/)" }
+          {
+            "left": "counsellor",
+            "right": "Trọng âm 1 (/ˈkaʊnsələ/)"
+          },
+          {
+            "left": "priority",
+            "right": "Trọng âm 2 (/praɪˈɒrəti/)"
+          },
+          {
+            "left": "optimistic",
+            "right": "Trọng âm 3 (/ˌɒptɪˈmɪstɪk/)"
+          },
+          {
+            "left": "physical",
+            "right": "Trọng âm 1 (/ˈfɪzɪkl/)"
+          },
+          {
+            "left": "nutrition",
+            "right": "Trọng âm 2 (/njuːˈtrɪʃn/)"
+          }
         ],
         "explanation": "Ghép đúng từ với vị trí trọng âm chuẩn xác."
       },

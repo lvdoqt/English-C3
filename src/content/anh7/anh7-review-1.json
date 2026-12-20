@@ -123,7 +123,12 @@
             "id": "mcq1",
             "type": "mcq",
             "question": "She ______ stamps every week.",
-            "options": ["collect", "collects", "collecting", "collected"],
+            "options": [
+              "collect",
+              "collects",
+              "collecting",
+              "collected"
+            ],
             "correct": 1,
             "explanation": "She (ngôi thứ 3) + hiện tại đơn → collects."
           },
@@ -131,7 +136,12 @@
             "id": "mcq2",
             "type": "mcq",
             "question": "I like ______ books.",
-            "options": ["read", "reads", "reading", "to reading"],
+            "options": [
+              "read",
+              "reads",
+              "reading",
+              "to reading"
+            ],
             "correct": 2,
             "explanation": "Like + V-ing → reading."
           },
@@ -139,7 +149,12 @@
             "id": "mcq3",
             "type": "mcq",
             "question": "You should ______ every day.",
-            "options": ["exercise", "exercises", "exercising", "exercised"],
+            "options": [
+              "exercise",
+              "exercises",
+              "exercising",
+              "exercised"
+            ],
             "correct": 0,
             "explanation": "Should + V nguyên mẫu → exercise."
           },
@@ -147,7 +162,12 @@
             "id": "mcq4",
             "type": "mcq",
             "question": "I ______ homeless people last week.",
-            "options": ["help", "helps", "helping", "helped"],
+            "options": [
+              "help",
+              "helps",
+              "helping",
+              "helped"
+            ],
             "correct": 3,
             "explanation": "Last week → quá khứ đơn → helped."
           },
@@ -155,7 +175,12 @@
             "id": "mcq5",
             "type": "mcq",
             "question": "She ______ to the hospital yesterday.",
-            "options": ["go", "goes", "went", "going"],
+            "options": [
+              "go",
+              "goes",
+              "went",
+              "going"
+            ],
             "correct": 2,
             "explanation": "Yesterday → quá khứ, go → went."
           },
@@ -163,7 +188,12 @@
             "id": "mcq6",
             "type": "mcq",
             "question": "They enjoy ______ flowers.",
-            "options": ["arrange", "arranges", "arranging", "arranged"],
+            "options": [
+              "arrange",
+              "arranges",
+              "arranging",
+              "arranged"
+            ],
             "correct": 2,
             "explanation": "Enjoy + V-ing → arranging."
           },
@@ -171,7 +201,12 @@
             "id": "mcq7",
             "type": "mcq",
             "question": "You shouldn't ______ junk food.",
-            "options": ["eat", "eats", "eating", "ate"],
+            "options": [
+              "eat",
+              "eats",
+              "eating",
+              "ate"
+            ],
             "correct": 0,
             "explanation": "Shouldn't + V nguyên mẫu → eat."
           },
@@ -179,7 +214,12 @@
             "id": "mcq8",
             "type": "mcq",
             "question": "We ______ books to children last month.",
-            "options": ["donate", "donates", "donating", "donated"],
+            "options": [
+              "donate",
+              "donates",
+              "donating",
+              "donated"
+            ],
             "correct": 3,
             "explanation": "Last month → quá khứ đơn → donated."
           },
@@ -187,7 +227,12 @@
             "id": "mcq9",
             "type": "mcq",
             "question": "He ______ painting.",
-            "options": ["love", "loves", "loving", "loved"],
+            "options": [
+              "love",
+              "loves",
+              "loving",
+              "loved"
+            ],
             "correct": 1,
             "explanation": "He (ngôi thứ 3) + hiện tại đơn → loves."
           },
@@ -195,7 +240,12 @@
             "id": "mcq10",
             "type": "mcq",
             "question": "______ you volunteer yesterday?",
-            "options": ["Do", "Does", "Did", "Are"],
+            "options": [
+              "Do",
+              "Does",
+              "Did",
+              "Are"
+            ],
             "correct": 2,
             "explanation": "Yesterday → quá khứ → Did."
           },
@@ -203,7 +253,12 @@
             "id": "mcq11",
             "type": "mcq",
             "question": "I ______ every morning.",
-            "options": ["jog", "jogs", "jogging", "jogged"],
+            "options": [
+              "jog",
+              "jogs",
+              "jogging",
+              "jogged"
+            ],
             "correct": 0,
             "explanation": "I + hiện tại đơn → jog."
           },
@@ -211,7 +266,12 @@
             "id": "mcq12",
             "type": "mcq",
             "question": "She ______ vegetables every day.",
-            "options": ["eat", "eats", "eating", "ate"],
+            "options": [
+              "eat",
+              "eats",
+              "eating",
+              "ate"
+            ],
             "correct": 1,
             "explanation": "She (ngôi thứ 3) + hiện tại đơn → eats."
           },
@@ -219,7 +279,12 @@
             "id": "mcq13",
             "type": "mcq",
             "question": "We ______ the park yesterday.",
-            "options": ["clean up", "cleans up", "cleaning up", "cleaned up"],
+            "options": [
+              "clean up",
+              "cleans up",
+              "cleaning up",
+              "cleaned up"
+            ],
             "correct": 3,
             "explanation": "Yesterday → quá khứ đơn → cleaned up."
           },
@@ -227,7 +292,12 @@
             "id": "mcq14",
             "type": "mcq",
             "question": "They prefer ______ to watching TV.",
-            "options": ["read", "reads", "reading", "to reading"],
+            "options": [
+              "read",
+              "reads",
+              "reading",
+              "to reading"
+            ],
             "correct": 2,
             "explanation": "Prefer + V-ing → reading."
           },
@@ -235,7 +305,12 @@
             "id": "mcq15",
             "type": "mcq",
             "question": "______ is good for health.",
-            "options": ["Exercise", "Exercises", "Exercising", "Exercised"],
+            "options": [
+              "Exercise",
+              "Exercises",
+              "Exercising",
+              "Exercised"
+            ],
             "correct": 2,
             "explanation": "Chủ ngữ là V-ing → Exercising."
           },
@@ -243,7 +318,12 @@
             "id": "mcq16",
             "type": "mcq",
             "question": "I ______ volunteer last week.",
-            "options": ["don't", "didn't", "doesn't", "wasn't"],
+            "options": [
+              "don't",
+              "didn't",
+              "doesn't",
+              "wasn't"
+            ],
             "correct": 1,
             "explanation": "Last week → quá khứ → didn't."
           },
@@ -251,7 +331,12 @@
             "id": "mcq17",
             "type": "mcq",
             "question": "She hates ______ up late.",
-            "options": ["stay", "stays", "staying", "stayed"],
+            "options": [
+              "stay",
+              "stays",
+              "staying",
+              "stayed"
+            ],
             "correct": 2,
             "explanation": "Hate + V-ing → staying."
           },
@@ -259,7 +344,12 @@
             "id": "mcq18",
             "type": "mcq",
             "question": "We ______ trees last month.",
-            "options": ["plant", "plants", "planting", "planted"],
+            "options": [
+              "plant",
+              "plants",
+              "planting",
+              "planted"
+            ],
             "correct": 3,
             "explanation": "Last month → quá khứ đơn → planted."
           },
@@ -267,7 +357,12 @@
             "id": "mcq19",
             "type": "mcq",
             "question": "He ______ models in his free time.",
-            "options": ["build", "builds", "building", "built"],
+            "options": [
+              "build",
+              "builds",
+              "building",
+              "built"
+            ],
             "correct": 1,
             "explanation": "He (ngôi thứ 3) + hiện tại đơn → builds."
           },
@@ -275,69 +370,94 @@
             "id": "mcq20",
             "type": "mcq",
             "question": "______ they donate books?",
-            "options": ["Do", "Does", "Did", "Are"],
+            "options": [
+              "Do",
+              "Does",
+              "Did",
+              "Are"
+            ],
             "correct": 2,
             "explanation": "Ngữ cảnh quá khứ → Did."
           },
           {
             "id": "tf1",
-            "type": "true-false",
+            "type": "mcq",
             "question": "Mai's favourite hobby is reading books.",
-            "correct": false,
+            "options": [
+              "True (Đúng)",
+              "False (Sai)"
+            ],
+            "correct": 1,
             "explanation": "Sai. Bài đọc nói 'My favourite hobby is cycling'."
           },
           {
             "id": "tf2",
-            "type": "true-false",
+            "type": "mcq",
             "question": "Mai exercises for 30 minutes every day.",
-            "correct": true,
+            "options": [
+              "True (Đúng)",
+              "False (Sai)"
+            ],
+            "correct": 0,
             "explanation": "Đúng. Bài đọc nói 'Every day, I exercise for 30 minutes'."
           },
           {
             "id": "tf3",
-            "type": "true-false",
+            "type": "mcq",
             "question": "The class volunteered at a hospital.",
-            "correct": false,
+            "options": [
+              "True (Đúng)",
+              "False (Sai)"
+            ],
+            "correct": 1,
             "explanation": "Sai. Bài đọc nói 'We volunteered at a local nursing home'."
           },
           {
             "id": "tf4",
-            "type": "true-false",
+            "type": "mcq",
             "question": "The students planted flowers in the garden.",
-            "correct": true,
+            "options": [
+              "True (Đúng)",
+              "False (Sai)"
+            ],
+            "correct": 0,
             "explanation": "Đúng. Bài đọc nói 'we cleaned up the garden and planted some flowers'."
           },
           {
             "id": "tf5",
-            "type": "true-false",
+            "type": "mcq",
             "question": "Mai started gardening last year.",
-            "correct": false,
+            "options": [
+              "True (Đúng)",
+              "False (Sai)"
+            ],
+            "correct": 1,
             "explanation": "Sai. Bài đọc nói 'Last month, I started a new hobby - gardening'."
           },
           {
             "id": "short1",
-            "type": "short-answer",
+            "type": "sa",
             "question": "What is Mai's favourite hobby?",
             "answer": "Cycling",
             "explanation": "Bài đọc nói 'My favourite hobby is cycling'."
           },
           {
             "id": "short2",
-            "type": "short-answer",
+            "type": "sa",
             "question": "How many hours does Mai sleep every night?",
             "answer": "8 hours",
             "explanation": "Bài đọc nói 'I get 8 hours of sleep every night'."
           },
           {
             "id": "short3",
-            "type": "short-answer",
+            "type": "sa",
             "question": "Where did the class volunteer?",
             "answer": "At a local nursing home",
             "explanation": "Bài đọc nói 'We volunteered at a local nursing home'."
           },
           {
             "id": "short4",
-            "type": "short-answer",
+            "type": "sa",
             "question": "What did the students donate?",
             "answer": "Books and clothes",
             "explanation": "Bài đọc nói 'we donated some books and clothes'."

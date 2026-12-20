@@ -15,16 +15,28 @@
       {
         "type": "mcq",
         "question": "A _____ consists of only parents and their children.",
-        "options": ["nuclear family", "extended family", "large community", "village council"],
+        "options": [
+          "nuclear family",
+          "extended family",
+          "large community",
+          "village council"
+        ],
         "correct": 0,
-        "explanation": "nuclear family = gia đình hạt nhân (chỉ gồm bố mẹ và con cái)."
+        "explanation": "nuclear family = gia đình hạt nhân (chỉ gồm bố mẹ và con cái).",
+        "id": "anh9-unit-6-vietnamese-lifestyles-then-and-now-p2-vocab-practice-p-1"
       },
       {
         "type": "mcq",
         "question": "Understanding different views between parents and teens helps bridge the _____.",
-        "options": ["generation gap", "physical health", "counsellor", "eco-tour"],
+        "options": [
+          "generation gap",
+          "physical health",
+          "counsellor",
+          "eco-tour"
+        ],
         "correct": 0,
-        "explanation": "generation gap = khoảng cách thế hệ."
+        "explanation": "generation gap = khoảng cách thế hệ.",
+        "id": "anh9-unit-6-vietnamese-lifestyles-then-and-now-p2-vocab-practice-p-2"
       }
     ]
   }

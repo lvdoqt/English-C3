@@ -27,72 +27,132 @@
       {
         "type": "mcq",
         "question": "Which word means 'nhà chọc trời'?",
-        "options": ["skyscraper", "shopping mall", "metro", "suburb"],
+        "options": [
+          "skyscraper",
+          "shopping mall",
+          "metro",
+          "suburb"
+        ],
         "correct": 0,
-        "explanation": "skyscraper = nhà chọc trời."
+        "explanation": "skyscraper = nhà chọc trời.",
+        "id": "anh9-unit-2-city-life-p1-vocabulary-p-1"
       },
       {
         "type": "mcq",
         "question": "A _____ is an underground train system in a city.",
-        "options": ["skyscraper", "metro", "shopping mall", "highway"],
+        "options": [
+          "skyscraper",
+          "metro",
+          "shopping mall",
+          "highway"
+        ],
         "correct": 1,
-        "explanation": "metro / subway = tàu điện ngầm."
+        "explanation": "metro / subway = tàu điện ngầm.",
+        "id": "anh9-unit-2-city-life-p1-vocabulary-p-2"
       },
       {
         "type": "mcq",
         "question": "What does 'traffic jam' mean?",
-        "options": ["kẹt xe", "ô nhiễm", "nhà chọc trời", "thuận tiện"],
+        "options": [
+          "kẹt xe",
+          "ô nhiễm",
+          "nhà chọc trời",
+          "thuận tiện"
+        ],
         "correct": 0,
-        "explanation": "traffic jam = kẹt xe."
+        "explanation": "traffic jam = kẹt xe.",
+        "id": "anh9-unit-2-city-life-p1-vocabulary-p-3"
       },
       {
         "type": "mcq",
         "question": "The word 'convenient' means _____.",
-        "options": ["thuận tiện", "hiện đại", "đông đúc", "ồn ào"],
+        "options": [
+          "thuận tiện",
+          "hiện đại",
+          "đông đúc",
+          "ồn ào"
+        ],
         "correct": 0,
-        "explanation": "convenient = thuận tiện."
+        "explanation": "convenient = thuận tiện.",
+        "id": "anh9-unit-2-city-life-p1-vocabulary-p-4"
       },
       {
         "type": "mcq",
         "question": "Which is a city problem?",
-        "options": ["job opportunities", "good education", "air pollution", "modern facilities"],
+        "options": [
+          "job opportunities",
+          "good education",
+          "air pollution",
+          "modern facilities"
+        ],
         "correct": 2,
-        "explanation": "Air pollution (ô nhiễm không khí) is a city problem."
+        "explanation": "Air pollution (ô nhiễm không khí) is a city problem.",
+        "id": "anh9-unit-2-city-life-p1-vocabulary-p-5"
       },
       {
         "type": "mcq",
         "question": "The phrasal verb 'get around' means _____.",
-        "options": ["đi lại", "lớn lên", "quay lại", "tiếp tục"],
+        "options": [
+          "đi lại",
+          "lớn lên",
+          "quay lại",
+          "tiếp tục"
+        ],
         "correct": 0,
-        "explanation": "get around = đi lại, di chuyển."
+        "explanation": "get around = đi lại, di chuyển.",
+        "id": "anh9-unit-2-city-life-p1-vocabulary-p-6"
       },
       {
         "type": "mcq",
         "question": "Which word means 'cơ hội việc làm'?",
-        "options": ["entertainment", "job opportunities", "healthcare", "infrastructure"],
+        "options": [
+          "entertainment",
+          "job opportunities",
+          "healthcare",
+          "infrastructure"
+        ],
         "correct": 1,
-        "explanation": "job opportunities = cơ hội việc làm."
+        "explanation": "job opportunities = cơ hội việc làm.",
+        "id": "anh9-unit-2-city-life-p1-vocabulary-p-7"
       },
       {
         "type": "mcq",
         "question": "What does 'overcrowding' mean?",
-        "options": ["quá đông đúc", "ô nhiễm tiếng ồn", "chi phí cao", "tội phạm"],
+        "options": [
+          "quá đông đúc",
+          "ô nhiễm tiếng ồn",
+          "chi phí cao",
+          "tội phạm"
+        ],
         "correct": 0,
-        "explanation": "overcrowding = quá đông đúc."
+        "explanation": "overcrowding = quá đông đúc.",
+        "id": "anh9-unit-2-city-life-p1-vocabulary-p-8"
       },
       {
         "type": "mcq",
         "question": "The phrase 'keep up with' means _____.",
-        "options": ["theo kịp", "giải quyết", "cất cánh", "thành lập"],
+        "options": [
+          "theo kịp",
+          "giải quyết",
+          "cất cánh",
+          "thành lập"
+        ],
         "correct": 0,
-        "explanation": "keep up with = theo kịp."
+        "explanation": "keep up with = theo kịp.",
+        "id": "anh9-unit-2-city-life-p1-vocabulary-p-9"
       },
       {
         "type": "mcq",
         "question": "Which is an advantage of city life?",
-        "options": ["traffic jams", "noise pollution", "good healthcare", "overcrowding"],
+        "options": [
+          "traffic jams",
+          "noise pollution",
+          "good healthcare",
+          "overcrowding"
+        ],
         "correct": 2,
-        "explanation": "Good healthcare service is an advantage of city life."
+        "explanation": "Good healthcare service is an advantage of city life.",
+        "id": "anh9-unit-2-city-life-p1-vocabulary-p-10"
       },
       {
         "type": "matching",
@@ -131,7 +191,8 @@
             "right": "job opportunities"
           }
         ],
-        "explanation": "Ghép đúng nghĩa giữa từ vựng tiếng Anh về city life và nghĩa tiếng Việt."
+        "explanation": "Ghép đúng nghĩa giữa từ vựng tiếng Anh về city life và nghĩa tiếng Việt.",
+        "id": "anh9-unit-2-city-life-p1-vocabulary-p-11"
       }
     ],
     "exercises": [

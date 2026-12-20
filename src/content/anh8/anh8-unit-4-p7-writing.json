@@ -29,7 +29,12 @@
         "id": "p7-ex2",
         "type": "mcq",
         "question": "Complete: 'They are famous ______ their colorful costumes.'",
-        "options": ["at", "in", "for", "on"],
+        "options": [
+          "at",
+          "in",
+          "for",
+          "on"
+        ],
         "correct": 2,
         "explanation": "be famous for."
       },
@@ -50,7 +55,12 @@
         "id": "p7-ex4",
         "type": "mcq",
         "question": "Complete: 'They celebrate many ______ every year.'",
-        "options": ["festivals", "schools", "hospitals", "offices"],
+        "options": [
+          "festivals",
+          "schools",
+          "hospitals",
+          "offices"
+        ],
         "correct": 0,
         "explanation": "Họ tổ chức nhiều lễ hội mỗi năm."
       },
@@ -71,7 +81,12 @@
         "id": "p7-ex6",
         "type": "mcq",
         "question": "Complete: 'The Kinh is the ______ ethnic group.'",
-        "options": ["small", "large", "largest", "smallest"],
+        "options": [
+          "small",
+          "large",
+          "largest",
+          "smallest"
+        ],
         "correct": 2,
         "explanation": "Người Kinh là dân tộc lớn nhất."
       },
@@ -79,7 +94,12 @@
         "id": "p7-ex7",
         "type": "mcq",
         "question": "Complete: 'They worship their ______.'",
-        "options": ["enemies", "ancestors", "animals", "plants"],
+        "options": [
+          "enemies",
+          "ancestors",
+          "animals",
+          "plants"
+        ],
         "correct": 1,
         "explanation": "Họ thờ cúng tổ tiên."
       },
@@ -87,7 +107,12 @@
         "id": "p7-ex8",
         "type": "mcq",
         "question": "Complete: 'They live ______ the mountains.'",
-        "options": ["in", "on", "at", "for"],
+        "options": [
+          "in",
+          "on",
+          "at",
+          "for"
+        ],
         "correct": 0,
         "explanation": "'in' (trong) dùng với vùng miền."
       },
@@ -95,7 +120,12 @@
         "id": "p7-ex9",
         "type": "mcq",
         "question": "Which transition word shows addition?",
-        "options": ["but", "so", "and", "or"],
+        "options": [
+          "but",
+          "so",
+          "and",
+          "or"
+        ],
         "correct": 2,
         "explanation": "'and' (và) dùng để thêm thông tin."
       },
@@ -103,7 +133,12 @@
         "id": "p7-ex10",
         "type": "mcq",
         "question": "Complete: '______ culture is unique and special.'",
-        "options": ["They", "Their", "Them", "Theirs"],
+        "options": [
+          "They",
+          "Their",
+          "Them",
+          "Theirs"
+        ],
         "correct": 1,
         "explanation": "Their culture (văn hóa của họ)."
       },
@@ -137,10 +172,11 @@
       },
       {
         "id": "p7-ex15",
-        "type": "sa",
+        "type": "essay",
         "question_text": "Write a short paragraph (50-70 words) about an ethnic group in Vietnam. Include where they live, what they wear, and what they do.",
         "answer_guide": "Sample Answer:\n\nThe Tay people are one of 54 ethnic groups in Vietnam. They live in the mountains and highlands. They wear traditional costumes and live in stilt houses. The women weave beautiful cloth. They celebrate many festivals every year. During festivals, they play gongs and dance. They also worship their ancestors. Their culture is an important part of Vietnam's heritage.\n\n(Word count: 62 words)\n\nKey features:\n✓ Clear introduction\n✓ Descriptions of where they live\n✓ What they wear\n✓ What they do\n✓ Good conclusion",
-        "explanation": "Bài viết cần mô tả rõ dân tộc, nơi sống, trang phục, và hoạt động."
+        "explanation": "Bài viết cần mô tả rõ dân tộc, nơi sống, trang phục, và hoạt động.",
+        "question": "Write a short paragraph (50-70 words) about an ethnic group in Vietnam. Include where they live, what they wear, and what they do."
       }
     ]
   }

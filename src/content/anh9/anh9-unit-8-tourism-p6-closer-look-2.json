@@ -15,16 +15,28 @@
       {
         "type": "mcq",
         "question": "This is the tour guide _____ led us through the national park.",
-        "options": ["who", "which", "where", "whose"],
+        "options": [
+          "who",
+          "which",
+          "where",
+          "whose"
+        ],
         "correct": 0,
-        "explanation": "who thay cho người (the tour guide)."
+        "explanation": "who thay cho người (the tour guide).",
+        "id": "anh9-unit-8-tourism-p6-closer-look-2-p-1"
       },
       {
         "type": "mcq",
         "question": "Do you remember the day _____ we visited Ha Long Bay?",
-        "options": ["when", "where", "who", "whose"],
+        "options": [
+          "when",
+          "where",
+          "who",
+          "whose"
+        ],
         "correct": 0,
-        "explanation": "when thay cho thời gian (the day)."
+        "explanation": "when thay cho thời gian (the day).",
+        "id": "anh9-unit-8-tourism-p6-closer-look-2-p-2"
       }
     ]
   }

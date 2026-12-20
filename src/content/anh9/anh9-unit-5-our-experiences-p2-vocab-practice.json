@@ -15,16 +15,28 @@
       {
         "type": "mcq",
         "question": "Overcoming fear of heights was a major _____ in her life.",
-        "options": ["accomplishment", "priority", "counsellor", "delay"],
+        "options": [
+          "accomplishment",
+          "priority",
+          "counsellor",
+          "delay"
+        ],
         "correct": 0,
-        "explanation": "accomplishment = thành tựu."
+        "explanation": "accomplishment = thành tựu.",
+        "id": "anh9-unit-5-our-experiences-p2-vocab-practice-p-1"
       },
       {
         "type": "mcq",
         "question": "The Ha Long Bay cruise was an _____ journey for all of us.",
-        "options": ["unforgettable", "anxious", "bare", "stressed"],
+        "options": [
+          "unforgettable",
+          "anxious",
+          "bare",
+          "stressed"
+        ],
         "correct": 0,
-        "explanation": "unforgettable = không thể nào quên."
+        "explanation": "unforgettable = không thể nào quên.",
+        "id": "anh9-unit-5-our-experiences-p2-vocab-practice-p-2"
       }
     ]
   }

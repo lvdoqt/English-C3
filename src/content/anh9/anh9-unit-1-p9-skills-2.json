@@ -23,77 +23,138 @@
       {
         "type": "mcq",
         "question": "Mr. Nam is a _____ in the community.",
-        "options": ["police officer", "garbage collector", "firefighter", "postman"],
+        "options": [
+          "police officer",
+          "garbage collector",
+          "firefighter",
+          "postman"
+        ],
         "correct": 1,
-        "explanation": "Mr. Nam is a garbage collector."
+        "explanation": "Mr. Nam is a garbage collector.",
+        "id": "anh9-unit-1-p9-skills-2-p-1"
       },
       {
         "type": "mcq",
         "question": "How long has Mr. Nam worked for the local environment service?",
-        "options": ["5 years", "10 years", "15 years", "20 years"],
+        "options": [
+          "5 years",
+          "10 years",
+          "15 years",
+          "20 years"
+        ],
         "correct": 2,
-        "explanation": "He has worked there for 15 years."
+        "explanation": "He has worked there for 15 years.",
+        "id": "anh9-unit-1-p9-skills-2-p-2"
       },
       {
         "type": "mcq",
         "question": "What time does Mr. Nam start his work every morning?",
-        "options": ["4 o'clock", "5 o'clock", "6 o'clock", "7 o'clock"],
+        "options": [
+          "4 o'clock",
+          "5 o'clock",
+          "6 o'clock",
+          "7 o'clock"
+        ],
         "correct": 1,
-        "explanation": "He starts his work at 5 o'clock every morning."
+        "explanation": "He starts his work at 5 o'clock every morning.",
+        "id": "anh9-unit-1-p9-skills-2-p-3"
       },
       {
         "type": "mcq",
         "question": "Why do people in the neighbourhood love Mr. Nam?",
-        "options": ["He is rich.", "He is friendly and helpful.", "He is famous.", "He is young."],
+        "options": [
+          "He is rich.",
+          "He is friendly and helpful.",
+          "He is famous.",
+          "He is young."
+        ],
         "correct": 1,
-        "explanation": "People love Mr. Nam because he is very friendly and helpful."
+        "explanation": "People love Mr. Nam because he is very friendly and helpful.",
+        "id": "anh9-unit-1-p9-skills-2-p-4"
       },
       {
         "type": "mcq",
         "question": "Mr. Nam also reminds children to _____.",
-        "options": ["study hard", "sort rubbish correctly", "play safely", "go to school"],
+        "options": [
+          "study hard",
+          "sort rubbish correctly",
+          "play safely",
+          "go to school"
+        ],
         "correct": 1,
-        "explanation": "He reminds children to sort rubbish correctly."
+        "explanation": "He reminds children to sort rubbish correctly.",
+        "id": "anh9-unit-1-p9-skills-2-p-5"
       },
       {
         "type": "mcq",
         "question": "Why is Mr. Nam proud of his job?",
-        "options": ["He earns a lot of money.", "He helps keep the community clean and beautiful.", "He works alone.", "He has a uniform."],
+        "options": [
+          "He earns a lot of money.",
+          "He helps keep the community clean and beautiful.",
+          "He works alone.",
+          "He has a uniform."
+        ],
         "correct": 1,
-        "explanation": "He is proud because he helps keep the community clean and beautiful."
+        "explanation": "He is proud because he helps keep the community clean and beautiful.",
+        "id": "anh9-unit-1-p9-skills-2-p-6"
       },
       {
         "type": "mcq",
         "question": "According to the writing structure, a paragraph should start with _____.",
-        "options": ["a concluding sentence", "a topic sentence", "a question", "an example"],
+        "options": [
+          "a concluding sentence",
+          "a topic sentence",
+          "a question",
+          "an example"
+        ],
         "correct": 1,
-        "explanation": "A paragraph should start with a topic sentence that introduces the main idea."
+        "explanation": "A paragraph should start with a topic sentence that introduces the main idea.",
+        "id": "anh9-unit-1-p9-skills-2-p-7"
       },
       {
         "type": "mcq",
         "question": "The sample paragraph is about _____.",
-        "options": ["a teacher", "a nurse", "a police officer", "a firefighter"],
+        "options": [
+          "a teacher",
+          "a nurse",
+          "a police officer",
+          "a firefighter"
+        ],
         "correct": 1,
-        "explanation": "The sample paragraph is about 'my aunt Lan' who is a nurse."
+        "explanation": "The sample paragraph is about 'my aunt Lan' who is a nurse.",
+        "id": "anh9-unit-1-p9-skills-2-p-8"
       },
       {
         "type": "mcq",
         "question": "Where does Mr. Nam take the rubbish?",
-        "options": ["to the landfill", "to the recycling centre", "to the river", "to the dump"],
+        "options": [
+          "to the landfill",
+          "to the recycling centre",
+          "to the river",
+          "to the dump"
+        ],
         "correct": 1,
-        "explanation": "He takes it to the recycling centre."
+        "explanation": "He takes it to the recycling centre.",
+        "id": "anh9-unit-1-p9-skills-2-p-9"
       },
       {
         "type": "mcq",
         "question": "The listening passage says Mr. Nam always does his job _____.",
-        "options": ["quickly and quietly", "carefully and happily", "slowly and sadly", "loudly and angrily"],
+        "options": [
+          "quickly and quietly",
+          "carefully and happily",
+          "slowly and sadly",
+          "loudly and angrily"
+        ],
         "correct": 1,
-        "explanation": "He always does his job carefully and happily."
+        "explanation": "He always does his job carefully and happily.",
+        "id": "anh9-unit-1-p9-skills-2-p-10"
       },
       {
         "type": "reading",
         "title": "A community helper",
-        "text": "Mr. Nam is a garbage collector in our community. He has worked for the local environment service for 15 years. Every morning at 5 o'clock, he starts his work. He collects rubbish from different streets and takes it to the recycling centre. He always does his job carefully and happily.\nPeople in the neighbourhood love Mr. Nam because he is very friendly and helpful. Sometimes, he helps elderly people carry heavy bins to the street. He also reminds children to sort rubbish correctly.\nMr. Nam says he is proud of his job because he helps keep the community clean and beautiful."
+        "text": "Mr. Nam is a garbage collector in our community. He has worked for the local environment service for 15 years. Every morning at 5 o'clock, he starts his work. He collects rubbish from different streets and takes it to the recycling centre. He always does his job carefully and happily.\nPeople in the neighbourhood love Mr. Nam because he is very friendly and helpful. Sometimes, he helps elderly people carry heavy bins to the street. He also reminds children to sort rubbish correctly.\nMr. Nam says he is proud of his job because he helps keep the community clean and beautiful.",
+        "id": "anh9-unit-1-p9-skills-2-p-11"
       },
       {
         "type": "matching",
@@ -120,7 +181,8 @@
             "right": "5 o'clock every morning"
           }
         ],
-        "explanation": "Ghép đúng cấu trúc đoạn văn với nội dung tương ứng."
+        "explanation": "Ghép đúng cấu trúc đoạn văn với nội dung tương ứng.",
+        "id": "anh9-unit-1-p9-skills-2-p-12"
       }
     ],
     "exercises": [

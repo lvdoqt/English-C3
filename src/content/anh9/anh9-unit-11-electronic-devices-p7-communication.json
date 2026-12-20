@@ -15,145 +15,170 @@
       {
         "type": "reading",
         "title": "Reading Comprehension Task",
-        "text": "Electronic devices such as laptops, tablets, and smartphones have transformed education. Today, lessons are interactive and personalized learning applications powered by Artificial Intelligence (AI) are used worldwide. Students can access online libraries, submit assignments digitally, and attend virtual classrooms from anywhere. However, experts remind students that screen time should be managed properly to prevent eye strain and maintain physical health."
+        "text": "Electronic devices such as laptops, tablets, and smartphones have transformed education. Today, lessons are interactive and personalized learning applications powered by Artificial Intelligence (AI) are used worldwide. Students can access online libraries, submit assignments digitally, and attend virtual classrooms from anywhere. However, experts remind students that screen time should be managed properly to prevent eye strain and maintain physical health.",
+        "id": "anh9-unit-11-electronic-devices-p7-communication-p-1"
       },
       {
-        "q": "A software program designed for mobile phones is an _____.",
-        "opts": [
+        "type": "mcq",
+        "question": "A software program designed for mobile phones is an _____.",
+        "options": [
           "application",
           "accent",
           "itinerary",
           "habitat"
         ],
-        "c": 0,
-        "exp": "application (app) = ứng dụng."
+        "correct": 0,
+        "explanation": "application (app) = ứng dụng.",
+        "id": "anh9-unit-11-electronic-devices-p7-communication-p-2"
       },
       {
-        "q": "Smartphones _____ by millions of people every day.",
-        "opts": [
+        "type": "mcq",
+        "question": "Smartphones _____ by millions of people every day.",
+        "options": [
           "are used",
           "use",
           "were using",
           "used"
         ],
-        "c": 0,
-        "exp": "Thì Hiện tại đơn bị động: 'are used'."
+        "correct": 0,
+        "explanation": "Thì Hiện tại đơn bị động: 'are used'.",
+        "id": "anh9-unit-11-electronic-devices-p7-communication-p-3"
       },
       {
-        "q": "Artificial _____ (AI) helps robots perform complex tasks.",
-        "opts": [
+        "type": "mcq",
+        "question": "Artificial _____ (AI) helps robots perform complex tasks.",
+        "options": [
           "Intelligence",
           "Accent",
           "Glacier",
           "Priority"
         ],
-        "c": 0,
-        "exp": "Artificial Intelligence = trí tuệ nhân tạo."
+        "correct": 0,
+        "explanation": "Artificial Intelligence = trí tuệ nhân tạo.",
+        "id": "anh9-unit-11-electronic-devices-p7-communication-p-4"
       },
       {
-        "q": "The new laptop model _____ last month in Hanoi.",
-        "opts": [
+        "type": "mcq",
+        "question": "The new laptop model _____ last month in Hanoi.",
+        "options": [
           "was launched",
           "launched",
           "is launching",
           "was launching"
         ],
-        "c": 0,
-        "exp": "Thì Quá khứ đơn bị động: 'was launched'."
+        "correct": 0,
+        "explanation": "Thì Quá khứ đơn bị động: 'was launched'.",
+        "id": "anh9-unit-11-electronic-devices-p7-communication-p-5"
       },
       {
-        "q": "You should _____ the battery before going on a long journey.",
-        "opts": [
+        "type": "mcq",
+        "question": "You should _____ the battery before going on a long journey.",
+        "options": [
           "recharge",
           "destroy",
           "skip",
           "delay"
         ],
-        "c": 0,
-        "exp": "recharge = sạc lại pin."
+        "correct": 0,
+        "explanation": "recharge = sạc lại pin.",
+        "id": "anh9-unit-11-electronic-devices-p7-communication-p-6"
       },
       {
-        "q": "This smart watch can _____ your heart rate during workouts.",
-        "opts": [
+        "type": "mcq",
+        "question": "This smart watch can _____ your heart rate during workouts.",
+        "options": [
           "monitor",
           "delay",
           "skip",
           "bare"
         ],
-        "c": 0,
-        "exp": "monitor = theo dõi."
+        "correct": 0,
+        "explanation": "monitor = theo dõi.",
+        "id": "anh9-unit-11-electronic-devices-p7-communication-p-7"
       },
       {
-        "q": "Many new technological devices _____ next year.",
-        "opts": [
+        "type": "mcq",
+        "question": "Many new technological devices _____ next year.",
+        "options": [
           "will be invented",
           "invent",
           "invented",
           "are inventing"
         ],
-        "c": 0,
-        "exp": "Tương lai đơn bị động: 'will be invented'."
+        "correct": 0,
+        "explanation": "Tương lai đơn bị động: 'will be invented'.",
+        "id": "anh9-unit-11-electronic-devices-p7-communication-p-8"
       },
       {
-        "q": "Which feature allows you to unlock your phone using your face?",
-        "opts": [
+        "type": "mcq",
+        "question": "Which feature allows you to unlock your phone using your face?",
+        "options": [
           "face recognition",
           "bare feet",
           "thatched house",
           "counsellor"
         ],
-        "c": 0,
-        "exp": "face recognition = nhận diện khuôn mặt."
+        "correct": 0,
+        "explanation": "face recognition = nhận diện khuôn mặt.",
+        "id": "anh9-unit-11-electronic-devices-p7-communication-p-9"
       },
       {
-        "q": "These exercises _____ by all students before 5 p.m.",
-        "opts": [
+        "type": "mcq",
+        "question": "These exercises _____ by all students before 5 p.m.",
+        "options": [
           "must be completed",
           "must complete",
           "completed",
           "complete"
         ],
-        "c": 0,
-        "exp": "Động từ khuyết thiếu bị động: 'must be completed'."
+        "correct": 0,
+        "explanation": "Động từ khuyết thiếu bị động: 'must be completed'.",
+        "id": "anh9-unit-11-electronic-devices-p7-communication-p-10"
       },
       {
-        "q": "The touch screen is very responsive and easy to _____.",
-        "opts": [
+        "type": "mcq",
+        "question": "The touch screen is very responsive and easy to _____.",
+        "options": [
           "operate",
           "delay",
           "skip",
           "anxious"
         ],
-        "c": 0,
-        "exp": "operate = thao tác, vận hành."
+        "correct": 0,
+        "explanation": "operate = thao tác, vận hành.",
+        "id": "anh9-unit-11-electronic-devices-p7-communication-p-11"
       },
       {
-        "q": "Which of the following are electronic devices? (Select 2 correct answers)",
-        "opts": [
+        "type": "msq",
+        "question": "Which of the following are electronic devices? (Select 2 correct answers)",
+        "options": [
           "Laptop",
           "Thatched roof",
           "Tablet",
           "Bare feet"
         ],
-        "c": [
+        "correct": [
           0,
           2
         ],
-        "exp": "Laptop và Tablet là các thiết bị điện tử."
+        "explanation": "Laptop và Tablet là các thiết bị điện tử.",
+        "id": "anh9-unit-11-electronic-devices-p7-communication-p-12"
       },
       {
-        "q": "Which verb forms are used in Passive Voice? (Select 2 correct answers)",
-        "opts": [
+        "type": "msq",
+        "question": "Which verb forms are used in Passive Voice? (Select 2 correct answers)",
+        "options": [
           "be + V3/ed",
           "V-ing alone",
           "modal + be + V3/ed",
           "do + V-inf"
         ],
-        "c": [
+        "correct": [
           0,
           2
         ],
-        "exp": "Câu bị động có dạng be + V3/ed hoặc modal + be + V3/ed."
+        "explanation": "Câu bị động có dạng be + V3/ed hoặc modal + be + V3/ed.",
+        "id": "anh9-unit-11-electronic-devices-p7-communication-p-13"
       },
       {
         "type": "matching",
@@ -180,19 +205,32 @@
             "right": "tính năng"
           }
         ],
-        "explanation": "Ghép đúng cặp từ vựng theo chủ đề bài học."
+        "explanation": "Ghép đúng cặp từ vựng theo chủ đề bài học.",
+        "id": "anh9-unit-11-electronic-devices-p7-communication-p-14"
       },
       {
-        "type": "fill_in_blank",
-        "question": "Don't forget to _____ your phone battery. (recharge/skip)",
-        "answer": "recharge",
-        "explanation": "recharge = sạc pin."
+        "type": "fib",
+        "question_text": "Điền từ thích hợp vào chỗ trống:",
+        "sentences": [
+          "Don't forget to {0} your phone battery. (recharge/skip)"
+        ],
+        "blanks": [
+          "recharge"
+        ],
+        "explanation": "recharge = sạc pin.",
+        "id": "anh9-unit-11-electronic-devices-p7-communication-p-15"
       },
       {
-        "type": "fill_in_blank",
-        "question": "This educational _____ helps me learn vocabulary. (app/accent)",
-        "answer": "app",
-        "explanation": "app = ứng dụng."
+        "type": "fib",
+        "question_text": "Điền từ thích hợp vào chỗ trống:",
+        "sentences": [
+          "This educational {0} helps me learn vocabulary. (app/accent)"
+        ],
+        "blanks": [
+          "app"
+        ],
+        "explanation": "app = ứng dụng.",
+        "id": "anh9-unit-11-electronic-devices-p7-communication-p-16"
       }
     ]
   }

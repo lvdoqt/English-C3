@@ -23,72 +23,132 @@
       {
         "type": "mcq",
         "question": "A _____ is a large building with many shops and restaurants.",
-        "options": ["skyscraper", "shopping mall", "hospital", "school"],
+        "options": [
+          "skyscraper",
+          "shopping mall",
+          "hospital",
+          "school"
+        ],
         "correct": 1,
-        "explanation": "shopping mall = trung tâm thương mại."
+        "explanation": "shopping mall = trung tâm thương mại.",
+        "id": "anh9-unit-2-city-life-p2-vocab-practice-p-1"
       },
       {
         "type": "mcq",
         "question": "The word 'infrastructure' means _____.",
-        "options": ["cơ sở hạ tầng", "giải trí", "giao thông", "chăm sóc sức khỏe"],
+        "options": [
+          "cơ sở hạ tầng",
+          "giải trí",
+          "giao thông",
+          "chăm sóc sức khỏe"
+        ],
         "correct": 0,
-        "explanation": "infrastructure = cơ sở hạ tầng."
+        "explanation": "infrastructure = cơ sở hạ tầng.",
+        "id": "anh9-unit-2-city-life-p2-vocab-practice-p-2"
       },
       {
         "type": "mcq",
         "question": "What causes air pollution in cities?",
-        "options": ["parks", "factories and vehicles", "schools", "hospitals"],
+        "options": [
+          "parks",
+          "factories and vehicles",
+          "schools",
+          "hospitals"
+        ],
         "correct": 1,
-        "explanation": "Factories and vehicles release harmful gases that cause air pollution."
+        "explanation": "Factories and vehicles release harmful gases that cause air pollution.",
+        "id": "anh9-unit-2-city-life-p2-vocab-practice-p-3"
       },
       {
         "type": "mcq",
         "question": "The phrasal verb 'deal with' means _____.",
-        "options": ["giải quyết", "theo kịp", "hết", "thành lập"],
+        "options": [
+          "giải quyết",
+          "theo kịp",
+          "hết",
+          "thành lập"
+        ],
         "correct": 0,
-        "explanation": "deal with = giải quyết."
+        "explanation": "deal with = giải quyết.",
+        "id": "anh9-unit-2-city-life-p2-vocab-practice-p-4"
       },
       {
         "type": "mcq",
         "question": "Which word has the stress on the SECOND syllable?",
-        "options": ["facility", "skyscraper", "suburb", "metro"],
+        "options": [
+          "facility",
+          "skyscraper",
+          "suburb",
+          "metro"
+        ],
         "correct": 0,
-        "explanation": "facility (fa-CIL-i-ty) — trọng âm rơi vào âm tiết thứ hai."
+        "explanation": "facility (fa-CIL-i-ty) — trọng âm rơi vào âm tiết thứ hai.",
+        "id": "anh9-unit-2-city-life-p2-vocab-practice-p-5"
       },
       {
         "type": "mcq",
         "question": "'Noise pollution' is caused mainly by _____.",
-        "options": ["traffic and construction", "schools", "parks", "libraries"],
+        "options": [
+          "traffic and construction",
+          "schools",
+          "parks",
+          "libraries"
+        ],
         "correct": 0,
-        "explanation": "Traffic and construction are main causes of noise pollution."
+        "explanation": "Traffic and construction are main causes of noise pollution.",
+        "id": "anh9-unit-2-city-life-p2-vocab-practice-p-6"
       },
       {
         "type": "mcq",
         "question": "The phrase 'run out of' means _____.",
-        "options": ["hết, cạn kiệt", "chạy ra ngoài", "chạy bộ", "vượt qua"],
+        "options": [
+          "hết, cạn kiệt",
+          "chạy ra ngoài",
+          "chạy bộ",
+          "vượt qua"
+        ],
         "correct": 0,
-        "explanation": "run out of = hết, cạn kiệt."
+        "explanation": "run out of = hết, cạn kiệt.",
+        "id": "anh9-unit-2-city-life-p2-vocab-practice-p-7"
       },
       {
         "type": "mcq",
         "question": "Which word means 'quá đông đúc'?",
-        "options": ["overcrowding", "pollution", "crime", "entertainment"],
+        "options": [
+          "overcrowding",
+          "pollution",
+          "crime",
+          "entertainment"
+        ],
         "correct": 0,
-        "explanation": "overcrowding = quá đông đúc."
+        "explanation": "overcrowding = quá đông đúc.",
+        "id": "anh9-unit-2-city-life-p2-vocab-practice-p-8"
       },
       {
         "type": "mcq",
         "question": "'Set up' a business means _____.",
-        "options": ["thành lập", "đóng cửa", "mua lại", "bán đi"],
+        "options": [
+          "thành lập",
+          "đóng cửa",
+          "mua lại",
+          "bán đi"
+        ],
         "correct": 0,
-        "explanation": "set up = thành lập."
+        "explanation": "set up = thành lập.",
+        "id": "anh9-unit-2-city-life-p2-vocab-practice-p-9"
       },
       {
         "type": "mcq",
         "question": "The word 'entertainment' has stress on which syllable?",
-        "options": ["First", "Second", "Third", "Fourth"],
+        "options": [
+          "First",
+          "Second",
+          "Third",
+          "Fourth"
+        ],
         "correct": 2,
-        "explanation": "entertainment → en-ter-TAIN-ment, trọng âm rơi vào âm tiết thứ ba."
+        "explanation": "entertainment → en-ter-TAIN-ment, trọng âm rơi vào âm tiết thứ ba.",
+        "id": "anh9-unit-2-city-life-p2-vocab-practice-p-10"
       },
       {
         "type": "matching",
@@ -127,7 +187,8 @@
             "right": "giải quyết"
           }
         ],
-        "explanation": "Ghép đúng nghĩa giữa từ vựng tiếng Anh về city life và nghĩa tiếng Việt."
+        "explanation": "Ghép đúng nghĩa giữa từ vựng tiếng Anh về city life và nghĩa tiếng Việt.",
+        "id": "anh9-unit-2-city-life-p2-vocab-practice-p-11"
       }
     ],
     "exercises": [

@@ -6,9 +6,9 @@
   "scripts": {
     "dev": "astro dev",
     "start": "astro dev",
-    "build": "astro build",
+    "build": "python scripts/validate_all_content.py && astro build",
     "preview": "astro preview",
-    "validate:content": "python scripts/validate_global_success.py"
+    "validate:content": "python scripts/validate_all_content.py"
   },
   "keywords": [],
   "author": "",

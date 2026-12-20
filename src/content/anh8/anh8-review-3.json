@@ -75,7 +75,12 @@
             "id": "mcq1",
             "type": "mcq",
             "question": "When I see litter, I ______ it up.",
-            "options": ["pick", "picks", "picked", "was picking"],
+            "options": [
+              "pick",
+              "picks",
+              "picked",
+              "was picking"
+            ],
             "correct": 0,
             "explanation": "Cùng hiện tại đơn"
           },
@@ -83,7 +88,12 @@
             "id": "mcq2",
             "type": "mcq",
             "question": "I ______ shopping when the earthquake happened.",
-            "options": ["shop", "shopped", "was shopping", "am shopping"],
+            "options": [
+              "shop",
+              "shopped",
+              "was shopping",
+              "am shopping"
+            ],
             "correct": 2,
             "explanation": "Past continuous + when + past simple"
           },
@@ -91,7 +101,12 @@
             "id": "mcq3",
             "type": "mcq",
             "question": "I ______ go shopping on weekends.",
-            "options": ["always", "am always", "always am", "was always"],
+            "options": [
+              "always",
+              "am always",
+              "always am",
+              "was always"
+            ],
             "correct": 0,
             "explanation": "Trước động từ thường → always go"
           },
@@ -99,7 +114,12 @@
             "id": "mcq4",
             "type": "mcq",
             "question": "The shop ______ at 9 tomorrow.",
-            "options": ["open", "opens", "will open", "is opening"],
+            "options": [
+              "open",
+              "opens",
+              "will open",
+              "is opening"
+            ],
             "correct": 1,
             "explanation": "Lịch trình → hiện tại đơn"
           },
@@ -107,7 +127,12 @@
             "id": "mcq5",
             "type": "mcq",
             "question": "Before you leave, ______ off the lights.",
-            "options": ["turn", "turns", "turned", "turning"],
+            "options": [
+              "turn",
+              "turns",
+              "turned",
+              "turning"
+            ],
             "correct": 0,
             "explanation": "Câu mệnh lệnh → turn"
           },
@@ -115,7 +140,12 @@
             "id": "mcq6",
             "type": "mcq",
             "question": "While I ______, she was cooking.",
-            "options": ["study", "studied", "was studying", "am studying"],
+            "options": [
+              "study",
+              "studied",
+              "was studying",
+              "am studying"
+            ],
             "correct": 2,
             "explanation": "While + past continuous"
           },
@@ -123,7 +153,12 @@
             "id": "mcq7",
             "type": "mcq",
             "question": "When I ______ school, I will recycle more.",
-            "options": ["finish", "finishes", "will finish", "finished"],
+            "options": [
+              "finish",
+              "finishes",
+              "will finish",
+              "finished"
+            ],
             "correct": 0,
             "explanation": "Time clause với tương lai → hiện tại đơn"
           },
@@ -131,7 +166,12 @@
             "id": "mcq8",
             "type": "mcq",
             "question": "They ______ TV when the storm started.",
-            "options": ["watch", "watched", "were watching", "are watching"],
+            "options": [
+              "watch",
+              "watched",
+              "were watching",
+              "are watching"
+            ],
             "correct": 2,
             "explanation": "Past continuous + when + past simple"
           },
@@ -139,7 +179,12 @@
             "id": "mcq9",
             "type": "mcq",
             "question": "She ______ shops online.",
-            "options": ["often", "is often", "often is", "was often"],
+            "options": [
+              "often",
+              "is often",
+              "often is",
+              "was often"
+            ],
             "correct": 0,
             "explanation": "Trước động từ thường → often shops"
           },
@@ -147,7 +192,12 @@
             "id": "mcq10",
             "type": "mcq",
             "question": "After we ______, we can relax.",
-            "options": ["recycle", "recycled", "will recycle", "were recycling"],
+            "options": [
+              "recycle",
+              "recycled",
+              "will recycle",
+              "were recycling"
+            ],
             "correct": 0,
             "explanation": "Cùng hiện tại đơn"
           },
@@ -155,7 +205,12 @@
             "id": "mcq11",
             "type": "mcq",
             "question": "______ you studying at 9 p.m.?",
-            "options": ["Was", "Were", "Did", "Do"],
+            "options": [
+              "Was",
+              "Were",
+              "Did",
+              "Do"
+            ],
             "correct": 1,
             "explanation": "You + past continuous → Were"
           },
@@ -163,7 +218,12 @@
             "id": "mcq12",
             "type": "mcq",
             "question": "The train ______ at 6 p.m.",
-            "options": ["leave", "leaves", "will leave", "is leaving"],
+            "options": [
+              "leave",
+              "leaves",
+              "will leave",
+              "is leaving"
+            ],
             "correct": 1,
             "explanation": "Lịch trình → hiện tại đơn"
           },
@@ -171,7 +231,12 @@
             "id": "mcq13",
             "type": "mcq",
             "question": "I will help as soon as I ______ home.",
-            "options": ["get", "gets", "will get", "got"],
+            "options": [
+              "get",
+              "gets",
+              "will get",
+              "got"
+            ],
             "correct": 0,
             "explanation": "Time clause → hiện tại đơn"
           },
@@ -179,7 +244,12 @@
             "id": "mcq14",
             "type": "mcq",
             "question": "She ______ when I called.",
-            "options": ["sleep", "slept", "was sleeping", "is sleeping"],
+            "options": [
+              "sleep",
+              "slept",
+              "was sleeping",
+              "is sleeping"
+            ],
             "correct": 2,
             "explanation": "Past continuous + when + past simple"
           },
@@ -187,7 +257,12 @@
             "id": "mcq15",
             "type": "mcq",
             "question": "We ______ buy organic products.",
-            "options": ["sometimes", "are sometimes", "sometimes are", "were sometimes"],
+            "options": [
+              "sometimes",
+              "are sometimes",
+              "sometimes are",
+              "were sometimes"
+            ],
             "correct": 0,
             "explanation": "Trước động từ thường → sometimes buy"
           },
@@ -195,7 +270,12 @@
             "id": "mcq16",
             "type": "mcq",
             "question": "______ it was raining, we stayed inside.",
-            "options": ["When", "While", "Before", "After"],
+            "options": [
+              "When",
+              "While",
+              "Before",
+              "After"
+            ],
             "correct": 1,
             "explanation": "Trong khi → While"
           },
@@ -203,7 +283,12 @@
             "id": "mcq17",
             "type": "mcq",
             "question": "I ______ my homework when the lights went out.",
-            "options": ["do", "did", "was doing", "am doing"],
+            "options": [
+              "do",
+              "did",
+              "was doing",
+              "am doing"
+            ],
             "correct": 2,
             "explanation": "Past continuous + when + past simple"
           },
@@ -211,7 +296,12 @@
             "id": "mcq18",
             "type": "mcq",
             "question": "The sale ______ next week.",
-            "options": ["start", "starts", "will start", "is starting"],
+            "options": [
+              "start",
+              "starts",
+              "will start",
+              "is starting"
+            ],
             "correct": 1,
             "explanation": "Lịch trình → hiện tại đơn"
           },
@@ -219,7 +309,12 @@
             "id": "mcq19",
             "type": "mcq",
             "question": "I will wait until you ______.",
-            "options": ["come", "comes", "will come", "came"],
+            "options": [
+              "come",
+              "comes",
+              "will come",
+              "came"
+            ],
             "correct": 0,
             "explanation": "Time clause → hiện tại đơn"
           },
@@ -227,69 +322,94 @@
             "id": "mcq20",
             "type": "mcq",
             "question": "They ______ when the tsunami hit.",
-            "options": ["evacuate", "evacuated", "were evacuating", "are evacuating"],
+            "options": [
+              "evacuate",
+              "evacuated",
+              "were evacuating",
+              "are evacuating"
+            ],
             "correct": 2,
             "explanation": "Past continuous + when + past simple"
           },
           {
             "id": "tf1",
-            "type": "true-false",
+            "type": "mcq",
             "question": "We should recycle to protect the environment.",
-            "correct": true,
+            "options": [
+              "True (Đúng)",
+              "False (Sai)"
+            ],
+            "correct": 0,
             "explanation": "Đúng. Recycling helps protect environment."
           },
           {
             "id": "tf2",
-            "type": "true-false",
+            "type": "mcq",
             "question": "The store always opens at different times.",
-            "correct": false,
+            "options": [
+              "True (Đúng)",
+              "False (Sai)"
+            ],
+            "correct": 1,
             "explanation": "Sai. Stores have fixed schedules."
           },
           {
             "id": "tf3",
-            "type": "true-false",
+            "type": "mcq",
             "question": "Past continuous describes actions happening at a specific time in the past.",
-            "correct": true,
+            "options": [
+              "True (Đúng)",
+              "False (Sai)"
+            ],
+            "correct": 0,
             "explanation": "Đúng. Past continuous for actions in progress."
           },
           {
             "id": "tf4",
-            "type": "true-false",
+            "type": "mcq",
             "question": "We use 'will' in time clauses for future.",
-            "correct": false,
+            "options": [
+              "True (Đúng)",
+              "False (Sai)"
+            ],
+            "correct": 1,
             "explanation": "Sai. Use present simple in time clauses."
           },
           {
             "id": "tf5",
-            "type": "true-false",
+            "type": "mcq",
             "question": "Adverbs of frequency come before main verbs.",
-            "correct": true,
+            "options": [
+              "True (Đúng)",
+              "False (Sai)"
+            ],
+            "correct": 0,
             "explanation": "Đúng. They come before main verbs."
           },
           {
             "id": "short1",
-            "type": "short-answer",
+            "type": "sa",
             "question": "What do you do when you see litter?",
             "answer": "I pick it up / I recycle it",
             "explanation": "Actions to protect environment"
           },
           {
             "id": "short2",
-            "type": "short-answer",
+            "type": "sa",
             "question": "What were you doing at 3 p.m. yesterday?",
             "answer": "I was shopping / studying / working (any past continuous answer)",
             "explanation": "Past continuous for specific time"
           },
           {
             "id": "short3",
-            "type": "short-answer",
+            "type": "sa",
             "question": "When does the shop open?",
             "answer": "It opens at 9 a.m. / at a specific time",
             "explanation": "Present simple for schedules"
           },
           {
             "id": "short4",
-            "type": "short-answer",
+            "type": "sa",
             "question": "What happened during the earthquake?",
             "answer": "People were running out / The building was shaking",
             "explanation": "Past continuous for ongoing actions"

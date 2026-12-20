@@ -19,72 +19,132 @@
       {
         "type": "mcq",
         "question": "Which word means 'a person who repairs electrical equipment'?",
-        "options": ["plumber", "electrician", "mechanic", "carpenter"],
+        "options": [
+          "plumber",
+          "electrician",
+          "mechanic",
+          "carpenter"
+        ],
         "correct": 1,
-        "explanation": "electrician = thợ điện."
+        "explanation": "electrician = thợ điện.",
+        "id": "anh9-unit-1-p1-vocabulary-p-1"
       },
       {
         "type": "mcq",
         "question": "The phrase 'look for' means _____.",
-        "options": ["chăm sóc", "tìm kiếm", "chờ đợi", "lo lắng"],
+        "options": [
+          "chăm sóc",
+          "tìm kiếm",
+          "chờ đợi",
+          "lo lắng"
+        ],
         "correct": 1,
-        "explanation": "look for = tìm kiếm."
+        "explanation": "look for = tìm kiếm.",
+        "id": "anh9-unit-1-p1-vocabulary-p-2"
       },
       {
         "type": "mcq",
         "question": "A _____ is a person who delivers goods to people's houses.",
-        "options": ["delivery person", "postman", "shop assistant", "cashier"],
+        "options": [
+          "delivery person",
+          "postman",
+          "shop assistant",
+          "cashier"
+        ],
         "correct": 0,
-        "explanation": "delivery person = người giao hàng."
+        "explanation": "delivery person = người giao hàng.",
+        "id": "anh9-unit-1-p1-vocabulary-p-3"
       },
       {
         "type": "mcq",
         "question": "What does 'handicraft' mean?",
-        "options": ["đồ thủ công", "đồ gốm", "đồ điện tử", "đồ nhựa"],
+        "options": [
+          "đồ thủ công",
+          "đồ gốm",
+          "đồ điện tử",
+          "đồ nhựa"
+        ],
         "correct": 0,
-        "explanation": "handicraft = đồ thủ công mỹ nghệ."
+        "explanation": "handicraft = đồ thủ công mỹ nghệ.",
+        "id": "anh9-unit-1-p1-vocabulary-p-4"
       },
       {
         "type": "mcq",
         "question": "A craft _____ is a place where traditional products are made.",
-        "options": ["shop", "market", "village", "centre"],
+        "options": [
+          "shop",
+          "market",
+          "village",
+          "centre"
+        ],
         "correct": 2,
-        "explanation": "craft village = làng nghề."
+        "explanation": "craft village = làng nghề.",
+        "id": "anh9-unit-1-p1-vocabulary-p-5"
       },
       {
         "type": "mcq",
         "question": "We should _____ down on using plastic bags to protect the environment.",
-        "options": ["cut", "turn", "go", "come"],
+        "options": [
+          "cut",
+          "turn",
+          "go",
+          "come"
+        ],
         "correct": 0,
-        "explanation": "cut down on = cắt giảm."
+        "explanation": "cut down on = cắt giảm.",
+        "id": "anh9-unit-1-p1-vocabulary-p-6"
       },
       {
         "type": "mcq",
         "question": "'Pottery' is made from _____.",
-        "options": ["wood", "clay", "silk", "paper"],
+        "options": [
+          "wood",
+          "clay",
+          "silk",
+          "paper"
+        ],
         "correct": 1,
-        "explanation": "Pottery = đồ gốm, làm từ đất sét (clay)."
+        "explanation": "Pottery = đồ gốm, làm từ đất sét (clay).",
+        "id": "anh9-unit-1-p1-vocabulary-p-7"
       },
       {
         "type": "mcq",
         "question": "A _____ keeps the community safe and makes people obey the law.",
-        "options": ["firefighter", "garbage collector", "police officer", "nurse"],
+        "options": [
+          "firefighter",
+          "garbage collector",
+          "police officer",
+          "nurse"
+        ],
         "correct": 2,
-        "explanation": "police officer = cảnh sát, giữ an ninh trật tự."
+        "explanation": "police officer = cảnh sát, giữ an ninh trật tự.",
+        "id": "anh9-unit-1-p1-vocabulary-p-8"
       },
       {
         "type": "mcq",
         "question": "The word 'suburb' means _____.",
-        "options": ["trung tâm", "nông thôn", "ngoại ô", "thành phố"],
+        "options": [
+          "trung tâm",
+          "nông thôn",
+          "ngoại ô",
+          "thành phố"
+        ],
         "correct": 2,
-        "explanation": "suburb = ngoại ô."
+        "explanation": "suburb = ngoại ô.",
+        "id": "anh9-unit-1-p1-vocabulary-p-9"
       },
       {
         "type": "mcq",
         "question": "Traditional skills are _____ down from generation to generation.",
-        "options": ["passed", "cut", "turned", "broken"],
+        "options": [
+          "passed",
+          "cut",
+          "turned",
+          "broken"
+        ],
         "correct": 0,
-        "explanation": "pass down = truyền lại."
+        "explanation": "pass down = truyền lại.",
+        "id": "anh9-unit-1-p1-vocabulary-p-10"
       },
       {
         "type": "matching",
@@ -123,7 +183,8 @@
             "right": "pottery"
           }
         ],
-        "explanation": "Ghép đúng nghĩa giữa từ vựng tiếng Anh và nghĩa tiếng Việt."
+        "explanation": "Ghép đúng nghĩa giữa từ vựng tiếng Anh và nghĩa tiếng Việt.",
+        "id": "anh9-unit-1-p1-vocabulary-p-11"
       }
     ],
     "exercises": [

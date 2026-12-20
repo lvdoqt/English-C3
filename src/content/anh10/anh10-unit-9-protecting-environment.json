@@ -8,9 +8,9 @@
       "slug": "unit-9-protecting-the-environment",
       "chapter": "Unit 9: Protecting the Environment",
       "chapter_id": "A10",
-      "lesson_id": 9,
-      "description": "Học về các vấn đề môi trường, bảo tồn thiên nhiên và câu gián tiếp.",
-      "duration_minutes": 300,
+      "lesson_id": 12,
+      "description": "Protecting the Environment: Reported speech (Statements and questions); luyện từ vựng, phát âm và 4 kỹ năng.",
+      "duration_minutes": 330,
       "difficulty_level": "easy",
       "is_published": true,
       "thumbnail_url": "https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?q=80&w=2670&auto=format&fit=crop",
@@ -20,71 +20,71 @@
           "id": "anh10-unit-9-p1",
           "name": "Part 1: Getting Started",
           "slug": "p1-getting-started",
-          "description": "Giới thiệu về các vấn đề môi trường và tầm quan trọng của việc bảo vệ môi trường",
-          "duration_minutes": 45,
-          "difficulty_level": "easy",
+          "file": "anh10-unit-9-p1-getting-started.json",
           "order": 1,
-          "file": "anh10-unit-9-p1-getting-started.json"
+          "duration_minutes": 45,
+          "difficulty_level": "medium",
+          "description": "Getting Started: Protecting the Environment"
         },
         {
           "id": "anh10-unit-9-p2",
-          "name": "Part 2: Language - Vocabulary",
+          "name": "Part 2: Language - Vocabulary and Pronunciation",
           "slug": "p2-vocabulary",
-          "description": "Từ vựng về bảo vệ môi trường và bảo tồn thiên nhiên",
-          "duration_minutes": 45,
-          "difficulty_level": "easy",
+          "file": "anh10-unit-9-p2-vocabulary.json",
           "order": 2,
-          "file": "anh10-unit-9-p2-vocabulary.json"
+          "duration_minutes": 45,
+          "difficulty_level": "medium",
+          "description": "Language - Vocabulary and Pronunciation: Protecting the Environment"
         },
         {
           "id": "anh10-unit-9-p3",
           "name": "Part 3: Language - Grammar",
           "slug": "p3-grammar",
-          "description": "Câu gián tiếp (câu trần thuật, câu hỏi, câu mệnh lệnh)",
-          "duration_minutes": 60,
-          "difficulty_level": "medium",
+          "file": "anh10-unit-9-p3-grammar.json",
           "order": 3,
-          "file": "anh10-unit-9-p3-grammar.json"
+          "duration_minutes": 45,
+          "difficulty_level": "medium",
+          "description": "Reported speech (Statements and questions)"
         },
         {
           "id": "anh10-unit-9-p4",
           "name": "Part 4: Reading",
           "slug": "p4-reading",
-          "description": "Đọc hiểu về trách nhiệm bảo vệ môi trường",
+          "file": "anh10-unit-9-p4-reading.json",
+          "order": 4,
           "duration_minutes": 45,
           "difficulty_level": "medium",
-          "order": 4,
-          "file": "anh10-unit-9-p4-reading.json"
+          "description": "Reading: Protecting the Environment"
         },
         {
           "id": "anh10-unit-9-p5",
           "name": "Part 5: Speaking",
           "slug": "p5-speaking",
-          "description": "Nói về các vấn đề môi trường và giải pháp",
+          "file": "anh10-unit-9-p5-speaking.json",
+          "order": 5,
           "duration_minutes": 45,
           "difficulty_level": "medium",
-          "order": 5,
-          "file": "anh10-unit-9-p5-speaking.json"
+          "description": "Speaking: Protecting the Environment"
         },
         {
           "id": "anh10-unit-9-p6",
           "name": "Part 6: Listening",
           "slug": "p6-listening",
-          "description": "Nghe về biến đổi khí hậu và bảo tồn",
+          "file": "anh10-unit-9-p6-listening.json",
+          "order": 6,
           "duration_minutes": 45,
           "difficulty_level": "medium",
-          "order": 6,
-          "file": "anh10-unit-9-p6-listening.json"
+          "description": "Listening: Protecting the Environment"
         },
         {
           "id": "anh10-unit-9-p7",
           "name": "Part 7: Writing",
           "slug": "p7-writing",
-          "description": "Viết về vấn đề môi trường và giải pháp",
+          "file": "anh10-unit-9-p7-writing.json",
+          "order": 7,
           "duration_minutes": 60,
           "difficulty_level": "hard",
-          "order": 7,
-          "file": "anh10-unit-9-p7-writing.json"
+          "description": "Write a paragraph (120–150 words) about a wildlife organisation or local conservation solution."
         }
       ],
       "question_types": [
@@ -233,7 +233,12 @@
             "id": "mcq1",
             "type": "mcq",
             "question": "The loss of natural ______ is the main threat to many wild animals.",
-            "options": ["habitat", "pollution", "ecosystem", "awareness"],
+            "options": [
+              "habitat",
+              "pollution",
+              "ecosystem",
+              "awareness"
+            ],
             "correct": 0,
             "explanation": "Natural habitat: môi trường sống tự nhiên."
           },
@@ -241,7 +246,12 @@
             "id": "mcq2",
             "type": "mcq",
             "question": "He said that he ______ more trees in his garden.",
-            "options": ["will plant", "would plant", "plants", "planted"],
+            "options": [
+              "will plant",
+              "would plant",
+              "plants",
+              "planted"
+            ],
             "correct": 1,
             "explanation": "Câu gián tiếp lùi thì 'will' thành 'would'."
           },
@@ -249,7 +259,12 @@
             "id": "mcq3",
             "type": "mcq",
             "question": "We need to raise people's ______ about environmental protection.",
-            "options": ["aware", "awareness", "awarely", "awarenesses"],
+            "options": [
+              "aware",
+              "awareness",
+              "awarely",
+              "awarenesses"
+            ],
             "correct": 1,
             "explanation": "Raise awareness: nâng cao nhận thức."
           },
@@ -257,7 +272,12 @@
             "id": "mcq4",
             "type": "mcq",
             "question": "She told me that she ______ the beach the day before.",
-            "options": ["cleans", "cleaned", "had cleaned", "is cleaning"],
+            "options": [
+              "cleans",
+              "cleaned",
+              "had cleaned",
+              "is cleaning"
+            ],
             "correct": 2,
             "explanation": "Câu gián tiếp lùi thì quá khứ đơn thành quá khứ hoàn thành (the day before)."
           },
@@ -265,7 +285,12 @@
             "id": "mcq5",
             "type": "mcq",
             "question": "Many ______ species are in danger of extinction.",
-            "options": ["danger", "endangered", "dangerous", "endangering"],
+            "options": [
+              "danger",
+              "endangered",
+              "dangerous",
+              "endangering"
+            ],
             "correct": 1,
             "explanation": "Endangered species: loài có nguy cơ tuyệt chủng."
           },
@@ -273,7 +298,12 @@
             "id": "mcq6",
             "type": "mcq",
             "question": "They said that they ______ for a green lifestyle.",
-            "options": ["strive", "are striving", "were striving", "have striven"],
+            "options": [
+              "strive",
+              "are striving",
+              "were striving",
+              "have striven"
+            ],
             "correct": 2,
             "explanation": "Câu gián tiếp lùi thì hiện tại tiếp diễn thành quá khứ tiếp diễn."
           },
@@ -281,7 +311,12 @@
             "id": "mcq7",
             "type": "mcq",
             "question": "The ______ of the environment is everyone's responsibility.",
-            "options": ["protect", "protection", "protective", "protector"],
+            "options": [
+              "protect",
+              "protection",
+              "protective",
+              "protector"
+            ],
             "correct": 1,
             "explanation": "The protection of the environment: sự bảo vệ môi trường."
           },
@@ -289,7 +324,12 @@
             "id": "mcq8",
             "type": "mcq",
             "question": "My teacher said that global warming ______ a serious problem.",
-            "options": ["is", "was", "has been", "would be"],
+            "options": [
+              "is",
+              "was",
+              "has been",
+              "would be"
+            ],
             "correct": 1,
             "explanation": "Câu gián tiếp lùi thì hiện tại đơn thành quá khứ đơn."
           },
@@ -297,7 +337,12 @@
             "id": "mcq9",
             "type": "mcq",
             "question": "Plastic ______ is a major cause of ocean pollution.",
-            "options": ["waste", "resource", "material", "device"],
+            "options": [
+              "waste",
+              "resource",
+              "material",
+              "device"
+            ],
             "correct": 0,
             "explanation": "Plastic waste: rác thải nhựa."
           },
@@ -305,33 +350,50 @@
             "id": "mcq10",
             "type": "mcq",
             "question": "The scientist explained that the climate ______ rapidly.",
-            "options": ["changes", "is changing", "was changing", "change"],
+            "options": [
+              "changes",
+              "is changing",
+              "was changing",
+              "change"
+            ],
             "correct": 2,
             "explanation": "Câu gián tiếp lùi thì."
           },
           {
             "id": "msq1",
-            "type": "msq",
+            "type": "mcq",
             "question_text": "In reported speech, 'will' changes to 'would'.",
-            "options": ["True", "False"],
+            "options": [
+              "True",
+              "False"
+            ],
             "correct": 0,
-            "explanation": "Đúng. Trong câu gián tiếp, 'will' lùi thành 'would'."
+            "explanation": "Đúng. Trong câu gián tiếp, 'will' lùi thành 'would'.",
+            "question": "In reported speech, 'will' changes to 'would'."
           },
           {
             "id": "msq2",
-            "type": "msq",
+            "type": "mcq",
             "question_text": "Deforestation helps protect biodiversity.",
-            "options": ["True", "False"],
+            "options": [
+              "True",
+              "False"
+            ],
             "correct": 1,
-            "explanation": "Sai. Phá rừng làm giảm đa dạng sinh học, không bảo vệ nó."
+            "explanation": "Sai. Phá rừng làm giảm đa dạng sinh học, không bảo vệ nó.",
+            "question": "Deforestation helps protect biodiversity."
           },
           {
             "id": "msq3",
-            "type": "msq",
+            "type": "mcq",
             "question_text": "Global warming is causing ice caps to melt and sea levels to rise.",
-            "options": ["True", "False"],
+            "options": [
+              "True",
+              "False"
+            ],
             "correct": 0,
-            "explanation": "Đúng. Sự nóng lên toàn cầu làm băng tan và mực nước biển dâng."
+            "explanation": "Đúng. Sự nóng lên toàn cầu làm băng tan và mực nước biển dâng.",
+            "question": "Global warming is causing ice caps to melt and sea levels to rise."
           },
           {
             "id": "sa1",

@@ -29,7 +29,12 @@
         "id": "p7-ex2",
         "type": "mcq",
         "question": "Complete: 'If you eat well, you ______ feel better.'",
-        "options": ["will", "would", "can", "may"],
+        "options": [
+          "will",
+          "would",
+          "can",
+          "may"
+        ],
         "correct": 0,
         "explanation": "Câu điều kiện loại 1: will + V."
       },
@@ -50,7 +55,12 @@
         "id": "p7-ex4",
         "type": "mcq",
         "question": "Complete: 'You ______ exercise regularly.'",
-        "options": ["should", "would", "could", "might"],
+        "options": [
+          "should",
+          "would",
+          "could",
+          "might"
+        ],
         "correct": 0,
         "explanation": "should + V nguyên形."
       },
@@ -58,7 +68,12 @@
         "id": "p7-ex5",
         "type": "mcq",
         "question": "Complete: 'It's important ______ enough sleep.'",
-        "options": ["get", "to get", "getting", "gets"],
+        "options": [
+          "get",
+          "to get",
+          "getting",
+          "gets"
+        ],
         "correct": 1,
         "explanation": "It's important to + V."
       },
@@ -66,7 +81,12 @@
         "id": "p7-ex6",
         "type": "mcq",
         "question": "Complete: 'If you don't exercise, you ______ be unhealthy.'",
-        "options": ["will", "would", "can", "may"],
+        "options": [
+          "will",
+          "would",
+          "can",
+          "may"
+        ],
         "correct": 0,
         "explanation": "Câu điều kiện loại 1: will + V."
       },
@@ -74,7 +94,12 @@
         "id": "p7-ex7",
         "type": "mcq",
         "question": "Complete: 'You should avoid ______ food.'",
-        "options": ["healthy", "balanced", "junk", "fresh"],
+        "options": [
+          "healthy",
+          "balanced",
+          "junk",
+          "fresh"
+        ],
         "correct": 2,
         "explanation": "Bạn nên tránh đồ ăn vặt."
       },
@@ -82,7 +107,12 @@
         "id": "p7-ex8",
         "type": "mcq",
         "question": "Complete: 'A healthy lifestyle has many ______.'",
-        "options": ["problems", "benefits", "dangers", "risks"],
+        "options": [
+          "problems",
+          "benefits",
+          "dangers",
+          "risks"
+        ],
         "correct": 1,
         "explanation": "Lối sống lành mạnh có nhiều lợi ích."
       },
@@ -90,7 +120,12 @@
         "id": "p7-ex9",
         "type": "mcq",
         "question": "Complete: 'If you sleep well, you will feel more ______.'",
-        "options": ["tired", "energetic", "sleepy", "hungry"],
+        "options": [
+          "tired",
+          "energetic",
+          "sleepy",
+          "hungry"
+        ],
         "correct": 1,
         "explanation": "Nếu ngủ tốt, bạn sẽ cảm thấy tràn đầy năng lượng."
       },
@@ -137,10 +172,11 @@
       },
       {
         "id": "p7-ex15",
-        "type": "sa",
+        "type": "essay",
         "question_text": "Write a short paragraph (50-70 words) about healthy lifestyle advice. Use at least 2 First Conditional sentences.",
         "answer_guide": "Sample Answer:\n\nA healthy lifestyle is important for everyone. If you eat a balanced diet, you will have more energy. You should also exercise regularly. If you exercise every day, you will stay healthy and reduce stress. Don't forget to get enough sleep. If you sleep well, you will feel more energetic. Remember, a healthy lifestyle has many benefits.\n\n(Word count: 58 words)\n\nKey features:\n✓ Clear introduction\n✓ First Conditional sentences\n✓ Advice using 'should'\n✓ Good conclusion",
-        "explanation": "Bài viết cần lời khuyên rõ ràng và sử dụng câu điều kiện."
+        "explanation": "Bài viết cần lời khuyên rõ ràng và sử dụng câu điều kiện.",
+        "question": "Write a short paragraph (50-70 words) about healthy lifestyle advice. Use at least 2 First Conditional sentences."
       }
     ]
   }

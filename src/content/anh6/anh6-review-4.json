@@ -123,7 +123,12 @@
             "id": "mcq1",
             "type": "mcq",
             "question": "People ______ live in space in the future.",
-            "options": ["will", "might", "could", "can"],
+            "options": [
+              "will",
+              "might",
+              "could",
+              "can"
+            ],
             "correct": 0,
             "explanation": "Dự đoán chắc chắn về tương lai → will."
           },
@@ -131,7 +136,12 @@
             "id": "mcq2",
             "type": "mcq",
             "question": "My house ______ be under the ocean. I'm not sure.",
-            "options": ["will", "might", "is", "was"],
+            "options": [
+              "will",
+              "might",
+              "is",
+              "was"
+            ],
             "correct": 1,
             "explanation": "Không chắc chắn → might."
           },
@@ -139,7 +149,12 @@
             "id": "mcq3",
             "type": "mcq",
             "question": "If we recycle more, we ______ help the Earth.",
-            "options": ["will", "would", "can", "could"],
+            "options": [
+              "will",
+              "would",
+              "can",
+              "could"
+            ],
             "correct": 0,
             "explanation": "Câu điều kiện loại 1 → will."
           },
@@ -147,7 +162,12 @@
             "id": "mcq4",
             "type": "mcq",
             "question": "If you ______ rubbish in the river, it will be polluted.",
-            "options": ["throw", "will throw", "threw", "throwing"],
+            "options": [
+              "throw",
+              "will throw",
+              "threw",
+              "throwing"
+            ],
             "correct": 0,
             "explanation": "Mệnh đề If dùng hiện tại đơn → throw."
           },
@@ -155,7 +175,12 @@
             "id": "mcq5",
             "type": "mcq",
             "question": "This is ______ intelligent robot in the world.",
-            "options": ["the most", "the more", "most", "more"],
+            "options": [
+              "the most",
+              "the more",
+              "most",
+              "more"
+            ],
             "correct": 0,
             "explanation": "Tính từ dài → the most intelligent."
           },
@@ -163,7 +188,12 @@
             "id": "mcq6",
             "type": "mcq",
             "question": "This is ______ robot in the factory.",
-            "options": ["the biggest", "the bigger", "biggest", "bigger"],
+            "options": [
+              "the biggest",
+              "the bigger",
+              "biggest",
+              "bigger"
+            ],
             "correct": 0,
             "explanation": "So sánh nhất → the biggest."
           },
@@ -171,7 +201,12 @@
             "id": "mcq7",
             "type": "mcq",
             "question": "In the past, robots ______ do simple things.",
-            "options": ["can", "could", "will", "might"],
+            "options": [
+              "can",
+              "could",
+              "will",
+              "might"
+            ],
             "correct": 1,
             "explanation": "Khả năng trong quá khứ → could."
           },
@@ -179,7 +214,12 @@
             "id": "mcq8",
             "type": "mcq",
             "question": "Ten years ago, robots ______ recognize faces.",
-            "options": ["can't", "couldn't", "won't", "might not"],
+            "options": [
+              "can't",
+              "couldn't",
+              "won't",
+              "might not"
+            ],
             "correct": 1,
             "explanation": "Phủ định trong quá khứ → couldn't."
           },
@@ -187,7 +227,12 @@
             "id": "mcq9",
             "type": "mcq",
             "question": "We should ______ plastic bottles.",
-            "options": ["recycle", "recycling", "recycled", "to recycle"],
+            "options": [
+              "recycle",
+              "recycling",
+              "recycled",
+              "to recycle"
+            ],
             "correct": 0,
             "explanation": "Should + V nguyên mẫu → recycle."
           },
@@ -195,7 +240,12 @@
             "id": "mcq10",
             "type": "mcq",
             "question": "This is ______ house I've ever seen.",
-            "options": ["the best", "the better", "best", "better"],
+            "options": [
+              "the best",
+              "the better",
+              "best",
+              "better"
+            ],
             "correct": 0,
             "explanation": "Good → the best (bất quy tắc)."
           },
@@ -203,7 +253,12 @@
             "id": "mcq11",
             "type": "mcq",
             "question": "If we plant more trees, the air ______ cleaner.",
-            "options": ["is", "will be", "was", "be"],
+            "options": [
+              "is",
+              "will be",
+              "was",
+              "be"
+            ],
             "correct": 1,
             "explanation": "Câu điều kiện loại 1 → will be."
           },
@@ -211,7 +266,12 @@
             "id": "mcq12",
             "type": "mcq",
             "question": "Houses in the future ______ use solar energy.",
-            "options": ["will", "are", "do", "were"],
+            "options": [
+              "will",
+              "are",
+              "do",
+              "were"
+            ],
             "correct": 0,
             "explanation": "Dự đoán về tương lai → will."
           },
@@ -219,7 +279,12 @@
             "id": "mcq13",
             "type": "mcq",
             "question": "We should ______ old bags instead of buying new ones.",
-            "options": ["reduce", "reuse", "recycle", "throw"],
+            "options": [
+              "reduce",
+              "reuse",
+              "recycle",
+              "throw"
+            ],
             "correct": 1,
             "explanation": "Dùng lại đồ cũ → reuse."
           },
@@ -227,7 +292,12 @@
             "id": "mcq14",
             "type": "mcq",
             "question": "Robots ______ understand people now.",
-            "options": ["can", "could", "will", "might"],
+            "options": [
+              "can",
+              "could",
+              "will",
+              "might"
+            ],
             "correct": 0,
             "explanation": "Khả năng ở hiện tại → can."
           },
@@ -235,7 +305,12 @@
             "id": "mcq15",
             "type": "mcq",
             "question": "This is ______ expensive robot in the shop.",
-            "options": ["the most", "the more", "most", "more"],
+            "options": [
+              "the most",
+              "the more",
+              "most",
+              "more"
+            ],
             "correct": 0,
             "explanation": "Tính từ dài → the most expensive."
           },
@@ -243,7 +318,12 @@
             "id": "mcq16",
             "type": "mcq",
             "question": "If we ______ waste, we will protect the environment.",
-            "options": ["reduce", "will reduce", "reduced", "reducing"],
+            "options": [
+              "reduce",
+              "will reduce",
+              "reduced",
+              "reducing"
+            ],
             "correct": 0,
             "explanation": "Mệnh đề If dùng hiện tại đơn → reduce."
           },
@@ -251,7 +331,12 @@
             "id": "mcq17",
             "type": "mcq",
             "question": "I ______ have a robot in my house. I'm not sure.",
-            "options": ["will", "might", "am", "do"],
+            "options": [
+              "will",
+              "might",
+              "am",
+              "do"
+            ],
             "correct": 1,
             "explanation": "Không chắc chắn → might."
           },
@@ -259,7 +344,12 @@
             "id": "mcq18",
             "type": "mcq",
             "question": "______ robots talk in the past?",
-            "options": ["Can", "Could", "Will", "Do"],
+            "options": [
+              "Can",
+              "Could",
+              "Will",
+              "Do"
+            ],
             "correct": 1,
             "explanation": "Câu hỏi về quá khứ → Could."
           },
@@ -267,7 +357,12 @@
             "id": "mcq19",
             "type": "mcq",
             "question": "I have ______ apple.",
-            "options": ["a", "an", "the", "x"],
+            "options": [
+              "a",
+              "an",
+              "the",
+              "x"
+            ],
             "correct": 1,
             "explanation": "Apple bắt đầu bằng nguyên âm → an."
           },
@@ -275,69 +370,94 @@
             "id": "mcq20",
             "type": "mcq",
             "question": "______ Earth is our home.",
-            "options": ["A", "An", "The", "x"],
+            "options": [
+              "A",
+              "An",
+              "The",
+              "x"
+            ],
             "correct": 2,
             "explanation": "Earth là danh từ duy nhất → the."
           },
           {
             "id": "tf1",
-            "type": "true-false",
+            "type": "mcq",
             "question": "Future houses will use solar energy.",
-            "correct": true,
+            "options": [
+              "True (Đúng)",
+              "False (Sai)"
+            ],
+            "correct": 0,
             "explanation": "Đúng. Bài đọc nói 'These houses will use solar energy'."
           },
           {
             "id": "tf2",
-            "type": "true-false",
+            "type": "mcq",
             "question": "All people will live in modern houses in the future.",
-            "correct": false,
+            "options": [
+              "True (Đúng)",
+              "False (Sai)"
+            ],
+            "correct": 1,
             "explanation": "Sai. Bài đọc nói 'Some people will still live in traditional houses'."
           },
           {
             "id": "tf3",
-            "type": "true-false",
+            "type": "mcq",
             "question": "Plastic bags are good for the environment.",
-            "correct": false,
+            "options": [
+              "True (Đúng)",
+              "False (Sai)"
+            ],
+            "correct": 1,
             "explanation": "Sai. Bài đọc nói 'Plastic bags are very bad for the environment'."
           },
           {
             "id": "tf4",
-            "type": "true-false",
+            "type": "mcq",
             "question": "We should remember the 3Rs to protect the environment.",
-            "correct": true,
+            "options": [
+              "True (Đúng)",
+              "False (Sai)"
+            ],
+            "correct": 0,
             "explanation": "Đúng. Bài đọc nhấn mạnh tầm quan trọng của 3Rs."
           },
           {
             "id": "tf5",
-            "type": "true-false",
+            "type": "mcq",
             "question": "Reusing things is better than buying new things.",
-            "correct": true,
+            "options": [
+              "True (Đúng)",
+              "False (Sai)"
+            ],
+            "correct": 0,
             "explanation": "Đúng. Bài đọc nói 'Reusing things is better than buying new things'."
           },
           {
             "id": "short1",
-            "type": "short-answer",
+            "type": "sa",
             "question": "What kind of energy will future houses use?",
             "answer": "Solar energy",
             "explanation": "Bài đọc nói 'These houses will use solar energy'."
           },
           {
             "id": "short2",
-            "type": "short-answer",
+            "type": "sa",
             "question": "Where might some people live in the future?",
             "answer": "Under the ocean, in space, or on the Moon",
             "explanation": "Bài đọc đề cập đến các vị trí này."
           },
           {
             "id": "short3",
-            "type": "short-answer",
+            "type": "sa",
             "question": "What are the 3Rs?",
             "answer": "Reduce, Reuse, and Recycle",
             "explanation": "Bài đọc giải thích rõ 3Rs."
           },
           {
             "id": "short4",
-            "type": "short-answer",
+            "type": "sa",
             "question": "Why are plastic bags bad for the environment?",
             "answer": "Because they take hundreds of years to disappear",
             "explanation": "Bài đọc nói 'they take hundreds of years to disappear'."

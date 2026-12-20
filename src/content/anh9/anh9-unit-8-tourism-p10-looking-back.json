@@ -15,9 +15,15 @@
       {
         "type": "mcq",
         "question": "The city _____ we visited last summer was famous for its ancient architecture.",
-        "options": ["which", "who", "where", "whose"],
+        "options": [
+          "which",
+          "who",
+          "where",
+          "whose"
+        ],
         "correct": 0,
-        "explanation": "which (hoặc that) làm tân ngữ cho câu chỉ địa danh/vật."
+        "explanation": "which (hoặc that) làm tân ngữ cho câu chỉ địa danh/vật.",
+        "id": "anh9-unit-8-tourism-p10-looking-back-p-1"
       }
     ]
   }

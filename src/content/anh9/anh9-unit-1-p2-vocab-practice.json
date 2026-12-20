@@ -23,72 +23,132 @@
       {
         "type": "mcq",
         "question": "Từ 'suburb' có nghĩa là gì?",
-        "options": ["ngoại ô", "trung tâm thành phố", "cộng đồng", "cơ sở vật chất"],
+        "options": [
+          "ngoại ô",
+          "trung tâm thành phố",
+          "cộng đồng",
+          "cơ sở vật chất"
+        ],
         "correct": 0,
-        "explanation": "suburb = ngoại ô (khu vực bên ngoài trung tâm)."
+        "explanation": "suburb = ngoại ô (khu vực bên ngoài trung tâm).",
+        "id": "anh9-unit-1-p2-vocab-practice-p-1"
       },
       {
         "type": "mcq",
         "question": "'artisan' là người như thế nào?",
-        "options": ["nghệ nhân / thợ thủ công", "thợ điện", "cảnh sát", "người giao hàng"],
+        "options": [
+          "nghệ nhân / thợ thủ công",
+          "thợ điện",
+          "cảnh sát",
+          "người giao hàng"
+        ],
         "correct": 0,
-        "explanation": "artisan = thợ thủ công, nghệ nhân."
+        "explanation": "artisan = thợ thủ công, nghệ nhân.",
+        "id": "anh9-unit-1-p2-vocab-practice-p-2"
       },
       {
         "type": "mcq",
         "question": "'pottery' nghĩa là?",
-        "options": ["đồ gốm", "dệt vải", "thêu", "chạm khắc gỗ"],
+        "options": [
+          "đồ gốm",
+          "dệt vải",
+          "thêu",
+          "chạm khắc gỗ"
+        ],
         "correct": 0,
-        "explanation": "pottery = đồ gốm (làm từ đất sét)."
+        "explanation": "pottery = đồ gốm (làm từ đất sét).",
+        "id": "anh9-unit-1-p2-vocab-practice-p-3"
       },
       {
         "type": "mcq",
         "question": "Cụm 'get on with' có nghĩa là?",
-        "options": ["hòa thuận với", "tìm kiếm", "chăm sóc", "gợi nhớ về"],
+        "options": [
+          "hòa thuận với",
+          "tìm kiếm",
+          "chăm sóc",
+          "gợi nhớ về"
+        ],
         "correct": 0,
-        "explanation": "get on with = có mối quan hệ tốt / hòa thuận với ai."
+        "explanation": "get on with = có mối quan hệ tốt / hòa thuận với ai.",
+        "id": "anh9-unit-1-p2-vocab-practice-p-4"
       },
       {
         "type": "mcq",
         "question": "What does the word 'tradesperson' mean?",
-        "options": ["thợ thủ công", "người buôn bán", "nghệ nhân", "thợ điện"],
+        "options": [
+          "thợ thủ công",
+          "người buôn bán",
+          "nghệ nhân",
+          "thợ điện"
+        ],
         "correct": 1,
-        "explanation": "tradesperson = người buôn bán / thương nhân."
+        "explanation": "tradesperson = người buôn bán / thương nhân.",
+        "id": "anh9-unit-1-p2-vocab-practice-p-5"
       },
       {
         "type": "mcq",
         "question": "A _____ puts out fires and rescues people from burning buildings.",
-        "options": ["police officer", "firefighter", "ambulance driver", "lifeguard"],
+        "options": [
+          "police officer",
+          "firefighter",
+          "ambulance driver",
+          "lifeguard"
+        ],
         "correct": 1,
-        "explanation": "firefighter = lính cứu hỏa."
+        "explanation": "firefighter = lính cứu hỏa.",
+        "id": "anh9-unit-1-p2-vocab-practice-p-6"
       },
       {
         "type": "mcq",
         "question": "'Weaving' is the process of making _____.",
-        "options": ["pottery", "fabric", "paper", "glass"],
+        "options": [
+          "pottery",
+          "fabric",
+          "paper",
+          "glass"
+        ],
         "correct": 1,
-        "explanation": "weaving = dệt vải."
+        "explanation": "weaving = dệt vải.",
+        "id": "anh9-unit-1-p2-vocab-practice-p-7"
       },
       {
         "type": "mcq",
         "question": "The phrasal verb 'take care of' means _____.",
-        "options": ["chăm sóc", "tìm kiếm", "cắt giảm", "thành lập"],
+        "options": [
+          "chăm sóc",
+          "tìm kiếm",
+          "cắt giảm",
+          "thành lập"
+        ],
         "correct": 0,
-        "explanation": "take care of = chăm sóc."
+        "explanation": "take care of = chăm sóc.",
+        "id": "anh9-unit-1-p2-vocab-practice-p-8"
       },
       {
         "type": "mcq",
         "question": "Which word has the stress on the SECOND syllable?",
-        "options": ["suburb", "artisan", "pottery", "garbage"],
+        "options": [
+          "suburb",
+          "artisan",
+          "pottery",
+          "garbage"
+        ],
         "correct": 1,
-        "explanation": "artisan /ɑːˈtɪzæn/ - trọng âm rơi vào âm tiết thứ hai."
+        "explanation": "artisan /ɑːˈtɪzæn/ - trọng âm rơi vào âm tiết thứ hai.",
+        "id": "anh9-unit-1-p2-vocab-practice-p-9"
       },
       {
         "type": "mcq",
         "question": "A _____ collects rubbish from people's houses.",
-        "options": ["garbage collector", "delivery person", "cleaner", "gardener"],
+        "options": [
+          "garbage collector",
+          "delivery person",
+          "cleaner",
+          "gardener"
+        ],
         "correct": 0,
-        "explanation": "garbage collector = người thu gom rác."
+        "explanation": "garbage collector = người thu gom rác.",
+        "id": "anh9-unit-1-p2-vocab-practice-p-10"
       },
       {
         "type": "matching",
@@ -127,7 +187,8 @@
             "right": "get on with"
           }
         ],
-        "explanation": "Ghép đúng nghĩa giữa từ vựng tiếng Anh và nghĩa tiếng Việt."
+        "explanation": "Ghép đúng nghĩa giữa từ vựng tiếng Anh và nghĩa tiếng Việt.",
+        "id": "anh9-unit-1-p2-vocab-practice-p-11"
       }
     ],
     "exercises": [

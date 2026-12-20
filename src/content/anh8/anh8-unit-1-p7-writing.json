@@ -42,7 +42,12 @@
         "id": "p7-ex3",
         "type": "mcq",
         "question": "Complete: '______ my free time, I like playing football.'",
-        "options": ["In", "On", "At", "To"],
+        "options": [
+          "In",
+          "On",
+          "At",
+          "To"
+        ],
         "correct": 0,
         "explanation": "Cấu trúc: In my free time."
       },
@@ -76,7 +81,12 @@
         "id": "p7-ex6",
         "type": "mcq",
         "question": "Complete: 'I ______ interested in learning English.'",
-        "options": ["is", "am", "are", "be"],
+        "options": [
+          "is",
+          "am",
+          "are",
+          "be"
+        ],
         "correct": 1,
         "explanation": "Cấu trúc: I am interested in + V-ing."
       },
@@ -110,7 +120,12 @@
         "id": "p7-ex9",
         "type": "mcq",
         "question": "Complete: 'She ______ reading novels in her spare time.'",
-        "options": ["enjoy", "enjoys", "enjoying", "enjoyed"],
+        "options": [
+          "enjoy",
+          "enjoys",
+          "enjoying",
+          "enjoyed"
+        ],
         "correct": 1,
         "explanation": "She enjoys + V-ing (ngôi thứ 3 số ít)."
       },
@@ -118,7 +133,12 @@
         "id": "p7-ex10",
         "type": "mcq",
         "question": "Which word means 'thích'?",
-        "options": ["dislike", "enjoy", "hate", "avoid"],
+        "options": [
+          "dislike",
+          "enjoy",
+          "hate",
+          "avoid"
+        ],
         "correct": 1,
         "explanation": "'Enjoy' (thưởng thức, thích) nghĩa là thích."
       },
@@ -152,10 +172,11 @@
       },
       {
         "id": "p7-ex15",
-        "type": "sa",
+        "type": "essay",
         "question_text": "Write a paragraph (50-70 words) about your favorite hobby. Use at least 3 vocabulary words from this lesson.",
         "answer_guide": "Sample Answer:\n\nMy favorite hobby is reading books. I enjoy reading novels and comics in my free time. I usually read for about one hour every day after school. Reading helps me relax and learn new things. I am interested in science fiction and adventure stories. I also like reading manga and graphic novels. Reading is a great way to spend my leisure time.\n\n(Word count: 58 words)\n\nKey features:\n✓ Clear introduction of the hobby\n✓ Specific details about when and how long\n✓ Use of vocabulary: enjoy, free time, interested in, leisure time\n✓ Personal connection and reasons",
-        "explanation": "Bài viết cần mô tả rõ sở thích, sử dụng từ vựng đã học, và giải thích tại sao bạn thích hoạt động đó."
+        "explanation": "Bài viết cần mô tả rõ sở thích, sử dụng từ vựng đã học, và giải thích tại sao bạn thích hoạt động đó.",
+        "question": "Write a paragraph (50-70 words) about your favorite hobby. Use at least 3 vocabulary words from this lesson."
       }
     ]
   }

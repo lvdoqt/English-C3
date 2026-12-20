@@ -15,16 +15,28 @@
       {
         "type": "mcq",
         "question": "My father promised _____ us to Hanoi's Old Quarter next weekend.",
-        "options": ["to take", "taking", "take", "took"],
+        "options": [
+          "to take",
+          "taking",
+          "take",
+          "took"
+        ],
         "correct": 0,
-        "explanation": "promise + to-V ➜ 'to take'."
+        "explanation": "promise + to-V ➜ 'to take'.",
+        "id": "anh9-unit-6-vietnamese-lifestyles-then-and-now-p10-looking-back-p-1"
       },
       {
         "type": "mcq",
         "question": "They avoid _____ late at night to get enough sleep.",
-        "options": ["staying up", "to stay up", "stay up", "stayed up"],
+        "options": [
+          "staying up",
+          "to stay up",
+          "stay up",
+          "stayed up"
+        ],
         "correct": 0,
-        "explanation": "avoid + V-ing ➜ 'staying up'."
+        "explanation": "avoid + V-ing ➜ 'staying up'.",
+        "id": "anh9-unit-6-vietnamese-lifestyles-then-and-now-p10-looking-back-p-2"
       }
     ]
   }

@@ -183,7 +183,12 @@
             "id": "mcq1",
             "type": "mcq",
             "question": "______ do you watch on TV?",
-            "options": ["What", "Where", "When", "Who"],
+            "options": [
+              "What",
+              "Where",
+              "When",
+              "Who"
+            ],
             "correct": 0,
             "explanation": "Hỏi về vật (chương trình) → dùng 'What'."
           },
@@ -191,7 +196,12 @@
             "id": "mcq2",
             "type": "mcq",
             "question": "I like cartoons ______ comedies.",
-            "options": ["and", "but", "or", "so"],
+            "options": [
+              "and",
+              "but",
+              "or",
+              "so"
+            ],
             "correct": 0,
             "explanation": "Nối hai ý tương đương → dùng 'and'."
           },
@@ -199,7 +209,12 @@
             "id": "mcq3",
             "type": "mcq",
             "question": "I like this show ______ it's funny.",
-            "options": ["because", "although", "but", "so"],
+            "options": [
+              "because",
+              "although",
+              "but",
+              "so"
+            ],
             "correct": 0,
             "explanation": "Chỉ nguyên nhân → dùng 'because'."
           },
@@ -207,7 +222,12 @@
             "id": "mcq4",
             "type": "mcq",
             "question": "I ______ football yesterday.",
-            "options": ["play", "played", "plays", "playing"],
+            "options": [
+              "play",
+              "played",
+              "plays",
+              "playing"
+            ],
             "correct": 1,
             "explanation": "Có 'yesterday' → Past Simple. Play + ed → played."
           },
@@ -215,7 +235,12 @@
             "id": "mcq5",
             "type": "mcq",
             "question": "She ______ swimming last week.",
-            "options": ["go", "goes", "went", "going"],
+            "options": [
+              "go",
+              "goes",
+              "went",
+              "going"
+            ],
             "correct": 2,
             "explanation": "Có 'last week' → Past Simple. Go (bất quy tắc) → went."
           },
@@ -223,7 +248,12 @@
             "id": "mcq6",
             "type": "mcq",
             "question": "______ you watch the match?",
-            "options": ["Do", "Does", "Did", "Are"],
+            "options": [
+              "Do",
+              "Does",
+              "Did",
+              "Are"
+            ],
             "correct": 2,
             "explanation": "Câu hỏi ở quá khứ đơn: Did + S + V?"
           },
@@ -231,7 +261,12 @@
             "id": "mcq7",
             "type": "mcq",
             "question": "______ faster!",
-            "options": ["Run", "Runs", "Running", "To run"],
+            "options": [
+              "Run",
+              "Runs",
+              "Running",
+              "To run"
+            ],
             "correct": 0,
             "explanation": "Câu mệnh lệnh: V (nguyên mẫu)."
           },
@@ -239,7 +274,12 @@
             "id": "mcq8",
             "type": "mcq",
             "question": "______ play in the street!",
-            "options": ["Not", "Don't", "Doesn't", "Didn't"],
+            "options": [
+              "Not",
+              "Don't",
+              "Doesn't",
+              "Didn't"
+            ],
             "correct": 1,
             "explanation": "Câu mệnh lệnh phủ định: Don't + V."
           },
@@ -247,7 +287,12 @@
             "id": "mcq9",
             "type": "mcq",
             "question": "This is ______ city.",
-            "options": ["I", "my", "mine", "me"],
+            "options": [
+              "I",
+              "my",
+              "mine",
+              "me"
+            ],
             "correct": 1,
             "explanation": "Tính từ sở hữu đứng trước danh từ → my."
           },
@@ -255,7 +300,12 @@
             "id": "mcq10",
             "type": "mcq",
             "question": "This city is ______.",
-            "options": ["I", "my", "mine", "me"],
+            "options": [
+              "I",
+              "my",
+              "mine",
+              "me"
+            ],
             "correct": 2,
             "explanation": "Đại từ sở hữu đứng một mình → mine."
           },
@@ -263,7 +313,12 @@
             "id": "mcq11",
             "type": "mcq",
             "question": "______ country is beautiful.",
-            "options": ["She", "Her", "Hers", "She's"],
+            "options": [
+              "She",
+              "Her",
+              "Hers",
+              "She's"
+            ],
             "correct": 1,
             "explanation": "Tính từ sở hữu đứng trước danh từ → Her."
           },
@@ -271,7 +326,12 @@
             "id": "mcq12",
             "type": "mcq",
             "question": "That book is ______.",
-            "options": ["you", "your", "yours", "you're"],
+            "options": [
+              "you",
+              "your",
+              "yours",
+              "you're"
+            ],
             "correct": 2,
             "explanation": "Đại từ sở hữu đứng một mình → yours."
           },
@@ -279,7 +339,12 @@
             "id": "mcq13",
             "type": "mcq",
             "question": "The programme is boring, ______ I don't watch it.",
-            "options": ["and", "but", "or", "so"],
+            "options": [
+              "and",
+              "but",
+              "or",
+              "so"
+            ],
             "correct": 3,
             "explanation": "Chỉ kết quả → dùng 'so'."
           },
@@ -287,7 +352,12 @@
             "id": "mcq14",
             "type": "mcq",
             "question": "______ the film is long, it's interesting.",
-            "options": ["Because", "Although", "But", "So"],
+            "options": [
+              "Because",
+              "Although",
+              "But",
+              "So"
+            ],
             "correct": 1,
             "explanation": "Chỉ sự nhượng bộ → dùng 'Although'."
           },
@@ -295,7 +365,12 @@
             "id": "mcq15",
             "type": "mcq",
             "question": "I ______ play football yesterday.",
-            "options": ["don't", "doesn't", "didn't", "not"],
+            "options": [
+              "don't",
+              "doesn't",
+              "didn't",
+              "not"
+            ],
             "correct": 2,
             "explanation": "Phủ định ở quá khứ đơn: didn't + V."
           },
@@ -303,7 +378,12 @@
             "id": "mcq16",
             "type": "mcq",
             "question": "I ______ football every day.",
-            "options": ["play", "go", "do", "make"],
+            "options": [
+              "play",
+              "go",
+              "do",
+              "make"
+            ],
             "correct": 0,
             "explanation": "Football là ball sport → dùng 'play'."
           },
@@ -311,7 +391,12 @@
             "id": "mcq17",
             "type": "mcq",
             "question": "She ______ swimming on Sundays.",
-            "options": ["plays", "goes", "does", "makes"],
+            "options": [
+              "plays",
+              "goes",
+              "does",
+              "makes"
+            ],
             "correct": 1,
             "explanation": "Swimming là -ing sport → dùng 'go'."
           },
@@ -319,7 +404,12 @@
             "id": "mcq18",
             "type": "mcq",
             "question": "______ is your favourite MC?",
-            "options": ["What", "Where", "When", "Who"],
+            "options": [
+              "What",
+              "Where",
+              "When",
+              "Who"
+            ],
             "correct": 3,
             "explanation": "Hỏi về người → dùng 'Who'."
           },
@@ -327,7 +417,12 @@
             "id": "mcq19",
             "type": "mcq",
             "question": "London is famous ______ Big Ben.",
-            "options": ["for", "with", "of", "at"],
+            "options": [
+              "for",
+              "with",
+              "of",
+              "at"
+            ],
             "correct": 0,
             "explanation": "Famous for: nổi tiếng về..."
           },
@@ -335,49 +430,74 @@
             "id": "mcq20",
             "type": "mcq",
             "question": "Our team ______ the match yesterday.",
-            "options": ["win", "wins", "won", "winning"],
+            "options": [
+              "win",
+              "wins",
+              "won",
+              "winning"
+            ],
             "correct": 2,
             "explanation": "Có 'yesterday' → Past Simple. Win (bất quy tắc) → won."
           },
           {
             "id": "msq1",
-            "type": "msq",
+            "type": "mcq",
             "question_text": "Wh-questions are used to ask for information.",
-            "options": ["True", "False"],
+            "options": [
+              "True",
+              "False"
+            ],
             "correct": 0,
-            "explanation": "Đúng. Câu hỏi Wh- dùng để hỏi thông tin."
+            "explanation": "Đúng. Câu hỏi Wh- dùng để hỏi thông tin.",
+            "question": "Wh-questions are used to ask for information."
           },
           {
             "id": "msq2",
-            "type": "msq",
+            "type": "mcq",
             "question_text": "'Because' is used to show result.",
-            "options": ["True", "False"],
+            "options": [
+              "True",
+              "False"
+            ],
             "correct": 1,
-            "explanation": "Sai. 'Because' chỉ nguyên nhân, 'so' chỉ kết quả."
+            "explanation": "Sai. 'Because' chỉ nguyên nhân, 'so' chỉ kết quả.",
+            "question": "'Because' is used to show result."
           },
           {
             "id": "msq3",
-            "type": "msq",
+            "type": "mcq",
             "question_text": "Past Simple is used for actions that happened in the past.",
-            "options": ["True", "False"],
+            "options": [
+              "True",
+              "False"
+            ],
             "correct": 0,
-            "explanation": "Đúng. Thì quá khứ đơn dùng cho hành động đã xảy ra trong quá khứ."
+            "explanation": "Đúng. Thì quá khứ đơn dùng cho hành động đã xảy ra trong quá khứ.",
+            "question": "Past Simple is used for actions that happened in the past."
           },
           {
             "id": "msq4",
-            "type": "msq",
+            "type": "mcq",
             "question_text": "Imperatives always use 'please'.",
-            "options": ["True", "False"],
+            "options": [
+              "True",
+              "False"
+            ],
             "correct": 1,
-            "explanation": "Sai. 'Please' làm câu mệnh lệnh lịch sự hơn nhưng không bắt buộc."
+            "explanation": "Sai. 'Please' làm câu mệnh lệnh lịch sự hơn nhưng không bắt buộc.",
+            "question": "Imperatives always use 'please'."
           },
           {
             "id": "msq5",
-            "type": "msq",
+            "type": "mcq",
             "question_text": "Possessive pronouns stand alone without a noun.",
-            "options": ["True", "False"],
+            "options": [
+              "True",
+              "False"
+            ],
             "correct": 0,
-            "explanation": "Đúng. Đại từ sở hữu đứng một mình, không cần danh từ theo sau."
+            "explanation": "Đúng. Đại từ sở hữu đứng một mình, không cần danh từ theo sau.",
+            "question": "Possessive pronouns stand alone without a noun."
           },
           {
             "id": "sa1",
@@ -412,28 +532,36 @@
             "type": "essay",
             "question_text": "Write a short paragraph (50-70 words) about your TV habits. Use Wh-questions and conjunctions.",
             "sample_answer": "I love watching television. My favourite programme is a game show because it's very exciting. I watch TV every evening after dinner. I usually watch cartoons and comedies, but I don't like news programmes. My brother likes sports programmes, so we sometimes watch football matches together. Although we have different tastes, we enjoy watching TV together. What do you like watching on TV?",
-            "explanation": "Bài viết sử dụng: Wh-questions (What do you like watching?), Conjunctions (because, but, so, although), Present Simple tense."
+            "explanation": "Bài viết sử dụng: Wh-questions (What do you like watching?), Conjunctions (because, but, so, although), Present Simple tense.",
+            "question": "Write a short paragraph (50-70 words) about your TV habits. Use Wh-questions and conjunctions.",
+            "answer_guide": "I love watching television. My favourite programme is a game show because it's very exciting. I watch TV every evening after dinner. I usually watch cartoons and comedies, but I don't like news programmes. My brother likes sports programmes, so we sometimes watch football matches together. Although we have different tastes, we enjoy watching TV together. What do you like watching on TV?"
           },
           {
             "id": "essay2",
             "type": "essay",
             "question_text": "Write a short paragraph (50-70 words) about a sports event you watched or played. Use Past Simple and imperatives.",
             "sample_answer": "Last Saturday, I played football with my friends at the sports centre. Our team played very well. I scored two goals and we won 4-2. It was amazing! My coach said, 'Run faster! Pass the ball!' We followed his instructions. After the match, he said, 'Well done! Don't give up!' I was very happy. Although I was tired, I enjoyed the game very much. I want to play again next weekend.",
-            "explanation": "Bài viết sử dụng: Past Simple (played, scored, won, was, said, followed, enjoyed), Imperatives (Run faster! Pass the ball! Don't give up!), Conjunctions (Although)."
+            "explanation": "Bài viết sử dụng: Past Simple (played, scored, won, was, said, followed, enjoyed), Imperatives (Run faster! Pass the ball! Don't give up!), Conjunctions (Although).",
+            "question": "Write a short paragraph (50-70 words) about a sports event you watched or played. Use Past Simple and imperatives.",
+            "answer_guide": "Last Saturday, I played football with my friends at the sports centre. Our team played very well. I scored two goals and we won 4-2. It was amazing! My coach said, 'Run faster! Pass the ball!' We followed his instructions. After the match, he said, 'Well done! Don't give up!' I was very happy. Although I was tired, I enjoyed the game very much. I want to play again next weekend."
           },
           {
             "id": "essay3",
             "type": "essay",
             "question_text": "Write a short paragraph (50-70 words) about your favourite city. Use possessive adjectives and pronouns.",
             "sample_answer": "My favourite city is Paris. It's the capital of France. Paris is famous for the Eiffel Tower. My dream is to visit it one day. My sister's favourite city is London, but mine is Paris. I think Paris is more beautiful than other cities. Its landmarks are amazing. My parents visited Paris last year. Their photos are wonderful. I hope our family can go there together soon.",
-            "explanation": "Bài viết sử dụng: Possessive adjectives (My favourite, My dream, My sister's, Its landmarks, Their photos, our family), Possessive pronouns (mine), Comparative adjectives (more beautiful than)."
+            "explanation": "Bài viết sử dụng: Possessive adjectives (My favourite, My dream, My sister's, Its landmarks, Their photos, our family), Possessive pronouns (mine), Comparative adjectives (more beautiful than).",
+            "question": "Write a short paragraph (50-70 words) about your favourite city. Use possessive adjectives and pronouns.",
+            "answer_guide": "My favourite city is Paris. It's the capital of France. Paris is famous for the Eiffel Tower. My dream is to visit it one day. My sister's favourite city is London, but mine is Paris. I think Paris is more beautiful than other cities. Its landmarks are amazing. My parents visited Paris last year. Their photos are wonderful. I hope our family can go there together soon."
           },
           {
             "id": "essay4",
             "type": "essay",
             "question_text": "Write a short paragraph (50-70 words) combining topics from Units 7-9. Use various grammar structures.",
             "sample_answer": "Last weekend was amazing! On Saturday, I watched a sports programme on TV. My favourite team won the match 3-1. I was very excited because they played very well. On Sunday, my family went to the city centre. We visited the museum and took many photos. My brother's camera is better than mine, so his photos are clearer. Although we were tired, we enjoyed our weekend very much. What did you do last weekend?",
-            "explanation": "Bài viết kết hợp: Past Simple (watched, won, was, played, went, visited, took, were, enjoyed, did), Conjunctions (because, so, although), Possessive adjectives/pronouns (My favourite, My brother's, mine), Wh-questions (What did you do?), Comparative adjectives (better than, clearer)."
+            "explanation": "Bài viết kết hợp: Past Simple (watched, won, was, played, went, visited, took, were, enjoyed, did), Conjunctions (because, so, although), Possessive adjectives/pronouns (My favourite, My brother's, mine), Wh-questions (What did you do?), Comparative adjectives (better than, clearer).",
+            "question": "Write a short paragraph (50-70 words) combining topics from Units 7-9. Use various grammar structures.",
+            "answer_guide": "Last weekend was amazing! On Saturday, I watched a sports programme on TV. My favourite team won the match 3-1. I was very excited because they played very well. On Sunday, my family went to the city centre. We visited the museum and took many photos. My brother's camera is better than mine, so his photos are clearer. Although we were tired, we enjoyed our weekend very much. What did you do last weekend?"
           }
         ]
       }

@@ -15,145 +15,170 @@
       {
         "type": "reading",
         "title": "Reading Comprehension Task",
-        "text": "Choosing a future career is one of the most important decisions for high school students. Career advisors suggest that students should analyze their personal interests, strengths, and passions before choosing a university or vocational training program. In the modern job market, technical qualifications alone are not enough; soft skills like teamwork, problem-solving, and adaptability are highly valued by employers."
+        "text": "Choosing a future career is one of the most important decisions for high school students. Career advisors suggest that students should analyze their personal interests, strengths, and passions before choosing a university or vocational training program. In the modern job market, technical qualifications alone are not enough; soft skills like teamwork, problem-solving, and adaptability are highly valued by employers.",
+        "id": "anh9-unit-12-career-choices-p5-closer-look-1-p-1"
       },
       {
-        "q": "What is another word for job or profession?",
-        "opts": [
+        "type": "mcq",
+        "question": "What is another word for job or profession?",
+        "options": [
           "occupation",
           "accent",
           "itinerary",
           "habitat"
         ],
-        "c": 0,
-        "exp": "occupation = nghề nghiệp."
+        "correct": 0,
+        "explanation": "occupation = nghề nghiệp.",
+        "id": "anh9-unit-12-career-choices-p5-closer-look-1-p-2"
       },
       {
-        "q": "My father told me _____ hard to achieve my career goals.",
-        "opts": [
+        "type": "mcq",
+        "question": "My father told me _____ hard to achieve my career goals.",
+        "options": [
           "to work",
           "working",
           "work",
           "worked"
         ],
-        "c": 0,
-        "exp": "Reported command: 'told me to work'."
+        "correct": 0,
+        "explanation": "Reported command: 'told me to work'.",
+        "id": "anh9-unit-12-career-choices-p5-closer-look-1-p-3"
       },
       {
-        "q": "The teacher asked us _____ our homework on time.",
-        "opts": [
+        "type": "mcq",
+        "question": "The teacher asked us _____ our homework on time.",
+        "options": [
           "to submit",
           "submitting",
           "submit",
           "submitted"
         ],
-        "c": 0,
-        "exp": "Reported request: 'asked us to submit'."
+        "correct": 0,
+        "explanation": "Reported request: 'asked us to submit'.",
+        "id": "anh9-unit-12-career-choices-p5-closer-look-1-p-4"
       },
       {
-        "q": "A document detailing a job applicant's work history is a _____.",
-        "opts": [
+        "type": "mcq",
+        "question": "A document detailing a job applicant's work history is a _____.",
+        "options": [
           "resume",
           "canyon",
           "thatched house",
           "glacier"
         ],
-        "c": 0,
-        "exp": "resume / CV = sơ yếu lý lịch."
+        "correct": 0,
+        "explanation": "resume / CV = sơ yếu lý lịch.",
+        "id": "anh9-unit-12-career-choices-p5-closer-look-1-p-5"
       },
       {
-        "q": "She said that she _____ to become a computer programmer.",
-        "opts": [
+        "type": "mcq",
+        "question": "She said that she _____ to become a computer programmer.",
+        "options": [
           "wanted",
           "wants",
           "wanting",
           "will want"
         ],
-        "c": 0,
-        "exp": "Reported statement: lùi 'wants' thành 'wanted'."
+        "correct": 0,
+        "explanation": "Reported statement: lùi 'wants' thành 'wanted'.",
+        "id": "anh9-unit-12-career-choices-p5-closer-look-1-p-6"
       },
       {
-        "q": "High academic _____ help you apply for competitive jobs.",
-        "opts": [
+        "type": "mcq",
+        "question": "High academic _____ help you apply for competitive jobs.",
+        "options": [
           "qualifications",
           "delays",
           "obstacles",
           "anxieties"
         ],
-        "c": 0,
-        "exp": "qualifications = bằng cấp, trình độ."
+        "correct": 0,
+        "explanation": "qualifications = bằng cấp, trình độ.",
+        "id": "anh9-unit-12-career-choices-p5-closer-look-1-p-7"
       },
       {
-        "q": "The hiring manager asked the _____ about his work experience.",
-        "opts": [
+        "type": "mcq",
+        "question": "The hiring manager asked the _____ about his work experience.",
+        "options": [
           "interviewee",
           "counsellor",
           "artisan",
           "collector"
         ],
-        "c": 0,
-        "exp": "interviewee = người dự phỏng vấn xin việc."
+        "correct": 0,
+        "explanation": "interviewee = người dự phỏng vấn xin việc.",
+        "id": "anh9-unit-12-career-choices-p5-closer-look-1-p-8"
       },
       {
-        "q": "He said, 'I am preparing my resume.' ➜ He said that he _____ his resume.",
-        "opts": [
+        "type": "mcq",
+        "question": "He said, 'I am preparing my resume.' ➜ He said that he _____ his resume.",
+        "options": [
           "was preparing",
           "is preparing",
           "prepares",
           "has prepared"
         ],
-        "c": 0,
-        "exp": "Lùi 'am preparing' ➜ 'was preparing'."
+        "correct": 0,
+        "explanation": "Lùi 'am preparing' ➜ 'was preparing'.",
+        "id": "anh9-unit-12-career-choices-p5-closer-look-1-p-9"
       },
       {
-        "q": "Working with enthusiasm comes from having a strong _____ for your job.",
-        "opts": [
+        "type": "mcq",
+        "question": "Working with enthusiasm comes from having a strong _____ for your job.",
+        "options": [
           "passion",
           "delay",
           "bare feet",
           "accent"
         ],
-        "c": 0,
-        "exp": "passion = niềm đam mê."
+        "correct": 0,
+        "explanation": "passion = niềm đam mê.",
+        "id": "anh9-unit-12-career-choices-p5-closer-look-1-p-10"
       },
       {
-        "q": "The advisor told the students _____ their time effectively.",
-        "opts": [
+        "type": "mcq",
+        "question": "The advisor told the students _____ their time effectively.",
+        "options": [
           "to manage",
           "managing",
           "manage",
           "managed"
         ],
-        "c": 0,
-        "exp": "told someone to V."
+        "correct": 0,
+        "explanation": "told someone to V.",
+        "id": "anh9-unit-12-career-choices-p5-closer-look-1-p-11"
       },
       {
-        "q": "Which of the following are job-related terms? (Select 2 correct answers)",
-        "opts": [
+        "type": "msq",
+        "question": "Which of the following are job-related terms? (Select 2 correct answers)",
+        "options": [
           "Resume",
           "Glacier",
           "Qualification",
           "Thatched roof"
         ],
-        "c": [
+        "correct": [
           0,
           2
         ],
-        "exp": "Resume (CV) và Qualification (trình độ) là các từ liên quan đến nghề nghiệp."
+        "explanation": "Resume (CV) và Qualification (trình độ) là các từ liên quan đến nghề nghiệp.",
+        "id": "anh9-unit-12-career-choices-p5-closer-look-1-p-12"
       },
       {
-        "q": "Which reporting verbs are commonly used for reported commands? (Select 2 correct answers)",
-        "opts": [
+        "type": "msq",
+        "question": "Which reporting verbs are commonly used for reported commands? (Select 2 correct answers)",
+        "options": [
           "tell / told",
           "ask / asked",
           "sing / sang",
           "cook / cooked"
         ],
-        "c": [
+        "correct": [
           0,
           1
         ],
-        "exp": "Tường thuật câu mệnh lệnh dùng 'told someone to V' hoặc 'asked someone to V'."
+        "explanation": "Tường thuật câu mệnh lệnh dùng 'told someone to V' hoặc 'asked someone to V'.",
+        "id": "anh9-unit-12-career-choices-p5-closer-look-1-p-13"
       },
       {
         "type": "matching",
@@ -180,19 +205,32 @@
             "right": "sơ yếu lý lịch (CV)"
           }
         ],
-        "explanation": "Ghép đúng cặp từ vựng theo chủ đề bài học."
+        "explanation": "Ghép đúng cặp từ vựng theo chủ đề bài học.",
+        "id": "anh9-unit-12-career-choices-p5-closer-look-1-p-14"
       },
       {
-        "type": "fill_in_blank",
-        "question": "Submit your _____ to the HR department. (resume/accent)",
-        "answer": "resume",
-        "explanation": "resume = hồ sơ xin việc."
+        "type": "fib",
+        "question_text": "Điền từ thích hợp vào chỗ trống:",
+        "sentences": [
+          "Submit your {0} to the HR department. (resume/accent)"
+        ],
+        "blanks": [
+          "resume"
+        ],
+        "explanation": "resume = hồ sơ xin việc.",
+        "id": "anh9-unit-12-career-choices-p5-closer-look-1-p-15"
       },
       {
-        "type": "fill_in_blank",
-        "question": "Choose an _____ that matches your interest. (occupation/canyon)",
-        "answer": "occupation",
-        "explanation": "occupation = nghề nghiệp."
+        "type": "fib",
+        "question_text": "Điền từ thích hợp vào chỗ trống:",
+        "sentences": [
+          "Choose an {0} that matches your interest. (occupation/canyon)"
+        ],
+        "blanks": [
+          "occupation"
+        ],
+        "explanation": "occupation = nghề nghiệp.",
+        "id": "anh9-unit-12-career-choices-p5-closer-look-1-p-16"
       }
     ]
   }

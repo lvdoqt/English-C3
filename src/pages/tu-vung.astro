@@ -1,0 +1,107 @@
+---
+import Layout from '@/layouts/Layout.astro';
+import { getAllVocabulary } from '@/lib/vocabulary';
+
+const base = import.meta.env.BASE_URL;
+const vocab = getAllVocabulary(base);
+const grades = [12, 11, 10, 9, 8, 7, 6];
+const safeJson = JSON.stringify(vocab).replace(/<\/script/gi, '<\\/script');
+---
+
+<Layout
+  title="Kho Từ Vựng & Flashcard SRS — Học Tiếng Anh Global Success"
+  description="Ôn tập từ vựng tiếng Anh lớp 6–12 bằng Flashcard lặp lại ngắt quãng (SM-2), nghe phát âm Anh–Anh/Anh–Mỹ, trắc nghiệm nghĩa và chép chính tả."
+>
+  <section class="relative bg-gradient-to-br from-indigo-700 via-blue-600 to-cyan-600 text-white pt-28 pb-14 overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="inline-flex items-center gap-2 px-3 py-1 bg-white/15 border border-white/20 rounded-full text-xs font-semibold mb-4">
+        🧠 Active Recall &amp; Spaced Repetition (SM-2)
+      </div>
+      <h1 class="text-3xl sm:text-5xl font-display font-black mb-3">Kho Từ Vựng &amp; Sổ Từ SRS</h1>
+      <p class="text-white/85 text-base sm:text-lg max-w-2xl">
+        Tổng hợp từ vựng cốt lõi theo từng Unit lớp 6–12. Nghe giọng Anh–Anh / Anh–Mỹ, lưu từ khó, ôn Flashcard thông minh, trắc nghiệm nghĩa và nghe chép chính tả.
+      </p>
+
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-3 mt-8 max-w-3xl">
+        <div class="bg-white/10 backdrop-blur-sm border border-white/15 rounded-2xl p-4">
+          <div id="stat-total" class="text-2xl font-black">{vocab.length}</div>
+          <div class="text-xs text-white/75 mt-0.5">Tổng từ vựng</div>
+        </div>
+        <div class="bg-white/10 backdrop-blur-sm border border-white/15 rounded-2xl p-4">
+          <div id="stat-saved" class="text-2xl font-black text-amber-300">0</div>
+          <div class="text-xs text-white/75 mt-0.5">Đã lưu sổ từ</div>
+        </div>
+        <div class="bg-white/10 backdrop-blur-sm border border-white/15 rounded-2xl p-4">
+          <div id="stat-due" class="text-2xl font-black text-rose-200">0</div>
+          <div class="text-xs text-white/75 mt-0.5">Cần ôn hôm nay</div>
+        </div>
+        <div class="bg-white/10 backdrop-blur-sm border border-white/15 rounded-2xl p-4">
+          <div id="stat-mastered" class="text-2xl font-black text-emerald-300">0</div>
+          <div class="text-xs text-white/75 mt-0.5">Đã thành thạo</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-6">
+    <!-- Controls & Filters -->
+    <div class="bg-white dark:bg-gray-800 rounded-2xl border border-gray-200 dark:border-gray-700 p-5 shadow-sm space-y-4">
+      <div class="flex flex-wrap items-center justify-between gap-3">
+        <div class="flex flex-wrap gap-2">
+          <button type="button" data-vocab-mode="list">📋 Danh sách từ</button>
+          <button type="button" data-vocab-mode="flashcard">🃏 Flashcard SRS</button>
+          <button type="button" data-vocab-mode="quiz">🎯 Trắc nghiệm nghĩa</button>
+          <button type="button" data-vocab-mode="dictation">🎧 Nghe &amp; Chép chính tả</button>
+        </div>
+        <div class="flex items-center gap-2">
+          <span class="text-xs font-semibold text-gray-500 dark:text-gray-400">Giọng &amp; Tốc độ:</span>
+          <div id="vocab-speech-toolbar"></div>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 pt-3 border-t border-gray-100 dark:border-gray-700">
+        <input
+          id="vocab-search-input"
+          type="search"
+          placeholder="Tìm từ tiếng Anh hoặc nghĩa..."
+          class="px-4 py-2.5 rounded-xl border border-gray-300 dark:border-gray-600 bg-gray-50 dark:bg-gray-700 text-sm text-gray-900 dark:text-gray-100 focus:border-blue-500 focus:outline-none"
+        />
+        <select
+          id="vocab-grade-filter"
+          class="px-4 py-2.5 rounded-xl border border-gray-300 dark:border-gray-600 bg-gray-50 dark:bg-gray-700 text-sm text-gray-900 dark:text-gray-100 focus:border-blue-500 focus:outline-none cursor-pointer"
+        >
+          <option value="">Tất cả khối lớp (6–12)</option>
+          {grades.map(g => <option value={String(g)}>Tiếng Anh Lớp {g}</option>)}
+        </select>
+        <select
+          id="vocab-unit-filter"
+          class="px-4 py-2.5 rounded-xl border border-gray-300 dark:border-gray-600 bg-gray-50 dark:bg-gray-700 text-sm text-gray-900 dark:text-gray-100 focus:border-blue-500 focus:outline-none cursor-pointer"
+        >
+          <option value="">Tất cả Unit</option>
+        </select>
+        <select
+          id="vocab-source-filter"
+          class="px-4 py-2.5 rounded-xl border border-gray-300 dark:border-gray-600 bg-gray-50 dark:bg-gray-700 text-sm text-gray-900 dark:text-gray-100 focus:border-blue-500 focus:outline-none cursor-pointer"
+        >
+          <option value="all">Nguồn: Tất cả từ</option>
+          <option value="saved">★ Sổ từ đã lưu</option>
+          <option value="due">🔥 Cần ôn hôm nay</option>
+        </select>
+      </div>
+    </div>
+
+    <!-- Interactive Stage -->
+    <div id="vocab-stage" class="min-h-[320px]"></div>
+  </div>
+
+  <script type="application/json" id="vocab-catalog" set:html={safeJson}></script>
+
+  <script>
+    import { initVocabHub } from '@/lib/vocab-hub';
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', initVocabHub);
+    } else {
+      initVocabHub();
+    }
+  </script>
+</Layout>

@@ -19,9 +19,15 @@
       {
         "type": "mcq",
         "question": "Which component gets primary stress in the compound noun 'package tour'?",
-        "options": ["The first word 'package'", "The second word 'tour'", "Both words equally", "Neither word"],
+        "options": [
+          "The first word 'package'",
+          "The second word 'tour'",
+          "Both words equally",
+          "Neither word"
+        ],
         "correct": 0,
-        "explanation": "Trong danh từ ghép, trọng âm rơi vào từ thứ nhất: ˈpackage tour."
+        "explanation": "Trong danh từ ghép, trọng âm rơi vào từ thứ nhất: ˈpackage tour.",
+        "id": "anh9-unit-8-tourism-p5-closer-look-1-p-1"
       }
     ]
   }

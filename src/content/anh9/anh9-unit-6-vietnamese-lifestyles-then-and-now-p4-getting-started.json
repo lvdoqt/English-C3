@@ -23,9 +23,15 @@
       {
         "type": "mcq",
         "question": "How many generations lived together in Linh's grandma's house in the past?",
-        "options": ["Three generations", "One generation", "Four generations", "Two generations"],
+        "options": [
+          "Three generations",
+          "One generation",
+          "Four generations",
+          "Two generations"
+        ],
         "correct": 0,
-        "explanation": "Grandma says: 'Three generations lived under one thatched roof.'"
+        "explanation": "Grandma says: 'Three generations lived under one thatched roof.'",
+        "id": "anh9-unit-6-vietnamese-lifestyles-then-and-now-p4-getting-started-p-1"
       }
     ]
   }

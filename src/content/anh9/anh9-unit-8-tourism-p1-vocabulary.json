@@ -15,16 +15,28 @@
       {
         "type": "mcq",
         "question": "A holiday where travel, hotel, and meals are arranged together for one fixed price is a _____.",
-        "options": ["package tour", "bare feet", "thatched house", "counsellor"],
+        "options": [
+          "package tour",
+          "bare feet",
+          "thatched house",
+          "counsellor"
+        ],
         "correct": 0,
-        "explanation": "package tour = chuyến du lịch trọn gói."
+        "explanation": "package tour = chuyến du lịch trọn gói.",
+        "id": "anh9-unit-8-tourism-p1-vocabulary-p-1"
       },
       {
         "type": "mcq",
         "question": "Before traveling, you should check your travel _____ to know the flight and hotel schedule.",
-        "options": ["itinerary", "priority", "anxiety", "generation gap"],
+        "options": [
+          "itinerary",
+          "priority",
+          "anxiety",
+          "generation gap"
+        ],
         "correct": 0,
-        "explanation": "itinerary = lịch trình chuyến đi."
+        "explanation": "itinerary = lịch trình chuyến đi.",
+        "id": "anh9-unit-8-tourism-p1-vocabulary-p-2"
       }
     ]
   }

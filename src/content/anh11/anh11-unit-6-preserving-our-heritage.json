@@ -381,36 +381,39 @@
           },
           {
             "id": "msq1",
-            "type": "msq",
+            "type": "mcq",
             "question_text": "To-infinitive clauses can be used to express purpose.",
             "options": [
               "True",
               "False"
             ],
             "correct": 0,
-            "explanation": "Đúng. Mệnh đề to-infinitive có thể diễn tả mục đích (để làm gì)."
+            "explanation": "Đúng. Mệnh đề to-infinitive có thể diễn tả mục đích (để làm gì).",
+            "question": "To-infinitive clauses can be used to express purpose."
           },
           {
             "id": "msq2",
-            "type": "msq",
+            "type": "mcq",
             "question_text": "We use to-infinitive after superlatives like 'the best', 'the most beautiful'.",
             "options": [
               "True",
               "False"
             ],
             "correct": 0,
-            "explanation": "Đúng. Sau so sánh nhất ta dùng to-infinitive để xác định danh từ."
+            "explanation": "Đúng. Sau so sánh nhất ta dùng to-infinitive để xác định danh từ.",
+            "question": "We use to-infinitive after superlatives like 'the best', 'the most beautiful'."
           },
           {
             "id": "msq3",
-            "type": "msq",
+            "type": "mcq",
             "question_text": "Heritage only includes tangible elements like buildings and monuments.",
             "options": [
               "True",
               "False"
             ],
             "correct": 1,
-            "explanation": "Sai. Di sản bao gồm cả yếu tố hữu hình (tangible) và vô hình (intangible) như âm nhạc, múa dân gian."
+            "explanation": "Sai. Di sản bao gồm cả yếu tố hữu hình (tangible) và vô hình (intangible) như âm nhạc, múa dân gian.",
+            "question": "Heritage only includes tangible elements like buildings and monuments."
           },
           {
             "id": "sa1",

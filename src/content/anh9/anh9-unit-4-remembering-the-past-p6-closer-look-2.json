@@ -15,23 +15,41 @@
       {
         "type": "mcq",
         "question": "While the artisans _____ pottery, visitors came into the workshop.",
-        "options": ["were making", "made", "are making", "make"],
+        "options": [
+          "were making",
+          "made",
+          "are making",
+          "make"
+        ],
         "correct": 0,
-        "explanation": "Sau While dùng Quá khứ tiếp diễn: 'were making'."
+        "explanation": "Sau While dùng Quá khứ tiếp diễn: 'were making'.",
+        "id": "anh9-unit-4-remembering-the-past-p6-closer-look-2-p-1"
       },
       {
         "type": "mcq",
         "question": "I don't have enough time to visit the historical museum. ➜ I wish I _____ enough time to visit it.",
-        "options": ["had", "have", "will have", "would have"],
+        "options": [
+          "had",
+          "have",
+          "will have",
+          "would have"
+        ],
         "correct": 0,
-        "explanation": "Chuyển hiện tại đơn 'don't have' thành câu ước 'had'."
+        "explanation": "Chuyển hiện tại đơn 'don't have' thành câu ước 'had'.",
+        "id": "anh9-unit-4-remembering-the-past-p6-closer-look-2-p-2"
       },
       {
         "type": "mcq",
         "question": "Many children nowadays cannot play folk games freely. ➜ They wish they _____ play folk games freely.",
-        "options": ["could", "can", "will", "would can"],
+        "options": [
+          "could",
+          "can",
+          "will",
+          "would can"
+        ],
         "correct": 0,
-        "explanation": "Lùi 'cannot' thành 'could' trong câu ước."
+        "explanation": "Lùi 'cannot' thành 'could' trong câu ước.",
+        "id": "anh9-unit-4-remembering-the-past-p6-closer-look-2-p-3"
       }
     ]
   }

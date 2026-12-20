@@ -19,9 +19,15 @@
       {
         "type": "mcq",
         "question": "How did people primarily get news and entertainment in the 1960s according to the listening text?",
-        "options": ["By listening to the radio and reading newspapers", "By browsing smartphone apps", "By watching cable TV", "By using social media"],
+        "options": [
+          "By listening to the radio and reading newspapers",
+          "By browsing smartphone apps",
+          "By watching cable TV",
+          "By using social media"
+        ],
         "correct": 0,
-        "explanation": "Thời 1960 phương tiện nghe nhìn phổ biến nhất là đài phát thanh (radio)."
+        "explanation": "Thời 1960 phương tiện nghe nhìn phổ biến nhất là đài phát thanh (radio).",
+        "id": "anh9-unit-6-vietnamese-lifestyles-then-and-now-p9-skills-2-p-1"
       }
     ]
   }

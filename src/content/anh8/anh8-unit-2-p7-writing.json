@@ -42,7 +42,12 @@
         "id": "p7-ex3",
         "type": "mcq",
         "question": "Complete: '______ the disadvantages, many people prefer countryside life.'",
-        "options": ["Despite", "Because", "So", "And"],
+        "options": [
+          "Despite",
+          "Because",
+          "So",
+          "And"
+        ],
         "correct": 0,
         "explanation": "'Despite' (mặc dù) dùng để nêu sự tương phản."
       },
@@ -63,7 +68,12 @@
         "id": "p7-ex5",
         "type": "mcq",
         "question": "Complete: 'The countryside is ______ peaceful than the city.'",
-        "options": ["much", "more", "very", "most"],
+        "options": [
+          "much",
+          "more",
+          "very",
+          "most"
+        ],
         "correct": 1,
         "explanation": "Cấu trúc: more + adjective + than."
       },
@@ -84,7 +94,12 @@
         "id": "p7-ex7",
         "type": "mcq",
         "question": "Complete: 'On the other hand, city life ______ more opportunities.'",
-        "options": ["have", "has", "having", "haves"],
+        "options": [
+          "have",
+          "has",
+          "having",
+          "haves"
+        ],
         "correct": 1,
         "explanation": "City life (số ít) → has."
       },
@@ -105,7 +120,12 @@
         "id": "p7-ex9",
         "type": "mcq",
         "question": "Complete: '______, countryside life has fewer facilities.'",
-        "options": ["Although", "However", "Because", "So"],
+        "options": [
+          "Although",
+          "However",
+          "Because",
+          "So"
+        ],
         "correct": 1,
         "explanation": "'However' (tuy nhiên) dùng để nêu nhược điểm."
       },
@@ -152,10 +172,11 @@
       },
       {
         "id": "p7-ex15",
-        "type": "sa",
+        "type": "essay",
         "question_text": "Write a short paragraph (50-70 words) comparing city and countryside life. Use at least 3 comparison words.",
         "answer_guide": "Sample Answer:\n\nCity life and countryside life are very different. The countryside is more peaceful than the city. People there breathe fresher air and drink cleaner water. However, city life has more opportunities for education and jobs. Although countryside life is healthier, many young people prefer to live in cities. Personally, I prefer the countryside because it's quieter and more relaxing.\n\n(Word count: 58 words)\n\nKey features:\n✓ Clear introduction of the topic\n✓ Comparison words: more...than, -er...than\n✓ Transition words: However, Although\n✓ Personal opinion\n✓ Good structure",
-        "explanation": "Bài viết cần so sánh rõ ràng giữa thành phố và nông thôn, sử dụng từ so sánh và từ nối."
+        "explanation": "Bài viết cần so sánh rõ ràng giữa thành phố và nông thôn, sử dụng từ so sánh và từ nối.",
+        "question": "Write a short paragraph (50-70 words) comparing city and countryside life. Use at least 3 comparison words."
       }
     ]
   }

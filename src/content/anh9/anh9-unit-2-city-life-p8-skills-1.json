@@ -23,77 +23,138 @@
       {
         "type": "reading",
         "title": "CITY PROBLEMS AND SOLUTIONS",
-        "text": "Big cities around the world face many problems. One of the most serious is traffic congestion. Every day, millions of people travel to work, causing long traffic jams. This wastes time and increases air pollution.\nTo solve this, many cities have improved their public transport systems. London has a famous underground train system called the Tube. Tokyo has one of the most efficient train networks in the world. People are encouraged to leave their cars at home and use public transport. The more people use public transport, the less pollution there is.\nAnother problem is waste management. Big cities produce thousands of tons of rubbish every day. If waste is not handled properly, it causes pollution and health problems. Many cities have started recycling programmes. In San Francisco, residents sort their rubbish into different bins for recycling, composting, and landfill. The city has successfully reduced waste by 80%.\nNoise pollution is also a concern. Construction, traffic, and industrial activities create constant noise. Cities like Vienna have built noise barriers along highways and planted trees to absorb sound."
+        "text": "Big cities around the world face many problems. One of the most serious is traffic congestion. Every day, millions of people travel to work, causing long traffic jams. This wastes time and increases air pollution.\nTo solve this, many cities have improved their public transport systems. London has a famous underground train system called the Tube. Tokyo has one of the most efficient train networks in the world. People are encouraged to leave their cars at home and use public transport. The more people use public transport, the less pollution there is.\nAnother problem is waste management. Big cities produce thousands of tons of rubbish every day. If waste is not handled properly, it causes pollution and health problems. Many cities have started recycling programmes. In San Francisco, residents sort their rubbish into different bins for recycling, composting, and landfill. The city has successfully reduced waste by 80%.\nNoise pollution is also a concern. Construction, traffic, and industrial activities create constant noise. Cities like Vienna have built noise barriers along highways and planted trees to absorb sound.",
+        "id": "anh9-unit-2-city-life-p8-skills-1-p-1"
       },
       {
         "type": "mcq",
         "question": "According to the reading, what is one of the most serious city problems?",
-        "options": ["lack of schools", "traffic congestion", "too many parks", "not enough food"],
+        "options": [
+          "lack of schools",
+          "traffic congestion",
+          "too many parks",
+          "not enough food"
+        ],
         "correct": 1,
-        "explanation": "Traffic congestion is one of the most serious city problems."
+        "explanation": "Traffic congestion is one of the most serious city problems.",
+        "id": "anh9-unit-2-city-life-p8-skills-1-p-2"
       },
       {
         "type": "mcq",
         "question": "What is London's famous underground system called?",
-        "options": ["The Metro", "The Tube", "The Subway", "The Rail"],
+        "options": [
+          "The Metro",
+          "The Tube",
+          "The Subway",
+          "The Rail"
+        ],
         "correct": 1,
-        "explanation": "London's underground system is called the Tube."
+        "explanation": "London's underground system is called the Tube.",
+        "id": "anh9-unit-2-city-life-p8-skills-1-p-3"
       },
       {
         "type": "mcq",
         "question": "How much waste has San Francisco reduced?",
-        "options": ["50%", "60%", "80%", "90%"],
+        "options": [
+          "50%",
+          "60%",
+          "80%",
+          "90%"
+        ],
         "correct": 2,
-        "explanation": "San Francisco reduced waste by 80%."
+        "explanation": "San Francisco reduced waste by 80%.",
+        "id": "anh9-unit-2-city-life-p8-skills-1-p-4"
       },
       {
         "type": "mcq",
         "question": "What did Vienna do to reduce noise pollution?",
-        "options": ["closed factories", "built noise barriers and planted trees", "banned cars", "moved people out"],
+        "options": [
+          "closed factories",
+          "built noise barriers and planted trees",
+          "banned cars",
+          "moved people out"
+        ],
         "correct": 1,
-        "explanation": "Vienna built noise barriers and planted trees to absorb sound."
+        "explanation": "Vienna built noise barriers and planted trees to absorb sound.",
+        "id": "anh9-unit-2-city-life-p8-skills-1-p-5"
       },
       {
         "type": "mcq",
         "question": "The more people use public transport, the _____ there is.",
-        "options": ["more pollution", "less pollution", "more traffic", "more noise"],
+        "options": [
+          "more pollution",
+          "less pollution",
+          "more traffic",
+          "more noise"
+        ],
         "correct": 1,
-        "explanation": "The more people use public transport, the less pollution there is."
+        "explanation": "The more people use public transport, the less pollution there is.",
+        "id": "anh9-unit-2-city-life-p8-skills-1-p-6"
       },
       {
         "type": "mcq",
         "question": "What is a solution for traffic congestion mentioned in the reading?",
-        "options": ["build more private roads", "improve public transport", "ban all cars", "increase parking fees"],
+        "options": [
+          "build more private roads",
+          "improve public transport",
+          "ban all cars",
+          "increase parking fees"
+        ],
         "correct": 1,
-        "explanation": "Many cities improved public transport to reduce traffic congestion."
+        "explanation": "Many cities improved public transport to reduce traffic congestion.",
+        "id": "anh9-unit-2-city-life-p8-skills-1-p-7"
       },
       {
         "type": "mcq",
         "question": "In the speaking section, how should you structure your discussion?",
-        "options": ["problem → cause → solution → result", "solution → problem", "story → conclusion", "question → answer"],
+        "options": [
+          "problem → cause → solution → result",
+          "solution → problem",
+          "story → conclusion",
+          "question → answer"
+        ],
         "correct": 0,
-        "explanation": "Structure: Problem → Cause → Solution → Result."
+        "explanation": "Structure: Problem → Cause → Solution → Result.",
+        "id": "anh9-unit-2-city-life-p8-skills-1-p-8"
       },
       {
         "type": "mcq",
         "question": "The reading mentions that Tokyo has _____.",
-        "options": ["the most cars", "an efficient train network", "the worst traffic", "no public transport"],
+        "options": [
+          "the most cars",
+          "an efficient train network",
+          "the worst traffic",
+          "no public transport"
+        ],
         "correct": 1,
-        "explanation": "Tokyo has one of the most efficient train networks in the world."
+        "explanation": "Tokyo has one of the most efficient train networks in the world.",
+        "id": "anh9-unit-2-city-life-p8-skills-1-p-9"
       },
       {
         "type": "mcq",
         "question": "Waste management is a problem because _____.",
-        "options": ["cities produce too much rubbish", "there are no bins", "people don't buy things", "rubbish is useful"],
+        "options": [
+          "cities produce too much rubbish",
+          "there are no bins",
+          "people don't buy things",
+          "rubbish is useful"
+        ],
         "correct": 0,
-        "explanation": "Big cities produce thousands of tons of rubbish every day."
+        "explanation": "Big cities produce thousands of tons of rubbish every day.",
+        "id": "anh9-unit-2-city-life-p8-skills-1-p-10"
       },
       {
         "type": "mcq",
         "question": "What language structure is recommended for the speaking task?",
-        "options": ["The more... the more...", "If I were you...", "I wish...", "Have you ever...?"],
+        "options": [
+          "The more... the more...",
+          "If I were you...",
+          "I wish...",
+          "Have you ever...?"
+        ],
         "correct": 0,
-        "explanation": "The more... the more... (double comparative) is recommended."
+        "explanation": "The more... the more... (double comparative) is recommended.",
+        "id": "anh9-unit-2-city-life-p8-skills-1-p-11"
       },
       {
         "type": "matching",
@@ -116,7 +177,8 @@
             "right": "noise barriers and trees to absorb sound"
           }
         ],
-        "explanation": "Ghép đúng thành phố với giải pháp được nêu trong bài đọc."
+        "explanation": "Ghép đúng thành phố với giải pháp được nêu trong bài đọc.",
+        "id": "anh9-unit-2-city-life-p8-skills-1-p-12"
       }
     ],
     "exercises": [

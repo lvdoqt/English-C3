@@ -79,7 +79,12 @@
             "id": "mcq1",
             "type": "mcq",
             "question": "______ they live?",
-            "options": ["What", "When", "Where", "Who"],
+            "options": [
+              "What",
+              "When",
+              "Where",
+              "Who"
+            ],
             "correct": 2,
             "explanation": "Hỏi về địa điểm → Where"
           },
@@ -87,7 +92,12 @@
             "id": "mcq2",
             "type": "mcq",
             "question": "I have ______ breakfast at 7.",
-            "options": ["a", "an", "the", "no article"],
+            "options": [
+              "a",
+              "an",
+              "the",
+              "no article"
+            ],
             "correct": 3,
             "explanation": "Bữa ăn → không dùng mạo từ"
           },
@@ -95,7 +105,12 @@
             "id": "mcq3",
             "type": "mcq",
             "question": "If you exercise, you ______ healthy.",
-            "options": ["are", "will be", "were", "be"],
+            "options": [
+              "are",
+              "will be",
+              "were",
+              "be"
+            ],
             "correct": 1,
             "explanation": "First conditional → will be"
           },
@@ -103,7 +118,12 @@
             "id": "mcq4",
             "type": "mcq",
             "question": "______ it a stilt house?",
-            "options": ["Is", "Are", "Do", "Does"],
+            "options": [
+              "Is",
+              "Are",
+              "Do",
+              "Does"
+            ],
             "correct": 0,
             "explanation": "It + 'to be' → Is"
           },
@@ -111,7 +131,12 @@
             "id": "mcq5",
             "type": "mcq",
             "question": "I speak ______ Vietnamese.",
-            "options": ["a", "an", "the", "no article"],
+            "options": [
+              "a",
+              "an",
+              "the",
+              "no article"
+            ],
             "correct": 3,
             "explanation": "Ngôn ngữ → không dùng mạo từ"
           },
@@ -119,7 +144,12 @@
             "id": "mcq6",
             "type": "mcq",
             "question": "If she ______ well, she will feel better.",
-            "options": ["eat", "eats", "will eat", "ate"],
+            "options": [
+              "eat",
+              "eats",
+              "will eat",
+              "ate"
+            ],
             "correct": 1,
             "explanation": "If + hiện tại đơn → eats"
           },
@@ -127,7 +157,12 @@
             "id": "mcq7",
             "type": "mcq",
             "question": "______ ethnic groups are there?",
-            "options": ["How much", "How many", "How long", "How far"],
+            "options": [
+              "How much",
+              "How many",
+              "How long",
+              "How far"
+            ],
             "correct": 1,
             "explanation": "Groups (đếm được) → How many"
           },
@@ -135,7 +170,12 @@
             "id": "mcq8",
             "type": "mcq",
             "question": "______ customs are important.",
-            "options": ["A", "An", "The", "No article"],
+            "options": [
+              "A",
+              "An",
+              "The",
+              "No article"
+            ],
             "correct": 3,
             "explanation": "Customs (số nhiều, nói chung) → không dùng mạo từ"
           },
@@ -143,7 +183,12 @@
             "id": "mcq9",
             "type": "mcq",
             "question": "I ______ exercise tomorrow.",
-            "options": ["exercise", "will exercise", "exercised", "am exercising"],
+            "options": [
+              "exercise",
+              "will exercise",
+              "exercised",
+              "am exercising"
+            ],
             "correct": 1,
             "explanation": "Tương lai → will + V"
           },
@@ -151,7 +196,12 @@
             "id": "mcq10",
             "type": "mcq",
             "question": "______ do they celebrate?",
-            "options": ["What", "When", "Where", "Why"],
+            "options": [
+              "What",
+              "When",
+              "Where",
+              "Why"
+            ],
             "correct": 0,
             "explanation": "Hỏi về vật/sự việc → What"
           },
@@ -159,7 +209,12 @@
             "id": "mcq11",
             "type": "mcq",
             "question": "I play ______ football.",
-            "options": ["a", "an", "the", "no article"],
+            "options": [
+              "a",
+              "an",
+              "the",
+              "no article"
+            ],
             "correct": 3,
             "explanation": "Môn thể thao → không dùng mạo từ"
           },
@@ -167,7 +222,12 @@
             "id": "mcq12",
             "type": "mcq",
             "question": "Unless you exercise, you ______ healthy.",
-            "options": ["will be", "won't be", "are", "aren't"],
+            "options": [
+              "will be",
+              "won't be",
+              "are",
+              "aren't"
+            ],
             "correct": 1,
             "explanation": "Unless → won't be"
           },
@@ -175,7 +235,12 @@
             "id": "mcq13",
             "type": "mcq",
             "question": "______ she wear traditional costume?",
-            "options": ["Is", "Are", "Do", "Does"],
+            "options": [
+              "Is",
+              "Are",
+              "Do",
+              "Does"
+            ],
             "correct": 3,
             "explanation": "She + động từ thường → Does"
           },
@@ -183,7 +248,12 @@
             "id": "mcq14",
             "type": "mcq",
             "question": "We celebrate ______ Tet.",
-            "options": ["a", "an", "the", "no article"],
+            "options": [
+              "a",
+              "an",
+              "the",
+              "no article"
+            ],
             "correct": 3,
             "explanation": "Ngày lễ → không dùng mạo từ"
           },
@@ -191,7 +261,12 @@
             "id": "mcq15",
             "type": "mcq",
             "question": "______ you join me?",
-            "options": ["Do", "Does", "Will", "Are"],
+            "options": [
+              "Do",
+              "Does",
+              "Will",
+              "Are"
+            ],
             "correct": 2,
             "explanation": "Câu hỏi tương lai → Will"
           },
@@ -199,7 +274,12 @@
             "id": "mcq16",
             "type": "mcq",
             "question": "______ lives here?",
-            "options": ["Who", "Who do", "Who does", "Whom"],
+            "options": [
+              "Who",
+              "Who do",
+              "Who does",
+              "Whom"
+            ],
             "correct": 0,
             "explanation": "Who là chủ ngữ → không dùng do/does"
           },
@@ -207,7 +287,12 @@
             "id": "mcq17",
             "type": "mcq",
             "question": "I go by ______ bus.",
-            "options": ["a", "an", "the", "no article"],
+            "options": [
+              "a",
+              "an",
+              "the",
+              "no article"
+            ],
             "correct": 3,
             "explanation": "by + phương tiện → không dùng mạo từ"
           },
@@ -215,7 +300,12 @@
             "id": "mcq18",
             "type": "mcq",
             "question": "You will be healthy if you ______.",
-            "options": ["exercise", "will exercise", "exercised", "exercises"],
+            "options": [
+              "exercise",
+              "will exercise",
+              "exercised",
+              "exercises"
+            ],
             "correct": 0,
             "explanation": "If + hiện tại đơn → exercise"
           },
@@ -223,7 +313,12 @@
             "id": "mcq19",
             "type": "mcq",
             "question": "______ they ethnic minorities?",
-            "options": ["Is", "Are", "Do", "Does"],
+            "options": [
+              "Is",
+              "Are",
+              "Do",
+              "Does"
+            ],
             "correct": 1,
             "explanation": "They + 'to be' → Are"
           },
@@ -231,69 +326,94 @@
             "id": "mcq20",
             "type": "mcq",
             "question": "______ water is essential.",
-            "options": ["A", "An", "The", "No article"],
+            "options": [
+              "A",
+              "An",
+              "The",
+              "No article"
+            ],
             "correct": 3,
             "explanation": "Danh từ không đếm được nói chung → không dùng mạo từ"
           },
           {
             "id": "tf1",
-            "type": "true-false",
+            "type": "mcq",
             "question": "Vietnam has 54 ethnic groups.",
-            "correct": true,
+            "options": [
+              "True (Đúng)",
+              "False (Sai)"
+            ],
+            "correct": 0,
             "explanation": "Đúng. Bài đọc nói 'Vietnam has 54 ethnic groups'."
           },
           {
             "id": "tf2",
-            "type": "true-false",
+            "type": "mcq",
             "question": "All ethnic groups live in cities.",
-            "correct": false,
+            "options": [
+              "True (Đúng)",
+              "False (Sai)"
+            ],
+            "correct": 1,
             "explanation": "Sai. Many live in mountainous areas."
           },
           {
             "id": "tf3",
-            "type": "true-false",
+            "type": "mcq",
             "question": "Vietnamese people use chopsticks to eat.",
-            "correct": true,
+            "options": [
+              "True (Đúng)",
+              "False (Sai)"
+            ],
+            "correct": 0,
             "explanation": "Đúng. Bài đọc nói 'We use chopsticks to eat'."
           },
           {
             "id": "tf4",
-            "type": "true-false",
+            "type": "mcq",
             "question": "Staying up late is good for health.",
-            "correct": false,
+            "options": [
+              "True (Đúng)",
+              "False (Sai)"
+            ],
+            "correct": 1,
             "explanation": "Sai. It's an unhealthy habit."
           },
           {
             "id": "tf5",
-            "type": "true-false",
+            "type": "mcq",
             "question": "Exercise helps you feel energetic.",
-            "correct": true,
+            "options": [
+              "True (Đúng)",
+              "False (Sai)"
+            ],
+            "correct": 0,
             "explanation": "Đúng. Bài đọc nói 'you will feel energetic'."
           },
           {
             "id": "short1",
-            "type": "short-answer",
+            "type": "sa",
             "question": "How many ethnic groups does Vietnam have?",
             "answer": "54 ethnic groups",
             "explanation": "Bài đọc nói 'Vietnam has 54 ethnic groups'."
           },
           {
             "id": "short2",
-            "type": "short-answer",
+            "type": "sa",
             "question": "What customs do Vietnamese people have?",
             "answer": "Taking off shoes, using chopsticks, making offerings to ancestors",
             "explanation": "Bài đọc đề cập các phong tục này."
           },
           {
             "id": "short3",
-            "type": "short-answer",
+            "type": "sa",
             "question": "What should you do to have a healthy lifestyle?",
             "answer": "Eat balanced diet, do regular exercise, get sufficient sleep",
             "explanation": "Bài đọc liệt kê các thói quen tốt."
           },
           {
             "id": "short4",
-            "type": "short-answer",
+            "type": "sa",
             "question": "What will happen if teenagers don't change their habits?",
             "answer": "They will have health problems",
             "explanation": "Bài đọc nói 'they will have health problems'."

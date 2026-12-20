@@ -15,16 +15,28 @@
       {
         "type": "mcq",
         "question": "The Great Barrier Reef in Australia is a famous _____ system.",
-        "options": ["coral reef", "canyon", "volcano", "thatched house"],
+        "options": [
+          "coral reef",
+          "canyon",
+          "volcano",
+          "thatched house"
+        ],
         "correct": 0,
-        "explanation": "coral reef = rạn san hô."
+        "explanation": "coral reef = rạn san hô.",
+        "id": "anh9-unit-7-natural-wonders-of-the-world-p1-vocabulary-p-1"
       },
       {
         "type": "mcq",
         "question": "The scenery from the peak was so _____ that everyone stopped to take photos.",
-        "options": ["breathtaking", "bare", "stressed", "delayed"],
+        "options": [
+          "breathtaking",
+          "bare",
+          "stressed",
+          "delayed"
+        ],
         "correct": 0,
-        "explanation": "breathtaking = đẹp mê hồn, ngạt thở."
+        "explanation": "breathtaking = đẹp mê hồn, ngạt thở.",
+        "id": "anh9-unit-7-natural-wonders-of-the-world-p1-vocabulary-p-2"
       }
     ]
   }
