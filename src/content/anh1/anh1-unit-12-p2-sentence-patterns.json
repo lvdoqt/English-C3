@@ -1,0 +1,156 @@
+{
+  "id": "anh1-unit-12-p2",
+  "name": "Part 2: Sentence Patterns & Speaking — At the lake",
+  "content": {
+    "theory": {
+      "title": "Mẫu câu & Luyện nói — Unit 12: At the lake",
+      "sections": [
+        {
+          "heading": "1. Mẫu câu trọng tâm (Sentence Patterns) — Unit 12",
+          "content": "<div class='grid grid-cols-1 md:grid-cols-3 gap-4'><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200 text-base'>Look at Lucy.</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Chỉ bạn mình ở gần hồ.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>Look at Lucy.</em></p></div><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200 text-base'>Look at the lemons.</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Chỉ vào những quả chanh.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>Look at the lemons.</em></p></div><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200 text-base'>There&#x27;s a leaf by the lake.</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Mô tả cảnh vật gần hồ.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>There&#x27;s a leaf by the lake.</em></p></div></div>"
+        },
+        {
+          "heading": "2. Model Sentences — Câu mẫu luyện nói",
+          "content": "<ul class='list-disc pl-6 space-y-2 text-base font-medium'><li>Look at Lucy.</li><li>Look at the lemons.</li><li>There&#x27;s a leaf by the lake.</li><li>Look at the blue lake.</li></ul>"
+        },
+        {
+          "heading": "3. Dialogue — Hội thoại ngắn",
+          "content": "<div class='bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl p-5 space-y-2'><p><strong class='text-sky-700 dark:text-sky-300'>Lucy:</strong> Hi! Come to the lake with me.</p><p><strong class='text-sky-700 dark:text-sky-300'>Bill:</strong> Look at the blue lake!</p><p><strong class='text-sky-700 dark:text-sky-300'>Lucy:</strong> I see a green leaf on the water.</p><p><strong class='text-sky-700 dark:text-sky-300'>Bill:</strong> What is in your bag, Lucy?</p><p><strong class='text-sky-700 dark:text-sky-300'>Lucy:</strong> Lemons! Yellow lemons!</p><p><strong class='text-sky-700 dark:text-sky-300'>Bill:</strong> Look at Lucy! She loves lemons.</p></div>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề, âm chữ cái (Phonics) và mẫu câu của <strong>Global Success 1, Unit 12</strong> (At the lake). Hội thoại, bài vè (Chant), câu ví dụ và bài tập được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý học cùng phụ huynh: Bấm nút loa 🔊 để bé nghe và nhắc lại chậm rãi theo giọng đọc trình duyệt, sau đó lưu từ vựng vào Sổ từ SRS bằng nút ★ để ôn tập hằng ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Nghe mẫu câu & Ghép nghĩa",
+    "exercises_heading": "Bài tập Mẫu câu",
+    "practice": [
+      {
+        "id": "anh1-u12-p2-au1",
+        "type": "audio",
+        "question": "Nghe câu mẫu và chọn câu đúng nhất:",
+        "term": "Look at Lucy.",
+        "options": [
+          "Look at Lucy.",
+          "Bye, Ba.",
+          "I have a ball.",
+          "I have a cup."
+        ],
+        "correct": 0,
+        "explanation": "Câu vừa nghe là: “Look at Lucy.”."
+      },
+      {
+        "id": "anh1-u12-p2-m1",
+        "type": "matching",
+        "question": "Ghép câu tiếng Anh ở Unit 12 với nghĩa/tình huống phù hợp:",
+        "pairs": [
+          {
+            "left": "Look at Lucy.",
+            "right": "Chỉ bạn mình ở gần hồ."
+          },
+          {
+            "left": "Look at the lemons.",
+            "right": "Chỉ vào những quả chanh."
+          },
+          {
+            "left": "There's a leaf by the lake.",
+            "right": "Mô tả cảnh vật gần hồ."
+          },
+          {
+            "left": "Look at the blue lake.",
+            "right": "Nhìn cái hồ màu xanh kìa."
+          }
+        ],
+        "explanation": "Luyện đọc to từng câu tiếng Anh sau khi ghép xong để nhớ mẫu câu tự nhiên."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh1-u12-p2-ex1",
+        "type": "mcq",
+        "question": "Chọn từ đúng để hoàn thành câu: “Look at the blue ______.” (Nhìn cái hồ màu xanh kìa.)",
+        "options": [
+          "lake",
+          "Wendy",
+          "window",
+          "wall"
+        ],
+        "correct": 0,
+        "explanation": "Từ đúng là “lake” (cái hồ). Câu hoàn chỉnh: Look at the blue lake."
+      },
+      {
+        "id": "anh1-u12-p2-ex2",
+        "type": "mcq",
+        "question": "Chọn từ đúng để hoàn thành câu: “There's a green ______.” (Có một chiếc lá màu xanh.)",
+        "options": [
+          "window",
+          "leaf",
+          "wall",
+          "ball"
+        ],
+        "correct": 1,
+        "explanation": "Từ đúng là “leaf” (chiếc lá). Câu hoàn chỉnh: There's a green leaf."
+      },
+      {
+        "id": "anh1-u12-p2-ex3",
+        "type": "mcq",
+        "question": "Chọn từ đúng để hoàn thành câu: “Look at the ______.” (Nhìn những quả chanh vàng kìa.)",
+        "options": [
+          "wall",
+          "ball",
+          "lemons",
+          "bike"
+        ],
+        "correct": 2,
+        "explanation": "Từ đúng là “lemons” (những quả chanh vàng). Câu hoàn chỉnh: Look at the lemons."
+      },
+      {
+        "id": "anh1-u12-p2-ex4",
+        "type": "mcq",
+        "question": "Chọn từ đúng để hoàn thành câu: “Look at ______.” (Nhìn bạn Lucy kìa.)",
+        "options": [
+          "ball",
+          "bike",
+          "book",
+          "Lucy"
+        ],
+        "correct": 3,
+        "explanation": "Từ đúng là “Lucy” (bạn Lucy). Câu hoàn chỉnh: Look at Lucy."
+      },
+      {
+        "id": "anh1-u12-p2-ex5",
+        "type": "mcq",
+        "question": "Mẫu câu “Look at Lucy.” dùng khi nào?",
+        "options": [
+          "Hỏi bạn có thích khoai tây chiên không.",
+          "Chỉ bạn mình ở gần hồ.",
+          "Mô tả đồ vật kèm màu sắc.",
+          "Nói đồ dùng học tập mình có."
+        ],
+        "correct": 1,
+        "explanation": "“Look at Lucy.” (Chỉ bạn mình ở gần hồ.). Ví dụ: Look at Lucy."
+      },
+      {
+        "id": "anh1-u12-p2-ex6",
+        "type": "mcq",
+        "question": "Mẫu câu “Look at the lemons.” dùng khi nào?",
+        "options": [
+          "Mô tả đồ vật kèm màu sắc.",
+          "Nói đồ dùng học tập mình có.",
+          "Chỉ vào những quả chanh.",
+          "Gọi tên đồ vật trong lớp học."
+        ],
+        "correct": 2,
+        "explanation": "“Look at the lemons.” (Chỉ vào những quả chanh.). Ví dụ: Look at the lemons."
+      },
+      {
+        "id": "anh1-u12-p2-ex7",
+        "type": "sa",
+        "question_text": "Điền 1 từ còn thiếu (gợi ý: cái hồ): “Ducks swim in the ______.”",
+        "correct": "lake",
+        "explanation": "Đáp án đúng là “lake”."
+      }
+    ]
+  }
+}

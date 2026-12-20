@@ -1,0 +1,185 @@
+{
+  "id": "anh1-unit-11-p4",
+  "name": "Part 4: Fun Practice & Mini-Check — At the bus stop",
+  "content": {
+    "theory": {
+      "title": "Ôn tập nhanh & Trò chơi — Unit 11: At the bus stop",
+      "sections": [
+        {
+          "heading": "1. Tóm tắt nhanh Unit 11: At the bus stop",
+          "content": "<p><strong>Chữ cái &amp; Âm Phonics:</strong> Uu — /ʌ/</p><p class='font-bold mt-3'>Từ vựng cần nhớ:</p><ul class='list-disc pl-6 space-y-1'><li><strong>bus</strong> /bʌs/ — xe buýt</li><li><strong>running</strong> /ˈrʌnɪŋ/ — đang chạy</li><li><strong>sun</strong> /sʌn/ — mặt trời</li><li><strong>truck</strong> /trʌk/ — xe tải</li><li><strong>up</strong> /ʌp/ — lên trên</li></ul><p class='font-bold mt-3'>Mẫu câu cần nhớ:</p><ul class='list-disc pl-6 space-y-1'><li><strong>He&#x27;s running.</strong> → <em>He&#x27;s running.</em> (Miêu tả bạn nam đang chạy.)</li><li><strong>She&#x27;s running.</strong> → <em>She&#x27;s running.</em> (Miêu tả bạn nữ đang chạy.)</li><li><strong>Look at the [vehicle].</strong> → <em>Look at the bus.</em> (Chỉ vào phương tiện trên đường.)</li></ul>"
+        },
+        {
+          "heading": "2. Trò chơi tự luyện cùng phụ huynh",
+          "content": "<div class='bg-emerald-50 dark:bg-emerald-900/20 border-l-4 border-emerald-500 p-5 rounded-xl'><p class='text-gray-800 dark:text-gray-200'>Khi đi ngoài đường, bé chỉ vào xe buýt (bus), xe tải (truck) hoặc ánh nắng (sun) và đọc to tên từ có âm /ʌ/.</p></div>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề, âm chữ cái (Phonics) và mẫu câu của <strong>Global Success 1, Unit 11</strong> (At the bus stop). Hội thoại, bài vè (Chant), câu ví dụ và bài tập được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý học cùng phụ huynh: Bấm nút loa 🔊 để bé nghe và nhắc lại chậm rãi theo giọng đọc trình duyệt, sau đó lưu từ vựng vào Sổ từ SRS bằng nút ★ để ôn tập hằng ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Ghép từ & Điền từ vui",
+    "exercises_heading": "Kiểm tra nhanh cuối Unit",
+    "practice": [
+      {
+        "id": "anh1-u11-p4-m1",
+        "type": "matching",
+        "question": "Ghép nhanh từ vựng Unit 11 với nghĩa tiếng Việt:",
+        "pairs": [
+          {
+            "left": "bus",
+            "right": "xe buýt"
+          },
+          {
+            "left": "running",
+            "right": "đang chạy"
+          },
+          {
+            "left": "sun",
+            "right": "mặt trời"
+          },
+          {
+            "left": "truck",
+            "right": "xe tải"
+          },
+          {
+            "left": "up",
+            "right": "lên trên"
+          }
+        ],
+        "explanation": "Tuyệt vời! Bé đã nhớ đủ từ vựng của cả bài học."
+      },
+      {
+        "id": "anh1-u11-p4-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Chọn từ thích hợp điền vào chỗ trống:",
+        "sentences": [
+          "Wait for the red {0}.",
+          "He's {0} very fast.",
+          "The warm {0} is bright.",
+          "That is a big {0}."
+        ],
+        "blanks": [
+          "bus",
+          "running",
+          "sun",
+          "truck"
+        ],
+        "explanation": "Đáp án: bus, running, sun, truck."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh1-u11-p4-ex1",
+        "type": "mcq",
+        "question": "Chọn nghĩa đúng của từ “bus”:",
+        "options": [
+          "bàn tay",
+          "cái đầu",
+          "con ngựa",
+          "xe buýt"
+        ],
+        "correct": 3,
+        "explanation": "bus: xe buýt."
+      },
+      {
+        "id": "anh1-u11-p4-ex2",
+        "type": "mcq",
+        "question": "Từ tiếng Anh nào có nghĩa là “đang chạy”?",
+        "options": [
+          "running",
+          "teddy bear",
+          "tiger",
+          "top"
+        ],
+        "correct": 0,
+        "explanation": "“đang chạy” là “running”."
+      },
+      {
+        "id": "anh1-u11-p4-ex3",
+        "type": "mcq",
+        "question": "Chọn nghĩa đúng của từ “sun”:",
+        "options": [
+          "con ngựa",
+          "mặt trời",
+          "những cái đồng hồ",
+          "những ổ khóa"
+        ],
+        "correct": 1,
+        "explanation": "sun: mặt trời."
+      },
+      {
+        "id": "anh1-u11-p4-ex4",
+        "type": "mcq",
+        "question": "Từ tiếng Anh nào có nghĩa là “xe tải”?",
+        "options": [
+          "top",
+          "turtle",
+          "truck",
+          "toy"
+        ],
+        "correct": 2,
+        "explanation": "“xe tải” là “truck”."
+      },
+      {
+        "id": "anh1-u11-p4-ex5",
+        "type": "matching",
+        "question": "Nối từ tiếng Anh với nghĩa tiếng Việt đúng:",
+        "pairs": [
+          {
+            "left": "bus",
+            "right": "xe buýt"
+          },
+          {
+            "left": "running",
+            "right": "đang chạy"
+          },
+          {
+            "left": "sun",
+            "right": "mặt trời"
+          },
+          {
+            "left": "truck",
+            "right": "xe tải"
+          }
+        ],
+        "explanation": "Ôn tập lại cặp từ sai (nếu có) ở Part 1."
+      },
+      {
+        "id": "anh1-u11-p4-ex6",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Chọn/kéo từ đúng vào từng câu ngắn:",
+        "sentences": [
+          "Wait for the red {0}.",
+          "He's {0} very fast.",
+          "The warm {0} is bright.",
+          "That is a big {0}."
+        ],
+        "blanks": [
+          "bus",
+          "running",
+          "sun",
+          "truck"
+        ],
+        "explanation": "Từ điền lần lượt là: bus, running, sun, truck."
+      },
+      {
+        "id": "anh1-u11-p4-ex7",
+        "type": "sa",
+        "question_text": "Viết lại từ tiếng Anh có nghĩa là “xe buýt” (gợi ý chữ cái đầu: b...):",
+        "correct": "bus",
+        "explanation": "Đáp án đúng là “bus” (xe buýt)."
+      },
+      {
+        "id": "anh1-u11-p4-ex8",
+        "type": "sa",
+        "question_text": "Viết lại từ tiếng Anh có nghĩa là “đang chạy” (gợi ý chữ cái đầu: r...):",
+        "correct": "running",
+        "explanation": "Đáp án đúng là “running” (đang chạy)."
+      }
+    ]
+  }
+}

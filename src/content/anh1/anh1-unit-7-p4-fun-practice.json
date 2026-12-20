@@ -1,0 +1,185 @@
+{
+  "id": "anh1-unit-7-p4",
+  "name": "Part 4: Fun Practice & Mini-Check — In the garden",
+  "content": {
+    "theory": {
+      "title": "Ôn tập nhanh & Trò chơi — Unit 7: In the garden",
+      "sections": [
+        {
+          "heading": "1. Tóm tắt nhanh Unit 7: In the garden",
+          "content": "<p><strong>Chữ cái &amp; Âm Phonics:</strong> Gg — /ɡ/</p><p class='font-bold mt-3'>Từ vựng cần nhớ:</p><ul class='list-disc pl-6 space-y-1'><li><strong>garden</strong> /ˈɡɑːdn/ — khu vườn</li><li><strong>gate</strong> /ɡeɪt/ — cái cổng</li><li><strong>girl</strong> /ɡɜːl/ — bé gái</li><li><strong>goat</strong> /ɡəʊt/ — con dê</li><li><strong>green</strong> /ɡriːn/ — màu xanh lá</li></ul><p class='font-bold mt-3'>Mẫu câu cần nhớ:</p><ul class='list-disc pl-6 space-y-1'><li><strong>There&#x27;s a goat in the garden.</strong> → <em>There&#x27;s a goat in the garden.</em> (Nói có con vật ở đâu.)</li><li><strong>There&#x27;s a girl by the gate.</strong> → <em>There&#x27;s a girl by the gate.</em> (Nói có người ở gần đâu.)</li><li><strong>The [thing] is green.</strong> → <em>The gate is green.</em> (Nói đồ vật có màu xanh lá.)</li></ul>"
+        },
+        {
+          "heading": "2. Trò chơi tự luyện cùng phụ huynh",
+          "content": "<div class='bg-emerald-50 dark:bg-emerald-900/20 border-l-4 border-emerald-500 p-5 rounded-xl'><p class='text-gray-800 dark:text-gray-200'>Bố mẹ cùng bé vẽ khu vườn có cổng, con dê và bé gái, sau đó bé chỉ vào tranh và đọc &#x27;There&#x27;s a ...!&#x27;</p></div>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề, âm chữ cái (Phonics) và mẫu câu của <strong>Global Success 1, Unit 7</strong> (In the garden). Hội thoại, bài vè (Chant), câu ví dụ và bài tập được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý học cùng phụ huynh: Bấm nút loa 🔊 để bé nghe và nhắc lại chậm rãi theo giọng đọc trình duyệt, sau đó lưu từ vựng vào Sổ từ SRS bằng nút ★ để ôn tập hằng ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Ghép từ & Điền từ vui",
+    "exercises_heading": "Kiểm tra nhanh cuối Unit",
+    "practice": [
+      {
+        "id": "anh1-u7-p4-m1",
+        "type": "matching",
+        "question": "Ghép nhanh từ vựng Unit 7 với nghĩa tiếng Việt:",
+        "pairs": [
+          {
+            "left": "garden",
+            "right": "khu vườn"
+          },
+          {
+            "left": "gate",
+            "right": "cái cổng"
+          },
+          {
+            "left": "girl",
+            "right": "bé gái"
+          },
+          {
+            "left": "goat",
+            "right": "con dê"
+          },
+          {
+            "left": "green",
+            "right": "màu xanh lá"
+          }
+        ],
+        "explanation": "Tuyệt vời! Bé đã nhớ đủ từ vựng của cả bài học."
+      },
+      {
+        "id": "anh1-u7-p4-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Chọn từ thích hợp điền vào chỗ trống:",
+        "sentences": [
+          "Flowers grow in the {0}.",
+          "Close the green {0}.",
+          "She is a kind {0}.",
+          "There's a white {0}."
+        ],
+        "blanks": [
+          "garden",
+          "gate",
+          "girl",
+          "goat"
+        ],
+        "explanation": "Đáp án: garden, gate, girl, goat."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh1-u7-p4-ex1",
+        "type": "mcq",
+        "question": "Chọn nghĩa đúng của từ “garden”:",
+        "options": [
+          "con khỉ",
+          "mẹ",
+          "con chuột",
+          "khu vườn"
+        ],
+        "correct": 3,
+        "explanation": "garden: khu vườn."
+      },
+      {
+        "id": "anh1-u7-p4-ex2",
+        "type": "mcq",
+        "question": "Từ tiếng Anh nào có nghĩa là “cái cổng”?",
+        "options": [
+          "gate",
+          "nice",
+          "teddy bear",
+          "tiger"
+        ],
+        "correct": 0,
+        "explanation": "“cái cổng” là “gate”."
+      },
+      {
+        "id": "anh1-u7-p4-ex3",
+        "type": "mcq",
+        "question": "Chọn nghĩa đúng của từ “girl”:",
+        "options": [
+          "con chuột",
+          "bé gái",
+          "xe buýt",
+          "đang chạy"
+        ],
+        "correct": 1,
+        "explanation": "girl: bé gái."
+      },
+      {
+        "id": "anh1-u7-p4-ex4",
+        "type": "mcq",
+        "question": "Từ tiếng Anh nào có nghĩa là “con dê”?",
+        "options": [
+          "tiger",
+          "top",
+          "goat",
+          "turtle"
+        ],
+        "correct": 2,
+        "explanation": "“con dê” là “goat”."
+      },
+      {
+        "id": "anh1-u7-p4-ex5",
+        "type": "matching",
+        "question": "Nối từ tiếng Anh với nghĩa tiếng Việt đúng:",
+        "pairs": [
+          {
+            "left": "garden",
+            "right": "khu vườn"
+          },
+          {
+            "left": "gate",
+            "right": "cái cổng"
+          },
+          {
+            "left": "girl",
+            "right": "bé gái"
+          },
+          {
+            "left": "goat",
+            "right": "con dê"
+          }
+        ],
+        "explanation": "Ôn tập lại cặp từ sai (nếu có) ở Part 1."
+      },
+      {
+        "id": "anh1-u7-p4-ex6",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Chọn/kéo từ đúng vào từng câu ngắn:",
+        "sentences": [
+          "Flowers grow in the {0}.",
+          "Close the green {0}.",
+          "She is a kind {0}.",
+          "There's a white {0}."
+        ],
+        "blanks": [
+          "garden",
+          "gate",
+          "girl",
+          "goat"
+        ],
+        "explanation": "Từ điền lần lượt là: garden, gate, girl, goat."
+      },
+      {
+        "id": "anh1-u7-p4-ex7",
+        "type": "sa",
+        "question_text": "Viết lại từ tiếng Anh có nghĩa là “khu vườn” (gợi ý chữ cái đầu: g...):",
+        "correct": "garden",
+        "explanation": "Đáp án đúng là “garden” (khu vườn)."
+      },
+      {
+        "id": "anh1-u7-p4-ex8",
+        "type": "sa",
+        "question_text": "Viết lại từ tiếng Anh có nghĩa là “cái cổng” (gợi ý chữ cái đầu: g...):",
+        "correct": "gate",
+        "explanation": "Đáp án đúng là “gate” (cái cổng)."
+      }
+    ]
+  }
+}

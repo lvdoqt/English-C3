@@ -1,0 +1,182 @@
+{
+  "id": "anh1-unit-2-p3",
+  "name": "Part 3: Listening & Chant — In the dining room",
+  "content": {
+    "theory": {
+      "title": "Nghe hiểu & Bài vè (Chant) — Unit 2: In the dining room",
+      "sections": [
+        {
+          "heading": "1. Chant — Bài vè nhịp điệu Unit 2",
+          "content": "<div class='bg-amber-50 dark:bg-amber-900/20 border-l-4 border-amber-500 p-5 rounded-xl'><div class='whitespace-pre-line text-base font-medium leading-relaxed text-amber-950 dark:text-amber-100'>C, c, cake! Yummy cake!\nC, c, cup! Hold the cup!\nC, c, car! A little car!\nC, c, cat! Pet the cat!\nCake and cup in the dining room!\nZoom, zoom, zoom goes the car!</div></div>"
+        },
+        {
+          "heading": "2. Listening Script — Câu luyện nghe ngắn",
+          "content": "<ol class='list-decimal pl-6 space-y-2'><li>This is the dining room.</li><li>I like cake very much.</li><li>I have a white cup.</li><li>Look! A cute cat is by the car.</li></ol>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề, âm chữ cái (Phonics) và mẫu câu của <strong>Global Success 1, Unit 2</strong> (In the dining room). Hội thoại, bài vè (Chant), câu ví dụ và bài tập được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý học cùng phụ huynh: Bấm nút loa 🔊 để bé nghe và nhắc lại chậm rãi theo giọng đọc trình duyệt, sau đó lưu từ vựng vào Sổ từ SRS bằng nút ★ để ôn tập hằng ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Đọc Chant & Nghe chọn từ",
+    "exercises_heading": "Bài tập Nghe & Nhịp điệu",
+    "practice": [
+      {
+        "id": "anh1-u2-p3-read1",
+        "type": "reading",
+        "title": "Chant Unit 2: In the dining room",
+        "text": "C, c, cake! Yummy cake!\nC, c, cup! Hold the cup!\nC, c, car! A little car!\nC, c, cat! Pet the cat!\nCake and cup in the dining room!\nZoom, zoom, zoom goes the car!"
+      },
+      {
+        "id": "anh1-u2-p3-au1",
+        "type": "audio",
+        "question": "Bấm loa nghe kỹ và chọn đúng từ bạn nghe được (câu 1):",
+        "term": "cake",
+        "options": [
+          "duck",
+          "doll",
+          "cake",
+          "chicken"
+        ],
+        "correct": 2,
+        "explanation": "Từ đúng là “cake” (bánh ngọt)."
+      },
+      {
+        "id": "anh1-u2-p3-au2",
+        "type": "audio",
+        "question": "Bấm loa nghe kỹ và chọn đúng từ bạn nghe được (câu 2):",
+        "term": "car",
+        "options": [
+          "doll",
+          "chicken",
+          "chips",
+          "car"
+        ],
+        "correct": 3,
+        "explanation": "Từ đúng là “car” (xe ô tô)."
+      },
+      {
+        "id": "anh1-u2-p3-au3",
+        "type": "audio",
+        "question": "Bấm loa nghe kỹ và chọn đúng từ bạn nghe được (câu 3):",
+        "term": "cat",
+        "options": [
+          "cat",
+          "chicken",
+          "chips",
+          "fish"
+        ],
+        "correct": 0,
+        "explanation": "Từ đúng là “cat” (con mèo)."
+      },
+      {
+        "id": "anh1-u2-p3-m1",
+        "type": "matching",
+        "question": "Ghép từ trong bài Chant với nghĩa tiếng Việt:",
+        "pairs": [
+          {
+            "left": "cake",
+            "right": "bánh ngọt"
+          },
+          {
+            "left": "car",
+            "right": "xe ô tô"
+          },
+          {
+            "left": "cat",
+            "right": "con mèo"
+          },
+          {
+            "left": "cup",
+            "right": "cái cốc / tách"
+          }
+        ],
+        "explanation": "Ôn lại từ vựng ngay sau khi nghe Chant sẽ giúp bé nhớ lâu hơn."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh1-u2-p3-ex1",
+        "type": "mcq",
+        "question": "Trong câu nghe số 1 (“This is the dining room.”), từ nào phù hợp nhất?",
+        "options": [
+          "garden",
+          "gate",
+          "girl",
+          "car"
+        ],
+        "correct": 3,
+        "explanation": "Câu đầy đủ trong bài nghe là: “This is the dining room.”."
+      },
+      {
+        "id": "anh1-u2-p3-ex2",
+        "type": "mcq",
+        "question": "Trong câu nghe số 2 (“I like ______ very much.”), từ nào phù hợp nhất?",
+        "options": [
+          "cake",
+          "gate",
+          "girl",
+          "goat"
+        ],
+        "correct": 0,
+        "explanation": "Câu đầy đủ trong bài nghe là: “I like cake very much.”."
+      },
+      {
+        "id": "anh1-u2-p3-ex3",
+        "type": "mcq",
+        "question": "Trong câu nghe số 3 (“I have a white ______.”), từ nào phù hợp nhất?",
+        "options": [
+          "girl",
+          "cup",
+          "goat",
+          "green"
+        ],
+        "correct": 1,
+        "explanation": "Câu đầy đủ trong bài nghe là: “I have a white cup.”."
+      },
+      {
+        "id": "anh1-u2-p3-ex4",
+        "type": "mcq",
+        "question": "Chủ đề của bài Chant ở Unit 2 là gì?",
+        "options": [
+          "In the bedroom",
+          "At the fish and chip shop",
+          "In the dining room",
+          "In the classroom"
+        ],
+        "correct": 2,
+        "explanation": "Unit 2 có chủ đề: In the dining room (Trong phòng ăn)."
+      },
+      {
+        "id": "anh1-u2-p3-ex5",
+        "type": "mcq",
+        "question": "Âm Phonics trọng tâm trong bài Chant của Unit 2 (chữ Cc) là âm nào?",
+        "options": [
+          "/d/",
+          "/ɪ/",
+          "/e/",
+          "/k/"
+        ],
+        "correct": 3,
+        "explanation": "Chữ Cc trong Unit 2 luyện âm /k/."
+      },
+      {
+        "id": "anh1-u2-p3-ex6",
+        "type": "msq",
+        "question_text": "Chọn Đúng hoặc Sai: Những từ sau có thuộc bài học Unit 2 (In the dining room) không?",
+        "options": [
+          "cake",
+          "book",
+          "car",
+          "apple"
+        ],
+        "correct": [
+          0,
+          2
+        ],
+        "explanation": "Đúng: cake, car. Sai: book, apple."
+      }
+    ]
+  }
+}

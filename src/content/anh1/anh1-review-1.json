@@ -1,0 +1,260 @@
+{
+  "subject": "Tiếng Anh 1",
+  "subject_id": 47,
+  "lessons": [
+    {
+      "id": "anh1-review-1",
+      "name": "Review 1 (Units 1 - 4)",
+      "slug": "review-1-units-1-4",
+      "chapter": "Review 1",
+      "chapter_id": "A1",
+      "lesson_id": 5,
+      "description": "Ôn tập chữ cái Phonics, từ vựng và mẫu câu từ Unit 1 đến Unit 4 — Tiếng Anh 1 Global Success.",
+      "duration_minutes": 25,
+      "difficulty_level": "easy",
+      "is_published": true,
+      "content": {
+        "theory": {
+          "title": "Review 1: Units 1–4 (Tiếng Anh 1)",
+          "sections": [
+            {
+              "heading": "1. Tổng hợp Phonics",
+              "content": "<ul class='list-disc pl-6 space-y-2'><li><strong>Unit 1 (In the school playground):</strong> Chữ Bb — âm /b/ (ball, bike, book, bag)</li><li><strong>Unit 2 (In the dining room):</strong> Chữ Cc — âm /k/ (cake, car, cat, cup)</li><li><strong>Unit 3 (At the street market):</strong> Chữ Aa — âm /æ/ (apple, bag, can, hat)</li><li><strong>Unit 4 (In the bedroom):</strong> Chữ Dd — âm /d/ (desk, dog, door, duck)</li></ul>"
+            },
+            {
+              "heading": "2. Tổng hợp Từ vựng",
+              "content": "<p class='font-bold mt-3'>Unit 1: In the school playground (Ở sân chơi trường học)</p><ul class='list-disc pl-6 space-y-1'><li><strong>ball</strong> /bɔːl/ — quả bóng</li><li><strong>bike</strong> /baɪk/ — xe đạp</li><li><strong>book</strong> /bʊk/ — quyển sách</li><li><strong>bag</strong> /bæɡ/ — cái cặp / túi</li><li><strong>Bill</strong> /bɪl/ — bạn Bill</li></ul><p class='font-bold mt-3'>Unit 2: In the dining room (Trong phòng ăn)</p><ul class='list-disc pl-6 space-y-1'><li><strong>cake</strong> /keɪk/ — bánh ngọt</li><li><strong>car</strong> /kɑː(r)/ — xe ô tô</li><li><strong>cat</strong> /kæt/ — con mèo</li><li><strong>cup</strong> /kʌp/ — cái cốc / tách</li><li><strong>cap</strong> /kæp/ — mũ lưỡi trai</li></ul><p class='font-bold mt-3'>Unit 3: At the street market (Ở chợ đường phố)</p><ul class='list-disc pl-6 space-y-1'><li><strong>apple</strong> /ˈæpl/ — quả táo</li><li><strong>bag</strong> /bæɡ/ — cái túi</li><li><strong>can</strong> /kæn/ — cái lon / hộp</li><li><strong>hat</strong> /hæt/ — cái mũ</li><li><strong>ant</strong> /ænt/ — con kiến</li></ul><p class='font-bold mt-3'>Unit 4: In the bedroom (Trong phòng ngủ)</p><ul class='list-disc pl-6 space-y-1'><li><strong>desk</strong> /desk/ — bàn học</li><li><strong>dog</strong> /dɒɡ/ — con chó</li><li><strong>door</strong> /dɔː(r)/ — cửa ra vào</li><li><strong>duck</strong> /dʌk/ — con vịt</li><li><strong>doll</strong> /dɒl/ — búp bê</li></ul>"
+            },
+            {
+              "heading": "3. Tổng hợp Mẫu câu giao tiếp",
+              "content": "<ul class='list-disc pl-6 space-y-2'><li><strong>Unit 1:</strong> Hi, I&#x27;m Bill. — Chào hỏi và giới thiệu tên của mình.</li><li><strong>Unit 2:</strong> I have a cup. — Nói mình có đồ vật gì trong phòng ăn.</li><li><strong>Unit 3:</strong> This is my bag. — Giới thiệu đồ vật của mình.</li><li><strong>Unit 4:</strong> This is a dog. — Giới thiệu con vật hoặc đồ vật.</li></ul>"
+            },
+            {
+              "heading": "Nguồn và cách sử dụng",
+              "content": "<p>Đề ôn tập bổ trợ tự biên soạn cho <strong>Global Success 1, Units 1–4</strong>. Có thể làm trực tiếp dạng bài tập hoặc vào mục Phòng Luyện Thi (25 phút bấm giờ).</p>"
+            }
+          ]
+        },
+        "exercises": [
+          {
+            "id": "anh1-r1-ex1",
+            "type": "mcq",
+            "question": "[Unit 1] Từ “ball” có nghĩa là gì?",
+            "options": [
+              "cái túi",
+              "quả bóng",
+              "cái lon / hộp",
+              "cái mũ"
+            ],
+            "correct": 1,
+            "explanation": "ball: quả bóng."
+          },
+          {
+            "id": "anh1-r1-ex2",
+            "type": "mcq",
+            "question": "[Unit 1] Từ tiếng Anh nào có nghĩa là “xe đạp”?",
+            "options": [
+              "desk",
+              "dog",
+              "door",
+              "bike"
+            ],
+            "correct": 3,
+            "explanation": "“xe đạp” là “bike”."
+          },
+          {
+            "id": "anh1-r1-ex3",
+            "type": "mcq",
+            "question": "[Unit 2] Từ tiếng Anh nào có nghĩa là “bánh ngọt”?",
+            "options": [
+              "duck",
+              "doll",
+              "chicken",
+              "cake"
+            ],
+            "correct": 3,
+            "explanation": "“bánh ngọt” là “cake”."
+          },
+          {
+            "id": "anh1-r1-ex4",
+            "type": "mcq",
+            "question": "[Unit 2] Từ “car” có nghĩa là gì?",
+            "options": [
+              "bàn học",
+              "con chó",
+              "cửa ra vào",
+              "xe ô tô"
+            ],
+            "correct": 3,
+            "explanation": "car: xe ô tô."
+          },
+          {
+            "id": "anh1-r1-ex5",
+            "type": "mcq",
+            "question": "[Unit 3] Từ “apple” có nghĩa là gì?",
+            "options": [
+              "cửa ra vào",
+              "con vịt",
+              "búp bê",
+              "quả táo"
+            ],
+            "correct": 3,
+            "explanation": "apple: quả táo."
+          },
+          {
+            "id": "anh1-r1-ex6",
+            "type": "mcq",
+            "question": "[Unit 3] Từ tiếng Anh nào có nghĩa là “cái túi”?",
+            "options": [
+              "milk",
+              "bag",
+              "ink",
+              "bell"
+            ],
+            "correct": 1,
+            "explanation": "“cái túi” là “bag”."
+          },
+          {
+            "id": "anh1-r1-ex7",
+            "type": "mcq",
+            "question": "[Unit 4] Từ tiếng Anh nào có nghĩa là “bàn học”?",
+            "options": [
+              "pen",
+              "desk",
+              "pencil",
+              "red"
+            ],
+            "correct": 1,
+            "explanation": "“bàn học” là “desk”."
+          },
+          {
+            "id": "anh1-r1-ex8",
+            "type": "mcq",
+            "question": "[Unit 4] Từ “dog” có nghĩa là gì?",
+            "options": [
+              "khoai tây chiên",
+              "con chó",
+              "cá / món cá",
+              "sữa"
+            ],
+            "correct": 1,
+            "explanation": "dog: con chó."
+          },
+          {
+            "id": "anh1-r1-ex9",
+            "type": "mcq",
+            "question": "[Unit 1] Trong bài “In the school playground”, chữ Bb luyện âm nào?",
+            "options": [
+              "/ɒ/",
+              "/b/",
+              "/m/",
+              "/ʌ/"
+            ],
+            "correct": 1,
+            "explanation": "Unit 1 luyện chữ Bb với âm /b/."
+          },
+          {
+            "id": "anh1-r1-ex10",
+            "type": "mcq",
+            "question": "[Unit 2] Chọn từ đúng điền vào câu: “It's a small ______.” (Đó là một chú mèo nhỏ.)",
+            "options": [
+              "cat",
+              "ant",
+              "desk",
+              "dog"
+            ],
+            "correct": 0,
+            "explanation": "Đáp án đúng là “cat”."
+          },
+          {
+            "id": "anh1-r1-ex11",
+            "type": "mcq",
+            "question": "[Unit 3] Trong bài “At the street market”, chữ Aa luyện âm nào?",
+            "options": [
+              "/ʌ/",
+              "/l/",
+              "/n/",
+              "/æ/"
+            ],
+            "correct": 3,
+            "explanation": "Unit 3 luyện chữ Aa với âm /æ/."
+          },
+          {
+            "id": "anh1-r1-ex12",
+            "type": "mcq",
+            "question": "[Unit 4] Chọn từ đúng điền vào câu: “Open the ______, please.” (Làm ơn mở cửa ra nhé.)",
+            "options": [
+              "desk",
+              "dog",
+              "door",
+              "duck"
+            ],
+            "correct": 2,
+            "explanation": "Đáp án đúng là “door”."
+          },
+          {
+            "id": "anh1-r1-ex13",
+            "type": "msq",
+            "question_text": "Chọn Đúng hoặc Sai: Những từ dưới đây xuất hiện trong Review 1 (Units 1–4):",
+            "options": [
+              "ball",
+              "cake",
+              "apple",
+              "desk"
+            ],
+            "correct": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "explanation": "Cả 4 từ đều thuộc nhóm bài ôn tập Units 1–4."
+          },
+          {
+            "id": "anh1-r1-ex14",
+            "type": "matching",
+            "question": "Ghép mỗi từ tiêu biểu của Units 1–4 với nghĩa tiếng Việt:",
+            "pairs": [
+              {
+                "left": "ball",
+                "right": "quả bóng"
+              },
+              {
+                "left": "cake",
+                "right": "bánh ngọt"
+              },
+              {
+                "left": "apple",
+                "right": "quả táo"
+              },
+              {
+                "left": "desk",
+                "right": "bàn học"
+              }
+            ],
+            "explanation": "Bốn từ đại diện cho 4 Unit trong bài ôn tập này."
+          },
+          {
+            "id": "anh1-r1-ex15",
+            "type": "fib",
+            "mode": "easy",
+            "question_text": "Điền từ còn thiếu cho từng câu ôn tập:",
+            "sentences": [
+              "Hi, I'm {0}.",
+              "I like sweet {0}.",
+              "This is my red {0}.",
+              "My lamp is on the {0}."
+            ],
+            "blanks": [
+              "Bill",
+              "cake",
+              "apple",
+              "desk"
+            ],
+            "explanation": "Đáp án: Bill, cake, apple, desk."
+          }
+        ]
+      }
+    }
+  ]
+}

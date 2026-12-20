@@ -1,0 +1,260 @@
+{
+  "subject": "Tiếng Anh 1",
+  "subject_id": 47,
+  "lessons": [
+    {
+      "id": "anh1-review-2",
+      "name": "Review 2 (Units 5 - 8)",
+      "slug": "review-2-units-5-8",
+      "chapter": "Review 2",
+      "chapter_id": "A1",
+      "lesson_id": 10,
+      "description": "Ôn tập chữ cái Phonics, từ vựng và mẫu câu từ Unit 5 đến Unit 8 — Tiếng Anh 1 Global Success.",
+      "duration_minutes": 25,
+      "difficulty_level": "easy",
+      "is_published": true,
+      "content": {
+        "theory": {
+          "title": "Review 2: Units 5–8 (Tiếng Anh 1)",
+          "sections": [
+            {
+              "heading": "1. Tổng hợp Phonics",
+              "content": "<ul class='list-disc pl-6 space-y-2'><li><strong>Unit 5 (At the fish and chip shop):</strong> Chữ Ii — âm /ɪ/ (chicken, chips, fish, milk)</li><li><strong>Unit 6 (In the classroom):</strong> Chữ Ee — âm /e/ (bell, pen, pencil, red)</li><li><strong>Unit 7 (In the garden):</strong> Chữ Gg — âm /ɡ/ (garden, gate, girl, goat)</li><li><strong>Unit 8 (In the park):</strong> Chữ Hh — âm /h/ (hair, hand, head, horse)</li></ul>"
+            },
+            {
+              "heading": "2. Tổng hợp Từ vựng",
+              "content": "<p class='font-bold mt-3'>Unit 5: At the fish and chip shop (Ở cửa hàng cá và khoai tây chiên)</p><ul class='list-disc pl-6 space-y-1'><li><strong>chicken</strong> /ˈtʃɪkɪn/ — thịt gà</li><li><strong>chips</strong> /tʃɪps/ — khoai tây chiên</li><li><strong>fish</strong> /fɪʃ/ — cá / món cá</li><li><strong>milk</strong> /mɪlk/ — sữa</li><li><strong>ink</strong> /ɪŋk/ — lọ mực</li></ul><p class='font-bold mt-3'>Unit 6: In the classroom (Trong lớp học)</p><ul class='list-disc pl-6 space-y-1'><li><strong>bell</strong> /bel/ — cái chuông</li><li><strong>pen</strong> /pen/ — bút mực</li><li><strong>pencil</strong> /ˈpensl/ — bút chì</li><li><strong>red</strong> /red/ — màu đỏ</li><li><strong>desk</strong> /desk/ — bàn học</li></ul><p class='font-bold mt-3'>Unit 7: In the garden (Trong khu vườn)</p><ul class='list-disc pl-6 space-y-1'><li><strong>garden</strong> /ˈɡɑːdn/ — khu vườn</li><li><strong>gate</strong> /ɡeɪt/ — cái cổng</li><li><strong>girl</strong> /ɡɜːl/ — bé gái</li><li><strong>goat</strong> /ɡəʊt/ — con dê</li><li><strong>green</strong> /ɡriːn/ — màu xanh lá</li></ul><p class='font-bold mt-3'>Unit 8: In the park (Trong công viên)</p><ul class='list-disc pl-6 space-y-1'><li><strong>hair</strong> /heə(r)/ — mái tóc</li><li><strong>hand</strong> /hænd/ — bàn tay</li><li><strong>head</strong> /hed/ — cái đầu</li><li><strong>horse</strong> /hɔːs/ — con ngựa</li><li><strong>hat</strong> /hæt/ — cái mũ</li></ul>"
+            },
+            {
+              "heading": "3. Tổng hợp Mẫu câu giao tiếp",
+              "content": "<ul class='list-disc pl-6 space-y-2'><li><strong>Unit 5:</strong> I like fish. — Nói món ăn hoặc thức uống yêu thích.</li><li><strong>Unit 6:</strong> It&#x27;s a red pen. — Mô tả đồ vật kèm màu sắc.</li><li><strong>Unit 7:</strong> There&#x27;s a goat in the garden. — Nói có con vật ở đâu.</li><li><strong>Unit 8:</strong> Touch your head. — Câu hướng dẫn trò chơi chạm bộ phận cơ thể.</li></ul>"
+            },
+            {
+              "heading": "Nguồn và cách sử dụng",
+              "content": "<p>Đề ôn tập bổ trợ tự biên soạn cho <strong>Global Success 1, Units 5–8</strong>. Có thể làm trực tiếp dạng bài tập hoặc vào mục Phòng Luyện Thi (25 phút bấm giờ).</p>"
+            }
+          ]
+        },
+        "exercises": [
+          {
+            "id": "anh1-r2-ex1",
+            "type": "mcq",
+            "question": "[Unit 5] Từ “chicken” có nghĩa là gì?",
+            "options": [
+              "khoai tây chiên",
+              "cá / món cá",
+              "thịt gà",
+              "sữa"
+            ],
+            "correct": 2,
+            "explanation": "chicken: thịt gà."
+          },
+          {
+            "id": "anh1-r2-ex2",
+            "type": "mcq",
+            "question": "[Unit 5] Từ tiếng Anh nào có nghĩa là “khoai tây chiên”?",
+            "options": [
+              "chips",
+              "pencil",
+              "red",
+              "garden"
+            ],
+            "correct": 0,
+            "explanation": "“khoai tây chiên” là “chips”."
+          },
+          {
+            "id": "anh1-r2-ex3",
+            "type": "mcq",
+            "question": "[Unit 6] Từ tiếng Anh nào có nghĩa là “cái chuông”?",
+            "options": [
+              "bell",
+              "gate",
+              "girl",
+              "goat"
+            ],
+            "correct": 0,
+            "explanation": "“cái chuông” là “bell”."
+          },
+          {
+            "id": "anh1-r2-ex4",
+            "type": "mcq",
+            "question": "[Unit 6] Từ “pen” có nghĩa là gì?",
+            "options": [
+              "bút mực",
+              "lọ mực",
+              "cái chuông",
+              "bút chì"
+            ],
+            "correct": 0,
+            "explanation": "pen: bút mực."
+          },
+          {
+            "id": "anh1-r2-ex5",
+            "type": "mcq",
+            "question": "[Unit 7] Từ “garden” có nghĩa là gì?",
+            "options": [
+              "khu vườn",
+              "bút mực",
+              "bút chì",
+              "màu đỏ"
+            ],
+            "correct": 0,
+            "explanation": "garden: khu vườn."
+          },
+          {
+            "id": "anh1-r2-ex6",
+            "type": "mcq",
+            "question": "[Unit 7] Từ tiếng Anh nào có nghĩa là “cái cổng”?",
+            "options": [
+              "hand",
+              "head",
+              "gate",
+              "horse"
+            ],
+            "correct": 2,
+            "explanation": "“cái cổng” là “gate”."
+          },
+          {
+            "id": "anh1-r2-ex7",
+            "type": "mcq",
+            "question": "[Unit 8] Từ tiếng Anh nào có nghĩa là “mái tóc”?",
+            "options": [
+              "clocks",
+              "locks",
+              "hair",
+              "mops"
+            ],
+            "correct": 2,
+            "explanation": "“mái tóc” là “hair”."
+          },
+          {
+            "id": "anh1-r2-ex8",
+            "type": "mcq",
+            "question": "[Unit 8] Từ “hand” có nghĩa là gì?",
+            "options": [
+              "cái cổng",
+              "bé gái",
+              "bàn tay",
+              "con dê"
+            ],
+            "correct": 2,
+            "explanation": "hand: bàn tay."
+          },
+          {
+            "id": "anh1-r2-ex9",
+            "type": "mcq",
+            "question": "[Unit 5] Trong bài “At the fish and chip shop”, chữ Ii luyện âm nào?",
+            "options": [
+              "/w/",
+              "/b/",
+              "/ɪ/",
+              "/k/"
+            ],
+            "correct": 2,
+            "explanation": "Unit 5 luyện chữ Ii với âm /ɪ/."
+          },
+          {
+            "id": "anh1-r2-ex10",
+            "type": "mcq",
+            "question": "[Unit 6] Chọn từ đúng điền vào câu: “I have a long ______.” (Tớ có một cây bút chì dài.)",
+            "options": [
+              "ink",
+              "pencil",
+              "bell",
+              "pen"
+            ],
+            "correct": 1,
+            "explanation": "Đáp án đúng là “pencil”."
+          },
+          {
+            "id": "anh1-r2-ex11",
+            "type": "mcq",
+            "question": "[Unit 7] Trong bài “In the garden”, chữ Gg luyện âm nào?",
+            "options": [
+              "/ɡ/",
+              "/k/",
+              "/æ/",
+              "/d/"
+            ],
+            "correct": 0,
+            "explanation": "Unit 7 luyện chữ Gg với âm /ɡ/."
+          },
+          {
+            "id": "anh1-r2-ex12",
+            "type": "mcq",
+            "question": "[Unit 8] Chọn từ đúng điền vào câu: “Touch your ______.” (Chạm vào đầu của bạn nhé.)",
+            "options": [
+              "pen",
+              "pencil",
+              "red",
+              "head"
+            ],
+            "correct": 3,
+            "explanation": "Đáp án đúng là “head”."
+          },
+          {
+            "id": "anh1-r2-ex13",
+            "type": "msq",
+            "question_text": "Chọn Đúng hoặc Sai: Những từ dưới đây xuất hiện trong Review 2 (Units 5–8):",
+            "options": [
+              "chicken",
+              "bell",
+              "garden",
+              "hair"
+            ],
+            "correct": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "explanation": "Cả 4 từ đều thuộc nhóm bài ôn tập Units 5–8."
+          },
+          {
+            "id": "anh1-r2-ex14",
+            "type": "matching",
+            "question": "Ghép mỗi từ tiêu biểu của Units 5–8 với nghĩa tiếng Việt:",
+            "pairs": [
+              {
+                "left": "chicken",
+                "right": "thịt gà"
+              },
+              {
+                "left": "bell",
+                "right": "cái chuông"
+              },
+              {
+                "left": "garden",
+                "right": "khu vườn"
+              },
+              {
+                "left": "hair",
+                "right": "mái tóc"
+              }
+            ],
+            "explanation": "Bốn từ đại diện cho 4 Unit trong bài ôn tập này."
+          },
+          {
+            "id": "anh1-r2-ex15",
+            "type": "fib",
+            "mode": "easy",
+            "question_text": "Điền từ còn thiếu cho từng câu ôn tập:",
+            "sentences": [
+              "I like fried {0}.",
+              "Ring the school {0}.",
+              "Flowers grow in the {0}.",
+              "Brush your long {0}."
+            ],
+            "blanks": [
+              "chicken",
+              "bell",
+              "garden",
+              "hair"
+            ],
+            "explanation": "Đáp án: chicken, bell, garden, hair."
+          }
+        ]
+      }
+    }
+  ]
+}

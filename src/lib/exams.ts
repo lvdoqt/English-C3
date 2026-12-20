@@ -182,21 +182,22 @@ export function getAllExams(baseUrl: string): ExamSet[] {
       `Lớp ${grade} · ${rev.name}`
     );
     if (questions.length < 5) continue;
+    const durationMinutes = grade <= 2 ? 25 : grade <= 5 ? 35 : 45;
     reviewExams.push({
       id: `exam-${rev.id}`,
       title: `Đề ôn tập Tiếng Anh ${grade} — ${rev.name}`,
-      subtitle: `${questions.length} câu tổng hợp · 45 phút`,
+      subtitle: `${questions.length} câu tổng hợp · ${durationMinutes} phút`,
       category: 'review-45',
       grade,
-      durationMinutes: 45,
+      durationMinutes,
       description: rev.description || `Bài kiểm tra tổng hợp có bấm giờ cho ${rev.name} (Lớp ${grade}).`,
       questions,
     });
   }
 
-  // Build 7 deterministic Quick 15-minute diagnostic exams (one per grade 6–12)
+  // Build deterministic Quick 15-minute diagnostic exams (one per grade 1–12 with content)
   const quickExams: ExamSet[] = [];
-  for (const grade of [12, 11, 10, 9, 8, 7, 6]) {
+  for (const grade of [12, 11, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1]) {
     const unitLessons = lessons
       .filter(l => Number(l.conf_grade) === grade && l.has_sub_lessons && l.sub_lessons?.length)
       .sort((a, b) => a.lesson_id - b.lesson_id);

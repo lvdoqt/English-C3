@@ -1,0 +1,185 @@
+{
+  "id": "anh2-unit-2-p4",
+  "name": "Part 4: Fun Practice & Mini-Check — In the backyard",
+  "content": {
+    "theory": {
+      "title": "Ôn tập nhanh & Trò chơi — Unit 2: In the backyard",
+      "sections": [
+        {
+          "heading": "1. Tóm tắt nhanh Unit 2: In the backyard",
+          "content": "<p><strong>Chữ cái &amp; Âm Phonics:</strong> Kk — /k/</p><p class='font-bold mt-3'>Từ vựng cần nhớ:</p><ul class='list-disc pl-6 space-y-1'><li><strong>bike</strong> /baɪk/ — xe đạp</li><li><strong>kite</strong> /kaɪt/ — cái diều</li><li><strong>kitten</strong> /ˈkɪtn/ — mèo con</li><li><strong>backyard</strong> /ˌbækˈjɑːd/ — sân sau</li><li><strong>key</strong> /kiː/ — chìa khóa</li></ul><p class='font-bold mt-3'>Mẫu câu cần nhớ:</p><ul class='list-disc pl-6 space-y-1'><li><strong>Is he flying a kite?</strong> → <em>Is he flying a kite?</em> (Hỏi bạn nam có đang làm gì không.)</li><li><strong>Yes, he is. / No, he isn&#x27;t.</strong> → <em>Yes, he is.</em> (Trả lời câu hỏi có/không.)</li><li><strong>She is playing with a kitten.</strong> → <em>She is playing with a kitten.</em> (Nói bạn nữ đang làm gì.)</li></ul>"
+        },
+        {
+          "heading": "2. Trò chơi tự luyện cùng phụ huynh",
+          "content": "<div class='bg-emerald-50 dark:bg-emerald-900/20 border-l-4 border-emerald-500 p-5 rounded-xl'><p class='text-gray-800 dark:text-gray-200'>Một người làm động tác giả (thả diều, đạp xe, vuốt mèo con), người kia đoán bằng câu hỏi &#x27;Is he/she flying a kite?&#x27;</p></div>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề, âm chữ cái (Phonics) và mẫu câu của <strong>Global Success 2, Unit 2</strong> (In the backyard). Hội thoại, bài vè (Chant), câu ví dụ và bài tập được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý học cùng phụ huynh: Bấm nút loa 🔊 để bé nghe và nhắc lại chậm rãi theo giọng đọc trình duyệt, sau đó lưu từ vựng vào Sổ từ SRS bằng nút ★ để ôn tập hằng ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Ghép từ & Điền từ vui",
+    "exercises_heading": "Kiểm tra nhanh cuối Unit",
+    "practice": [
+      {
+        "id": "anh2-u2-p4-m1",
+        "type": "matching",
+        "question": "Ghép nhanh từ vựng Unit 2 với nghĩa tiếng Việt:",
+        "pairs": [
+          {
+            "left": "bike",
+            "right": "xe đạp"
+          },
+          {
+            "left": "kite",
+            "right": "cái diều"
+          },
+          {
+            "left": "kitten",
+            "right": "mèo con"
+          },
+          {
+            "left": "backyard",
+            "right": "sân sau"
+          },
+          {
+            "left": "key",
+            "right": "chìa khóa"
+          }
+        ],
+        "explanation": "Tuyệt vời! Bé đã nhớ đủ từ vựng của cả bài học."
+      },
+      {
+        "id": "anh2-u2-p4-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Chọn từ thích hợp điền vào chỗ trống:",
+        "sentences": [
+          "He is riding a new {0}.",
+          "Is he flying a {0}?",
+          "The little {0} is soft.",
+          "We play in the {0}."
+        ],
+        "blanks": [
+          "bike",
+          "kite",
+          "kitten",
+          "backyard"
+        ],
+        "explanation": "Đáp án: bike, kite, kitten, backyard."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh2-u2-p4-ex1",
+        "type": "mcq",
+        "question": "Chọn nghĩa đúng của từ “bike”:",
+        "options": [
+          "xe tải nhỏ",
+          "ngôi làng",
+          "xe đạp",
+          "bóng chuyền"
+        ],
+        "correct": 2,
+        "explanation": "bike: xe đạp."
+      },
+      {
+        "id": "anh2-u2-p4-ex2",
+        "type": "mcq",
+        "question": "Từ tiếng Anh nào có nghĩa là “cái diều”?",
+        "options": [
+          "yams",
+          "yo-yos",
+          "yogurt",
+          "kite"
+        ],
+        "correct": 3,
+        "explanation": "“cái diều” là “kite”."
+      },
+      {
+        "id": "anh2-u2-p4-ex3",
+        "type": "mcq",
+        "question": "Chọn nghĩa đúng của từ “kitten”:",
+        "options": [
+          "mèo con",
+          "bóng chuyền",
+          "chợ",
+          "áo gi-lê / áo ba lỗ"
+        ],
+        "correct": 0,
+        "explanation": "kitten: mèo con."
+      },
+      {
+        "id": "anh2-u2-p4-ex4",
+        "type": "mcq",
+        "question": "Từ tiếng Anh nào có nghĩa là “sân sau”?",
+        "options": [
+          "yogurt",
+          "backyard",
+          "store",
+          "yummy"
+        ],
+        "correct": 1,
+        "explanation": "“sân sau” là “backyard”."
+      },
+      {
+        "id": "anh2-u2-p4-ex5",
+        "type": "matching",
+        "question": "Nối từ tiếng Anh với nghĩa tiếng Việt đúng:",
+        "pairs": [
+          {
+            "left": "bike",
+            "right": "xe đạp"
+          },
+          {
+            "left": "kite",
+            "right": "cái diều"
+          },
+          {
+            "left": "kitten",
+            "right": "mèo con"
+          },
+          {
+            "left": "backyard",
+            "right": "sân sau"
+          }
+        ],
+        "explanation": "Ôn tập lại cặp từ sai (nếu có) ở Part 1."
+      },
+      {
+        "id": "anh2-u2-p4-ex6",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Chọn/kéo từ đúng vào từng câu ngắn:",
+        "sentences": [
+          "He is riding a new {0}.",
+          "Is he flying a {0}?",
+          "The little {0} is soft.",
+          "We play in the {0}."
+        ],
+        "blanks": [
+          "bike",
+          "kite",
+          "kitten",
+          "backyard"
+        ],
+        "explanation": "Từ điền lần lượt là: bike, kite, kitten, backyard."
+      },
+      {
+        "id": "anh2-u2-p4-ex7",
+        "type": "sa",
+        "question_text": "Viết lại từ tiếng Anh có nghĩa là “xe đạp” (gợi ý chữ cái đầu: b...):",
+        "correct": "bike",
+        "explanation": "Đáp án đúng là “bike” (xe đạp)."
+      },
+      {
+        "id": "anh2-u2-p4-ex8",
+        "type": "sa",
+        "question_text": "Viết lại từ tiếng Anh có nghĩa là “cái diều” (gợi ý chữ cái đầu: k...):",
+        "correct": "kite",
+        "explanation": "Đáp án đúng là “kite” (cái diều)."
+      }
+    ]
+  }
+}

@@ -1,0 +1,182 @@
+{
+  "id": "anh1-unit-10-p3",
+  "name": "Part 3: Listening & Chant — At the zoo",
+  "content": {
+    "theory": {
+      "title": "Nghe hiểu & Bài vè (Chant) — Unit 10: At the zoo",
+      "sections": [
+        {
+          "heading": "1. Chant — Bài vè nhịp điệu Unit 10",
+          "content": "<div class='bg-amber-50 dark:bg-amber-900/20 border-l-4 border-amber-500 p-5 rounded-xl'><div class='whitespace-pre-line text-base font-medium leading-relaxed text-amber-950 dark:text-amber-100'>M, m, monkey! Swing, swing, monkey!\nM, m, mango! Sweet yellow mango!\nM, m, mouse! Run, little mouse!\nM, m, mother! Love my mother!\nAt the zoo we laugh and see,\nA monkey eating in the tree!</div></div>"
+        },
+        {
+          "heading": "2. Listening Script — Câu luyện nghe ngắn",
+          "content": "<ol class='list-decimal pl-6 space-y-2'><li>That&#x27;s my mother.</li><li>That&#x27;s a funny monkey.</li><li>Look at the sweet mango.</li><li>There is a small mouse.</li></ol>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề, âm chữ cái (Phonics) và mẫu câu của <strong>Global Success 1, Unit 10</strong> (At the zoo). Hội thoại, bài vè (Chant), câu ví dụ và bài tập được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý học cùng phụ huynh: Bấm nút loa 🔊 để bé nghe và nhắc lại chậm rãi theo giọng đọc trình duyệt, sau đó lưu từ vựng vào Sổ từ SRS bằng nút ★ để ôn tập hằng ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Đọc Chant & Nghe chọn từ",
+    "exercises_heading": "Bài tập Nghe & Nhịp điệu",
+    "practice": [
+      {
+        "id": "anh1-u10-p3-read1",
+        "type": "reading",
+        "title": "Chant Unit 10: At the zoo",
+        "text": "M, m, monkey! Swing, swing, monkey!\nM, m, mango! Sweet yellow mango!\nM, m, mouse! Run, little mouse!\nM, m, mother! Love my mother!\nAt the zoo we laugh and see,\nA monkey eating in the tree!"
+      },
+      {
+        "id": "anh1-u10-p3-au1",
+        "type": "audio",
+        "question": "Bấm loa nghe kỹ và chọn đúng từ bạn nghe được (câu 1):",
+        "term": "mango",
+        "options": [
+          "cake",
+          "car",
+          "mango",
+          "cat"
+        ],
+        "correct": 2,
+        "explanation": "Từ đúng là “mango” (quả xoài)."
+      },
+      {
+        "id": "anh1-u10-p3-au2",
+        "type": "audio",
+        "question": "Bấm loa nghe kỹ và chọn đúng từ bạn nghe được (câu 2):",
+        "term": "monkey",
+        "options": [
+          "car",
+          "cat",
+          "cup",
+          "monkey"
+        ],
+        "correct": 3,
+        "explanation": "Từ đúng là “monkey” (con khỉ)."
+      },
+      {
+        "id": "anh1-u10-p3-au3",
+        "type": "audio",
+        "question": "Bấm loa nghe kỹ và chọn đúng từ bạn nghe được (câu 3):",
+        "term": "mother",
+        "options": [
+          "mother",
+          "cat",
+          "cup",
+          "cap"
+        ],
+        "correct": 0,
+        "explanation": "Từ đúng là “mother” (mẹ)."
+      },
+      {
+        "id": "anh1-u10-p3-m1",
+        "type": "matching",
+        "question": "Ghép từ trong bài Chant với nghĩa tiếng Việt:",
+        "pairs": [
+          {
+            "left": "mango",
+            "right": "quả xoài"
+          },
+          {
+            "left": "monkey",
+            "right": "con khỉ"
+          },
+          {
+            "left": "mother",
+            "right": "mẹ"
+          },
+          {
+            "left": "mouse",
+            "right": "con chuột"
+          }
+        ],
+        "explanation": "Ôn lại từ vựng ngay sau khi nghe Chant sẽ giúp bé nhớ lâu hơn."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh1-u10-p3-ex1",
+        "type": "mcq",
+        "question": "Trong câu nghe số 1 (“That's my ______.”), từ nào phù hợp nhất?",
+        "options": [
+          "Nick",
+          "noodles",
+          "nuts",
+          "mother"
+        ],
+        "correct": 3,
+        "explanation": "Câu đầy đủ trong bài nghe là: “That's my mother.”."
+      },
+      {
+        "id": "anh1-u10-p3-ex2",
+        "type": "mcq",
+        "question": "Trong câu nghe số 2 (“That's a funny ______.”), từ nào phù hợp nhất?",
+        "options": [
+          "monkey",
+          "noodles",
+          "nuts",
+          "nice"
+        ],
+        "correct": 0,
+        "explanation": "Câu đầy đủ trong bài nghe là: “That's a funny monkey.”."
+      },
+      {
+        "id": "anh1-u10-p3-ex3",
+        "type": "mcq",
+        "question": "Trong câu nghe số 3 (“Look at the sweet ______.”), từ nào phù hợp nhất?",
+        "options": [
+          "nuts",
+          "mango",
+          "nice",
+          "teddy bear"
+        ],
+        "correct": 1,
+        "explanation": "Câu đầy đủ trong bài nghe là: “Look at the sweet mango.”."
+      },
+      {
+        "id": "anh1-u10-p3-ex4",
+        "type": "mcq",
+        "question": "Chủ đề của bài Chant ở Unit 10 là gì?",
+        "options": [
+          "At the lake",
+          "In the school canteen",
+          "At the zoo",
+          "In the toy shop"
+        ],
+        "correct": 2,
+        "explanation": "Unit 10 có chủ đề: At the zoo (Ở sở thú)."
+      },
+      {
+        "id": "anh1-u10-p3-ex5",
+        "type": "mcq",
+        "question": "Âm Phonics trọng tâm trong bài Chant của Unit 10 (chữ Mm) là âm nào?",
+        "options": [
+          "/l/",
+          "/n/",
+          "/t/",
+          "/m/"
+        ],
+        "correct": 3,
+        "explanation": "Chữ Mm trong Unit 10 luyện âm /m/."
+      },
+      {
+        "id": "anh1-u10-p3-ex6",
+        "type": "msq",
+        "question_text": "Chọn Đúng hoặc Sai: Những từ sau có thuộc bài học Unit 10 (At the zoo) không?",
+        "options": [
+          "mango",
+          "apple",
+          "monkey",
+          "hat"
+        ],
+        "correct": [
+          0,
+          2
+        ],
+        "explanation": "Đúng: mango, monkey. Sai: apple, hat."
+      }
+    ]
+  }
+}

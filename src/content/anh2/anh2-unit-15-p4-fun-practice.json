@@ -1,0 +1,185 @@
+{
+  "id": "anh2-unit-15-p4",
+  "name": "Part 4: Fun Practice & Mini-Check — In the clothes shop",
+  "content": {
+    "theory": {
+      "title": "Ôn tập nhanh & Trò chơi — Unit 15: In the clothes shop",
+      "sections": [
+        {
+          "heading": "1. Tóm tắt nhanh Unit 15: In the clothes shop",
+          "content": "<p><strong>Chữ cái &amp; Âm Phonics:</strong> Sh — /ʃ/</p><p class='font-bold mt-3'>Từ vựng cần nhớ:</p><ul class='list-disc pl-6 space-y-1'><li><strong>shirts</strong> /ʃɜːts/ — những chiếc áo sơ mi</li><li><strong>shoes</strong> /ʃuːz/ — đôi giày</li><li><strong>shorts</strong> /ʃɔːts/ — quần đùi / quần soóc</li><li><strong>shop</strong> /ʃɒp/ — cửa hàng</li><li><strong>shelf</strong> /ʃelf/ — cái kệ</li></ul><p class='font-bold mt-3'>Mẫu câu cần nhớ:</p><ul class='list-disc pl-6 space-y-1'><li><strong>Where are the shoes?</strong> → <em>Where are the shoes?</em> (Hỏi vị trí đồ dùng số nhiều/theo đôi.)</li><li><strong>They&#x27;re over there.</strong> → <em>They&#x27;re over there.</em> (Chỉ tay trả lời vị trí ở đằng kia.)</li><li><strong>I like these shirts.</strong> → <em>I like these shirts.</em> (Nói thích những món đồ này.)</li></ul>"
+        },
+        {
+          "heading": "2. Trò chơi tự luyện cùng phụ huynh",
+          "content": "<div class='bg-emerald-50 dark:bg-emerald-900/20 border-l-4 border-emerald-500 p-5 rounded-xl'><p class='text-gray-800 dark:text-gray-200'>Khi xếp quần áo gọn gàng, bố mẹ hỏi &#x27;Where are the shirts/shorts/shoes?&#x27; để bé chỉ tay và nói &#x27;They&#x27;re over there!&#x27;</p></div>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề, âm chữ cái (Phonics) và mẫu câu của <strong>Global Success 2, Unit 15</strong> (In the clothes shop). Hội thoại, bài vè (Chant), câu ví dụ và bài tập được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý học cùng phụ huynh: Bấm nút loa 🔊 để bé nghe và nhắc lại chậm rãi theo giọng đọc trình duyệt, sau đó lưu từ vựng vào Sổ từ SRS bằng nút ★ để ôn tập hằng ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Ghép từ & Điền từ vui",
+    "exercises_heading": "Kiểm tra nhanh cuối Unit",
+    "practice": [
+      {
+        "id": "anh2-u15-p4-m1",
+        "type": "matching",
+        "question": "Ghép nhanh từ vựng Unit 15 với nghĩa tiếng Việt:",
+        "pairs": [
+          {
+            "left": "shirts",
+            "right": "những chiếc áo sơ mi"
+          },
+          {
+            "left": "shoes",
+            "right": "đôi giày"
+          },
+          {
+            "left": "shorts",
+            "right": "quần đùi / quần soóc"
+          },
+          {
+            "left": "shop",
+            "right": "cửa hàng"
+          },
+          {
+            "left": "shelf",
+            "right": "cái kệ"
+          }
+        ],
+        "explanation": "Tuyệt vời! Bé đã nhớ đủ từ vựng của cả bài học."
+      },
+      {
+        "id": "anh2-u15-p4-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Chọn từ thích hợp điền vào chỗ trống:",
+        "sentences": [
+          "Hang the clean {0} up.",
+          "Put on your sports {0}.",
+          "Wear cool {0} in summer.",
+          "Buy clothes in the {0}."
+        ],
+        "blanks": [
+          "shirts",
+          "shoes",
+          "shorts",
+          "shop"
+        ],
+        "explanation": "Đáp án: shirts, shoes, shorts, shop."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh2-u15-p4-ex1",
+        "type": "mcq",
+        "question": "Chọn nghĩa đúng của từ “shirts”:",
+        "options": [
+          "mứt",
+          "thạch",
+          "nước ép",
+          "những chiếc áo sơ mi"
+        ],
+        "correct": 3,
+        "explanation": "shirts: những chiếc áo sơ mi."
+      },
+      {
+        "id": "anh2-u15-p4-ex2",
+        "type": "mcq",
+        "question": "Từ tiếng Anh nào có nghĩa là “đôi giày”?",
+        "options": [
+          "shoes",
+          "eleven",
+          "thirteen",
+          "fourteen"
+        ],
+        "correct": 0,
+        "explanation": "“đôi giày” là “shoes”."
+      },
+      {
+        "id": "anh2-u15-p4-ex3",
+        "type": "mcq",
+        "question": "Chọn nghĩa đúng của từ “shorts”:",
+        "options": [
+          "nước ép",
+          "quần đùi / quần soóc",
+          "nhà bếp",
+          "cái hũ / lọ"
+        ],
+        "correct": 1,
+        "explanation": "shorts: quần đùi / quần soóc."
+      },
+      {
+        "id": "anh2-u15-p4-ex4",
+        "type": "mcq",
+        "question": "Từ tiếng Anh nào có nghĩa là “cửa hàng”?",
+        "options": [
+          "fourteen",
+          "fifteen",
+          "shop",
+          "twelve"
+        ],
+        "correct": 2,
+        "explanation": "“cửa hàng” là “shop”."
+      },
+      {
+        "id": "anh2-u15-p4-ex5",
+        "type": "matching",
+        "question": "Nối từ tiếng Anh với nghĩa tiếng Việt đúng:",
+        "pairs": [
+          {
+            "left": "shirts",
+            "right": "những chiếc áo sơ mi"
+          },
+          {
+            "left": "shoes",
+            "right": "đôi giày"
+          },
+          {
+            "left": "shorts",
+            "right": "quần đùi / quần soóc"
+          },
+          {
+            "left": "shop",
+            "right": "cửa hàng"
+          }
+        ],
+        "explanation": "Ôn tập lại cặp từ sai (nếu có) ở Part 1."
+      },
+      {
+        "id": "anh2-u15-p4-ex6",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Chọn/kéo từ đúng vào từng câu ngắn:",
+        "sentences": [
+          "Hang the clean {0} up.",
+          "Put on your sports {0}.",
+          "Wear cool {0} in summer.",
+          "Buy clothes in the {0}."
+        ],
+        "blanks": [
+          "shirts",
+          "shoes",
+          "shorts",
+          "shop"
+        ],
+        "explanation": "Từ điền lần lượt là: shirts, shoes, shorts, shop."
+      },
+      {
+        "id": "anh2-u15-p4-ex7",
+        "type": "sa",
+        "question_text": "Viết lại từ tiếng Anh có nghĩa là “những chiếc áo sơ mi” (gợi ý chữ cái đầu: s...):",
+        "correct": "shirts",
+        "explanation": "Đáp án đúng là “shirts” (những chiếc áo sơ mi)."
+      },
+      {
+        "id": "anh2-u15-p4-ex8",
+        "type": "sa",
+        "question_text": "Viết lại từ tiếng Anh có nghĩa là “đôi giày” (gợi ý chữ cái đầu: s...):",
+        "correct": "shoes",
+        "explanation": "Đáp án đúng là “shoes” (đôi giày)."
+      }
+    ]
+  }
+}

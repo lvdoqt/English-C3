@@ -1,0 +1,260 @@
+{
+  "subject": "Tiếng Anh 1",
+  "subject_id": 47,
+  "lessons": [
+    {
+      "id": "anh1-review-4",
+      "name": "Review 4 (Units 13 - 16)",
+      "slug": "review-4-units-13-16",
+      "chapter": "Review 4",
+      "chapter_id": "A1",
+      "lesson_id": 20,
+      "description": "Ôn tập chữ cái Phonics, từ vựng và mẫu câu từ Unit 13 đến Unit 16 — Tiếng Anh 1 Global Success.",
+      "duration_minutes": 25,
+      "difficulty_level": "easy",
+      "is_published": true,
+      "content": {
+        "theory": {
+          "title": "Review 4: Units 13–16 (Tiếng Anh 1)",
+          "sections": [
+            {
+              "heading": "1. Tổng hợp Phonics",
+              "content": "<ul class='list-disc pl-6 space-y-2'><li><strong>Unit 13 (In the school canteen):</strong> Chữ Nn — âm /n/ (bananas, Nick, noodles, nuts)</li><li><strong>Unit 14 (In the toy shop):</strong> Chữ Tt — âm /t/ (teddy bear, tiger, top, turtle)</li><li><strong>Unit 15 (At the football match):</strong> Chữ Ff — âm /f/ (face, father, foot, football)</li><li><strong>Unit 16 (At home):</strong> Chữ Ww — âm /w/ (washing, water, Wendy, window)</li></ul>"
+            },
+            {
+              "heading": "2. Tổng hợp Từ vựng",
+              "content": "<p class='font-bold mt-3'>Unit 13: In the school canteen (Ở căng tin trường học)</p><ul class='list-disc pl-6 space-y-1'><li><strong>bananas</strong> /bəˈnɑːnəz/ — những quả chuối</li><li><strong>Nick</strong> /nɪk/ — bạn Nick</li><li><strong>noodles</strong> /ˈnuːdlz/ — mì / bún</li><li><strong>nuts</strong> /nʌts/ — các loại hạt</li><li><strong>nice</strong> /naɪs/ — ngon / dễ thương</li></ul><p class='font-bold mt-3'>Unit 14: In the toy shop (Ở cửa hàng đồ chơi)</p><ul class='list-disc pl-6 space-y-1'><li><strong>teddy bear</strong> /ˈtedi beə(r)/ — gấu bông</li><li><strong>tiger</strong> /ˈtaɪɡə(r)/ — con hổ</li><li><strong>top</strong> /tɒp/ — con quay</li><li><strong>turtle</strong> /ˈtɜːtl/ — con rùa</li><li><strong>toy</strong> /tɔɪ/ — đồ chơi</li></ul><p class='font-bold mt-3'>Unit 15: At the football match (Ở trận bóng đá)</p><ul class='list-disc pl-6 space-y-1'><li><strong>face</strong> /feɪs/ — khuôn mặt</li><li><strong>father</strong> /ˈfɑːðə(r)/ — bố / ba</li><li><strong>foot</strong> /fʊt/ — bàn chân</li><li><strong>football</strong> /ˈfʊtbɔːl/ — bóng đá / quả bóng</li><li><strong>fan</strong> /fæn/ — người hâm mộ / cái quạt</li></ul><p class='font-bold mt-3'>Unit 16: At home (Ở nhà)</p><ul class='list-disc pl-6 space-y-1'><li><strong>washing</strong> /ˈwɒʃɪŋ/ — đang rửa / giặt</li><li><strong>water</strong> /ˈwɔːtə(r)/ — nước</li><li><strong>Wendy</strong> /ˈwendi/ — bạn Wendy</li><li><strong>window</strong> /ˈwɪndəʊ/ — cửa sổ</li><li><strong>wall</strong> /wɔːl/ — bức tường</li></ul>"
+            },
+            {
+              "heading": "3. Tổng hợp Mẫu câu giao tiếp",
+              "content": "<ul class='list-disc pl-6 space-y-2'><li><strong>Unit 13:</strong> He&#x27;s having noodles. — Nói bạn nam đang ăn món gì.</li><li><strong>Unit 14:</strong> I can see a tiger. — Nói mình nhìn thấy món đồ chơi gì.</li><li><strong>Unit 15:</strong> Point to your face. — Hướng dẫn chỉ vào bộ phận cơ thể.</li><li><strong>Unit 16:</strong> How many windows can you see? — Hỏi nhìn thấy bao nhiêu cửa sổ.</li></ul>"
+            },
+            {
+              "heading": "Nguồn và cách sử dụng",
+              "content": "<p>Đề ôn tập bổ trợ tự biên soạn cho <strong>Global Success 1, Units 13–16</strong>. Có thể làm trực tiếp dạng bài tập hoặc vào mục Phòng Luyện Thi (25 phút bấm giờ).</p>"
+            }
+          ]
+        },
+        "exercises": [
+          {
+            "id": "anh1-r4-ex1",
+            "type": "mcq",
+            "question": "[Unit 13] Từ “bananas” có nghĩa là gì?",
+            "options": [
+              "những quả chuối",
+              "những cây lau nhà",
+              "những cái nồi / chậu",
+              "cửa hàng"
+            ],
+            "correct": 0,
+            "explanation": "bananas: những quả chuối."
+          },
+          {
+            "id": "anh1-r4-ex2",
+            "type": "mcq",
+            "question": "[Unit 13] Từ tiếng Anh nào có nghĩa là “bạn Nick”?",
+            "options": [
+              "truck",
+              "up",
+              "Nick",
+              "lake"
+            ],
+            "correct": 2,
+            "explanation": "“bạn Nick” là “Nick”."
+          },
+          {
+            "id": "anh1-r4-ex3",
+            "type": "mcq",
+            "question": "[Unit 14] Từ tiếng Anh nào có nghĩa là “gấu bông”?",
+            "options": [
+              "leaf",
+              "lemons",
+              "teddy bear",
+              "Lucy"
+            ],
+            "correct": 2,
+            "explanation": "“gấu bông” là “teddy bear”."
+          },
+          {
+            "id": "anh1-r4-ex4",
+            "type": "mcq",
+            "question": "[Unit 14] Từ “tiger” có nghĩa là gì?",
+            "options": [
+              "con khỉ",
+              "mẹ",
+              "con hổ",
+              "con chuột"
+            ],
+            "correct": 2,
+            "explanation": "tiger: con hổ."
+          },
+          {
+            "id": "anh1-r4-ex5",
+            "type": "mcq",
+            "question": "[Unit 15] Từ “face” có nghĩa là gì?",
+            "options": [
+              "con chuột",
+              "xe buýt",
+              "khuôn mặt",
+              "đang chạy"
+            ],
+            "correct": 2,
+            "explanation": "face: khuôn mặt."
+          },
+          {
+            "id": "anh1-r4-ex6",
+            "type": "mcq",
+            "question": "[Unit 15] Từ tiếng Anh nào có nghĩa là “bố / ba”?",
+            "options": [
+              "father",
+              "Nick",
+              "noodles",
+              "nuts"
+            ],
+            "correct": 0,
+            "explanation": "“bố / ba” là “father”."
+          },
+          {
+            "id": "anh1-r4-ex7",
+            "type": "mcq",
+            "question": "[Unit 16] Từ tiếng Anh nào có nghĩa là “đang rửa / giặt”?",
+            "options": [
+              "washing",
+              "nice",
+              "teddy bear",
+              "tiger"
+            ],
+            "correct": 0,
+            "explanation": "“đang rửa / giặt” là “washing”."
+          },
+          {
+            "id": "anh1-r4-ex8",
+            "type": "mcq",
+            "question": "[Unit 16] Từ “water” có nghĩa là gì?",
+            "options": [
+              "nước",
+              "xe tải",
+              "lên trên",
+              "cái hồ"
+            ],
+            "correct": 0,
+            "explanation": "water: nước."
+          },
+          {
+            "id": "anh1-r4-ex9",
+            "type": "mcq",
+            "question": "[Unit 13] Trong bài “In the school canteen”, chữ Nn luyện âm nào?",
+            "options": [
+              "/n/",
+              "/f/",
+              "/w/",
+              "/b/"
+            ],
+            "correct": 0,
+            "explanation": "Unit 13 luyện chữ Nn với âm /n/."
+          },
+          {
+            "id": "anh1-r4-ex10",
+            "type": "mcq",
+            "question": "[Unit 14] Chọn từ đúng điền vào câu: “Spin the red ______!” (Quay con quay màu đỏ nào!)",
+            "options": [
+              "mouse",
+              "bus",
+              "running",
+              "top"
+            ],
+            "correct": 3,
+            "explanation": "Đáp án đúng là “top”."
+          },
+          {
+            "id": "anh1-r4-ex11",
+            "type": "mcq",
+            "question": "[Unit 15] Trong bài “At the football match”, chữ Ff luyện âm nào?",
+            "options": [
+              "/b/",
+              "/k/",
+              "/f/",
+              "/æ/"
+            ],
+            "correct": 2,
+            "explanation": "Unit 15 luyện chữ Ff với âm /f/."
+          },
+          {
+            "id": "anh1-r4-ex12",
+            "type": "mcq",
+            "question": "[Unit 16] Chọn từ đúng điền vào câu: “This is my sister ______.” (Đây là chị/em Wendy của tớ.)",
+            "options": [
+              "running",
+              "Wendy",
+              "sun",
+              "truck"
+            ],
+            "correct": 1,
+            "explanation": "Đáp án đúng là “Wendy”."
+          },
+          {
+            "id": "anh1-r4-ex13",
+            "type": "msq",
+            "question_text": "Chọn Đúng hoặc Sai: Những từ dưới đây xuất hiện trong Review 4 (Units 13–16):",
+            "options": [
+              "bananas",
+              "teddy bear",
+              "face",
+              "washing"
+            ],
+            "correct": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "explanation": "Cả 4 từ đều thuộc nhóm bài ôn tập Units 13–16."
+          },
+          {
+            "id": "anh1-r4-ex14",
+            "type": "matching",
+            "question": "Ghép mỗi từ tiêu biểu của Units 13–16 với nghĩa tiếng Việt:",
+            "pairs": [
+              {
+                "left": "bananas",
+                "right": "những quả chuối"
+              },
+              {
+                "left": "teddy bear",
+                "right": "gấu bông"
+              },
+              {
+                "left": "face",
+                "right": "khuôn mặt"
+              },
+              {
+                "left": "washing",
+                "right": "đang rửa / giặt"
+              }
+            ],
+            "explanation": "Bốn từ đại diện cho 4 Unit trong bài ôn tập này."
+          },
+          {
+            "id": "anh1-r4-ex15",
+            "type": "fib",
+            "mode": "easy",
+            "question_text": "Điền từ còn thiếu cho từng câu ôn tập:",
+            "sentences": [
+              "She's having yellow {0}.",
+              "I hug my soft {0}.",
+              "Wash your {0} in the morning.",
+              "She is {0} the blue cup."
+            ],
+            "blanks": [
+              "bananas",
+              "teddy bear",
+              "face",
+              "washing"
+            ],
+            "explanation": "Đáp án: bananas, teddy bear, face, washing."
+          }
+        ]
+      }
+    }
+  ]
+}

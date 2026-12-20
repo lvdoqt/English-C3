@@ -1,0 +1,67 @@
+{
+  "subject": "Tiếng Anh 2",
+  "subject_id": 48,
+  "lessons": [
+    {
+      "id": "anh2-unit-12-at-the-cafe",
+      "name": "Unit 12: At the cafe",
+      "slug": "unit-12-at-the-cafe",
+      "chapter": "Unit 12: At the cafe",
+      "chapter_id": "A2",
+      "lesson_id": 14,
+      "description": "Ở quán cà phê — Chữ cái Aa (/eɪ/), từ vựng cơ bản và mẫu câu ngắn Tiếng Anh 2.",
+      "duration_minutes": 60,
+      "difficulty_level": "easy",
+      "is_published": true,
+      "has_sub_lessons": true,
+      "learning_objectives": [
+        "Nhận diện và đọc đúng chữ cái Aa — âm /eɪ/.",
+        "Ghi nhớ 5 từ vựng chủ đề Ở quán cà phê.",
+        "Nói được mẫu câu: “The cake is on the table.”",
+        "Nghe hiểu bài vè (Chant) ngắn và tự luyện trò chơi vui cùng phụ huynh."
+      ],
+      "sub_lessons": [
+        {
+          "id": "anh2-unit-12-p1",
+          "name": "Part 1: Phonics & Vocabulary",
+          "slug": "p1-phonics-vocabulary",
+          "description": "Làm quen chữ Aa (/eɪ/) và 5 từ vựng kèm Flashcard có đọc mẫu.",
+          "duration_minutes": 15,
+          "difficulty_level": "easy",
+          "order": 1,
+          "file": "anh2-unit-12-p1-phonics-vocabulary.json"
+        },
+        {
+          "id": "anh2-unit-12-p2",
+          "name": "Part 2: Sentence Patterns & Speaking",
+          "slug": "p2-sentence-patterns",
+          "description": "Mẫu câu ngắn giao tiếp và hội thoại chủ đề Ở quán cà phê.",
+          "duration_minutes": 15,
+          "difficulty_level": "easy",
+          "order": 2,
+          "file": "anh2-unit-12-p2-sentence-patterns.json"
+        },
+        {
+          "id": "anh2-unit-12-p3",
+          "name": "Part 3: Listening & Chant",
+          "slug": "p3-listening-chant",
+          "description": "Bài vè nhịp điệu (Chant) và luyện nghe chọn từ của Unit 12.",
+          "duration_minutes": 15,
+          "difficulty_level": "easy",
+          "order": 3,
+          "file": "anh2-unit-12-p3-listening-chant.json"
+        },
+        {
+          "id": "anh2-unit-12-p4",
+          "name": "Part 4: Fun Practice & Mini-Check",
+          "slug": "p4-fun-practice",
+          "description": "Ghép từ, điền từ có gợi ý và kiểm tra nhanh cuối bài học.",
+          "duration_minutes": 15,
+          "difficulty_level": "easy",
+          "order": 4,
+          "file": "anh2-unit-12-p4-fun-practice.json"
+        }
+      ]
+    }
+  ]
+}

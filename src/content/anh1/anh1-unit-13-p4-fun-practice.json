@@ -1,0 +1,185 @@
+{
+  "id": "anh1-unit-13-p4",
+  "name": "Part 4: Fun Practice & Mini-Check — In the school canteen",
+  "content": {
+    "theory": {
+      "title": "Ôn tập nhanh & Trò chơi — Unit 13: In the school canteen",
+      "sections": [
+        {
+          "heading": "1. Tóm tắt nhanh Unit 13: In the school canteen",
+          "content": "<p><strong>Chữ cái &amp; Âm Phonics:</strong> Nn — /n/</p><p class='font-bold mt-3'>Từ vựng cần nhớ:</p><ul class='list-disc pl-6 space-y-1'><li><strong>bananas</strong> /bəˈnɑːnəz/ — những quả chuối</li><li><strong>Nick</strong> /nɪk/ — bạn Nick</li><li><strong>noodles</strong> /ˈnuːdlz/ — mì / bún</li><li><strong>nuts</strong> /nʌts/ — các loại hạt</li><li><strong>nice</strong> /naɪs/ — ngon / dễ thương</li></ul><p class='font-bold mt-3'>Mẫu câu cần nhớ:</p><ul class='list-disc pl-6 space-y-1'><li><strong>He&#x27;s having noodles.</strong> → <em>He&#x27;s having noodles.</em> (Nói bạn nam đang ăn món gì.)</li><li><strong>She&#x27;s having bananas.</strong> → <em>She&#x27;s having bananas.</em> (Nói bạn nữ đang ăn món gì.)</li><li><strong>I&#x27;m having nuts.</strong> → <em>I&#x27;m having nuts.</em> (Nói mình đang ăn món gì.)</li></ul>"
+        },
+        {
+          "heading": "2. Trò chơi tự luyện cùng phụ huynh",
+          "content": "<div class='bg-emerald-50 dark:bg-emerald-900/20 border-l-4 border-emerald-500 p-5 rounded-xl'><p class='text-gray-800 dark:text-gray-200'>Giờ ăn nhẹ, bố mẹ hỏi &#x27;What is he/she having?&#x27; và cùng bé trả lời bằng &#x27;He&#x27;s/She&#x27;s having noodles / bananas / nuts.&#x27;</p></div>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề, âm chữ cái (Phonics) và mẫu câu của <strong>Global Success 1, Unit 13</strong> (In the school canteen). Hội thoại, bài vè (Chant), câu ví dụ và bài tập được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý học cùng phụ huynh: Bấm nút loa 🔊 để bé nghe và nhắc lại chậm rãi theo giọng đọc trình duyệt, sau đó lưu từ vựng vào Sổ từ SRS bằng nút ★ để ôn tập hằng ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Ghép từ & Điền từ vui",
+    "exercises_heading": "Kiểm tra nhanh cuối Unit",
+    "practice": [
+      {
+        "id": "anh1-u13-p4-m1",
+        "type": "matching",
+        "question": "Ghép nhanh từ vựng Unit 13 với nghĩa tiếng Việt:",
+        "pairs": [
+          {
+            "left": "bananas",
+            "right": "những quả chuối"
+          },
+          {
+            "left": "Nick",
+            "right": "bạn Nick"
+          },
+          {
+            "left": "noodles",
+            "right": "mì / bún"
+          },
+          {
+            "left": "nuts",
+            "right": "các loại hạt"
+          },
+          {
+            "left": "nice",
+            "right": "ngon / dễ thương"
+          }
+        ],
+        "explanation": "Tuyệt vời! Bé đã nhớ đủ từ vựng của cả bài học."
+      },
+      {
+        "id": "anh1-u13-p4-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Chọn từ thích hợp điền vào chỗ trống:",
+        "sentences": [
+          "She's having yellow {0}.",
+          "Say hi to my friend {0}.",
+          "He's having warm {0}.",
+          "Squirrels like crunchy {0}."
+        ],
+        "blanks": [
+          "bananas",
+          "Nick",
+          "noodles",
+          "nuts"
+        ],
+        "explanation": "Đáp án: bananas, Nick, noodles, nuts."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh1-u13-p4-ex1",
+        "type": "mcq",
+        "question": "Chọn nghĩa đúng của từ “bananas”:",
+        "options": [
+          "bóng đá / quả bóng",
+          "những quả chuối",
+          "người hâm mộ / cái quạt",
+          "đang rửa / giặt"
+        ],
+        "correct": 1,
+        "explanation": "bananas: những quả chuối."
+      },
+      {
+        "id": "anh1-u13-p4-ex2",
+        "type": "mcq",
+        "question": "Từ tiếng Anh nào có nghĩa là “bạn Nick”?",
+        "options": [
+          "ink",
+          "bell",
+          "Nick",
+          "pen"
+        ],
+        "correct": 2,
+        "explanation": "“bạn Nick” là “Nick”."
+      },
+      {
+        "id": "anh1-u13-p4-ex3",
+        "type": "mcq",
+        "question": "Chọn nghĩa đúng của từ “noodles”:",
+        "options": [
+          "đang rửa / giặt",
+          "nước",
+          "bạn Wendy",
+          "mì / bún"
+        ],
+        "correct": 3,
+        "explanation": "noodles: mì / bún."
+      },
+      {
+        "id": "anh1-u13-p4-ex4",
+        "type": "mcq",
+        "question": "Từ tiếng Anh nào có nghĩa là “các loại hạt”?",
+        "options": [
+          "nuts",
+          "pen",
+          "pencil",
+          "red"
+        ],
+        "correct": 0,
+        "explanation": "“các loại hạt” là “nuts”."
+      },
+      {
+        "id": "anh1-u13-p4-ex5",
+        "type": "matching",
+        "question": "Nối từ tiếng Anh với nghĩa tiếng Việt đúng:",
+        "pairs": [
+          {
+            "left": "bananas",
+            "right": "những quả chuối"
+          },
+          {
+            "left": "Nick",
+            "right": "bạn Nick"
+          },
+          {
+            "left": "noodles",
+            "right": "mì / bún"
+          },
+          {
+            "left": "nuts",
+            "right": "các loại hạt"
+          }
+        ],
+        "explanation": "Ôn tập lại cặp từ sai (nếu có) ở Part 1."
+      },
+      {
+        "id": "anh1-u13-p4-ex6",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Chọn/kéo từ đúng vào từng câu ngắn:",
+        "sentences": [
+          "She's having yellow {0}.",
+          "Say hi to my friend {0}.",
+          "He's having warm {0}.",
+          "Squirrels like crunchy {0}."
+        ],
+        "blanks": [
+          "bananas",
+          "Nick",
+          "noodles",
+          "nuts"
+        ],
+        "explanation": "Từ điền lần lượt là: bananas, Nick, noodles, nuts."
+      },
+      {
+        "id": "anh1-u13-p4-ex7",
+        "type": "sa",
+        "question_text": "Viết lại từ tiếng Anh có nghĩa là “những quả chuối” (gợi ý chữ cái đầu: b...):",
+        "correct": "bananas",
+        "explanation": "Đáp án đúng là “bananas” (những quả chuối)."
+      },
+      {
+        "id": "anh1-u13-p4-ex8",
+        "type": "sa",
+        "question_text": "Viết lại từ tiếng Anh có nghĩa là “bạn Nick” (gợi ý chữ cái đầu: N...):",
+        "correct": "Nick",
+        "explanation": "Đáp án đúng là “Nick” (bạn Nick)."
+      }
+    ]
+  }
+}

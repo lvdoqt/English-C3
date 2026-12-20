@@ -1,0 +1,182 @@
+{
+  "id": "anh2-unit-13-p3",
+  "name": "Part 3: Listening & Chant — In the maths class",
+  "content": {
+    "theory": {
+      "title": "Nghe hiểu & Bài vè (Chant) — Unit 13: In the maths class",
+      "sections": [
+        {
+          "heading": "1. Chant — Bài vè nhịp điệu Unit 13",
+          "content": "<div class='bg-amber-50 dark:bg-amber-900/20 border-l-4 border-amber-500 p-5 rounded-xl'><div class='whitespace-pre-line text-base font-medium leading-relaxed text-amber-950 dark:text-amber-100'>Eleven, twelve, thirteen!\nFourteen, fifteen, neat and clean!\nWhat number is it? Clap and say!\nWe count together every day!\nEleven to fifteen in maths class,\nQuickly counting as we pass!</div></div>"
+        },
+        {
+          "heading": "2. Listening Script — Câu luyện nghe ngắn",
+          "content": "<ol class='list-decimal pl-6 space-y-2'><li>Let&#x27;s count in maths class.</li><li>Number eleven, number twelve.</li><li>What number is it? It&#x27;s thirteen.</li><li>Now fourteen and fifteen!</li></ol>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề, âm chữ cái (Phonics) và mẫu câu của <strong>Global Success 2, Unit 13</strong> (In the maths class). Hội thoại, bài vè (Chant), câu ví dụ và bài tập được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý học cùng phụ huynh: Bấm nút loa 🔊 để bé nghe và nhắc lại chậm rãi theo giọng đọc trình duyệt, sau đó lưu từ vựng vào Sổ từ SRS bằng nút ★ để ôn tập hằng ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Đọc Chant & Nghe chọn từ",
+    "exercises_heading": "Bài tập Nghe & Nhịp điệu",
+    "practice": [
+      {
+        "id": "anh2-u13-p3-read1",
+        "type": "reading",
+        "title": "Chant Unit 13: In the maths class",
+        "text": "Eleven, twelve, thirteen!\nFourteen, fifteen, neat and clean!\nWhat number is it? Clap and say!\nWe count together every day!\nEleven to fifteen in maths class,\nQuickly counting as we pass!"
+      },
+      {
+        "id": "anh2-u13-p3-au1",
+        "type": "audio",
+        "question": "Bấm loa nghe kỹ và chọn đúng từ bạn nghe được (câu 1):",
+        "term": "eleven",
+        "options": [
+          "farm",
+          "eleven",
+          "six",
+          "jam"
+        ],
+        "correct": 1,
+        "explanation": "Từ đúng là “eleven” (số 11)."
+      },
+      {
+        "id": "anh2-u13-p3-au2",
+        "type": "audio",
+        "question": "Bấm loa nghe kỹ và chọn đúng từ bạn nghe được (câu 2):",
+        "term": "thirteen",
+        "options": [
+          "six",
+          "jam",
+          "thirteen",
+          "jelly"
+        ],
+        "correct": 2,
+        "explanation": "Từ đúng là “thirteen” (số 13)."
+      },
+      {
+        "id": "anh2-u13-p3-au3",
+        "type": "audio",
+        "question": "Bấm loa nghe kỹ và chọn đúng từ bạn nghe được (câu 3):",
+        "term": "fourteen",
+        "options": [
+          "jam",
+          "jelly",
+          "juice",
+          "fourteen"
+        ],
+        "correct": 3,
+        "explanation": "Từ đúng là “fourteen” (số 14)."
+      },
+      {
+        "id": "anh2-u13-p3-m1",
+        "type": "matching",
+        "question": "Ghép từ trong bài Chant với nghĩa tiếng Việt:",
+        "pairs": [
+          {
+            "left": "eleven",
+            "right": "số 11"
+          },
+          {
+            "left": "thirteen",
+            "right": "số 13"
+          },
+          {
+            "left": "fourteen",
+            "right": "số 14"
+          },
+          {
+            "left": "fifteen",
+            "right": "số 15"
+          }
+        ],
+        "explanation": "Ôn lại từ vựng ngay sau khi nghe Chant sẽ giúp bé nhớ lâu hơn."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh2-u13-p3-ex1",
+        "type": "mcq",
+        "question": "Trong câu nghe số 1 (“Let's count in maths class.”), từ nào phù hợp nhất?",
+        "options": [
+          "countryside",
+          "red",
+          "thirteen",
+          "question"
+        ],
+        "correct": 2,
+        "explanation": "Câu đầy đủ trong bài nghe là: “Let's count in maths class.”."
+      },
+      {
+        "id": "anh2-u13-p3-ex2",
+        "type": "mcq",
+        "question": "Trong câu nghe số 2 (“Number ______, number twelve.”), từ nào phù hợp nhất?",
+        "options": [
+          "red",
+          "question",
+          "quiz",
+          "eleven"
+        ],
+        "correct": 3,
+        "explanation": "Câu đầy đủ trong bài nghe là: “Number eleven, number twelve.”."
+      },
+      {
+        "id": "anh2-u13-p3-ex3",
+        "type": "mcq",
+        "question": "Trong câu nghe số 3 (“What number is it? It's ______.”), từ nào phù hợp nhất?",
+        "options": [
+          "thirteen",
+          "question",
+          "quiz",
+          "square"
+        ],
+        "correct": 0,
+        "explanation": "Câu đầy đủ trong bài nghe là: “What number is it? It's thirteen.”."
+      },
+      {
+        "id": "anh2-u13-p3-ex4",
+        "type": "mcq",
+        "question": "Chủ đề của bài Chant ở Unit 13 là gì?",
+        "options": [
+          "In the clothes shop",
+          "In the maths class",
+          "At the campsite",
+          "At my birthday party"
+        ],
+        "correct": 1,
+        "explanation": "Unit 13 có chủ đề: In the maths class (Trong giờ học Toán)."
+      },
+      {
+        "id": "anh2-u13-p3-ex5",
+        "type": "mcq",
+        "question": "Âm Phonics trọng tâm trong bài Chant của Unit 13 (chữ Nn) là âm nào?",
+        "options": [
+          "/ʃ/",
+          "/t/",
+          "/n/",
+          "/p/"
+        ],
+        "correct": 2,
+        "explanation": "Chữ Nn trong Unit 13 luyện âm /n/."
+      },
+      {
+        "id": "anh2-u13-p3-ex6",
+        "type": "msq",
+        "question_text": "Chọn Đúng hoặc Sai: Những từ sau có thuộc bài học Unit 13 (In the maths class) không?",
+        "options": [
+          "eleven",
+          "sun",
+          "thirteen",
+          "river"
+        ],
+        "correct": [
+          0,
+          2
+        ],
+        "explanation": "Đúng: eleven, thirteen. Sai: sun, river."
+      }
+    ]
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "id": "anh1-unit-2-p2",
+  "name": "Part 2: Sentence Patterns & Speaking — In the dining room",
+  "content": {
+    "theory": {
+      "title": "Mẫu câu & Luyện nói — Unit 2: In the dining room",
+      "sections": [
+        {
+          "heading": "1. Mẫu câu trọng tâm (Sentence Patterns) — Unit 2",
+          "content": "<div class='grid grid-cols-1 md:grid-cols-3 gap-4'><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200 text-base'>I have a [thing].</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Nói mình có đồ vật gì trong phòng ăn.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>I have a cup.</em></p></div><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200 text-base'>I like [food].</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Nói mình thích món ăn gì.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>I like cake.</em></p></div><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200 text-base'>It&#x27;s a [thing/animal].</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Giới thiệu đồ vật hoặc con vật.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>It&#x27;s a cat.</em></p></div></div>"
+        },
+        {
+          "heading": "2. Model Sentences — Câu mẫu luyện nói",
+          "content": "<ul class='list-disc pl-6 space-y-2 text-base font-medium'><li>I have a cup.</li><li>I like cake.</li><li>It&#x27;s a cat.</li><li>I like cake.</li></ul>"
+        },
+        {
+          "heading": "3. Dialogue — Hội thoại ngắn",
+          "content": "<div class='bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl p-5 space-y-2'><p><strong class='text-sky-700 dark:text-sky-300'>Nam:</strong> Hi, Lan! Welcome to my dining room.</p><p><strong class='text-sky-700 dark:text-sky-300'>Lan:</strong> Hello, Nam. I have a cup.</p><p><strong class='text-sky-700 dark:text-sky-300'>Nam:</strong> Do you like cake?</p><p><strong class='text-sky-700 dark:text-sky-300'>Lan:</strong> Yes! I like cake.</p><p><strong class='text-sky-700 dark:text-sky-300'>Nam:</strong> Look under the chair. It&#x27;s a cat!</p><p><strong class='text-sky-700 dark:text-sky-300'>Lan:</strong> And I see a red toy car.</p></div>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề, âm chữ cái (Phonics) và mẫu câu của <strong>Global Success 1, Unit 2</strong> (In the dining room). Hội thoại, bài vè (Chant), câu ví dụ và bài tập được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý học cùng phụ huynh: Bấm nút loa 🔊 để bé nghe và nhắc lại chậm rãi theo giọng đọc trình duyệt, sau đó lưu từ vựng vào Sổ từ SRS bằng nút ★ để ôn tập hằng ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Nghe mẫu câu & Ghép nghĩa",
+    "exercises_heading": "Bài tập Mẫu câu",
+    "practice": [
+      {
+        "id": "anh1-u2-p2-au1",
+        "type": "audio",
+        "question": "Nghe câu mẫu và chọn câu đúng nhất:",
+        "term": "I have a cup.",
+        "options": [
+          "This is a dog.",
+          "Open the door, please.",
+          "I have a cup.",
+          "It's on the desk."
+        ],
+        "correct": 2,
+        "explanation": "Câu vừa nghe là: “I have a cup.”."
+      },
+      {
+        "id": "anh1-u2-p2-m1",
+        "type": "matching",
+        "question": "Ghép câu tiếng Anh ở Unit 2 với nghĩa/tình huống phù hợp:",
+        "pairs": [
+          {
+            "left": "I have a cup.",
+            "right": "Nói mình có đồ vật gì trong phòng ăn."
+          },
+          {
+            "left": "I like cake.",
+            "right": "Nói mình thích món ăn gì."
+          },
+          {
+            "left": "It's a cat.",
+            "right": "Giới thiệu đồ vật hoặc con vật."
+          },
+          {
+            "left": "I like cake.",
+            "right": "Tớ thích bánh ngọt."
+          }
+        ],
+        "explanation": "Luyện đọc to từng câu tiếng Anh sau khi ghép xong để nhớ mẫu câu tự nhiên."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh1-u2-p2-ex1",
+        "type": "mcq",
+        "question": "Chọn từ đúng để hoàn thành câu: “I like ______.” (Tớ thích bánh ngọt.)",
+        "options": [
+          "ant",
+          "desk",
+          "cake",
+          "dog"
+        ],
+        "correct": 2,
+        "explanation": "Từ đúng là “cake” (bánh ngọt). Câu hoàn chỉnh: I like cake."
+      },
+      {
+        "id": "anh1-u2-p2-ex2",
+        "type": "mcq",
+        "question": "Chọn từ đúng để hoàn thành câu: “I have a toy ______.” (Tớ có một chiếc ô tô đồ chơi.)",
+        "options": [
+          "desk",
+          "dog",
+          "door",
+          "car"
+        ],
+        "correct": 3,
+        "explanation": "Từ đúng là “car” (xe ô tô). Câu hoàn chỉnh: I have a toy car."
+      },
+      {
+        "id": "anh1-u2-p2-ex3",
+        "type": "mcq",
+        "question": "Chọn từ đúng để hoàn thành câu: “It's a small ______.” (Đó là một chú mèo nhỏ.)",
+        "options": [
+          "cat",
+          "dog",
+          "door",
+          "duck"
+        ],
+        "correct": 0,
+        "explanation": "Từ đúng là “cat” (con mèo). Câu hoàn chỉnh: It's a small cat."
+      },
+      {
+        "id": "anh1-u2-p2-ex4",
+        "type": "mcq",
+        "question": "Chọn từ đúng để hoàn thành câu: “The ______ is on the table.” (Cái cốc ở trên bàn.)",
+        "options": [
+          "door",
+          "cup",
+          "duck",
+          "doll"
+        ],
+        "correct": 1,
+        "explanation": "Từ đúng là “cup” (cái cốc / tách). Câu hoàn chỉnh: The cup is on the table."
+      },
+      {
+        "id": "anh1-u2-p2-ex5",
+        "type": "mcq",
+        "question": "Mẫu câu “I have a cup.” dùng khi nào?",
+        "options": [
+          "Nói có người ở gần đâu.",
+          "Nói đồ vật có màu xanh lá.",
+          "Câu hướng dẫn trò chơi chạm bộ phận cơ thể.",
+          "Nói mình có đồ vật gì trong phòng ăn."
+        ],
+        "correct": 3,
+        "explanation": "“I have a [thing].” (Nói mình có đồ vật gì trong phòng ăn.). Ví dụ: I have a cup."
+      },
+      {
+        "id": "anh1-u2-p2-ex6",
+        "type": "mcq",
+        "question": "Mẫu câu “I like cake.” dùng khi nào?",
+        "options": [
+          "Nói mình thích món ăn gì.",
+          "Nói đồ vật có màu xanh lá.",
+          "Câu hướng dẫn trò chơi chạm bộ phận cơ thể.",
+          "Rủ bạn nhìn con vật."
+        ],
+        "correct": 0,
+        "explanation": "“I like [food].” (Nói mình thích món ăn gì.). Ví dụ: I like cake."
+      },
+      {
+        "id": "anh1-u2-p2-ex7",
+        "type": "sa",
+        "question_text": "Điền 1 từ còn thiếu (gợi ý: bánh ngọt): “I like sweet ______.”",
+        "correct": "cake",
+        "explanation": "Đáp án đúng là “cake”."
+      }
+    ]
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "id": "anh1-unit-10-p2",
+  "name": "Part 2: Sentence Patterns & Speaking — At the zoo",
+  "content": {
+    "theory": {
+      "title": "Mẫu câu & Luyện nói — Unit 10: At the zoo",
+      "sections": [
+        {
+          "heading": "1. Mẫu câu trọng tâm (Sentence Patterns) — Unit 10",
+          "content": "<div class='grid grid-cols-1 md:grid-cols-3 gap-4'><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200 text-base'>That&#x27;s a [animal].</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Chỉ vào con vật ở xa một chút.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>That&#x27;s a monkey.</em></p></div><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200 text-base'>Look at the [thing/animal].</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Mời bạn cùng nhìn.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>Look at the mango.</em></p></div><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200 text-base'>That&#x27;s my mother.</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Giới thiệu người thân.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>That&#x27;s my mother.</em></p></div></div>"
+        },
+        {
+          "heading": "2. Model Sentences — Câu mẫu luyện nói",
+          "content": "<ul class='list-disc pl-6 space-y-2 text-base font-medium'><li>That&#x27;s a monkey.</li><li>Look at the mango.</li><li>That&#x27;s my mother.</li><li>Look at the mango.</li></ul>"
+        },
+        {
+          "heading": "3. Dialogue — Hội thoại ngắn",
+          "content": "<div class='bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl p-5 space-y-2'><p><strong class='text-sky-700 dark:text-sky-300'>Minh:</strong> Look! We are at the zoo.</p><p><strong class='text-sky-700 dark:text-sky-300'>Mother:</strong> What is that, Minh?</p><p><strong class='text-sky-700 dark:text-sky-300'>Minh:</strong> That&#x27;s a monkey!</p><p><strong class='text-sky-700 dark:text-sky-300'>Mother:</strong> Look at the mango in its hand.</p><p><strong class='text-sky-700 dark:text-sky-300'>Minh:</strong> Oh, and I see a little mouse!</p><p><strong class='text-sky-700 dark:text-sky-300'>Mother:</strong> Let&#x27;s smile and take a photo.</p></div>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề, âm chữ cái (Phonics) và mẫu câu của <strong>Global Success 1, Unit 10</strong> (At the zoo). Hội thoại, bài vè (Chant), câu ví dụ và bài tập được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý học cùng phụ huynh: Bấm nút loa 🔊 để bé nghe và nhắc lại chậm rãi theo giọng đọc trình duyệt, sau đó lưu từ vựng vào Sổ từ SRS bằng nút ★ để ôn tập hằng ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Nghe mẫu câu & Ghép nghĩa",
+    "exercises_heading": "Bài tập Mẫu câu",
+    "practice": [
+      {
+        "id": "anh1-u10-p2-au1",
+        "type": "audio",
+        "question": "Nghe câu mẫu và chọn câu đúng nhất:",
+        "term": "That's a monkey.",
+        "options": [
+          "It's a green turtle.",
+          "Point to your face.",
+          "That's a monkey.",
+          "Point to your foot."
+        ],
+        "correct": 2,
+        "explanation": "Câu vừa nghe là: “That's a monkey.”."
+      },
+      {
+        "id": "anh1-u10-p2-m1",
+        "type": "matching",
+        "question": "Ghép câu tiếng Anh ở Unit 10 với nghĩa/tình huống phù hợp:",
+        "pairs": [
+          {
+            "left": "That's a monkey.",
+            "right": "Chỉ vào con vật ở xa một chút."
+          },
+          {
+            "left": "Look at the mango.",
+            "right": "Mời bạn cùng nhìn."
+          },
+          {
+            "left": "That's my mother.",
+            "right": "Giới thiệu người thân."
+          },
+          {
+            "left": "Look at the mango.",
+            "right": "Nhìn quả xoài kìa."
+          }
+        ],
+        "explanation": "Luyện đọc to từng câu tiếng Anh sau khi ghép xong để nhớ mẫu câu tự nhiên."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh1-u10-p2-ex1",
+        "type": "mcq",
+        "question": "Chọn từ đúng để hoàn thành câu: “Look at the ______.” (Nhìn quả xoài kìa.)",
+        "options": [
+          "teddy bear",
+          "tiger",
+          "mango",
+          "top"
+        ],
+        "correct": 2,
+        "explanation": "Từ đúng là “mango” (quả xoài). Câu hoàn chỉnh: Look at the mango."
+      },
+      {
+        "id": "anh1-u10-p2-ex2",
+        "type": "mcq",
+        "question": "Chọn từ đúng để hoàn thành câu: “That's a ______.” (Đó là một con khỉ.)",
+        "options": [
+          "tiger",
+          "top",
+          "turtle",
+          "monkey"
+        ],
+        "correct": 3,
+        "explanation": "Từ đúng là “monkey” (con khỉ). Câu hoàn chỉnh: That's a monkey."
+      },
+      {
+        "id": "anh1-u10-p2-ex3",
+        "type": "mcq",
+        "question": "Chọn từ đúng để hoàn thành câu: “That's my ______.” (Đó là mẹ của tớ.)",
+        "options": [
+          "mother",
+          "top",
+          "turtle",
+          "toy"
+        ],
+        "correct": 0,
+        "explanation": "Từ đúng là “mother” (mẹ). Câu hoàn chỉnh: That's my mother."
+      },
+      {
+        "id": "anh1-u10-p2-ex4",
+        "type": "mcq",
+        "question": "Chọn từ đúng để hoàn thành câu: “Look at the little ______.” (Nhìn con chuột nhỏ kìa.)",
+        "options": [
+          "turtle",
+          "mouse",
+          "toy",
+          "face"
+        ],
+        "correct": 1,
+        "explanation": "Từ đúng là “mouse” (con chuột). Câu hoàn chỉnh: Look at the little mouse."
+      },
+      {
+        "id": "anh1-u10-p2-ex5",
+        "type": "mcq",
+        "question": "Mẫu câu “That's a monkey.” dùng khi nào?",
+        "options": [
+          "Nói về bố của mình.",
+          "Hỏi nhìn thấy bao nhiêu cửa sổ.",
+          "Trả lời số lượng mình thấy.",
+          "Chỉ vào con vật ở xa một chút."
+        ],
+        "correct": 3,
+        "explanation": "“That's a [animal].” (Chỉ vào con vật ở xa một chút.). Ví dụ: That's a monkey."
+      },
+      {
+        "id": "anh1-u10-p2-ex6",
+        "type": "mcq",
+        "question": "Mẫu câu “Look at the mango.” dùng khi nào?",
+        "options": [
+          "Mời bạn cùng nhìn.",
+          "Hỏi nhìn thấy bao nhiêu cửa sổ.",
+          "Trả lời số lượng mình thấy.",
+          "Nói ai đó đang rửa đồ."
+        ],
+        "correct": 0,
+        "explanation": "“Look at the [thing/animal].” (Mời bạn cùng nhìn.). Ví dụ: Look at the mango."
+      },
+      {
+        "id": "anh1-u10-p2-ex7",
+        "type": "sa",
+        "question_text": "Điền 1 từ còn thiếu (gợi ý: quả xoài): “I like sweet yellow ______.”",
+        "correct": "mango",
+        "explanation": "Đáp án đúng là “mango”."
+      }
+    ]
+  }
+}

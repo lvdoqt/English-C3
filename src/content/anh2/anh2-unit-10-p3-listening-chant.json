@@ -1,0 +1,182 @@
+{
+  "id": "anh2-unit-10-p3",
+  "name": "Part 3: Listening & Chant — At the zoo",
+  "content": {
+    "theory": {
+      "title": "Nghe hiểu & Bài vè (Chant) — Unit 10: At the zoo",
+      "sections": [
+        {
+          "heading": "1. Chant — Bài vè nhịp điệu Unit 10",
+          "content": "<div class='bg-amber-50 dark:bg-amber-900/20 border-l-4 border-amber-500 p-5 rounded-xl'><div class='whitespace-pre-line text-base font-medium leading-relaxed text-amber-950 dark:text-amber-100'>Z, z, zoo! Go to the zoo!\nZ, z, zebra! Black and white zebra!\nZ, z, zebu! Strong brown zebu!\nDo you like the zoo?\nYes, I do! Yes, I do!\nAnimals are waiting for you!</div></div>"
+        },
+        {
+          "heading": "2. Listening Script — Câu luyện nghe ngắn",
+          "content": "<ol class='list-decimal pl-6 space-y-2'><li>Do you like the zoo? Yes, I do.</li><li>Look at the striped zebra.</li><li>There is a big zebu too.</li><li>A funny monkey climbs the tree.</li></ol>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề, âm chữ cái (Phonics) và mẫu câu của <strong>Global Success 2, Unit 10</strong> (At the zoo). Hội thoại, bài vè (Chant), câu ví dụ và bài tập được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý học cùng phụ huynh: Bấm nút loa 🔊 để bé nghe và nhắc lại chậm rãi theo giọng đọc trình duyệt, sau đó lưu từ vựng vào Sổ từ SRS bằng nút ★ để ôn tập hằng ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Đọc Chant & Nghe chọn từ",
+    "exercises_heading": "Bài tập Nghe & Nhịp điệu",
+    "practice": [
+      {
+        "id": "anh2-u10-p3-read1",
+        "type": "reading",
+        "title": "Chant Unit 10: At the zoo",
+        "text": "Z, z, zoo! Go to the zoo!\nZ, z, zebra! Black and white zebra!\nZ, z, zebu! Strong brown zebu!\nDo you like the zoo?\nYes, I do! Yes, I do!\nAnimals are waiting for you!"
+      },
+      {
+        "id": "anh2-u10-p3-au1",
+        "type": "audio",
+        "question": "Bấm loa nghe kỹ và chọn đúng từ bạn nghe được (câu 1):",
+        "term": "zebra",
+        "options": [
+          "plate",
+          "bike",
+          "zebra",
+          "kite"
+        ],
+        "correct": 2,
+        "explanation": "Từ đúng là “zebra” (ngựa vằn)."
+      },
+      {
+        "id": "anh2-u10-p3-au2",
+        "type": "audio",
+        "question": "Bấm loa nghe kỹ và chọn đúng từ bạn nghe được (câu 2):",
+        "term": "zebu",
+        "options": [
+          "bike",
+          "kite",
+          "kitten",
+          "zebu"
+        ],
+        "correct": 3,
+        "explanation": "Từ đúng là “zebu” (con bò u)."
+      },
+      {
+        "id": "anh2-u10-p3-au3",
+        "type": "audio",
+        "question": "Bấm loa nghe kỹ và chọn đúng từ bạn nghe được (câu 3):",
+        "term": "zoo",
+        "options": [
+          "zoo",
+          "kite",
+          "kitten",
+          "backyard"
+        ],
+        "correct": 0,
+        "explanation": "Từ đúng là “zoo” (sở thú)."
+      },
+      {
+        "id": "anh2-u10-p3-m1",
+        "type": "matching",
+        "question": "Ghép từ trong bài Chant với nghĩa tiếng Việt:",
+        "pairs": [
+          {
+            "left": "zebra",
+            "right": "ngựa vằn"
+          },
+          {
+            "left": "zebu",
+            "right": "con bò u"
+          },
+          {
+            "left": "zoo",
+            "right": "sở thú"
+          },
+          {
+            "left": "monkey",
+            "right": "con khỉ"
+          }
+        ],
+        "explanation": "Ôn lại từ vựng ngay sau khi nghe Chant sẽ giúp bé nhớ lâu hơn."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh2-u10-p3-ex1",
+        "type": "mcq",
+        "question": "Trong câu nghe số 1 (“Do you like the ______? Yes, I do.”), từ nào phù hợp nhất?",
+        "options": [
+          "table",
+          "cafe",
+          "eleven",
+          "zoo"
+        ],
+        "correct": 3,
+        "explanation": "Câu đầy đủ trong bài nghe là: “Do you like the zoo? Yes, I do.”."
+      },
+      {
+        "id": "anh2-u10-p3-ex2",
+        "type": "mcq",
+        "question": "Trong câu nghe số 2 (“Look at the striped ______.”), từ nào phù hợp nhất?",
+        "options": [
+          "zebra",
+          "cafe",
+          "eleven",
+          "thirteen"
+        ],
+        "correct": 0,
+        "explanation": "Câu đầy đủ trong bài nghe là: “Look at the striped zebra.”."
+      },
+      {
+        "id": "anh2-u10-p3-ex3",
+        "type": "mcq",
+        "question": "Trong câu nghe số 3 (“There is a big ______ too.”), từ nào phù hợp nhất?",
+        "options": [
+          "eleven",
+          "zebu",
+          "thirteen",
+          "fourteen"
+        ],
+        "correct": 1,
+        "explanation": "Câu đầy đủ trong bài nghe là: “There is a big zebu too.”."
+      },
+      {
+        "id": "anh2-u10-p3-ex4",
+        "type": "mcq",
+        "question": "Chủ đề của bài Chant ở Unit 10 là gì?",
+        "options": [
+          "At the cafe",
+          "In the maths class",
+          "At the zoo",
+          "At home"
+        ],
+        "correct": 2,
+        "explanation": "Unit 10 có chủ đề: At the zoo (Ở sở thú)."
+      },
+      {
+        "id": "anh2-u10-p3-ex5",
+        "type": "mcq",
+        "question": "Âm Phonics trọng tâm trong bài Chant của Unit 10 (chữ Zz) là âm nào?",
+        "options": [
+          "/eɪ/",
+          "/n/",
+          "/ə(r)/",
+          "/z/"
+        ],
+        "correct": 3,
+        "explanation": "Chữ Zz trong Unit 10 luyện âm /z/."
+      },
+      {
+        "id": "anh2-u10-p3-ex6",
+        "type": "msq",
+        "question_text": "Chọn Đúng hoặc Sai: Những từ sau có thuộc bài học Unit 10 (At the zoo) không?",
+        "options": [
+          "zebra",
+          "sail",
+          "zebu",
+          "sun"
+        ],
+        "correct": [
+          0,
+          2
+        ],
+        "explanation": "Đúng: zebra, zebu. Sai: sail, sun."
+      }
+    ]
+  }
+}

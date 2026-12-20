@@ -1,0 +1,156 @@
+{
+  "id": "anh1-unit-8-p2",
+  "name": "Part 2: Sentence Patterns & Speaking — In the park",
+  "content": {
+    "theory": {
+      "title": "Mẫu câu & Luyện nói — Unit 8: In the park",
+      "sections": [
+        {
+          "heading": "1. Mẫu câu trọng tâm (Sentence Patterns) — Unit 8",
+          "content": "<div class='grid grid-cols-1 md:grid-cols-3 gap-4'><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200 text-base'>Touch your [body part].</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Câu hướng dẫn trò chơi chạm bộ phận cơ thể.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>Touch your head.</em></p></div><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200 text-base'>Look at the [animal].</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Rủ bạn nhìn con vật.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>Look at the horse.</em></p></div><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200 text-base'>Wash your hands.</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Lời nhắc giữ vệ sinh.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>Wash your hands.</em></p></div></div>"
+        },
+        {
+          "heading": "2. Model Sentences — Câu mẫu luyện nói",
+          "content": "<ul class='list-disc pl-6 space-y-2 text-base font-medium'><li>Touch your head.</li><li>Look at the horse.</li><li>Wash your hands.</li><li>Touch your hair.</li></ul>"
+        },
+        {
+          "heading": "3. Dialogue — Hội thoại ngắn",
+          "content": "<div class='bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl p-5 space-y-2'><p><strong class='text-sky-700 dark:text-sky-300'>Huy:</strong> Let&#x27;s play in the park!</p><p><strong class='text-sky-700 dark:text-sky-300'>Mai:</strong> OK! Touch your head.</p><p><strong class='text-sky-700 dark:text-sky-300'>Huy:</strong> Done! Now touch your hair.</p><p><strong class='text-sky-700 dark:text-sky-300'>Mai:</strong> Raise your hand!</p><p><strong class='text-sky-700 dark:text-sky-300'>Huy:</strong> Look at the horse over there.</p><p><strong class='text-sky-700 dark:text-sky-300'>Mai:</strong> Wow, it&#x27;s a big horse!</p></div>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề, âm chữ cái (Phonics) và mẫu câu của <strong>Global Success 1, Unit 8</strong> (In the park). Hội thoại, bài vè (Chant), câu ví dụ và bài tập được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý học cùng phụ huynh: Bấm nút loa 🔊 để bé nghe và nhắc lại chậm rãi theo giọng đọc trình duyệt, sau đó lưu từ vựng vào Sổ từ SRS bằng nút ★ để ôn tập hằng ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Nghe mẫu câu & Ghép nghĩa",
+    "exercises_heading": "Bài tập Mẫu câu",
+    "practice": [
+      {
+        "id": "anh1-u8-p2-au1",
+        "type": "audio",
+        "question": "Nghe câu mẫu và chọn câu đúng nhất:",
+        "term": "Touch your head.",
+        "options": [
+          "Touch your head.",
+          "Look at Lucy.",
+          "Look at the lemons.",
+          "There's a leaf by the lake."
+        ],
+        "correct": 0,
+        "explanation": "Câu vừa nghe là: “Touch your head.”."
+      },
+      {
+        "id": "anh1-u8-p2-m1",
+        "type": "matching",
+        "question": "Ghép câu tiếng Anh ở Unit 8 với nghĩa/tình huống phù hợp:",
+        "pairs": [
+          {
+            "left": "Touch your head.",
+            "right": "Câu hướng dẫn trò chơi chạm bộ phận cơ thể."
+          },
+          {
+            "left": "Look at the horse.",
+            "right": "Rủ bạn nhìn con vật."
+          },
+          {
+            "left": "Wash your hands.",
+            "right": "Lời nhắc giữ vệ sinh."
+          },
+          {
+            "left": "Touch your hair.",
+            "right": "Chạm vào tóc của bạn nhé."
+          }
+        ],
+        "explanation": "Luyện đọc to từng câu tiếng Anh sau khi ghép xong để nhớ mẫu câu tự nhiên."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh1-u8-p2-ex1",
+        "type": "mcq",
+        "question": "Chọn từ đúng để hoàn thành câu: “Touch your ______.” (Chạm vào tóc của bạn nhé.)",
+        "options": [
+          "hair",
+          "truck",
+          "up",
+          "lake"
+        ],
+        "correct": 0,
+        "explanation": "Từ đúng là “hair” (mái tóc). Câu hoàn chỉnh: Touch your hair."
+      },
+      {
+        "id": "anh1-u8-p2-ex2",
+        "type": "mcq",
+        "question": "Chọn từ đúng để hoàn thành câu: “Raise your ______.” (Hãy giơ tay lên nào.)",
+        "options": [
+          "up",
+          "hand",
+          "lake",
+          "leaf"
+        ],
+        "correct": 1,
+        "explanation": "Từ đúng là “hand” (bàn tay). Câu hoàn chỉnh: Raise your hand."
+      },
+      {
+        "id": "anh1-u8-p2-ex3",
+        "type": "mcq",
+        "question": "Chọn từ đúng để hoàn thành câu: “Touch your ______.” (Chạm vào đầu của bạn nhé.)",
+        "options": [
+          "lake",
+          "leaf",
+          "head",
+          "lemons"
+        ],
+        "correct": 2,
+        "explanation": "Từ đúng là “head” (cái đầu). Câu hoàn chỉnh: Touch your head."
+      },
+      {
+        "id": "anh1-u8-p2-ex4",
+        "type": "mcq",
+        "question": "Chọn từ đúng để hoàn thành câu: “Look at the ______.” (Nhìn con ngựa kìa.)",
+        "options": [
+          "leaf",
+          "lemons",
+          "Lucy",
+          "horse"
+        ],
+        "correct": 3,
+        "explanation": "Từ đúng là “horse” (con ngựa). Câu hoàn chỉnh: Look at the horse."
+      },
+      {
+        "id": "anh1-u8-p2-ex5",
+        "type": "mcq",
+        "question": "Mẫu câu “Touch your head.” dùng khi nào?",
+        "options": [
+          "Chỉ vào nhóm đồ vật trong cửa hàng.",
+          "Câu hướng dẫn trò chơi chạm bộ phận cơ thể.",
+          "Chỉ vào con vật ở xa một chút.",
+          "Mời bạn cùng nhìn."
+        ],
+        "correct": 1,
+        "explanation": "“Touch your [body part].” (Câu hướng dẫn trò chơi chạm bộ phận cơ thể.). Ví dụ: Touch your head."
+      },
+      {
+        "id": "anh1-u8-p2-ex6",
+        "type": "mcq",
+        "question": "Mẫu câu “Look at the horse.” dùng khi nào?",
+        "options": [
+          "Chỉ vào con vật ở xa một chút.",
+          "Mời bạn cùng nhìn.",
+          "Rủ bạn nhìn con vật.",
+          "Giới thiệu người thân."
+        ],
+        "correct": 2,
+        "explanation": "“Look at the [animal].” (Rủ bạn nhìn con vật.). Ví dụ: Look at the horse."
+      },
+      {
+        "id": "anh1-u8-p2-ex7",
+        "type": "sa",
+        "question_text": "Điền 1 từ còn thiếu (gợi ý: mái tóc): “Brush your long ______.”",
+        "correct": "hair",
+        "explanation": "Đáp án đúng là “hair”."
+      }
+    ]
+  }
+}

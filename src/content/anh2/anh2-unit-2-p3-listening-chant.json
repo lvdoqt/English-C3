@@ -1,0 +1,182 @@
+{
+  "id": "anh2-unit-2-p3",
+  "name": "Part 3: Listening & Chant — In the backyard",
+  "content": {
+    "theory": {
+      "title": "Nghe hiểu & Bài vè (Chant) — Unit 2: In the backyard",
+      "sections": [
+        {
+          "heading": "1. Chant — Bài vè nhịp điệu Unit 2",
+          "content": "<div class='bg-amber-50 dark:bg-amber-900/20 border-l-4 border-amber-500 p-5 rounded-xl'><div class='whitespace-pre-line text-base font-medium leading-relaxed text-amber-950 dark:text-amber-100'>K, k, kite! Fly a kite!\nK, k, bike! Ride a bike!\nK, k, kitten! Pet the kitten!\nIs he flying a kite?\nYes, he is! High and bright!\nPlaying in the backyard is fun!</div></div>"
+        },
+        {
+          "heading": "2. Listening Script — Câu luyện nghe ngắn",
+          "content": "<ol class='list-decimal pl-6 space-y-2'><li>We are in the backyard.</li><li>Is he flying a kite? Yes, he is.</li><li>Is she riding a bike? No, she isn&#x27;t.</li><li>She is playing with a little kitten.</li></ol>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề, âm chữ cái (Phonics) và mẫu câu của <strong>Global Success 2, Unit 2</strong> (In the backyard). Hội thoại, bài vè (Chant), câu ví dụ và bài tập được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý học cùng phụ huynh: Bấm nút loa 🔊 để bé nghe và nhắc lại chậm rãi theo giọng đọc trình duyệt, sau đó lưu từ vựng vào Sổ từ SRS bằng nút ★ để ôn tập hằng ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Đọc Chant & Nghe chọn từ",
+    "exercises_heading": "Bài tập Nghe & Nhịp điệu",
+    "practice": [
+      {
+        "id": "anh2-u2-p3-read1",
+        "type": "reading",
+        "title": "Chant Unit 2: In the backyard",
+        "text": "K, k, kite! Fly a kite!\nK, k, bike! Ride a bike!\nK, k, kitten! Pet the kitten!\nIs he flying a kite?\nYes, he is! High and bright!\nPlaying in the backyard is fun!"
+      },
+      {
+        "id": "anh2-u2-p3-au1",
+        "type": "audio",
+        "question": "Bấm loa nghe kỹ và chọn đúng từ bạn nghe được (câu 1):",
+        "term": "bike",
+        "options": [
+          "road",
+          "countryside",
+          "bike",
+          "red"
+        ],
+        "correct": 2,
+        "explanation": "Từ đúng là “bike” (xe đạp)."
+      },
+      {
+        "id": "anh2-u2-p3-au2",
+        "type": "audio",
+        "question": "Bấm loa nghe kỹ và chọn đúng từ bạn nghe được (câu 2):",
+        "term": "kite",
+        "options": [
+          "countryside",
+          "red",
+          "question",
+          "kite"
+        ],
+        "correct": 3,
+        "explanation": "Từ đúng là “kite” (cái diều)."
+      },
+      {
+        "id": "anh2-u2-p3-au3",
+        "type": "audio",
+        "question": "Bấm loa nghe kỹ và chọn đúng từ bạn nghe được (câu 3):",
+        "term": "kitten",
+        "options": [
+          "kitten",
+          "red",
+          "question",
+          "quiz"
+        ],
+        "correct": 0,
+        "explanation": "Từ đúng là “kitten” (mèo con)."
+      },
+      {
+        "id": "anh2-u2-p3-m1",
+        "type": "matching",
+        "question": "Ghép từ trong bài Chant với nghĩa tiếng Việt:",
+        "pairs": [
+          {
+            "left": "bike",
+            "right": "xe đạp"
+          },
+          {
+            "left": "kite",
+            "right": "cái diều"
+          },
+          {
+            "left": "kitten",
+            "right": "mèo con"
+          },
+          {
+            "left": "backyard",
+            "right": "sân sau"
+          }
+        ],
+        "explanation": "Ôn lại từ vựng ngay sau khi nghe Chant sẽ giúp bé nhớ lâu hơn."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh2-u2-p3-ex1",
+        "type": "mcq",
+        "question": "Trong câu nghe số 1 (“We are in the ______.”), từ nào phù hợp nhất?",
+        "options": [
+          "farm",
+          "six",
+          "jam",
+          "backyard"
+        ],
+        "correct": 3,
+        "explanation": "Câu đầy đủ trong bài nghe là: “We are in the backyard.”."
+      },
+      {
+        "id": "anh2-u2-p3-ex2",
+        "type": "mcq",
+        "question": "Trong câu nghe số 2 (“Is he flying a ______? Yes, he is.”), từ nào phù hợp nhất?",
+        "options": [
+          "kite",
+          "six",
+          "jam",
+          "jelly"
+        ],
+        "correct": 0,
+        "explanation": "Câu đầy đủ trong bài nghe là: “Is he flying a kite? Yes, he is.”."
+      },
+      {
+        "id": "anh2-u2-p3-ex3",
+        "type": "mcq",
+        "question": "Trong câu nghe số 3 (“Is she riding a ______? No, she isn't.”), từ nào phù hợp nhất?",
+        "options": [
+          "jam",
+          "bike",
+          "jelly",
+          "juice"
+        ],
+        "correct": 1,
+        "explanation": "Câu đầy đủ trong bài nghe là: “Is she riding a bike? No, she isn't.”."
+      },
+      {
+        "id": "anh2-u2-p3-ex4",
+        "type": "mcq",
+        "question": "Chủ đề của bài Chant ở Unit 2 là gì?",
+        "options": [
+          "In the countryside",
+          "In the classroom",
+          "In the backyard",
+          "On the farm"
+        ],
+        "correct": 2,
+        "explanation": "Unit 2 có chủ đề: In the backyard (Ở sân sau)."
+      },
+      {
+        "id": "anh2-u2-p3-ex5",
+        "type": "mcq",
+        "question": "Âm Phonics trọng tâm trong bài Chant của Unit 2 (chữ Kk) là âm nào?",
+        "options": [
+          "/r/",
+          "/kw/",
+          "/ks/",
+          "/k/"
+        ],
+        "correct": 3,
+        "explanation": "Chữ Kk trong Unit 2 luyện âm /k/."
+      },
+      {
+        "id": "anh2-u2-p3-ex6",
+        "type": "msq",
+        "question_text": "Chọn Đúng hoặc Sai: Những từ sau có thuộc bài học Unit 2 (In the backyard) không?",
+        "options": [
+          "bike",
+          "popcorn",
+          "kite",
+          "sail"
+        ],
+        "correct": [
+          0,
+          2
+        ],
+        "explanation": "Đúng: bike, kite. Sai: popcorn, sail."
+      }
+    ]
+  }
+}

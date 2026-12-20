@@ -1,0 +1,185 @@
+{
+  "id": "anh1-unit-4-p4",
+  "name": "Part 4: Fun Practice & Mini-Check — In the bedroom",
+  "content": {
+    "theory": {
+      "title": "Ôn tập nhanh & Trò chơi — Unit 4: In the bedroom",
+      "sections": [
+        {
+          "heading": "1. Tóm tắt nhanh Unit 4: In the bedroom",
+          "content": "<p><strong>Chữ cái &amp; Âm Phonics:</strong> Dd — /d/</p><p class='font-bold mt-3'>Từ vựng cần nhớ:</p><ul class='list-disc pl-6 space-y-1'><li><strong>desk</strong> /desk/ — bàn học</li><li><strong>dog</strong> /dɒɡ/ — con chó</li><li><strong>door</strong> /dɔː(r)/ — cửa ra vào</li><li><strong>duck</strong> /dʌk/ — con vịt</li><li><strong>doll</strong> /dɒl/ — búp bê</li></ul><p class='font-bold mt-3'>Mẫu câu cần nhớ:</p><ul class='list-disc pl-6 space-y-1'><li><strong>This is a [animal/thing].</strong> → <em>This is a dog.</em> (Giới thiệu con vật hoặc đồ vật.)</li><li><strong>Open the door, please.</strong> → <em>Open the door, please.</em> (Câu đề nghị lịch sự trong phòng.)</li><li><strong>It&#x27;s on the desk.</strong> → <em>It&#x27;s on the desk.</em> (Nói vị trí đồ vật.)</li></ul>"
+        },
+        {
+          "heading": "2. Trò chơi tự luyện cùng phụ huynh",
+          "content": "<div class='bg-emerald-50 dark:bg-emerald-900/20 border-l-4 border-emerald-500 p-5 rounded-xl'><p class='text-gray-800 dark:text-gray-200'>Bé đi quanh phòng ngủ, chỉ vào bàn (desk) và cửa (door) rồi đọc to từ vựng. Bố mẹ có thể hô &#x27;Open the door!&#x27; để bé làm theo.</p></div>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề, âm chữ cái (Phonics) và mẫu câu của <strong>Global Success 1, Unit 4</strong> (In the bedroom). Hội thoại, bài vè (Chant), câu ví dụ và bài tập được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý học cùng phụ huynh: Bấm nút loa 🔊 để bé nghe và nhắc lại chậm rãi theo giọng đọc trình duyệt, sau đó lưu từ vựng vào Sổ từ SRS bằng nút ★ để ôn tập hằng ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Ghép từ & Điền từ vui",
+    "exercises_heading": "Kiểm tra nhanh cuối Unit",
+    "practice": [
+      {
+        "id": "anh1-u4-p4-m1",
+        "type": "matching",
+        "question": "Ghép nhanh từ vựng Unit 4 với nghĩa tiếng Việt:",
+        "pairs": [
+          {
+            "left": "desk",
+            "right": "bàn học"
+          },
+          {
+            "left": "dog",
+            "right": "con chó"
+          },
+          {
+            "left": "door",
+            "right": "cửa ra vào"
+          },
+          {
+            "left": "duck",
+            "right": "con vịt"
+          },
+          {
+            "left": "doll",
+            "right": "búp bê"
+          }
+        ],
+        "explanation": "Tuyệt vời! Bé đã nhớ đủ từ vựng của cả bài học."
+      },
+      {
+        "id": "anh1-u4-p4-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Chọn từ thích hợp điền vào chỗ trống:",
+        "sentences": [
+          "My lamp is on the {0}.",
+          "This is a brown {0}.",
+          "Close the bedroom {0}.",
+          "Quack! It's a yellow {0}."
+        ],
+        "blanks": [
+          "desk",
+          "dog",
+          "door",
+          "duck"
+        ],
+        "explanation": "Đáp án: desk, dog, door, duck."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh1-u4-p4-ex1",
+        "type": "mcq",
+        "question": "Chọn nghĩa đúng của từ “desk”:",
+        "options": [
+          "bàn học",
+          "bàn chân",
+          "bóng đá / quả bóng",
+          "người hâm mộ / cái quạt"
+        ],
+        "correct": 0,
+        "explanation": "desk: bàn học."
+      },
+      {
+        "id": "anh1-u4-p4-ex2",
+        "type": "mcq",
+        "question": "Từ tiếng Anh nào có nghĩa là “con chó”?",
+        "options": [
+          "book",
+          "dog",
+          "bag",
+          "Bill"
+        ],
+        "correct": 1,
+        "explanation": "“con chó” là “dog”."
+      },
+      {
+        "id": "anh1-u4-p4-ex3",
+        "type": "mcq",
+        "question": "Chọn nghĩa đúng của từ “door”:",
+        "options": [
+          "người hâm mộ / cái quạt",
+          "đang rửa / giặt",
+          "cửa ra vào",
+          "nước"
+        ],
+        "correct": 2,
+        "explanation": "door: cửa ra vào."
+      },
+      {
+        "id": "anh1-u4-p4-ex4",
+        "type": "mcq",
+        "question": "Từ tiếng Anh nào có nghĩa là “con vịt”?",
+        "options": [
+          "Bill",
+          "cake",
+          "car",
+          "duck"
+        ],
+        "correct": 3,
+        "explanation": "“con vịt” là “duck”."
+      },
+      {
+        "id": "anh1-u4-p4-ex5",
+        "type": "matching",
+        "question": "Nối từ tiếng Anh với nghĩa tiếng Việt đúng:",
+        "pairs": [
+          {
+            "left": "desk",
+            "right": "bàn học"
+          },
+          {
+            "left": "dog",
+            "right": "con chó"
+          },
+          {
+            "left": "door",
+            "right": "cửa ra vào"
+          },
+          {
+            "left": "duck",
+            "right": "con vịt"
+          }
+        ],
+        "explanation": "Ôn tập lại cặp từ sai (nếu có) ở Part 1."
+      },
+      {
+        "id": "anh1-u4-p4-ex6",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Chọn/kéo từ đúng vào từng câu ngắn:",
+        "sentences": [
+          "My lamp is on the {0}.",
+          "This is a brown {0}.",
+          "Close the bedroom {0}.",
+          "Quack! It's a yellow {0}."
+        ],
+        "blanks": [
+          "desk",
+          "dog",
+          "door",
+          "duck"
+        ],
+        "explanation": "Từ điền lần lượt là: desk, dog, door, duck."
+      },
+      {
+        "id": "anh1-u4-p4-ex7",
+        "type": "sa",
+        "question_text": "Viết lại từ tiếng Anh có nghĩa là “bàn học” (gợi ý chữ cái đầu: d...):",
+        "correct": "desk",
+        "explanation": "Đáp án đúng là “desk” (bàn học)."
+      },
+      {
+        "id": "anh1-u4-p4-ex8",
+        "type": "sa",
+        "question_text": "Viết lại từ tiếng Anh có nghĩa là “con chó” (gợi ý chữ cái đầu: d...):",
+        "correct": "dog",
+        "explanation": "Đáp án đúng là “dog” (con chó)."
+      }
+    ]
+  }
+}

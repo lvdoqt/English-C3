@@ -1,0 +1,156 @@
+{
+  "id": "anh2-unit-4-p2",
+  "name": "Part 2: Sentence Patterns & Speaking — In the countryside",
+  "content": {
+    "theory": {
+      "title": "Mẫu câu & Luyện nói — Unit 4: In the countryside",
+      "sections": [
+        {
+          "heading": "1. Mẫu câu trọng tâm (Sentence Patterns) — Unit 4",
+          "content": "<div class='grid grid-cols-1 md:grid-cols-3 gap-4'><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200 text-base'>What can you see?</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Hỏi bạn nhìn thấy gì.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>What can you see?</em></p></div><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200 text-base'>I can see a river.</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Trả lời thứ mình nhìn thấy.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>I can see a river.</em></p></div><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200 text-base'>I can see a rainbow.</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Khoe mình thấy cầu vồng.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>I can see a rainbow.</em></p></div></div>"
+        },
+        {
+          "heading": "2. Model Sentences — Câu mẫu luyện nói",
+          "content": "<ul class='list-disc pl-6 space-y-2 text-base font-medium'><li>What can you see?</li><li>I can see a river.</li><li>I can see a rainbow.</li><li>I can see a rainbow.</li></ul>"
+        },
+        {
+          "heading": "3. Dialogue — Hội thoại ngắn",
+          "content": "<div class='bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl p-5 space-y-2'><p><strong class='text-sky-700 dark:text-sky-300'>Hoa:</strong> We are in the countryside!</p><p><strong class='text-sky-700 dark:text-sky-300'>Nam:</strong> What can you see, Hoa?</p><p><strong class='text-sky-700 dark:text-sky-300'>Hoa:</strong> I can see a long road.</p><p><strong class='text-sky-700 dark:text-sky-300'>Nam:</strong> And I can see a blue river.</p><p><strong class='text-sky-700 dark:text-sky-300'>Hoa:</strong> Look up in the sky!</p><p><strong class='text-sky-700 dark:text-sky-300'>Nam:</strong> Wow! I can see a rainbow!</p></div>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề, âm chữ cái (Phonics) và mẫu câu của <strong>Global Success 2, Unit 4</strong> (In the countryside). Hội thoại, bài vè (Chant), câu ví dụ và bài tập được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý học cùng phụ huynh: Bấm nút loa 🔊 để bé nghe và nhắc lại chậm rãi theo giọng đọc trình duyệt, sau đó lưu từ vựng vào Sổ từ SRS bằng nút ★ để ôn tập hằng ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Nghe mẫu câu & Ghép nghĩa",
+    "exercises_heading": "Bài tập Mẫu câu",
+    "practice": [
+      {
+        "id": "anh2-u4-p2-au1",
+        "type": "audio",
+        "question": "Nghe câu mẫu và chọn câu đúng nhất:",
+        "term": "What can you see?",
+        "options": [
+          "What can you see?",
+          "No, there isn't.",
+          "Pass me the jam, please.",
+          "Here you are."
+        ],
+        "correct": 0,
+        "explanation": "Câu vừa nghe là: “What can you see?”."
+      },
+      {
+        "id": "anh2-u4-p2-m1",
+        "type": "matching",
+        "question": "Ghép câu tiếng Anh ở Unit 4 với nghĩa/tình huống phù hợp:",
+        "pairs": [
+          {
+            "left": "What can you see?",
+            "right": "Hỏi bạn nhìn thấy gì."
+          },
+          {
+            "left": "I can see a river.",
+            "right": "Trả lời thứ mình nhìn thấy."
+          },
+          {
+            "left": "I can see a rainbow.",
+            "right": "Khoe mình thấy cầu vồng."
+          },
+          {
+            "left": "I can see a rainbow.",
+            "right": "Tớ có thể nhìn thấy cầu vồng."
+          }
+        ],
+        "explanation": "Luyện đọc to từng câu tiếng Anh sau khi ghép xong để nhớ mẫu câu tự nhiên."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh2-u4-p2-ex1",
+        "type": "mcq",
+        "question": "Chọn từ đúng để hoàn thành câu: “I can see a ______.” (Tớ có thể nhìn thấy cầu vồng.)",
+        "options": [
+          "rainbow",
+          "box",
+          "fox",
+          "ox"
+        ],
+        "correct": 0,
+        "explanation": "Từ đúng là “rainbow” (cầu vồng). Câu hoàn chỉnh: I can see a rainbow."
+      },
+      {
+        "id": "anh2-u4-p2-ex2",
+        "type": "mcq",
+        "question": "Chọn từ đúng để hoàn thành câu: “I can see a ______.” (Tớ có thể nhìn thấy một dòng sông.)",
+        "options": [
+          "fox",
+          "river",
+          "ox",
+          "farm"
+        ],
+        "correct": 1,
+        "explanation": "Từ đúng là “river” (dòng sông). Câu hoàn chỉnh: I can see a river."
+      },
+      {
+        "id": "anh2-u4-p2-ex3",
+        "type": "mcq",
+        "question": "Chọn từ đúng để hoàn thành câu: “This is a long ______.” (Đây là một con đường dài.)",
+        "options": [
+          "ox",
+          "farm",
+          "road",
+          "six"
+        ],
+        "correct": 2,
+        "explanation": "Từ đúng là “road” (con đường). Câu hoàn chỉnh: This is a long road."
+      },
+      {
+        "id": "anh2-u4-p2-ex4",
+        "type": "mcq",
+        "question": "Chọn từ đúng để hoàn thành câu: “The ______ is quiet.” (Miền quê thật yên bình.)",
+        "options": [
+          "farm",
+          "six",
+          "jam",
+          "countryside"
+        ],
+        "correct": 3,
+        "explanation": "Từ đúng là “countryside” (miền quê). Câu hoàn chỉnh: The countryside is quiet."
+      },
+      {
+        "id": "anh2-u4-p2-ex5",
+        "type": "mcq",
+        "question": "Mẫu câu “What can you see?” dùng khi nào?",
+        "options": [
+          "Trả lời số đếm.",
+          "Hỏi bạn nhìn thấy gì.",
+          "Luyện đếm từ 11 đến 15.",
+          "Hỏi đây là ai."
+        ],
+        "correct": 1,
+        "explanation": "“What can you see?” (Hỏi bạn nhìn thấy gì.). Ví dụ: What can you see?"
+      },
+      {
+        "id": "anh2-u4-p2-ex6",
+        "type": "mcq",
+        "question": "Mẫu câu “I can see a river.” dùng khi nào?",
+        "options": [
+          "Luyện đếm từ 11 đến 15.",
+          "Hỏi đây là ai.",
+          "Trả lời thứ mình nhìn thấy.",
+          "Giới thiệu thành viên gia đình."
+        ],
+        "correct": 2,
+        "explanation": "“I can see a river.” (Trả lời thứ mình nhìn thấy.). Ví dụ: I can see a river."
+      },
+      {
+        "id": "anh2-u4-p2-ex7",
+        "type": "sa",
+        "question_text": "Điền 1 từ còn thiếu (gợi ý: cầu vồng): “Look at the colorful ______.”",
+        "correct": "rainbow",
+        "explanation": "Đáp án đúng là “rainbow”."
+      }
+    ]
+  }
+}

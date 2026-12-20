@@ -1,0 +1,156 @@
+{
+  "id": "anh1-unit-11-p2",
+  "name": "Part 2: Sentence Patterns & Speaking — At the bus stop",
+  "content": {
+    "theory": {
+      "title": "Mẫu câu & Luyện nói — Unit 11: At the bus stop",
+      "sections": [
+        {
+          "heading": "1. Mẫu câu trọng tâm (Sentence Patterns) — Unit 11",
+          "content": "<div class='grid grid-cols-1 md:grid-cols-3 gap-4'><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200 text-base'>He&#x27;s running.</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Miêu tả bạn nam đang chạy.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>He&#x27;s running.</em></p></div><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200 text-base'>She&#x27;s running.</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Miêu tả bạn nữ đang chạy.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>She&#x27;s running.</em></p></div><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200 text-base'>Look at the [vehicle].</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Chỉ vào phương tiện trên đường.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>Look at the bus.</em></p></div></div>"
+        },
+        {
+          "heading": "2. Model Sentences — Câu mẫu luyện nói",
+          "content": "<ul class='list-disc pl-6 space-y-2 text-base font-medium'><li>He&#x27;s running.</li><li>She&#x27;s running.</li><li>Look at the bus.</li><li>Look at the big bus.</li></ul>"
+        },
+        {
+          "heading": "3. Dialogue — Hội thoại ngắn",
+          "content": "<div class='bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl p-5 space-y-2'><p><strong class='text-sky-700 dark:text-sky-300'>Nam:</strong> We are at the bus stop.</p><p><strong class='text-sky-700 dark:text-sky-300'>Lan:</strong> It&#x27;s a sunny day. Look at the sun!</p><p><strong class='text-sky-700 dark:text-sky-300'>Nam:</strong> Look at the red bus.</p><p><strong class='text-sky-700 dark:text-sky-300'>Lan:</strong> And there is a big truck.</p><p><strong class='text-sky-700 dark:text-sky-300'>Nam:</strong> Oh, look at Ben! He&#x27;s running.</p><p><strong class='text-sky-700 dark:text-sky-300'>Lan:</strong> Hurry up, Ben!</p></div>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề, âm chữ cái (Phonics) và mẫu câu của <strong>Global Success 1, Unit 11</strong> (At the bus stop). Hội thoại, bài vè (Chant), câu ví dụ và bài tập được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý học cùng phụ huynh: Bấm nút loa 🔊 để bé nghe và nhắc lại chậm rãi theo giọng đọc trình duyệt, sau đó lưu từ vựng vào Sổ từ SRS bằng nút ★ để ôn tập hằng ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Nghe mẫu câu & Ghép nghĩa",
+    "exercises_heading": "Bài tập Mẫu câu",
+    "practice": [
+      {
+        "id": "anh1-u11-p2-au1",
+        "type": "audio",
+        "question": "Nghe câu mẫu và chọn câu đúng nhất:",
+        "term": "He's running.",
+        "options": [
+          "How many windows can you see?",
+          "I can see six.",
+          "She's washing the cup.",
+          "He's running."
+        ],
+        "correct": 3,
+        "explanation": "Câu vừa nghe là: “He's running.”."
+      },
+      {
+        "id": "anh1-u11-p2-m1",
+        "type": "matching",
+        "question": "Ghép câu tiếng Anh ở Unit 11 với nghĩa/tình huống phù hợp:",
+        "pairs": [
+          {
+            "left": "He's running.",
+            "right": "Miêu tả bạn nam đang chạy."
+          },
+          {
+            "left": "She's running.",
+            "right": "Miêu tả bạn nữ đang chạy."
+          },
+          {
+            "left": "Look at the bus.",
+            "right": "Chỉ vào phương tiện trên đường."
+          },
+          {
+            "left": "Look at the big bus.",
+            "right": "Nhìn chiếc xe buýt lớn kìa."
+          }
+        ],
+        "explanation": "Luyện đọc to từng câu tiếng Anh sau khi ghép xong để nhớ mẫu câu tự nhiên."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh1-u11-p2-ex1",
+        "type": "mcq",
+        "question": "Chọn từ đúng để hoàn thành câu: “Look at the big ______.” (Nhìn chiếc xe buýt lớn kìa.)",
+        "options": [
+          "father",
+          "foot",
+          "football",
+          "bus"
+        ],
+        "correct": 3,
+        "explanation": "Từ đúng là “bus” (xe buýt). Câu hoàn chỉnh: Look at the big bus."
+      },
+      {
+        "id": "anh1-u11-p2-ex2",
+        "type": "mcq",
+        "question": "Chọn từ đúng để hoàn thành câu: “He's ______ to the bus.” (Cậu ấy đang chạy tới xe buýt.)",
+        "options": [
+          "running",
+          "foot",
+          "football",
+          "fan"
+        ],
+        "correct": 0,
+        "explanation": "Từ đúng là “running” (đang chạy). Câu hoàn chỉnh: He's running to the bus."
+      },
+      {
+        "id": "anh1-u11-p2-ex3",
+        "type": "mcq",
+        "question": "Chọn từ đúng để hoàn thành câu: “Look at the bright ______.” (Nhìn mặt trời sáng kìa.)",
+        "options": [
+          "football",
+          "sun",
+          "fan",
+          "washing"
+        ],
+        "correct": 1,
+        "explanation": "Từ đúng là “sun” (mặt trời). Câu hoàn chỉnh: Look at the bright sun."
+      },
+      {
+        "id": "anh1-u11-p2-ex4",
+        "type": "mcq",
+        "question": "Chọn từ đúng để hoàn thành câu: “It's a yellow ______.” (Đó là một chiếc xe tải màu vàng.)",
+        "options": [
+          "fan",
+          "washing",
+          "truck",
+          "water"
+        ],
+        "correct": 2,
+        "explanation": "Từ đúng là “truck” (xe tải). Câu hoàn chỉnh: It's a yellow truck."
+      },
+      {
+        "id": "anh1-u11-p2-ex5",
+        "type": "mcq",
+        "question": "Mẫu câu “He's running.” dùng khi nào?",
+        "options": [
+          "Miêu tả bạn nam đang chạy.",
+          "Giới thiệu đồ vật hoặc con vật.",
+          "Giới thiệu đồ vật của mình.",
+          "Nhờ ai đưa cho mình một thứ gì."
+        ],
+        "correct": 0,
+        "explanation": "“He's running.” (Miêu tả bạn nam đang chạy.). Ví dụ: He's running."
+      },
+      {
+        "id": "anh1-u11-p2-ex6",
+        "type": "mcq",
+        "question": "Mẫu câu “She's running.” dùng khi nào?",
+        "options": [
+          "Giới thiệu đồ vật của mình.",
+          "Miêu tả bạn nữ đang chạy.",
+          "Nhờ ai đưa cho mình một thứ gì.",
+          "Nói tên đồ vật nhìn thấy."
+        ],
+        "correct": 1,
+        "explanation": "“She's running.” (Miêu tả bạn nữ đang chạy.). Ví dụ: She's running."
+      },
+      {
+        "id": "anh1-u11-p2-ex7",
+        "type": "sa",
+        "question_text": "Điền 1 từ còn thiếu (gợi ý: xe buýt): “Wait for the red ______.”",
+        "correct": "bus",
+        "explanation": "Đáp án đúng là “bus”."
+      }
+    ]
+  }
+}

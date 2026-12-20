@@ -1,0 +1,156 @@
+{
+  "id": "anh1-unit-6-p2",
+  "name": "Part 2: Sentence Patterns & Speaking — In the classroom",
+  "content": {
+    "theory": {
+      "title": "Mẫu câu & Luyện nói — Unit 6: In the classroom",
+      "sections": [
+        {
+          "heading": "1. Mẫu câu trọng tâm (Sentence Patterns) — Unit 6",
+          "content": "<div class='grid grid-cols-1 md:grid-cols-3 gap-4'><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200 text-base'>It&#x27;s a red pen.</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Mô tả đồ vật kèm màu sắc.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>It&#x27;s a red pen.</em></p></div><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200 text-base'>I have a pencil.</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Nói đồ dùng học tập mình có.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>I have a pencil.</em></p></div><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200 text-base'>It&#x27;s a [thing].</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Gọi tên đồ vật trong lớp học.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>It&#x27;s a bell.</em></p></div></div>"
+        },
+        {
+          "heading": "2. Model Sentences — Câu mẫu luyện nói",
+          "content": "<ul class='list-disc pl-6 space-y-2 text-base font-medium'><li>It&#x27;s a red pen.</li><li>I have a pencil.</li><li>It&#x27;s a bell.</li><li>It&#x27;s a small bell.</li></ul>"
+        },
+        {
+          "heading": "3. Dialogue — Hội thoại ngắn",
+          "content": "<div class='bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl p-5 space-y-2'><p><strong class='text-sky-700 dark:text-sky-300'>Teacher:</strong> Hello class! What is on the desk?</p><p><strong class='text-sky-700 dark:text-sky-300'>Ben:</strong> It&#x27;s a red pen.</p><p><strong class='text-sky-700 dark:text-sky-300'>Teacher:</strong> Good job! What do you have, Mai?</p><p><strong class='text-sky-700 dark:text-sky-300'>Mai:</strong> I have a pencil.</p><p><strong class='text-sky-700 dark:text-sky-300'>Teacher:</strong> Listen! That is the school bell.</p><p><strong class='text-sky-700 dark:text-sky-300'>Ben:</strong> Yay, break time!</p></div>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề, âm chữ cái (Phonics) và mẫu câu của <strong>Global Success 1, Unit 6</strong> (In the classroom). Hội thoại, bài vè (Chant), câu ví dụ và bài tập được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý học cùng phụ huynh: Bấm nút loa 🔊 để bé nghe và nhắc lại chậm rãi theo giọng đọc trình duyệt, sau đó lưu từ vựng vào Sổ từ SRS bằng nút ★ để ôn tập hằng ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Nghe mẫu câu & Ghép nghĩa",
+    "exercises_heading": "Bài tập Mẫu câu",
+    "practice": [
+      {
+        "id": "anh1-u6-p2-au1",
+        "type": "audio",
+        "question": "Nghe câu mẫu và chọn câu đúng nhất:",
+        "term": "It's a red pen.",
+        "options": [
+          "Two clocks.",
+          "Look at the pots.",
+          "It's a red pen.",
+          "That's a monkey."
+        ],
+        "correct": 2,
+        "explanation": "Câu vừa nghe là: “It's a red pen.”."
+      },
+      {
+        "id": "anh1-u6-p2-m1",
+        "type": "matching",
+        "question": "Ghép câu tiếng Anh ở Unit 6 với nghĩa/tình huống phù hợp:",
+        "pairs": [
+          {
+            "left": "It's a red pen.",
+            "right": "Mô tả đồ vật kèm màu sắc."
+          },
+          {
+            "left": "I have a pencil.",
+            "right": "Nói đồ dùng học tập mình có."
+          },
+          {
+            "left": "It's a bell.",
+            "right": "Gọi tên đồ vật trong lớp học."
+          },
+          {
+            "left": "It's a small bell.",
+            "right": "Đó là một cái chuông nhỏ."
+          }
+        ],
+        "explanation": "Luyện đọc to từng câu tiếng Anh sau khi ghép xong để nhớ mẫu câu tự nhiên."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh1-u6-p2-ex1",
+        "type": "mcq",
+        "question": "Chọn từ đúng để hoàn thành câu: “It's a small ______.” (Đó là một cái chuông nhỏ.)",
+        "options": [
+          "clocks",
+          "locks",
+          "bell",
+          "mops"
+        ],
+        "correct": 2,
+        "explanation": "Từ đúng là “bell” (cái chuông). Câu hoàn chỉnh: It's a small bell."
+      },
+      {
+        "id": "anh1-u6-p2-ex2",
+        "type": "mcq",
+        "question": "Chọn từ đúng để hoàn thành câu: “It's a red ______.” (Đó là một cây bút mực đỏ.)",
+        "options": [
+          "locks",
+          "mops",
+          "pots",
+          "pen"
+        ],
+        "correct": 3,
+        "explanation": "Từ đúng là “pen” (bút mực). Câu hoàn chỉnh: It's a red pen."
+      },
+      {
+        "id": "anh1-u6-p2-ex3",
+        "type": "mcq",
+        "question": "Chọn từ đúng để hoàn thành câu: “I have a long ______.” (Tớ có một cây bút chì dài.)",
+        "options": [
+          "pencil",
+          "mops",
+          "pots",
+          "shop"
+        ],
+        "correct": 0,
+        "explanation": "Từ đúng là “pencil” (bút chì). Câu hoàn chỉnh: I have a long pencil."
+      },
+      {
+        "id": "anh1-u6-p2-ex4",
+        "type": "mcq",
+        "question": "Chọn từ đúng để hoàn thành câu: “My pen is ______.” (Cây bút của tớ màu đỏ.)",
+        "options": [
+          "pots",
+          "red",
+          "shop",
+          "mango"
+        ],
+        "correct": 1,
+        "explanation": "Từ đúng là “red” (màu đỏ). Câu hoàn chỉnh: My pen is red."
+      },
+      {
+        "id": "anh1-u6-p2-ex5",
+        "type": "mcq",
+        "question": "Mẫu câu “It's a red pen.” dùng khi nào?",
+        "options": [
+          "Nhờ ai đưa cho mình một thứ gì.",
+          "Nói tên đồ vật nhìn thấy.",
+          "Giới thiệu con vật hoặc đồ vật.",
+          "Mô tả đồ vật kèm màu sắc."
+        ],
+        "correct": 3,
+        "explanation": "“It's a red pen.” (Mô tả đồ vật kèm màu sắc.). Ví dụ: It's a red pen."
+      },
+      {
+        "id": "anh1-u6-p2-ex6",
+        "type": "mcq",
+        "question": "Mẫu câu “I have a pencil.” dùng khi nào?",
+        "options": [
+          "Nói đồ dùng học tập mình có.",
+          "Nói tên đồ vật nhìn thấy.",
+          "Giới thiệu con vật hoặc đồ vật.",
+          "Câu đề nghị lịch sự trong phòng."
+        ],
+        "correct": 0,
+        "explanation": "“I have a pencil.” (Nói đồ dùng học tập mình có.). Ví dụ: I have a pencil."
+      },
+      {
+        "id": "anh1-u6-p2-ex7",
+        "type": "sa",
+        "question_text": "Điền 1 từ còn thiếu (gợi ý: cái chuông): “Ring the school ______.”",
+        "correct": "bell",
+        "explanation": "Đáp án đúng là “bell”."
+      }
+    ]
+  }
+}

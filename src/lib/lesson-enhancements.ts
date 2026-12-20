@@ -1,5 +1,6 @@
 import { createSpeechToolbar, speakText, stopSpeaking } from './speech';
 import { isWordSaved, toggleSavedWord } from './vocab-storage';
+import { recordLastLesson } from './study-activity';
 
 function slugify(text: string): string {
   return text
@@ -37,6 +38,17 @@ export function initLessonEnhancements(): void {
   const grade = Number(metaEl.dataset.grade || '0') || 0;
   const lessonUrl = window.location.pathname;
   const hasAudioPractice = metaEl.dataset.hasAudio === 'true';
+
+  if (lessonId && unitName) {
+    const partHeading = document.querySelector('h1')?.textContent?.trim() || '';
+    recordLastLesson({
+      id: `${lessonId}/${subSlug}`,
+      title: partHeading || unitName,
+      subtitle: `${unitName}${grade ? ` · Lớp ${grade}` : ''}`,
+      href: lessonUrl,
+      grade: grade || undefined,
+    });
+  }
 
   const unitMatch = lessonId.match(/unit-(\d+)/);
   const unitTag = unitMatch ? `u${unitMatch[1]}` : slugify(lessonId);

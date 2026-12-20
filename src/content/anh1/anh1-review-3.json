@@ -1,0 +1,260 @@
+{
+  "subject": "Tiếng Anh 1",
+  "subject_id": 47,
+  "lessons": [
+    {
+      "id": "anh1-review-3",
+      "name": "Review 3 (Units 9 - 12)",
+      "slug": "review-3-units-9-12",
+      "chapter": "Review 3",
+      "chapter_id": "A1",
+      "lesson_id": 15,
+      "description": "Ôn tập chữ cái Phonics, từ vựng và mẫu câu từ Unit 9 đến Unit 12 — Tiếng Anh 1 Global Success.",
+      "duration_minutes": 25,
+      "difficulty_level": "easy",
+      "is_published": true,
+      "content": {
+        "theory": {
+          "title": "Review 3: Units 9–12 (Tiếng Anh 1)",
+          "sections": [
+            {
+              "heading": "1. Tổng hợp Phonics",
+              "content": "<ul class='list-disc pl-6 space-y-2'><li><strong>Unit 9 (In the shop):</strong> Chữ Oo — âm /ɒ/ (clocks, locks, mops, pots)</li><li><strong>Unit 10 (At the zoo):</strong> Chữ Mm — âm /m/ (mango, monkey, mother, mouse)</li><li><strong>Unit 11 (At the bus stop):</strong> Chữ Uu — âm /ʌ/ (bus, running, sun, truck)</li><li><strong>Unit 12 (At the lake):</strong> Chữ Ll — âm /l/ (lake, leaf, lemons, Lucy)</li></ul>"
+            },
+            {
+              "heading": "2. Tổng hợp Từ vựng",
+              "content": "<p class='font-bold mt-3'>Unit 9: In the shop (Trong cửa hàng)</p><ul class='list-disc pl-6 space-y-1'><li><strong>clocks</strong> /klɒks/ — những cái đồng hồ</li><li><strong>locks</strong> /lɒks/ — những ổ khóa</li><li><strong>mops</strong> /mɒps/ — những cây lau nhà</li><li><strong>pots</strong> /pɒts/ — những cái nồi / chậu</li><li><strong>shop</strong> /ʃɒp/ — cửa hàng</li></ul><p class='font-bold mt-3'>Unit 10: At the zoo (Ở sở thú)</p><ul class='list-disc pl-6 space-y-1'><li><strong>mango</strong> /ˈmæŋɡəʊ/ — quả xoài</li><li><strong>monkey</strong> /ˈmʌŋki/ — con khỉ</li><li><strong>mother</strong> /ˈmʌðə(r)/ — mẹ</li><li><strong>mouse</strong> /maʊs/ — con chuột</li><li><strong>milk</strong> /mɪlk/ — sữa</li></ul><p class='font-bold mt-3'>Unit 11: At the bus stop (Ở trạm xe buýt)</p><ul class='list-disc pl-6 space-y-1'><li><strong>bus</strong> /bʌs/ — xe buýt</li><li><strong>running</strong> /ˈrʌnɪŋ/ — đang chạy</li><li><strong>sun</strong> /sʌn/ — mặt trời</li><li><strong>truck</strong> /trʌk/ — xe tải</li><li><strong>up</strong> /ʌp/ — lên trên</li></ul><p class='font-bold mt-3'>Unit 12: At the lake (Ở bờ hồ)</p><ul class='list-disc pl-6 space-y-1'><li><strong>lake</strong> /leɪk/ — cái hồ</li><li><strong>leaf</strong> /liːf/ — chiếc lá</li><li><strong>lemons</strong> /ˈlemənz/ — những quả chanh vàng</li><li><strong>Lucy</strong> /ˈluːsi/ — bạn Lucy</li><li><strong>lion</strong> /ˈlaɪən/ — con sư tử</li></ul>"
+            },
+            {
+              "heading": "3. Tổng hợp Mẫu câu giao tiếp",
+              "content": "<ul class='list-disc pl-6 space-y-2'><li><strong>Unit 9:</strong> How many clocks? — Hỏi số lượng đồ vật.</li><li><strong>Unit 10:</strong> That&#x27;s a monkey. — Chỉ vào con vật ở xa một chút.</li><li><strong>Unit 11:</strong> He&#x27;s running. — Miêu tả bạn nam đang chạy.</li><li><strong>Unit 12:</strong> Look at Lucy. — Chỉ bạn mình ở gần hồ.</li></ul>"
+            },
+            {
+              "heading": "Nguồn và cách sử dụng",
+              "content": "<p>Đề ôn tập bổ trợ tự biên soạn cho <strong>Global Success 1, Units 9–12</strong>. Có thể làm trực tiếp dạng bài tập hoặc vào mục Phòng Luyện Thi (25 phút bấm giờ).</p>"
+            }
+          ]
+        },
+        "exercises": [
+          {
+            "id": "anh1-r3-ex1",
+            "type": "mcq",
+            "question": "[Unit 9] Từ “clocks” có nghĩa là gì?",
+            "options": [
+              "cái cổng",
+              "bé gái",
+              "con dê",
+              "những cái đồng hồ"
+            ],
+            "correct": 3,
+            "explanation": "clocks: những cái đồng hồ."
+          },
+          {
+            "id": "anh1-r3-ex2",
+            "type": "mcq",
+            "question": "[Unit 9] Từ tiếng Anh nào có nghĩa là “những ổ khóa”?",
+            "options": [
+              "clocks",
+              "locks",
+              "mops",
+              "pots"
+            ],
+            "correct": 1,
+            "explanation": "“những ổ khóa” là “locks”."
+          },
+          {
+            "id": "anh1-r3-ex3",
+            "type": "mcq",
+            "question": "[Unit 10] Từ tiếng Anh nào có nghĩa là “quả xoài”?",
+            "options": [
+              "pots",
+              "mango",
+              "shop",
+              "monkey"
+            ],
+            "correct": 1,
+            "explanation": "“quả xoài” là “mango”."
+          },
+          {
+            "id": "anh1-r3-ex4",
+            "type": "mcq",
+            "question": "[Unit 10] Từ “monkey” có nghĩa là gì?",
+            "options": [
+              "mái tóc",
+              "con khỉ",
+              "bàn tay",
+              "cái đầu"
+            ],
+            "correct": 1,
+            "explanation": "monkey: con khỉ."
+          },
+          {
+            "id": "anh1-r3-ex5",
+            "type": "mcq",
+            "question": "[Unit 11] Từ “bus” có nghĩa là gì?",
+            "options": [
+              "cái đầu",
+              "xe buýt",
+              "con ngựa",
+              "những cái đồng hồ"
+            ],
+            "correct": 1,
+            "explanation": "bus: xe buýt."
+          },
+          {
+            "id": "anh1-r3-ex6",
+            "type": "mcq",
+            "question": "[Unit 11] Từ tiếng Anh nào có nghĩa là “đang chạy”?",
+            "options": [
+              "mouse",
+              "bus",
+              "sun",
+              "running"
+            ],
+            "correct": 3,
+            "explanation": "“đang chạy” là “running”."
+          },
+          {
+            "id": "anh1-r3-ex7",
+            "type": "mcq",
+            "question": "[Unit 12] Từ tiếng Anh nào có nghĩa là “cái hồ”?",
+            "options": [
+              "sun",
+              "truck",
+              "up",
+              "lake"
+            ],
+            "correct": 3,
+            "explanation": "“cái hồ” là “lake”."
+          },
+          {
+            "id": "anh1-r3-ex8",
+            "type": "mcq",
+            "question": "[Unit 12] Từ “leaf” có nghĩa là gì?",
+            "options": [
+              "những cây lau nhà",
+              "những cái nồi / chậu",
+              "cửa hàng",
+              "chiếc lá"
+            ],
+            "correct": 3,
+            "explanation": "leaf: chiếc lá."
+          },
+          {
+            "id": "anh1-r3-ex9",
+            "type": "mcq",
+            "question": "[Unit 9] Trong bài “In the shop”, chữ Oo luyện âm nào?",
+            "options": [
+              "/ɡ/",
+              "/h/",
+              "/m/",
+              "/ɒ/"
+            ],
+            "correct": 3,
+            "explanation": "Unit 9 luyện chữ Oo với âm /ɒ/."
+          },
+          {
+            "id": "anh1-r3-ex10",
+            "type": "mcq",
+            "question": "[Unit 10] Chọn từ đúng điền vào câu: “That's my ______.” (Đó là mẹ của tớ.)",
+            "options": [
+              "hand",
+              "head",
+              "mother",
+              "horse"
+            ],
+            "correct": 2,
+            "explanation": "Đáp án đúng là “mother”."
+          },
+          {
+            "id": "anh1-r3-ex11",
+            "type": "mcq",
+            "question": "[Unit 11] Trong bài “At the bus stop”, chữ Uu luyện âm nào?",
+            "options": [
+              "/ɒ/",
+              "/ʌ/",
+              "/m/",
+              "/l/"
+            ],
+            "correct": 1,
+            "explanation": "Unit 11 luyện chữ Uu với âm /ʌ/."
+          },
+          {
+            "id": "anh1-r3-ex12",
+            "type": "mcq",
+            "question": "[Unit 12] Chọn từ đúng điền vào câu: “Look at the ______.” (Nhìn những quả chanh vàng kìa.)",
+            "options": [
+              "lemons",
+              "horse",
+              "clocks",
+              "locks"
+            ],
+            "correct": 0,
+            "explanation": "Đáp án đúng là “lemons”."
+          },
+          {
+            "id": "anh1-r3-ex13",
+            "type": "msq",
+            "question_text": "Chọn Đúng hoặc Sai: Những từ dưới đây xuất hiện trong Review 3 (Units 9–12):",
+            "options": [
+              "clocks",
+              "mango",
+              "bus",
+              "lake"
+            ],
+            "correct": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "explanation": "Cả 4 từ đều thuộc nhóm bài ôn tập Units 9–12."
+          },
+          {
+            "id": "anh1-r3-ex14",
+            "type": "matching",
+            "question": "Ghép mỗi từ tiêu biểu của Units 9–12 với nghĩa tiếng Việt:",
+            "pairs": [
+              {
+                "left": "clocks",
+                "right": "những cái đồng hồ"
+              },
+              {
+                "left": "mango",
+                "right": "quả xoài"
+              },
+              {
+                "left": "bus",
+                "right": "xe buýt"
+              },
+              {
+                "left": "lake",
+                "right": "cái hồ"
+              }
+            ],
+            "explanation": "Bốn từ đại diện cho 4 Unit trong bài ôn tập này."
+          },
+          {
+            "id": "anh1-r3-ex15",
+            "type": "fib",
+            "mode": "easy",
+            "question_text": "Điền từ còn thiếu cho từng câu ôn tập:",
+            "sentences": [
+              "Tick-tock go the {0}.",
+              "I like sweet yellow {0}.",
+              "Wait for the red {0}.",
+              "Ducks swim in the {0}."
+            ],
+            "blanks": [
+              "clocks",
+              "mango",
+              "bus",
+              "lake"
+            ],
+            "explanation": "Đáp án: clocks, mango, bus, lake."
+          }
+        ]
+      }
+    }
+  ]
+}

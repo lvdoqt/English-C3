@@ -1,3 +1,5 @@
+import { recordStudyDay } from './study-activity';
+
 interface WritingConfig {
   draftKey: string;
   prompt: string;
@@ -79,6 +81,7 @@ function markWritingComplete(cfg: WritingConfig, rubricTotal: number): void {
     }
     localStorage.setItem(PROGRESS_KEY, JSON.stringify(progress));
     window.dispatchEvent(new CustomEvent('progressUpdated', { detail: progress }));
+    recordStudyDay();
   } catch {
     // ignore
   }

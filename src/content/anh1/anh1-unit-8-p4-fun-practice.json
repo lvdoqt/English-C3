@@ -1,0 +1,185 @@
+{
+  "id": "anh1-unit-8-p4",
+  "name": "Part 4: Fun Practice & Mini-Check — In the park",
+  "content": {
+    "theory": {
+      "title": "Ôn tập nhanh & Trò chơi — Unit 8: In the park",
+      "sections": [
+        {
+          "heading": "1. Tóm tắt nhanh Unit 8: In the park",
+          "content": "<p><strong>Chữ cái &amp; Âm Phonics:</strong> Hh — /h/</p><p class='font-bold mt-3'>Từ vựng cần nhớ:</p><ul class='list-disc pl-6 space-y-1'><li><strong>hair</strong> /heə(r)/ — mái tóc</li><li><strong>hand</strong> /hænd/ — bàn tay</li><li><strong>head</strong> /hed/ — cái đầu</li><li><strong>horse</strong> /hɔːs/ — con ngựa</li><li><strong>hat</strong> /hæt/ — cái mũ</li></ul><p class='font-bold mt-3'>Mẫu câu cần nhớ:</p><ul class='list-disc pl-6 space-y-1'><li><strong>Touch your [body part].</strong> → <em>Touch your head.</em> (Câu hướng dẫn trò chơi chạm bộ phận cơ thể.)</li><li><strong>Look at the [animal].</strong> → <em>Look at the horse.</em> (Rủ bạn nhìn con vật.)</li><li><strong>Wash your hands.</strong> → <em>Wash your hands.</em> (Lời nhắc giữ vệ sinh.)</li></ul>"
+        },
+        {
+          "heading": "2. Trò chơi tự luyện cùng phụ huynh",
+          "content": "<div class='bg-emerald-50 dark:bg-emerald-900/20 border-l-4 border-emerald-500 p-5 rounded-xl'><p class='text-gray-800 dark:text-gray-200'>Chơi trò &#x27;Simon Says&#x27;: bố mẹ nói &#x27;Touch your head / hair / hand!&#x27;, bé thực hiện động tác thật nhanh theo nhịp.</p></div>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề, âm chữ cái (Phonics) và mẫu câu của <strong>Global Success 1, Unit 8</strong> (In the park). Hội thoại, bài vè (Chant), câu ví dụ và bài tập được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý học cùng phụ huynh: Bấm nút loa 🔊 để bé nghe và nhắc lại chậm rãi theo giọng đọc trình duyệt, sau đó lưu từ vựng vào Sổ từ SRS bằng nút ★ để ôn tập hằng ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Ghép từ & Điền từ vui",
+    "exercises_heading": "Kiểm tra nhanh cuối Unit",
+    "practice": [
+      {
+        "id": "anh1-u8-p4-m1",
+        "type": "matching",
+        "question": "Ghép nhanh từ vựng Unit 8 với nghĩa tiếng Việt:",
+        "pairs": [
+          {
+            "left": "hair",
+            "right": "mái tóc"
+          },
+          {
+            "left": "hand",
+            "right": "bàn tay"
+          },
+          {
+            "left": "head",
+            "right": "cái đầu"
+          },
+          {
+            "left": "horse",
+            "right": "con ngựa"
+          },
+          {
+            "left": "hat",
+            "right": "cái mũ"
+          }
+        ],
+        "explanation": "Tuyệt vời! Bé đã nhớ đủ từ vựng của cả bài học."
+      },
+      {
+        "id": "anh1-u8-p4-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Chọn từ thích hợp điền vào chỗ trống:",
+        "sentences": [
+          "Brush your long {0}.",
+          "Clap your {0} softly.",
+          "Put the hat on your {0}.",
+          "Look at the brown {0}."
+        ],
+        "blanks": [
+          "hair",
+          "hand",
+          "head",
+          "horse"
+        ],
+        "explanation": "Đáp án: hair, hand, head, horse."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh1-u8-p4-ex1",
+        "type": "mcq",
+        "question": "Chọn nghĩa đúng của từ “hair”:",
+        "options": [
+          "mái tóc",
+          "ngon / dễ thương",
+          "gấu bông",
+          "con hổ"
+        ],
+        "correct": 0,
+        "explanation": "hair: mái tóc."
+      },
+      {
+        "id": "anh1-u8-p4-ex2",
+        "type": "mcq",
+        "question": "Từ tiếng Anh nào có nghĩa là “bàn tay”?",
+        "options": [
+          "bag",
+          "hand",
+          "Bill",
+          "cake"
+        ],
+        "correct": 1,
+        "explanation": "“bàn tay” là “hand”."
+      },
+      {
+        "id": "anh1-u8-p4-ex3",
+        "type": "mcq",
+        "question": "Chọn nghĩa đúng của từ “head”:",
+        "options": [
+          "con hổ",
+          "con quay",
+          "cái đầu",
+          "con rùa"
+        ],
+        "correct": 2,
+        "explanation": "head: cái đầu."
+      },
+      {
+        "id": "anh1-u8-p4-ex4",
+        "type": "mcq",
+        "question": "Từ tiếng Anh nào có nghĩa là “con ngựa”?",
+        "options": [
+          "cake",
+          "car",
+          "cat",
+          "horse"
+        ],
+        "correct": 3,
+        "explanation": "“con ngựa” là “horse”."
+      },
+      {
+        "id": "anh1-u8-p4-ex5",
+        "type": "matching",
+        "question": "Nối từ tiếng Anh với nghĩa tiếng Việt đúng:",
+        "pairs": [
+          {
+            "left": "hair",
+            "right": "mái tóc"
+          },
+          {
+            "left": "hand",
+            "right": "bàn tay"
+          },
+          {
+            "left": "head",
+            "right": "cái đầu"
+          },
+          {
+            "left": "horse",
+            "right": "con ngựa"
+          }
+        ],
+        "explanation": "Ôn tập lại cặp từ sai (nếu có) ở Part 1."
+      },
+      {
+        "id": "anh1-u8-p4-ex6",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Chọn/kéo từ đúng vào từng câu ngắn:",
+        "sentences": [
+          "Brush your long {0}.",
+          "Clap your {0} softly.",
+          "Put the hat on your {0}.",
+          "Look at the brown {0}."
+        ],
+        "blanks": [
+          "hair",
+          "hand",
+          "head",
+          "horse"
+        ],
+        "explanation": "Từ điền lần lượt là: hair, hand, head, horse."
+      },
+      {
+        "id": "anh1-u8-p4-ex7",
+        "type": "sa",
+        "question_text": "Viết lại từ tiếng Anh có nghĩa là “mái tóc” (gợi ý chữ cái đầu: h...):",
+        "correct": "hair",
+        "explanation": "Đáp án đúng là “hair” (mái tóc)."
+      },
+      {
+        "id": "anh1-u8-p4-ex8",
+        "type": "sa",
+        "question_text": "Viết lại từ tiếng Anh có nghĩa là “bàn tay” (gợi ý chữ cái đầu: h...):",
+        "correct": "hand",
+        "explanation": "Đáp án đúng là “hand” (bàn tay)."
+      }
+    ]
+  }
+}

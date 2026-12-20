@@ -1,0 +1,182 @@
+{
+  "id": "anh2-unit-12-p3",
+  "name": "Part 3: Listening & Chant — At the cafe",
+  "content": {
+    "theory": {
+      "title": "Nghe hiểu & Bài vè (Chant) — Unit 12: At the cafe",
+      "sections": [
+        {
+          "heading": "1. Chant — Bài vè nhịp điệu Unit 12",
+          "content": "<div class='bg-amber-50 dark:bg-amber-900/20 border-l-4 border-amber-500 p-5 rounded-xl'><div class='whitespace-pre-line text-base font-medium leading-relaxed text-amber-950 dark:text-amber-100'>A, a, cake! Sweet birthday cake!\nA, a, grapes! Purple, juicy grapes!\nA, a, table! Clean wooden table!\nThe cake is on the table,\nThe grapes are on the plate,\nAt the cafe, isn&#x27;t it great!</div></div>"
+        },
+        {
+          "heading": "2. Listening Script — Câu luyện nghe ngắn",
+          "content": "<ol class='list-decimal pl-6 space-y-2'><li>We sit at the cafe.</li><li>The cake is on the table.</li><li>The grapes are on the table.</li><li>Put the grapes on the plate.</li></ol>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề, âm chữ cái (Phonics) và mẫu câu của <strong>Global Success 2, Unit 12</strong> (At the cafe). Hội thoại, bài vè (Chant), câu ví dụ và bài tập được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý học cùng phụ huynh: Bấm nút loa 🔊 để bé nghe và nhắc lại chậm rãi theo giọng đọc trình duyệt, sau đó lưu từ vựng vào Sổ từ SRS bằng nút ★ để ôn tập hằng ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Đọc Chant & Nghe chọn từ",
+    "exercises_heading": "Bài tập Nghe & Nhịp điệu",
+    "practice": [
+      {
+        "id": "anh2-u12-p3-read1",
+        "type": "reading",
+        "title": "Chant Unit 12: At the cafe",
+        "text": "A, a, cake! Sweet birthday cake!\nA, a, grapes! Purple, juicy grapes!\nA, a, table! Clean wooden table!\nThe cake is on the table,\nThe grapes are on the plate,\nAt the cafe, isn't it great!"
+      },
+      {
+        "id": "anh2-u12-p3-au1",
+        "type": "audio",
+        "question": "Bấm loa nghe kỹ và chọn đúng từ bạn nghe được (câu 1):",
+        "term": "cake",
+        "options": [
+          "cake",
+          "question",
+          "quiz",
+          "square"
+        ],
+        "correct": 0,
+        "explanation": "Từ đúng là “cake” (bánh ngọt)."
+      },
+      {
+        "id": "anh2-u12-p3-au2",
+        "type": "audio",
+        "question": "Bấm loa nghe kỹ và chọn đúng từ bạn nghe được (câu 2):",
+        "term": "grapes",
+        "options": [
+          "quiz",
+          "grapes",
+          "square",
+          "classroom"
+        ],
+        "correct": 1,
+        "explanation": "Từ đúng là “grapes” (những quả nho)."
+      },
+      {
+        "id": "anh2-u12-p3-au3",
+        "type": "audio",
+        "question": "Bấm loa nghe kỹ và chọn đúng từ bạn nghe được (câu 3):",
+        "term": "table",
+        "options": [
+          "square",
+          "classroom",
+          "table",
+          "quiet"
+        ],
+        "correct": 2,
+        "explanation": "Từ đúng là “table” (cái bàn)."
+      },
+      {
+        "id": "anh2-u12-p3-m1",
+        "type": "matching",
+        "question": "Ghép từ trong bài Chant với nghĩa tiếng Việt:",
+        "pairs": [
+          {
+            "left": "cake",
+            "right": "bánh ngọt"
+          },
+          {
+            "left": "grapes",
+            "right": "những quả nho"
+          },
+          {
+            "left": "table",
+            "right": "cái bàn"
+          },
+          {
+            "left": "cafe",
+            "right": "quán cà phê"
+          }
+        ],
+        "explanation": "Ôn lại từ vựng ngay sau khi nghe Chant sẽ giúp bé nhớ lâu hơn."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh2-u12-p3-ex1",
+        "type": "mcq",
+        "question": "Trong câu nghe số 1 (“We sit at the ______.”), từ nào phù hợp nhất?",
+        "options": [
+          "bike",
+          "cafe",
+          "kite",
+          "kitten"
+        ],
+        "correct": 1,
+        "explanation": "Câu đầy đủ trong bài nghe là: “We sit at the cafe.”."
+      },
+      {
+        "id": "anh2-u12-p3-ex2",
+        "type": "mcq",
+        "question": "Trong câu nghe số 2 (“The ______ is on the table.”), từ nào phù hợp nhất?",
+        "options": [
+          "kite",
+          "kitten",
+          "cake",
+          "backyard"
+        ],
+        "correct": 2,
+        "explanation": "Câu đầy đủ trong bài nghe là: “The cake is on the table.”."
+      },
+      {
+        "id": "anh2-u12-p3-ex3",
+        "type": "mcq",
+        "question": "Trong câu nghe số 3 (“The ______ are on the table.”), từ nào phù hợp nhất?",
+        "options": [
+          "kitten",
+          "backyard",
+          "key",
+          "grapes"
+        ],
+        "correct": 3,
+        "explanation": "Câu đầy đủ trong bài nghe là: “The grapes are on the table.”."
+      },
+      {
+        "id": "anh2-u12-p3-ex4",
+        "type": "mcq",
+        "question": "Chủ đề của bài Chant ở Unit 12 là gì?",
+        "options": [
+          "At the cafe",
+          "At home",
+          "In the clothes shop",
+          "At the campsite"
+        ],
+        "correct": 0,
+        "explanation": "Unit 12 có chủ đề: At the cafe (Ở quán cà phê)."
+      },
+      {
+        "id": "anh2-u12-p3-ex5",
+        "type": "mcq",
+        "question": "Âm Phonics trọng tâm trong bài Chant của Unit 12 (chữ Aa) là âm nào?",
+        "options": [
+          "/ə(r)/",
+          "/eɪ/",
+          "/ʃ/",
+          "/t/"
+        ],
+        "correct": 1,
+        "explanation": "Chữ Aa trong Unit 12 luyện âm /eɪ/."
+      },
+      {
+        "id": "anh2-u12-p3-ex6",
+        "type": "msq",
+        "question_text": "Chọn Đúng hoặc Sai: Những từ sau có thuộc bài học Unit 12 (At the cafe) không?",
+        "options": [
+          "cake",
+          "sun",
+          "grapes",
+          "river"
+        ],
+        "correct": [
+          0,
+          2
+        ],
+        "explanation": "Đúng: cake, grapes. Sai: sun, river."
+      }
+    ]
+  }
+}

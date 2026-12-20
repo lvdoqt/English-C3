@@ -221,8 +221,10 @@ export interface Grade {
 }
 
 const CONTENT_DIR = path.join(process.cwd(), 'src', 'content');
+const IS_DEV = Boolean((import.meta as any).env?.DEV);
 
 let cachedLessons: { version: string; data: Lesson[] } | null = null;
+let cachedCombinations: { version: string; data: SubjectGradeCombination[] } | null = null;
 
 function computeContentVersion(): string {
   const entries: string[] = [];
@@ -278,7 +280,7 @@ function getFilesRecursively(dir: string): string[] {
 }
 
 export function getAllLessons(): Lesson[] {
-  const version = computeContentVersion();
+  const version = IS_DEV ? computeContentVersion() : 'static-build';
   if (cachedLessons && cachedLessons.version === version) {
     return cachedLessons.data.map(l => ({
       ...l,
@@ -473,7 +475,15 @@ export function parseSubjectGrade(slug: string): { subjectId: string; gradeId: s
   return null;
 }
 
+export function matchesSubjectAndGrade(lesson: Lesson, subjectId: string, gradeId: string): boolean {
+  return lesson.id.startsWith(`${subjectId}${gradeId}-`);
+}
+
 export function getSubjectGradeCombinations(): SubjectGradeCombination[] {
+  const version = IS_DEV ? computeContentVersion() : 'static-build';
+  if (cachedCombinations && cachedCombinations.version === version) {
+    return cachedCombinations.data;
+  }
   const subjects = getSubjects();
   const grades = getGrades();
   const allLessons = getAllLessons();
@@ -481,8 +491,7 @@ export function getSubjectGradeCombinations(): SubjectGradeCombination[] {
 
   subjects.forEach(subject => {
     grades.forEach(grade => {
-      const prefix = subject.id + grade.id;
-      const lessonCount = allLessons.filter(lesson => lesson.id.startsWith(prefix)).length;
+      const lessonCount = allLessons.filter(lesson => matchesSubjectAndGrade(lesson, subject.id, grade.id)).length;
       if (lessonCount > 0) {
         combinations.push({
           slug: `${subject.slug}-${grade.id}`,
@@ -494,12 +503,12 @@ export function getSubjectGradeCombinations(): SubjectGradeCombination[] {
     });
   });
 
+  cachedCombinations = { version, data: combinations };
   return combinations;
 }
 
 export function getLessonsBySubjectAndGrade(subjectId: string, gradeId: string): Lesson[] {
-  const prefix = subjectId + gradeId;
   return getAllLessons()
-    .filter(lesson => lesson.id.startsWith(prefix))
+    .filter(lesson => matchesSubjectAndGrade(lesson, subjectId, gradeId))
     .sort((a, b) => a.lesson_id - b.lesson_id);
 }

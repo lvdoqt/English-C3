@@ -1,0 +1,182 @@
+{
+  "id": "anh1-unit-15-p3",
+  "name": "Part 3: Listening & Chant — At the football match",
+  "content": {
+    "theory": {
+      "title": "Nghe hiểu & Bài vè (Chant) — Unit 15: At the football match",
+      "sections": [
+        {
+          "heading": "1. Chant — Bài vè nhịp điệu Unit 15",
+          "content": "<div class='bg-amber-50 dark:bg-amber-900/20 border-l-4 border-amber-500 p-5 rounded-xl'><div class='whitespace-pre-line text-base font-medium leading-relaxed text-amber-950 dark:text-amber-100'>F, f, face! Smile with your face!\nF, f, foot! Kick with your foot!\nF, f, father! Cheer with father!\nF, f, football! Play, play football!\nAt the football match today,\nHip, hip, hooray! Let&#x27;s play!</div></div>"
+        },
+        {
+          "heading": "2. Listening Script — Câu luyện nghe ngắn",
+          "content": "<ol class='list-decimal pl-6 space-y-2'><li>My father is at the match.</li><li>He loves football.</li><li>Point to your face.</li><li>Point to your foot.</li></ol>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề, âm chữ cái (Phonics) và mẫu câu của <strong>Global Success 1, Unit 15</strong> (At the football match). Hội thoại, bài vè (Chant), câu ví dụ và bài tập được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý học cùng phụ huynh: Bấm nút loa 🔊 để bé nghe và nhắc lại chậm rãi theo giọng đọc trình duyệt, sau đó lưu từ vựng vào Sổ từ SRS bằng nút ★ để ôn tập hằng ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Đọc Chant & Nghe chọn từ",
+    "exercises_heading": "Bài tập Nghe & Nhịp điệu",
+    "practice": [
+      {
+        "id": "anh1-u15-p3-read1",
+        "type": "reading",
+        "title": "Chant Unit 15: At the football match",
+        "text": "F, f, face! Smile with your face!\nF, f, foot! Kick with your foot!\nF, f, father! Cheer with father!\nF, f, football! Play, play football!\nAt the football match today,\nHip, hip, hooray! Let's play!"
+      },
+      {
+        "id": "anh1-u15-p3-au1",
+        "type": "audio",
+        "question": "Bấm loa nghe kỹ và chọn đúng từ bạn nghe được (câu 1):",
+        "term": "face",
+        "options": [
+          "mouse",
+          "bus",
+          "running",
+          "face"
+        ],
+        "correct": 3,
+        "explanation": "Từ đúng là “face” (khuôn mặt)."
+      },
+      {
+        "id": "anh1-u15-p3-au2",
+        "type": "audio",
+        "question": "Bấm loa nghe kỹ và chọn đúng từ bạn nghe được (câu 2):",
+        "term": "father",
+        "options": [
+          "father",
+          "bus",
+          "running",
+          "sun"
+        ],
+        "correct": 0,
+        "explanation": "Từ đúng là “father” (bố / ba)."
+      },
+      {
+        "id": "anh1-u15-p3-au3",
+        "type": "audio",
+        "question": "Bấm loa nghe kỹ và chọn đúng từ bạn nghe được (câu 3):",
+        "term": "foot",
+        "options": [
+          "running",
+          "foot",
+          "sun",
+          "truck"
+        ],
+        "correct": 1,
+        "explanation": "Từ đúng là “foot” (bàn chân)."
+      },
+      {
+        "id": "anh1-u15-p3-m1",
+        "type": "matching",
+        "question": "Ghép từ trong bài Chant với nghĩa tiếng Việt:",
+        "pairs": [
+          {
+            "left": "face",
+            "right": "khuôn mặt"
+          },
+          {
+            "left": "father",
+            "right": "bố / ba"
+          },
+          {
+            "left": "foot",
+            "right": "bàn chân"
+          },
+          {
+            "left": "football",
+            "right": "bóng đá / quả bóng"
+          }
+        ],
+        "explanation": "Ôn lại từ vựng ngay sau khi nghe Chant sẽ giúp bé nhớ lâu hơn."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh1-u15-p3-ex1",
+        "type": "mcq",
+        "question": "Trong câu nghe số 1 (“My ______ is at the match.”), từ nào phù hợp nhất?",
+        "options": [
+          "father",
+          "bus",
+          "running",
+          "sun"
+        ],
+        "correct": 0,
+        "explanation": "Câu đầy đủ trong bài nghe là: “My father is at the match.”."
+      },
+      {
+        "id": "anh1-u15-p3-ex2",
+        "type": "mcq",
+        "question": "Trong câu nghe số 2 (“He loves ______ball.”), từ nào phù hợp nhất?",
+        "options": [
+          "running",
+          "foot",
+          "sun",
+          "truck"
+        ],
+        "correct": 1,
+        "explanation": "Câu đầy đủ trong bài nghe là: “He loves football.”."
+      },
+      {
+        "id": "anh1-u15-p3-ex3",
+        "type": "mcq",
+        "question": "Trong câu nghe số 3 (“Point to your ______.”), từ nào phù hợp nhất?",
+        "options": [
+          "sun",
+          "truck",
+          "face",
+          "up"
+        ],
+        "correct": 2,
+        "explanation": "Câu đầy đủ trong bài nghe là: “Point to your face.”."
+      },
+      {
+        "id": "anh1-u15-p3-ex4",
+        "type": "mcq",
+        "question": "Chủ đề của bài Chant ở Unit 15 là gì?",
+        "options": [
+          "In the school playground",
+          "In the dining room",
+          "At the street market",
+          "At the football match"
+        ],
+        "correct": 3,
+        "explanation": "Unit 15 có chủ đề: At the football match (Ở trận bóng đá)."
+      },
+      {
+        "id": "anh1-u15-p3-ex5",
+        "type": "mcq",
+        "question": "Âm Phonics trọng tâm trong bài Chant của Unit 15 (chữ Ff) là âm nào?",
+        "options": [
+          "/f/",
+          "/b/",
+          "/k/",
+          "/æ/"
+        ],
+        "correct": 0,
+        "explanation": "Chữ Ff trong Unit 15 luyện âm /f/."
+      },
+      {
+        "id": "anh1-u15-p3-ex6",
+        "type": "msq",
+        "question_text": "Chọn Đúng hoặc Sai: Những từ sau có thuộc bài học Unit 15 (At the football match) không?",
+        "options": [
+          "face",
+          "desk",
+          "father",
+          "duck"
+        ],
+        "correct": [
+          0,
+          2
+        ],
+        "explanation": "Đúng: face, father. Sai: desk, duck."
+      }
+    ]
+  }
+}

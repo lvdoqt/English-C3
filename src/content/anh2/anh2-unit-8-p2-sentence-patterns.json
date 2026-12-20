@@ -1,0 +1,156 @@
+{
+  "id": "anh2-unit-8-p2",
+  "name": "Part 2: Sentence Patterns & Speaking — In the village",
+  "content": {
+    "theory": {
+      "title": "Mẫu câu & Luyện nói — Unit 8: In the village",
+      "sections": [
+        {
+          "heading": "1. Mẫu câu trọng tâm (Sentence Patterns) — Unit 8",
+          "content": "<div class='grid grid-cols-1 md:grid-cols-3 gap-4'><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200 text-base'>Can you draw a van?</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Hỏi khả năng của bạn.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>Can you draw a van?</em></p></div><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200 text-base'>Yes, I can.</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Trả lời có thể làm được.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>Yes, I can.</em></p></div><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200 text-base'>No, I can&#x27;t.</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Trả lời chưa thể làm được.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>No, I can&#x27;t.</em></p></div></div>"
+        },
+        {
+          "heading": "2. Model Sentences — Câu mẫu luyện nói",
+          "content": "<ul class='list-disc pl-6 space-y-2 text-base font-medium'><li>Can you draw a van?</li><li>Yes, I can.</li><li>No, I can&#x27;t.</li><li>Can you draw a van?</li></ul>"
+        },
+        {
+          "heading": "3. Dialogue — Hội thoại ngắn",
+          "content": "<div class='bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl p-5 space-y-2'><p><strong class='text-sky-700 dark:text-sky-300'>Linh:</strong> This is my village.</p><p><strong class='text-sky-700 dark:text-sky-300'>Nam:</strong> It&#x27;s so nice! Can you draw a van?</p><p><strong class='text-sky-700 dark:text-sky-300'>Linh:</strong> Yes, I can.</p><p><strong class='text-sky-700 dark:text-sky-300'>Nam:</strong> Can you draw a volleyball?</p><p><strong class='text-sky-700 dark:text-sky-300'>Linh:</strong> No, I can&#x27;t. But I can play it!</p><p><strong class='text-sky-700 dark:text-sky-300'>Nam:</strong> Let&#x27;s play volleyball near the market!</p></div>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề, âm chữ cái (Phonics) và mẫu câu của <strong>Global Success 2, Unit 8</strong> (In the village). Hội thoại, bài vè (Chant), câu ví dụ và bài tập được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý học cùng phụ huynh: Bấm nút loa 🔊 để bé nghe và nhắc lại chậm rãi theo giọng đọc trình duyệt, sau đó lưu từ vựng vào Sổ từ SRS bằng nút ★ để ôn tập hằng ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Nghe mẫu câu & Ghép nghĩa",
+    "exercises_heading": "Bài tập Mẫu câu",
+    "practice": [
+      {
+        "id": "anh2-u8-p2-au1",
+        "type": "audio",
+        "question": "Nghe câu mẫu và chọn câu đúng nhất:",
+        "term": "Can you draw a van?",
+        "options": [
+          "Can you draw a van?",
+          "The cake is on the table.",
+          "The grapes are on the table.",
+          "I like grapes."
+        ],
+        "correct": 0,
+        "explanation": "Câu vừa nghe là: “Can you draw a van?”."
+      },
+      {
+        "id": "anh2-u8-p2-m1",
+        "type": "matching",
+        "question": "Ghép câu tiếng Anh ở Unit 8 với nghĩa/tình huống phù hợp:",
+        "pairs": [
+          {
+            "left": "Can you draw a van?",
+            "right": "Hỏi khả năng của bạn."
+          },
+          {
+            "left": "Yes, I can.",
+            "right": "Trả lời có thể làm được."
+          },
+          {
+            "left": "No, I can't.",
+            "right": "Trả lời chưa thể làm được."
+          },
+          {
+            "left": "Can you draw a van?",
+            "right": "Bạn vẽ được xe tải nhỏ không?"
+          }
+        ],
+        "explanation": "Luyện đọc to từng câu tiếng Anh sau khi ghép xong để nhớ mẫu câu tự nhiên."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh2-u8-p2-ex1",
+        "type": "mcq",
+        "question": "Chọn từ đúng để hoàn thành câu: “Can you draw a ______?” (Bạn vẽ được xe tải nhỏ không?)",
+        "options": [
+          "van",
+          "zero",
+          "driving",
+          "riding"
+        ],
+        "correct": 0,
+        "explanation": "Từ đúng là “van” (xe tải nhỏ). Câu hoàn chỉnh: Can you draw a van?"
+      },
+      {
+        "id": "anh2-u8-p2-ex2",
+        "type": "mcq",
+        "question": "Chọn từ đúng để hoàn thành câu: “My ______ is lovely.” (Ngôi làng của tớ thật đáng yêu.)",
+        "options": [
+          "driving",
+          "village",
+          "riding",
+          "sliding"
+        ],
+        "correct": 1,
+        "explanation": "Từ đúng là “village” (ngôi làng). Câu hoàn chỉnh: My village is lovely."
+      },
+      {
+        "id": "anh2-u8-p2-ex3",
+        "type": "mcq",
+        "question": "Chọn từ đúng để hoàn thành câu: “We play ______.” (Chúng tớ chơi bóng chuyền.)",
+        "options": [
+          "riding",
+          "sliding",
+          "volleyball",
+          "playground"
+        ],
+        "correct": 2,
+        "explanation": "Từ đúng là “volleyball” (bóng chuyền). Câu hoàn chỉnh: We play volleyball."
+      },
+      {
+        "id": "anh2-u8-p2-ex4",
+        "type": "mcq",
+        "question": "Chọn từ đúng để hoàn thành câu: “There is a ______ here.” (Có một cái chợ ở đây.)",
+        "options": [
+          "sliding",
+          "playground",
+          "cake",
+          "market"
+        ],
+        "correct": 3,
+        "explanation": "Từ đúng là “market” (chợ). Câu hoàn chỉnh: There is a market here."
+      },
+      {
+        "id": "anh2-u8-p2-ex5",
+        "type": "mcq",
+        "question": "Mẫu câu “Can you draw a van?” dùng khi nào?",
+        "options": [
+          "Nói muốn đồ chơi nào.",
+          "Hỏi khả năng của bạn.",
+          "Hỏi bạn có thích sở thú không.",
+          "Trả lời thích."
+        ],
+        "correct": 1,
+        "explanation": "“Can you draw a van?” (Hỏi khả năng của bạn.). Ví dụ: Can you draw a van?"
+      },
+      {
+        "id": "anh2-u8-p2-ex6",
+        "type": "mcq",
+        "question": "Mẫu câu “Yes, I can.” dùng khi nào?",
+        "options": [
+          "Hỏi bạn có thích sở thú không.",
+          "Trả lời thích.",
+          "Trả lời có thể làm được.",
+          "Trả lời không thích."
+        ],
+        "correct": 2,
+        "explanation": "“Yes, I can.” (Trả lời có thể làm được.). Ví dụ: Yes, I can."
+      },
+      {
+        "id": "anh2-u8-p2-ex7",
+        "type": "sa",
+        "question_text": "Điền 1 từ còn thiếu (gợi ý: xe tải nhỏ): “Can you draw a blue ______?”",
+        "correct": "van",
+        "explanation": "Đáp án đúng là “van”."
+      }
+    ]
+  }
+}

@@ -1,0 +1,182 @@
+{
+  "id": "anh1-unit-7-p3",
+  "name": "Part 3: Listening & Chant — In the garden",
+  "content": {
+    "theory": {
+      "title": "Nghe hiểu & Bài vè (Chant) — Unit 7: In the garden",
+      "sections": [
+        {
+          "heading": "1. Chant — Bài vè nhịp điệu Unit 7",
+          "content": "<div class='bg-amber-50 dark:bg-amber-900/20 border-l-4 border-amber-500 p-5 rounded-xl'><div class='whitespace-pre-line text-base font-medium leading-relaxed text-amber-950 dark:text-amber-100'>G, g, garden! A green, green garden!\nG, g, gate! Open the gate!\nG, g, girl! Smile, little girl!\nG, g, goat! Go, go, goat!\nThere&#x27;s a goat in the garden,\nAnd a girl by the green gate!</div></div>"
+        },
+        {
+          "heading": "2. Listening Script — Câu luyện nghe ngắn",
+          "content": "<ol class='list-decimal pl-6 space-y-2'><li>This is a green garden.</li><li>There&#x27;s a gate in front.</li><li>There&#x27;s a girl by the gate.</li><li>There&#x27;s a white goat in the garden.</li></ol>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề, âm chữ cái (Phonics) và mẫu câu của <strong>Global Success 1, Unit 7</strong> (In the garden). Hội thoại, bài vè (Chant), câu ví dụ và bài tập được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý học cùng phụ huynh: Bấm nút loa 🔊 để bé nghe và nhắc lại chậm rãi theo giọng đọc trình duyệt, sau đó lưu từ vựng vào Sổ từ SRS bằng nút ★ để ôn tập hằng ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Đọc Chant & Nghe chọn từ",
+    "exercises_heading": "Bài tập Nghe & Nhịp điệu",
+    "practice": [
+      {
+        "id": "anh1-u7-p3-read1",
+        "type": "reading",
+        "title": "Chant Unit 7: In the garden",
+        "text": "G, g, garden! A green, green garden!\nG, g, gate! Open the gate!\nG, g, girl! Smile, little girl!\nG, g, goat! Go, go, goat!\nThere's a goat in the garden,\nAnd a girl by the green gate!"
+      },
+      {
+        "id": "anh1-u7-p3-au1",
+        "type": "audio",
+        "question": "Bấm loa nghe kỹ và chọn đúng từ bạn nghe được (câu 1):",
+        "term": "garden",
+        "options": [
+          "Nick",
+          "noodles",
+          "nuts",
+          "garden"
+        ],
+        "correct": 3,
+        "explanation": "Từ đúng là “garden” (khu vườn)."
+      },
+      {
+        "id": "anh1-u7-p3-au2",
+        "type": "audio",
+        "question": "Bấm loa nghe kỹ và chọn đúng từ bạn nghe được (câu 2):",
+        "term": "gate",
+        "options": [
+          "gate",
+          "noodles",
+          "nuts",
+          "nice"
+        ],
+        "correct": 0,
+        "explanation": "Từ đúng là “gate” (cái cổng)."
+      },
+      {
+        "id": "anh1-u7-p3-au3",
+        "type": "audio",
+        "question": "Bấm loa nghe kỹ và chọn đúng từ bạn nghe được (câu 3):",
+        "term": "girl",
+        "options": [
+          "nuts",
+          "girl",
+          "nice",
+          "teddy bear"
+        ],
+        "correct": 1,
+        "explanation": "Từ đúng là “girl” (bé gái)."
+      },
+      {
+        "id": "anh1-u7-p3-m1",
+        "type": "matching",
+        "question": "Ghép từ trong bài Chant với nghĩa tiếng Việt:",
+        "pairs": [
+          {
+            "left": "garden",
+            "right": "khu vườn"
+          },
+          {
+            "left": "gate",
+            "right": "cái cổng"
+          },
+          {
+            "left": "girl",
+            "right": "bé gái"
+          },
+          {
+            "left": "goat",
+            "right": "con dê"
+          }
+        ],
+        "explanation": "Ôn lại từ vựng ngay sau khi nghe Chant sẽ giúp bé nhớ lâu hơn."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh1-u7-p3-ex1",
+        "type": "mcq",
+        "question": "Trong câu nghe số 1 (“This is a green ______.”), từ nào phù hợp nhất?",
+        "options": [
+          "garden",
+          "duck",
+          "doll",
+          "chicken"
+        ],
+        "correct": 0,
+        "explanation": "Câu đầy đủ trong bài nghe là: “This is a green garden.”."
+      },
+      {
+        "id": "anh1-u7-p3-ex2",
+        "type": "mcq",
+        "question": "Trong câu nghe số 2 (“There's a ______ in front.”), từ nào phù hợp nhất?",
+        "options": [
+          "doll",
+          "gate",
+          "chicken",
+          "chips"
+        ],
+        "correct": 1,
+        "explanation": "Câu đầy đủ trong bài nghe là: “There's a gate in front.”."
+      },
+      {
+        "id": "anh1-u7-p3-ex3",
+        "type": "mcq",
+        "question": "Trong câu nghe số 3 (“There's a girl by the ______.”), từ nào phù hợp nhất?",
+        "options": [
+          "chicken",
+          "chips",
+          "gate",
+          "fish"
+        ],
+        "correct": 2,
+        "explanation": "Câu đầy đủ trong bài nghe là: “There's a girl by the gate.”."
+      },
+      {
+        "id": "anh1-u7-p3-ex4",
+        "type": "mcq",
+        "question": "Chủ đề của bài Chant ở Unit 7 là gì?",
+        "options": [
+          "In the shop",
+          "At the zoo",
+          "At the bus stop",
+          "In the garden"
+        ],
+        "correct": 3,
+        "explanation": "Unit 7 có chủ đề: In the garden (Trong khu vườn)."
+      },
+      {
+        "id": "anh1-u7-p3-ex5",
+        "type": "mcq",
+        "question": "Âm Phonics trọng tâm trong bài Chant của Unit 7 (chữ Gg) là âm nào?",
+        "options": [
+          "/ɡ/",
+          "/ɒ/",
+          "/m/",
+          "/ʌ/"
+        ],
+        "correct": 0,
+        "explanation": "Chữ Gg trong Unit 7 luyện âm /ɡ/."
+      },
+      {
+        "id": "anh1-u7-p3-ex6",
+        "type": "msq",
+        "question_text": "Chọn Đúng hoặc Sai: Những từ sau có thuộc bài học Unit 7 (In the garden) không?",
+        "options": [
+          "garden",
+          "cat",
+          "gate",
+          "apple"
+        ],
+        "correct": [
+          0,
+          2
+        ],
+        "explanation": "Đúng: garden, gate. Sai: cat, apple."
+      }
+    ]
+  }
+}

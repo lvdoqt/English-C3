@@ -1,0 +1,185 @@
+{
+  "id": "anh2-unit-16-p4",
+  "name": "Part 4: Fun Practice & Mini-Check — At the campsite",
+  "content": {
+    "theory": {
+      "title": "Ôn tập nhanh & Trò chơi — Unit 16: At the campsite",
+      "sections": [
+        {
+          "heading": "1. Tóm tắt nhanh Unit 16: At the campsite",
+          "content": "<p><strong>Chữ cái &amp; Âm Phonics:</strong> Tt — /t/</p><p class='font-bold mt-3'>Từ vựng cần nhớ:</p><ul class='list-disc pl-6 space-y-1'><li><strong>blanket</strong> /ˈblæŋkɪt/ — cái chăn</li><li><strong>table</strong> /ˈteɪbl/ — cái bàn</li><li><strong>teapot</strong> /ˈtiːpɒt/ — cái ấm pha trà</li><li><strong>tent</strong> /tent/ — cái lều</li><li><strong>tree</strong> /triː/ — cái cây</li></ul><p class='font-bold mt-3'>Mẫu câu cần nhớ:</p><ul class='list-disc pl-6 space-y-1'><li><strong>The teapot is near the tent.</strong> → <em>The teapot is near the tent.</em> (Nói đồ vật ở gần chỗ nào.)</li><li><strong>The blanket is in the tent.</strong> → <em>The blanket is in the tent.</em> (Nói đồ vật ở bên trong chỗ nào.)</li><li><strong>Is the teapot on the table?</strong> → <em>Is the teapot on the table?</em> (Hỏi vị trí đồ vật.)</li></ul>"
+        },
+        {
+          "heading": "2. Trò chơi tự luyện cùng phụ huynh",
+          "content": "<div class='bg-emerald-50 dark:bg-emerald-900/20 border-l-4 border-emerald-500 p-5 rounded-xl'><p class='text-gray-800 dark:text-gray-200'>Chơi trò đặt cốc/đồ chơi quanh ghế với 3 từ `in` (trong), `on` (trên), `near` (gần), để bé mô tả lại vị trí bằng tiếng Anh.</p></div>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề, âm chữ cái (Phonics) và mẫu câu của <strong>Global Success 2, Unit 16</strong> (At the campsite). Hội thoại, bài vè (Chant), câu ví dụ và bài tập được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý học cùng phụ huynh: Bấm nút loa 🔊 để bé nghe và nhắc lại chậm rãi theo giọng đọc trình duyệt, sau đó lưu từ vựng vào Sổ từ SRS bằng nút ★ để ôn tập hằng ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Ghép từ & Điền từ vui",
+    "exercises_heading": "Kiểm tra nhanh cuối Unit",
+    "practice": [
+      {
+        "id": "anh2-u16-p4-m1",
+        "type": "matching",
+        "question": "Ghép nhanh từ vựng Unit 16 với nghĩa tiếng Việt:",
+        "pairs": [
+          {
+            "left": "blanket",
+            "right": "cái chăn"
+          },
+          {
+            "left": "table",
+            "right": "cái bàn"
+          },
+          {
+            "left": "teapot",
+            "right": "cái ấm pha trà"
+          },
+          {
+            "left": "tent",
+            "right": "cái lều"
+          },
+          {
+            "left": "tree",
+            "right": "cái cây"
+          }
+        ],
+        "explanation": "Tuyệt vời! Bé đã nhớ đủ từ vựng của cả bài học."
+      },
+      {
+        "id": "anh2-u16-p4-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Chọn từ thích hợp điền vào chỗ trống:",
+        "sentences": [
+          "The warm {0} is in the tent.",
+          "Set cups on the camp {0}.",
+          "The {0} is near the tent.",
+          "We camp inside a green {0}."
+        ],
+        "blanks": [
+          "blanket",
+          "table",
+          "teapot",
+          "tent"
+        ],
+        "explanation": "Đáp án: blanket, table, teapot, tent."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh2-u16-p4-ex1",
+        "type": "mcq",
+        "question": "Chọn nghĩa đúng của từ “blanket”:",
+        "options": [
+          "cái chăn",
+          "sở thú",
+          "con khỉ",
+          "số không"
+        ],
+        "correct": 0,
+        "explanation": "blanket: cái chăn."
+      },
+      {
+        "id": "anh2-u16-p4-ex2",
+        "type": "mcq",
+        "question": "Từ tiếng Anh nào có nghĩa là “cái bàn”?",
+        "options": [
+          "pizza",
+          "table",
+          "popcorn",
+          "party"
+        ],
+        "correct": 1,
+        "explanation": "“cái bàn” là “table”."
+      },
+      {
+        "id": "anh2-u16-p4-ex3",
+        "type": "mcq",
+        "question": "Chọn nghĩa đúng của từ “teapot”:",
+        "options": [
+          "số không",
+          "đang lái xe",
+          "cái ấm pha trà",
+          "đang đạp / cưỡi"
+        ],
+        "correct": 2,
+        "explanation": "teapot: cái ấm pha trà."
+      },
+      {
+        "id": "anh2-u16-p4-ex4",
+        "type": "mcq",
+        "question": "Từ tiếng Anh nào có nghĩa là “cái lều”?",
+        "options": [
+          "party",
+          "plate",
+          "bike",
+          "tent"
+        ],
+        "correct": 3,
+        "explanation": "“cái lều” là “tent”."
+      },
+      {
+        "id": "anh2-u16-p4-ex5",
+        "type": "matching",
+        "question": "Nối từ tiếng Anh với nghĩa tiếng Việt đúng:",
+        "pairs": [
+          {
+            "left": "blanket",
+            "right": "cái chăn"
+          },
+          {
+            "left": "table",
+            "right": "cái bàn"
+          },
+          {
+            "left": "teapot",
+            "right": "cái ấm pha trà"
+          },
+          {
+            "left": "tent",
+            "right": "cái lều"
+          }
+        ],
+        "explanation": "Ôn tập lại cặp từ sai (nếu có) ở Part 1."
+      },
+      {
+        "id": "anh2-u16-p4-ex6",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Chọn/kéo từ đúng vào từng câu ngắn:",
+        "sentences": [
+          "The warm {0} is in the tent.",
+          "Set cups on the camp {0}.",
+          "The {0} is near the tent.",
+          "We camp inside a green {0}."
+        ],
+        "blanks": [
+          "blanket",
+          "table",
+          "teapot",
+          "tent"
+        ],
+        "explanation": "Từ điền lần lượt là: blanket, table, teapot, tent."
+      },
+      {
+        "id": "anh2-u16-p4-ex7",
+        "type": "sa",
+        "question_text": "Viết lại từ tiếng Anh có nghĩa là “cái chăn” (gợi ý chữ cái đầu: b...):",
+        "correct": "blanket",
+        "explanation": "Đáp án đúng là “blanket” (cái chăn)."
+      },
+      {
+        "id": "anh2-u16-p4-ex8",
+        "type": "sa",
+        "question_text": "Viết lại từ tiếng Anh có nghĩa là “cái bàn” (gợi ý chữ cái đầu: t...):",
+        "correct": "table",
+        "explanation": "Đáp án đúng là “table” (cái bàn)."
+      }
+    ]
+  }
+}

@@ -1,0 +1,185 @@
+{
+  "id": "anh2-unit-10-p4",
+  "name": "Part 4: Fun Practice & Mini-Check — At the zoo",
+  "content": {
+    "theory": {
+      "title": "Ôn tập nhanh & Trò chơi — Unit 10: At the zoo",
+      "sections": [
+        {
+          "heading": "1. Tóm tắt nhanh Unit 10: At the zoo",
+          "content": "<p><strong>Chữ cái &amp; Âm Phonics:</strong> Zz — /z/</p><p class='font-bold mt-3'>Từ vựng cần nhớ:</p><ul class='list-disc pl-6 space-y-1'><li><strong>zebra</strong> /ˈzebrə/ — ngựa vằn</li><li><strong>zebu</strong> /ˈziːbuː/ — con bò u</li><li><strong>zoo</strong> /zuː/ — sở thú</li><li><strong>monkey</strong> /ˈmʌŋki/ — con khỉ</li><li><strong>zero</strong> /ˈzɪərəʊ/ — số không</li></ul><p class='font-bold mt-3'>Mẫu câu cần nhớ:</p><ul class='list-disc pl-6 space-y-1'><li><strong>Do you like the zoo?</strong> → <em>Do you like the zoo?</em> (Hỏi bạn có thích sở thú không.)</li><li><strong>Yes, I do.</strong> → <em>Yes, I do.</em> (Trả lời thích.)</li><li><strong>No, I don&#x27;t.</strong> → <em>No, I don&#x27;t.</em> (Trả lời không thích.)</li></ul>"
+        },
+        {
+          "heading": "2. Trò chơi tự luyện cùng phụ huynh",
+          "content": "<div class='bg-emerald-50 dark:bg-emerald-900/20 border-l-4 border-emerald-500 p-5 rounded-xl'><p class='text-gray-800 dark:text-gray-200'>Bé giả tiếng ong vo ve /z-z-z/ trước khi đọc &#x27;zebra, zebu, zoo&#x27; để cảm nhận độ rung ở cổ họng.</p></div>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề, âm chữ cái (Phonics) và mẫu câu của <strong>Global Success 2, Unit 10</strong> (At the zoo). Hội thoại, bài vè (Chant), câu ví dụ và bài tập được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý học cùng phụ huynh: Bấm nút loa 🔊 để bé nghe và nhắc lại chậm rãi theo giọng đọc trình duyệt, sau đó lưu từ vựng vào Sổ từ SRS bằng nút ★ để ôn tập hằng ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Ghép từ & Điền từ vui",
+    "exercises_heading": "Kiểm tra nhanh cuối Unit",
+    "practice": [
+      {
+        "id": "anh2-u10-p4-m1",
+        "type": "matching",
+        "question": "Ghép nhanh từ vựng Unit 10 với nghĩa tiếng Việt:",
+        "pairs": [
+          {
+            "left": "zebra",
+            "right": "ngựa vằn"
+          },
+          {
+            "left": "zebu",
+            "right": "con bò u"
+          },
+          {
+            "left": "zoo",
+            "right": "sở thú"
+          },
+          {
+            "left": "monkey",
+            "right": "con khỉ"
+          },
+          {
+            "left": "zero",
+            "right": "số không"
+          }
+        ],
+        "explanation": "Tuyệt vời! Bé đã nhớ đủ từ vựng của cả bài học."
+      },
+      {
+        "id": "anh2-u10-p4-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Chọn từ thích hợp điền vào chỗ trống:",
+        "sentences": [
+          "A {0} has black stripes.",
+          "Look at the strong {0}.",
+          "Do you like the {0}?",
+          "The funny {0} likes bananas."
+        ],
+        "blanks": [
+          "zebra",
+          "zebu",
+          "zoo",
+          "monkey"
+        ],
+        "explanation": "Đáp án: zebra, zebu, zoo, monkey."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh2-u10-p4-ex1",
+        "type": "mcq",
+        "question": "Chọn nghĩa đúng của từ “zebra”:",
+        "options": [
+          "câu hỏi",
+          "câu đố / bài đố vui",
+          "ngựa vằn",
+          "hình vuông"
+        ],
+        "correct": 2,
+        "explanation": "zebra: ngựa vằn."
+      },
+      {
+        "id": "anh2-u10-p4-ex2",
+        "type": "mcq",
+        "question": "Từ tiếng Anh nào có nghĩa là “con bò u”?",
+        "options": [
+          "vest",
+          "yams",
+          "yo-yos",
+          "zebu"
+        ],
+        "correct": 3,
+        "explanation": "“con bò u” là “zebu”."
+      },
+      {
+        "id": "anh2-u10-p4-ex3",
+        "type": "mcq",
+        "question": "Chọn nghĩa đúng của từ “zoo”:",
+        "options": [
+          "sở thú",
+          "hình vuông",
+          "lớp học",
+          "yên lặng"
+        ],
+        "correct": 0,
+        "explanation": "zoo: sở thú."
+      },
+      {
+        "id": "anh2-u10-p4-ex4",
+        "type": "mcq",
+        "question": "Từ tiếng Anh nào có nghĩa là “con khỉ”?",
+        "options": [
+          "yo-yos",
+          "monkey",
+          "yogurt",
+          "store"
+        ],
+        "correct": 1,
+        "explanation": "“con khỉ” là “monkey”."
+      },
+      {
+        "id": "anh2-u10-p4-ex5",
+        "type": "matching",
+        "question": "Nối từ tiếng Anh với nghĩa tiếng Việt đúng:",
+        "pairs": [
+          {
+            "left": "zebra",
+            "right": "ngựa vằn"
+          },
+          {
+            "left": "zebu",
+            "right": "con bò u"
+          },
+          {
+            "left": "zoo",
+            "right": "sở thú"
+          },
+          {
+            "left": "monkey",
+            "right": "con khỉ"
+          }
+        ],
+        "explanation": "Ôn tập lại cặp từ sai (nếu có) ở Part 1."
+      },
+      {
+        "id": "anh2-u10-p4-ex6",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Chọn/kéo từ đúng vào từng câu ngắn:",
+        "sentences": [
+          "A {0} has black stripes.",
+          "Look at the strong {0}.",
+          "Do you like the {0}?",
+          "The funny {0} likes bananas."
+        ],
+        "blanks": [
+          "zebra",
+          "zebu",
+          "zoo",
+          "monkey"
+        ],
+        "explanation": "Từ điền lần lượt là: zebra, zebu, zoo, monkey."
+      },
+      {
+        "id": "anh2-u10-p4-ex7",
+        "type": "sa",
+        "question_text": "Viết lại từ tiếng Anh có nghĩa là “ngựa vằn” (gợi ý chữ cái đầu: z...):",
+        "correct": "zebra",
+        "explanation": "Đáp án đúng là “zebra” (ngựa vằn)."
+      },
+      {
+        "id": "anh2-u10-p4-ex8",
+        "type": "sa",
+        "question_text": "Viết lại từ tiếng Anh có nghĩa là “con bò u” (gợi ý chữ cái đầu: z...):",
+        "correct": "zebu",
+        "explanation": "Đáp án đúng là “zebu” (con bò u)."
+      }
+    ]
+  }
+}

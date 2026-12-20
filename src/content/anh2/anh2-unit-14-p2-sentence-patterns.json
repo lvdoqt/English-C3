@@ -1,0 +1,156 @@
+{
+  "id": "anh2-unit-14-p2",
+  "name": "Part 2: Sentence Patterns & Speaking — At home",
+  "content": {
+    "theory": {
+      "title": "Mẫu câu & Luyện nói — Unit 14: At home",
+      "sections": [
+        {
+          "heading": "1. Mẫu câu trọng tâm (Sentence Patterns) — Unit 14",
+          "content": "<div class='grid grid-cols-1 md:grid-cols-3 gap-4'><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200 text-base'>Who&#x27;s this?</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Hỏi đây là ai.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>Who&#x27;s this?</em></p></div><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200 text-base'>This is my sister.</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Giới thiệu thành viên gia đình.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>This is my sister.</em></p></div><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200 text-base'>This is my brother.</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Giới thiệu anh/em trai.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>This is my brother.</em></p></div></div>"
+        },
+        {
+          "heading": "2. Model Sentences — Câu mẫu luyện nói",
+          "content": "<ul class='list-disc pl-6 space-y-2 text-base font-medium'><li>Who&#x27;s this?</li><li>This is my sister.</li><li>This is my brother.</li><li>This is my brother.</li></ul>"
+        },
+        {
+          "heading": "3. Dialogue — Hội thoại ngắn",
+          "content": "<div class='bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl p-5 space-y-2'><p><strong class='text-sky-700 dark:text-sky-300'>Hoa:</strong> Come look at my family photo!</p><p><strong class='text-sky-700 dark:text-sky-300'>Minh:</strong> Who&#x27;s this?</p><p><strong class='text-sky-700 dark:text-sky-300'>Hoa:</strong> This is my grandmother.</p><p><strong class='text-sky-700 dark:text-sky-300'>Minh:</strong> And who&#x27;s this boy?</p><p><strong class='text-sky-700 dark:text-sky-300'>Hoa:</strong> This is my brother.</p><p><strong class='text-sky-700 dark:text-sky-300'>Minh:</strong> That&#x27;s your sister and mother too!</p></div>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề, âm chữ cái (Phonics) và mẫu câu của <strong>Global Success 2, Unit 14</strong> (At home). Hội thoại, bài vè (Chant), câu ví dụ và bài tập được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý học cùng phụ huynh: Bấm nút loa 🔊 để bé nghe và nhắc lại chậm rãi theo giọng đọc trình duyệt, sau đó lưu từ vựng vào Sổ từ SRS bằng nút ★ để ôn tập hằng ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Nghe mẫu câu & Ghép nghĩa",
+    "exercises_heading": "Bài tập Mẫu câu",
+    "practice": [
+      {
+        "id": "anh2-u14-p2-au1",
+        "type": "audio",
+        "question": "Nghe câu mẫu và chọn câu đúng nhất:",
+        "term": "Who's this?",
+        "options": [
+          "What can you see?",
+          "I can see a river.",
+          "Who's this?",
+          "I can see a rainbow."
+        ],
+        "correct": 2,
+        "explanation": "Câu vừa nghe là: “Who's this?”."
+      },
+      {
+        "id": "anh2-u14-p2-m1",
+        "type": "matching",
+        "question": "Ghép câu tiếng Anh ở Unit 14 với nghĩa/tình huống phù hợp:",
+        "pairs": [
+          {
+            "left": "Who's this?",
+            "right": "Hỏi đây là ai."
+          },
+          {
+            "left": "This is my sister.",
+            "right": "Giới thiệu thành viên gia đình."
+          },
+          {
+            "left": "This is my brother.",
+            "right": "Giới thiệu anh/em trai."
+          },
+          {
+            "left": "This is my brother.",
+            "right": "Đây là anh/em trai của tớ."
+          }
+        ],
+        "explanation": "Luyện đọc to từng câu tiếng Anh sau khi ghép xong để nhớ mẫu câu tự nhiên."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh2-u14-p2-ex1",
+        "type": "mcq",
+        "question": "Chọn từ đúng để hoàn thành câu: “This is my ______.” (Đây là anh/em trai của tớ.)",
+        "options": [
+          "backyard",
+          "key",
+          "brother",
+          "sail"
+        ],
+        "correct": 2,
+        "explanation": "Từ đúng là “brother” (anh / em trai). Câu hoàn chỉnh: This is my brother."
+      },
+      {
+        "id": "anh2-u14-p2-ex2",
+        "type": "mcq",
+        "question": "Chọn từ đúng để hoàn thành câu: “This is my ______.” (Đây là chị/em gái của tớ.)",
+        "options": [
+          "key",
+          "sail",
+          "sand",
+          "sister"
+        ],
+        "correct": 3,
+        "explanation": "Từ đúng là “sister” (chị / em gái). Câu hoàn chỉnh: This is my sister."
+      },
+      {
+        "id": "anh2-u14-p2-ex3",
+        "type": "mcq",
+        "question": "Chọn từ đúng để hoàn thành câu: “I love my ______.” (Tớ yêu bà của tớ.)",
+        "options": [
+          "grandmother",
+          "sail",
+          "sand",
+          "sea"
+        ],
+        "correct": 0,
+        "explanation": "Từ đúng là “grandmother” (bà nội / bà ngoại). Câu hoàn chỉnh: I love my grandmother."
+      },
+      {
+        "id": "anh2-u14-p2-ex4",
+        "type": "mcq",
+        "question": "Chọn từ đúng để hoàn thành câu: “She is my ______.” (Mẹ tớ đấy.)",
+        "options": [
+          "sand",
+          "mother",
+          "sea",
+          "sun"
+        ],
+        "correct": 1,
+        "explanation": "Từ đúng là “mother” (mẹ). Câu hoàn chỉnh: She is my mother."
+      },
+      {
+        "id": "anh2-u14-p2-ex5",
+        "type": "mcq",
+        "question": "Mẫu câu “Who's this?” dùng khi nào?",
+        "options": [
+          "Nói bạn nữ đang lái ô tô đồ chơi.",
+          "Nói một món đồ ở trên bàn (số ít).",
+          "Nói nhiều món đồ ở trên bàn (số nhiều).",
+          "Hỏi đây là ai."
+        ],
+        "correct": 3,
+        "explanation": "“Who's this?” (Hỏi đây là ai.). Ví dụ: Who's this?"
+      },
+      {
+        "id": "anh2-u14-p2-ex6",
+        "type": "mcq",
+        "question": "Mẫu câu “This is my sister.” dùng khi nào?",
+        "options": [
+          "Giới thiệu thành viên gia đình.",
+          "Nói một món đồ ở trên bàn (số ít).",
+          "Nói nhiều món đồ ở trên bàn (số nhiều).",
+          "Nói thích ăn nho."
+        ],
+        "correct": 0,
+        "explanation": "“This is my sister.” (Giới thiệu thành viên gia đình.). Ví dụ: This is my sister."
+      },
+      {
+        "id": "anh2-u14-p2-ex7",
+        "type": "sa",
+        "question_text": "Điền 1 từ còn thiếu (gợi ý: anh / em trai): “My ______ plays football with me.”",
+        "correct": "brother",
+        "explanation": "Đáp án đúng là “brother”."
+      }
+    ]
+  }
+}

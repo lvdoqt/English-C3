@@ -1,0 +1,185 @@
+{
+  "id": "anh1-unit-10-p4",
+  "name": "Part 4: Fun Practice & Mini-Check — At the zoo",
+  "content": {
+    "theory": {
+      "title": "Ôn tập nhanh & Trò chơi — Unit 10: At the zoo",
+      "sections": [
+        {
+          "heading": "1. Tóm tắt nhanh Unit 10: At the zoo",
+          "content": "<p><strong>Chữ cái &amp; Âm Phonics:</strong> Mm — /m/</p><p class='font-bold mt-3'>Từ vựng cần nhớ:</p><ul class='list-disc pl-6 space-y-1'><li><strong>mango</strong> /ˈmæŋɡəʊ/ — quả xoài</li><li><strong>monkey</strong> /ˈmʌŋki/ — con khỉ</li><li><strong>mother</strong> /ˈmʌðə(r)/ — mẹ</li><li><strong>mouse</strong> /maʊs/ — con chuột</li><li><strong>milk</strong> /mɪlk/ — sữa</li></ul><p class='font-bold mt-3'>Mẫu câu cần nhớ:</p><ul class='list-disc pl-6 space-y-1'><li><strong>That&#x27;s a [animal].</strong> → <em>That&#x27;s a monkey.</em> (Chỉ vào con vật ở xa một chút.)</li><li><strong>Look at the [thing/animal].</strong> → <em>Look at the mango.</em> (Mời bạn cùng nhìn.)</li><li><strong>That&#x27;s my mother.</strong> → <em>That&#x27;s my mother.</em> (Giới thiệu người thân.)</li></ul>"
+        },
+        {
+          "heading": "2. Trò chơi tự luyện cùng phụ huynh",
+          "content": "<div class='bg-emerald-50 dark:bg-emerald-900/20 border-l-4 border-emerald-500 p-5 rounded-xl'><p class='text-gray-800 dark:text-gray-200'>Cho bé xem tranh các con vật ở sở thú và hỏi &#x27;What&#x27;s that?&#x27; Bé chỉ tay xa một chút và nói &#x27;That&#x27;s a monkey / mouse!&#x27;</p></div>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề, âm chữ cái (Phonics) và mẫu câu của <strong>Global Success 1, Unit 10</strong> (At the zoo). Hội thoại, bài vè (Chant), câu ví dụ và bài tập được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý học cùng phụ huynh: Bấm nút loa 🔊 để bé nghe và nhắc lại chậm rãi theo giọng đọc trình duyệt, sau đó lưu từ vựng vào Sổ từ SRS bằng nút ★ để ôn tập hằng ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Ghép từ & Điền từ vui",
+    "exercises_heading": "Kiểm tra nhanh cuối Unit",
+    "practice": [
+      {
+        "id": "anh1-u10-p4-m1",
+        "type": "matching",
+        "question": "Ghép nhanh từ vựng Unit 10 với nghĩa tiếng Việt:",
+        "pairs": [
+          {
+            "left": "mango",
+            "right": "quả xoài"
+          },
+          {
+            "left": "monkey",
+            "right": "con khỉ"
+          },
+          {
+            "left": "mother",
+            "right": "mẹ"
+          },
+          {
+            "left": "mouse",
+            "right": "con chuột"
+          },
+          {
+            "left": "milk",
+            "right": "sữa"
+          }
+        ],
+        "explanation": "Tuyệt vời! Bé đã nhớ đủ từ vựng của cả bài học."
+      },
+      {
+        "id": "anh1-u10-p4-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Chọn từ thích hợp điền vào chỗ trống:",
+        "sentences": [
+          "I like sweet yellow {0}.",
+          "That's a funny {0}.",
+          "I love my {0}.",
+          "Look at the tiny {0}."
+        ],
+        "blanks": [
+          "mango",
+          "monkey",
+          "mother",
+          "mouse"
+        ],
+        "explanation": "Đáp án: mango, monkey, mother, mouse."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh1-u10-p4-ex1",
+        "type": "mcq",
+        "question": "Chọn nghĩa đúng của từ “mango”:",
+        "options": [
+          "con vịt",
+          "búp bê",
+          "quả xoài",
+          "thịt gà"
+        ],
+        "correct": 2,
+        "explanation": "mango: quả xoài."
+      },
+      {
+        "id": "anh1-u10-p4-ex2",
+        "type": "mcq",
+        "question": "Từ tiếng Anh nào có nghĩa là “con khỉ”?",
+        "options": [
+          "shop",
+          "mango",
+          "mother",
+          "monkey"
+        ],
+        "correct": 3,
+        "explanation": "“con khỉ” là “monkey”."
+      },
+      {
+        "id": "anh1-u10-p4-ex3",
+        "type": "mcq",
+        "question": "Chọn nghĩa đúng của từ “mother”:",
+        "options": [
+          "mẹ",
+          "thịt gà",
+          "khoai tây chiên",
+          "cá / món cá"
+        ],
+        "correct": 0,
+        "explanation": "mother: mẹ."
+      },
+      {
+        "id": "anh1-u10-p4-ex4",
+        "type": "mcq",
+        "question": "Từ tiếng Anh nào có nghĩa là “con chuột”?",
+        "options": [
+          "monkey",
+          "mouse",
+          "mother",
+          "bus"
+        ],
+        "correct": 1,
+        "explanation": "“con chuột” là “mouse”."
+      },
+      {
+        "id": "anh1-u10-p4-ex5",
+        "type": "matching",
+        "question": "Nối từ tiếng Anh với nghĩa tiếng Việt đúng:",
+        "pairs": [
+          {
+            "left": "mango",
+            "right": "quả xoài"
+          },
+          {
+            "left": "monkey",
+            "right": "con khỉ"
+          },
+          {
+            "left": "mother",
+            "right": "mẹ"
+          },
+          {
+            "left": "mouse",
+            "right": "con chuột"
+          }
+        ],
+        "explanation": "Ôn tập lại cặp từ sai (nếu có) ở Part 1."
+      },
+      {
+        "id": "anh1-u10-p4-ex6",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Chọn/kéo từ đúng vào từng câu ngắn:",
+        "sentences": [
+          "I like sweet yellow {0}.",
+          "That's a funny {0}.",
+          "I love my {0}.",
+          "Look at the tiny {0}."
+        ],
+        "blanks": [
+          "mango",
+          "monkey",
+          "mother",
+          "mouse"
+        ],
+        "explanation": "Từ điền lần lượt là: mango, monkey, mother, mouse."
+      },
+      {
+        "id": "anh1-u10-p4-ex7",
+        "type": "sa",
+        "question_text": "Viết lại từ tiếng Anh có nghĩa là “quả xoài” (gợi ý chữ cái đầu: m...):",
+        "correct": "mango",
+        "explanation": "Đáp án đúng là “mango” (quả xoài)."
+      },
+      {
+        "id": "anh1-u10-p4-ex8",
+        "type": "sa",
+        "question_text": "Viết lại từ tiếng Anh có nghĩa là “con khỉ” (gợi ý chữ cái đầu: m...):",
+        "correct": "monkey",
+        "explanation": "Đáp án đúng là “monkey” (con khỉ)."
+      }
+    ]
+  }
+}

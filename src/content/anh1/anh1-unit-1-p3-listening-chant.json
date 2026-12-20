@@ -1,0 +1,182 @@
+{
+  "id": "anh1-unit-1-p3",
+  "name": "Part 3: Listening & Chant — In the school playground",
+  "content": {
+    "theory": {
+      "title": "Nghe hiểu & Bài vè (Chant) — Unit 1: In the school playground",
+      "sections": [
+        {
+          "heading": "1. Chant — Bài vè nhịp điệu Unit 1",
+          "content": "<div class='bg-amber-50 dark:bg-amber-900/20 border-l-4 border-amber-500 p-5 rounded-xl'><div class='whitespace-pre-line text-base font-medium leading-relaxed text-amber-950 dark:text-amber-100'>B, b, ball! Bounce the ball!\nB, b, bike! Ride the bike!\nB, b, book! Read the book!\nHi, I&#x27;m Bill, in the playground!\nBag and book, ball and bike!\nPlay together, we all like!</div></div>"
+        },
+        {
+          "heading": "2. Listening Script — Câu luyện nghe ngắn",
+          "content": "<ol class='list-decimal pl-6 space-y-2'><li>Hi, I&#x27;m Bill.</li><li>I have a red ball.</li><li>I have a new bike.</li><li>My book is in my bag.</li></ol>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề, âm chữ cái (Phonics) và mẫu câu của <strong>Global Success 1, Unit 1</strong> (In the school playground). Hội thoại, bài vè (Chant), câu ví dụ và bài tập được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý học cùng phụ huynh: Bấm nút loa 🔊 để bé nghe và nhắc lại chậm rãi theo giọng đọc trình duyệt, sau đó lưu từ vựng vào Sổ từ SRS bằng nút ★ để ôn tập hằng ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Đọc Chant & Nghe chọn từ",
+    "exercises_heading": "Bài tập Nghe & Nhịp điệu",
+    "practice": [
+      {
+        "id": "anh1-u1-p3-read1",
+        "type": "reading",
+        "title": "Chant Unit 1: In the school playground",
+        "text": "B, b, ball! Bounce the ball!\nB, b, bike! Ride the bike!\nB, b, book! Read the book!\nHi, I'm Bill, in the playground!\nBag and book, ball and bike!\nPlay together, we all like!"
+      },
+      {
+        "id": "anh1-u1-p3-au1",
+        "type": "audio",
+        "question": "Bấm loa nghe kỹ và chọn đúng từ bạn nghe được (câu 1):",
+        "term": "ball",
+        "options": [
+          "cap",
+          "ball",
+          "apple",
+          "can"
+        ],
+        "correct": 1,
+        "explanation": "Từ đúng là “ball” (quả bóng)."
+      },
+      {
+        "id": "anh1-u1-p3-au2",
+        "type": "audio",
+        "question": "Bấm loa nghe kỹ và chọn đúng từ bạn nghe được (câu 2):",
+        "term": "bike",
+        "options": [
+          "apple",
+          "can",
+          "bike",
+          "hat"
+        ],
+        "correct": 2,
+        "explanation": "Từ đúng là “bike” (xe đạp)."
+      },
+      {
+        "id": "anh1-u1-p3-au3",
+        "type": "audio",
+        "question": "Bấm loa nghe kỹ và chọn đúng từ bạn nghe được (câu 3):",
+        "term": "book",
+        "options": [
+          "can",
+          "hat",
+          "ant",
+          "book"
+        ],
+        "correct": 3,
+        "explanation": "Từ đúng là “book” (quyển sách)."
+      },
+      {
+        "id": "anh1-u1-p3-m1",
+        "type": "matching",
+        "question": "Ghép từ trong bài Chant với nghĩa tiếng Việt:",
+        "pairs": [
+          {
+            "left": "ball",
+            "right": "quả bóng"
+          },
+          {
+            "left": "bike",
+            "right": "xe đạp"
+          },
+          {
+            "left": "book",
+            "right": "quyển sách"
+          },
+          {
+            "left": "bag",
+            "right": "cái cặp / túi"
+          }
+        ],
+        "explanation": "Ôn lại từ vựng ngay sau khi nghe Chant sẽ giúp bé nhớ lâu hơn."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh1-u1-p3-ex1",
+        "type": "mcq",
+        "question": "Trong câu nghe số 1 (“Hi, I'm ______.”), từ nào phù hợp nhất?",
+        "options": [
+          "dog",
+          "door",
+          "Bill",
+          "duck"
+        ],
+        "correct": 2,
+        "explanation": "Câu đầy đủ trong bài nghe là: “Hi, I'm Bill.”."
+      },
+      {
+        "id": "anh1-u1-p3-ex2",
+        "type": "mcq",
+        "question": "Trong câu nghe số 2 (“I have a red ______.”), từ nào phù hợp nhất?",
+        "options": [
+          "door",
+          "duck",
+          "doll",
+          "ball"
+        ],
+        "correct": 3,
+        "explanation": "Câu đầy đủ trong bài nghe là: “I have a red ball.”."
+      },
+      {
+        "id": "anh1-u1-p3-ex3",
+        "type": "mcq",
+        "question": "Trong câu nghe số 3 (“I have a new ______.”), từ nào phù hợp nhất?",
+        "options": [
+          "bike",
+          "duck",
+          "doll",
+          "chicken"
+        ],
+        "correct": 0,
+        "explanation": "Câu đầy đủ trong bài nghe là: “I have a new bike.”."
+      },
+      {
+        "id": "anh1-u1-p3-ex4",
+        "type": "mcq",
+        "question": "Chủ đề của bài Chant ở Unit 1 là gì?",
+        "options": [
+          "At the street market",
+          "In the school playground",
+          "In the bedroom",
+          "At the fish and chip shop"
+        ],
+        "correct": 1,
+        "explanation": "Unit 1 có chủ đề: In the school playground (Ở sân chơi trường học)."
+      },
+      {
+        "id": "anh1-u1-p3-ex5",
+        "type": "mcq",
+        "question": "Âm Phonics trọng tâm trong bài Chant của Unit 1 (chữ Bb) là âm nào?",
+        "options": [
+          "/æ/",
+          "/d/",
+          "/b/",
+          "/ɪ/"
+        ],
+        "correct": 2,
+        "explanation": "Chữ Bb trong Unit 1 luyện âm /b/."
+      },
+      {
+        "id": "anh1-u1-p3-ex6",
+        "type": "msq",
+        "question_text": "Chọn Đúng hoặc Sai: Những từ sau có thuộc bài học Unit 1 (In the school playground) không?",
+        "options": [
+          "ball",
+          "car",
+          "bike",
+          "cap"
+        ],
+        "correct": [
+          0,
+          2
+        ],
+        "explanation": "Đúng: ball, bike. Sai: car, cap."
+      }
+    ]
+  }
+}

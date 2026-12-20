@@ -1,0 +1,156 @@
+{
+  "id": "anh2-unit-13-p2",
+  "name": "Part 2: Sentence Patterns & Speaking — In the maths class",
+  "content": {
+    "theory": {
+      "title": "Mẫu câu & Luyện nói — Unit 13: In the maths class",
+      "sections": [
+        {
+          "heading": "1. Mẫu câu trọng tâm (Sentence Patterns) — Unit 13",
+          "content": "<div class='grid grid-cols-1 md:grid-cols-3 gap-4'><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200 text-base'>What number is it?</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Hỏi đây là số mấy.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>What number is it?</em></p></div><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200 text-base'>It&#x27;s fourteen.</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Trả lời số đếm.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>It&#x27;s fourteen.</em></p></div><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200 text-base'>Count from eleven to fifteen.</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Luyện đếm từ 11 đến 15.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>Count from eleven to fifteen.</em></p></div></div>"
+        },
+        {
+          "heading": "2. Model Sentences — Câu mẫu luyện nói",
+          "content": "<ul class='list-disc pl-6 space-y-2 text-base font-medium'><li>What number is it?</li><li>It&#x27;s fourteen.</li><li>Count from eleven to fifteen.</li><li>I can count to eleven.</li></ul>"
+        },
+        {
+          "heading": "3. Dialogue — Hội thoại ngắn",
+          "content": "<div class='bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl p-5 space-y-2'><p><strong class='text-sky-700 dark:text-sky-300'>Teacher:</strong> Welcome to the maths class!</p><p><strong class='text-sky-700 dark:text-sky-300'>Ben:</strong> What number is it?</p><p><strong class='text-sky-700 dark:text-sky-300'>Teacher:</strong> It&#x27;s eleven.</p><p><strong class='text-sky-700 dark:text-sky-300'>Ben:</strong> And this one?</p><p><strong class='text-sky-700 dark:text-sky-300'>Teacher:</strong> It&#x27;s thirteen. Next is fourteen.</p><p><strong class='text-sky-700 dark:text-sky-300'>Ben:</strong> And fifteen comes after fourteen!</p></div>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề, âm chữ cái (Phonics) và mẫu câu của <strong>Global Success 2, Unit 13</strong> (In the maths class). Hội thoại, bài vè (Chant), câu ví dụ và bài tập được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý học cùng phụ huynh: Bấm nút loa 🔊 để bé nghe và nhắc lại chậm rãi theo giọng đọc trình duyệt, sau đó lưu từ vựng vào Sổ từ SRS bằng nút ★ để ôn tập hằng ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Nghe mẫu câu & Ghép nghĩa",
+    "exercises_heading": "Bài tập Mẫu câu",
+    "practice": [
+      {
+        "id": "anh2-u13-p2-au1",
+        "type": "audio",
+        "question": "Nghe câu mẫu và chọn câu đúng nhất:",
+        "term": "What number is it?",
+        "options": [
+          "She is playing with a kitten.",
+          "What number is it?",
+          "Let's look at the sea!",
+          "I can see the sail."
+        ],
+        "correct": 1,
+        "explanation": "Câu vừa nghe là: “What number is it?”."
+      },
+      {
+        "id": "anh2-u13-p2-m1",
+        "type": "matching",
+        "question": "Ghép câu tiếng Anh ở Unit 13 với nghĩa/tình huống phù hợp:",
+        "pairs": [
+          {
+            "left": "What number is it?",
+            "right": "Hỏi đây là số mấy."
+          },
+          {
+            "left": "It's fourteen.",
+            "right": "Trả lời số đếm."
+          },
+          {
+            "left": "Count from eleven to fifteen.",
+            "right": "Luyện đếm từ 11 đến 15."
+          },
+          {
+            "left": "I can count to eleven.",
+            "right": "Tớ có thể đếm đến 11."
+          }
+        ],
+        "explanation": "Luyện đọc to từng câu tiếng Anh sau khi ghép xong để nhớ mẫu câu tự nhiên."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh2-u13-p2-ex1",
+        "type": "mcq",
+        "question": "Chọn từ đúng để hoàn thành câu: “I can count to ______.” (Tớ có thể đếm đến 11.)",
+        "options": [
+          "popcorn",
+          "eleven",
+          "party",
+          "plate"
+        ],
+        "correct": 1,
+        "explanation": "Từ đúng là “eleven” (số 11). Câu hoàn chỉnh: I can count to eleven."
+      },
+      {
+        "id": "anh2-u13-p2-ex2",
+        "type": "mcq",
+        "question": "Chọn từ đúng để hoàn thành câu: “What number is it? It's ______.” (Số mấy vậy? Số 13.)",
+        "options": [
+          "party",
+          "plate",
+          "thirteen",
+          "bike"
+        ],
+        "correct": 2,
+        "explanation": "Từ đúng là “thirteen” (số 13). Câu hoàn chỉnh: What number is it? It's thirteen."
+      },
+      {
+        "id": "anh2-u13-p2-ex3",
+        "type": "mcq",
+        "question": "Chọn từ đúng để hoàn thành câu: “It's ______.” (Đó là số 14.)",
+        "options": [
+          "plate",
+          "bike",
+          "kite",
+          "fourteen"
+        ],
+        "correct": 3,
+        "explanation": "Từ đúng là “fourteen” (số 14). Câu hoàn chỉnh: It's fourteen."
+      },
+      {
+        "id": "anh2-u13-p2-ex4",
+        "type": "mcq",
+        "question": "Chọn từ đúng để hoàn thành câu: “There are ______ books.” (Có 15 quyển sách.)",
+        "options": [
+          "fifteen",
+          "bike",
+          "kite",
+          "kitten"
+        ],
+        "correct": 0,
+        "explanation": "Từ đúng là “fifteen” (số 15). Câu hoàn chỉnh: There are fifteen books."
+      },
+      {
+        "id": "anh2-u13-p2-ex5",
+        "type": "mcq",
+        "question": "Mẫu câu “What number is it?” dùng khi nào?",
+        "options": [
+          "Trả lời chưa thể làm được.",
+          "Hỏi bạn muốn mua/ăn gì.",
+          "Hỏi đây là số mấy.",
+          "Trả lời thứ mình muốn."
+        ],
+        "correct": 2,
+        "explanation": "“What number is it?” (Hỏi đây là số mấy.). Ví dụ: What number is it?"
+      },
+      {
+        "id": "anh2-u13-p2-ex6",
+        "type": "mcq",
+        "question": "Mẫu câu “It's fourteen.” dùng khi nào?",
+        "options": [
+          "Hỏi bạn muốn mua/ăn gì.",
+          "Trả lời thứ mình muốn.",
+          "Nói muốn đồ chơi nào.",
+          "Trả lời số đếm."
+        ],
+        "correct": 3,
+        "explanation": "“It's fourteen.” (Trả lời số đếm.). Ví dụ: It's fourteen."
+      },
+      {
+        "id": "anh2-u13-p2-ex7",
+        "type": "sa",
+        "question_text": "Điền 1 từ còn thiếu (gợi ý: số 11): “Ten plus one is ______.”",
+        "correct": "eleven",
+        "explanation": "Đáp án đúng là “eleven”."
+      }
+    ]
+  }
+}

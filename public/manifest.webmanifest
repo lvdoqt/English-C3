@@ -1,0 +1,19 @@
+{
+  "name": "Học Tiếng Anh — Global Success (Lớp 1–12)",
+  "short_name": "Tiếng Anh GS",
+  "description": "Nền tảng học Tiếng Anh Global Success lớp 1–12: Từ vựng SRS, Luyện nghe/nói, Writing Workshop và đề thi bấm giờ.",
+  "start_url": "/anh/",
+  "scope": "/anh/",
+  "display": "standalone",
+  "background_color": "#f8faff",
+  "theme_color": "#4f46e5",
+  "lang": "vi",
+  "icons": [
+    {
+      "src": "/anh/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

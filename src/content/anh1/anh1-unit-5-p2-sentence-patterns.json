@@ -1,0 +1,156 @@
+{
+  "id": "anh1-unit-5-p2",
+  "name": "Part 2: Sentence Patterns & Speaking — At the fish and chip shop",
+  "content": {
+    "theory": {
+      "title": "Mẫu câu & Luyện nói — Unit 5: At the fish and chip shop",
+      "sections": [
+        {
+          "heading": "1. Mẫu câu trọng tâm (Sentence Patterns) — Unit 5",
+          "content": "<div class='grid grid-cols-1 md:grid-cols-3 gap-4'><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200 text-base'>I like [food/drink].</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Nói món ăn hoặc thức uống yêu thích.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>I like fish.</em></p></div><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200 text-base'>I like milk.</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Nói mình thích uống sữa.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>I like milk.</em></p></div><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200 text-base'>Do you like chips?</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Hỏi bạn có thích khoai tây chiên không.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>Do you like chips?</em></p></div></div>"
+        },
+        {
+          "heading": "2. Model Sentences — Câu mẫu luyện nói",
+          "content": "<ul class='list-disc pl-6 space-y-2 text-base font-medium'><li>I like fish.</li><li>I like milk.</li><li>Do you like chips?</li><li>I like chicken.</li></ul>"
+        },
+        {
+          "heading": "3. Dialogue — Hội thoại ngắn",
+          "content": "<div class='bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl p-5 space-y-2'><p><strong class='text-sky-700 dark:text-sky-300'>Minh:</strong> We are at the fish and chip shop!</p><p><strong class='text-sky-700 dark:text-sky-300'>Linh:</strong> Yum! I like fish.</p><p><strong class='text-sky-700 dark:text-sky-300'>Minh:</strong> I like chicken and chips.</p><p><strong class='text-sky-700 dark:text-sky-300'>Linh:</strong> Do you like milk?</p><p><strong class='text-sky-700 dark:text-sky-300'>Minh:</strong> Yes, I like milk too.</p><p><strong class='text-sky-700 dark:text-sky-300'>Linh:</strong> Let&#x27;s eat together!</p></div>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề, âm chữ cái (Phonics) và mẫu câu của <strong>Global Success 1, Unit 5</strong> (At the fish and chip shop). Hội thoại, bài vè (Chant), câu ví dụ và bài tập được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý học cùng phụ huynh: Bấm nút loa 🔊 để bé nghe và nhắc lại chậm rãi theo giọng đọc trình duyệt, sau đó lưu từ vựng vào Sổ từ SRS bằng nút ★ để ôn tập hằng ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Nghe mẫu câu & Ghép nghĩa",
+    "exercises_heading": "Bài tập Mẫu câu",
+    "practice": [
+      {
+        "id": "anh1-u5-p2-au1",
+        "type": "audio",
+        "question": "Nghe câu mẫu và chọn câu đúng nhất:",
+        "term": "I like fish.",
+        "options": [
+          "Touch your head.",
+          "I like fish.",
+          "Look at the horse.",
+          "Wash your hands."
+        ],
+        "correct": 1,
+        "explanation": "Câu vừa nghe là: “I like fish.”."
+      },
+      {
+        "id": "anh1-u5-p2-m1",
+        "type": "matching",
+        "question": "Ghép câu tiếng Anh ở Unit 5 với nghĩa/tình huống phù hợp:",
+        "pairs": [
+          {
+            "left": "I like fish.",
+            "right": "Nói món ăn hoặc thức uống yêu thích."
+          },
+          {
+            "left": "I like milk.",
+            "right": "Nói mình thích uống sữa."
+          },
+          {
+            "left": "Do you like chips?",
+            "right": "Hỏi bạn có thích khoai tây chiên không."
+          },
+          {
+            "left": "I like chicken.",
+            "right": "Tớ thích thịt gà."
+          }
+        ],
+        "explanation": "Luyện đọc to từng câu tiếng Anh sau khi ghép xong để nhớ mẫu câu tự nhiên."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh1-u5-p2-ex1",
+        "type": "mcq",
+        "question": "Chọn từ đúng để hoàn thành câu: “I like ______.” (Tớ thích thịt gà.)",
+        "options": [
+          "goat",
+          "chicken",
+          "green",
+          "hair"
+        ],
+        "correct": 1,
+        "explanation": "Từ đúng là “chicken” (thịt gà). Câu hoàn chỉnh: I like chicken."
+      },
+      {
+        "id": "anh1-u5-p2-ex2",
+        "type": "mcq",
+        "question": "Chọn từ đúng để hoàn thành câu: “These ______ are hot.” (Món khoai tây chiên này nóng.)",
+        "options": [
+          "green",
+          "hair",
+          "chips",
+          "hand"
+        ],
+        "correct": 2,
+        "explanation": "Từ đúng là “chips” (khoai tây chiên). Câu hoàn chỉnh: These chips are hot."
+      },
+      {
+        "id": "anh1-u5-p2-ex3",
+        "type": "mcq",
+        "question": "Chọn từ đúng để hoàn thành câu: “I like ______ and chips.” (Tớ thích cá và khoai tây chiên.)",
+        "options": [
+          "hair",
+          "hand",
+          "head",
+          "fish"
+        ],
+        "correct": 3,
+        "explanation": "Từ đúng là “fish” (cá / món cá). Câu hoàn chỉnh: I like fish and chips."
+      },
+      {
+        "id": "anh1-u5-p2-ex4",
+        "type": "mcq",
+        "question": "Chọn từ đúng để hoàn thành câu: “I drink ______ every day.” (Tớ uống sữa mỗi ngày.)",
+        "options": [
+          "milk",
+          "hand",
+          "head",
+          "horse"
+        ],
+        "correct": 0,
+        "explanation": "Từ đúng là “milk” (sữa). Câu hoàn chỉnh: I drink milk every day."
+      },
+      {
+        "id": "anh1-u5-p2-ex5",
+        "type": "mcq",
+        "question": "Mẫu câu “I like fish.” dùng khi nào?",
+        "options": [
+          "Trả lời số lượng mình thấy.",
+          "Nói ai đó đang rửa đồ.",
+          "Nói món ăn hoặc thức uống yêu thích.",
+          "Chào hỏi và giới thiệu tên của mình."
+        ],
+        "correct": 2,
+        "explanation": "“I like [food/drink].” (Nói món ăn hoặc thức uống yêu thích.). Ví dụ: I like fish."
+      },
+      {
+        "id": "anh1-u5-p2-ex6",
+        "type": "mcq",
+        "question": "Mẫu câu “I like milk.” dùng khi nào?",
+        "options": [
+          "Nói ai đó đang rửa đồ.",
+          "Chào hỏi và giới thiệu tên của mình.",
+          "Chào tạm biệt bạn bè.",
+          "Nói mình thích uống sữa."
+        ],
+        "correct": 3,
+        "explanation": "“I like milk.” (Nói mình thích uống sữa.). Ví dụ: I like milk."
+      },
+      {
+        "id": "anh1-u5-p2-ex7",
+        "type": "sa",
+        "question_text": "Điền 1 từ còn thiếu (gợi ý: thịt gà): “I like fried ______.”",
+        "correct": "chicken",
+        "explanation": "Đáp án đúng là “chicken”."
+      }
+    ]
+  }
+}

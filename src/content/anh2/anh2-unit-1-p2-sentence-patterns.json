@@ -1,0 +1,156 @@
+{
+  "id": "anh2-unit-1-p2",
+  "name": "Part 2: Sentence Patterns & Speaking — At my birthday party",
+  "content": {
+    "theory": {
+      "title": "Mẫu câu & Luyện nói — Unit 1: At my birthday party",
+      "sections": [
+        {
+          "heading": "1. Mẫu câu trọng tâm (Sentence Patterns) — Unit 1",
+          "content": "<div class='grid grid-cols-1 md:grid-cols-3 gap-4'><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200 text-base'>The popcorn is yummy.</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Khen món ăn ngon.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>The popcorn is yummy.</em></p></div><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200 text-base'>The pizza is yummy.</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Nói bánh pizza ngon.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>The pizza is yummy.</em></p></div><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200 text-base'>Happy birthday to you!</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Chúc mừng sinh nhật bạn.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>Happy birthday to you!</em></p></div></div>"
+        },
+        {
+          "heading": "2. Model Sentences — Câu mẫu luyện nói",
+          "content": "<ul class='list-disc pl-6 space-y-2 text-base font-medium'><li>The popcorn is yummy.</li><li>The pizza is yummy.</li><li>Happy birthday to you!</li><li>The pasta is yummy.</li></ul>"
+        },
+        {
+          "heading": "3. Dialogue — Hội thoại ngắn",
+          "content": "<div class='bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl p-5 space-y-2'><p><strong class='text-sky-700 dark:text-sky-300'>Nam:</strong> Happy birthday, Mai!</p><p><strong class='text-sky-700 dark:text-sky-300'>Mai:</strong> Thank you! Welcome to my party.</p><p><strong class='text-sky-700 dark:text-sky-300'>Nam:</strong> Mmm! The pizza is yummy.</p><p><strong class='text-sky-700 dark:text-sky-300'>Mai:</strong> Do you like popcorn?</p><p><strong class='text-sky-700 dark:text-sky-300'>Nam:</strong> Yes! The popcorn is yummy too.</p><p><strong class='text-sky-700 dark:text-sky-300'>Mai:</strong> Have some pasta on your plate!</p></div>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề, âm chữ cái (Phonics) và mẫu câu của <strong>Global Success 2, Unit 1</strong> (At my birthday party). Hội thoại, bài vè (Chant), câu ví dụ và bài tập được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý học cùng phụ huynh: Bấm nút loa 🔊 để bé nghe và nhắc lại chậm rãi theo giọng đọc trình duyệt, sau đó lưu từ vựng vào Sổ từ SRS bằng nút ★ để ôn tập hằng ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Nghe mẫu câu & Ghép nghĩa",
+    "exercises_heading": "Bài tập Mẫu câu",
+    "practice": [
+      {
+        "id": "anh2-u1-p2-au1",
+        "type": "audio",
+        "question": "Nghe câu mẫu và chọn câu đúng nhất:",
+        "term": "The popcorn is yummy.",
+        "options": [
+          "She is playing with a kitten.",
+          "The popcorn is yummy.",
+          "Let's look at the sea!",
+          "I can see the sail."
+        ],
+        "correct": 1,
+        "explanation": "Câu vừa nghe là: “The popcorn is yummy.”."
+      },
+      {
+        "id": "anh2-u1-p2-m1",
+        "type": "matching",
+        "question": "Ghép câu tiếng Anh ở Unit 1 với nghĩa/tình huống phù hợp:",
+        "pairs": [
+          {
+            "left": "The popcorn is yummy.",
+            "right": "Khen món ăn ngon."
+          },
+          {
+            "left": "The pizza is yummy.",
+            "right": "Nói bánh pizza ngon."
+          },
+          {
+            "left": "Happy birthday to you!",
+            "right": "Chúc mừng sinh nhật bạn."
+          },
+          {
+            "left": "The pasta is yummy.",
+            "right": "Món mì ống rất ngon."
+          }
+        ],
+        "explanation": "Luyện đọc to từng câu tiếng Anh sau khi ghép xong để nhớ mẫu câu tự nhiên."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh2-u1-p2-ex1",
+        "type": "mcq",
+        "question": "Chọn từ đúng để hoàn thành câu: “The ______ is yummy.” (Món mì ống rất ngon.)",
+        "options": [
+          "kitten",
+          "pasta",
+          "backyard",
+          "key"
+        ],
+        "correct": 1,
+        "explanation": "Từ đúng là “pasta” (mì ống). Câu hoàn chỉnh: The pasta is yummy."
+      },
+      {
+        "id": "anh2-u1-p2-ex2",
+        "type": "mcq",
+        "question": "Chọn từ đúng để hoàn thành câu: “The ______ is yummy.” (Món bánh pizza rất ngon.)",
+        "options": [
+          "backyard",
+          "key",
+          "pizza",
+          "sail"
+        ],
+        "correct": 2,
+        "explanation": "Từ đúng là “pizza” (bánh pizza). Câu hoàn chỉnh: The pizza is yummy."
+      },
+      {
+        "id": "anh2-u1-p2-ex3",
+        "type": "mcq",
+        "question": "Chọn từ đúng để hoàn thành câu: “I like sweet ______.” (Tớ thích bắp rang bơ ngọt.)",
+        "options": [
+          "key",
+          "sail",
+          "sand",
+          "popcorn"
+        ],
+        "correct": 3,
+        "explanation": "Từ đúng là “popcorn” (bắp rang bơ). Câu hoàn chỉnh: I like sweet popcorn."
+      },
+      {
+        "id": "anh2-u1-p2-ex4",
+        "type": "mcq",
+        "question": "Chọn từ đúng để hoàn thành câu: “Welcome to my ______!” (Chào mừng đến bữa tiệc của tớ!)",
+        "options": [
+          "party",
+          "sail",
+          "sand",
+          "sea"
+        ],
+        "correct": 0,
+        "explanation": "Từ đúng là “party” (bữa tiệc). Câu hoàn chỉnh: Welcome to my party!"
+      },
+      {
+        "id": "anh2-u1-p2-ex5",
+        "type": "mcq",
+        "question": "Mẫu câu “The popcorn is yummy.” dùng khi nào?",
+        "options": [
+          "Trả lời thứ mình nhìn thấy.",
+          "Khoe mình thấy cầu vồng.",
+          "Khen món ăn ngon.",
+          "Nói bạn nam đang trả lời câu hỏi."
+        ],
+        "correct": 2,
+        "explanation": "“The popcorn is yummy.” (Khen món ăn ngon.). Ví dụ: The popcorn is yummy."
+      },
+      {
+        "id": "anh2-u1-p2-ex6",
+        "type": "mcq",
+        "question": "Mẫu câu “The pizza is yummy.” dùng khi nào?",
+        "options": [
+          "Khoe mình thấy cầu vồng.",
+          "Nói bạn nam đang trả lời câu hỏi.",
+          "Nói bạn nữ đang tô màu hình vuông.",
+          "Nói bánh pizza ngon."
+        ],
+        "correct": 3,
+        "explanation": "“The pizza is yummy.” (Nói bánh pizza ngon.). Ví dụ: The pizza is yummy."
+      },
+      {
+        "id": "anh2-u1-p2-ex7",
+        "type": "sa",
+        "question_text": "Điền 1 từ còn thiếu (gợi ý: mì ống): “The warm ______ is yummy.”",
+        "correct": "pasta",
+        "explanation": "Đáp án đúng là “pasta”."
+      }
+    ]
+  }
+}

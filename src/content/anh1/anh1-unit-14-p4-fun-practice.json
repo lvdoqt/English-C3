@@ -1,0 +1,185 @@
+{
+  "id": "anh1-unit-14-p4",
+  "name": "Part 4: Fun Practice & Mini-Check — In the toy shop",
+  "content": {
+    "theory": {
+      "title": "Ôn tập nhanh & Trò chơi — Unit 14: In the toy shop",
+      "sections": [
+        {
+          "heading": "1. Tóm tắt nhanh Unit 14: In the toy shop",
+          "content": "<p><strong>Chữ cái &amp; Âm Phonics:</strong> Tt — /t/</p><p class='font-bold mt-3'>Từ vựng cần nhớ:</p><ul class='list-disc pl-6 space-y-1'><li><strong>teddy bear</strong> /ˈtedi beə(r)/ — gấu bông</li><li><strong>tiger</strong> /ˈtaɪɡə(r)/ — con hổ</li><li><strong>top</strong> /tɒp/ — con quay</li><li><strong>turtle</strong> /ˈtɜːtl/ — con rùa</li><li><strong>toy</strong> /tɔɪ/ — đồ chơi</li></ul><p class='font-bold mt-3'>Mẫu câu cần nhớ:</p><ul class='list-disc pl-6 space-y-1'><li><strong>I can see a [toy/animal].</strong> → <em>I can see a tiger.</em> (Nói mình nhìn thấy món đồ chơi gì.)</li><li><strong>I can see a teddy bear.</strong> → <em>I can see a teddy bear.</em> (Nói thấy gấu bông.)</li><li><strong>It&#x27;s a green turtle.</strong> → <em>It&#x27;s a green turtle.</em> (Mô tả đồ chơi kèm màu sắc.)</li></ul>"
+        },
+        {
+          "heading": "2. Trò chơi tự luyện cùng phụ huynh",
+          "content": "<div class='bg-emerald-50 dark:bg-emerald-900/20 border-l-4 border-emerald-500 p-5 rounded-xl'><p class='text-gray-800 dark:text-gray-200'>Chơi trò &#x27;I Spy&#x27; với đồ chơi ở nhà: &#x27;I can see a teddy bear!&#x27; — bé chạy lại tìm và cầm món đồ chơi đó lên.</p></div>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề, âm chữ cái (Phonics) và mẫu câu của <strong>Global Success 1, Unit 14</strong> (In the toy shop). Hội thoại, bài vè (Chant), câu ví dụ và bài tập được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý học cùng phụ huynh: Bấm nút loa 🔊 để bé nghe và nhắc lại chậm rãi theo giọng đọc trình duyệt, sau đó lưu từ vựng vào Sổ từ SRS bằng nút ★ để ôn tập hằng ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Ghép từ & Điền từ vui",
+    "exercises_heading": "Kiểm tra nhanh cuối Unit",
+    "practice": [
+      {
+        "id": "anh1-u14-p4-m1",
+        "type": "matching",
+        "question": "Ghép nhanh từ vựng Unit 14 với nghĩa tiếng Việt:",
+        "pairs": [
+          {
+            "left": "teddy bear",
+            "right": "gấu bông"
+          },
+          {
+            "left": "tiger",
+            "right": "con hổ"
+          },
+          {
+            "left": "top",
+            "right": "con quay"
+          },
+          {
+            "left": "turtle",
+            "right": "con rùa"
+          },
+          {
+            "left": "toy",
+            "right": "đồ chơi"
+          }
+        ],
+        "explanation": "Tuyệt vời! Bé đã nhớ đủ từ vựng của cả bài học."
+      },
+      {
+        "id": "anh1-u14-p4-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Chọn từ thích hợp điền vào chỗ trống:",
+        "sentences": [
+          "I hug my soft {0}.",
+          "I can see a toy {0}.",
+          "Watch the spinning {0}.",
+          "A green {0} walks slowly."
+        ],
+        "blanks": [
+          "teddy bear",
+          "tiger",
+          "top",
+          "turtle"
+        ],
+        "explanation": "Đáp án: teddy bear, tiger, top, turtle."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh1-u14-p4-ex1",
+        "type": "mcq",
+        "question": "Chọn nghĩa đúng của từ “teddy bear”:",
+        "options": [
+          "quả táo",
+          "cái túi",
+          "gấu bông",
+          "cái lon / hộp"
+        ],
+        "correct": 2,
+        "explanation": "teddy bear: gấu bông."
+      },
+      {
+        "id": "anh1-u14-p4-ex2",
+        "type": "mcq",
+        "question": "Từ tiếng Anh nào có nghĩa là “con hổ”?",
+        "options": [
+          "mango",
+          "monkey",
+          "mother",
+          "tiger"
+        ],
+        "correct": 3,
+        "explanation": "“con hổ” là “tiger”."
+      },
+      {
+        "id": "anh1-u14-p4-ex3",
+        "type": "mcq",
+        "question": "Chọn nghĩa đúng của từ “top”:",
+        "options": [
+          "con quay",
+          "cái lon / hộp",
+          "cái mũ",
+          "con kiến"
+        ],
+        "correct": 0,
+        "explanation": "top: con quay."
+      },
+      {
+        "id": "anh1-u14-p4-ex4",
+        "type": "mcq",
+        "question": "Từ tiếng Anh nào có nghĩa là “con rùa”?",
+        "options": [
+          "mother",
+          "turtle",
+          "mouse",
+          "bus"
+        ],
+        "correct": 1,
+        "explanation": "“con rùa” là “turtle”."
+      },
+      {
+        "id": "anh1-u14-p4-ex5",
+        "type": "matching",
+        "question": "Nối từ tiếng Anh với nghĩa tiếng Việt đúng:",
+        "pairs": [
+          {
+            "left": "teddy bear",
+            "right": "gấu bông"
+          },
+          {
+            "left": "tiger",
+            "right": "con hổ"
+          },
+          {
+            "left": "top",
+            "right": "con quay"
+          },
+          {
+            "left": "turtle",
+            "right": "con rùa"
+          }
+        ],
+        "explanation": "Ôn tập lại cặp từ sai (nếu có) ở Part 1."
+      },
+      {
+        "id": "anh1-u14-p4-ex6",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Chọn/kéo từ đúng vào từng câu ngắn:",
+        "sentences": [
+          "I hug my soft {0}.",
+          "I can see a toy {0}.",
+          "Watch the spinning {0}.",
+          "A green {0} walks slowly."
+        ],
+        "blanks": [
+          "teddy bear",
+          "tiger",
+          "top",
+          "turtle"
+        ],
+        "explanation": "Từ điền lần lượt là: teddy bear, tiger, top, turtle."
+      },
+      {
+        "id": "anh1-u14-p4-ex7",
+        "type": "sa",
+        "question_text": "Viết lại từ tiếng Anh có nghĩa là “gấu bông” (gợi ý chữ cái đầu: t...):",
+        "correct": "teddy bear",
+        "explanation": "Đáp án đúng là “teddy bear” (gấu bông)."
+      },
+      {
+        "id": "anh1-u14-p4-ex8",
+        "type": "sa",
+        "question_text": "Viết lại từ tiếng Anh có nghĩa là “con hổ” (gợi ý chữ cái đầu: t...):",
+        "correct": "tiger",
+        "explanation": "Đáp án đúng là “tiger” (con hổ)."
+      }
+    ]
+  }
+}

@@ -61,7 +61,7 @@ export function GET({ site }: APIContext) {
   <channel>
     <title>Học Tiếng Anh - Bài học mới</title>
     <link>${SITE}${BASE}lessons</link>
-    <description>Bài học Tiếng Anh Global Success mới nhất từ lớp 6 đến lớp 12</description>
+    <description>Bài học Tiếng Anh Global Success mới nhất từ lớp 1 đến lớp 12</description>
     <language>vi</language>
     <atom:link href="${SITE}${BASE}rss/lessons.xml" rel="self" type="application/rss+xml" />
     <lastBuildDate>${new Date().toUTCString()}</lastBuildDate>

@@ -1,0 +1,156 @@
+{
+  "id": "anh2-unit-7-p2",
+  "name": "Part 2: Sentence Patterns & Speaking — In the kitchen",
+  "content": {
+    "theory": {
+      "title": "Mẫu câu & Luyện nói — Unit 7: In the kitchen",
+      "sections": [
+        {
+          "heading": "1. Mẫu câu trọng tâm (Sentence Patterns) — Unit 7",
+          "content": "<div class='grid grid-cols-1 md:grid-cols-3 gap-4'><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200 text-base'>Pass me the jam, please.</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Nhờ ai đưa cho mình đồ ăn lịch sự.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>Pass me the jam, please.</em></p></div><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200 text-base'>Here you are.</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Đưa đồ cho ai và nói lịch sự.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>Here you are.</em></p></div><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200 text-base'>I like juice.</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Nói mình thích đồ uống gì.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>I like juice.</em></p></div></div>"
+        },
+        {
+          "heading": "2. Model Sentences — Câu mẫu luyện nói",
+          "content": "<ul class='list-disc pl-6 space-y-2 text-base font-medium'><li>Pass me the jam, please.</li><li>Here you are.</li><li>I like juice.</li><li>Pass me the jam, please.</li></ul>"
+        },
+        {
+          "heading": "3. Dialogue — Hội thoại ngắn",
+          "content": "<div class='bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl p-5 space-y-2'><p><strong class='text-sky-700 dark:text-sky-300'>Mom:</strong> Breakfast is ready in the kitchen!</p><p><strong class='text-sky-700 dark:text-sky-300'>Ben:</strong> Pass me the jam, please.</p><p><strong class='text-sky-700 dark:text-sky-300'>Mom:</strong> Here you are.</p><p><strong class='text-sky-700 dark:text-sky-300'>Ben:</strong> Thank you! And pass me the juice, please.</p><p><strong class='text-sky-700 dark:text-sky-300'>Mom:</strong> Here you are. Would you like jelly?</p><p><strong class='text-sky-700 dark:text-sky-300'>Ben:</strong> Yes, please! I love jelly.</p></div>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề, âm chữ cái (Phonics) và mẫu câu của <strong>Global Success 2, Unit 7</strong> (In the kitchen). Hội thoại, bài vè (Chant), câu ví dụ và bài tập được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý học cùng phụ huynh: Bấm nút loa 🔊 để bé nghe và nhắc lại chậm rãi theo giọng đọc trình duyệt, sau đó lưu từ vựng vào Sổ từ SRS bằng nút ★ để ôn tập hằng ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Nghe mẫu câu & Ghép nghĩa",
+    "exercises_heading": "Bài tập Mẫu câu",
+    "practice": [
+      {
+        "id": "anh2-u7-p2-au1",
+        "type": "audio",
+        "question": "Nghe câu mẫu và chọn câu đúng nhất:",
+        "term": "Pass me the jam, please.",
+        "options": [
+          "No, I don't.",
+          "They're sliding.",
+          "He's riding a bike.",
+          "Pass me the jam, please."
+        ],
+        "correct": 3,
+        "explanation": "Câu vừa nghe là: “Pass me the jam, please.”."
+      },
+      {
+        "id": "anh2-u7-p2-m1",
+        "type": "matching",
+        "question": "Ghép câu tiếng Anh ở Unit 7 với nghĩa/tình huống phù hợp:",
+        "pairs": [
+          {
+            "left": "Pass me the jam, please.",
+            "right": "Nhờ ai đưa cho mình đồ ăn lịch sự."
+          },
+          {
+            "left": "Here you are.",
+            "right": "Đưa đồ cho ai và nói lịch sự."
+          },
+          {
+            "left": "I like juice.",
+            "right": "Nói mình thích đồ uống gì."
+          },
+          {
+            "left": "Pass me the jam, please.",
+            "right": "Làm ơn chuyển cho tớ lọ mứt."
+          }
+        ],
+        "explanation": "Luyện đọc to từng câu tiếng Anh sau khi ghép xong để nhớ mẫu câu tự nhiên."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh2-u7-p2-ex1",
+        "type": "mcq",
+        "question": "Chọn từ đúng để hoàn thành câu: “Pass me the ______, please.” (Làm ơn chuyển cho tớ lọ mứt.)",
+        "options": [
+          "store",
+          "yummy",
+          "zebra",
+          "jam"
+        ],
+        "correct": 3,
+        "explanation": "Từ đúng là “jam” (mứt). Câu hoàn chỉnh: Pass me the jam, please."
+      },
+      {
+        "id": "anh2-u7-p2-ex2",
+        "type": "mcq",
+        "question": "Chọn từ đúng để hoàn thành câu: “I like fruit ______.” (Tớ thích thạch trái cây.)",
+        "options": [
+          "jelly",
+          "yummy",
+          "zebra",
+          "zebu"
+        ],
+        "correct": 0,
+        "explanation": "Từ đúng là “jelly” (thạch). Câu hoàn chỉnh: I like fruit jelly."
+      },
+      {
+        "id": "anh2-u7-p2-ex3",
+        "type": "mcq",
+        "question": "Chọn từ đúng để hoàn thành câu: “Pass me the ______, please.” (Làm ơn đưa tớ nước ép.)",
+        "options": [
+          "zebra",
+          "juice",
+          "zebu",
+          "zoo"
+        ],
+        "correct": 1,
+        "explanation": "Từ đúng là “juice” (nước ép). Câu hoàn chỉnh: Pass me the juice, please."
+      },
+      {
+        "id": "anh2-u7-p2-ex4",
+        "type": "mcq",
+        "question": "Chọn từ đúng để hoàn thành câu: “Mom is in the ______.” (Mẹ đang ở trong bếp.)",
+        "options": [
+          "zebu",
+          "zoo",
+          "kitchen",
+          "monkey"
+        ],
+        "correct": 2,
+        "explanation": "Từ đúng là “kitchen” (nhà bếp). Câu hoàn chỉnh: Mom is in the kitchen."
+      },
+      {
+        "id": "anh2-u7-p2-ex5",
+        "type": "mcq",
+        "question": "Mẫu câu “Pass me the jam, please.” dùng khi nào?",
+        "options": [
+          "Nhờ ai đưa cho mình đồ ăn lịch sự.",
+          "Trả lời có.",
+          "Trả lời không.",
+          "Đưa đồ cho ai và nói lịch sự."
+        ],
+        "correct": 0,
+        "explanation": "“Pass me the jam, please.” (Nhờ ai đưa cho mình đồ ăn lịch sự.). Ví dụ: Pass me the jam, please."
+      },
+      {
+        "id": "anh2-u7-p2-ex6",
+        "type": "mcq",
+        "question": "Mẫu câu “Here you are.” dùng khi nào?",
+        "options": [
+          "Trả lời không.",
+          "Đưa đồ cho ai và nói lịch sự.",
+          "Nhờ ai đưa cho mình đồ ăn lịch sự.",
+          "Nói mình thích đồ uống gì."
+        ],
+        "correct": 1,
+        "explanation": "“Here you are.” (Đưa đồ cho ai và nói lịch sự.). Ví dụ: Here you are."
+      },
+      {
+        "id": "anh2-u7-p2-ex7",
+        "type": "sa",
+        "question_text": "Điền 1 từ còn thiếu (gợi ý: mứt): “Spread sweet ______ on bread.”",
+        "correct": "jam",
+        "explanation": "Đáp án đúng là “jam”."
+      }
+    ]
+  }
+}

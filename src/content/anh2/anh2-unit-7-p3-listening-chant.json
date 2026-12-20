@@ -1,0 +1,182 @@
+{
+  "id": "anh2-unit-7-p3",
+  "name": "Part 3: Listening & Chant — In the kitchen",
+  "content": {
+    "theory": {
+      "title": "Nghe hiểu & Bài vè (Chant) — Unit 7: In the kitchen",
+      "sections": [
+        {
+          "heading": "1. Chant — Bài vè nhịp điệu Unit 7",
+          "content": "<div class='bg-amber-50 dark:bg-amber-900/20 border-l-4 border-amber-500 p-5 rounded-xl'><div class='whitespace-pre-line text-base font-medium leading-relaxed text-amber-950 dark:text-amber-100'>J, j, jam! Sweet berry jam!\nJ, j, jelly! Wiggle, wiggle jelly!\nJ, j, juice! Fresh orange juice!\nPass me the jam, please!\nHere you are! Thank you!\nYummy treats in the kitchen!</div></div>"
+        },
+        {
+          "heading": "2. Listening Script — Câu luyện nghe ngắn",
+          "content": "<ol class='list-decimal pl-6 space-y-2'><li>We are in the kitchen.</li><li>Pass me the jam, please. Here you are.</li><li>I like sweet fruit jelly.</li><li>Drink some orange juice.</li></ol>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề, âm chữ cái (Phonics) và mẫu câu của <strong>Global Success 2, Unit 7</strong> (In the kitchen). Hội thoại, bài vè (Chant), câu ví dụ và bài tập được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý học cùng phụ huynh: Bấm nút loa 🔊 để bé nghe và nhắc lại chậm rãi theo giọng đọc trình duyệt, sau đó lưu từ vựng vào Sổ từ SRS bằng nút ★ để ôn tập hằng ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Đọc Chant & Nghe chọn từ",
+    "exercises_heading": "Bài tập Nghe & Nhịp điệu",
+    "practice": [
+      {
+        "id": "anh2-u7-p3-read1",
+        "type": "reading",
+        "title": "Chant Unit 7: In the kitchen",
+        "text": "J, j, jam! Sweet berry jam!\nJ, j, jelly! Wiggle, wiggle jelly!\nJ, j, juice! Fresh orange juice!\nPass me the jam, please!\nHere you are! Thank you!\nYummy treats in the kitchen!"
+      },
+      {
+        "id": "anh2-u7-p3-au1",
+        "type": "audio",
+        "question": "Bấm loa nghe kỹ và chọn đúng từ bạn nghe được (câu 1):",
+        "term": "jam",
+        "options": [
+          "cafe",
+          "eleven",
+          "thirteen",
+          "jam"
+        ],
+        "correct": 3,
+        "explanation": "Từ đúng là “jam” (mứt)."
+      },
+      {
+        "id": "anh2-u7-p3-au2",
+        "type": "audio",
+        "question": "Bấm loa nghe kỹ và chọn đúng từ bạn nghe được (câu 2):",
+        "term": "jelly",
+        "options": [
+          "jelly",
+          "eleven",
+          "thirteen",
+          "fourteen"
+        ],
+        "correct": 0,
+        "explanation": "Từ đúng là “jelly” (thạch)."
+      },
+      {
+        "id": "anh2-u7-p3-au3",
+        "type": "audio",
+        "question": "Bấm loa nghe kỹ và chọn đúng từ bạn nghe được (câu 3):",
+        "term": "juice",
+        "options": [
+          "thirteen",
+          "juice",
+          "fourteen",
+          "fifteen"
+        ],
+        "correct": 1,
+        "explanation": "Từ đúng là “juice” (nước ép)."
+      },
+      {
+        "id": "anh2-u7-p3-m1",
+        "type": "matching",
+        "question": "Ghép từ trong bài Chant với nghĩa tiếng Việt:",
+        "pairs": [
+          {
+            "left": "jam",
+            "right": "mứt"
+          },
+          {
+            "left": "jelly",
+            "right": "thạch"
+          },
+          {
+            "left": "juice",
+            "right": "nước ép"
+          },
+          {
+            "left": "kitchen",
+            "right": "nhà bếp"
+          }
+        ],
+        "explanation": "Ôn lại từ vựng ngay sau khi nghe Chant sẽ giúp bé nhớ lâu hơn."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh2-u7-p3-ex1",
+        "type": "mcq",
+        "question": "Trong câu nghe số 1 (“We are in the ______.”), từ nào phù hợp nhất?",
+        "options": [
+          "kitchen",
+          "river",
+          "road",
+          "countryside"
+        ],
+        "correct": 0,
+        "explanation": "Câu đầy đủ trong bài nghe là: “We are in the kitchen.”."
+      },
+      {
+        "id": "anh2-u7-p3-ex2",
+        "type": "mcq",
+        "question": "Trong câu nghe số 2 (“Pass me the ______, please. Here you are.”), từ nào phù hợp nhất?",
+        "options": [
+          "road",
+          "jam",
+          "countryside",
+          "red"
+        ],
+        "correct": 1,
+        "explanation": "Câu đầy đủ trong bài nghe là: “Pass me the jam, please. Here you are.”."
+      },
+      {
+        "id": "anh2-u7-p3-ex3",
+        "type": "mcq",
+        "question": "Trong câu nghe số 3 (“I like sweet fruit ______.”), từ nào phù hợp nhất?",
+        "options": [
+          "countryside",
+          "red",
+          "jelly",
+          "question"
+        ],
+        "correct": 2,
+        "explanation": "Câu đầy đủ trong bài nghe là: “I like sweet fruit jelly.”."
+      },
+      {
+        "id": "anh2-u7-p3-ex4",
+        "type": "mcq",
+        "question": "Chủ đề của bài Chant ở Unit 7 là gì?",
+        "options": [
+          "In the grocery store",
+          "At the zoo",
+          "In the playground",
+          "In the kitchen"
+        ],
+        "correct": 3,
+        "explanation": "Unit 7 có chủ đề: In the kitchen (Trong nhà bếp)."
+      },
+      {
+        "id": "anh2-u7-p3-ex5",
+        "type": "mcq",
+        "question": "Âm Phonics trọng tâm trong bài Chant của Unit 7 (chữ Jj) là âm nào?",
+        "options": [
+          "/dʒ/",
+          "/j/",
+          "/z/",
+          "/aɪ/"
+        ],
+        "correct": 0,
+        "explanation": "Chữ Jj trong Unit 7 luyện âm /dʒ/."
+      },
+      {
+        "id": "anh2-u7-p3-ex6",
+        "type": "msq",
+        "question_text": "Chọn Đúng hoặc Sai: Những từ sau có thuộc bài học Unit 7 (In the kitchen) không?",
+        "options": [
+          "jam",
+          "kitten",
+          "jelly",
+          "sail"
+        ],
+        "correct": [
+          0,
+          2
+        ],
+        "explanation": "Đúng: jam, jelly. Sai: kitten, sail."
+      }
+    ]
+  }
+}

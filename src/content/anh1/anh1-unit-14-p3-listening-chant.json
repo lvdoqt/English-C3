@@ -1,0 +1,182 @@
+{
+  "id": "anh1-unit-14-p3",
+  "name": "Part 3: Listening & Chant — In the toy shop",
+  "content": {
+    "theory": {
+      "title": "Nghe hiểu & Bài vè (Chant) — Unit 14: In the toy shop",
+      "sections": [
+        {
+          "heading": "1. Chant — Bài vè nhịp điệu Unit 14",
+          "content": "<div class='bg-amber-50 dark:bg-amber-900/20 border-l-4 border-amber-500 p-5 rounded-xl'><div class='whitespace-pre-line text-base font-medium leading-relaxed text-amber-950 dark:text-amber-100'>T, t, tiger! Roar, toy tiger!\nT, t, turtle! Slow, green turtle!\nT, t, top! Spin the top!\nT, t, teddy bear! Hug the teddy bear!\nIn the toy shop, bright and fun,\nToys and smiles for everyone!</div></div>"
+        },
+        {
+          "heading": "2. Listening Script — Câu luyện nghe ngắn",
+          "content": "<ol class='list-decimal pl-6 space-y-2'><li>Welcome to the toy shop.</li><li>I can see a teddy bear.</li><li>I can see a toy tiger.</li><li>I can see a top and a turtle.</li></ol>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề, âm chữ cái (Phonics) và mẫu câu của <strong>Global Success 1, Unit 14</strong> (In the toy shop). Hội thoại, bài vè (Chant), câu ví dụ và bài tập được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý học cùng phụ huynh: Bấm nút loa 🔊 để bé nghe và nhắc lại chậm rãi theo giọng đọc trình duyệt, sau đó lưu từ vựng vào Sổ từ SRS bằng nút ★ để ôn tập hằng ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Đọc Chant & Nghe chọn từ",
+    "exercises_heading": "Bài tập Nghe & Nhịp điệu",
+    "practice": [
+      {
+        "id": "anh1-u14-p3-read1",
+        "type": "reading",
+        "title": "Chant Unit 14: In the toy shop",
+        "text": "T, t, tiger! Roar, toy tiger!\nT, t, turtle! Slow, green turtle!\nT, t, top! Spin the top!\nT, t, teddy bear! Hug the teddy bear!\nIn the toy shop, bright and fun,\nToys and smiles for everyone!"
+      },
+      {
+        "id": "anh1-u14-p3-au1",
+        "type": "audio",
+        "question": "Bấm loa nghe kỹ và chọn đúng từ bạn nghe được (câu 1):",
+        "term": "teddy bear",
+        "options": [
+          "clocks",
+          "locks",
+          "teddy bear",
+          "mops"
+        ],
+        "correct": 2,
+        "explanation": "Từ đúng là “teddy bear” (gấu bông)."
+      },
+      {
+        "id": "anh1-u14-p3-au2",
+        "type": "audio",
+        "question": "Bấm loa nghe kỹ và chọn đúng từ bạn nghe được (câu 2):",
+        "term": "tiger",
+        "options": [
+          "locks",
+          "mops",
+          "pots",
+          "tiger"
+        ],
+        "correct": 3,
+        "explanation": "Từ đúng là “tiger” (con hổ)."
+      },
+      {
+        "id": "anh1-u14-p3-au3",
+        "type": "audio",
+        "question": "Bấm loa nghe kỹ và chọn đúng từ bạn nghe được (câu 3):",
+        "term": "top",
+        "options": [
+          "top",
+          "mops",
+          "pots",
+          "shop"
+        ],
+        "correct": 0,
+        "explanation": "Từ đúng là “top” (con quay)."
+      },
+      {
+        "id": "anh1-u14-p3-m1",
+        "type": "matching",
+        "question": "Ghép từ trong bài Chant với nghĩa tiếng Việt:",
+        "pairs": [
+          {
+            "left": "teddy bear",
+            "right": "gấu bông"
+          },
+          {
+            "left": "tiger",
+            "right": "con hổ"
+          },
+          {
+            "left": "top",
+            "right": "con quay"
+          },
+          {
+            "left": "turtle",
+            "right": "con rùa"
+          }
+        ],
+        "explanation": "Ôn lại từ vựng ngay sau khi nghe Chant sẽ giúp bé nhớ lâu hơn."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh1-u14-p3-ex1",
+        "type": "mcq",
+        "question": "Trong câu nghe số 1 (“Welcome to the ______ shop.”), từ nào phù hợp nhất?",
+        "options": [
+          "hair",
+          "hand",
+          "head",
+          "toy"
+        ],
+        "correct": 3,
+        "explanation": "Câu đầy đủ trong bài nghe là: “Welcome to the toy shop.”."
+      },
+      {
+        "id": "anh1-u14-p3-ex2",
+        "type": "mcq",
+        "question": "Trong câu nghe số 2 (“I can see a ______.”), từ nào phù hợp nhất?",
+        "options": [
+          "teddy bear",
+          "hand",
+          "head",
+          "horse"
+        ],
+        "correct": 0,
+        "explanation": "Câu đầy đủ trong bài nghe là: “I can see a teddy bear.”."
+      },
+      {
+        "id": "anh1-u14-p3-ex3",
+        "type": "mcq",
+        "question": "Trong câu nghe số 3 (“I can see a toy ______.”), từ nào phù hợp nhất?",
+        "options": [
+          "head",
+          "tiger",
+          "horse",
+          "clocks"
+        ],
+        "correct": 1,
+        "explanation": "Câu đầy đủ trong bài nghe là: “I can see a toy tiger.”."
+      },
+      {
+        "id": "anh1-u14-p3-ex4",
+        "type": "mcq",
+        "question": "Chủ đề của bài Chant ở Unit 14 là gì?",
+        "options": [
+          "At home",
+          "In the school playground",
+          "In the toy shop",
+          "In the dining room"
+        ],
+        "correct": 2,
+        "explanation": "Unit 14 có chủ đề: In the toy shop (Ở cửa hàng đồ chơi)."
+      },
+      {
+        "id": "anh1-u14-p3-ex5",
+        "type": "mcq",
+        "question": "Âm Phonics trọng tâm trong bài Chant của Unit 14 (chữ Tt) là âm nào?",
+        "options": [
+          "/w/",
+          "/b/",
+          "/k/",
+          "/t/"
+        ],
+        "correct": 3,
+        "explanation": "Chữ Tt trong Unit 14 luyện âm /t/."
+      },
+      {
+        "id": "anh1-u14-p3-ex6",
+        "type": "msq",
+        "question_text": "Chọn Đúng hoặc Sai: Những từ sau có thuộc bài học Unit 14 (In the toy shop) không?",
+        "options": [
+          "teddy bear",
+          "ant",
+          "tiger",
+          "door"
+        ],
+        "correct": [
+          0,
+          2
+        ],
+        "explanation": "Đúng: teddy bear, tiger. Sai: ant, door."
+      }
+    ]
+  }
+}

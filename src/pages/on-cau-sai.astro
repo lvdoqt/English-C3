@@ -1,0 +1,47 @@
+---
+import Layout from '@/layouts/Layout.astro';
+---
+
+<Layout
+  title="Sổ Tay Câu Đã Làm Sai — Ôn Tập Thông Minh"
+  description="Tự động lưu lại các câu trắc nghiệm và điền từ bạn từng làm sai khi học bài hoặc luyện thi để ôn lại đến khi thành thạo."
+>
+  <section class="bg-gradient-to-br from-rose-600 via-pink-600 to-indigo-700 text-white pt-28 pb-12">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="inline-flex items-center gap-2 px-3 py-1 bg-white/15 border border-white/20 rounded-full text-xs font-semibold mb-4">
+        📓 Mistake Notebook
+      </div>
+      <h1 class="text-3xl sm:text-4xl font-display font-black mb-2">Sổ Tay Câu Đã Làm Sai</h1>
+      <p class="text-white/85 text-sm sm:text-base max-w-2xl">
+        Mọi câu bạn làm sai trong bài tập hoặc đề thi bấm giờ sẽ tự động xuất hiện tại đây. Khi làm lại đúng, câu đó sẽ tự được gỡ khỏi sổ tay!
+      </p>
+    </div>
+  </section>
+
+  <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-6">
+    <div class="bg-white dark:bg-gray-800 rounded-2xl border border-gray-200 dark:border-gray-700 p-4 sm:p-5 flex flex-wrap items-center justify-between gap-3">
+      <div class="flex flex-wrap items-center gap-2">
+        <button type="button" data-mb-mode="list" class="px-4 py-2 rounded-xl text-sm font-bold bg-blue-600 text-white cursor-pointer">📋 Danh sách câu sai</button>
+        <button type="button" data-mb-mode="drill" class="px-4 py-2 rounded-xl text-sm font-semibold bg-gray-100 dark:bg-gray-700 text-gray-700 dark:text-gray-200 cursor-pointer">🎯 Làm lại câu sai</button>
+        <span id="mb-count" class="px-3 py-1 rounded-full bg-rose-100 dark:bg-rose-900/40 text-rose-700 dark:text-rose-300 text-xs font-bold">0 câu</span>
+      </div>
+      <div class="flex flex-wrap items-center gap-2">
+        <select id="mb-skill-filter" class="px-3 py-2 rounded-xl border border-gray-300 dark:border-gray-600 bg-gray-50 dark:bg-gray-700 text-sm text-gray-900 dark:text-gray-100 cursor-pointer">
+          <option value="">Tất cả kỹ năng</option>
+        </select>
+        <button id="mb-clear-btn" type="button" class="px-3 py-2 rounded-xl bg-gray-100 dark:bg-gray-700 text-gray-600 dark:text-gray-300 hover:bg-rose-100 hover:text-rose-700 text-xs font-semibold cursor-pointer">🗑️ Xóa tất cả</button>
+      </div>
+    </div>
+
+    <div id="mb-stage" class="min-h-[240px]"></div>
+  </div>
+
+  <script>
+    import { initMistakeBankUI } from '@/lib/mistake-bank-ui';
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', initMistakeBankUI);
+    } else {
+      initMistakeBankUI();
+    }
+  </script>
+</Layout>

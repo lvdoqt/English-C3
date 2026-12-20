@@ -1,0 +1,156 @@
+{
+  "id": "anh1-unit-3-p2",
+  "name": "Part 2: Sentence Patterns & Speaking — At the street market",
+  "content": {
+    "theory": {
+      "title": "Mẫu câu & Luyện nói — Unit 3: At the street market",
+      "sections": [
+        {
+          "heading": "1. Mẫu câu trọng tâm (Sentence Patterns) — Unit 3",
+          "content": "<div class='grid grid-cols-1 md:grid-cols-3 gap-4'><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200 text-base'>This is my [thing].</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Giới thiệu đồ vật của mình.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>This is my bag.</em></p></div><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200 text-base'>Give me an apple, please.</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Nhờ ai đưa cho mình một thứ gì.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>Give me an apple, please.</em></p></div><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200 text-base'>It&#x27;s a [thing].</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Nói tên đồ vật nhìn thấy.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>It&#x27;s a hat.</em></p></div></div>"
+        },
+        {
+          "heading": "2. Model Sentences — Câu mẫu luyện nói",
+          "content": "<ul class='list-disc pl-6 space-y-2 text-base font-medium'><li>This is my bag.</li><li>Give me an apple, please.</li><li>It&#x27;s a hat.</li><li>This is my apple.</li></ul>"
+        },
+        {
+          "heading": "3. Dialogue — Hội thoại ngắn",
+          "content": "<div class='bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl p-5 space-y-2'><p><strong class='text-sky-700 dark:text-sky-300'>Ann:</strong> Look! We are at the street market.</p><p><strong class='text-sky-700 dark:text-sky-300'>Ben:</strong> Oh, I see red apples.</p><p><strong class='text-sky-700 dark:text-sky-300'>Ann:</strong> This is my big bag.</p><p><strong class='text-sky-700 dark:text-sky-300'>Ben:</strong> Give me an apple, please.</p><p><strong class='text-sky-700 dark:text-sky-300'>Ann:</strong> Here you are! Do you like this hat?</p><p><strong class='text-sky-700 dark:text-sky-300'>Ben:</strong> Yes, it&#x27;s a cool hat!</p></div>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề, âm chữ cái (Phonics) và mẫu câu của <strong>Global Success 1, Unit 3</strong> (At the street market). Hội thoại, bài vè (Chant), câu ví dụ và bài tập được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý học cùng phụ huynh: Bấm nút loa 🔊 để bé nghe và nhắc lại chậm rãi theo giọng đọc trình duyệt, sau đó lưu từ vựng vào Sổ từ SRS bằng nút ★ để ôn tập hằng ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Nghe mẫu câu & Ghép nghĩa",
+    "exercises_heading": "Bài tập Mẫu câu",
+    "practice": [
+      {
+        "id": "anh1-u3-p2-au1",
+        "type": "audio",
+        "question": "Nghe câu mẫu và chọn câu đúng nhất:",
+        "term": "This is my bag.",
+        "options": [
+          "I like milk.",
+          "Do you like chips?",
+          "It's a red pen.",
+          "This is my bag."
+        ],
+        "correct": 3,
+        "explanation": "Câu vừa nghe là: “This is my bag.”."
+      },
+      {
+        "id": "anh1-u3-p2-m1",
+        "type": "matching",
+        "question": "Ghép câu tiếng Anh ở Unit 3 với nghĩa/tình huống phù hợp:",
+        "pairs": [
+          {
+            "left": "This is my bag.",
+            "right": "Giới thiệu đồ vật của mình."
+          },
+          {
+            "left": "Give me an apple, please.",
+            "right": "Nhờ ai đưa cho mình một thứ gì."
+          },
+          {
+            "left": "It's a hat.",
+            "right": "Nói tên đồ vật nhìn thấy."
+          },
+          {
+            "left": "This is my apple.",
+            "right": "Đây là quả táo của tớ."
+          }
+        ],
+        "explanation": "Luyện đọc to từng câu tiếng Anh sau khi ghép xong để nhớ mẫu câu tự nhiên."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh1-u3-p2-ex1",
+        "type": "mcq",
+        "question": "Chọn từ đúng để hoàn thành câu: “This is my ______.” (Đây là quả táo của tớ.)",
+        "options": [
+          "chicken",
+          "chips",
+          "fish",
+          "apple"
+        ],
+        "correct": 3,
+        "explanation": "Từ đúng là “apple” (quả táo). Câu hoàn chỉnh: This is my apple."
+      },
+      {
+        "id": "anh1-u3-p2-ex2",
+        "type": "mcq",
+        "question": "Chọn từ đúng để hoàn thành câu: “I have a big ______.” (Tớ có một cái túi to.)",
+        "options": [
+          "bag",
+          "chips",
+          "fish",
+          "milk"
+        ],
+        "correct": 0,
+        "explanation": "Từ đúng là “bag” (cái túi). Câu hoàn chỉnh: I have a big bag."
+      },
+      {
+        "id": "anh1-u3-p2-ex3",
+        "type": "mcq",
+        "question": "Chọn từ đúng để hoàn thành câu: “There is a ______ here.” (Có một cái lon ở đây.)",
+        "options": [
+          "fish",
+          "can",
+          "milk",
+          "ink"
+        ],
+        "correct": 1,
+        "explanation": "Từ đúng là “can” (cái lon / hộp). Câu hoàn chỉnh: There is a can here."
+      },
+      {
+        "id": "anh1-u3-p2-ex4",
+        "type": "mcq",
+        "question": "Chọn từ đúng để hoàn thành câu: “I like your yellow ______.” (Tớ thích cái mũ màu vàng của bạn.)",
+        "options": [
+          "milk",
+          "ink",
+          "hat",
+          "bell"
+        ],
+        "correct": 2,
+        "explanation": "Từ đúng là “hat” (cái mũ). Câu hoàn chỉnh: I like your yellow hat."
+      },
+      {
+        "id": "anh1-u3-p2-ex5",
+        "type": "mcq",
+        "question": "Mẫu câu “This is my bag.” dùng khi nào?",
+        "options": [
+          "Giới thiệu đồ vật của mình.",
+          "Mời bạn cùng nhìn.",
+          "Giới thiệu người thân.",
+          "Miêu tả bạn nam đang chạy."
+        ],
+        "correct": 0,
+        "explanation": "“This is my [thing].” (Giới thiệu đồ vật của mình.). Ví dụ: This is my bag."
+      },
+      {
+        "id": "anh1-u3-p2-ex6",
+        "type": "mcq",
+        "question": "Mẫu câu “Give me an apple, please.” dùng khi nào?",
+        "options": [
+          "Giới thiệu người thân.",
+          "Nhờ ai đưa cho mình một thứ gì.",
+          "Miêu tả bạn nam đang chạy.",
+          "Miêu tả bạn nữ đang chạy."
+        ],
+        "correct": 1,
+        "explanation": "“Give me an apple, please.” (Nhờ ai đưa cho mình một thứ gì.). Ví dụ: Give me an apple, please."
+      },
+      {
+        "id": "anh1-u3-p2-ex7",
+        "type": "sa",
+        "question_text": "Điền 1 từ còn thiếu (gợi ý: quả táo): “This is my red ______.”",
+        "correct": "apple",
+        "explanation": "Đáp án đúng là “apple”."
+      }
+    ]
+  }
+}

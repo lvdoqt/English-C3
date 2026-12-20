@@ -1,0 +1,156 @@
+{
+  "id": "anh1-unit-9-p2",
+  "name": "Part 2: Sentence Patterns & Speaking — In the shop",
+  "content": {
+    "theory": {
+      "title": "Mẫu câu & Luyện nói — Unit 9: In the shop",
+      "sections": [
+        {
+          "heading": "1. Mẫu câu trọng tâm (Sentence Patterns) — Unit 9",
+          "content": "<div class='grid grid-cols-1 md:grid-cols-3 gap-4'><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200 text-base'>How many [things]?</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Hỏi số lượng đồ vật.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>How many clocks?</em></p></div><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200 text-base'>Two clocks. / Three pots.</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Trả lời số lượng đồ vật.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>Two clocks.</em></p></div><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200 text-base'>Look at the [things].</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Chỉ vào nhóm đồ vật trong cửa hàng.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>Look at the pots.</em></p></div></div>"
+        },
+        {
+          "heading": "2. Model Sentences — Câu mẫu luyện nói",
+          "content": "<ul class='list-disc pl-6 space-y-2 text-base font-medium'><li>How many clocks?</li><li>Two clocks.</li><li>Look at the pots.</li><li>How many clocks? Two clocks.</li></ul>"
+        },
+        {
+          "heading": "3. Dialogue — Hội thoại ngắn",
+          "content": "<div class='bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl p-5 space-y-2'><p><strong class='text-sky-700 dark:text-sky-300'>Lan:</strong> We are in the shop.</p><p><strong class='text-sky-700 dark:text-sky-300'>Ba:</strong> How many clocks can you see?</p><p><strong class='text-sky-700 dark:text-sky-300'>Lan:</strong> Two clocks!</p><p><strong class='text-sky-700 dark:text-sky-300'>Ba:</strong> How many locks?</p><p><strong class='text-sky-700 dark:text-sky-300'>Lan:</strong> Three locks and four mops.</p><p><strong class='text-sky-700 dark:text-sky-300'>Ba:</strong> Look! There are five pots too.</p></div>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề, âm chữ cái (Phonics) và mẫu câu của <strong>Global Success 1, Unit 9</strong> (In the shop). Hội thoại, bài vè (Chant), câu ví dụ và bài tập được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý học cùng phụ huynh: Bấm nút loa 🔊 để bé nghe và nhắc lại chậm rãi theo giọng đọc trình duyệt, sau đó lưu từ vựng vào Sổ từ SRS bằng nút ★ để ôn tập hằng ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Nghe mẫu câu & Ghép nghĩa",
+    "exercises_heading": "Bài tập Mẫu câu",
+    "practice": [
+      {
+        "id": "anh1-u9-p2-au1",
+        "type": "audio",
+        "question": "Nghe câu mẫu và chọn câu đúng nhất:",
+        "term": "How many clocks?",
+        "options": [
+          "She's having bananas.",
+          "How many clocks?",
+          "I'm having nuts.",
+          "I can see a tiger."
+        ],
+        "correct": 1,
+        "explanation": "Câu vừa nghe là: “How many clocks?”."
+      },
+      {
+        "id": "anh1-u9-p2-m1",
+        "type": "matching",
+        "question": "Ghép câu tiếng Anh ở Unit 9 với nghĩa/tình huống phù hợp:",
+        "pairs": [
+          {
+            "left": "How many clocks?",
+            "right": "Hỏi số lượng đồ vật."
+          },
+          {
+            "left": "Two clocks.",
+            "right": "Trả lời số lượng đồ vật."
+          },
+          {
+            "left": "Look at the pots.",
+            "right": "Chỉ vào nhóm đồ vật trong cửa hàng."
+          },
+          {
+            "left": "How many clocks? Two clocks.",
+            "right": "Có mấy cái đồng hồ? Hai cái."
+          }
+        ],
+        "explanation": "Luyện đọc to từng câu tiếng Anh sau khi ghép xong để nhớ mẫu câu tự nhiên."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh1-u9-p2-ex1",
+        "type": "mcq",
+        "question": "Chọn từ đúng để hoàn thành câu: “How many ______? Two clocks.” (Có mấy cái đồng hồ? Hai cái.)",
+        "options": [
+          "lion",
+          "clocks",
+          "bananas",
+          "Nick"
+        ],
+        "correct": 1,
+        "explanation": "Từ đúng là “clocks” (những cái đồng hồ). Câu hoàn chỉnh: How many clocks? Two clocks."
+      },
+      {
+        "id": "anh1-u9-p2-ex2",
+        "type": "mcq",
+        "question": "Chọn từ đúng để hoàn thành câu: “There are three ______.” (Có ba ổ khóa.)",
+        "options": [
+          "bananas",
+          "Nick",
+          "locks",
+          "noodles"
+        ],
+        "correct": 2,
+        "explanation": "Từ đúng là “locks” (những ổ khóa). Câu hoàn chỉnh: There are three locks."
+      },
+      {
+        "id": "anh1-u9-p2-ex3",
+        "type": "mcq",
+        "question": "Chọn từ đúng để hoàn thành câu: “We see four ______.” (Chúng tớ thấy bốn cây lau nhà.)",
+        "options": [
+          "Nick",
+          "noodles",
+          "nuts",
+          "mops"
+        ],
+        "correct": 3,
+        "explanation": "Từ đúng là “mops” (những cây lau nhà). Câu hoàn chỉnh: We see four mops."
+      },
+      {
+        "id": "anh1-u9-p2-ex4",
+        "type": "mcq",
+        "question": "Chọn từ đúng để hoàn thành câu: “Look at the five ______.” (Nhìn năm cái nồi kìa.)",
+        "options": [
+          "pots",
+          "noodles",
+          "nuts",
+          "nice"
+        ],
+        "correct": 0,
+        "explanation": "Từ đúng là “pots” (những cái nồi / chậu). Câu hoàn chỉnh: Look at the five pots."
+      },
+      {
+        "id": "anh1-u9-p2-ex5",
+        "type": "mcq",
+        "question": "Mẫu câu “How many clocks?” dùng khi nào?",
+        "options": [
+          "Mô tả cảnh vật gần hồ.",
+          "Nói bạn nam đang ăn món gì.",
+          "Hỏi số lượng đồ vật.",
+          "Nói bạn nữ đang ăn món gì."
+        ],
+        "correct": 2,
+        "explanation": "“How many [things]?” (Hỏi số lượng đồ vật.). Ví dụ: How many clocks?"
+      },
+      {
+        "id": "anh1-u9-p2-ex6",
+        "type": "mcq",
+        "question": "Mẫu câu “Two clocks.” dùng khi nào?",
+        "options": [
+          "Nói bạn nam đang ăn món gì.",
+          "Nói bạn nữ đang ăn món gì.",
+          "Nói mình đang ăn món gì.",
+          "Trả lời số lượng đồ vật."
+        ],
+        "correct": 3,
+        "explanation": "“Two clocks. / Three pots.” (Trả lời số lượng đồ vật.). Ví dụ: Two clocks."
+      },
+      {
+        "id": "anh1-u9-p2-ex7",
+        "type": "sa",
+        "question_text": "Điền 1 từ còn thiếu (gợi ý: những cái đồng hồ): “Tick-tock go the ______.”",
+        "correct": "clocks",
+        "explanation": "Đáp án đúng là “clocks”."
+      }
+    ]
+  }
+}

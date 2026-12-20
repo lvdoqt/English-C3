@@ -1,4 +1,6 @@
 import type { ExamQuestion, ExamSet } from './exams';
+import { recordMistake } from './mistakes';
+import { recordStudyDay } from './study-activity';
 
 const HISTORY_KEY = 'lms_exam_history';
 
@@ -283,6 +285,7 @@ export function initExamEngine(): void {
     if (submitted) return;
     submitted = true;
     stopTimer();
+    recordStudyDay();
     if (pauseBtn) pauseBtn.disabled = true;
     if (submitBtn) submitBtn.disabled = true;
 
@@ -358,8 +361,35 @@ export function initExamEngine(): void {
       if (ok) {
         correctQuestions += 1;
         skillStats[q.skill].correct += 1;
-      } else if (q.reviewHref) {
-        reviewLinks.set(q.reviewHref, q.reviewLabel || q.skill);
+      } else {
+        if (q.reviewHref) {
+          reviewLinks.set(q.reviewHref, q.reviewLabel || q.skill);
+        }
+        if (q.type === 'mcq' && Array.isArray(q.options) && typeof q.correct === 'number') {
+          recordMistake({
+            id: `exam:${exam.id}#${q.id}`,
+            type: 'mcq',
+            skill: q.skill,
+            passage: q.passage,
+            question: q.question,
+            options: q.options,
+            correct: q.correct,
+            explanation: q.explanation || '',
+            sourceTitle: exam.title,
+            sourceHref: q.reviewHref || window.location.pathname,
+          });
+        } else if (q.type === 'sa' && q.correct !== undefined && String(q.correct).trim() !== '') {
+          recordMistake({
+            id: `exam:${exam.id}#${q.id}`,
+            type: 'sa',
+            skill: q.skill,
+            question: q.question,
+            correct: String(q.correct),
+            explanation: q.explanation || '',
+            sourceTitle: exam.title,
+            sourceHref: q.reviewHref || window.location.pathname,
+          });
+        }
       }
 
       const expEl = listEl.querySelector(`[data-exp-id="${CSS.escape(q.id)}"]`);

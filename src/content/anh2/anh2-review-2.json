@@ -1,0 +1,260 @@
+{
+  "subject": "Tiếng Anh 2",
+  "subject_id": 48,
+  "lessons": [
+    {
+      "id": "anh2-review-2",
+      "name": "Review 2 (Units 5 - 8)",
+      "slug": "review-2-units-5-8",
+      "chapter": "Review 2",
+      "chapter_id": "A2",
+      "lesson_id": 10,
+      "description": "Ôn tập chữ cái Phonics, từ vựng và mẫu câu từ Unit 5 đến Unit 8 — Tiếng Anh 2 Global Success.",
+      "duration_minutes": 25,
+      "difficulty_level": "easy",
+      "is_published": true,
+      "content": {
+        "theory": {
+          "title": "Review 2: Units 5–8 (Tiếng Anh 2)",
+          "sections": [
+            {
+              "heading": "1. Tổng hợp Phonics",
+              "content": "<ul class='list-disc pl-6 space-y-2'><li><strong>Unit 5 (In the classroom):</strong> Chữ Qq — âm /kw/ (question, quiz, square, classroom)</li><li><strong>Unit 6 (On the farm):</strong> Chữ Xx — âm /ks/ (box, fox, ox, farm)</li><li><strong>Unit 7 (In the kitchen):</strong> Chữ Jj — âm /dʒ/ (jam, jelly, juice, kitchen)</li><li><strong>Unit 8 (In the village):</strong> Chữ Vv — âm /v/ (van, village, volleyball, market)</li></ul>"
+            },
+            {
+              "heading": "2. Tổng hợp Từ vựng",
+              "content": "<p class='font-bold mt-3'>Unit 5: In the classroom (Trong lớp học)</p><ul class='list-disc pl-6 space-y-1'><li><strong>question</strong> /ˈkwestʃən/ — câu hỏi</li><li><strong>quiz</strong> /kwɪz/ — câu đố / bài đố vui</li><li><strong>square</strong> /skweə(r)/ — hình vuông</li><li><strong>classroom</strong> /ˈklɑːsruːm/ — lớp học</li><li><strong>quiet</strong> /ˈkwaɪət/ — yên lặng</li></ul><p class='font-bold mt-3'>Unit 6: On the farm (Ở nông trại)</p><ul class='list-disc pl-6 space-y-1'><li><strong>box</strong> /bɒks/ — cái hộp</li><li><strong>fox</strong> /fɒks/ — con cáo</li><li><strong>ox</strong> /ɒks/ — con bò đực</li><li><strong>farm</strong> /fɑːm/ — nông trại</li><li><strong>six</strong> /sɪks/ — số sáu</li></ul><p class='font-bold mt-3'>Unit 7: In the kitchen (Trong nhà bếp)</p><ul class='list-disc pl-6 space-y-1'><li><strong>jam</strong> /dʒæm/ — mứt</li><li><strong>jelly</strong> /ˈdʒeli/ — thạch</li><li><strong>juice</strong> /dʒuːs/ — nước ép</li><li><strong>kitchen</strong> /ˈkɪtʃɪn/ — nhà bếp</li><li><strong>jar</strong> /dʒɑː(r)/ — cái hũ / lọ</li></ul><p class='font-bold mt-3'>Unit 8: In the village (Ở ngôi làng)</p><ul class='list-disc pl-6 space-y-1'><li><strong>van</strong> /væn/ — xe tải nhỏ</li><li><strong>village</strong> /ˈvɪlɪdʒ/ — ngôi làng</li><li><strong>volleyball</strong> /ˈvɒlibɔːl/ — bóng chuyền</li><li><strong>market</strong> /ˈmɑːkɪt/ — chợ</li><li><strong>vest</strong> /vest/ — áo gi-lê / áo ba lỗ</li></ul>"
+            },
+            {
+              "heading": "3. Tổng hợp Mẫu câu giao tiếp",
+              "content": "<ul class='list-disc pl-6 space-y-2'><li><strong>Unit 5:</strong> He&#x27;s answering a question. — Nói bạn nam đang trả lời câu hỏi.</li><li><strong>Unit 6:</strong> Is there a fox? — Hỏi có con vật/vật gì không.</li><li><strong>Unit 7:</strong> Pass me the jam, please. — Nhờ ai đưa cho mình đồ ăn lịch sự.</li><li><strong>Unit 8:</strong> Can you draw a van? — Hỏi khả năng của bạn.</li></ul>"
+            },
+            {
+              "heading": "Nguồn và cách sử dụng",
+              "content": "<p>Đề ôn tập bổ trợ tự biên soạn cho <strong>Global Success 2, Units 5–8</strong>. Có thể làm trực tiếp dạng bài tập hoặc vào mục Phòng Luyện Thi (25 phút bấm giờ).</p>"
+            }
+          ]
+        },
+        "exercises": [
+          {
+            "id": "anh2-r2-ex1",
+            "type": "mcq",
+            "question": "[Unit 5] Từ “question” có nghĩa là gì?",
+            "options": [
+              "câu đố / bài đố vui",
+              "hình vuông",
+              "câu hỏi",
+              "lớp học"
+            ],
+            "correct": 2,
+            "explanation": "question: câu hỏi."
+          },
+          {
+            "id": "anh2-r2-ex2",
+            "type": "mcq",
+            "question": "[Unit 5] Từ tiếng Anh nào có nghĩa là “câu đố / bài đố vui”?",
+            "options": [
+              "quiz",
+              "fox",
+              "ox",
+              "farm"
+            ],
+            "correct": 0,
+            "explanation": "“câu đố / bài đố vui” là “quiz”."
+          },
+          {
+            "id": "anh2-r2-ex3",
+            "type": "mcq",
+            "question": "[Unit 6] Từ tiếng Anh nào có nghĩa là “cái hộp”?",
+            "options": [
+              "box",
+              "six",
+              "jam",
+              "jelly"
+            ],
+            "correct": 0,
+            "explanation": "“cái hộp” là “box”."
+          },
+          {
+            "id": "anh2-r2-ex4",
+            "type": "mcq",
+            "question": "[Unit 6] Từ “fox” có nghĩa là gì?",
+            "options": [
+              "con cáo",
+              "yên lặng",
+              "cái hộp",
+              "con bò đực"
+            ],
+            "correct": 0,
+            "explanation": "fox: con cáo."
+          },
+          {
+            "id": "anh2-r2-ex5",
+            "type": "mcq",
+            "question": "[Unit 7] Từ “jam” có nghĩa là gì?",
+            "options": [
+              "mứt",
+              "con cáo",
+              "con bò đực",
+              "nông trại"
+            ],
+            "correct": 0,
+            "explanation": "jam: mứt."
+          },
+          {
+            "id": "anh2-r2-ex6",
+            "type": "mcq",
+            "question": "[Unit 7] Từ tiếng Anh nào có nghĩa là “thạch”?",
+            "options": [
+              "jar",
+              "van",
+              "jelly",
+              "village"
+            ],
+            "correct": 2,
+            "explanation": "“thạch” là “jelly”."
+          },
+          {
+            "id": "anh2-r2-ex7",
+            "type": "mcq",
+            "question": "[Unit 8] Từ tiếng Anh nào có nghĩa là “xe tải nhỏ”?",
+            "options": [
+              "volleyball",
+              "market",
+              "van",
+              "vest"
+            ],
+            "correct": 2,
+            "explanation": "“xe tải nhỏ” là “van”."
+          },
+          {
+            "id": "anh2-r2-ex8",
+            "type": "mcq",
+            "question": "[Unit 8] Từ “village” có nghĩa là gì?",
+            "options": [
+              "mứt",
+              "thạch",
+              "ngôi làng",
+              "nước ép"
+            ],
+            "correct": 2,
+            "explanation": "village: ngôi làng."
+          },
+          {
+            "id": "anh2-r2-ex9",
+            "type": "mcq",
+            "question": "[Unit 5] Trong bài “In the classroom”, chữ Qq luyện âm nào?",
+            "options": [
+              "/t/",
+              "/p/",
+              "/kw/",
+              "/k/"
+            ],
+            "correct": 2,
+            "explanation": "Unit 5 luyện chữ Qq với âm /kw/."
+          },
+          {
+            "id": "anh2-r2-ex10",
+            "type": "mcq",
+            "question": "[Unit 6] Chọn từ đúng điền vào câu: “There is a big ______.” (Có một con bò đực to.)",
+            "options": [
+              "classroom",
+              "ox",
+              "quiet",
+              "box"
+            ],
+            "correct": 1,
+            "explanation": "Đáp án đúng là “ox”."
+          },
+          {
+            "id": "anh2-r2-ex11",
+            "type": "mcq",
+            "question": "[Unit 7] Trong bài “In the kitchen”, chữ Jj luyện âm nào?",
+            "options": [
+              "/dʒ/",
+              "/k/",
+              "/s/",
+              "/r/"
+            ],
+            "correct": 0,
+            "explanation": "Unit 7 luyện chữ Jj với âm /dʒ/."
+          },
+          {
+            "id": "anh2-r2-ex12",
+            "type": "mcq",
+            "question": "[Unit 8] Chọn từ đúng điền vào câu: “We play ______.” (Chúng tớ chơi bóng chuyền.)",
+            "options": [
+              "box",
+              "fox",
+              "ox",
+              "volleyball"
+            ],
+            "correct": 3,
+            "explanation": "Đáp án đúng là “volleyball”."
+          },
+          {
+            "id": "anh2-r2-ex13",
+            "type": "msq",
+            "question_text": "Chọn Đúng hoặc Sai: Những từ dưới đây xuất hiện trong Review 2 (Units 5–8):",
+            "options": [
+              "question",
+              "box",
+              "jam",
+              "van"
+            ],
+            "correct": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "explanation": "Cả 4 từ đều thuộc nhóm bài ôn tập Units 5–8."
+          },
+          {
+            "id": "anh2-r2-ex14",
+            "type": "matching",
+            "question": "Ghép mỗi từ tiêu biểu của Units 5–8 với nghĩa tiếng Việt:",
+            "pairs": [
+              {
+                "left": "question",
+                "right": "câu hỏi"
+              },
+              {
+                "left": "box",
+                "right": "cái hộp"
+              },
+              {
+                "left": "jam",
+                "right": "mứt"
+              },
+              {
+                "left": "van",
+                "right": "xe tải nhỏ"
+              }
+            ],
+            "explanation": "Bốn từ đại diện cho 4 Unit trong bài ôn tập này."
+          },
+          {
+            "id": "anh2-r2-ex15",
+            "type": "fib",
+            "mode": "easy",
+            "question_text": "Điền từ còn thiếu cho từng câu ôn tập:",
+            "sentences": [
+              "He's answering a {0}.",
+              "Put the toy in the {0}.",
+              "Spread sweet {0} on bread.",
+              "Can you draw a blue {0}?"
+            ],
+            "blanks": [
+              "question",
+              "box",
+              "jam",
+              "van"
+            ],
+            "explanation": "Đáp án: question, box, jam, van."
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "subject": "Tiếng Anh 2",
+  "subject_id": 48,
+  "lessons": [
+    {
+      "id": "anh2-unit-4-in-the-countryside",
+      "name": "Unit 4: In the countryside",
+      "slug": "unit-4-in-the-countryside",
+      "chapter": "Unit 4: In the countryside",
+      "chapter_id": "A2",
+      "lesson_id": 4,
+      "description": "Ở miền quê — Chữ cái Rr (/r/), từ vựng cơ bản và mẫu câu ngắn Tiếng Anh 2.",
+      "duration_minutes": 60,
+      "difficulty_level": "easy",
+      "is_published": true,
+      "has_sub_lessons": true,
+      "learning_objectives": [
+        "Nhận diện và đọc đúng chữ cái Rr — âm /r/.",
+        "Ghi nhớ 5 từ vựng chủ đề Ở miền quê.",
+        "Nói được mẫu câu: “What can you see?”",
+        "Nghe hiểu bài vè (Chant) ngắn và tự luyện trò chơi vui cùng phụ huynh."
+      ],
+      "sub_lessons": [
+        {
+          "id": "anh2-unit-4-p1",
+          "name": "Part 1: Phonics & Vocabulary",
+          "slug": "p1-phonics-vocabulary",
+          "description": "Làm quen chữ Rr (/r/) và 5 từ vựng kèm Flashcard có đọc mẫu.",
+          "duration_minutes": 15,
+          "difficulty_level": "easy",
+          "order": 1,
+          "file": "anh2-unit-4-p1-phonics-vocabulary.json"
+        },
+        {
+          "id": "anh2-unit-4-p2",
+          "name": "Part 2: Sentence Patterns & Speaking",
+          "slug": "p2-sentence-patterns",
+          "description": "Mẫu câu ngắn giao tiếp và hội thoại chủ đề Ở miền quê.",
+          "duration_minutes": 15,
+          "difficulty_level": "easy",
+          "order": 2,
+          "file": "anh2-unit-4-p2-sentence-patterns.json"
+        },
+        {
+          "id": "anh2-unit-4-p3",
+          "name": "Part 3: Listening & Chant",
+          "slug": "p3-listening-chant",
+          "description": "Bài vè nhịp điệu (Chant) và luyện nghe chọn từ của Unit 4.",
+          "duration_minutes": 15,
+          "difficulty_level": "easy",
+          "order": 3,
+          "file": "anh2-unit-4-p3-listening-chant.json"
+        },
+        {
+          "id": "anh2-unit-4-p4",
+          "name": "Part 4: Fun Practice & Mini-Check",
+          "slug": "p4-fun-practice",
+          "description": "Ghép từ, điền từ có gợi ý và kiểm tra nhanh cuối bài học.",
+          "duration_minutes": 15,
+          "difficulty_level": "easy",
+          "order": 4,
+          "file": "anh2-unit-4-p4-fun-practice.json"
+        }
+      ]
+    }
+  ]
+}

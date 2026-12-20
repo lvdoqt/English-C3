@@ -1,0 +1,85 @@
+---
+import Layout from '@/layouts/Layout.astro';
+import { getSubjectGradeCombinations } from '@/lib/lessons';
+
+const base = import.meta.env.BASE_URL;
+const grades = getSubjectGradeCombinations()
+  .map(c => Number(c.grade.id))
+  .sort((a, b) => b - a);
+const thptGrades = grades.filter(g => g >= 10);
+const thcsGrades = grades.filter(g => g >= 6 && g <= 9);
+const primaryGrades = grades.filter(g => g <= 5);
+---
+
+<Layout
+  title="Tìm kiếm bài học, ngữ pháp, từ vựng & đề thi — Global Success"
+  description="Tìm nhanh mọi chủ điểm ngữ pháp, bài học, từ vựng và đề thi tiếng Anh Global Success lớp 1–12."
+>
+  <section class="bg-gradient-to-br from-blue-700 via-indigo-700 to-cyan-600 text-white pt-28 pb-12">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h1 class="text-3xl sm:text-4xl font-display font-black mb-2">Tìm kiếm toàn trang</h1>
+      <p class="text-white/85 text-sm sm:text-base">Gõ không dấu hoặc có dấu đều được — ví dụ: <em>past perfect</em>, <em>cleft sentences</em>, <em>menh de quan he</em>, <em>urbanisation</em>.</p>
+    </div>
+  </section>
+
+  <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-6" id="sp-root" data-base={base}>
+    <div class="bg-white dark:bg-gray-800 rounded-2xl border border-gray-200 dark:border-gray-700 p-5 shadow-sm grid grid-cols-1 md:grid-cols-4 gap-3">
+      <input
+        id="sp-search-input"
+        type="search"
+        placeholder="Nhập từ khóa cần tìm..."
+        class="md:col-span-2 px-4 py-3 rounded-xl border-2 border-gray-300 dark:border-gray-600 bg-gray-50 dark:bg-gray-700 text-gray-900 dark:text-gray-100 focus:border-blue-500 focus:outline-none"
+      />
+      <select
+        id="sp-kind-filter"
+        class="px-4 py-3 rounded-xl border border-gray-300 dark:border-gray-600 bg-gray-50 dark:bg-gray-700 text-sm text-gray-900 dark:text-gray-100 cursor-pointer"
+      >
+        <option value="all">Tất cả loại nội dung</option>
+        <option value="lesson">Bài học chi tiết</option>
+        <option value="unit">Unit / Chương</option>
+        <option value="review">Ôn tập (Review)</option>
+        <option value="vocab">Từ vựng</option>
+        <option value="exam">Đề thi bấm giờ</option>
+      </select>
+      <select
+        id="sp-grade-filter"
+        class="px-4 py-3 rounded-xl border border-gray-300 dark:border-gray-600 bg-gray-50 dark:bg-gray-700 text-sm text-gray-900 dark:text-gray-100 cursor-pointer"
+      >
+        <option value="">Tất cả khối lớp (1–12)</option>
+        {thptGrades.length > 0 && (
+          <optgroup label="THPT">
+            {thptGrades.map(g => <option value={String(g)}>Lớp {g}</option>)}
+          </optgroup>
+        )}
+        {thcsGrades.length > 0 && (
+          <optgroup label="THCS">
+            {thcsGrades.map(g => <option value={String(g)}>Lớp {g}</option>)}
+          </optgroup>
+        )}
+        {primaryGrades.length > 0 && (
+          <optgroup label="Tiểu học">
+            {primaryGrades.map(g => <option value={String(g)}>Lớp {g}</option>)}
+          </optgroup>
+        )}
+      </select>
+    </div>
+
+    <div class="flex items-center justify-between text-sm text-gray-600 dark:text-gray-400">
+      <span id="sp-result-count" class="font-semibold"></span>
+      <span>Mẹo: nhấn <kbd class="px-1.5 py-0.5 rounded bg-gray-200 dark:bg-gray-700 text-xs font-mono">Ctrl+K</kbd> ở bất kỳ trang nào để tìm nhanh.</span>
+    </div>
+
+    <div id="sp-results" class="min-h-[260px]"></div>
+  </div>
+
+  <script>
+    import { initSearchPage } from '@/lib/global-search';
+    const root = document.getElementById('sp-root');
+    const baseUrl = root?.dataset.base || '/anh/';
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', () => initSearchPage(baseUrl));
+    } else {
+      initSearchPage(baseUrl);
+    }
+  </script>
+</Layout>

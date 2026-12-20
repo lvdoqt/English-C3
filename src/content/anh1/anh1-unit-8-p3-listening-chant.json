@@ -1,0 +1,182 @@
+{
+  "id": "anh1-unit-8-p3",
+  "name": "Part 3: Listening & Chant — In the park",
+  "content": {
+    "theory": {
+      "title": "Nghe hiểu & Bài vè (Chant) — Unit 8: In the park",
+      "sections": [
+        {
+          "heading": "1. Chant — Bài vè nhịp điệu Unit 8",
+          "content": "<div class='bg-amber-50 dark:bg-amber-900/20 border-l-4 border-amber-500 p-5 rounded-xl'><div class='whitespace-pre-line text-base font-medium leading-relaxed text-amber-950 dark:text-amber-100'>H, h, head! Nod your head!\nH, h, hair! Comb your hair!\nH, h, hand! Clap your hand!\nH, h, horse! Run, run, horse!\nIn the park we jump and play,\nHappy, happy every day!</div></div>"
+        },
+        {
+          "heading": "2. Listening Script — Câu luyện nghe ngắn",
+          "content": "<ol class='list-decimal pl-6 space-y-2'><li>Touch your head.</li><li>Touch your hair.</li><li>Clap your hands.</li><li>Look at the brown horse.</li></ol>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề, âm chữ cái (Phonics) và mẫu câu của <strong>Global Success 1, Unit 8</strong> (In the park). Hội thoại, bài vè (Chant), câu ví dụ và bài tập được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý học cùng phụ huynh: Bấm nút loa 🔊 để bé nghe và nhắc lại chậm rãi theo giọng đọc trình duyệt, sau đó lưu từ vựng vào Sổ từ SRS bằng nút ★ để ôn tập hằng ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Đọc Chant & Nghe chọn từ",
+    "exercises_heading": "Bài tập Nghe & Nhịp điệu",
+    "practice": [
+      {
+        "id": "anh1-u8-p3-read1",
+        "type": "reading",
+        "title": "Chant Unit 8: In the park",
+        "text": "H, h, head! Nod your head!\nH, h, hair! Comb your hair!\nH, h, hand! Clap your hand!\nH, h, horse! Run, run, horse!\nIn the park we jump and play,\nHappy, happy every day!"
+      },
+      {
+        "id": "anh1-u8-p3-au1",
+        "type": "audio",
+        "question": "Bấm loa nghe kỹ và chọn đúng từ bạn nghe được (câu 1):",
+        "term": "hair",
+        "options": [
+          "hair",
+          "toy",
+          "face",
+          "father"
+        ],
+        "correct": 0,
+        "explanation": "Từ đúng là “hair” (mái tóc)."
+      },
+      {
+        "id": "anh1-u8-p3-au2",
+        "type": "audio",
+        "question": "Bấm loa nghe kỹ và chọn đúng từ bạn nghe được (câu 2):",
+        "term": "hand",
+        "options": [
+          "face",
+          "hand",
+          "father",
+          "foot"
+        ],
+        "correct": 1,
+        "explanation": "Từ đúng là “hand” (bàn tay)."
+      },
+      {
+        "id": "anh1-u8-p3-au3",
+        "type": "audio",
+        "question": "Bấm loa nghe kỹ và chọn đúng từ bạn nghe được (câu 3):",
+        "term": "head",
+        "options": [
+          "father",
+          "foot",
+          "head",
+          "football"
+        ],
+        "correct": 2,
+        "explanation": "Từ đúng là “head” (cái đầu)."
+      },
+      {
+        "id": "anh1-u8-p3-m1",
+        "type": "matching",
+        "question": "Ghép từ trong bài Chant với nghĩa tiếng Việt:",
+        "pairs": [
+          {
+            "left": "hair",
+            "right": "mái tóc"
+          },
+          {
+            "left": "hand",
+            "right": "bàn tay"
+          },
+          {
+            "left": "head",
+            "right": "cái đầu"
+          },
+          {
+            "left": "horse",
+            "right": "con ngựa"
+          }
+        ],
+        "explanation": "Ôn lại từ vựng ngay sau khi nghe Chant sẽ giúp bé nhớ lâu hơn."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh1-u8-p3-ex1",
+        "type": "mcq",
+        "question": "Trong câu nghe số 1 (“Touch your ______.”), từ nào phù hợp nhất?",
+        "options": [
+          "girl",
+          "head",
+          "goat",
+          "green"
+        ],
+        "correct": 1,
+        "explanation": "Câu đầy đủ trong bài nghe là: “Touch your head.”."
+      },
+      {
+        "id": "anh1-u8-p3-ex2",
+        "type": "mcq",
+        "question": "Trong câu nghe số 2 (“Touch your ______.”), từ nào phù hợp nhất?",
+        "options": [
+          "goat",
+          "green",
+          "hair",
+          "hand"
+        ],
+        "correct": 2,
+        "explanation": "Câu đầy đủ trong bài nghe là: “Touch your hair.”."
+      },
+      {
+        "id": "anh1-u8-p3-ex3",
+        "type": "mcq",
+        "question": "Trong câu nghe số 3 (“Clap your ______s.”), từ nào phù hợp nhất?",
+        "options": [
+          "green",
+          "hair",
+          "head",
+          "hand"
+        ],
+        "correct": 3,
+        "explanation": "Câu đầy đủ trong bài nghe là: “Clap your hands.”."
+      },
+      {
+        "id": "anh1-u8-p3-ex4",
+        "type": "mcq",
+        "question": "Chủ đề của bài Chant ở Unit 8 là gì?",
+        "options": [
+          "In the park",
+          "At the zoo",
+          "At the bus stop",
+          "At the lake"
+        ],
+        "correct": 0,
+        "explanation": "Unit 8 có chủ đề: In the park (Trong công viên)."
+      },
+      {
+        "id": "anh1-u8-p3-ex5",
+        "type": "mcq",
+        "question": "Âm Phonics trọng tâm trong bài Chant của Unit 8 (chữ Hh) là âm nào?",
+        "options": [
+          "/m/",
+          "/h/",
+          "/ʌ/",
+          "/l/"
+        ],
+        "correct": 1,
+        "explanation": "Chữ Hh trong Unit 8 luyện âm /h/."
+      },
+      {
+        "id": "anh1-u8-p3-ex6",
+        "type": "msq",
+        "question_text": "Chọn Đúng hoặc Sai: Những từ sau có thuộc bài học Unit 8 (In the park) không?",
+        "options": [
+          "hair",
+          "cup",
+          "hand",
+          "bag"
+        ],
+        "correct": [
+          0,
+          2
+        ],
+        "explanation": "Đúng: hair, hand. Sai: cup, bag."
+      }
+    ]
+  }
+}

@@ -1,6 +1,56 @@
 ---
 import Layout from "@/layouts/Layout.astro";
+import PersonalDashboard from "@/components/PersonalDashboard.astro";
+import { getAllLessons, getSubjectGradeCombinations } from "@/lib/lessons";
+import { getAllExams } from "@/lib/exams";
+
 const base = import.meta.env.BASE_URL;
+const availableGrades = new Set(getSubjectGradeCombinations().map(c => Number(c.grade.id)));
+const activeGradeCount = availableGrades.size;
+const totalLessons = getAllLessons().length;
+const totalExams = getAllExams(base).length;
+
+const gradeGroups = [
+  {
+    key: "tieu-hoc",
+    title: "Tiểu học",
+    subtitle: "Lớp 1–5 · Làm quen Phonics, từ vựng & giao tiếp cơ bản",
+    badgeClass: "bg-sky-100 dark:bg-sky-900/40 text-sky-700 dark:text-sky-300",
+    gridClass: "grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4",
+    items: [
+      { grade: 1, color: "from-sky-400 to-cyan-500", glow: "shadow-sky-200 dark:shadow-sky-900/50", icon: "🎈", label: "Tiểu học", border: "hover:border-sky-300 dark:hover:border-sky-700" },
+      { grade: 2, color: "from-teal-400 to-emerald-500", glow: "shadow-teal-200 dark:shadow-teal-900/50", icon: "🦋", label: "Tiểu học", border: "hover:border-teal-300 dark:hover:border-teal-700" },
+      { grade: 3, color: "from-lime-400 to-green-500", glow: "shadow-lime-200 dark:shadow-lime-900/50", icon: "🌈", label: "Tiểu học", border: "hover:border-lime-300 dark:hover:border-lime-700" },
+      { grade: 4, color: "from-yellow-400 to-amber-500", glow: "shadow-amber-200 dark:shadow-amber-900/50", icon: "🎨", label: "Tiểu học", border: "hover:border-yellow-300 dark:hover:border-yellow-700" },
+      { grade: 5, color: "from-pink-400 to-rose-500", glow: "shadow-pink-200 dark:shadow-pink-900/50", icon: "⭐", label: "Tiểu học", border: "hover:border-pink-300 dark:hover:border-pink-700" },
+    ],
+  },
+  {
+    key: "thcs",
+    title: "Trung học cơ sở (THCS)",
+    subtitle: "Lớp 6–9 · Xây nền tảng 4 kỹ năng & luyện thi vào lớp 10",
+    badgeClass: "bg-emerald-100 dark:bg-emerald-900/40 text-emerald-700 dark:text-emerald-300",
+    gridClass: "grid grid-cols-2 sm:grid-cols-4 gap-4",
+    items: [
+      { grade: 6, color: "from-orange-400 to-red-500", glow: "shadow-orange-200 dark:shadow-orange-900/50", icon: "🌱", label: "THCS", border: "hover:border-orange-300 dark:hover:border-orange-700" },
+      { grade: 7, color: "from-rose-500 to-pink-600", glow: "shadow-rose-200 dark:shadow-rose-900/50", icon: "🎯", label: "THCS", border: "hover:border-rose-300 dark:hover:border-rose-700" },
+      { grade: 8, color: "from-amber-500 to-orange-600", glow: "shadow-amber-200 dark:shadow-amber-900/50", icon: "💡", label: "THCS", border: "hover:border-amber-300 dark:hover:border-amber-700" },
+      { grade: 9, color: "from-emerald-500 to-teal-600", glow: "shadow-emerald-200 dark:shadow-emerald-900/50", icon: "🌟", label: "THCS", border: "hover:border-emerald-300 dark:hover:border-emerald-700" },
+    ],
+  },
+  {
+    key: "thpt",
+    title: "Trung học phổ thông (THPT)",
+    subtitle: "Lớp 10–12 · Tiếng Anh học thuật & luyện thi Tốt nghiệp THPT",
+    badgeClass: "bg-violet-100 dark:bg-violet-900/40 text-violet-700 dark:text-violet-300",
+    gridClass: "grid grid-cols-1 sm:grid-cols-3 gap-4",
+    items: [
+      { grade: 10, color: "from-cyan-500 to-blue-600", glow: "shadow-cyan-200 dark:shadow-cyan-900/50", icon: "🚀", label: "THPT", border: "hover:border-cyan-300 dark:hover:border-cyan-700" },
+      { grade: 11, color: "from-blue-500 to-indigo-600", glow: "shadow-blue-200 dark:shadow-blue-900/50", icon: "📖", label: "THPT", border: "hover:border-blue-300 dark:hover:border-blue-700" },
+      { grade: 12, color: "from-violet-500 to-purple-600", glow: "shadow-purple-200 dark:shadow-purple-900/50", icon: "🎓", label: "THPT", border: "hover:border-violet-300 dark:hover:border-violet-700" },
+    ],
+  },
+];
 ---
 
 <Layout title="Học Tiếng Anh - Global Success | Nền tảng học tập thông minh">
@@ -89,7 +139,7 @@ const base = import.meta.env.BASE_URL;
         style="animation-delay:0.2s"
       >
         Nền tảng học Tiếng Anh thông minh <strong class="text-white"
-          >lớp 6–12</strong
+          >lớp 1–12</strong
         > theo chương trình Global Success. Bài học chất lượng · Luyện tập đa dạng
         · Hoàn toàn miễn phí.
       </p>
@@ -154,12 +204,12 @@ const base = import.meta.env.BASE_URL;
         style="animation-delay:0.4s"
       >
         <div class="text-center">
-          <p class="text-3xl font-black text-white drop-shadow">7</p>
-          <p class="text-xs text-white/70 font-medium mt-0.5">Khối lớp</p>
+          <p class="text-3xl font-black text-white drop-shadow">{activeGradeCount}</p>
+          <p class="text-xs text-white/70 font-medium mt-0.5">Khối lớp đang mở</p>
         </div>
         <div class="w-px bg-white/20 self-stretch"></div>
         <div class="text-center">
-          <p class="text-3xl font-black text-white drop-shadow">100+</p>
+          <p class="text-3xl font-black text-white drop-shadow">{totalLessons}+</p>
           <p class="text-xs text-white/70 font-medium mt-0.5">Bài học</p>
         </div>
         <div class="w-px bg-white/20 self-stretch"></div>
@@ -194,6 +244,9 @@ const base = import.meta.env.BASE_URL;
       </svg>
     </a>
   </section>
+
+  <!-- ========== PERSONAL DASHBOARD (hydrated from localStorage) ========== -->
+  <PersonalDashboard />
 
   <!-- ========== GRADES SECTION ========== -->
   <section id="grades" class="py-20 relative overflow-hidden">
@@ -233,96 +286,67 @@ const base = import.meta.env.BASE_URL;
         </p>
       </div>
 
-      <!-- Grade cards grid -->
-      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-7 gap-4">
-        {
-          [
-            {
-              grade: 12,
-              href: `${base}lessons/tieng-anh-12`,
-              color: "from-violet-500 to-purple-600",
-              glow: "shadow-purple-200 dark:shadow-purple-900/50",
-              icon: "🎓",
-              label: "THPT",
-              border: "hover:border-violet-300 dark:hover:border-violet-700",
-            },
-            {
-              grade: 11,
-              href: `${base}lessons/tieng-anh-11`,
-              color: "from-blue-500 to-indigo-600",
-              glow: "shadow-blue-200 dark:shadow-blue-900/50",
-              icon: "📖",
-              label: "THPT",
-              border: "hover:border-blue-300 dark:hover:border-blue-700",
-            },
-            {
-              grade: 10,
-              href: `${base}lessons/tieng-anh-10`,
-              color: "from-cyan-500 to-blue-600",
-              glow: "shadow-cyan-200 dark:shadow-cyan-900/50",
-              icon: "🚀",
-              label: "THPT",
-              border: "hover:border-cyan-300 dark:hover:border-cyan-700",
-            },
-            {
-              grade: 9,
-              href: `${base}lessons/tieng-anh-9`,
-              color: "from-emerald-500 to-teal-600",
-              glow: "shadow-emerald-200 dark:shadow-emerald-900/50",
-              icon: "🌟",
-              label: "THCS",
-              border: "hover:border-emerald-300 dark:hover:border-emerald-700",
-            },
-            {
-              grade: 8,
-              href: `${base}lessons/tieng-anh-8`,
-              color: "from-amber-500 to-orange-600",
-              glow: "shadow-amber-200 dark:shadow-amber-900/50",
-              icon: "💡",
-              label: "THCS",
-              border: "hover:border-amber-300 dark:hover:border-amber-700",
-            },
-            {
-              grade: 7,
-              href: `${base}lessons/tieng-anh-7`,
-              color: "from-rose-500 to-pink-600",
-              glow: "shadow-rose-200 dark:shadow-rose-900/50",
-              icon: "🎯",
-              label: "THCS",
-              border: "hover:border-rose-300 dark:hover:border-rose-700",
-            },
-            {
-              grade: 6,
-              href: `${base}lessons/tieng-anh-6`,
-              color: "from-orange-400 to-red-500",
-              glow: "shadow-orange-200 dark:shadow-orange-900/50",
-              icon: "🌱",
-              label: "THCS",
-              border: "hover:border-orange-300 dark:hover:border-orange-700",
-            },
-          ].map(({ grade, href, color, glow, icon, label, border }) => (
-            <a
-              href={href}
-              class={`grade-card group ${border}`}
-              id={`grade-card-${grade}`}
-            >
-              <div
-                class={`grade-icon-wrap bg-gradient-to-br ${color} shadow-lg ${glow}`}
-              >
-                <span class="text-2xl font-black text-white leading-none">
-                  {grade}
-                </span>
-              </div>
-              <span class="text-xl" aria-hidden="true">
-                {icon}
+      <!-- Grade cards grouped by 3 education levels -->
+      <div class="space-y-10">
+        {gradeGroups.map(group => (
+          <div>
+            <div class="flex flex-wrap items-center gap-3 mb-4">
+              <span class={`inline-flex items-center px-3 py-1 rounded-full text-xs font-bold ${group.badgeClass}`}>
+                {group.title}
               </span>
-              <p class="font-bold text-gray-800 dark:text-white text-sm">
-                Lớp {grade}
-              </p>
-              <span class="level-badge">{label}</span>
-            </a>
-          ))
-        }
+              <span class="text-sm text-gray-500 dark:text-gray-400">{group.subtitle}</span>
+            </div>
+            <div class={group.gridClass}>
+              {group.items.map(({ grade, color, glow, icon, label, border }) => (
+                availableGrades.has(grade) ? (
+                  <a
+                    href={`${base}lessons/tieng-anh-${grade}`}
+                    class={`grade-card group ${border}`}
+                    id={`grade-card-${grade}`}
+                  >
+                    <div
+                      class={`grade-icon-wrap bg-gradient-to-br ${color} shadow-lg ${glow}`}
+                    >
+                      <span class="text-2xl font-black text-white leading-none">
+                        {grade}
+                      </span>
+                    </div>
+                    <span class="text-xl" aria-hidden="true">
+                      {icon}
+                    </span>
+                    <p class="font-bold text-gray-800 dark:text-white text-sm">
+                      Lớp {grade}
+                    </p>
+                    <span class="level-badge">{label}</span>
+                  </a>
+                ) : (
+                  <div
+                    class="grade-card opacity-65 cursor-default select-none border-dashed border-gray-200 dark:border-gray-700 hover:translate-y-0 hover:shadow-sm"
+                    id={`grade-card-${grade}`}
+                    aria-disabled="true"
+                  >
+                    <div
+                      class={`grade-icon-wrap bg-gradient-to-br ${color} opacity-60 shadow-sm`}
+                    >
+                      <span class="text-2xl font-black text-white leading-none">
+                        {grade}
+                      </span>
+                    </div>
+                    <span class="text-xl opacity-75" aria-hidden="true">
+                      {icon}
+                    </span>
+                    <p class="font-bold text-gray-600 dark:text-gray-400 text-sm">
+                      Lớp {grade}
+                    </p>
+                    <span class="text-[11px] px-2 py-0.5 bg-amber-100 dark:bg-amber-900/40 text-amber-700 dark:text-amber-300 rounded-full font-semibold">
+                      Sắp ra mắt
+                    </span>
+                  </div>
+                )
+              ))}
+            </div>
+          </div>
+        ))}
       </div>
     </div>
   </section>
@@ -338,7 +362,7 @@ const base = import.meta.env.BASE_URL;
             </span>
             <h2 class="text-2xl sm:text-3xl font-display font-black">Kho Từ Vựng &amp; Sổ Từ SRS</h2>
             <p class="text-white/85 text-sm sm:text-base leading-relaxed">
-              Lưu từ khó theo từng Unit lớp 6–12, nghe giọng Anh–Anh / Anh–Mỹ, ôn Flashcard lặp lại ngắt quãng, trắc nghiệm nghĩa và nghe chép chính tả.
+              Lưu từ khó theo từng Unit lớp 1–12, nghe giọng Anh–Anh / Anh–Mỹ, ôn Flashcard lặp lại ngắt quãng, trắc nghiệm nghĩa và nghe chép chính tả.
             </p>
             <span class="inline-flex items-center gap-2 pt-2 font-bold text-sm">
               Mở sổ từ vựng <span class="group-hover:translate-x-1 transition-transform">→</span>
@@ -349,7 +373,7 @@ const base = import.meta.env.BASE_URL;
         <a href={`${base}luyen-thi`} class="group relative overflow-hidden rounded-3xl bg-gradient-to-br from-violet-700 to-rose-600 p-8 text-white shadow-lg hover:shadow-2xl transition-all hover:-translate-y-1">
           <div class="relative z-10 space-y-3">
             <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/20 text-xs font-bold">
-              ⏱️ 37 Đề thi &amp; Kiểm tra
+              ⏱️ {totalExams} Đề thi &amp; Kiểm tra
             </span>
             <h2 class="text-2xl sm:text-3xl font-display font-black">Phòng Luyện Thi Bấm Giờ</h2>
             <p class="text-white/85 text-sm sm:text-base leading-relaxed">
@@ -409,7 +433,7 @@ const base = import.meta.env.BASE_URL;
           </h3>
           <p class="text-gray-500 dark:text-gray-400 text-sm leading-relaxed">
             Bài giảng bám sát chương trình sách giáo khoa Global Success theo
-            chuẩn Bộ GD&ĐT từ lớp 6 đến lớp 12.
+            chuẩn Bộ GD&ĐT từ lớp 1 đến lớp 12.
           </p>
           <div class="feature-arrow">→</div>
         </div>
@@ -495,7 +519,8 @@ const base = import.meta.env.BASE_URL;
           </h3>
           <p class="text-gray-500 dark:text-gray-400 text-sm leading-relaxed">
             Tương thích hoàn hảo trên điện thoại, máy tính bảng và máy tính.
-            Giao diện hỗ trợ cả chế độ sáng và tối giúp học lâu không mỏi mắt.
+            Hỗ trợ Dark Mode và cài đặt PWA để mở lại bài học đã xem ngay cả
+            khi mất mạng.
           </p>
           <div class="feature-arrow">→</div>
         </div>
@@ -720,7 +745,7 @@ const base = import.meta.env.BASE_URL;
           <h3 class="trend-title">Kỹ năng viết luận</h3>
           <p class="trend-desc">
             Hướng dẫn viết các dạng bài luận tiếng Anh: mô tả, lập luận, thuyết
-            phục. Bám sát đề thi từ lớp 6 đến lớp 12.
+            phục. Bám sát đề thi từ lớp 1 đến lớp 12.
           </p>
           <div class="trend-bar">
             <div
@@ -785,7 +810,7 @@ const base = import.meta.env.BASE_URL;
           Hành trình học <span class="gradient-text">Tiếng Anh</span>
         </h2>
         <p class="text-lg text-gray-500 dark:text-gray-400 max-w-2xl mx-auto">
-          Từ những bước đầu tiên đến thành thạo tiếng Anh trong 7 năm học
+          Từ những bước đầu tiên đến thành thạo tiếng Anh xuyên suốt 12 năm học
         </p>
       </div>
 
@@ -802,63 +827,60 @@ const base = import.meta.env.BASE_URL;
           <!-- Step 1 -->
           <div class="path-step">
             <div
-              class="path-step-number bg-gradient-to-br from-blue-400 to-cyan-500"
+              class="path-step-number bg-gradient-to-br from-sky-400 to-teal-500"
             >
               1
             </div>
             <h3 class="text-lg font-bold text-gray-900 dark:text-white mb-2">
-              Khởi đầu (Lớp 6-7)
+              Tiểu học (Lớp 1–5)
             </h3>
             <p class="text-sm text-gray-500 dark:text-gray-400">
-              Xây dựng nền tảng từ vựng, ngữ pháp cơ bản. Làm quen với 4 kỹ
-              năng: Nghe - Nói - Đọc - Viết.
+              Làm quen chữ cái, âm Phonics, từ vựng gần gũi, bài vè nhịp điệu và mẫu câu giao tiếp ngắn hằng ngày.
             </p>
             <div class="flex flex-wrap gap-1 mt-3">
+              <span class="skill-tag">Phonics</span>
               <span class="skill-tag">Từ vựng</span>
-              <span class="skill-tag">Ngữ âm</span>
-              <span class="skill-tag">Giao tiếp</span>
+              <span class="skill-tag">Chant</span>
             </div>
           </div>
 
           <!-- Step 2 -->
           <div class="path-step">
             <div
-              class="path-step-number bg-gradient-to-br from-indigo-500 to-blue-600"
+              class="path-step-number bg-gradient-to-br from-blue-400 to-cyan-500"
             >
               2
             </div>
             <h3 class="text-lg font-bold text-gray-900 dark:text-white mb-2">
-              Phát triển (Lớp 8-9)
+              Nền tảng THCS (Lớp 6–7)
             </h3>
             <p class="text-sm text-gray-500 dark:text-gray-400">
-              Mở rộng vốn từ, nắm vững ngữ pháp nâng cao. Luyện viết đoạn văn và
-              kỹ năng đọc hiểu.
+              Xây dựng nền tảng từ vựng, ngữ pháp cơ bản. Làm quen với 4 kỹ năng: Nghe - Nói - Đọc - Viết.
             </p>
             <div class="flex flex-wrap gap-1 mt-3">
+              <span class="skill-tag">Ngữ âm</span>
               <span class="skill-tag">Ngữ pháp</span>
-              <span class="skill-tag">Đọc hiểu</span>
-              <span class="skill-tag">Viết luận</span>
+              <span class="skill-tag">Giao tiếp</span>
             </div>
           </div>
 
           <!-- Step 3 -->
           <div class="path-step">
             <div
-              class="path-step-number bg-gradient-to-br from-violet-500 to-indigo-600"
+              class="path-step-number bg-gradient-to-br from-indigo-500 to-blue-600"
             >
               3
             </div>
             <h3 class="text-lg font-bold text-gray-900 dark:text-white mb-2">
-              Nâng cao (Lớp 10-11)
+              Phát triển THCS (Lớp 8–9)
             </h3>
             <p class="text-sm text-gray-500 dark:text-gray-400">
-              Phát triển toàn diện, bắt đầu chuẩn bị IELTS/TOEFL. Tiếng Anh học
-              thuật và chuyên ngành.
+              Mở rộng vốn từ, nắm vững ngữ pháp nâng cao. Luyện viết đoạn văn, đọc hiểu và thi vào lớp 10.
             </p>
             <div class="flex flex-wrap gap-1 mt-3">
-              <span class="skill-tag">Academic</span>
-              <span class="skill-tag">IELTS</span>
-              <span class="skill-tag">Thuyết trình</span>
+              <span class="skill-tag">Đọc hiểu</span>
+              <span class="skill-tag">Viết luận</span>
+              <span class="skill-tag">Vào lớp 10</span>
             </div>
           </div>
 
@@ -870,13 +892,16 @@ const base = import.meta.env.BASE_URL;
               4
             </div>
             <h3 class="text-lg font-bold text-gray-900 dark:text-white mb-2">
-              Thành thạo (Lớp 12)
+              Chinh phục THPT (Lớp 10–12)
             </h3>
             <p class="text-sm text-gray-500 dark:text-gray-400">
-              Ôn luyện thi tốt nghiệp, đại học. Tự tin giao tiếp tiếng Anh và
-              sẵn sàng cho tương lai.
+              Tiếng Anh học thuật, viết báo cáo/biểu đồ, ôn luyện thi Tốt nghiệp THPT và sẵn sàng hội nhập quốc tế.
             </p>
             <div class="flex flex-wrap gap-1 mt-3">
+              <span
+                class="skill-tag bg-violet-100 dark:bg-violet-900/40 text-violet-700 dark:text-violet-300"
+                >Academic</span
+              >
               <span
                 class="skill-tag bg-violet-100 dark:bg-violet-900/40 text-violet-700 dark:text-violet-300"
                 >Thi TN</span
@@ -884,10 +909,6 @@ const base = import.meta.env.BASE_URL;
               <span
                 class="skill-tag bg-violet-100 dark:bg-violet-900/40 text-violet-700 dark:text-violet-300"
                 >Đại học</span
-              >
-              <span
-                class="skill-tag bg-violet-100 dark:bg-violet-900/40 text-violet-700 dark:text-violet-300"
-                >Quốc tế</span
               >
             </div>
           </div>

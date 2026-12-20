@@ -1,0 +1,156 @@
+{
+  "id": "anh1-unit-7-p2",
+  "name": "Part 2: Sentence Patterns & Speaking — In the garden",
+  "content": {
+    "theory": {
+      "title": "Mẫu câu & Luyện nói — Unit 7: In the garden",
+      "sections": [
+        {
+          "heading": "1. Mẫu câu trọng tâm (Sentence Patterns) — Unit 7",
+          "content": "<div class='grid grid-cols-1 md:grid-cols-3 gap-4'><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200 text-base'>There&#x27;s a goat in the garden.</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Nói có con vật ở đâu.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>There&#x27;s a goat in the garden.</em></p></div><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200 text-base'>There&#x27;s a girl by the gate.</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Nói có người ở gần đâu.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>There&#x27;s a girl by the gate.</em></p></div><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200 text-base'>The [thing] is green.</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Nói đồ vật có màu xanh lá.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>The gate is green.</em></p></div></div>"
+        },
+        {
+          "heading": "2. Model Sentences — Câu mẫu luyện nói",
+          "content": "<ul class='list-disc pl-6 space-y-2 text-base font-medium'><li>There&#x27;s a goat in the garden.</li><li>There&#x27;s a girl by the gate.</li><li>The gate is green.</li><li>There&#x27;s a big garden.</li></ul>"
+        },
+        {
+          "heading": "3. Dialogue — Hội thoại ngắn",
+          "content": "<div class='bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl p-5 space-y-2'><p><strong class='text-sky-700 dark:text-sky-300'>Gia:</strong> Look! We are in the garden.</p><p><strong class='text-sky-700 dark:text-sky-300'>Linh:</strong> Wow! There&#x27;s a green gate.</p><p><strong class='text-sky-700 dark:text-sky-300'>Gia:</strong> There&#x27;s a girl by the gate.</p><p><strong class='text-sky-700 dark:text-sky-300'>Linh:</strong> Oh! There&#x27;s a goat in the garden too.</p><p><strong class='text-sky-700 dark:text-sky-300'>Gia:</strong> The goat likes green leaves.</p><p><strong class='text-sky-700 dark:text-sky-300'>Linh:</strong> What a nice garden!</p></div>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề, âm chữ cái (Phonics) và mẫu câu của <strong>Global Success 1, Unit 7</strong> (In the garden). Hội thoại, bài vè (Chant), câu ví dụ và bài tập được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý học cùng phụ huynh: Bấm nút loa 🔊 để bé nghe và nhắc lại chậm rãi theo giọng đọc trình duyệt, sau đó lưu từ vựng vào Sổ từ SRS bằng nút ★ để ôn tập hằng ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Nghe mẫu câu & Ghép nghĩa",
+    "exercises_heading": "Bài tập Mẫu câu",
+    "practice": [
+      {
+        "id": "anh1-u7-p2-au1",
+        "type": "audio",
+        "question": "Nghe câu mẫu và chọn câu đúng nhất:",
+        "term": "There's a goat in the garden.",
+        "options": [
+          "That's my mother.",
+          "He's running.",
+          "She's running.",
+          "There's a goat in the garden."
+        ],
+        "correct": 3,
+        "explanation": "Câu vừa nghe là: “There's a goat in the garden.”."
+      },
+      {
+        "id": "anh1-u7-p2-m1",
+        "type": "matching",
+        "question": "Ghép câu tiếng Anh ở Unit 7 với nghĩa/tình huống phù hợp:",
+        "pairs": [
+          {
+            "left": "There's a goat in the garden.",
+            "right": "Nói có con vật ở đâu."
+          },
+          {
+            "left": "There's a girl by the gate.",
+            "right": "Nói có người ở gần đâu."
+          },
+          {
+            "left": "The gate is green.",
+            "right": "Nói đồ vật có màu xanh lá."
+          },
+          {
+            "left": "There's a big garden.",
+            "right": "Có một khu vườn lớn."
+          }
+        ],
+        "explanation": "Luyện đọc to từng câu tiếng Anh sau khi ghép xong để nhớ mẫu câu tự nhiên."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh1-u7-p2-ex1",
+        "type": "mcq",
+        "question": "Chọn từ đúng để hoàn thành câu: “There's a big ______.” (Có một khu vườn lớn.)",
+        "options": [
+          "monkey",
+          "mother",
+          "mouse",
+          "garden"
+        ],
+        "correct": 3,
+        "explanation": "Từ đúng là “garden” (khu vườn). Câu hoàn chỉnh: There's a big garden."
+      },
+      {
+        "id": "anh1-u7-p2-ex2",
+        "type": "mcq",
+        "question": "Chọn từ đúng để hoàn thành câu: “There's a girl by the ______.” (Có một bé gái bên cạnh cổng.)",
+        "options": [
+          "gate",
+          "mother",
+          "mouse",
+          "bus"
+        ],
+        "correct": 0,
+        "explanation": "Từ đúng là “gate” (cái cổng). Câu hoàn chỉnh: There's a girl by the gate."
+      },
+      {
+        "id": "anh1-u7-p2-ex3",
+        "type": "mcq",
+        "question": "Chọn từ đúng để hoàn thành câu: “She is a happy ______.” (Cô bé là một bé gái vui vẻ.)",
+        "options": [
+          "mouse",
+          "girl",
+          "bus",
+          "running"
+        ],
+        "correct": 1,
+        "explanation": "Từ đúng là “girl” (bé gái). Câu hoàn chỉnh: She is a happy girl."
+      },
+      {
+        "id": "anh1-u7-p2-ex4",
+        "type": "mcq",
+        "question": "Chọn từ đúng để hoàn thành câu: “There's a ______ in the garden.” (Có một con dê trong vườn.)",
+        "options": [
+          "bus",
+          "running",
+          "goat",
+          "sun"
+        ],
+        "correct": 2,
+        "explanation": "Từ đúng là “goat” (con dê). Câu hoàn chỉnh: There's a goat in the garden."
+      },
+      {
+        "id": "anh1-u7-p2-ex5",
+        "type": "mcq",
+        "question": "Mẫu câu “There's a goat in the garden.” dùng khi nào?",
+        "options": [
+          "Nói có con vật ở đâu.",
+          "Nói đồ dùng học tập mình có.",
+          "Gọi tên đồ vật trong lớp học.",
+          "Nói có người ở gần đâu."
+        ],
+        "correct": 0,
+        "explanation": "“There's a goat in the garden.” (Nói có con vật ở đâu.). Ví dụ: There's a goat in the garden."
+      },
+      {
+        "id": "anh1-u7-p2-ex6",
+        "type": "mcq",
+        "question": "Mẫu câu “There's a girl by the gate.” dùng khi nào?",
+        "options": [
+          "Gọi tên đồ vật trong lớp học.",
+          "Nói có người ở gần đâu.",
+          "Nói có con vật ở đâu.",
+          "Nói đồ vật có màu xanh lá."
+        ],
+        "correct": 1,
+        "explanation": "“There's a girl by the gate.” (Nói có người ở gần đâu.). Ví dụ: There's a girl by the gate."
+      },
+      {
+        "id": "anh1-u7-p2-ex7",
+        "type": "sa",
+        "question_text": "Điền 1 từ còn thiếu (gợi ý: khu vườn): “Flowers grow in the ______.”",
+        "correct": "garden",
+        "explanation": "Đáp án đúng là “garden”."
+      }
+    ]
+  }
+}

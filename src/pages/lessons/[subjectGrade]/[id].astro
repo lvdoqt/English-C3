@@ -12,8 +12,7 @@ export async function getStaticPaths() {
   
   const paths = [];
   combinations.forEach(combo => {
-    const prefix = combo.subject.id + combo.grade.id;
-    const comboLessons = lessons.filter(l => l.id.startsWith(prefix));
+    const comboLessons = getLessonsBySubjectAndGrade(combo.subject.id, combo.grade.id);
     
     comboLessons.forEach(lesson => {
       paths.push({
@@ -56,9 +55,31 @@ const lessonsByChapter = subjectGradeLessons.reduce((acc, currLesson) => {
 }, {} as Record<string, { chapter: string; lessons: typeof subjectGradeLessons }>);
 
 const chapters = Object.values(lessonsByChapter);
+const siteOrigin = Astro.site ?? new URL(Astro.url.origin);
+const unitUrl = new URL(`${base}lessons/${subjectGradeSlug}/${lesson.id}`, siteOrigin).href;
+const unitJsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Trang chủ', item: new URL(base, siteOrigin).href },
+      { '@type': 'ListItem', position: 2, name: lesson.conf_subject || 'Tiếng Anh', item: new URL(`${base}lessons/${subjectGradeSlug}`, siteOrigin).href },
+      { '@type': 'ListItem', position: 3, name: lesson.name, item: unitUrl },
+    ],
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'LearningResource',
+    name: lesson.name,
+    description: lesson.description,
+    educationalLevel: `Lớp ${lesson.conf_grade}`,
+    inLanguage: ['vi-VN', 'en'],
+    url: unitUrl,
+  },
+];
 ---
 
-<Layout title={lesson.name}>
+<Layout title={lesson.name} description={lesson.description} jsonLd={unitJsonLd}>
   <div class="min-h-screen bg-gradient-to-br from-gray-50 via-blue-50/30 to-purple-50/20 dark:from-gray-900 dark:via-gray-900 dark:to-gray-900">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
       <!-- Breadcrumb -->
@@ -463,6 +484,8 @@ const chapters = Object.values(lessonsByChapter);
 </Layout>
 
 <script>
+  import { recordLastLesson } from '@/lib/study-activity';
+
   const STORAGE_KEY = 'lms_lesson_progress';
   function updateSubBadges() {
     try {
@@ -479,6 +502,18 @@ const chapters = Object.values(lessonsByChapter);
   }
   updateSubBadges();
   window.addEventListener('progressUpdated', updateSubBadges);
+
+  const tracker = document.querySelector<HTMLElement>('[data-progress-tracker]');
+  const lessonId = tracker?.getAttribute('data-lesson-id') || '';
+  const title = document.querySelector('h1')?.textContent?.trim() || '';
+  if (lessonId && title) {
+    recordLastLesson({
+      id: lessonId,
+      title,
+      subtitle: document.title,
+      href: window.location.pathname,
+    });
+  }
 </script>
 
 <style>

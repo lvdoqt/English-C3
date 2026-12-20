@@ -1,0 +1,185 @@
+{
+  "id": "anh1-unit-6-p4",
+  "name": "Part 4: Fun Practice & Mini-Check — In the classroom",
+  "content": {
+    "theory": {
+      "title": "Ôn tập nhanh & Trò chơi — Unit 6: In the classroom",
+      "sections": [
+        {
+          "heading": "1. Tóm tắt nhanh Unit 6: In the classroom",
+          "content": "<p><strong>Chữ cái &amp; Âm Phonics:</strong> Ee — /e/</p><p class='font-bold mt-3'>Từ vựng cần nhớ:</p><ul class='list-disc pl-6 space-y-1'><li><strong>bell</strong> /bel/ — cái chuông</li><li><strong>pen</strong> /pen/ — bút mực</li><li><strong>pencil</strong> /ˈpensl/ — bút chì</li><li><strong>red</strong> /red/ — màu đỏ</li><li><strong>desk</strong> /desk/ — bàn học</li></ul><p class='font-bold mt-3'>Mẫu câu cần nhớ:</p><ul class='list-disc pl-6 space-y-1'><li><strong>It&#x27;s a red pen.</strong> → <em>It&#x27;s a red pen.</em> (Mô tả đồ vật kèm màu sắc.)</li><li><strong>I have a pencil.</strong> → <em>I have a pencil.</em> (Nói đồ dùng học tập mình có.)</li><li><strong>It&#x27;s a [thing].</strong> → <em>It&#x27;s a bell.</em> (Gọi tên đồ vật trong lớp học.)</li></ul>"
+        },
+        {
+          "heading": "2. Trò chơi tự luyện cùng phụ huynh",
+          "content": "<div class='bg-emerald-50 dark:bg-emerald-900/20 border-l-4 border-emerald-500 p-5 rounded-xl'><p class='text-gray-800 dark:text-gray-200'>Bé mở hộp bút ra, cầm từng cây bút lên và nói &#x27;It&#x27;s a red pen!&#x27; hoặc &#x27;I have a pencil!&#x27; cho bố mẹ nghe.</p></div>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề, âm chữ cái (Phonics) và mẫu câu của <strong>Global Success 1, Unit 6</strong> (In the classroom). Hội thoại, bài vè (Chant), câu ví dụ và bài tập được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý học cùng phụ huynh: Bấm nút loa 🔊 để bé nghe và nhắc lại chậm rãi theo giọng đọc trình duyệt, sau đó lưu từ vựng vào Sổ từ SRS bằng nút ★ để ôn tập hằng ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Ghép từ & Điền từ vui",
+    "exercises_heading": "Kiểm tra nhanh cuối Unit",
+    "practice": [
+      {
+        "id": "anh1-u6-p4-m1",
+        "type": "matching",
+        "question": "Ghép nhanh từ vựng Unit 6 với nghĩa tiếng Việt:",
+        "pairs": [
+          {
+            "left": "bell",
+            "right": "cái chuông"
+          },
+          {
+            "left": "pen",
+            "right": "bút mực"
+          },
+          {
+            "left": "pencil",
+            "right": "bút chì"
+          },
+          {
+            "left": "red",
+            "right": "màu đỏ"
+          },
+          {
+            "left": "desk",
+            "right": "bàn học"
+          }
+        ],
+        "explanation": "Tuyệt vời! Bé đã nhớ đủ từ vựng của cả bài học."
+      },
+      {
+        "id": "anh1-u6-p4-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Chọn từ thích hợp điền vào chỗ trống:",
+        "sentences": [
+          "Ring the school {0}.",
+          "It's a red {0}.",
+          "Write with a {0}.",
+          "The apple is {0}."
+        ],
+        "blanks": [
+          "bell",
+          "pen",
+          "pencil",
+          "red"
+        ],
+        "explanation": "Đáp án: bell, pen, pencil, red."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh1-u6-p4-ex1",
+        "type": "mcq",
+        "question": "Chọn nghĩa đúng của từ “bell”:",
+        "options": [
+          "bút chì",
+          "màu đỏ",
+          "cái chuông",
+          "khu vườn"
+        ],
+        "correct": 2,
+        "explanation": "bell: cái chuông."
+      },
+      {
+        "id": "anh1-u6-p4-ex2",
+        "type": "mcq",
+        "question": "Từ tiếng Anh nào có nghĩa là “bút mực”?",
+        "options": [
+          "shop",
+          "mango",
+          "monkey",
+          "pen"
+        ],
+        "correct": 3,
+        "explanation": "“bút mực” là “pen”."
+      },
+      {
+        "id": "anh1-u6-p4-ex3",
+        "type": "mcq",
+        "question": "Chọn nghĩa đúng của từ “pencil”:",
+        "options": [
+          "bút chì",
+          "khu vườn",
+          "cái cổng",
+          "bé gái"
+        ],
+        "correct": 0,
+        "explanation": "pencil: bút chì."
+      },
+      {
+        "id": "anh1-u6-p4-ex4",
+        "type": "mcq",
+        "question": "Từ tiếng Anh nào có nghĩa là “màu đỏ”?",
+        "options": [
+          "monkey",
+          "red",
+          "mother",
+          "mouse"
+        ],
+        "correct": 1,
+        "explanation": "“màu đỏ” là “red”."
+      },
+      {
+        "id": "anh1-u6-p4-ex5",
+        "type": "matching",
+        "question": "Nối từ tiếng Anh với nghĩa tiếng Việt đúng:",
+        "pairs": [
+          {
+            "left": "bell",
+            "right": "cái chuông"
+          },
+          {
+            "left": "pen",
+            "right": "bút mực"
+          },
+          {
+            "left": "pencil",
+            "right": "bút chì"
+          },
+          {
+            "left": "red",
+            "right": "màu đỏ"
+          }
+        ],
+        "explanation": "Ôn tập lại cặp từ sai (nếu có) ở Part 1."
+      },
+      {
+        "id": "anh1-u6-p4-ex6",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Chọn/kéo từ đúng vào từng câu ngắn:",
+        "sentences": [
+          "Ring the school {0}.",
+          "It's a red {0}.",
+          "Write with a {0}.",
+          "The apple is {0}."
+        ],
+        "blanks": [
+          "bell",
+          "pen",
+          "pencil",
+          "red"
+        ],
+        "explanation": "Từ điền lần lượt là: bell, pen, pencil, red."
+      },
+      {
+        "id": "anh1-u6-p4-ex7",
+        "type": "sa",
+        "question_text": "Viết lại từ tiếng Anh có nghĩa là “cái chuông” (gợi ý chữ cái đầu: b...):",
+        "correct": "bell",
+        "explanation": "Đáp án đúng là “bell” (cái chuông)."
+      },
+      {
+        "id": "anh1-u6-p4-ex8",
+        "type": "sa",
+        "question_text": "Viết lại từ tiếng Anh có nghĩa là “bút mực” (gợi ý chữ cái đầu: p...):",
+        "correct": "pen",
+        "explanation": "Đáp án đúng là “pen” (bút mực)."
+      }
+    ]
+  }
+}

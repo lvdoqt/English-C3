@@ -1,3 +1,5 @@
+import { recordStudyDay } from './study-activity';
+
 export interface VocabSeed {
   id: string;
   term: string;
@@ -132,6 +134,7 @@ export function reviewWordSM2(seed: VocabSeed, quality: ReviewQuality): SrsCard 
 
   map[seed.id] = updated;
   saveSrsMap(map);
+  recordStudyDay();
   return updated;
 }
 

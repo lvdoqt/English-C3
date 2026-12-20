@@ -1,4 +1,6 @@
 import type { Exercise } from './lessons';
+import { recordMistake } from './mistakes';
+import { recordStudyDay } from './study-activity';
 
 export interface QuizPayload {
   exercises: Exercise[];
@@ -613,6 +615,7 @@ export function initQuizEngine() {
 
   function showResults() {
     quizControls!.classList.add('hidden');
+    recordStudyDay();
     let totalScore = 0;
     let maxScore = 0;
 
@@ -628,6 +631,20 @@ export function initQuizEngine() {
           const ua = userRA[qi];
           const ok = ua === q.correct;
           if (ok) { correct++; totalScore += 0.25; }
+          else if (Array.isArray(q.options) && typeof q.correct === 'number') {
+            recordMistake({
+              id: `${window.location.pathname}#${exercise.id}-r${qi}`,
+              type: 'mcq',
+              skill: 'Đọc hiểu',
+              passage: exercise.passage,
+              question: q.question,
+              options: q.options,
+              correct: q.correct,
+              explanation: q.explanation || '',
+              sourceTitle: document.title.replace(/\s*—.*$/, ''),
+              sourceHref: window.location.pathname,
+            });
+          }
           maxScore += 0.25;
           const qCont = containers[qi];
           if (!qCont) return;
@@ -784,6 +801,18 @@ export function initQuizEngine() {
 
         maxScore += 0.5;
         if (saOk) totalScore += 0.5;
+        else if (rawCorrect !== '') {
+          recordMistake({
+            id: `${window.location.pathname}#${exercise.id}`,
+            type: 'sa',
+            skill: 'Điền từ',
+            question: exercise.question_text || exercise.question || '',
+            correct: rawCorrect,
+            explanation: exercise.explanation || '',
+            sourceTitle: document.title.replace(/\s*—.*$/, ''),
+            sourceHref: window.location.pathname,
+          });
+        }
 
         const inp = questionDiv.querySelector<HTMLInputElement>('.sa-input');
         const res = questionDiv.querySelector('.sa-result');
@@ -863,6 +892,19 @@ export function initQuizEngine() {
       const ok = ua === exercise.correct;
       maxScore += 0.25;
       if (ok) totalScore += 0.25;
+      else if (Array.isArray(exercise.options) && typeof exercise.correct === 'number') {
+        recordMistake({
+          id: `${window.location.pathname}#${exercise.id}`,
+          type: 'mcq',
+          skill: 'Trắc nghiệm',
+          question: exercise.question || exercise.question_text || '',
+          options: exercise.options,
+          correct: exercise.correct,
+          explanation: exercise.explanation || '',
+          sourceTitle: document.title.replace(/\s*—.*$/, ''),
+          sourceHref: window.location.pathname,
+        });
+      }
 
       questionDiv.querySelectorAll<HTMLElement>('.option-label').forEach((lbl, oi) => {
         const radio = lbl.querySelector('input');

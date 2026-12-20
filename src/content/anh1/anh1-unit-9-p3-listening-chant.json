@@ -1,0 +1,182 @@
+{
+  "id": "anh1-unit-9-p3",
+  "name": "Part 3: Listening & Chant — In the shop",
+  "content": {
+    "theory": {
+      "title": "Nghe hiểu & Bài vè (Chant) — Unit 9: In the shop",
+      "sections": [
+        {
+          "heading": "1. Chant — Bài vè nhịp điệu Unit 9",
+          "content": "<div class='bg-amber-50 dark:bg-amber-900/20 border-l-4 border-amber-500 p-5 rounded-xl'><div class='whitespace-pre-line text-base font-medium leading-relaxed text-amber-950 dark:text-amber-100'>O, o, clocks! Tick-tock, clocks!\nO, o, locks! Click, click, locks!\nO, o, mops! Clean with mops!\nO, o, pots! Count the pots!\nOne, two, three, four, five!\nIn the shop we count and thrive!</div></div>"
+        },
+        {
+          "heading": "2. Listening Script — Câu luyện nghe ngắn",
+          "content": "<ol class='list-decimal pl-6 space-y-2'><li>How many clocks? Two clocks.</li><li>How many locks? Three locks.</li><li>How many mops? Four mops.</li><li>How many pots? Five pots.</li></ol>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề, âm chữ cái (Phonics) và mẫu câu của <strong>Global Success 1, Unit 9</strong> (In the shop). Hội thoại, bài vè (Chant), câu ví dụ và bài tập được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý học cùng phụ huynh: Bấm nút loa 🔊 để bé nghe và nhắc lại chậm rãi theo giọng đọc trình duyệt, sau đó lưu từ vựng vào Sổ từ SRS bằng nút ★ để ôn tập hằng ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Đọc Chant & Nghe chọn từ",
+    "exercises_heading": "Bài tập Nghe & Nhịp điệu",
+    "practice": [
+      {
+        "id": "anh1-u9-p3-read1",
+        "type": "reading",
+        "title": "Chant Unit 9: In the shop",
+        "text": "O, o, clocks! Tick-tock, clocks!\nO, o, locks! Click, click, locks!\nO, o, mops! Clean with mops!\nO, o, pots! Count the pots!\nOne, two, three, four, five!\nIn the shop we count and thrive!"
+      },
+      {
+        "id": "anh1-u9-p3-au1",
+        "type": "audio",
+        "question": "Bấm loa nghe kỹ và chọn đúng từ bạn nghe được (câu 1):",
+        "term": "clocks",
+        "options": [
+          "Wendy",
+          "clocks",
+          "window",
+          "wall"
+        ],
+        "correct": 1,
+        "explanation": "Từ đúng là “clocks” (những cái đồng hồ)."
+      },
+      {
+        "id": "anh1-u9-p3-au2",
+        "type": "audio",
+        "question": "Bấm loa nghe kỹ và chọn đúng từ bạn nghe được (câu 2):",
+        "term": "locks",
+        "options": [
+          "window",
+          "wall",
+          "locks",
+          "ball"
+        ],
+        "correct": 2,
+        "explanation": "Từ đúng là “locks” (những ổ khóa)."
+      },
+      {
+        "id": "anh1-u9-p3-au3",
+        "type": "audio",
+        "question": "Bấm loa nghe kỹ và chọn đúng từ bạn nghe được (câu 3):",
+        "term": "mops",
+        "options": [
+          "wall",
+          "ball",
+          "bike",
+          "mops"
+        ],
+        "correct": 3,
+        "explanation": "Từ đúng là “mops” (những cây lau nhà)."
+      },
+      {
+        "id": "anh1-u9-p3-m1",
+        "type": "matching",
+        "question": "Ghép từ trong bài Chant với nghĩa tiếng Việt:",
+        "pairs": [
+          {
+            "left": "clocks",
+            "right": "những cái đồng hồ"
+          },
+          {
+            "left": "locks",
+            "right": "những ổ khóa"
+          },
+          {
+            "left": "mops",
+            "right": "những cây lau nhà"
+          },
+          {
+            "left": "pots",
+            "right": "những cái nồi / chậu"
+          }
+        ],
+        "explanation": "Ôn lại từ vựng ngay sau khi nghe Chant sẽ giúp bé nhớ lâu hơn."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh1-u9-p3-ex1",
+        "type": "mcq",
+        "question": "Trong câu nghe số 1 (“How many ______? Two clocks.”), từ nào phù hợp nhất?",
+        "options": [
+          "mother",
+          "mouse",
+          "clocks",
+          "bus"
+        ],
+        "correct": 2,
+        "explanation": "Câu đầy đủ trong bài nghe là: “How many clocks? Two clocks.”."
+      },
+      {
+        "id": "anh1-u9-p3-ex2",
+        "type": "mcq",
+        "question": "Trong câu nghe số 2 (“How many ______? Three locks.”), từ nào phù hợp nhất?",
+        "options": [
+          "mouse",
+          "bus",
+          "running",
+          "locks"
+        ],
+        "correct": 3,
+        "explanation": "Câu đầy đủ trong bài nghe là: “How many locks? Three locks.”."
+      },
+      {
+        "id": "anh1-u9-p3-ex3",
+        "type": "mcq",
+        "question": "Trong câu nghe số 3 (“How many ______? Four mops.”), từ nào phù hợp nhất?",
+        "options": [
+          "mops",
+          "bus",
+          "running",
+          "sun"
+        ],
+        "correct": 0,
+        "explanation": "Câu đầy đủ trong bài nghe là: “How many mops? Four mops.”."
+      },
+      {
+        "id": "anh1-u9-p3-ex4",
+        "type": "mcq",
+        "question": "Chủ đề của bài Chant ở Unit 9 là gì?",
+        "options": [
+          "At the bus stop",
+          "In the shop",
+          "At the lake",
+          "In the school canteen"
+        ],
+        "correct": 1,
+        "explanation": "Unit 9 có chủ đề: In the shop (Trong cửa hàng)."
+      },
+      {
+        "id": "anh1-u9-p3-ex5",
+        "type": "mcq",
+        "question": "Âm Phonics trọng tâm trong bài Chant của Unit 9 (chữ Oo) là âm nào?",
+        "options": [
+          "/ʌ/",
+          "/l/",
+          "/ɒ/",
+          "/n/"
+        ],
+        "correct": 2,
+        "explanation": "Chữ Oo trong Unit 9 luyện âm /ɒ/."
+      },
+      {
+        "id": "anh1-u9-p3-ex6",
+        "type": "msq",
+        "question_text": "Chọn Đúng hoặc Sai: Những từ sau có thuộc bài học Unit 9 (In the shop) không?",
+        "options": [
+          "clocks",
+          "cap",
+          "locks",
+          "can"
+        ],
+        "correct": [
+          0,
+          2
+        ],
+        "explanation": "Đúng: clocks, locks. Sai: cap, can."
+      }
+    ]
+  }
+}

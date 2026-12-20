@@ -1,0 +1,182 @@
+{
+  "id": "anh2-unit-6-p3",
+  "name": "Part 3: Listening & Chant — On the farm",
+  "content": {
+    "theory": {
+      "title": "Nghe hiểu & Bài vè (Chant) — Unit 6: On the farm",
+      "sections": [
+        {
+          "heading": "1. Chant — Bài vè nhịp điệu Unit 6",
+          "content": "<div class='bg-amber-50 dark:bg-amber-900/20 border-l-4 border-amber-500 p-5 rounded-xl'><div class='whitespace-pre-line text-base font-medium leading-relaxed text-amber-950 dark:text-amber-100'>X, x, box! Open the box!\nX, x, fox! Run, clever fox!\nX, x, ox! A big brown ox!\nIs there a fox? No, there isn&#x27;t!\nIs there an ox? Yes, there is!\nOn the farm, so big and green!</div></div>"
+        },
+        {
+          "heading": "2. Listening Script — Câu luyện nghe ngắn",
+          "content": "<ol class='list-decimal pl-6 space-y-2'><li>Welcome to the farm.</li><li>Is there a fox? No, there isn&#x27;t.</li><li>Is there an ox? Yes, there is.</li><li>There is a box next to the ox.</li></ol>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề, âm chữ cái (Phonics) và mẫu câu của <strong>Global Success 2, Unit 6</strong> (On the farm). Hội thoại, bài vè (Chant), câu ví dụ và bài tập được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý học cùng phụ huynh: Bấm nút loa 🔊 để bé nghe và nhắc lại chậm rãi theo giọng đọc trình duyệt, sau đó lưu từ vựng vào Sổ từ SRS bằng nút ★ để ôn tập hằng ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Đọc Chant & Nghe chọn từ",
+    "exercises_heading": "Bài tập Nghe & Nhịp điệu",
+    "practice": [
+      {
+        "id": "anh2-u6-p3-read1",
+        "type": "reading",
+        "title": "Chant Unit 6: On the farm",
+        "text": "X, x, box! Open the box!\nX, x, fox! Run, clever fox!\nX, x, ox! A big brown ox!\nIs there a fox? No, there isn't!\nIs there an ox? Yes, there is!\nOn the farm, so big and green!"
+      },
+      {
+        "id": "anh2-u6-p3-au1",
+        "type": "audio",
+        "question": "Bấm loa nghe kỹ và chọn đúng từ bạn nghe được (câu 1):",
+        "term": "box",
+        "options": [
+          "zero",
+          "driving",
+          "box",
+          "riding"
+        ],
+        "correct": 2,
+        "explanation": "Từ đúng là “box” (cái hộp)."
+      },
+      {
+        "id": "anh2-u6-p3-au2",
+        "type": "audio",
+        "question": "Bấm loa nghe kỹ và chọn đúng từ bạn nghe được (câu 2):",
+        "term": "fox",
+        "options": [
+          "driving",
+          "riding",
+          "sliding",
+          "fox"
+        ],
+        "correct": 3,
+        "explanation": "Từ đúng là “fox” (con cáo)."
+      },
+      {
+        "id": "anh2-u6-p3-au3",
+        "type": "audio",
+        "question": "Bấm loa nghe kỹ và chọn đúng từ bạn nghe được (câu 3):",
+        "term": "ox",
+        "options": [
+          "ox",
+          "riding",
+          "sliding",
+          "playground"
+        ],
+        "correct": 0,
+        "explanation": "Từ đúng là “ox” (con bò đực)."
+      },
+      {
+        "id": "anh2-u6-p3-m1",
+        "type": "matching",
+        "question": "Ghép từ trong bài Chant với nghĩa tiếng Việt:",
+        "pairs": [
+          {
+            "left": "box",
+            "right": "cái hộp"
+          },
+          {
+            "left": "fox",
+            "right": "con cáo"
+          },
+          {
+            "left": "ox",
+            "right": "con bò đực"
+          },
+          {
+            "left": "farm",
+            "right": "nông trại"
+          }
+        ],
+        "explanation": "Ôn lại từ vựng ngay sau khi nghe Chant sẽ giúp bé nhớ lâu hơn."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh2-u6-p3-ex1",
+        "type": "mcq",
+        "question": "Trong câu nghe số 1 (“Welcome to the ______.”), từ nào phù hợp nhất?",
+        "options": [
+          "party",
+          "plate",
+          "bike",
+          "farm"
+        ],
+        "correct": 3,
+        "explanation": "Câu đầy đủ trong bài nghe là: “Welcome to the farm.”."
+      },
+      {
+        "id": "anh2-u6-p3-ex2",
+        "type": "mcq",
+        "question": "Trong câu nghe số 2 (“Is there a ______? No, there isn't.”), từ nào phù hợp nhất?",
+        "options": [
+          "fox",
+          "plate",
+          "bike",
+          "kite"
+        ],
+        "correct": 0,
+        "explanation": "Câu đầy đủ trong bài nghe là: “Is there a fox? No, there isn't.”."
+      },
+      {
+        "id": "anh2-u6-p3-ex3",
+        "type": "mcq",
+        "question": "Trong câu nghe số 3 (“Is there an ______? Yes, there is.”), từ nào phù hợp nhất?",
+        "options": [
+          "bike",
+          "ox",
+          "kite",
+          "kitten"
+        ],
+        "correct": 1,
+        "explanation": "Câu đầy đủ trong bài nghe là: “Is there an ox? Yes, there is.”."
+      },
+      {
+        "id": "anh2-u6-p3-ex4",
+        "type": "mcq",
+        "question": "Chủ đề của bài Chant ở Unit 6 là gì?",
+        "options": [
+          "In the village",
+          "In the grocery store",
+          "On the farm",
+          "At the zoo"
+        ],
+        "correct": 2,
+        "explanation": "Unit 6 có chủ đề: On the farm (Ở nông trại)."
+      },
+      {
+        "id": "anh2-u6-p3-ex5",
+        "type": "mcq",
+        "question": "Âm Phonics trọng tâm trong bài Chant của Unit 6 (chữ Xx) là âm nào?",
+        "options": [
+          "/v/",
+          "/j/",
+          "/z/",
+          "/ks/"
+        ],
+        "correct": 3,
+        "explanation": "Chữ Xx trong Unit 6 luyện âm /ks/."
+      },
+      {
+        "id": "anh2-u6-p3-ex6",
+        "type": "msq",
+        "question_text": "Chọn Đúng hoặc Sai: Những từ sau có thuộc bài học Unit 6 (On the farm) không?",
+        "options": [
+          "box",
+          "kite",
+          "fox",
+          "key"
+        ],
+        "correct": [
+          0,
+          2
+        ],
+        "explanation": "Đúng: box, fox. Sai: kite, key."
+      }
+    ]
+  }
+}

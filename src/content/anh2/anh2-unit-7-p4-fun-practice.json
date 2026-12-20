@@ -1,0 +1,185 @@
+{
+  "id": "anh2-unit-7-p4",
+  "name": "Part 4: Fun Practice & Mini-Check — In the kitchen",
+  "content": {
+    "theory": {
+      "title": "Ôn tập nhanh & Trò chơi — Unit 7: In the kitchen",
+      "sections": [
+        {
+          "heading": "1. Tóm tắt nhanh Unit 7: In the kitchen",
+          "content": "<p><strong>Chữ cái &amp; Âm Phonics:</strong> Jj — /dʒ/</p><p class='font-bold mt-3'>Từ vựng cần nhớ:</p><ul class='list-disc pl-6 space-y-1'><li><strong>jam</strong> /dʒæm/ — mứt</li><li><strong>jelly</strong> /ˈdʒeli/ — thạch</li><li><strong>juice</strong> /dʒuːs/ — nước ép</li><li><strong>kitchen</strong> /ˈkɪtʃɪn/ — nhà bếp</li><li><strong>jar</strong> /dʒɑː(r)/ — cái hũ / lọ</li></ul><p class='font-bold mt-3'>Mẫu câu cần nhớ:</p><ul class='list-disc pl-6 space-y-1'><li><strong>Pass me the jam, please.</strong> → <em>Pass me the jam, please.</em> (Nhờ ai đưa cho mình đồ ăn lịch sự.)</li><li><strong>Here you are.</strong> → <em>Here you are.</em> (Đưa đồ cho ai và nói lịch sự.)</li><li><strong>I like juice.</strong> → <em>I like juice.</em> (Nói mình thích đồ uống gì.)</li></ul>"
+        },
+        {
+          "heading": "2. Trò chơi tự luyện cùng phụ huynh",
+          "content": "<div class='bg-emerald-50 dark:bg-emerald-900/20 border-l-4 border-emerald-500 p-5 rounded-xl'><p class='text-gray-800 dark:text-gray-200'>Trong bữa ăn, cả nhà thực hành nhờ nhau lịch sự: &#x27;Pass me the juice/jam, please.&#x27; — &#x27;Here you are.&#x27; — &#x27;Thank you!&#x27;</p></div>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề, âm chữ cái (Phonics) và mẫu câu của <strong>Global Success 2, Unit 7</strong> (In the kitchen). Hội thoại, bài vè (Chant), câu ví dụ và bài tập được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý học cùng phụ huynh: Bấm nút loa 🔊 để bé nghe và nhắc lại chậm rãi theo giọng đọc trình duyệt, sau đó lưu từ vựng vào Sổ từ SRS bằng nút ★ để ôn tập hằng ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Ghép từ & Điền từ vui",
+    "exercises_heading": "Kiểm tra nhanh cuối Unit",
+    "practice": [
+      {
+        "id": "anh2-u7-p4-m1",
+        "type": "matching",
+        "question": "Ghép nhanh từ vựng Unit 7 với nghĩa tiếng Việt:",
+        "pairs": [
+          {
+            "left": "jam",
+            "right": "mứt"
+          },
+          {
+            "left": "jelly",
+            "right": "thạch"
+          },
+          {
+            "left": "juice",
+            "right": "nước ép"
+          },
+          {
+            "left": "kitchen",
+            "right": "nhà bếp"
+          },
+          {
+            "left": "jar",
+            "right": "cái hũ / lọ"
+          }
+        ],
+        "explanation": "Tuyệt vời! Bé đã nhớ đủ từ vựng của cả bài học."
+      },
+      {
+        "id": "anh2-u7-p4-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Chọn từ thích hợp điền vào chỗ trống:",
+        "sentences": [
+          "Spread sweet {0} on bread.",
+          "The pink {0} is yummy.",
+          "Drink fresh orange {0}.",
+          "We cook in the {0}."
+        ],
+        "blanks": [
+          "jam",
+          "jelly",
+          "juice",
+          "kitchen"
+        ],
+        "explanation": "Đáp án: jam, jelly, juice, kitchen."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh2-u7-p4-ex1",
+        "type": "mcq",
+        "question": "Chọn nghĩa đúng của từ “jam”:",
+        "options": [
+          "ngựa vằn",
+          "con bò u",
+          "sở thú",
+          "mứt"
+        ],
+        "correct": 3,
+        "explanation": "jam: mứt."
+      },
+      {
+        "id": "anh2-u7-p4-ex2",
+        "type": "mcq",
+        "question": "Từ tiếng Anh nào có nghĩa là “thạch”?",
+        "options": [
+          "jelly",
+          "thirteen",
+          "fourteen",
+          "fifteen"
+        ],
+        "correct": 0,
+        "explanation": "“thạch” là “jelly”."
+      },
+      {
+        "id": "anh2-u7-p4-ex3",
+        "type": "mcq",
+        "question": "Chọn nghĩa đúng của từ “juice”:",
+        "options": [
+          "sở thú",
+          "nước ép",
+          "con khỉ",
+          "số không"
+        ],
+        "correct": 1,
+        "explanation": "juice: nước ép."
+      },
+      {
+        "id": "anh2-u7-p4-ex4",
+        "type": "mcq",
+        "question": "Từ tiếng Anh nào có nghĩa là “nhà bếp”?",
+        "options": [
+          "fifteen",
+          "twelve",
+          "kitchen",
+          "brother"
+        ],
+        "correct": 2,
+        "explanation": "“nhà bếp” là “kitchen”."
+      },
+      {
+        "id": "anh2-u7-p4-ex5",
+        "type": "matching",
+        "question": "Nối từ tiếng Anh với nghĩa tiếng Việt đúng:",
+        "pairs": [
+          {
+            "left": "jam",
+            "right": "mứt"
+          },
+          {
+            "left": "jelly",
+            "right": "thạch"
+          },
+          {
+            "left": "juice",
+            "right": "nước ép"
+          },
+          {
+            "left": "kitchen",
+            "right": "nhà bếp"
+          }
+        ],
+        "explanation": "Ôn tập lại cặp từ sai (nếu có) ở Part 1."
+      },
+      {
+        "id": "anh2-u7-p4-ex6",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Chọn/kéo từ đúng vào từng câu ngắn:",
+        "sentences": [
+          "Spread sweet {0} on bread.",
+          "The pink {0} is yummy.",
+          "Drink fresh orange {0}.",
+          "We cook in the {0}."
+        ],
+        "blanks": [
+          "jam",
+          "jelly",
+          "juice",
+          "kitchen"
+        ],
+        "explanation": "Từ điền lần lượt là: jam, jelly, juice, kitchen."
+      },
+      {
+        "id": "anh2-u7-p4-ex7",
+        "type": "sa",
+        "question_text": "Viết lại từ tiếng Anh có nghĩa là “mứt” (gợi ý chữ cái đầu: j...):",
+        "correct": "jam",
+        "explanation": "Đáp án đúng là “jam” (mứt)."
+      },
+      {
+        "id": "anh2-u7-p4-ex8",
+        "type": "sa",
+        "question_text": "Viết lại từ tiếng Anh có nghĩa là “thạch” (gợi ý chữ cái đầu: j...):",
+        "correct": "jelly",
+        "explanation": "Đáp án đúng là “jelly” (thạch)."
+      }
+    ]
+  }
+}

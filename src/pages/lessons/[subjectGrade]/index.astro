@@ -19,9 +19,29 @@ export async function getStaticPaths() {
 
 const { subjectGrade, subjectId, gradeId } = Astro.props;
 const lessons = getLessonsBySubjectAndGrade(subjectId, gradeId);
+const siteOrigin = Astro.site ?? new URL(Astro.url.origin);
+const courseJsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Trang chủ', item: new URL(base, siteOrigin).href },
+      { '@type': 'ListItem', position: 2, name: 'Bài học', item: new URL(`${base}lessons`, siteOrigin).href },
+      { '@type': 'ListItem', position: 3, name: `${subjectGrade.subject.name} ${subjectGrade.grade.name}`, item: new URL(`${base}lessons/${subjectGrade.slug}`, siteOrigin).href },
+    ],
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Course',
+    name: `${subjectGrade.subject.name} ${subjectGrade.grade.name} — Global Success`,
+    description: `Danh sách ${lessons.length} bài học và đề ôn tập ${subjectGrade.subject.name} ${subjectGrade.grade.name} theo chương trình Global Success.`,
+    provider: { '@type': 'Organization', name: 'Học Tiếng Anh — Global Success' },
+    inLanguage: 'vi-VN',
+  },
+];
 ---
 
-<Layout title={`${subjectGrade.subject.name} ${subjectGrade.grade.name}`}>
+<Layout title={`${subjectGrade.subject.name} ${subjectGrade.grade.name}`} jsonLd={courseJsonLd}>
   <!-- Hero Section -->
   <div class="relative bg-gradient-to-br from-primary-600 via-secondary-600 to-accent-500 text-white py-16 overflow-hidden">
     <div class="absolute inset-0 bg-black/10"></div>

@@ -1,0 +1,182 @@
+{
+  "id": "anh2-unit-14-p3",
+  "name": "Part 3: Listening & Chant — At home",
+  "content": {
+    "theory": {
+      "title": "Nghe hiểu & Bài vè (Chant) — Unit 14: At home",
+      "sections": [
+        {
+          "heading": "1. Chant — Bài vè nhịp điệu Unit 14",
+          "content": "<div class='bg-amber-50 dark:bg-amber-900/20 border-l-4 border-amber-500 p-5 rounded-xl'><div class='whitespace-pre-line text-base font-medium leading-relaxed text-amber-950 dark:text-amber-100'>Mother, father, kind and true!\nBrother, sister, playing too!\nGrandmother smiles at home with me,\nWhat a happy family!\nWho&#x27;s this? Who&#x27;s this?\nThis is my family, full of glee!</div></div>"
+        },
+        {
+          "heading": "2. Listening Script — Câu luyện nghe ngắn",
+          "content": "<ol class='list-decimal pl-6 space-y-2'><li>We are at home together.</li><li>Who&#x27;s this? This is my mother.</li><li>This is my brother and my sister.</li><li>I hug my grandmother.</li></ol>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề, âm chữ cái (Phonics) và mẫu câu của <strong>Global Success 2, Unit 14</strong> (At home). Hội thoại, bài vè (Chant), câu ví dụ và bài tập được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý học cùng phụ huynh: Bấm nút loa 🔊 để bé nghe và nhắc lại chậm rãi theo giọng đọc trình duyệt, sau đó lưu từ vựng vào Sổ từ SRS bằng nút ★ để ôn tập hằng ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Đọc Chant & Nghe chọn từ",
+    "exercises_heading": "Bài tập Nghe & Nhịp điệu",
+    "practice": [
+      {
+        "id": "anh2-u14-p3-read1",
+        "type": "reading",
+        "title": "Chant Unit 14: At home",
+        "text": "Mother, father, kind and true!\nBrother, sister, playing too!\nGrandmother smiles at home with me,\nWhat a happy family!\nWho's this? Who's this?\nThis is my family, full of glee!"
+      },
+      {
+        "id": "anh2-u14-p3-au1",
+        "type": "audio",
+        "question": "Bấm loa nghe kỹ và chọn đúng từ bạn nghe được (câu 1):",
+        "term": "brother",
+        "options": [
+          "village",
+          "volleyball",
+          "brother",
+          "market"
+        ],
+        "correct": 2,
+        "explanation": "Từ đúng là “brother” (anh / em trai)."
+      },
+      {
+        "id": "anh2-u14-p3-au2",
+        "type": "audio",
+        "question": "Bấm loa nghe kỹ và chọn đúng từ bạn nghe được (câu 2):",
+        "term": "sister",
+        "options": [
+          "volleyball",
+          "market",
+          "vest",
+          "sister"
+        ],
+        "correct": 3,
+        "explanation": "Từ đúng là “sister” (chị / em gái)."
+      },
+      {
+        "id": "anh2-u14-p3-au3",
+        "type": "audio",
+        "question": "Bấm loa nghe kỹ và chọn đúng từ bạn nghe được (câu 3):",
+        "term": "grandmother",
+        "options": [
+          "grandmother",
+          "market",
+          "vest",
+          "yams"
+        ],
+        "correct": 0,
+        "explanation": "Từ đúng là “grandmother” (bà nội / bà ngoại)."
+      },
+      {
+        "id": "anh2-u14-p3-m1",
+        "type": "matching",
+        "question": "Ghép từ trong bài Chant với nghĩa tiếng Việt:",
+        "pairs": [
+          {
+            "left": "brother",
+            "right": "anh / em trai"
+          },
+          {
+            "left": "sister",
+            "right": "chị / em gái"
+          },
+          {
+            "left": "grandmother",
+            "right": "bà nội / bà ngoại"
+          },
+          {
+            "left": "mother",
+            "right": "mẹ"
+          }
+        ],
+        "explanation": "Ôn lại từ vựng ngay sau khi nghe Chant sẽ giúp bé nhớ lâu hơn."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh2-u14-p3-ex1",
+        "type": "mcq",
+        "question": "Trong câu nghe số 1 (“We are at home together.”), từ nào phù hợp nhất?",
+        "options": [
+          "jelly",
+          "juice",
+          "kitchen",
+          "sister"
+        ],
+        "correct": 3,
+        "explanation": "Câu đầy đủ trong bài nghe là: “We are at home together.”."
+      },
+      {
+        "id": "anh2-u14-p3-ex2",
+        "type": "mcq",
+        "question": "Trong câu nghe số 2 (“Who's this? This is my ______.”), từ nào phù hợp nhất?",
+        "options": [
+          "mother",
+          "juice",
+          "kitchen",
+          "jar"
+        ],
+        "correct": 0,
+        "explanation": "Câu đầy đủ trong bài nghe là: “Who's this? This is my mother.”."
+      },
+      {
+        "id": "anh2-u14-p3-ex3",
+        "type": "mcq",
+        "question": "Trong câu nghe số 3 (“This is my ______ and my sister.”), từ nào phù hợp nhất?",
+        "options": [
+          "kitchen",
+          "brother",
+          "jar",
+          "van"
+        ],
+        "correct": 1,
+        "explanation": "Câu đầy đủ trong bài nghe là: “This is my brother and my sister.”."
+      },
+      {
+        "id": "anh2-u14-p3-ex4",
+        "type": "mcq",
+        "question": "Chủ đề của bài Chant ở Unit 14 là gì?",
+        "options": [
+          "At the campsite",
+          "At my birthday party",
+          "At home",
+          "In the backyard"
+        ],
+        "correct": 2,
+        "explanation": "Unit 14 có chủ đề: At home (Ở nhà)."
+      },
+      {
+        "id": "anh2-u14-p3-ex5",
+        "type": "mcq",
+        "question": "Âm Phonics trọng tâm trong bài Chant của Unit 14 (chữ Er) là âm nào?",
+        "options": [
+          "/t/",
+          "/p/",
+          "/k/",
+          "/ə(r)/"
+        ],
+        "correct": 3,
+        "explanation": "Chữ Er trong Unit 14 luyện âm /ə(r)/."
+      },
+      {
+        "id": "anh2-u14-p3-ex6",
+        "type": "msq",
+        "question_text": "Chọn Đúng hoặc Sai: Những từ sau có thuộc bài học Unit 14 (At home) không?",
+        "options": [
+          "brother",
+          "shell",
+          "sister",
+          "road"
+        ],
+        "correct": [
+          0,
+          2
+        ],
+        "explanation": "Đúng: brother, sister. Sai: shell, road."
+      }
+    ]
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "id": "anh1-unit-15-p2",
+  "name": "Part 2: Sentence Patterns & Speaking — At the football match",
+  "content": {
+    "theory": {
+      "title": "Mẫu câu & Luyện nói — Unit 15: At the football match",
+      "sections": [
+        {
+          "heading": "1. Mẫu câu trọng tâm (Sentence Patterns) — Unit 15",
+          "content": "<div class='grid grid-cols-1 md:grid-cols-3 gap-4'><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200 text-base'>Point to your [body part].</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Hướng dẫn chỉ vào bộ phận cơ thể.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>Point to your face.</em></p></div><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200 text-base'>Point to your foot.</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Chỉ vào bàn chân.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>Point to your foot.</em></p></div><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200 text-base'>My father plays football.</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Nói về bố của mình.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>My father plays football.</em></p></div></div>"
+        },
+        {
+          "heading": "2. Model Sentences — Câu mẫu luyện nói",
+          "content": "<ul class='list-disc pl-6 space-y-2 text-base font-medium'><li>Point to your face.</li><li>Point to your foot.</li><li>My father plays football.</li><li>Point to your face.</li></ul>"
+        },
+        {
+          "heading": "3. Dialogue — Hội thoại ngắn",
+          "content": "<div class='bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl p-5 space-y-2'><p><strong class='text-sky-700 dark:text-sky-300'>Phong:</strong> We are at the football match!</p><p><strong class='text-sky-700 dark:text-sky-300'>Father:</strong> Let&#x27;s cheer for the team, Phong.</p><p><strong class='text-sky-700 dark:text-sky-300'>Phong:</strong> Look! He kicks the football with his foot.</p><p><strong class='text-sky-700 dark:text-sky-300'>Father:</strong> Good job! Point to your face.</p><p><strong class='text-sky-700 dark:text-sky-300'>Phong:</strong> Here is my face! I&#x27;m smiling.</p><p><strong class='text-sky-700 dark:text-sky-300'>Father:</strong> What a great football match!</p></div>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề, âm chữ cái (Phonics) và mẫu câu của <strong>Global Success 1, Unit 15</strong> (At the football match). Hội thoại, bài vè (Chant), câu ví dụ và bài tập được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý học cùng phụ huynh: Bấm nút loa 🔊 để bé nghe và nhắc lại chậm rãi theo giọng đọc trình duyệt, sau đó lưu từ vựng vào Sổ từ SRS bằng nút ★ để ôn tập hằng ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Nghe mẫu câu & Ghép nghĩa",
+    "exercises_heading": "Bài tập Mẫu câu",
+    "practice": [
+      {
+        "id": "anh1-u15-p2-au1",
+        "type": "audio",
+        "question": "Nghe câu mẫu và chọn câu đúng nhất:",
+        "term": "Point to your face.",
+        "options": [
+          "I like milk.",
+          "Do you like chips?",
+          "It's a red pen.",
+          "Point to your face."
+        ],
+        "correct": 3,
+        "explanation": "Câu vừa nghe là: “Point to your face.”."
+      },
+      {
+        "id": "anh1-u15-p2-m1",
+        "type": "matching",
+        "question": "Ghép câu tiếng Anh ở Unit 15 với nghĩa/tình huống phù hợp:",
+        "pairs": [
+          {
+            "left": "Point to your face.",
+            "right": "Hướng dẫn chỉ vào bộ phận cơ thể."
+          },
+          {
+            "left": "Point to your foot.",
+            "right": "Chỉ vào bàn chân."
+          },
+          {
+            "left": "My father plays football.",
+            "right": "Nói về bố của mình."
+          },
+          {
+            "left": "Point to your face.",
+            "right": "Chỉ vào khuôn mặt của bạn nhé."
+          }
+        ],
+        "explanation": "Luyện đọc to từng câu tiếng Anh sau khi ghép xong để nhớ mẫu câu tự nhiên."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh1-u15-p2-ex1",
+        "type": "mcq",
+        "question": "Chọn từ đúng để hoàn thành câu: “Point to your ______.” (Chỉ vào khuôn mặt của bạn nhé.)",
+        "options": [
+          "dog",
+          "door",
+          "duck",
+          "face"
+        ],
+        "correct": 3,
+        "explanation": "Từ đúng là “face” (khuôn mặt). Câu hoàn chỉnh: Point to your face."
+      },
+      {
+        "id": "anh1-u15-p2-ex2",
+        "type": "mcq",
+        "question": "Chọn từ đúng để hoàn thành câu: “My ______ likes football.” (Bố của tớ thích bóng đá.)",
+        "options": [
+          "father",
+          "door",
+          "duck",
+          "doll"
+        ],
+        "correct": 0,
+        "explanation": "Từ đúng là “father” (bố / ba). Câu hoàn chỉnh: My father likes football."
+      },
+      {
+        "id": "anh1-u15-p2-ex3",
+        "type": "mcq",
+        "question": "Chọn từ đúng để hoàn thành câu: “Kick the ball with your ______.” (Đá bóng bằng bàn chân của bạn.)",
+        "options": [
+          "duck",
+          "foot",
+          "doll",
+          "chicken"
+        ],
+        "correct": 1,
+        "explanation": "Từ đúng là “foot” (bàn chân). Câu hoàn chỉnh: Kick the ball with your foot."
+      },
+      {
+        "id": "anh1-u15-p2-ex4",
+        "type": "mcq",
+        "question": "Chọn từ đúng để hoàn thành câu: “Let's play ______!” (Cùng chơi bóng đá nào!)",
+        "options": [
+          "doll",
+          "chicken",
+          "football",
+          "chips"
+        ],
+        "correct": 2,
+        "explanation": "Từ đúng là “football” (bóng đá / quả bóng). Câu hoàn chỉnh: Let's play football!"
+      },
+      {
+        "id": "anh1-u15-p2-ex5",
+        "type": "mcq",
+        "question": "Mẫu câu “Point to your face.” dùng khi nào?",
+        "options": [
+          "Hướng dẫn chỉ vào bộ phận cơ thể.",
+          "Mô tả đồ chơi kèm màu sắc.",
+          "Chỉ vào bàn chân.",
+          "Nói về bố của mình."
+        ],
+        "correct": 0,
+        "explanation": "“Point to your [body part].” (Hướng dẫn chỉ vào bộ phận cơ thể.). Ví dụ: Point to your face."
+      },
+      {
+        "id": "anh1-u15-p2-ex6",
+        "type": "mcq",
+        "question": "Mẫu câu “Point to your foot.” dùng khi nào?",
+        "options": [
+          "Hướng dẫn chỉ vào bộ phận cơ thể.",
+          "Chỉ vào bàn chân.",
+          "Nói về bố của mình.",
+          "Hỏi nhìn thấy bao nhiêu cửa sổ."
+        ],
+        "correct": 1,
+        "explanation": "“Point to your foot.” (Chỉ vào bàn chân.). Ví dụ: Point to your foot."
+      },
+      {
+        "id": "anh1-u15-p2-ex7",
+        "type": "sa",
+        "question_text": "Điền 1 từ còn thiếu (gợi ý: khuôn mặt): “Wash your ______ in the morning.”",
+        "correct": "face",
+        "explanation": "Đáp án đúng là “face”."
+      }
+    ]
+  }
+}

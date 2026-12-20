@@ -2,7 +2,8 @@
 import Layout from '@/layouts/Layout.astro';
 import SpeakingPractice from '@/components/SpeakingPractice.astro';
 import WritingWorkshop from '@/components/WritingWorkshop.astro';
-import { getAllLessons, getSubjectGradeCombinations, parseSubjectGrade } from '@/lib/lessons';
+import { getAllLessons, getSubjectGradeCombinations, getLessonsBySubjectAndGrade, parseSubjectGrade } from '@/lib/lessons';
+import { getRelatedGrammarLessons } from '@/lib/grammar-links';
 import type { SubLesson } from '@/lib/lessons';
 
 export async function getStaticPaths() {
@@ -11,8 +12,7 @@ export async function getStaticPaths() {
   const paths: any[] = [];
 
   combinations.forEach(combo => {
-    const prefix = combo.subject.id + combo.grade.id;
-    const comboLessons = lessons.filter(l => l.id.startsWith(prefix));
+    const comboLessons = getLessonsBySubjectAndGrade(combo.subject.id, combo.grade.id);
     
     comboLessons.forEach((lesson) => {
       if (lesson.has_sub_lessons && lesson.sub_lessons) {
@@ -54,9 +54,44 @@ const previousSubLesson = currentIndex > 0 ? sortedSubLessons[currentIndex - 1] 
 const nextSubLesson = currentIndex < sortedSubLessons.length - 1 ? sortedSubLessons[currentIndex + 1] : null;
 
 const slugLower = subLesson.slug.toLowerCase();
-const isSpeakingLesson = slugLower.includes('speaking') || slugLower.includes('communication');
-const isWritingLesson = slugLower.includes('writing') || slugLower.includes('skills-2');
+const currentGradeNum = Number(lesson.conf_grade) || 0;
+const isSpeakingLesson = slugLower.includes('speaking') || slugLower.includes('communication') || slugLower.includes('sentence-patterns');
+const isWritingLesson = currentGradeNum >= 3 && (slugLower.includes('writing') || slugLower.includes('skills-2'));
+const isGrammarLesson = slugLower.includes('grammar') || slugLower.includes('closer-look-2');
 const hasAudioPractice = practice.some((item: any) => item?.type === 'audio' || item?.type === 'reading' || item?.type === 'flashcard');
+
+const relatedGrammarLinks = isGrammarLesson
+  ? getRelatedGrammarLessons(
+      lesson.id,
+      currentGradeNum,
+      `${subLesson.description || ''} ${subLesson.content?.theory?.title || ''}`,
+      base
+    )
+  : [];
+
+const siteOrigin = Astro.site ?? new URL(Astro.url.origin);
+const subUrl = new URL(`${base}lessons/${subjectGradeSlug}/${lesson.id}/${subLesson.slug}`, siteOrigin).href;
+const subJsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Trang chủ', item: new URL(base, siteOrigin).href },
+      { '@type': 'ListItem', position: 2, name: `Tiếng Anh ${currentGradeNum || ''}`.trim(), item: new URL(`${base}lessons/${subjectGradeSlug}`, siteOrigin).href },
+      { '@type': 'ListItem', position: 3, name: lesson.name, item: new URL(`${base}lessons/${subjectGradeSlug}/${lesson.id}`, siteOrigin).href },
+      { '@type': 'ListItem', position: 4, name: subLesson.name, item: subUrl },
+    ],
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'LearningResource',
+    name: `${subLesson.name} — ${lesson.name}`,
+    description: subLesson.description,
+    educationalLevel: currentGradeNum ? `Lớp ${currentGradeNum}` : undefined,
+    inLanguage: ['vi-VN', 'en'],
+    url: subUrl,
+  },
+];
 
 function stripHtmlForText(html: string): string {
   return String(html || '')
@@ -79,12 +114,13 @@ if (isSpeakingLesson && subLesson.content?.theory?.sections) {
   const preferred = sections.filter(s => /model|mẫu|sample|dialogue|everyday|hội thoại|ví dụ/i.test(s.heading));
   const pool = preferred.length > 0 ? preferred : sections.filter(s => !/nguồn|đánh giá|rubric/i.test(s.heading));
   const candidates: string[] = [];
+  const minSpeakLen = currentGradeNum > 0 && currentGradeNum <= 5 ? 8 : 18;
   for (const sec of pool) {
     const plain = stripHtmlForText(sec.content);
     for (const part of plain.split(/(?<=[.!?])\s+|\n+/)) {
       const s = part.replace(/^[A-Za-z]+:\s*/, '').trim();
       // Keep clean English model sentences (avoid Vietnamese-heavy instruction lines)
-      if (s.length >= 18 && s.length <= 160 && /[a-zA-Z]/.test(s) && !/[ăâđêôơưàáảãạằắẳẵặầấẩẫậèéẻẽẹềếểễệìíỉĩịòóỏõọồốổỗộờớởỡợùúủũụừứửữựỳýỷỹỵ]/i.test(s)) {
+      if (s.length >= minSpeakLen && s.length <= 160 && /[a-zA-Z]/.test(s) && !/[ăâđêôơưàáảãạằắẳẵặầấẩẫậèéẻẽẹềếểễệìíỉĩịòóỏõọồốổỗộờớởỡợùúủũụừứửữựỳýỷỹỵ]/i.test(s)) {
         candidates.push(s);
       }
     }
@@ -93,8 +129,8 @@ if (isSpeakingLesson && subLesson.content?.theory?.sections) {
 }
 
 let writingPrompt = subLesson.description || '';
-let writingMinWords = 80;
-let writingMaxWords = 150;
+let writingMinWords = currentGradeNum > 0 && currentGradeNum <= 3 ? 20 : currentGradeNum > 0 && currentGradeNum <= 5 ? 30 : 80;
+let writingMaxWords = currentGradeNum > 0 && currentGradeNum <= 3 ? 40 : currentGradeNum > 0 && currentGradeNum <= 5 ? 60 : 150;
 if (isWritingLesson && subLesson.content?.theory?.sections) {
   const taskSec = subLesson.content.theory.sections.find(s => /đề bài|mục tiêu|task|prompt|nhiệm vụ/i.test(s.heading));
   if (taskSec) {
@@ -108,7 +144,7 @@ if (isWritingLesson && subLesson.content?.theory?.sections) {
 }
 ---
 
-<Layout title={`${subLesson.name} - ${lesson.name}`}>
+<Layout title={`${subLesson.name} - ${lesson.name}`} description={subLesson.description} jsonLd={subJsonLd}>
   <!-- Hero Section -->
   <div class="relative bg-gradient-to-br from-blue-600 via-indigo-600 to-cyan-500 text-white py-12 overflow-hidden">
     <div class="absolute inset-0 bg-black/10"></div>
@@ -265,6 +301,35 @@ if (isWritingLesson && subLesson.content?.theory?.sections) {
             parentLessonId={lesson.id}
             allSubProgressKeys={allSubProgressKeys}
           />
+        )}
+
+        {relatedGrammarLinks.length > 0 && (
+          <section class="mb-12">
+            <div class="bg-gradient-to-br from-indigo-50 to-cyan-50 dark:from-indigo-900/20 dark:to-cyan-900/20 rounded-2xl border border-indigo-200 dark:border-indigo-700 p-6 sm:p-8 shadow-sm">
+              <h2 class="text-xl font-bold text-gray-900 dark:text-gray-100 mb-2 flex items-center gap-2">
+                🔗 Liên kết chuyên đề ngữ pháp liên lớp
+              </h2>
+              <p class="text-sm text-gray-600 dark:text-gray-400 mb-5">
+                Ôn lại nền tảng ở lớp dưới hoặc mở rộng kiến thức ở lớp trên cho cùng chủ điểm ngữ pháp:
+              </p>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                {relatedGrammarLinks.map(link => (
+                  <a href={link.href} class="group bg-white dark:bg-gray-800 rounded-xl border border-indigo-100 dark:border-indigo-800 hover:border-indigo-400 p-4 transition-all shadow-sm hover:shadow-md">
+                    <div class="flex items-center justify-between gap-2 mb-1">
+                      <span class={`px-2 py-0.5 rounded-full text-[11px] font-bold ${
+                        link.relation === 'Ôn nền tảng'
+                          ? 'bg-emerald-100 text-emerald-700 dark:bg-emerald-900/40 dark:text-emerald-300'
+                          : 'bg-violet-100 text-violet-700 dark:bg-violet-900/40 dark:text-violet-300'
+                      }`}>{link.relation} · Lớp {link.grade}</span>
+                      <span class="text-[11px] font-semibold text-gray-400">{link.topic}</span>
+                    </div>
+                    <p class="text-sm font-bold text-gray-900 dark:text-gray-100 group-hover:text-indigo-600 dark:group-hover:text-indigo-400">{link.unitName}</p>
+                    <p class="text-xs text-gray-500 dark:text-gray-400 mt-0.5 line-clamp-1">{link.grammarTitle}</p>
+                  </a>
+                ))}
+              </div>
+            </div>
+          </section>
         )}
 
         <!-- Interactive Practice (inline, one-at-a-time) -->

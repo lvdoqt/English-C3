@@ -1,20 +1,73 @@
 ---
-import '../styles/global.css';
-import DarkModeToggle from '@/components/DarkModeToggle.astro';
-import BackToTop from '@/components/BackToTop.astro';
-import { adsenseClient, adsenseEnabled } from '@/lib/adsense';
+import "../styles/global.css";
+import DarkModeToggle from "@/components/DarkModeToggle.astro";
+import BackToTop from "@/components/BackToTop.astro";
+import SearchModal from "@/components/SearchModal.astro";
+import { adsenseClient, adsenseEnabled } from "@/lib/adsense";
+import { getSubjectGradeCombinations } from "@/lib/lessons";
 
 interface Props {
   title: string;
   description?: string;
+  ogImage?: string;
+  jsonLd?: Record<string, unknown> | Record<string, unknown>[];
 }
 
-const { title, description = 'Học Tiếng Anh - Global Success - Nền tảng học tập thông minh từ lớp 6 đến lớp 12' } = Astro.props;
+const {
+  title,
+  description = "Học Tiếng Anh - Global Success - Nền tảng học tập thông minh từ lớp 1 đến lớp 12",
+  ogImage,
+  jsonLd,
+} = Astro.props;
 const base = import.meta.env.BASE_URL;
-const canonicalUrl = new URL(Astro.url.pathname, Astro.site ?? Astro.url.origin).href;
+const gradeCombinations = getSubjectGradeCombinations();
+const availableGrades = new Set(
+  gradeCombinations.map((c) => Number(c.grade.id)),
+);
+const activeGradeCount = availableGrades.size;
+const totalLessonCount = gradeCombinations.reduce(
+  (sum, c) => sum + c.lessonCount,
+  0,
+);
+const gradeGroups = [
+  {
+    id: "tieu-hoc",
+    label: "Tiểu học",
+    short: "Lớp 1–5",
+    grades: [1, 2, 3, 4, 5],
+  },
+  { id: "thcs", label: "THCS", short: "Lớp 6–9", grades: [6, 7, 8, 9] },
+  { id: "thpt", label: "THPT", short: "Lớp 10–12", grades: [10, 11, 12] },
+];
+const siteOrigin = Astro.site ?? new URL(Astro.url.origin);
+const canonicalUrl = new URL(Astro.url.pathname, siteOrigin).href;
+const ogImageUrl = new URL(ogImage || `${base}og-cover.svg`, siteOrigin).href;
+const homeUrl = new URL(base, siteOrigin).href;
+
+const defaultJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  name: "Học Tiếng Anh — Global Success",
+  url: homeUrl,
+  inLanguage: "vi-VN",
+  potentialAction: {
+    "@type": "SearchAction",
+    target: `${homeUrl}tim-kiem?q={search_term_string}`,
+    "query-input": "required name=search_term_string",
+  },
+};
+
+const jsonLdBlocks = jsonLd
+  ? Array.isArray(jsonLd)
+    ? jsonLd
+    : [jsonLd]
+  : [defaultJsonLd];
+const serializedJsonLd = jsonLdBlocks.map((block) =>
+  JSON.stringify(block).replace(/<\/script/gi, "<\\/script"),
+);
 ---
 
-<!DOCTYPE html>
+<!doctype html>
 <html lang="vi" class="scroll-smooth">
   <head>
     <meta charset="UTF-8" />
@@ -26,21 +79,43 @@ const canonicalUrl = new URL(Astro.url.pathname, Astro.site ?? Astro.url.origin)
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonicalUrl} />
-    <meta name="twitter:card" content="summary" />
+    <meta property="og:image" content={ogImageUrl} />
+    <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={title} />
     <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={ogImageUrl} />
+    <meta name="theme-color" content="#4f46e5" />
+    <link rel="manifest" href={`${base}manifest.webmanifest`} />
     <title>{title}</title>
+    {serializedJsonLd.map((block) => (
+      <script type="application/ld+json" set:html={block} />
+    ))}
     {adsenseEnabled && (
       <>
         <meta name="google-adsense-account" content={adsenseClient} />
-        <script is:inline async crossorigin="anonymous" src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${adsenseClient}`}></script>
+        <script
+          is:inline
+          async
+          crossorigin="anonymous"
+          src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${adsenseClient}`}
+        ></script>
       </>
     )}
     <link rel="icon" type="image/svg+xml" href={`${base}favicon.svg`} />
 
     <!-- RSS Feeds -->
-    <link rel="alternate" type="application/rss+xml" title="Học Tiếng Anh - Tất cả" href={`${base}rss.xml`} />
-    <link rel="alternate" type="application/rss+xml" title="Học Tiếng Anh - Bài học" href={`${base}rss/lessons.xml`} />
+    <link
+      rel="alternate"
+      type="application/rss+xml"
+      title="Học Tiếng Anh - Tất cả"
+      href={`${base}rss.xml`}
+    />
+    <link
+      rel="alternate"
+      type="application/rss+xml"
+      title="Học Tiếng Anh - Bài học"
+      href={`${base}rss/lessons.xml`}
+    />
 
     <!-- Sitemap -->
     <link rel="sitemap" href={`${base}sitemap-index.xml`} />
@@ -48,37 +123,56 @@ const canonicalUrl = new URL(Astro.url.pathname, Astro.site ?? Astro.url.origin)
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Lexend:wght@600;700;800&display=swap" rel="stylesheet" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Lexend:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
 
     <slot name="head" />
 
     <!-- Init dark mode before render to prevent flash -->
     <script is:inline>
-      (function() {
-        const dark = localStorage.getItem('lms_dark_mode');
-        const sys = window.matchMedia('(prefers-color-scheme: dark)').matches;
-        if (dark === 'true' || (dark === null && sys)) {
-          document.documentElement.classList.add('dark');
+      (function () {
+        const dark = localStorage.getItem("lms_dark_mode");
+        const sys = window.matchMedia("(prefers-color-scheme: dark)").matches;
+        if (dark === "true" || (dark === null && sys)) {
+          document.documentElement.classList.add("dark");
         }
       })();
     </script>
   </head>
   <body class="bg-[#f8faff] dark:bg-[#0d0f1a] min-h-screen transition-colors duration-300 font-sans antialiased">
-
     <!-- Navigation -->
-    <nav id="main-nav" class="fixed top-0 left-0 right-0 z-50 transition-all duration-500">
+    <nav
+      id="main-nav"
+      class="fixed top-0 left-0 right-0 z-50 transition-all duration-500"
+    >
       <!-- Solid gradient background -->
       <div class="absolute inset-0 bg-gradient-to-r from-indigo-600 via-blue-600 to-cyan-500 dark:from-indigo-900 dark:via-blue-900 dark:to-cyan-900 shadow-sm"></div>
 
       <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="flex justify-between items-center h-[72px]">
           <!-- Logo -->
-          <a href={base} class="flex items-center space-x-3 group flex-shrink-0" id="nav-logo">
+          <a
+            href={base}
+            class="flex items-center space-x-3 group flex-shrink-0"
+            id="nav-logo"
+          >
             <div class="w-10 h-10 relative">
               <div class="absolute inset-0 bg-white/20 rounded-xl rotate-6 group-hover:rotate-12 transition-transform duration-300"></div>
               <div class="absolute inset-0 bg-white/30 backdrop-blur-sm rounded-xl flex items-center justify-center border border-white/40">
-                <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5h12M9 3v2m1.048 9.5A18.022 18.022 0 016.412 9m6.088 9h7M11 21l5-10 5 10M12.751 5C11.783 10.77 8.07 15.61 3 18.129" />
+                <svg
+                  class="w-5 h-5 text-white"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M3 5h12M9 3v2m1.048 9.5A18.022 18.022 0 016.412 9m6.088 9h7M11 21l5-10 5 10M12.751 5C11.783 10.77 8.07 15.61 3 18.129"
+                  />
                 </svg>
               </div>
             </div>
@@ -86,46 +180,143 @@ const canonicalUrl = new URL(Astro.url.pathname, Astro.site ?? Astro.url.origin)
               <span class="text-lg font-display font-bold text-white drop-shadow-md leading-tight block">
                 Học Tiếng Anh
               </span>
-              <span class="text-[10px] text-white/80 font-medium tracking-widest uppercase -mt-0.5 block">Global Success</span>
+              <span class="text-[10px] text-white/80 font-medium tracking-widest uppercase -mt-0.5 block">
+                Global Success
+              </span>
             </div>
           </a>
 
-          <!-- Desktop Nav Grade Links -->
+          <!-- Desktop Nav Grade Groups (3 education levels) -->
           <div class="hidden lg:flex items-center gap-1">
-            <a href={`${base}lessons/tieng-anh-12`} class="nav-grade-link" data-grade="12">Lớp 12</a>
-            <a href={`${base}lessons/tieng-anh-11`} class="nav-grade-link" data-grade="11">Lớp 11</a>
-            <a href={`${base}lessons/tieng-anh-10`} class="nav-grade-link" data-grade="10">Lớp 10</a>
-            <a href={`${base}lessons/tieng-anh-9`} class="nav-grade-link" data-grade="9">Lớp 9</a>
-            <a href={`${base}lessons/tieng-anh-8`} class="nav-grade-link" data-grade="8">Lớp 8</a>
-            <a href={`${base}lessons/tieng-anh-7`} class="nav-grade-link" data-grade="7">Lớp 7</a>
-            <a href={`${base}lessons/tieng-anh-6`} class="nav-grade-link" data-grade="6">Lớp 6</a>
+            {gradeGroups.map((group) => (
+              <div class="relative nav-dropdown-group">
+                <button
+                  type="button"
+                  class="nav-grade-link inline-flex items-center gap-1 cursor-pointer"
+                  aria-haspopup="true"
+                >
+                  <span>{group.label}</span>
+                  <span class="text-[11px] font-medium text-white/75">
+                    ({group.grades[0]}–{group.grades[group.grades.length - 1]})
+                  </span>
+                  <svg
+                    class="w-3.5 h-3.5 text-white/80 transition-transform duration-200 nav-chevron"
+                    fill="none"
+                    stroke="currentColor"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M19 9l-7 7-7-7"
+                    />
+                  </svg>
+                </button>
+                <div class="nav-dropdown-panel">
+                  <div class="px-3 py-1.5 text-[11px] font-bold uppercase tracking-wider text-gray-400 dark:text-gray-500 border-b border-gray-100 dark:border-gray-700 mb-1">
+                    {group.label} · {group.short}
+                  </div>
+                  {group.grades.map((g) =>
+                    availableGrades.has(g) ? (
+                      <a
+                        href={`${base}lessons/tieng-anh-${g}`}
+                        class="flex items-center justify-between px-3 py-2 rounded-lg text-sm font-semibold text-gray-700 dark:text-gray-200 hover:bg-blue-50 dark:hover:bg-blue-900/30 hover:text-blue-700 dark:hover:text-blue-300 transition-colors"
+                      >
+                        <span>Tiếng Anh Lớp {g}</span>
+                        <span class="text-xs text-blue-500">→</span>
+                      </a>
+                    ) : (
+                      <span
+                        class="flex items-center justify-between px-3 py-2 rounded-lg text-sm text-gray-400 dark:text-gray-500 cursor-default select-none"
+                        aria-disabled="true"
+                      >
+                        <span>Lớp {g}</span>
+                        <span class="text-[10px] font-semibold px-1.5 py-0.5 rounded bg-gray-100 dark:bg-gray-700 text-gray-500 dark:text-gray-400">
+                          Sắp ra mắt
+                        </span>
+                      </span>
+                    ),
+                  )}
+                </div>
+              </div>
+            ))}
           </div>
 
           <!-- Right Actions -->
           <div class="flex items-center gap-1.5 sm:gap-2">
-            <a href={`${base}tu-vung`} class="hidden sm:flex items-center gap-1.5 px-3 py-2 rounded-xl bg-white/15 hover:bg-white/25 border border-white/20 text-white text-xs sm:text-sm font-semibold transition-all duration-200 backdrop-blur-sm">
+            <a
+              href={`${base}tu-vung`}
+              class="hidden sm:flex items-center gap-1.5 px-3 py-2 rounded-xl bg-white/15 hover:bg-white/25 border border-white/20 text-white text-xs sm:text-sm font-semibold transition-all duration-200 backdrop-blur-sm"
+            >
               <span>📚</span>
               <span>Từ vựng</span>
             </a>
-            <a href={`${base}luyen-thi`} class="hidden sm:flex items-center gap-1.5 px-3 py-2 rounded-xl bg-amber-400/90 hover:bg-amber-300 text-indigo-950 text-xs sm:text-sm font-bold transition-all duration-200 shadow-sm">
+            <a
+              href={`${base}luyen-thi`}
+              class="hidden sm:flex items-center gap-1.5 px-3 py-2 rounded-xl bg-amber-400/90 hover:bg-amber-300 text-indigo-950 text-xs sm:text-sm font-bold transition-all duration-200 shadow-sm"
+            >
               <span>⏱️</span>
               <span>Luyện thi</span>
             </a>
             <!-- Search button desktop -->
-            <a href={`${base}lessons`} class="hidden md:flex items-center gap-1.5 px-3 py-2 rounded-xl bg-white/15 hover:bg-white/25 border border-white/20 text-white text-sm font-medium transition-all duration-200 backdrop-blur-sm" aria-label="Tìm bài học">
-              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+            <a
+              href={`${base}tim-kiem`}
+              data-open-search
+              class="hidden md:flex items-center gap-1.5 px-3 py-2 rounded-xl bg-white/15 hover:bg-white/25 border border-white/20 text-white text-sm font-medium transition-all duration-200 backdrop-blur-sm"
+              aria-label="Tìm bài học (Ctrl+K)"
+            >
+              <svg
+                class="w-4 h-4"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"
+                />
               </svg>
-              <span class="hidden xl:inline">Tìm bài học</span>
+              <span class="hidden xl:inline">Tìm (Ctrl+K)</span>
             </a>
 
             <!-- Mobile menu button -->
-            <button id="mobile-menu-button" class="lg:hidden p-2 rounded-xl text-white hover:bg-white/20 transition-colors" aria-label="Mở menu" aria-controls="mobile-menu" aria-expanded="false">
-              <svg id="menu-icon-open" class="h-5 w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+            <button
+              id="mobile-menu-button"
+              class="lg:hidden p-2 rounded-xl text-white hover:bg-white/20 transition-colors"
+              aria-label="Mở menu"
+              aria-controls="mobile-menu"
+              aria-expanded="false"
+            >
+              <svg
+                id="menu-icon-open"
+                class="h-5 w-5"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M4 6h16M4 12h16M4 18h16"
+                />
               </svg>
-              <svg id="menu-icon-close" class="h-5 w-5 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+              <svg
+                id="menu-icon-close"
+                class="h-5 w-5 hidden"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M6 18L18 6M6 6l12 12"
+                />
               </svg>
             </button>
           </div>
@@ -136,50 +327,94 @@ const canonicalUrl = new URL(Astro.url.pathname, Astro.site ?? Astro.url.origin)
       <div id="mobile-menu" class="hidden lg:hidden relative">
         <div class="bg-gradient-to-b from-blue-700/98 to-indigo-800/98 backdrop-blur-xl border-t border-white/10">
           <div class="max-w-7xl mx-auto px-4 py-4">
-            <div class="grid grid-cols-4 gap-2 mb-4">
-              <a href={`${base}lessons/tieng-anh-12`} class="mobile-grade-card">
-                <span class="text-2xl font-black text-white">12</span>
-                <span class="text-xs text-white/70 mt-0.5">Lớp 12</span>
-              </a>
-              <a href={`${base}lessons/tieng-anh-11`} class="mobile-grade-card">
-                <span class="text-2xl font-black text-white">11</span>
-                <span class="text-xs text-white/70 mt-0.5">Lớp 11</span>
-              </a>
-              <a href={`${base}lessons/tieng-anh-10`} class="mobile-grade-card">
-                <span class="text-2xl font-black text-white">10</span>
-                <span class="text-xs text-white/70 mt-0.5">Lớp 10</span>
-              </a>
-              <a href={`${base}lessons/tieng-anh-9`} class="mobile-grade-card">
-                <span class="text-2xl font-black text-white">9</span>
-                <span class="text-xs text-white/70 mt-0.5">Lớp 9</span>
-              </a>
-              <a href={`${base}lessons/tieng-anh-8`} class="mobile-grade-card">
-                <span class="text-2xl font-black text-white">8</span>
-                <span class="text-xs text-white/70 mt-0.5">Lớp 8</span>
-              </a>
-              <a href={`${base}lessons/tieng-anh-7`} class="mobile-grade-card">
-                <span class="text-2xl font-black text-white">7</span>
-                <span class="text-xs text-white/70 mt-0.5">Lớp 7</span>
-              </a>
-              <a href={`${base}lessons/tieng-anh-6`} class="mobile-grade-card">
-                <span class="text-2xl font-black text-white">6</span>
-                <span class="text-xs text-white/70 mt-0.5">Lớp 6</span>
-              </a>
+            <div class="space-y-3 mb-4">
+              {gradeGroups.map((group) => (
+                <div>
+                  <p class="text-[11px] font-bold uppercase tracking-wider text-white/70 mb-1.5">
+                    {group.label} ({group.short})
+                  </p>
+                  <div
+                    class={
+                      group.grades.length === 5
+                        ? "grid grid-cols-5 gap-1.5"
+                        : group.grades.length === 4
+                          ? "grid grid-cols-4 gap-2"
+                          : "grid grid-cols-3 gap-2"
+                    }
+                  >
+                    {group.grades.map((g) =>
+                      availableGrades.has(g) ? (
+                        <a
+                          href={`${base}lessons/tieng-anh-${g}`}
+                          class="mobile-grade-card"
+                        >
+                          <span class="text-xl font-black text-white leading-none">
+                            {g}
+                          </span>
+                          <span class="text-[10px] text-white/80 mt-0.5">
+                            Lớp {g}
+                          </span>
+                        </a>
+                      ) : (
+                        <span
+                          class="mobile-grade-card opacity-55 cursor-default select-none"
+                          aria-disabled="true"
+                        >
+                          <span class="text-xl font-black text-white/80 leading-none">
+                            {g}
+                          </span>
+                          <span class="text-[9px] text-white/70 mt-0.5">
+                            Sắp có
+                          </span>
+                        </span>
+                      ),
+                    )}
+                  </div>
+                </div>
+              ))}
             </div>
             <div class="grid grid-cols-2 gap-2 mb-3">
-              <a href={`${base}tu-vung`} class="flex items-center justify-center gap-2 py-2.5 bg-white/15 hover:bg-white/25 border border-white/20 rounded-xl text-white font-semibold text-sm transition-all">
+              <a
+                href={`${base}tu-vung`}
+                class="flex items-center justify-center gap-2 py-2.5 bg-white/15 hover:bg-white/25 border border-white/20 rounded-xl text-white font-semibold text-sm transition-all"
+              >
                 📚 Từ vựng SRS
               </a>
-              <a href={`${base}luyen-thi`} class="flex items-center justify-center gap-2 py-2.5 bg-amber-400 hover:bg-amber-300 rounded-xl text-indigo-950 font-bold text-sm transition-all">
+              <a
+                href={`${base}luyen-thi`}
+                class="flex items-center justify-center gap-2 py-2.5 bg-amber-400 hover:bg-amber-300 rounded-xl text-indigo-950 font-bold text-sm transition-all"
+              >
                 ⏱️ Luyện thi
               </a>
             </div>
-            <a href={`${base}lessons`} class="flex items-center justify-center gap-2 w-full py-3 bg-white/10 hover:bg-white/20 border border-white/20 rounded-xl text-white font-medium text-sm transition-all">
-              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
-              </svg>
-              Tìm kiếm bài học
-            </a>
+            <div class="grid grid-cols-2 gap-2">
+              <a
+                href={`${base}on-cau-sai`}
+                class="flex items-center justify-center gap-1.5 py-2.5 bg-rose-500/80 hover:bg-rose-500 rounded-xl text-white font-semibold text-sm transition-all"
+              >
+                📓 Sổ câu sai
+              </a>
+              <a
+                href={`${base}tim-kiem`}
+                data-open-search
+                class="flex items-center justify-center gap-1.5 py-2.5 bg-white/10 hover:bg-white/20 border border-white/20 rounded-xl text-white font-medium text-sm transition-all"
+              >
+                <svg
+                  class="w-4 h-4"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"
+                  />
+                </svg>
+                Tìm kiếm
+              </a>
+            </div>
           </div>
         </div>
       </div>
@@ -205,28 +440,45 @@ const canonicalUrl = new URL(Astro.url.pathname, Astro.site ?? Astro.url.origin)
           <div class="lg:col-span-2">
             <div class="flex items-center space-x-3 mb-5">
               <div class="w-11 h-11 bg-gradient-to-br from-blue-500 to-indigo-500 rounded-xl flex items-center justify-center shadow-lg shadow-blue-500/30">
-                <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5h12M9 3v2m1.048 9.5A18.022 18.022 0 016.412 9m6.088 9h7M11 21l5-10 5 10M12.751 5C11.783 10.77 8.07 15.61 3 18.129" />
+                <svg
+                  class="w-6 h-6 text-white"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M3 5h12M9 3v2m1.048 9.5A18.022 18.022 0 016.412 9m6.088 9h7M11 21l5-10 5 10M12.751 5C11.783 10.77 8.07 15.61 3 18.129"
+                  />
                 </svg>
               </div>
               <div>
-                <span class="text-xl font-display font-bold text-white block">Học Tiếng Anh</span>
-                <span class="text-xs text-blue-400 font-medium tracking-widest uppercase">Global Success</span>
+                <span class="text-xl font-display font-bold text-white block">
+                  Học Tiếng Anh
+                </span>
+                <span class="text-xs text-blue-400 font-medium tracking-widest uppercase">
+                  Global Success
+                </span>
               </div>
             </div>
             <p class="text-gray-400 text-sm leading-relaxed max-w-sm mb-6">
-              Nền tảng học Tiếng Anh thông minh — Chương trình <strong class="text-white">Global Success</strong> từ lớp 6 đến lớp 12. Giúp học sinh nắm vững kiến thức, chuẩn bị tốt cho các kỳ thi quan trọng.
+              Nền tảng học Tiếng Anh thông minh — Chương trình{" "}
+              <strong class="text-white">Global Success</strong> từ lớp 1 đến
+              lớp 12. Giúp học sinh nắm vững kiến thức, tự tin giao tiếp và
+              chuẩn bị tốt cho các kỳ thi quan trọng.
             </p>
             <!-- Stats -->
             <div class="flex gap-6">
               <div>
-                <p class="text-2xl font-bold text-white">7</p>
-                <p class="text-xs text-gray-500">Khối lớp</p>
+                <p class="text-2xl font-bold text-white">{activeGradeCount}</p>
+                <p class="text-xs text-gray-500">Khối lớp đang mở</p>
               </div>
               <div class="w-px bg-gray-700"></div>
               <div>
-                <p class="text-2xl font-bold text-white">100+</p>
-                <p class="text-xs text-gray-500">Bài học</p>
+                <p class="text-2xl font-bold text-white">{totalLessonCount}+</p>
+                <p class="text-xs text-gray-500">Bài học &amp; Review</p>
               </div>
               <div class="w-px bg-gray-700"></div>
               <div>
@@ -238,42 +490,138 @@ const canonicalUrl = new URL(Astro.url.pathname, Astro.site ?? Astro.url.origin)
 
           <!-- Bài học -->
           <div>
-            <h3 class="font-semibold text-white mb-5 text-sm uppercase tracking-wider">Bài học</h3>
-            <ul class="space-y-2.5 text-sm">
-              <li><a href={`${base}lessons/tieng-anh-12`} class="footer-link">Tiếng Anh Lớp 12</a></li>
-              <li><a href={`${base}lessons/tieng-anh-11`} class="footer-link">Tiếng Anh Lớp 11</a></li>
-              <li><a href={`${base}lessons/tieng-anh-10`} class="footer-link">Tiếng Anh Lớp 10</a></li>
-              <li><a href={`${base}lessons/tieng-anh-9`} class="footer-link">Tiếng Anh Lớp 9</a></li>
-              <li><a href={`${base}lessons/tieng-anh-8`} class="footer-link">Tiếng Anh Lớp 8</a></li>
-              <li><a href={`${base}lessons/tieng-anh-7`} class="footer-link">Tiếng Anh Lớp 7</a></li>
-              <li><a href={`${base}lessons/tieng-anh-6`} class="footer-link">Tiếng Anh Lớp 6</a></li>
-            </ul>
+            <h3 class="font-semibold text-white mb-5 text-sm uppercase tracking-wider">
+              Bài học
+            </h3>
+            <div class="space-y-4 text-sm">
+              {gradeGroups.map((group) => (
+                <div>
+                  <p class="text-xs font-semibold text-blue-300/90 mb-1.5">
+                    {group.label} ({group.short})
+                  </p>
+                  <div class="flex flex-wrap gap-x-3 gap-y-1.5">
+                    {group.grades.map((g) =>
+                      availableGrades.has(g) ? (
+                        <a
+                          href={`${base}lessons/tieng-anh-${g}`}
+                          class="footer-link whitespace-nowrap"
+                        >
+                          Lớp {g}
+                        </a>
+                      ) : (
+                        <span
+                          class="text-gray-600 whitespace-nowrap"
+                          title="Sắp ra mắt"
+                        >
+                          Lớp {g}*
+                        </span>
+                      ),
+                    )}
+                  </div>
+                </div>
+              ))}
+              {availableGrades.size < 12 && (
+                <p class="text-[11px] text-gray-600">
+                  * Đang cập nhật nội dung
+                </p>
+              )}
+            </div>
           </div>
 
           <!-- About -->
           <div>
-            <h3 class="font-semibold text-white mb-5 text-sm uppercase tracking-wider">Về chúng tôi</h3>
+            <h3 class="font-semibold text-white mb-5 text-sm uppercase tracking-wider">
+              Về chúng tôi
+            </h3>
             <ul class="space-y-2.5 text-sm">
-              <li><a href={`${base}tu-vung`} class="footer-link">Kho Từ Vựng &amp; SRS</a></li>
-              <li><a href={`${base}luyen-thi`} class="footer-link">Phòng Luyện Thi</a></li>
-              <li><a href={`${base}gioi-thieu`} class="footer-link">Giới thiệu</a></li>
-              <li><a href={`${base}huong-dan`} class="footer-link">Hướng dẫn học tập</a></li>
-              <li><a href={`${base}lien-he`} class="footer-link">Liên hệ</a></li>
-              <li><a href={`${base}quy-dinh`} class="footer-link">Quy định sử dụng</a></li>
-              <li><a href={`${base}bao-mat`} class="footer-link">Chính sách bảo mật</a></li>
               <li>
-                <a href="https://booktoan.com" target="_blank" rel="noopener noreferrer" class="footer-link inline-flex items-center gap-1">
+                <a href={`${base}tu-vung`} class="footer-link">
+                  Kho Từ Vựng &amp; SRS
+                </a>
+              </li>
+              <li>
+                <a href={`${base}luyen-thi`} class="footer-link">
+                  Phòng Luyện Thi
+                </a>
+              </li>
+              <li>
+                <a href={`${base}on-cau-sai`} class="footer-link">
+                  Sổ Tay Câu Sai
+                </a>
+              </li>
+              <li>
+                <a href={`${base}tim-kiem`} class="footer-link">
+                  Tìm Kiếm Nhanh
+                </a>
+              </li>
+              <li>
+                <a href={`${base}gioi-thieu`} class="footer-link">
+                  Giới thiệu
+                </a>
+              </li>
+              <li>
+                <a href={`${base}huong-dan`} class="footer-link">
+                  Hướng dẫn học tập
+                </a>
+              </li>
+              <li>
+                <a href={`${base}lien-he`} class="footer-link">
+                  Liên hệ
+                </a>
+              </li>
+              <li>
+                <a href={`${base}quy-dinh`} class="footer-link">
+                  Quy định sử dụng
+                </a>
+              </li>
+              <li>
+                <a href={`${base}bao-mat`} class="footer-link">
+                  Chính sách bảo mật
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://booktoan.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="footer-link inline-flex items-center gap-1"
+                >
                   Học Toán
-                  <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/>
+                  <svg
+                    class="w-3 h-3"
+                    fill="none"
+                    stroke="currentColor"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"
+                    />
                   </svg>
                 </a>
               </li>
               <li>
-                <a href="https://lop12.com" target="_blank" rel="noopener noreferrer" class="footer-link inline-flex items-center gap-1">
+                <a
+                  href="https://lop12.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="footer-link inline-flex items-center gap-1"
+                >
                   Lớp 12
-                  <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/>
+                  <svg
+                    class="w-3 h-3"
+                    fill="none"
+                    stroke="currentColor"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"
+                    />
                   </svg>
                 </a>
               </li>
@@ -285,7 +633,9 @@ const canonicalUrl = new URL(Astro.url.pathname, Astro.site ?? Astro.url.origin)
         <div class="border-t border-white/10 pt-8">
           <div class="flex flex-col sm:flex-row items-center justify-between gap-4">
             <p class="text-center sm:text-left text-gray-500 text-sm">
-              © 2026 <span class="text-gray-400">Học Tiếng Anh - Global Success</span> — v1.4
+              © 2026{" "}
+              <span class="text-gray-400">Học Tiếng Anh - Global Success</span>{" "}
+              — v1.5 - Thêm Tiếng Anh Tiểu học.
             </p>
             <div class="flex items-center gap-3">
               <span class="text-xs text-gray-600">Chế độ:</span>
@@ -299,20 +649,34 @@ const canonicalUrl = new URL(Astro.url.pathname, Astro.site ?? Astro.url.origin)
     <!-- Back to Top -->
     <BackToTop />
 
+    <!-- Global Search Modal (Ctrl+K) -->
+    <SearchModal />
+
+    <!-- Register offline PWA Service Worker -->
+    <script is:inline define:vars={{ base }}>
+      if ("serviceWorker" in navigator) {
+        window.addEventListener("load", () => {
+          navigator.serviceWorker
+            .register(`${base}sw.js`, { scope: base })
+            .catch(() => {});
+        });
+      }
+    </script>
+
     <!-- Nav scroll behavior + Mobile menu script -->
     <script>
       // --- Mobile menu ---
-      const mobileBtn = document.getElementById('mobile-menu-button');
-      const mobileMenu = document.getElementById('mobile-menu');
-      const iconOpen = document.getElementById('menu-icon-open');
-      const iconClose = document.getElementById('menu-icon-close');
+      const mobileBtn = document.getElementById("mobile-menu-button");
+      const mobileMenu = document.getElementById("mobile-menu");
+      const iconOpen = document.getElementById("menu-icon-open");
+      const iconClose = document.getElementById("menu-icon-close");
 
-      mobileBtn?.addEventListener('click', () => {
-        const isHidden = mobileMenu?.classList.contains('hidden');
-        mobileMenu?.classList.toggle('hidden');
-        mobileBtn?.setAttribute('aria-expanded', String(isHidden));
-        iconOpen?.classList.toggle('hidden', !isHidden);
-        iconClose?.classList.toggle('hidden', isHidden);
+      mobileBtn?.addEventListener("click", () => {
+        const isHidden = mobileMenu?.classList.contains("hidden");
+        mobileMenu?.classList.toggle("hidden");
+        mobileBtn?.setAttribute("aria-expanded", String(isHidden));
+        iconOpen?.classList.toggle("hidden", !isHidden);
+        iconClose?.classList.toggle("hidden", isHidden);
       });
     </script>
 
@@ -322,9 +686,20 @@ const canonicalUrl = new URL(Astro.url.pathname, Astro.site ?? Astro.url.origin)
         @apply px-3 py-2 text-sm font-semibold text-white/95 hover:text-white hover:bg-white/20 rounded-lg transition-all duration-200 relative;
       }
 
+      .nav-dropdown-panel {
+        @apply absolute left-0 top-full mt-2 w-52 p-2 rounded-2xl bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 shadow-2xl opacity-0 invisible translate-y-1 transition-all duration-200 z-50;
+      }
+      .nav-dropdown-group:hover .nav-dropdown-panel,
+      .nav-dropdown-group:focus-within .nav-dropdown-panel {
+        @apply opacity-100 visible translate-y-0;
+      }
+      .nav-dropdown-group:hover .nav-chevron,
+      .nav-dropdown-group:focus-within .nav-chevron {
+        @apply rotate-180;
+      }
 
       .mobile-grade-card {
-        @apply flex flex-col items-center justify-center p-3 bg-white/10 hover:bg-white/20 rounded-xl border border-white/10 transition-all duration-200 gap-0.5;
+        @apply flex flex-col items-center justify-center p-2.5 bg-white/10 hover:bg-white/20 rounded-xl border border-white/10 transition-all duration-200 gap-0.5;
       }
 
       .footer-link {
@@ -332,7 +707,9 @@ const canonicalUrl = new URL(Astro.url.pathname, Astro.site ?? Astro.url.origin)
       }
       .footer-link:hover {
         @apply translate-x-0.5;
-        transition: color 0.2s, transform 0.2s;
+        transition:
+          color 0.2s,
+          transform 0.2s;
       }
     </style>
   </body>

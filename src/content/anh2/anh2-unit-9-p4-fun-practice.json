@@ -1,0 +1,185 @@
+{
+  "id": "anh2-unit-9-p4",
+  "name": "Part 4: Fun Practice & Mini-Check — In the grocery store",
+  "content": {
+    "theory": {
+      "title": "Ôn tập nhanh & Trò chơi — Unit 9: In the grocery store",
+      "sections": [
+        {
+          "heading": "1. Tóm tắt nhanh Unit 9: In the grocery store",
+          "content": "<p><strong>Chữ cái &amp; Âm Phonics:</strong> Yy — /j/</p><p class='font-bold mt-3'>Từ vựng cần nhớ:</p><ul class='list-disc pl-6 space-y-1'><li><strong>yams</strong> /jæmz/ — củ khoai mỡ / khoai lang</li><li><strong>yo-yos</strong> /ˈjəʊjəʊz/ — những con yo-yo</li><li><strong>yogurt</strong> /ˈjɒɡət/ — sữa chua</li><li><strong>store</strong> /stɔː(r)/ — cửa hàng</li><li><strong>yummy</strong> /ˈjʌmi/ — ngon tuyệt</li></ul><p class='font-bold mt-3'>Mẫu câu cần nhớ:</p><ul class='list-disc pl-6 space-y-1'><li><strong>What do you want?</strong> → <em>What do you want?</em> (Hỏi bạn muốn mua/ăn gì.)</li><li><strong>I want some yogurt.</strong> → <em>I want some yogurt.</em> (Trả lời thứ mình muốn.)</li><li><strong>I want some yo-yos.</strong> → <em>I want some yo-yos.</em> (Nói muốn đồ chơi nào.)</li></ul>"
+        },
+        {
+          "heading": "2. Trò chơi tự luyện cùng phụ huynh",
+          "content": "<div class='bg-emerald-50 dark:bg-emerald-900/20 border-l-4 border-emerald-500 p-5 rounded-xl'><p class='text-gray-800 dark:text-gray-200'>Bố mẹ làm người bán hàng, hỏi bé &#x27;What do you want?&#x27; để bé tập gọi món: &#x27;I want some yogurt / yams / yo-yos, please.&#x27;</p></div>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề, âm chữ cái (Phonics) và mẫu câu của <strong>Global Success 2, Unit 9</strong> (In the grocery store). Hội thoại, bài vè (Chant), câu ví dụ và bài tập được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý học cùng phụ huynh: Bấm nút loa 🔊 để bé nghe và nhắc lại chậm rãi theo giọng đọc trình duyệt, sau đó lưu từ vựng vào Sổ từ SRS bằng nút ★ để ôn tập hằng ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Ghép từ & Điền từ vui",
+    "exercises_heading": "Kiểm tra nhanh cuối Unit",
+    "practice": [
+      {
+        "id": "anh2-u9-p4-m1",
+        "type": "matching",
+        "question": "Ghép nhanh từ vựng Unit 9 với nghĩa tiếng Việt:",
+        "pairs": [
+          {
+            "left": "yams",
+            "right": "củ khoai mỡ / khoai lang"
+          },
+          {
+            "left": "yo-yos",
+            "right": "những con yo-yo"
+          },
+          {
+            "left": "yogurt",
+            "right": "sữa chua"
+          },
+          {
+            "left": "store",
+            "right": "cửa hàng"
+          },
+          {
+            "left": "yummy",
+            "right": "ngon tuyệt"
+          }
+        ],
+        "explanation": "Tuyệt vời! Bé đã nhớ đủ từ vựng của cả bài học."
+      },
+      {
+        "id": "anh2-u9-p4-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Chọn từ thích hợp điền vào chỗ trống:",
+        "sentences": [
+          "My mom cooks sweet {0}.",
+          "Kids play with red {0}.",
+          "I want some cold {0}.",
+          "Buy food at the grocery {0}."
+        ],
+        "blanks": [
+          "yams",
+          "yo-yos",
+          "yogurt",
+          "store"
+        ],
+        "explanation": "Đáp án: yams, yo-yos, yogurt, store."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh2-u9-p4-ex1",
+        "type": "mcq",
+        "question": "Chọn nghĩa đúng của từ “yams”:",
+        "options": [
+          "bữa tiệc",
+          "củ khoai mỡ / khoai lang",
+          "cái đĩa",
+          "xe đạp"
+        ],
+        "correct": 1,
+        "explanation": "yams: củ khoai mỡ / khoai lang."
+      },
+      {
+        "id": "anh2-u9-p4-ex2",
+        "type": "mcq",
+        "question": "Từ tiếng Anh nào có nghĩa là “những con yo-yo”?",
+        "options": [
+          "question",
+          "quiz",
+          "yo-yos",
+          "square"
+        ],
+        "correct": 2,
+        "explanation": "“những con yo-yo” là “yo-yos”."
+      },
+      {
+        "id": "anh2-u9-p4-ex3",
+        "type": "mcq",
+        "question": "Chọn nghĩa đúng của từ “yogurt”:",
+        "options": [
+          "xe đạp",
+          "cái diều",
+          "mèo con",
+          "sữa chua"
+        ],
+        "correct": 3,
+        "explanation": "yogurt: sữa chua."
+      },
+      {
+        "id": "anh2-u9-p4-ex4",
+        "type": "mcq",
+        "question": "Từ tiếng Anh nào có nghĩa là “cửa hàng”?",
+        "options": [
+          "store",
+          "square",
+          "classroom",
+          "quiet"
+        ],
+        "correct": 0,
+        "explanation": "“cửa hàng” là “store”."
+      },
+      {
+        "id": "anh2-u9-p4-ex5",
+        "type": "matching",
+        "question": "Nối từ tiếng Anh với nghĩa tiếng Việt đúng:",
+        "pairs": [
+          {
+            "left": "yams",
+            "right": "củ khoai mỡ / khoai lang"
+          },
+          {
+            "left": "yo-yos",
+            "right": "những con yo-yo"
+          },
+          {
+            "left": "yogurt",
+            "right": "sữa chua"
+          },
+          {
+            "left": "store",
+            "right": "cửa hàng"
+          }
+        ],
+        "explanation": "Ôn tập lại cặp từ sai (nếu có) ở Part 1."
+      },
+      {
+        "id": "anh2-u9-p4-ex6",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Chọn/kéo từ đúng vào từng câu ngắn:",
+        "sentences": [
+          "My mom cooks sweet {0}.",
+          "Kids play with red {0}.",
+          "I want some cold {0}.",
+          "Buy food at the grocery {0}."
+        ],
+        "blanks": [
+          "yams",
+          "yo-yos",
+          "yogurt",
+          "store"
+        ],
+        "explanation": "Từ điền lần lượt là: yams, yo-yos, yogurt, store."
+      },
+      {
+        "id": "anh2-u9-p4-ex7",
+        "type": "sa",
+        "question_text": "Viết lại từ tiếng Anh có nghĩa là “củ khoai mỡ / khoai lang” (gợi ý chữ cái đầu: y...):",
+        "correct": "yams",
+        "explanation": "Đáp án đúng là “yams” (củ khoai mỡ / khoai lang)."
+      },
+      {
+        "id": "anh2-u9-p4-ex8",
+        "type": "sa",
+        "question_text": "Viết lại từ tiếng Anh có nghĩa là “những con yo-yo” (gợi ý chữ cái đầu: y...):",
+        "correct": "yo-yos",
+        "explanation": "Đáp án đúng là “yo-yos” (những con yo-yo)."
+      }
+    ]
+  }
+}

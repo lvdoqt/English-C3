@@ -1,0 +1,185 @@
+{
+  "id": "anh2-unit-8-p4",
+  "name": "Part 4: Fun Practice & Mini-Check — In the village",
+  "content": {
+    "theory": {
+      "title": "Ôn tập nhanh & Trò chơi — Unit 8: In the village",
+      "sections": [
+        {
+          "heading": "1. Tóm tắt nhanh Unit 8: In the village",
+          "content": "<p><strong>Chữ cái &amp; Âm Phonics:</strong> Vv — /v/</p><p class='font-bold mt-3'>Từ vựng cần nhớ:</p><ul class='list-disc pl-6 space-y-1'><li><strong>van</strong> /væn/ — xe tải nhỏ</li><li><strong>village</strong> /ˈvɪlɪdʒ/ — ngôi làng</li><li><strong>volleyball</strong> /ˈvɒlibɔːl/ — bóng chuyền</li><li><strong>market</strong> /ˈmɑːkɪt/ — chợ</li><li><strong>vest</strong> /vest/ — áo gi-lê / áo ba lỗ</li></ul><p class='font-bold mt-3'>Mẫu câu cần nhớ:</p><ul class='list-disc pl-6 space-y-1'><li><strong>Can you draw a van?</strong> → <em>Can you draw a van?</em> (Hỏi khả năng của bạn.)</li><li><strong>Yes, I can.</strong> → <em>Yes, I can.</em> (Trả lời có thể làm được.)</li><li><strong>No, I can&#x27;t.</strong> → <em>No, I can&#x27;t.</em> (Trả lời chưa thể làm được.)</li></ul>"
+        },
+        {
+          "heading": "2. Trò chơi tự luyện cùng phụ huynh",
+          "content": "<div class='bg-emerald-50 dark:bg-emerald-900/20 border-l-4 border-emerald-500 p-5 rounded-xl'><p class='text-gray-800 dark:text-gray-200'>Bố mẹ cùng bé tập vẽ 1 chiếc xe van và 1 quả bóng chuyền, vừa vẽ vừa hỏi &#x27;Can you draw a van? — Yes, I can!&#x27;</p></div>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề, âm chữ cái (Phonics) và mẫu câu của <strong>Global Success 2, Unit 8</strong> (In the village). Hội thoại, bài vè (Chant), câu ví dụ và bài tập được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý học cùng phụ huynh: Bấm nút loa 🔊 để bé nghe và nhắc lại chậm rãi theo giọng đọc trình duyệt, sau đó lưu từ vựng vào Sổ từ SRS bằng nút ★ để ôn tập hằng ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Ghép từ & Điền từ vui",
+    "exercises_heading": "Kiểm tra nhanh cuối Unit",
+    "practice": [
+      {
+        "id": "anh2-u8-p4-m1",
+        "type": "matching",
+        "question": "Ghép nhanh từ vựng Unit 8 với nghĩa tiếng Việt:",
+        "pairs": [
+          {
+            "left": "van",
+            "right": "xe tải nhỏ"
+          },
+          {
+            "left": "village",
+            "right": "ngôi làng"
+          },
+          {
+            "left": "volleyball",
+            "right": "bóng chuyền"
+          },
+          {
+            "left": "market",
+            "right": "chợ"
+          },
+          {
+            "left": "vest",
+            "right": "áo gi-lê / áo ba lỗ"
+          }
+        ],
+        "explanation": "Tuyệt vời! Bé đã nhớ đủ từ vựng của cả bài học."
+      },
+      {
+        "id": "anh2-u8-p4-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Chọn từ thích hợp điền vào chỗ trống:",
+        "sentences": [
+          "Can you draw a blue {0}?",
+          "My grandma lives in a {0}.",
+          "They play {0} together.",
+          "We buy fruit at the {0}."
+        ],
+        "blanks": [
+          "van",
+          "village",
+          "volleyball",
+          "market"
+        ],
+        "explanation": "Đáp án: van, village, volleyball, market."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh2-u8-p4-ex1",
+        "type": "mcq",
+        "question": "Chọn nghĩa đúng của từ “van”:",
+        "options": [
+          "xe tải nhỏ",
+          "số 12",
+          "anh / em trai",
+          "chị / em gái"
+        ],
+        "correct": 0,
+        "explanation": "van: xe tải nhỏ."
+      },
+      {
+        "id": "anh2-u8-p4-ex2",
+        "type": "mcq",
+        "question": "Từ tiếng Anh nào có nghĩa là “ngôi làng”?",
+        "options": [
+          "pizza",
+          "village",
+          "popcorn",
+          "party"
+        ],
+        "correct": 1,
+        "explanation": "“ngôi làng” là “village”."
+      },
+      {
+        "id": "anh2-u8-p4-ex3",
+        "type": "mcq",
+        "question": "Chọn nghĩa đúng của từ “volleyball”:",
+        "options": [
+          "chị / em gái",
+          "bà nội / bà ngoại",
+          "bóng chuyền",
+          "mẹ"
+        ],
+        "correct": 2,
+        "explanation": "volleyball: bóng chuyền."
+      },
+      {
+        "id": "anh2-u8-p4-ex4",
+        "type": "mcq",
+        "question": "Từ tiếng Anh nào có nghĩa là “chợ”?",
+        "options": [
+          "party",
+          "plate",
+          "bike",
+          "market"
+        ],
+        "correct": 3,
+        "explanation": "“chợ” là “market”."
+      },
+      {
+        "id": "anh2-u8-p4-ex5",
+        "type": "matching",
+        "question": "Nối từ tiếng Anh với nghĩa tiếng Việt đúng:",
+        "pairs": [
+          {
+            "left": "van",
+            "right": "xe tải nhỏ"
+          },
+          {
+            "left": "village",
+            "right": "ngôi làng"
+          },
+          {
+            "left": "volleyball",
+            "right": "bóng chuyền"
+          },
+          {
+            "left": "market",
+            "right": "chợ"
+          }
+        ],
+        "explanation": "Ôn tập lại cặp từ sai (nếu có) ở Part 1."
+      },
+      {
+        "id": "anh2-u8-p4-ex6",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Chọn/kéo từ đúng vào từng câu ngắn:",
+        "sentences": [
+          "Can you draw a blue {0}?",
+          "My grandma lives in a {0}.",
+          "They play {0} together.",
+          "We buy fruit at the {0}."
+        ],
+        "blanks": [
+          "van",
+          "village",
+          "volleyball",
+          "market"
+        ],
+        "explanation": "Từ điền lần lượt là: van, village, volleyball, market."
+      },
+      {
+        "id": "anh2-u8-p4-ex7",
+        "type": "sa",
+        "question_text": "Viết lại từ tiếng Anh có nghĩa là “xe tải nhỏ” (gợi ý chữ cái đầu: v...):",
+        "correct": "van",
+        "explanation": "Đáp án đúng là “van” (xe tải nhỏ)."
+      },
+      {
+        "id": "anh2-u8-p4-ex8",
+        "type": "sa",
+        "question_text": "Viết lại từ tiếng Anh có nghĩa là “ngôi làng” (gợi ý chữ cái đầu: v...):",
+        "correct": "village",
+        "explanation": "Đáp án đúng là “village” (ngôi làng)."
+      }
+    ]
+  }
+}

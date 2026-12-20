@@ -1,0 +1,156 @@
+{
+  "id": "anh2-unit-2-p2",
+  "name": "Part 2: Sentence Patterns & Speaking — In the backyard",
+  "content": {
+    "theory": {
+      "title": "Mẫu câu & Luyện nói — Unit 2: In the backyard",
+      "sections": [
+        {
+          "heading": "1. Mẫu câu trọng tâm (Sentence Patterns) — Unit 2",
+          "content": "<div class='grid grid-cols-1 md:grid-cols-3 gap-4'><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200 text-base'>Is he flying a kite?</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Hỏi bạn nam có đang làm gì không.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>Is he flying a kite?</em></p></div><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200 text-base'>Yes, he is. / No, he isn&#x27;t.</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Trả lời câu hỏi có/không.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>Yes, he is.</em></p></div><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200 text-base'>She is playing with a kitten.</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Nói bạn nữ đang làm gì.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>She is playing with a kitten.</em></p></div></div>"
+        },
+        {
+          "heading": "2. Model Sentences — Câu mẫu luyện nói",
+          "content": "<ul class='list-disc pl-6 space-y-2 text-base font-medium'><li>Is he flying a kite?</li><li>Yes, he is.</li><li>She is playing with a kitten.</li><li>He is riding a bike.</li></ul>"
+        },
+        {
+          "heading": "3. Dialogue — Hội thoại ngắn",
+          "content": "<div class='bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl p-5 space-y-2'><p><strong class='text-sky-700 dark:text-sky-300'>Lan:</strong> Look at the backyard!</p><p><strong class='text-sky-700 dark:text-sky-300'>Minh:</strong> Is he flying a kite?</p><p><strong class='text-sky-700 dark:text-sky-300'>Lan:</strong> Yes, he is.</p><p><strong class='text-sky-700 dark:text-sky-300'>Minh:</strong> Is she riding a bike?</p><p><strong class='text-sky-700 dark:text-sky-300'>Lan:</strong> No, she isn&#x27;t. She is playing with a kitten.</p><p><strong class='text-sky-700 dark:text-sky-300'>Minh:</strong> Oh, the kitten is so cute!</p></div>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề, âm chữ cái (Phonics) và mẫu câu của <strong>Global Success 2, Unit 2</strong> (In the backyard). Hội thoại, bài vè (Chant), câu ví dụ và bài tập được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý học cùng phụ huynh: Bấm nút loa 🔊 để bé nghe và nhắc lại chậm rãi theo giọng đọc trình duyệt, sau đó lưu từ vựng vào Sổ từ SRS bằng nút ★ để ôn tập hằng ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Nghe mẫu câu & Ghép nghĩa",
+    "exercises_heading": "Bài tập Mẫu câu",
+    "practice": [
+      {
+        "id": "anh2-u2-p2-au1",
+        "type": "audio",
+        "question": "Nghe câu mẫu và chọn câu đúng nhất:",
+        "term": "Is he flying a kite?",
+        "options": [
+          "What can you see?",
+          "I can see a river.",
+          "Is he flying a kite?",
+          "I can see a rainbow."
+        ],
+        "correct": 2,
+        "explanation": "Câu vừa nghe là: “Is he flying a kite?”."
+      },
+      {
+        "id": "anh2-u2-p2-m1",
+        "type": "matching",
+        "question": "Ghép câu tiếng Anh ở Unit 2 với nghĩa/tình huống phù hợp:",
+        "pairs": [
+          {
+            "left": "Is he flying a kite?",
+            "right": "Hỏi bạn nam có đang làm gì không."
+          },
+          {
+            "left": "Yes, he is.",
+            "right": "Trả lời câu hỏi có/không."
+          },
+          {
+            "left": "She is playing with a kitten.",
+            "right": "Nói bạn nữ đang làm gì."
+          },
+          {
+            "left": "He is riding a bike.",
+            "right": "Cậu ấy đang đạp xe."
+          }
+        ],
+        "explanation": "Luyện đọc to từng câu tiếng Anh sau khi ghép xong để nhớ mẫu câu tự nhiên."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh2-u2-p2-ex1",
+        "type": "mcq",
+        "question": "Chọn từ đúng để hoàn thành câu: “He is riding a ______.” (Cậu ấy đang đạp xe.)",
+        "options": [
+          "sun",
+          "shell",
+          "bike",
+          "rainbow"
+        ],
+        "correct": 2,
+        "explanation": "Từ đúng là “bike” (xe đạp). Câu hoàn chỉnh: He is riding a bike."
+      },
+      {
+        "id": "anh2-u2-p2-ex2",
+        "type": "mcq",
+        "question": "Chọn từ đúng để hoàn thành câu: “Is he flying a ______?” (Cậu ấy đang thả diều phải không?)",
+        "options": [
+          "shell",
+          "rainbow",
+          "river",
+          "kite"
+        ],
+        "correct": 3,
+        "explanation": "Từ đúng là “kite” (cái diều). Câu hoàn chỉnh: Is he flying a kite?"
+      },
+      {
+        "id": "anh2-u2-p2-ex3",
+        "type": "mcq",
+        "question": "Chọn từ đúng để hoàn thành câu: “She is playing with a ______.” (Bạn ấy đang chơi với mèo con.)",
+        "options": [
+          "kitten",
+          "rainbow",
+          "river",
+          "road"
+        ],
+        "correct": 0,
+        "explanation": "Từ đúng là “kitten” (mèo con). Câu hoàn chỉnh: She is playing with a kitten."
+      },
+      {
+        "id": "anh2-u2-p2-ex4",
+        "type": "mcq",
+        "question": "Chọn từ đúng để hoàn thành câu: “We play in the ______.” (Chúng tớ chơi ở sân sau.)",
+        "options": [
+          "river",
+          "backyard",
+          "road",
+          "countryside"
+        ],
+        "correct": 1,
+        "explanation": "Từ đúng là “backyard” (sân sau). Câu hoàn chỉnh: We play in the backyard."
+      },
+      {
+        "id": "anh2-u2-p2-ex5",
+        "type": "mcq",
+        "question": "Mẫu câu “Is he flying a kite?” dùng khi nào?",
+        "options": [
+          "Đưa đồ cho ai và nói lịch sự.",
+          "Nói mình thích đồ uống gì.",
+          "Hỏi khả năng của bạn.",
+          "Hỏi bạn nam có đang làm gì không."
+        ],
+        "correct": 3,
+        "explanation": "“Is he flying a kite?” (Hỏi bạn nam có đang làm gì không.). Ví dụ: Is he flying a kite?"
+      },
+      {
+        "id": "anh2-u2-p2-ex6",
+        "type": "mcq",
+        "question": "Mẫu câu “Yes, he is.” dùng khi nào?",
+        "options": [
+          "Trả lời câu hỏi có/không.",
+          "Nói mình thích đồ uống gì.",
+          "Hỏi khả năng của bạn.",
+          "Trả lời có thể làm được."
+        ],
+        "correct": 0,
+        "explanation": "“Yes, he is. / No, he isn't.” (Trả lời câu hỏi có/không.). Ví dụ: Yes, he is."
+      },
+      {
+        "id": "anh2-u2-p2-ex7",
+        "type": "sa",
+        "question_text": "Điền 1 từ còn thiếu (gợi ý: xe đạp): “He is riding a new ______.”",
+        "correct": "bike",
+        "explanation": "Đáp án đúng là “bike”."
+      }
+    ]
+  }
+}

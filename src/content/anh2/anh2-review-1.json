@@ -1,0 +1,260 @@
+{
+  "subject": "Tiếng Anh 2",
+  "subject_id": 48,
+  "lessons": [
+    {
+      "id": "anh2-review-1",
+      "name": "Review 1 (Units 1 - 4)",
+      "slug": "review-1-units-1-4",
+      "chapter": "Review 1",
+      "chapter_id": "A2",
+      "lesson_id": 5,
+      "description": "Ôn tập chữ cái Phonics, từ vựng và mẫu câu từ Unit 1 đến Unit 4 — Tiếng Anh 2 Global Success.",
+      "duration_minutes": 25,
+      "difficulty_level": "easy",
+      "is_published": true,
+      "content": {
+        "theory": {
+          "title": "Review 1: Units 1–4 (Tiếng Anh 2)",
+          "sections": [
+            {
+              "heading": "1. Tổng hợp Phonics",
+              "content": "<ul class='list-disc pl-6 space-y-2'><li><strong>Unit 1 (At my birthday party):</strong> Chữ Pp — âm /p/ (pasta, pizza, popcorn, party)</li><li><strong>Unit 2 (In the backyard):</strong> Chữ Kk — âm /k/ (bike, kite, kitten, backyard)</li><li><strong>Unit 3 (At the seaside):</strong> Chữ Ss — âm /s/ (sail, sand, sea, sun)</li><li><strong>Unit 4 (In the countryside):</strong> Chữ Rr — âm /r/ (rainbow, river, road, countryside)</li></ul>"
+            },
+            {
+              "heading": "2. Tổng hợp Từ vựng",
+              "content": "<p class='font-bold mt-3'>Unit 1: At my birthday party (Ở bữa tiệc sinh nhật của tớ)</p><ul class='list-disc pl-6 space-y-1'><li><strong>pasta</strong> /ˈpæstə/ — mì ống</li><li><strong>pizza</strong> /ˈpiːtsə/ — bánh pizza</li><li><strong>popcorn</strong> /ˈpɒpkɔːn/ — bắp rang bơ</li><li><strong>party</strong> /ˈpɑːti/ — bữa tiệc</li><li><strong>plate</strong> /pleɪt/ — cái đĩa</li></ul><p class='font-bold mt-3'>Unit 2: In the backyard (Ở sân sau)</p><ul class='list-disc pl-6 space-y-1'><li><strong>bike</strong> /baɪk/ — xe đạp</li><li><strong>kite</strong> /kaɪt/ — cái diều</li><li><strong>kitten</strong> /ˈkɪtn/ — mèo con</li><li><strong>backyard</strong> /ˌbækˈjɑːd/ — sân sau</li><li><strong>key</strong> /kiː/ — chìa khóa</li></ul><p class='font-bold mt-3'>Unit 3: At the seaside (Ở bờ biển)</p><ul class='list-disc pl-6 space-y-1'><li><strong>sail</strong> /seɪl/ — cánh buồm</li><li><strong>sand</strong> /sænd/ — cát</li><li><strong>sea</strong> /siː/ — biển</li><li><strong>sun</strong> /sʌn/ — mặt trời</li><li><strong>shell</strong> /ʃel/ — vỏ ốc / vỏ sò</li></ul><p class='font-bold mt-3'>Unit 4: In the countryside (Ở miền quê)</p><ul class='list-disc pl-6 space-y-1'><li><strong>rainbow</strong> /ˈreɪnbəʊ/ — cầu vồng</li><li><strong>river</strong> /ˈrɪvə(r)/ — dòng sông</li><li><strong>road</strong> /rəʊd/ — con đường</li><li><strong>countryside</strong> /ˈkʌntrisaɪd/ — miền quê</li><li><strong>red</strong> /red/ — màu đỏ</li></ul>"
+            },
+            {
+              "heading": "3. Tổng hợp Mẫu câu giao tiếp",
+              "content": "<ul class='list-disc pl-6 space-y-2'><li><strong>Unit 1:</strong> The popcorn is yummy. — Khen món ăn ngon.</li><li><strong>Unit 2:</strong> Is he flying a kite? — Hỏi bạn nam có đang làm gì không.</li><li><strong>Unit 3:</strong> Let&#x27;s look at the sea! — Rủ bạn cùng ngắm biển.</li><li><strong>Unit 4:</strong> What can you see? — Hỏi bạn nhìn thấy gì.</li></ul>"
+            },
+            {
+              "heading": "Nguồn và cách sử dụng",
+              "content": "<p>Đề ôn tập bổ trợ tự biên soạn cho <strong>Global Success 2, Units 1–4</strong>. Có thể làm trực tiếp dạng bài tập hoặc vào mục Phòng Luyện Thi (25 phút bấm giờ).</p>"
+            }
+          ]
+        },
+        "exercises": [
+          {
+            "id": "anh2-r1-ex1",
+            "type": "mcq",
+            "question": "[Unit 1] Từ “pasta” có nghĩa là gì?",
+            "options": [
+              "cát",
+              "mì ống",
+              "biển",
+              "mặt trời"
+            ],
+            "correct": 1,
+            "explanation": "pasta: mì ống."
+          },
+          {
+            "id": "anh2-r1-ex2",
+            "type": "mcq",
+            "question": "[Unit 1] Từ tiếng Anh nào có nghĩa là “bánh pizza”?",
+            "options": [
+              "shell",
+              "rainbow",
+              "river",
+              "pizza"
+            ],
+            "correct": 3,
+            "explanation": "“bánh pizza” là “pizza”."
+          },
+          {
+            "id": "anh2-r1-ex3",
+            "type": "mcq",
+            "question": "[Unit 2] Từ tiếng Anh nào có nghĩa là “xe đạp”?",
+            "options": [
+              "road",
+              "countryside",
+              "red",
+              "bike"
+            ],
+            "correct": 3,
+            "explanation": "“xe đạp” là “bike”."
+          },
+          {
+            "id": "anh2-r1-ex4",
+            "type": "mcq",
+            "question": "[Unit 2] Từ “kite” có nghĩa là gì?",
+            "options": [
+              "cầu vồng",
+              "dòng sông",
+              "con đường",
+              "cái diều"
+            ],
+            "correct": 3,
+            "explanation": "kite: cái diều."
+          },
+          {
+            "id": "anh2-r1-ex5",
+            "type": "mcq",
+            "question": "[Unit 3] Từ “sail” có nghĩa là gì?",
+            "options": [
+              "con đường",
+              "miền quê",
+              "màu đỏ",
+              "cánh buồm"
+            ],
+            "correct": 3,
+            "explanation": "sail: cánh buồm."
+          },
+          {
+            "id": "anh2-r1-ex6",
+            "type": "mcq",
+            "question": "[Unit 3] Từ tiếng Anh nào có nghĩa là “cát”?",
+            "options": [
+              "square",
+              "sand",
+              "classroom",
+              "quiet"
+            ],
+            "correct": 1,
+            "explanation": "“cát” là “sand”."
+          },
+          {
+            "id": "anh2-r1-ex7",
+            "type": "mcq",
+            "question": "[Unit 4] Từ tiếng Anh nào có nghĩa là “cầu vồng”?",
+            "options": [
+              "box",
+              "rainbow",
+              "fox",
+              "ox"
+            ],
+            "correct": 1,
+            "explanation": "“cầu vồng” là “rainbow”."
+          },
+          {
+            "id": "anh2-r1-ex8",
+            "type": "mcq",
+            "question": "[Unit 4] Từ “river” có nghĩa là gì?",
+            "options": [
+              "câu đố / bài đố vui",
+              "dòng sông",
+              "hình vuông",
+              "lớp học"
+            ],
+            "correct": 1,
+            "explanation": "river: dòng sông."
+          },
+          {
+            "id": "anh2-r1-ex9",
+            "type": "mcq",
+            "question": "[Unit 1] Trong bài “At my birthday party”, chữ Pp luyện âm nào?",
+            "options": [
+              "/j/",
+              "/p/",
+              "/z/",
+              "/aɪ/"
+            ],
+            "correct": 1,
+            "explanation": "Unit 1 luyện chữ Pp với âm /p/."
+          },
+          {
+            "id": "anh2-r1-ex10",
+            "type": "mcq",
+            "question": "[Unit 2] Chọn từ đúng điền vào câu: “She is playing with a ______.” (Bạn ấy đang chơi với mèo con.)",
+            "options": [
+              "kitten",
+              "sun",
+              "shell",
+              "rainbow"
+            ],
+            "correct": 0,
+            "explanation": "Đáp án đúng là “kitten”."
+          },
+          {
+            "id": "anh2-r1-ex11",
+            "type": "mcq",
+            "question": "[Unit 3] Trong bài “At the seaside”, chữ Ss luyện âm nào?",
+            "options": [
+              "/aɪ/",
+              "/eɪ/",
+              "/n/",
+              "/s/"
+            ],
+            "correct": 3,
+            "explanation": "Unit 3 luyện chữ Ss với âm /s/."
+          },
+          {
+            "id": "anh2-r1-ex12",
+            "type": "mcq",
+            "question": "[Unit 4] Chọn từ đúng điền vào câu: “This is a long ______.” (Đây là một con đường dài.)",
+            "options": [
+              "shell",
+              "rainbow",
+              "road",
+              "river"
+            ],
+            "correct": 2,
+            "explanation": "Đáp án đúng là “road”."
+          },
+          {
+            "id": "anh2-r1-ex13",
+            "type": "msq",
+            "question_text": "Chọn Đúng hoặc Sai: Những từ dưới đây xuất hiện trong Review 1 (Units 1–4):",
+            "options": [
+              "pasta",
+              "bike",
+              "sail",
+              "rainbow"
+            ],
+            "correct": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "explanation": "Cả 4 từ đều thuộc nhóm bài ôn tập Units 1–4."
+          },
+          {
+            "id": "anh2-r1-ex14",
+            "type": "matching",
+            "question": "Ghép mỗi từ tiêu biểu của Units 1–4 với nghĩa tiếng Việt:",
+            "pairs": [
+              {
+                "left": "pasta",
+                "right": "mì ống"
+              },
+              {
+                "left": "bike",
+                "right": "xe đạp"
+              },
+              {
+                "left": "sail",
+                "right": "cánh buồm"
+              },
+              {
+                "left": "rainbow",
+                "right": "cầu vồng"
+              }
+            ],
+            "explanation": "Bốn từ đại diện cho 4 Unit trong bài ôn tập này."
+          },
+          {
+            "id": "anh2-r1-ex15",
+            "type": "fib",
+            "mode": "easy",
+            "question_text": "Điền từ còn thiếu cho từng câu ôn tập:",
+            "sentences": [
+              "The warm {0} is yummy.",
+              "He is riding a new {0}.",
+              "I can see a white {0}.",
+              "Look at the colorful {0}."
+            ],
+            "blanks": [
+              "pasta",
+              "bike",
+              "sail",
+              "rainbow"
+            ],
+            "explanation": "Đáp án: pasta, bike, sail, rainbow."
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "id": "anh2-unit-10-p2",
+  "name": "Part 2: Sentence Patterns & Speaking — At the zoo",
+  "content": {
+    "theory": {
+      "title": "Mẫu câu & Luyện nói — Unit 10: At the zoo",
+      "sections": [
+        {
+          "heading": "1. Mẫu câu trọng tâm (Sentence Patterns) — Unit 10",
+          "content": "<div class='grid grid-cols-1 md:grid-cols-3 gap-4'><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200 text-base'>Do you like the zoo?</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Hỏi bạn có thích sở thú không.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>Do you like the zoo?</em></p></div><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200 text-base'>Yes, I do.</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Trả lời thích.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>Yes, I do.</em></p></div><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200 text-base'>No, I don&#x27;t.</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Trả lời không thích.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>No, I don&#x27;t.</em></p></div></div>"
+        },
+        {
+          "heading": "2. Model Sentences — Câu mẫu luyện nói",
+          "content": "<ul class='list-disc pl-6 space-y-2 text-base font-medium'><li>Do you like the zoo?</li><li>Yes, I do.</li><li>No, I don&#x27;t.</li><li>Look at the zebra.</li></ul>"
+        },
+        {
+          "heading": "3. Dialogue — Hội thoại ngắn",
+          "content": "<div class='bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl p-5 space-y-2'><p><strong class='text-sky-700 dark:text-sky-300'>Phong:</strong> We are at the zoo today!</p><p><strong class='text-sky-700 dark:text-sky-300'>Hoa:</strong> Do you like the zoo?</p><p><strong class='text-sky-700 dark:text-sky-300'>Phong:</strong> Yes, I do!</p><p><strong class='text-sky-700 dark:text-sky-300'>Hoa:</strong> Look at the zebra with black stripes.</p><p><strong class='text-sky-700 dark:text-sky-300'>Phong:</strong> And look at the zebu over there.</p><p><strong class='text-sky-700 dark:text-sky-300'>Hoa:</strong> That monkey is waving at us!</p></div>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề, âm chữ cái (Phonics) và mẫu câu của <strong>Global Success 2, Unit 10</strong> (At the zoo). Hội thoại, bài vè (Chant), câu ví dụ và bài tập được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý học cùng phụ huynh: Bấm nút loa 🔊 để bé nghe và nhắc lại chậm rãi theo giọng đọc trình duyệt, sau đó lưu từ vựng vào Sổ từ SRS bằng nút ★ để ôn tập hằng ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Nghe mẫu câu & Ghép nghĩa",
+    "exercises_heading": "Bài tập Mẫu câu",
+    "practice": [
+      {
+        "id": "anh2-u10-p2-au1",
+        "type": "audio",
+        "question": "Nghe câu mẫu và chọn câu đúng nhất:",
+        "term": "Do you like the zoo?",
+        "options": [
+          "This is my brother.",
+          "Where are the shoes?",
+          "Do you like the zoo?",
+          "They're over there."
+        ],
+        "correct": 2,
+        "explanation": "Câu vừa nghe là: “Do you like the zoo?”."
+      },
+      {
+        "id": "anh2-u10-p2-m1",
+        "type": "matching",
+        "question": "Ghép câu tiếng Anh ở Unit 10 với nghĩa/tình huống phù hợp:",
+        "pairs": [
+          {
+            "left": "Do you like the zoo?",
+            "right": "Hỏi bạn có thích sở thú không."
+          },
+          {
+            "left": "Yes, I do.",
+            "right": "Trả lời thích."
+          },
+          {
+            "left": "No, I don't.",
+            "right": "Trả lời không thích."
+          },
+          {
+            "left": "Look at the zebra.",
+            "right": "Nhìn con ngựa vằn kìa."
+          }
+        ],
+        "explanation": "Luyện đọc to từng câu tiếng Anh sau khi ghép xong để nhớ mẫu câu tự nhiên."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh2-u10-p2-ex1",
+        "type": "mcq",
+        "question": "Chọn từ đúng để hoàn thành câu: “Look at the ______.” (Nhìn con ngựa vằn kìa.)",
+        "options": [
+          "fifteen",
+          "twelve",
+          "zebra",
+          "brother"
+        ],
+        "correct": 2,
+        "explanation": "Từ đúng là “zebra” (ngựa vằn). Câu hoàn chỉnh: Look at the zebra."
+      },
+      {
+        "id": "anh2-u10-p2-ex2",
+        "type": "mcq",
+        "question": "Chọn từ đúng để hoàn thành câu: “There is a big ______.” (Có một con bò u lớn.)",
+        "options": [
+          "twelve",
+          "brother",
+          "sister",
+          "zebu"
+        ],
+        "correct": 3,
+        "explanation": "Từ đúng là “zebu” (con bò u). Câu hoàn chỉnh: There is a big zebu."
+      },
+      {
+        "id": "anh2-u10-p2-ex3",
+        "type": "mcq",
+        "question": "Chọn từ đúng để hoàn thành câu: “Do you like the ______?” (Bạn có thích sở thú không?)",
+        "options": [
+          "zoo",
+          "brother",
+          "sister",
+          "grandmother"
+        ],
+        "correct": 0,
+        "explanation": "Từ đúng là “zoo” (sở thú). Câu hoàn chỉnh: Do you like the zoo?"
+      },
+      {
+        "id": "anh2-u10-p2-ex4",
+        "type": "mcq",
+        "question": "Chọn từ đúng để hoàn thành câu: “The ______ is funny.” (Con khỉ thật ngộ nghĩnh.)",
+        "options": [
+          "sister",
+          "monkey",
+          "grandmother",
+          "mother"
+        ],
+        "correct": 1,
+        "explanation": "Từ đúng là “monkey” (con khỉ). Câu hoàn chỉnh: The monkey is funny."
+      },
+      {
+        "id": "anh2-u10-p2-ex5",
+        "type": "mcq",
+        "question": "Mẫu câu “Do you like the zoo?” dùng khi nào?",
+        "options": [
+          "Nói thích những món đồ này.",
+          "Nói đồ vật ở gần chỗ nào.",
+          "Nói đồ vật ở bên trong chỗ nào.",
+          "Hỏi bạn có thích sở thú không."
+        ],
+        "correct": 3,
+        "explanation": "“Do you like the zoo?” (Hỏi bạn có thích sở thú không.). Ví dụ: Do you like the zoo?"
+      },
+      {
+        "id": "anh2-u10-p2-ex6",
+        "type": "mcq",
+        "question": "Mẫu câu “Yes, I do.” dùng khi nào?",
+        "options": [
+          "Trả lời thích.",
+          "Nói đồ vật ở gần chỗ nào.",
+          "Nói đồ vật ở bên trong chỗ nào.",
+          "Hỏi vị trí đồ vật."
+        ],
+        "correct": 0,
+        "explanation": "“Yes, I do.” (Trả lời thích.). Ví dụ: Yes, I do."
+      },
+      {
+        "id": "anh2-u10-p2-ex7",
+        "type": "sa",
+        "question_text": "Điền 1 từ còn thiếu (gợi ý: ngựa vằn): “A ______ has black stripes.”",
+        "correct": "zebra",
+        "explanation": "Đáp án đúng là “zebra”."
+      }
+    ]
+  }
+}

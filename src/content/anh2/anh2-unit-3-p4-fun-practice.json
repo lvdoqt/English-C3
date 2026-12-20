@@ -1,0 +1,185 @@
+{
+  "id": "anh2-unit-3-p4",
+  "name": "Part 4: Fun Practice & Mini-Check — At the seaside",
+  "content": {
+    "theory": {
+      "title": "Ôn tập nhanh & Trò chơi — Unit 3: At the seaside",
+      "sections": [
+        {
+          "heading": "1. Tóm tắt nhanh Unit 3: At the seaside",
+          "content": "<p><strong>Chữ cái &amp; Âm Phonics:</strong> Ss — /s/</p><p class='font-bold mt-3'>Từ vựng cần nhớ:</p><ul class='list-disc pl-6 space-y-1'><li><strong>sail</strong> /seɪl/ — cánh buồm</li><li><strong>sand</strong> /sænd/ — cát</li><li><strong>sea</strong> /siː/ — biển</li><li><strong>sun</strong> /sʌn/ — mặt trời</li><li><strong>shell</strong> /ʃel/ — vỏ ốc / vỏ sò</li></ul><p class='font-bold mt-3'>Mẫu câu cần nhớ:</p><ul class='list-disc pl-6 space-y-1'><li><strong>Let&#x27;s look at the sea!</strong> → <em>Let&#x27;s look at the sea!</em> (Rủ bạn cùng ngắm biển.)</li><li><strong>I can see the sail.</strong> → <em>I can see the sail.</em> (Nói thứ mình nhìn thấy.)</li><li><strong>Let&#x27;s play in the sand.</strong> → <em>Let&#x27;s play in the sand.</em> (Rủ bạn chơi cùng.)</li></ul>"
+        },
+        {
+          "heading": "2. Trò chơi tự luyện cùng phụ huynh",
+          "content": "<div class='bg-emerald-50 dark:bg-emerald-900/20 border-l-4 border-emerald-500 p-5 rounded-xl'><p class='text-gray-800 dark:text-gray-200'>Bé nhắm mắt tưởng tượng đang ở biển, bố mẹ hỏi &#x27;What can you see?&#x27; để bé trả lời &#x27;I can see the sea / sail / sand!&#x27;</p></div>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề, âm chữ cái (Phonics) và mẫu câu của <strong>Global Success 2, Unit 3</strong> (At the seaside). Hội thoại, bài vè (Chant), câu ví dụ và bài tập được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý học cùng phụ huynh: Bấm nút loa 🔊 để bé nghe và nhắc lại chậm rãi theo giọng đọc trình duyệt, sau đó lưu từ vựng vào Sổ từ SRS bằng nút ★ để ôn tập hằng ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Ghép từ & Điền từ vui",
+    "exercises_heading": "Kiểm tra nhanh cuối Unit",
+    "practice": [
+      {
+        "id": "anh2-u3-p4-m1",
+        "type": "matching",
+        "question": "Ghép nhanh từ vựng Unit 3 với nghĩa tiếng Việt:",
+        "pairs": [
+          {
+            "left": "sail",
+            "right": "cánh buồm"
+          },
+          {
+            "left": "sand",
+            "right": "cát"
+          },
+          {
+            "left": "sea",
+            "right": "biển"
+          },
+          {
+            "left": "sun",
+            "right": "mặt trời"
+          },
+          {
+            "left": "shell",
+            "right": "vỏ ốc / vỏ sò"
+          }
+        ],
+        "explanation": "Tuyệt vời! Bé đã nhớ đủ từ vựng của cả bài học."
+      },
+      {
+        "id": "anh2-u3-p4-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Chọn từ thích hợp điền vào chỗ trống:",
+        "sentences": [
+          "I can see a white {0}.",
+          "Build a castle in the {0}.",
+          "Let's look at the blue {0}.",
+          "The bright {0} is hot."
+        ],
+        "blanks": [
+          "sail",
+          "sand",
+          "sea",
+          "sun"
+        ],
+        "explanation": "Đáp án: sail, sand, sea, sun."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh2-u3-p4-ex1",
+        "type": "mcq",
+        "question": "Chọn nghĩa đúng của từ “sail”:",
+        "options": [
+          "đang trượt cầu trượt",
+          "sân chơi",
+          "bánh ngọt",
+          "cánh buồm"
+        ],
+        "correct": 3,
+        "explanation": "sail: cánh buồm."
+      },
+      {
+        "id": "anh2-u3-p4-ex2",
+        "type": "mcq",
+        "question": "Từ tiếng Anh nào có nghĩa là “cát”?",
+        "options": [
+          "sand",
+          "thirteen",
+          "fourteen",
+          "fifteen"
+        ],
+        "correct": 0,
+        "explanation": "“cát” là “sand”."
+      },
+      {
+        "id": "anh2-u3-p4-ex3",
+        "type": "mcq",
+        "question": "Chọn nghĩa đúng của từ “sea”:",
+        "options": [
+          "bánh ngọt",
+          "biển",
+          "những quả nho",
+          "cái bàn"
+        ],
+        "correct": 1,
+        "explanation": "sea: biển."
+      },
+      {
+        "id": "anh2-u3-p4-ex4",
+        "type": "mcq",
+        "question": "Từ tiếng Anh nào có nghĩa là “mặt trời”?",
+        "options": [
+          "fifteen",
+          "twelve",
+          "sun",
+          "brother"
+        ],
+        "correct": 2,
+        "explanation": "“mặt trời” là “sun”."
+      },
+      {
+        "id": "anh2-u3-p4-ex5",
+        "type": "matching",
+        "question": "Nối từ tiếng Anh với nghĩa tiếng Việt đúng:",
+        "pairs": [
+          {
+            "left": "sail",
+            "right": "cánh buồm"
+          },
+          {
+            "left": "sand",
+            "right": "cát"
+          },
+          {
+            "left": "sea",
+            "right": "biển"
+          },
+          {
+            "left": "sun",
+            "right": "mặt trời"
+          }
+        ],
+        "explanation": "Ôn tập lại cặp từ sai (nếu có) ở Part 1."
+      },
+      {
+        "id": "anh2-u3-p4-ex6",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Chọn/kéo từ đúng vào từng câu ngắn:",
+        "sentences": [
+          "I can see a white {0}.",
+          "Build a castle in the {0}.",
+          "Let's look at the blue {0}.",
+          "The bright {0} is hot."
+        ],
+        "blanks": [
+          "sail",
+          "sand",
+          "sea",
+          "sun"
+        ],
+        "explanation": "Từ điền lần lượt là: sail, sand, sea, sun."
+      },
+      {
+        "id": "anh2-u3-p4-ex7",
+        "type": "sa",
+        "question_text": "Viết lại từ tiếng Anh có nghĩa là “cánh buồm” (gợi ý chữ cái đầu: s...):",
+        "correct": "sail",
+        "explanation": "Đáp án đúng là “sail” (cánh buồm)."
+      },
+      {
+        "id": "anh2-u3-p4-ex8",
+        "type": "sa",
+        "question_text": "Viết lại từ tiếng Anh có nghĩa là “cát” (gợi ý chữ cái đầu: s...):",
+        "correct": "sand",
+        "explanation": "Đáp án đúng là “sand” (cát)."
+      }
+    ]
+  }
+}

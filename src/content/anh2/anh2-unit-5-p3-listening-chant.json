@@ -1,0 +1,182 @@
+{
+  "id": "anh2-unit-5-p3",
+  "name": "Part 3: Listening & Chant — In the classroom",
+  "content": {
+    "theory": {
+      "title": "Nghe hiểu & Bài vè (Chant) — Unit 5: In the classroom",
+      "sections": [
+        {
+          "heading": "1. Chant — Bài vè nhịp điệu Unit 5",
+          "content": "<div class='bg-amber-50 dark:bg-amber-900/20 border-l-4 border-amber-500 p-5 rounded-xl'><div class='whitespace-pre-line text-base font-medium leading-relaxed text-amber-950 dark:text-amber-100'>Q, q, question! Answer a question!\nQ, q, quiz! Do a fun quiz!\nQ, q, square! Colour a square!\nQ, q, quiet! Quiet in class!\nIn our classroom every day,\nWe learn and think and play!</div></div>"
+        },
+        {
+          "heading": "2. Listening Script — Câu luyện nghe ngắn",
+          "content": "<ol class='list-decimal pl-6 space-y-2'><li>We are in the classroom.</li><li>He&#x27;s answering a question.</li><li>She&#x27;s colouring a blue square.</li><li>They are doing a short quiz.</li></ol>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề, âm chữ cái (Phonics) và mẫu câu của <strong>Global Success 2, Unit 5</strong> (In the classroom). Hội thoại, bài vè (Chant), câu ví dụ và bài tập được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý học cùng phụ huynh: Bấm nút loa 🔊 để bé nghe và nhắc lại chậm rãi theo giọng đọc trình duyệt, sau đó lưu từ vựng vào Sổ từ SRS bằng nút ★ để ôn tập hằng ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Đọc Chant & Nghe chọn từ",
+    "exercises_heading": "Bài tập Nghe & Nhịp điệu",
+    "practice": [
+      {
+        "id": "anh2-u5-p3-read1",
+        "type": "reading",
+        "title": "Chant Unit 5: In the classroom",
+        "text": "Q, q, question! Answer a question!\nQ, q, quiz! Do a fun quiz!\nQ, q, square! Colour a square!\nQ, q, quiet! Quiet in class!\nIn our classroom every day,\nWe learn and think and play!"
+      },
+      {
+        "id": "anh2-u5-p3-au1",
+        "type": "audio",
+        "question": "Bấm loa nghe kỹ và chọn đúng từ bạn nghe được (câu 1):",
+        "term": "question",
+        "options": [
+          "yo-yos",
+          "question",
+          "yogurt",
+          "store"
+        ],
+        "correct": 1,
+        "explanation": "Từ đúng là “question” (câu hỏi)."
+      },
+      {
+        "id": "anh2-u5-p3-au2",
+        "type": "audio",
+        "question": "Bấm loa nghe kỹ và chọn đúng từ bạn nghe được (câu 2):",
+        "term": "quiz",
+        "options": [
+          "yogurt",
+          "store",
+          "quiz",
+          "yummy"
+        ],
+        "correct": 2,
+        "explanation": "Từ đúng là “quiz” (câu đố / bài đố vui)."
+      },
+      {
+        "id": "anh2-u5-p3-au3",
+        "type": "audio",
+        "question": "Bấm loa nghe kỹ và chọn đúng từ bạn nghe được (câu 3):",
+        "term": "square",
+        "options": [
+          "store",
+          "yummy",
+          "zebra",
+          "square"
+        ],
+        "correct": 3,
+        "explanation": "Từ đúng là “square” (hình vuông)."
+      },
+      {
+        "id": "anh2-u5-p3-m1",
+        "type": "matching",
+        "question": "Ghép từ trong bài Chant với nghĩa tiếng Việt:",
+        "pairs": [
+          {
+            "left": "question",
+            "right": "câu hỏi"
+          },
+          {
+            "left": "quiz",
+            "right": "câu đố / bài đố vui"
+          },
+          {
+            "left": "square",
+            "right": "hình vuông"
+          },
+          {
+            "left": "classroom",
+            "right": "lớp học"
+          }
+        ],
+        "explanation": "Ôn lại từ vựng ngay sau khi nghe Chant sẽ giúp bé nhớ lâu hơn."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh2-u5-p3-ex1",
+        "type": "mcq",
+        "question": "Trong câu nghe số 1 (“We are in the ______.”), từ nào phù hợp nhất?",
+        "options": [
+          "father",
+          "shirts",
+          "classroom",
+          "shoes"
+        ],
+        "correct": 2,
+        "explanation": "Câu đầy đủ trong bài nghe là: “We are in the classroom.”."
+      },
+      {
+        "id": "anh2-u5-p3-ex2",
+        "type": "mcq",
+        "question": "Trong câu nghe số 2 (“He's answering a ______.”), từ nào phù hợp nhất?",
+        "options": [
+          "shirts",
+          "shoes",
+          "shorts",
+          "question"
+        ],
+        "correct": 3,
+        "explanation": "Câu đầy đủ trong bài nghe là: “He's answering a question.”."
+      },
+      {
+        "id": "anh2-u5-p3-ex3",
+        "type": "mcq",
+        "question": "Trong câu nghe số 3 (“She's colouring a blue ______.”), từ nào phù hợp nhất?",
+        "options": [
+          "square",
+          "shoes",
+          "shorts",
+          "shop"
+        ],
+        "correct": 0,
+        "explanation": "Câu đầy đủ trong bài nghe là: “She's colouring a blue square.”."
+      },
+      {
+        "id": "anh2-u5-p3-ex4",
+        "type": "mcq",
+        "question": "Chủ đề của bài Chant ở Unit 5 là gì?",
+        "options": [
+          "In the kitchen",
+          "In the classroom",
+          "In the village",
+          "In the grocery store"
+        ],
+        "correct": 1,
+        "explanation": "Unit 5 có chủ đề: In the classroom (Trong lớp học)."
+      },
+      {
+        "id": "anh2-u5-p3-ex5",
+        "type": "mcq",
+        "question": "Âm Phonics trọng tâm trong bài Chant của Unit 5 (chữ Qq) là âm nào?",
+        "options": [
+          "/dʒ/",
+          "/v/",
+          "/kw/",
+          "/j/"
+        ],
+        "correct": 2,
+        "explanation": "Chữ Qq trong Unit 5 luyện âm /kw/."
+      },
+      {
+        "id": "anh2-u5-p3-ex6",
+        "type": "msq",
+        "question_text": "Chọn Đúng hoặc Sai: Những từ sau có thuộc bài học Unit 5 (In the classroom) không?",
+        "options": [
+          "question",
+          "bike",
+          "quiz",
+          "backyard"
+        ],
+        "correct": [
+          0,
+          2
+        ],
+        "explanation": "Đúng: question, quiz. Sai: bike, backyard."
+      }
+    ]
+  }
+}

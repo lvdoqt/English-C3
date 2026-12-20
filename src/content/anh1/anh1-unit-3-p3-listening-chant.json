@@ -1,0 +1,182 @@
+{
+  "id": "anh1-unit-3-p3",
+  "name": "Part 3: Listening & Chant — At the street market",
+  "content": {
+    "theory": {
+      "title": "Nghe hiểu & Bài vè (Chant) — Unit 3: At the street market",
+      "sections": [
+        {
+          "heading": "1. Chant — Bài vè nhịp điệu Unit 3",
+          "content": "<div class='bg-amber-50 dark:bg-amber-900/20 border-l-4 border-amber-500 p-5 rounded-xl'><div class='whitespace-pre-line text-base font-medium leading-relaxed text-amber-950 dark:text-amber-100'>A, a, apple! Red and sweet!\nA, a, bag! Carry the bag!\nA, a, can! Count the can!\nA, a, hat! Put on the hat!\nAnn is at the street market.\nThis is my apple, this is my hat!</div></div>"
+        },
+        {
+          "heading": "2. Listening Script — Câu luyện nghe ngắn",
+          "content": "<ol class='list-decimal pl-6 space-y-2'><li>We are at the street market.</li><li>This is my red apple.</li><li>Put the can in the bag.</li><li>Ann wears a big hat.</li></ol>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề, âm chữ cái (Phonics) và mẫu câu của <strong>Global Success 1, Unit 3</strong> (At the street market). Hội thoại, bài vè (Chant), câu ví dụ và bài tập được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý học cùng phụ huynh: Bấm nút loa 🔊 để bé nghe và nhắc lại chậm rãi theo giọng đọc trình duyệt, sau đó lưu từ vựng vào Sổ từ SRS bằng nút ★ để ôn tập hằng ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Đọc Chant & Nghe chọn từ",
+    "exercises_heading": "Bài tập Nghe & Nhịp điệu",
+    "practice": [
+      {
+        "id": "anh1-u3-p3-read1",
+        "type": "reading",
+        "title": "Chant Unit 3: At the street market",
+        "text": "A, a, apple! Red and sweet!\nA, a, bag! Carry the bag!\nA, a, can! Count the can!\nA, a, hat! Put on the hat!\nAnn is at the street market.\nThis is my apple, this is my hat!"
+      },
+      {
+        "id": "anh1-u3-p3-au1",
+        "type": "audio",
+        "question": "Bấm loa nghe kỹ và chọn đúng từ bạn nghe được (câu 1):",
+        "term": "apple",
+        "options": [
+          "pen",
+          "pencil",
+          "red",
+          "apple"
+        ],
+        "correct": 3,
+        "explanation": "Từ đúng là “apple” (quả táo)."
+      },
+      {
+        "id": "anh1-u3-p3-au2",
+        "type": "audio",
+        "question": "Bấm loa nghe kỹ và chọn đúng từ bạn nghe được (câu 2):",
+        "term": "bag",
+        "options": [
+          "bag",
+          "pencil",
+          "red",
+          "garden"
+        ],
+        "correct": 0,
+        "explanation": "Từ đúng là “bag” (cái túi)."
+      },
+      {
+        "id": "anh1-u3-p3-au3",
+        "type": "audio",
+        "question": "Bấm loa nghe kỹ và chọn đúng từ bạn nghe được (câu 3):",
+        "term": "can",
+        "options": [
+          "red",
+          "can",
+          "garden",
+          "gate"
+        ],
+        "correct": 1,
+        "explanation": "Từ đúng là “can” (cái lon / hộp)."
+      },
+      {
+        "id": "anh1-u3-p3-m1",
+        "type": "matching",
+        "question": "Ghép từ trong bài Chant với nghĩa tiếng Việt:",
+        "pairs": [
+          {
+            "left": "apple",
+            "right": "quả táo"
+          },
+          {
+            "left": "bag",
+            "right": "cái túi"
+          },
+          {
+            "left": "can",
+            "right": "cái lon / hộp"
+          },
+          {
+            "left": "hat",
+            "right": "cái mũ"
+          }
+        ],
+        "explanation": "Ôn lại từ vựng ngay sau khi nghe Chant sẽ giúp bé nhớ lâu hơn."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh1-u3-p3-ex1",
+        "type": "mcq",
+        "question": "Trong câu nghe số 1 (“We are at the street market.”), từ nào phù hợp nhất?",
+        "options": [
+          "bag",
+          "shop",
+          "mango",
+          "monkey"
+        ],
+        "correct": 0,
+        "explanation": "Câu đầy đủ trong bài nghe là: “We are at the street market.”."
+      },
+      {
+        "id": "anh1-u3-p3-ex2",
+        "type": "mcq",
+        "question": "Trong câu nghe số 2 (“This is my red ______.”), từ nào phù hợp nhất?",
+        "options": [
+          "mango",
+          "apple",
+          "monkey",
+          "mother"
+        ],
+        "correct": 1,
+        "explanation": "Câu đầy đủ trong bài nghe là: “This is my red apple.”."
+      },
+      {
+        "id": "anh1-u3-p3-ex3",
+        "type": "mcq",
+        "question": "Trong câu nghe số 3 (“Put the can in the ______.”), từ nào phù hợp nhất?",
+        "options": [
+          "monkey",
+          "mother",
+          "bag",
+          "mouse"
+        ],
+        "correct": 2,
+        "explanation": "Câu đầy đủ trong bài nghe là: “Put the can in the bag.”."
+      },
+      {
+        "id": "anh1-u3-p3-ex4",
+        "type": "mcq",
+        "question": "Chủ đề của bài Chant ở Unit 3 là gì?",
+        "options": [
+          "At the fish and chip shop",
+          "In the classroom",
+          "In the garden",
+          "At the street market"
+        ],
+        "correct": 3,
+        "explanation": "Unit 3 có chủ đề: At the street market (Ở chợ đường phố)."
+      },
+      {
+        "id": "anh1-u3-p3-ex5",
+        "type": "mcq",
+        "question": "Âm Phonics trọng tâm trong bài Chant của Unit 3 (chữ Aa) là âm nào?",
+        "options": [
+          "/æ/",
+          "/ɪ/",
+          "/e/",
+          "/ɡ/"
+        ],
+        "correct": 0,
+        "explanation": "Chữ Aa trong Unit 3 luyện âm /æ/."
+      },
+      {
+        "id": "anh1-u3-p3-ex6",
+        "type": "msq",
+        "question_text": "Chọn Đúng hoặc Sai: Những từ sau có thuộc bài học Unit 3 (At the street market) không?",
+        "options": [
+          "apple",
+          "Bill",
+          "bag",
+          "cat"
+        ],
+        "correct": [
+          0,
+          2
+        ],
+        "explanation": "Đúng: apple, bag. Sai: Bill, cat."
+      }
+    ]
+  }
+}

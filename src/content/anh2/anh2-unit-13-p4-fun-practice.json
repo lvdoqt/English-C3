@@ -1,0 +1,185 @@
+{
+  "id": "anh2-unit-13-p4",
+  "name": "Part 4: Fun Practice & Mini-Check — In the maths class",
+  "content": {
+    "theory": {
+      "title": "Ôn tập nhanh & Trò chơi — Unit 13: In the maths class",
+      "sections": [
+        {
+          "heading": "1. Tóm tắt nhanh Unit 13: In the maths class",
+          "content": "<p><strong>Chữ cái &amp; Âm Phonics:</strong> Nn — /n/</p><p class='font-bold mt-3'>Từ vựng cần nhớ:</p><ul class='list-disc pl-6 space-y-1'><li><strong>eleven</strong> /ɪˈlevn/ — số 11</li><li><strong>thirteen</strong> /ˌθɜːˈtiːn/ — số 13</li><li><strong>fourteen</strong> /ˌfɔːˈtiːn/ — số 14</li><li><strong>fifteen</strong> /ˌfɪfˈtiːn/ — số 15</li><li><strong>twelve</strong> /twelv/ — số 12</li></ul><p class='font-bold mt-3'>Mẫu câu cần nhớ:</p><ul class='list-disc pl-6 space-y-1'><li><strong>What number is it?</strong> → <em>What number is it?</em> (Hỏi đây là số mấy.)</li><li><strong>It&#x27;s fourteen.</strong> → <em>It&#x27;s fourteen.</em> (Trả lời số đếm.)</li><li><strong>Count from eleven to fifteen.</strong> → <em>Count from eleven to fifteen.</em> (Luyện đếm từ 11 đến 15.)</li></ul>"
+        },
+        {
+          "heading": "2. Trò chơi tự luyện cùng phụ huynh",
+          "content": "<div class='bg-emerald-50 dark:bg-emerald-900/20 border-l-4 border-emerald-500 p-5 rounded-xl'><p class='text-gray-800 dark:text-gray-200'>Viết các số 11–15 lên giấy rời, úp xuống bàn rồi bốc từng tấm. Ai bốc lên sẽ hỏi &#x27;What number is it?&#x27; để người kia đọc nhanh.</p></div>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề, âm chữ cái (Phonics) và mẫu câu của <strong>Global Success 2, Unit 13</strong> (In the maths class). Hội thoại, bài vè (Chant), câu ví dụ và bài tập được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý học cùng phụ huynh: Bấm nút loa 🔊 để bé nghe và nhắc lại chậm rãi theo giọng đọc trình duyệt, sau đó lưu từ vựng vào Sổ từ SRS bằng nút ★ để ôn tập hằng ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Ghép từ & Điền từ vui",
+    "exercises_heading": "Kiểm tra nhanh cuối Unit",
+    "practice": [
+      {
+        "id": "anh2-u13-p4-m1",
+        "type": "matching",
+        "question": "Ghép nhanh từ vựng Unit 13 với nghĩa tiếng Việt:",
+        "pairs": [
+          {
+            "left": "eleven",
+            "right": "số 11"
+          },
+          {
+            "left": "thirteen",
+            "right": "số 13"
+          },
+          {
+            "left": "fourteen",
+            "right": "số 14"
+          },
+          {
+            "left": "fifteen",
+            "right": "số 15"
+          },
+          {
+            "left": "twelve",
+            "right": "số 12"
+          }
+        ],
+        "explanation": "Tuyệt vời! Bé đã nhớ đủ từ vựng của cả bài học."
+      },
+      {
+        "id": "anh2-u13-p4-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Chọn từ thích hợp điền vào chỗ trống:",
+        "sentences": [
+          "Ten plus one is {0}.",
+          "Twelve plus one is {0}.",
+          "Seven plus seven is {0}.",
+          "Ten plus five is {0}."
+        ],
+        "blanks": [
+          "eleven",
+          "thirteen",
+          "fourteen",
+          "fifteen"
+        ],
+        "explanation": "Đáp án: eleven, thirteen, fourteen, fifteen."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh2-u13-p4-ex1",
+        "type": "mcq",
+        "question": "Chọn nghĩa đúng của từ “eleven”:",
+        "options": [
+          "cái chăn",
+          "số 11",
+          "cái ấm pha trà",
+          "cái lều"
+        ],
+        "correct": 1,
+        "explanation": "eleven: số 11."
+      },
+      {
+        "id": "anh2-u13-p4-ex2",
+        "type": "mcq",
+        "question": "Từ tiếng Anh nào có nghĩa là “số 13”?",
+        "options": [
+          "question",
+          "quiz",
+          "thirteen",
+          "square"
+        ],
+        "correct": 2,
+        "explanation": "“số 13” là “thirteen”."
+      },
+      {
+        "id": "anh2-u13-p4-ex3",
+        "type": "mcq",
+        "question": "Chọn nghĩa đúng của từ “fourteen”:",
+        "options": [
+          "cái lều",
+          "cái cây",
+          "mì ống",
+          "số 14"
+        ],
+        "correct": 3,
+        "explanation": "fourteen: số 14."
+      },
+      {
+        "id": "anh2-u13-p4-ex4",
+        "type": "mcq",
+        "question": "Từ tiếng Anh nào có nghĩa là “số 15”?",
+        "options": [
+          "fifteen",
+          "square",
+          "classroom",
+          "quiet"
+        ],
+        "correct": 0,
+        "explanation": "“số 15” là “fifteen”."
+      },
+      {
+        "id": "anh2-u13-p4-ex5",
+        "type": "matching",
+        "question": "Nối từ tiếng Anh với nghĩa tiếng Việt đúng:",
+        "pairs": [
+          {
+            "left": "eleven",
+            "right": "số 11"
+          },
+          {
+            "left": "thirteen",
+            "right": "số 13"
+          },
+          {
+            "left": "fourteen",
+            "right": "số 14"
+          },
+          {
+            "left": "fifteen",
+            "right": "số 15"
+          }
+        ],
+        "explanation": "Ôn tập lại cặp từ sai (nếu có) ở Part 1."
+      },
+      {
+        "id": "anh2-u13-p4-ex6",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Chọn/kéo từ đúng vào từng câu ngắn:",
+        "sentences": [
+          "Ten plus one is {0}.",
+          "Twelve plus one is {0}.",
+          "Seven plus seven is {0}.",
+          "Ten plus five is {0}."
+        ],
+        "blanks": [
+          "eleven",
+          "thirteen",
+          "fourteen",
+          "fifteen"
+        ],
+        "explanation": "Từ điền lần lượt là: eleven, thirteen, fourteen, fifteen."
+      },
+      {
+        "id": "anh2-u13-p4-ex7",
+        "type": "sa",
+        "question_text": "Viết lại từ tiếng Anh có nghĩa là “số 11” (gợi ý chữ cái đầu: e...):",
+        "correct": "eleven",
+        "explanation": "Đáp án đúng là “eleven” (số 11)."
+      },
+      {
+        "id": "anh2-u13-p4-ex8",
+        "type": "sa",
+        "question_text": "Viết lại từ tiếng Anh có nghĩa là “số 13” (gợi ý chữ cái đầu: t...):",
+        "correct": "thirteen",
+        "explanation": "Đáp án đúng là “thirteen” (số 13)."
+      }
+    ]
+  }
+}

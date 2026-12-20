@@ -1,0 +1,182 @@
+{
+  "id": "anh1-unit-6-p3",
+  "name": "Part 3: Listening & Chant — In the classroom",
+  "content": {
+    "theory": {
+      "title": "Nghe hiểu & Bài vè (Chant) — Unit 6: In the classroom",
+      "sections": [
+        {
+          "heading": "1. Chant — Bài vè nhịp điệu Unit 6",
+          "content": "<div class='bg-amber-50 dark:bg-amber-900/20 border-l-4 border-amber-500 p-5 rounded-xl'><div class='whitespace-pre-line text-base font-medium leading-relaxed text-amber-950 dark:text-amber-100'>E, e, pen! A red, red pen!\nE, e, pencil! Draw with a pencil!\nE, e, bell! Ring the bell!\nE, e, red! Red bag, red pen!\nIn our classroom, bright and neat,\nEvery lesson is fun and sweet!</div></div>"
+        },
+        {
+          "heading": "2. Listening Script — Câu luyện nghe ngắn",
+          "content": "<ol class='list-decimal pl-6 space-y-2'><li>It&#x27;s a red pen.</li><li>I have a yellow pencil.</li><li>I hear the school bell.</li><li>My hat is red too.</li></ol>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề, âm chữ cái (Phonics) và mẫu câu của <strong>Global Success 1, Unit 6</strong> (In the classroom). Hội thoại, bài vè (Chant), câu ví dụ và bài tập được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý học cùng phụ huynh: Bấm nút loa 🔊 để bé nghe và nhắc lại chậm rãi theo giọng đọc trình duyệt, sau đó lưu từ vựng vào Sổ từ SRS bằng nút ★ để ôn tập hằng ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Đọc Chant & Nghe chọn từ",
+    "exercises_heading": "Bài tập Nghe & Nhịp điệu",
+    "practice": [
+      {
+        "id": "anh1-u6-p3-read1",
+        "type": "reading",
+        "title": "Chant Unit 6: In the classroom",
+        "text": "E, e, pen! A red, red pen!\nE, e, pencil! Draw with a pencil!\nE, e, bell! Ring the bell!\nE, e, red! Red bag, red pen!\nIn our classroom, bright and neat,\nEvery lesson is fun and sweet!"
+      },
+      {
+        "id": "anh1-u6-p3-au1",
+        "type": "audio",
+        "question": "Bấm loa nghe kỹ và chọn đúng từ bạn nghe được (câu 1):",
+        "term": "bell",
+        "options": [
+          "truck",
+          "up",
+          "bell",
+          "lake"
+        ],
+        "correct": 2,
+        "explanation": "Từ đúng là “bell” (cái chuông)."
+      },
+      {
+        "id": "anh1-u6-p3-au2",
+        "type": "audio",
+        "question": "Bấm loa nghe kỹ và chọn đúng từ bạn nghe được (câu 2):",
+        "term": "pen",
+        "options": [
+          "up",
+          "lake",
+          "leaf",
+          "pen"
+        ],
+        "correct": 3,
+        "explanation": "Từ đúng là “pen” (bút mực)."
+      },
+      {
+        "id": "anh1-u6-p3-au3",
+        "type": "audio",
+        "question": "Bấm loa nghe kỹ và chọn đúng từ bạn nghe được (câu 3):",
+        "term": "pencil",
+        "options": [
+          "pencil",
+          "lake",
+          "leaf",
+          "lemons"
+        ],
+        "correct": 0,
+        "explanation": "Từ đúng là “pencil” (bút chì)."
+      },
+      {
+        "id": "anh1-u6-p3-m1",
+        "type": "matching",
+        "question": "Ghép từ trong bài Chant với nghĩa tiếng Việt:",
+        "pairs": [
+          {
+            "left": "bell",
+            "right": "cái chuông"
+          },
+          {
+            "left": "pen",
+            "right": "bút mực"
+          },
+          {
+            "left": "pencil",
+            "right": "bút chì"
+          },
+          {
+            "left": "red",
+            "right": "màu đỏ"
+          }
+        ],
+        "explanation": "Ôn lại từ vựng ngay sau khi nghe Chant sẽ giúp bé nhớ lâu hơn."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh1-u6-p3-ex1",
+        "type": "mcq",
+        "question": "Trong câu nghe số 1 (“It's a red ______.”), từ nào phù hợp nhất?",
+        "options": [
+          "Bill",
+          "cake",
+          "car",
+          "pen"
+        ],
+        "correct": 3,
+        "explanation": "Câu đầy đủ trong bài nghe là: “It's a red pen.”."
+      },
+      {
+        "id": "anh1-u6-p3-ex2",
+        "type": "mcq",
+        "question": "Trong câu nghe số 2 (“I have a yellow ______cil.”), từ nào phù hợp nhất?",
+        "options": [
+          "pen",
+          "cake",
+          "car",
+          "cat"
+        ],
+        "correct": 0,
+        "explanation": "Câu đầy đủ trong bài nghe là: “I have a yellow pencil.”."
+      },
+      {
+        "id": "anh1-u6-p3-ex3",
+        "type": "mcq",
+        "question": "Trong câu nghe số 3 (“I hear the school ______.”), từ nào phù hợp nhất?",
+        "options": [
+          "car",
+          "bell",
+          "cat",
+          "cup"
+        ],
+        "correct": 1,
+        "explanation": "Câu đầy đủ trong bài nghe là: “I hear the school bell.”."
+      },
+      {
+        "id": "anh1-u6-p3-ex4",
+        "type": "mcq",
+        "question": "Chủ đề của bài Chant ở Unit 6 là gì?",
+        "options": [
+          "In the park",
+          "In the shop",
+          "In the classroom",
+          "At the zoo"
+        ],
+        "correct": 2,
+        "explanation": "Unit 6 có chủ đề: In the classroom (Trong lớp học)."
+      },
+      {
+        "id": "anh1-u6-p3-ex5",
+        "type": "mcq",
+        "question": "Âm Phonics trọng tâm trong bài Chant của Unit 6 (chữ Ee) là âm nào?",
+        "options": [
+          "/h/",
+          "/ɒ/",
+          "/m/",
+          "/e/"
+        ],
+        "correct": 3,
+        "explanation": "Chữ Ee trong Unit 6 luyện âm /e/."
+      },
+      {
+        "id": "anh1-u6-p3-ex6",
+        "type": "msq",
+        "question_text": "Chọn Đúng hoặc Sai: Những từ sau có thuộc bài học Unit 6 (In the classroom) không?",
+        "options": [
+          "bell",
+          "car",
+          "pen",
+          "cap"
+        ],
+        "correct": [
+          0,
+          2
+        ],
+        "explanation": "Đúng: bell, pen. Sai: car, cap."
+      }
+    ]
+  }
+}

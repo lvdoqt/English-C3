@@ -1,0 +1,182 @@
+{
+  "id": "anh1-unit-11-p3",
+  "name": "Part 3: Listening & Chant — At the bus stop",
+  "content": {
+    "theory": {
+      "title": "Nghe hiểu & Bài vè (Chant) — Unit 11: At the bus stop",
+      "sections": [
+        {
+          "heading": "1. Chant — Bài vè nhịp điệu Unit 11",
+          "content": "<div class='bg-amber-50 dark:bg-amber-900/20 border-l-4 border-amber-500 p-5 rounded-xl'><div class='whitespace-pre-line text-base font-medium leading-relaxed text-amber-950 dark:text-amber-100'>U, u, bus! Ride on the bus!\nU, u, truck! Drive the truck!\nU, u, sun! Shine, bright sun!\nU, u, run! He&#x27;s running fast!\nAt the bus stop, wait with me,\nBus and truck and sun we see!</div></div>"
+        },
+        {
+          "heading": "2. Listening Script — Câu luyện nghe ngắn",
+          "content": "<ol class='list-decimal pl-6 space-y-2'><li>Look at the red bus.</li><li>Look at the big truck.</li><li>The sun is bright today.</li><li>He&#x27;s running to the bus stop.</li></ol>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề, âm chữ cái (Phonics) và mẫu câu của <strong>Global Success 1, Unit 11</strong> (At the bus stop). Hội thoại, bài vè (Chant), câu ví dụ và bài tập được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý học cùng phụ huynh: Bấm nút loa 🔊 để bé nghe và nhắc lại chậm rãi theo giọng đọc trình duyệt, sau đó lưu từ vựng vào Sổ từ SRS bằng nút ★ để ôn tập hằng ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Đọc Chant & Nghe chọn từ",
+    "exercises_heading": "Bài tập Nghe & Nhịp điệu",
+    "practice": [
+      {
+        "id": "anh1-u11-p3-read1",
+        "type": "reading",
+        "title": "Chant Unit 11: At the bus stop",
+        "text": "U, u, bus! Ride on the bus!\nU, u, truck! Drive the truck!\nU, u, sun! Shine, bright sun!\nU, u, run! He's running fast!\nAt the bus stop, wait with me,\nBus and truck and sun we see!"
+      },
+      {
+        "id": "anh1-u11-p3-au1",
+        "type": "audio",
+        "question": "Bấm loa nghe kỹ và chọn đúng từ bạn nghe được (câu 1):",
+        "term": "bus",
+        "options": [
+          "ant",
+          "desk",
+          "dog",
+          "bus"
+        ],
+        "correct": 3,
+        "explanation": "Từ đúng là “bus” (xe buýt)."
+      },
+      {
+        "id": "anh1-u11-p3-au2",
+        "type": "audio",
+        "question": "Bấm loa nghe kỹ và chọn đúng từ bạn nghe được (câu 2):",
+        "term": "running",
+        "options": [
+          "running",
+          "desk",
+          "dog",
+          "door"
+        ],
+        "correct": 0,
+        "explanation": "Từ đúng là “running” (đang chạy)."
+      },
+      {
+        "id": "anh1-u11-p3-au3",
+        "type": "audio",
+        "question": "Bấm loa nghe kỹ và chọn đúng từ bạn nghe được (câu 3):",
+        "term": "sun",
+        "options": [
+          "dog",
+          "sun",
+          "door",
+          "duck"
+        ],
+        "correct": 1,
+        "explanation": "Từ đúng là “sun” (mặt trời)."
+      },
+      {
+        "id": "anh1-u11-p3-m1",
+        "type": "matching",
+        "question": "Ghép từ trong bài Chant với nghĩa tiếng Việt:",
+        "pairs": [
+          {
+            "left": "bus",
+            "right": "xe buýt"
+          },
+          {
+            "left": "running",
+            "right": "đang chạy"
+          },
+          {
+            "left": "sun",
+            "right": "mặt trời"
+          },
+          {
+            "left": "truck",
+            "right": "xe tải"
+          }
+        ],
+        "explanation": "Ôn lại từ vựng ngay sau khi nghe Chant sẽ giúp bé nhớ lâu hơn."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh1-u11-p3-ex1",
+        "type": "mcq",
+        "question": "Trong câu nghe số 1 (“Look at the red ______.”), từ nào phù hợp nhất?",
+        "options": [
+          "bus",
+          "fan",
+          "washing",
+          "water"
+        ],
+        "correct": 0,
+        "explanation": "Câu đầy đủ trong bài nghe là: “Look at the red bus.”."
+      },
+      {
+        "id": "anh1-u11-p3-ex2",
+        "type": "mcq",
+        "question": "Trong câu nghe số 2 (“Look at the big ______.”), từ nào phù hợp nhất?",
+        "options": [
+          "washing",
+          "truck",
+          "water",
+          "Wendy"
+        ],
+        "correct": 1,
+        "explanation": "Câu đầy đủ trong bài nghe là: “Look at the big truck.”."
+      },
+      {
+        "id": "anh1-u11-p3-ex3",
+        "type": "mcq",
+        "question": "Trong câu nghe số 3 (“The ______ is bright today.”), từ nào phù hợp nhất?",
+        "options": [
+          "water",
+          "Wendy",
+          "sun",
+          "window"
+        ],
+        "correct": 2,
+        "explanation": "Câu đầy đủ trong bài nghe là: “The sun is bright today.”."
+      },
+      {
+        "id": "anh1-u11-p3-ex4",
+        "type": "mcq",
+        "question": "Chủ đề của bài Chant ở Unit 11 là gì?",
+        "options": [
+          "In the school canteen",
+          "In the toy shop",
+          "At the football match",
+          "At the bus stop"
+        ],
+        "correct": 3,
+        "explanation": "Unit 11 có chủ đề: At the bus stop (Ở trạm xe buýt)."
+      },
+      {
+        "id": "anh1-u11-p3-ex5",
+        "type": "mcq",
+        "question": "Âm Phonics trọng tâm trong bài Chant của Unit 11 (chữ Uu) là âm nào?",
+        "options": [
+          "/ʌ/",
+          "/n/",
+          "/t/",
+          "/f/"
+        ],
+        "correct": 0,
+        "explanation": "Chữ Uu trong Unit 11 luyện âm /ʌ/."
+      },
+      {
+        "id": "anh1-u11-p3-ex6",
+        "type": "msq",
+        "question_text": "Chọn Đúng hoặc Sai: Những từ sau có thuộc bài học Unit 11 (At the bus stop) không?",
+        "options": [
+          "bus",
+          "bag",
+          "running",
+          "ant"
+        ],
+        "correct": [
+          0,
+          2
+        ],
+        "explanation": "Đúng: bus, running. Sai: bag, ant."
+      }
+    ]
+  }
+}

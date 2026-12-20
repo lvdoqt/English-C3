@@ -1,0 +1,156 @@
+{
+  "id": "anh2-unit-12-p2",
+  "name": "Part 2: Sentence Patterns & Speaking — At the cafe",
+  "content": {
+    "theory": {
+      "title": "Mẫu câu & Luyện nói — Unit 12: At the cafe",
+      "sections": [
+        {
+          "heading": "1. Mẫu câu trọng tâm (Sentence Patterns) — Unit 12",
+          "content": "<div class='grid grid-cols-1 md:grid-cols-3 gap-4'><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200 text-base'>The cake is on the table.</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Nói một món đồ ở trên bàn (số ít).</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>The cake is on the table.</em></p></div><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200 text-base'>The grapes are on the table.</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Nói nhiều món đồ ở trên bàn (số nhiều).</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>The grapes are on the table.</em></p></div><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200 text-base'>I like grapes.</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Nói thích ăn nho.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>I like grapes.</em></p></div></div>"
+        },
+        {
+          "heading": "2. Model Sentences — Câu mẫu luyện nói",
+          "content": "<ul class='list-disc pl-6 space-y-2 text-base font-medium'><li>The cake is on the table.</li><li>The grapes are on the table.</li><li>I like grapes.</li><li>The cake is on the table.</li></ul>"
+        },
+        {
+          "heading": "3. Dialogue — Hội thoại ngắn",
+          "content": "<div class='bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl p-5 space-y-2'><p><strong class='text-sky-700 dark:text-sky-300'>Mom:</strong> Here we are at the cafe.</p><p><strong class='text-sky-700 dark:text-sky-300'>Lan:</strong> Oh, look at the table!</p><p><strong class='text-sky-700 dark:text-sky-300'>Mom:</strong> The cake is on the table.</p><p><strong class='text-sky-700 dark:text-sky-300'>Lan:</strong> And the grapes are on the table too!</p><p><strong class='text-sky-700 dark:text-sky-300'>Mom:</strong> Put a piece of cake on your plate.</p><p><strong class='text-sky-700 dark:text-sky-300'>Lan:</strong> Thank you, Mom!</p></div>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề, âm chữ cái (Phonics) và mẫu câu của <strong>Global Success 2, Unit 12</strong> (At the cafe). Hội thoại, bài vè (Chant), câu ví dụ và bài tập được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý học cùng phụ huynh: Bấm nút loa 🔊 để bé nghe và nhắc lại chậm rãi theo giọng đọc trình duyệt, sau đó lưu từ vựng vào Sổ từ SRS bằng nút ★ để ôn tập hằng ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Nghe mẫu câu & Ghép nghĩa",
+    "exercises_heading": "Bài tập Mẫu câu",
+    "practice": [
+      {
+        "id": "anh2-u12-p2-au1",
+        "type": "audio",
+        "question": "Nghe câu mẫu và chọn câu đúng nhất:",
+        "term": "The cake is on the table.",
+        "options": [
+          "The cake is on the table.",
+          "The pizza is yummy.",
+          "Happy birthday to you!",
+          "Is he flying a kite?"
+        ],
+        "correct": 0,
+        "explanation": "Câu vừa nghe là: “The cake is on the table.”."
+      },
+      {
+        "id": "anh2-u12-p2-m1",
+        "type": "matching",
+        "question": "Ghép câu tiếng Anh ở Unit 12 với nghĩa/tình huống phù hợp:",
+        "pairs": [
+          {
+            "left": "The cake is on the table.",
+            "right": "Nói một món đồ ở trên bàn (số ít)."
+          },
+          {
+            "left": "The grapes are on the table.",
+            "right": "Nói nhiều món đồ ở trên bàn (số nhiều)."
+          },
+          {
+            "left": "I like grapes.",
+            "right": "Nói thích ăn nho."
+          },
+          {
+            "left": "The cake is on the table.",
+            "right": "Bánh ngọt ở trên bàn."
+          }
+        ],
+        "explanation": "Luyện đọc to từng câu tiếng Anh sau khi ghép xong để nhớ mẫu câu tự nhiên."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh2-u12-p2-ex1",
+        "type": "mcq",
+        "question": "Chọn từ đúng để hoàn thành câu: “The ______ is on the table.” (Bánh ngọt ở trên bàn.)",
+        "options": [
+          "cake",
+          "blanket",
+          "teapot",
+          "tent"
+        ],
+        "correct": 0,
+        "explanation": "Từ đúng là “cake” (bánh ngọt). Câu hoàn chỉnh: The cake is on the table."
+      },
+      {
+        "id": "anh2-u12-p2-ex2",
+        "type": "mcq",
+        "question": "Chọn từ đúng để hoàn thành câu: “The ______ are on the table.” (Chùm nho ở trên bàn.)",
+        "options": [
+          "teapot",
+          "grapes",
+          "tent",
+          "tree"
+        ],
+        "correct": 1,
+        "explanation": "Từ đúng là “grapes” (những quả nho). Câu hoàn chỉnh: The grapes are on the table."
+      },
+      {
+        "id": "anh2-u12-p2-ex3",
+        "type": "mcq",
+        "question": "Chọn từ đúng để hoàn thành câu: “Sit at the round ______.” (Ngồi ở cái bàn tròn nhé.)",
+        "options": [
+          "tent",
+          "tree",
+          "table",
+          "pasta"
+        ],
+        "correct": 2,
+        "explanation": "Từ đúng là “table” (cái bàn). Câu hoàn chỉnh: Sit at the round table."
+      },
+      {
+        "id": "anh2-u12-p2-ex4",
+        "type": "mcq",
+        "question": "Chọn từ đúng để hoàn thành câu: “We are at the ______.” (Chúng tớ đang ở quán cà phê.)",
+        "options": [
+          "tree",
+          "pasta",
+          "pizza",
+          "cafe"
+        ],
+        "correct": 3,
+        "explanation": "Từ đúng là “cafe” (quán cà phê). Câu hoàn chỉnh: We are at the cafe."
+      },
+      {
+        "id": "anh2-u12-p2-ex5",
+        "type": "mcq",
+        "question": "Mẫu câu “The cake is on the table.” dùng khi nào?",
+        "options": [
+          "Hỏi bạn nam đang làm gì.",
+          "Nói một món đồ ở trên bàn (số ít).",
+          "Hỏi có con vật/vật gì không.",
+          "Trả lời có."
+        ],
+        "correct": 1,
+        "explanation": "“The cake is on the table.” (Nói một món đồ ở trên bàn (số ít).). Ví dụ: The cake is on the table."
+      },
+      {
+        "id": "anh2-u12-p2-ex6",
+        "type": "mcq",
+        "question": "Mẫu câu “The grapes are on the table.” dùng khi nào?",
+        "options": [
+          "Hỏi có con vật/vật gì không.",
+          "Trả lời có.",
+          "Nói nhiều món đồ ở trên bàn (số nhiều).",
+          "Trả lời không."
+        ],
+        "correct": 2,
+        "explanation": "“The grapes are on the table.” (Nói nhiều món đồ ở trên bàn (số nhiều).). Ví dụ: The grapes are on the table."
+      },
+      {
+        "id": "anh2-u12-p2-ex7",
+        "type": "sa",
+        "question_text": "Điền 1 từ còn thiếu (gợi ý: bánh ngọt): “The sweet ______ is on the plate.”",
+        "correct": "cake",
+        "explanation": "Đáp án đúng là “cake”."
+      }
+    ]
+  }
+}

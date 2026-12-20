@@ -1,0 +1,185 @@
+{
+  "id": "anh1-unit-12-p4",
+  "name": "Part 4: Fun Practice & Mini-Check — At the lake",
+  "content": {
+    "theory": {
+      "title": "Ôn tập nhanh & Trò chơi — Unit 12: At the lake",
+      "sections": [
+        {
+          "heading": "1. Tóm tắt nhanh Unit 12: At the lake",
+          "content": "<p><strong>Chữ cái &amp; Âm Phonics:</strong> Ll — /l/</p><p class='font-bold mt-3'>Từ vựng cần nhớ:</p><ul class='list-disc pl-6 space-y-1'><li><strong>lake</strong> /leɪk/ — cái hồ</li><li><strong>leaf</strong> /liːf/ — chiếc lá</li><li><strong>lemons</strong> /ˈlemənz/ — những quả chanh vàng</li><li><strong>Lucy</strong> /ˈluːsi/ — bạn Lucy</li><li><strong>lion</strong> /ˈlaɪən/ — con sư tử</li></ul><p class='font-bold mt-3'>Mẫu câu cần nhớ:</p><ul class='list-disc pl-6 space-y-1'><li><strong>Look at Lucy.</strong> → <em>Look at Lucy.</em> (Chỉ bạn mình ở gần hồ.)</li><li><strong>Look at the lemons.</strong> → <em>Look at the lemons.</em> (Chỉ vào những quả chanh.)</li><li><strong>There&#x27;s a leaf by the lake.</strong> → <em>There&#x27;s a leaf by the lake.</em> (Mô tả cảnh vật gần hồ.)</li></ul>"
+        },
+        {
+          "heading": "2. Trò chơi tự luyện cùng phụ huynh",
+          "content": "<div class='bg-emerald-50 dark:bg-emerald-900/20 border-l-4 border-emerald-500 p-5 rounded-xl'><p class='text-gray-800 dark:text-gray-200'>Bé tập phân biệt âm /l/ bằng cách tìm đồ vật bắt đầu bằng chữ Ll trong nhà (leaf, lemon, lamp...) và nói &#x27;Look at the ...!&#x27;</p></div>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề, âm chữ cái (Phonics) và mẫu câu của <strong>Global Success 1, Unit 12</strong> (At the lake). Hội thoại, bài vè (Chant), câu ví dụ và bài tập được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý học cùng phụ huynh: Bấm nút loa 🔊 để bé nghe và nhắc lại chậm rãi theo giọng đọc trình duyệt, sau đó lưu từ vựng vào Sổ từ SRS bằng nút ★ để ôn tập hằng ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Ghép từ & Điền từ vui",
+    "exercises_heading": "Kiểm tra nhanh cuối Unit",
+    "practice": [
+      {
+        "id": "anh1-u12-p4-m1",
+        "type": "matching",
+        "question": "Ghép nhanh từ vựng Unit 12 với nghĩa tiếng Việt:",
+        "pairs": [
+          {
+            "left": "lake",
+            "right": "cái hồ"
+          },
+          {
+            "left": "leaf",
+            "right": "chiếc lá"
+          },
+          {
+            "left": "lemons",
+            "right": "những quả chanh vàng"
+          },
+          {
+            "left": "Lucy",
+            "right": "bạn Lucy"
+          },
+          {
+            "left": "lion",
+            "right": "con sư tử"
+          }
+        ],
+        "explanation": "Tuyệt vời! Bé đã nhớ đủ từ vựng của cả bài học."
+      },
+      {
+        "id": "anh1-u12-p4-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Chọn từ thích hợp điền vào chỗ trống:",
+        "sentences": [
+          "Ducks swim in the {0}.",
+          "A green {0} falls down.",
+          "Look at the yellow {0}.",
+          "Say hello to {0}."
+        ],
+        "blanks": [
+          "lake",
+          "leaf",
+          "lemons",
+          "Lucy"
+        ],
+        "explanation": "Đáp án: lake, leaf, lemons, Lucy."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh1-u12-p4-ex1",
+        "type": "mcq",
+        "question": "Chọn nghĩa đúng của từ “lake”:",
+        "options": [
+          "cái hồ",
+          "chiếc lá",
+          "những quả chanh vàng",
+          "bạn Lucy"
+        ],
+        "correct": 0,
+        "explanation": "lake: cái hồ."
+      },
+      {
+        "id": "anh1-u12-p4-ex2",
+        "type": "mcq",
+        "question": "Từ tiếng Anh nào có nghĩa là “chiếc lá”?",
+        "options": [
+          "Bill",
+          "leaf",
+          "cake",
+          "car"
+        ],
+        "correct": 1,
+        "explanation": "“chiếc lá” là “leaf”."
+      },
+      {
+        "id": "anh1-u12-p4-ex3",
+        "type": "mcq",
+        "question": "Chọn nghĩa đúng của từ “lemons”:",
+        "options": [
+          "bạn Lucy",
+          "con sư tử",
+          "những quả chanh vàng",
+          "những quả chuối"
+        ],
+        "correct": 2,
+        "explanation": "lemons: những quả chanh vàng."
+      },
+      {
+        "id": "anh1-u12-p4-ex4",
+        "type": "mcq",
+        "question": "Từ tiếng Anh nào có nghĩa là “bạn Lucy”?",
+        "options": [
+          "car",
+          "cat",
+          "cup",
+          "Lucy"
+        ],
+        "correct": 3,
+        "explanation": "“bạn Lucy” là “Lucy”."
+      },
+      {
+        "id": "anh1-u12-p4-ex5",
+        "type": "matching",
+        "question": "Nối từ tiếng Anh với nghĩa tiếng Việt đúng:",
+        "pairs": [
+          {
+            "left": "lake",
+            "right": "cái hồ"
+          },
+          {
+            "left": "leaf",
+            "right": "chiếc lá"
+          },
+          {
+            "left": "lemons",
+            "right": "những quả chanh vàng"
+          },
+          {
+            "left": "Lucy",
+            "right": "bạn Lucy"
+          }
+        ],
+        "explanation": "Ôn tập lại cặp từ sai (nếu có) ở Part 1."
+      },
+      {
+        "id": "anh1-u12-p4-ex6",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Chọn/kéo từ đúng vào từng câu ngắn:",
+        "sentences": [
+          "Ducks swim in the {0}.",
+          "A green {0} falls down.",
+          "Look at the yellow {0}.",
+          "Say hello to {0}."
+        ],
+        "blanks": [
+          "lake",
+          "leaf",
+          "lemons",
+          "Lucy"
+        ],
+        "explanation": "Từ điền lần lượt là: lake, leaf, lemons, Lucy."
+      },
+      {
+        "id": "anh1-u12-p4-ex7",
+        "type": "sa",
+        "question_text": "Viết lại từ tiếng Anh có nghĩa là “cái hồ” (gợi ý chữ cái đầu: l...):",
+        "correct": "lake",
+        "explanation": "Đáp án đúng là “lake” (cái hồ)."
+      },
+      {
+        "id": "anh1-u12-p4-ex8",
+        "type": "sa",
+        "question_text": "Viết lại từ tiếng Anh có nghĩa là “chiếc lá” (gợi ý chữ cái đầu: l...):",
+        "correct": "leaf",
+        "explanation": "Đáp án đúng là “leaf” (chiếc lá)."
+      }
+    ]
+  }
+}

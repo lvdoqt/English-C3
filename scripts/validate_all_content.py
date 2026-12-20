@@ -1,4 +1,4 @@
-"""Unified validator for all 7 grades (anh6–anh12) + Global Success 11–12 checks."""
+"""Unified validator for all available grades (1–2, optional 3–5, 6–12) + Global Success 11–12 checks."""
 import hashlib
 import json
 import re
@@ -7,7 +7,8 @@ import sys
 
 ROOT = Path(__file__).resolve().parents[1]
 CONTENT = ROOT / 'src' / 'content'
-GRADES = [6, 7, 8, 9, 10, 11, 12]
+REQUIRED_GRADES = [1, 2, 6, 7, 8, 9, 10, 11, 12]
+OPTIONAL_GRADES = [3, 4, 5]
 
 SUPPORTED_PRACTICE_TYPES = {'mcq', 'msq', 'audio', 'flashcard', 'reading', 'fib', 'matching', 'sa'}
 SUPPORTED_EXERCISE_TYPES = {'mcq', 'msq', 'sa', 'fib', 'matching', 'reading', 'essay', 'tl'}
@@ -127,11 +128,14 @@ def main() -> None:
     total_practice = 0
     total_exercises = 0
 
-    for grade in GRADES:
+    active_grades: list[int] = []
+    for grade in sorted(REQUIRED_GRADES + OPTIONAL_GRADES):
         directory = CONTENT / f'anh{grade}'
         if not directory.exists():
-            errors.append(f'Missing grade directory: {directory}')
+            if grade in REQUIRED_GRADES:
+                errors.append(f'Missing grade directory: {directory}')
             continue
+        active_grades.append(grade)
 
         docs: dict[str, dict] = {}
         for path in sorted(directory.glob('*.json')):
@@ -186,6 +190,8 @@ def main() -> None:
                             check_practice_item(p, f'{filename}:{lid}:practice[{i}]', errors)
                         for i, e in enumerate(c.get('exercises') or [], 1):
                             total_exercises += 1
+                            if grade in {1, 2} and e.get('type') in {'essay', 'tl'}:
+                                errors.append(f'{filename}:{lid}:exercises[{i}]: essay/tl is not allowed for Grade {grade}')
                             check_exercise_item(e, f'{filename}:{lid}:exercises[{i}]', errors)
 
             # Check standalone sub-lesson content files
@@ -208,11 +214,19 @@ def main() -> None:
                     else:
                         body_owner[fp] = (filename, unit_key)
 
-                for i, p in enumerate(c.get('practice') or [], 1):
+                practice_items = c.get('practice') or []
+                if grade in {1, 2, 3, 4, 5} and ('p1-phonics-vocabulary' in filename or 'p1-vocabulary-phonics' in filename):
+                    fc_count = sum(1 for p in practice_items if p.get('type') == 'flashcard')
+                    if fc_count < 4:
+                        errors.append(f'{filename}: Grade {grade} p1-phonics-vocabulary requires >= 4 flashcards (found {fc_count})')
+
+                for i, p in enumerate(practice_items, 1):
                     total_practice += 1
                     check_practice_item(p, f'{filename}:practice[{i}]', errors)
                 for i, e in enumerate(c.get('exercises') or [], 1):
                     total_exercises += 1
+                    if grade in {1, 2} and e.get('type') in {'essay', 'tl'}:
+                        errors.append(f'{filename}:exercises[{i}]: essay/tl is not allowed for Grade {grade}')
                     check_exercise_item(e, f'{filename}:exercises[{i}]', errors)
 
     # Validate curated mock exams in src/data/exams/*.json
@@ -264,8 +278,9 @@ def main() -> None:
         for w in warnings:
             print(f'  - {w}')
 
+    grade_label = ', '.join(str(g) for g in active_grades)
     print(
-        f'PASS (all grades 6–12): {total_files} files, {total_units} lessons/reviews, '
+        f'PASS (grades {grade_label}): {total_files} files, {total_units} lessons/reviews, '
         f'{total_subs} linked sub-lessons, {total_practice} practice items, '
         f'{total_exercises} exercises, {exam_count} curated exams ({exam_questions} questions); '
         f'0 schema errors, 0 template leaks, 0 cross-unit duplicates.'

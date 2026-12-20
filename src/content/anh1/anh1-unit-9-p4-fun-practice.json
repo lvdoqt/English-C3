@@ -1,0 +1,185 @@
+{
+  "id": "anh1-unit-9-p4",
+  "name": "Part 4: Fun Practice & Mini-Check — In the shop",
+  "content": {
+    "theory": {
+      "title": "Ôn tập nhanh & Trò chơi — Unit 9: In the shop",
+      "sections": [
+        {
+          "heading": "1. Tóm tắt nhanh Unit 9: In the shop",
+          "content": "<p><strong>Chữ cái &amp; Âm Phonics:</strong> Oo — /ɒ/</p><p class='font-bold mt-3'>Từ vựng cần nhớ:</p><ul class='list-disc pl-6 space-y-1'><li><strong>clocks</strong> /klɒks/ — những cái đồng hồ</li><li><strong>locks</strong> /lɒks/ — những ổ khóa</li><li><strong>mops</strong> /mɒps/ — những cây lau nhà</li><li><strong>pots</strong> /pɒts/ — những cái nồi / chậu</li><li><strong>shop</strong> /ʃɒp/ — cửa hàng</li></ul><p class='font-bold mt-3'>Mẫu câu cần nhớ:</p><ul class='list-disc pl-6 space-y-1'><li><strong>How many [things]?</strong> → <em>How many clocks?</em> (Hỏi số lượng đồ vật.)</li><li><strong>Two clocks. / Three pots.</strong> → <em>Two clocks.</em> (Trả lời số lượng đồ vật.)</li><li><strong>Look at the [things].</strong> → <em>Look at the pots.</em> (Chỉ vào nhóm đồ vật trong cửa hàng.)</li></ul>"
+        },
+        {
+          "heading": "2. Trò chơi tự luyện cùng phụ huynh",
+          "content": "<div class='bg-emerald-50 dark:bg-emerald-900/20 border-l-4 border-emerald-500 p-5 rounded-xl'><p class='text-gray-800 dark:text-gray-200'>Bố mẹ bày các đồ vật trong bếp (nồi, cốc, bút...) rồi hỏi &#x27;How many ...?&#x27; để bé tập đếm từ 1 đến 5 bằng tiếng Anh.</p></div>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề, âm chữ cái (Phonics) và mẫu câu của <strong>Global Success 1, Unit 9</strong> (In the shop). Hội thoại, bài vè (Chant), câu ví dụ và bài tập được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý học cùng phụ huynh: Bấm nút loa 🔊 để bé nghe và nhắc lại chậm rãi theo giọng đọc trình duyệt, sau đó lưu từ vựng vào Sổ từ SRS bằng nút ★ để ôn tập hằng ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Ghép từ & Điền từ vui",
+    "exercises_heading": "Kiểm tra nhanh cuối Unit",
+    "practice": [
+      {
+        "id": "anh1-u9-p4-m1",
+        "type": "matching",
+        "question": "Ghép nhanh từ vựng Unit 9 với nghĩa tiếng Việt:",
+        "pairs": [
+          {
+            "left": "clocks",
+            "right": "những cái đồng hồ"
+          },
+          {
+            "left": "locks",
+            "right": "những ổ khóa"
+          },
+          {
+            "left": "mops",
+            "right": "những cây lau nhà"
+          },
+          {
+            "left": "pots",
+            "right": "những cái nồi / chậu"
+          },
+          {
+            "left": "shop",
+            "right": "cửa hàng"
+          }
+        ],
+        "explanation": "Tuyệt vời! Bé đã nhớ đủ từ vựng của cả bài học."
+      },
+      {
+        "id": "anh1-u9-p4-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Chọn từ thích hợp điền vào chỗ trống:",
+        "sentences": [
+          "Tick-tock go the {0}.",
+          "Use keys with the {0}.",
+          "Clean the floor with {0}.",
+          "Cook soup in the {0}."
+        ],
+        "blanks": [
+          "clocks",
+          "locks",
+          "mops",
+          "pots"
+        ],
+        "explanation": "Đáp án: clocks, locks, mops, pots."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh1-u9-p4-ex1",
+        "type": "mcq",
+        "question": "Chọn nghĩa đúng của từ “clocks”:",
+        "options": [
+          "xe đạp",
+          "những cái đồng hồ",
+          "quyển sách",
+          "cái cặp / túi"
+        ],
+        "correct": 1,
+        "explanation": "clocks: những cái đồng hồ."
+      },
+      {
+        "id": "anh1-u9-p4-ex2",
+        "type": "mcq",
+        "question": "Từ tiếng Anh nào có nghĩa là “những ổ khóa”?",
+        "options": [
+          "milk",
+          "ink",
+          "locks",
+          "bell"
+        ],
+        "correct": 2,
+        "explanation": "“những ổ khóa” là “locks”."
+      },
+      {
+        "id": "anh1-u9-p4-ex3",
+        "type": "mcq",
+        "question": "Chọn nghĩa đúng của từ “mops”:",
+        "options": [
+          "cái cặp / túi",
+          "bạn Bill",
+          "bánh ngọt",
+          "những cây lau nhà"
+        ],
+        "correct": 3,
+        "explanation": "mops: những cây lau nhà."
+      },
+      {
+        "id": "anh1-u9-p4-ex4",
+        "type": "mcq",
+        "question": "Từ tiếng Anh nào có nghĩa là “những cái nồi / chậu”?",
+        "options": [
+          "pots",
+          "bell",
+          "pen",
+          "pencil"
+        ],
+        "correct": 0,
+        "explanation": "“những cái nồi / chậu” là “pots”."
+      },
+      {
+        "id": "anh1-u9-p4-ex5",
+        "type": "matching",
+        "question": "Nối từ tiếng Anh với nghĩa tiếng Việt đúng:",
+        "pairs": [
+          {
+            "left": "clocks",
+            "right": "những cái đồng hồ"
+          },
+          {
+            "left": "locks",
+            "right": "những ổ khóa"
+          },
+          {
+            "left": "mops",
+            "right": "những cây lau nhà"
+          },
+          {
+            "left": "pots",
+            "right": "những cái nồi / chậu"
+          }
+        ],
+        "explanation": "Ôn tập lại cặp từ sai (nếu có) ở Part 1."
+      },
+      {
+        "id": "anh1-u9-p4-ex6",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Chọn/kéo từ đúng vào từng câu ngắn:",
+        "sentences": [
+          "Tick-tock go the {0}.",
+          "Use keys with the {0}.",
+          "Clean the floor with {0}.",
+          "Cook soup in the {0}."
+        ],
+        "blanks": [
+          "clocks",
+          "locks",
+          "mops",
+          "pots"
+        ],
+        "explanation": "Từ điền lần lượt là: clocks, locks, mops, pots."
+      },
+      {
+        "id": "anh1-u9-p4-ex7",
+        "type": "sa",
+        "question_text": "Viết lại từ tiếng Anh có nghĩa là “những cái đồng hồ” (gợi ý chữ cái đầu: c...):",
+        "correct": "clocks",
+        "explanation": "Đáp án đúng là “clocks” (những cái đồng hồ)."
+      },
+      {
+        "id": "anh1-u9-p4-ex8",
+        "type": "sa",
+        "question_text": "Viết lại từ tiếng Anh có nghĩa là “những ổ khóa” (gợi ý chữ cái đầu: l...):",
+        "correct": "locks",
+        "explanation": "Đáp án đúng là “locks” (những ổ khóa)."
+      }
+    ]
+  }
+}

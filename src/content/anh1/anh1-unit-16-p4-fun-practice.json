@@ -1,0 +1,185 @@
+{
+  "id": "anh1-unit-16-p4",
+  "name": "Part 4: Fun Practice & Mini-Check — At home",
+  "content": {
+    "theory": {
+      "title": "Ôn tập nhanh & Trò chơi — Unit 16: At home",
+      "sections": [
+        {
+          "heading": "1. Tóm tắt nhanh Unit 16: At home",
+          "content": "<p><strong>Chữ cái &amp; Âm Phonics:</strong> Ww — /w/</p><p class='font-bold mt-3'>Từ vựng cần nhớ:</p><ul class='list-disc pl-6 space-y-1'><li><strong>washing</strong> /ˈwɒʃɪŋ/ — đang rửa / giặt</li><li><strong>water</strong> /ˈwɔːtə(r)/ — nước</li><li><strong>Wendy</strong> /ˈwendi/ — bạn Wendy</li><li><strong>window</strong> /ˈwɪndəʊ/ — cửa sổ</li><li><strong>wall</strong> /wɔːl/ — bức tường</li></ul><p class='font-bold mt-3'>Mẫu câu cần nhớ:</p><ul class='list-disc pl-6 space-y-1'><li><strong>How many windows can you see?</strong> → <em>How many windows can you see?</em> (Hỏi nhìn thấy bao nhiêu cửa sổ.)</li><li><strong>I can see six.</strong> → <em>I can see six.</em> (Trả lời số lượng mình thấy.)</li><li><strong>She&#x27;s washing the cup.</strong> → <em>She&#x27;s washing the cup.</em> (Nói ai đó đang rửa đồ.)</li></ul>"
+        },
+        {
+          "heading": "2. Trò chơi tự luyện cùng phụ huynh",
+          "content": "<div class='bg-emerald-50 dark:bg-emerald-900/20 border-l-4 border-emerald-500 p-5 rounded-xl'><p class='text-gray-800 dark:text-gray-200'>Bé đi quanh nhà đếm cửa sổ và nói &#x27;How many windows can you see? — I can see ...!&#x27; và phụ bố mẹ rửa cốc bằng nước sạch.</p></div>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề, âm chữ cái (Phonics) và mẫu câu của <strong>Global Success 1, Unit 16</strong> (At home). Hội thoại, bài vè (Chant), câu ví dụ và bài tập được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý học cùng phụ huynh: Bấm nút loa 🔊 để bé nghe và nhắc lại chậm rãi theo giọng đọc trình duyệt, sau đó lưu từ vựng vào Sổ từ SRS bằng nút ★ để ôn tập hằng ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Ghép từ & Điền từ vui",
+    "exercises_heading": "Kiểm tra nhanh cuối Unit",
+    "practice": [
+      {
+        "id": "anh1-u16-p4-m1",
+        "type": "matching",
+        "question": "Ghép nhanh từ vựng Unit 16 với nghĩa tiếng Việt:",
+        "pairs": [
+          {
+            "left": "washing",
+            "right": "đang rửa / giặt"
+          },
+          {
+            "left": "water",
+            "right": "nước"
+          },
+          {
+            "left": "Wendy",
+            "right": "bạn Wendy"
+          },
+          {
+            "left": "window",
+            "right": "cửa sổ"
+          },
+          {
+            "left": "wall",
+            "right": "bức tường"
+          }
+        ],
+        "explanation": "Tuyệt vời! Bé đã nhớ đủ từ vựng của cả bài học."
+      },
+      {
+        "id": "anh1-u16-p4-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Chọn từ thích hợp điền vào chỗ trống:",
+        "sentences": [
+          "She is {0} the blue cup.",
+          "Drink fresh {0} every day.",
+          "Wave hello to {0}.",
+          "Look out of the {0}."
+        ],
+        "blanks": [
+          "washing",
+          "water",
+          "Wendy",
+          "window"
+        ],
+        "explanation": "Đáp án: washing, water, Wendy, window."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh1-u16-p4-ex1",
+        "type": "mcq",
+        "question": "Chọn nghĩa đúng của từ “washing”:",
+        "options": [
+          "đang rửa / giặt",
+          "con khỉ",
+          "mẹ",
+          "con chuột"
+        ],
+        "correct": 0,
+        "explanation": "washing: đang rửa / giặt."
+      },
+      {
+        "id": "anh1-u16-p4-ex2",
+        "type": "mcq",
+        "question": "Từ tiếng Anh nào có nghĩa là “nước”?",
+        "options": [
+          "cake",
+          "water",
+          "car",
+          "cat"
+        ],
+        "correct": 1,
+        "explanation": "“nước” là “water”."
+      },
+      {
+        "id": "anh1-u16-p4-ex3",
+        "type": "mcq",
+        "question": "Chọn nghĩa đúng của từ “Wendy”:",
+        "options": [
+          "con chuột",
+          "xe buýt",
+          "bạn Wendy",
+          "đang chạy"
+        ],
+        "correct": 2,
+        "explanation": "Wendy: bạn Wendy."
+      },
+      {
+        "id": "anh1-u16-p4-ex4",
+        "type": "mcq",
+        "question": "Từ tiếng Anh nào có nghĩa là “cửa sổ”?",
+        "options": [
+          "cat",
+          "cup",
+          "cap",
+          "window"
+        ],
+        "correct": 3,
+        "explanation": "“cửa sổ” là “window”."
+      },
+      {
+        "id": "anh1-u16-p4-ex5",
+        "type": "matching",
+        "question": "Nối từ tiếng Anh với nghĩa tiếng Việt đúng:",
+        "pairs": [
+          {
+            "left": "washing",
+            "right": "đang rửa / giặt"
+          },
+          {
+            "left": "water",
+            "right": "nước"
+          },
+          {
+            "left": "Wendy",
+            "right": "bạn Wendy"
+          },
+          {
+            "left": "window",
+            "right": "cửa sổ"
+          }
+        ],
+        "explanation": "Ôn tập lại cặp từ sai (nếu có) ở Part 1."
+      },
+      {
+        "id": "anh1-u16-p4-ex6",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Chọn/kéo từ đúng vào từng câu ngắn:",
+        "sentences": [
+          "She is {0} the blue cup.",
+          "Drink fresh {0} every day.",
+          "Wave hello to {0}.",
+          "Look out of the {0}."
+        ],
+        "blanks": [
+          "washing",
+          "water",
+          "Wendy",
+          "window"
+        ],
+        "explanation": "Từ điền lần lượt là: washing, water, Wendy, window."
+      },
+      {
+        "id": "anh1-u16-p4-ex7",
+        "type": "sa",
+        "question_text": "Viết lại từ tiếng Anh có nghĩa là “đang rửa / giặt” (gợi ý chữ cái đầu: w...):",
+        "correct": "washing",
+        "explanation": "Đáp án đúng là “washing” (đang rửa / giặt)."
+      },
+      {
+        "id": "anh1-u16-p4-ex8",
+        "type": "sa",
+        "question_text": "Viết lại từ tiếng Anh có nghĩa là “nước” (gợi ý chữ cái đầu: w...):",
+        "correct": "water",
+        "explanation": "Đáp án đúng là “water” (nước)."
+      }
+    ]
+  }
+}

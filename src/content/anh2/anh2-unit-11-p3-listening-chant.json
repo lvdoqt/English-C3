@@ -1,0 +1,182 @@
+{
+  "id": "anh2-unit-11-p3",
+  "name": "Part 3: Listening & Chant — In the playground",
+  "content": {
+    "theory": {
+      "title": "Nghe hiểu & Bài vè (Chant) — Unit 11: In the playground",
+      "sections": [
+        {
+          "heading": "1. Chant — Bài vè nhịp điệu Unit 11",
+          "content": "<div class='bg-amber-50 dark:bg-amber-900/20 border-l-4 border-amber-500 p-5 rounded-xl'><div class='whitespace-pre-line text-base font-medium leading-relaxed text-amber-950 dark:text-amber-100'>I, i, sliding! Up and down!\nI, i, riding! Round and round!\nI, i, driving! Beep, beep, go!\nThey&#x27;re sliding, he&#x27;s riding!\nIn the playground we all play,\nLaughing in the sun all day!</div></div>"
+        },
+        {
+          "heading": "2. Listening Script — Câu luyện nghe ngắn",
+          "content": "<ol class='list-decimal pl-6 space-y-2'><li>The children are in the playground.</li><li>They&#x27;re sliding together.</li><li>He&#x27;s riding a green bike.</li><li>She&#x27;s driving a small red car.</li></ol>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề, âm chữ cái (Phonics) và mẫu câu của <strong>Global Success 2, Unit 11</strong> (In the playground). Hội thoại, bài vè (Chant), câu ví dụ và bài tập được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý học cùng phụ huynh: Bấm nút loa 🔊 để bé nghe và nhắc lại chậm rãi theo giọng đọc trình duyệt, sau đó lưu từ vựng vào Sổ từ SRS bằng nút ★ để ôn tập hằng ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Đọc Chant & Nghe chọn từ",
+    "exercises_heading": "Bài tập Nghe & Nhịp điệu",
+    "practice": [
+      {
+        "id": "anh2-u11-p3-read1",
+        "type": "reading",
+        "title": "Chant Unit 11: In the playground",
+        "text": "I, i, sliding! Up and down!\nI, i, riding! Round and round!\nI, i, driving! Beep, beep, go!\nThey're sliding, he's riding!\nIn the playground we all play,\nLaughing in the sun all day!"
+      },
+      {
+        "id": "anh2-u11-p3-au1",
+        "type": "audio",
+        "question": "Bấm loa nghe kỹ và chọn đúng từ bạn nghe được (câu 1):",
+        "term": "driving",
+        "options": [
+          "sea",
+          "sun",
+          "shell",
+          "driving"
+        ],
+        "correct": 3,
+        "explanation": "Từ đúng là “driving” (đang lái xe)."
+      },
+      {
+        "id": "anh2-u11-p3-au2",
+        "type": "audio",
+        "question": "Bấm loa nghe kỹ và chọn đúng từ bạn nghe được (câu 2):",
+        "term": "riding",
+        "options": [
+          "riding",
+          "sun",
+          "shell",
+          "rainbow"
+        ],
+        "correct": 0,
+        "explanation": "Từ đúng là “riding” (đang đạp / cưỡi)."
+      },
+      {
+        "id": "anh2-u11-p3-au3",
+        "type": "audio",
+        "question": "Bấm loa nghe kỹ và chọn đúng từ bạn nghe được (câu 3):",
+        "term": "sliding",
+        "options": [
+          "shell",
+          "sliding",
+          "rainbow",
+          "river"
+        ],
+        "correct": 1,
+        "explanation": "Từ đúng là “sliding” (đang trượt cầu trượt)."
+      },
+      {
+        "id": "anh2-u11-p3-m1",
+        "type": "matching",
+        "question": "Ghép từ trong bài Chant với nghĩa tiếng Việt:",
+        "pairs": [
+          {
+            "left": "driving",
+            "right": "đang lái xe"
+          },
+          {
+            "left": "riding",
+            "right": "đang đạp / cưỡi"
+          },
+          {
+            "left": "sliding",
+            "right": "đang trượt cầu trượt"
+          },
+          {
+            "left": "playground",
+            "right": "sân chơi"
+          }
+        ],
+        "explanation": "Ôn lại từ vựng ngay sau khi nghe Chant sẽ giúp bé nhớ lâu hơn."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh2-u11-p3-ex1",
+        "type": "mcq",
+        "question": "Trong câu nghe số 1 (“The children are in the ______.”), từ nào phù hợp nhất?",
+        "options": [
+          "playground",
+          "shoes",
+          "shorts",
+          "shop"
+        ],
+        "correct": 0,
+        "explanation": "Câu đầy đủ trong bài nghe là: “The children are in the playground.”."
+      },
+      {
+        "id": "anh2-u11-p3-ex2",
+        "type": "mcq",
+        "question": "Trong câu nghe số 2 (“They're ______ together.”), từ nào phù hợp nhất?",
+        "options": [
+          "shorts",
+          "sliding",
+          "shop",
+          "shelf"
+        ],
+        "correct": 1,
+        "explanation": "Câu đầy đủ trong bài nghe là: “They're sliding together.”."
+      },
+      {
+        "id": "anh2-u11-p3-ex3",
+        "type": "mcq",
+        "question": "Trong câu nghe số 3 (“He's ______ a green bike.”), từ nào phù hợp nhất?",
+        "options": [
+          "shop",
+          "shelf",
+          "riding",
+          "blanket"
+        ],
+        "correct": 2,
+        "explanation": "Câu đầy đủ trong bài nghe là: “He's riding a green bike.”."
+      },
+      {
+        "id": "anh2-u11-p3-ex4",
+        "type": "mcq",
+        "question": "Chủ đề của bài Chant ở Unit 11 là gì?",
+        "options": [
+          "In the maths class",
+          "At home",
+          "In the clothes shop",
+          "In the playground"
+        ],
+        "correct": 3,
+        "explanation": "Unit 11 có chủ đề: In the playground (Ở sân chơi)."
+      },
+      {
+        "id": "anh2-u11-p3-ex5",
+        "type": "mcq",
+        "question": "Âm Phonics trọng tâm trong bài Chant của Unit 11 (chữ Ii) là âm nào?",
+        "options": [
+          "/aɪ/",
+          "/n/",
+          "/ə(r)/",
+          "/ʃ/"
+        ],
+        "correct": 0,
+        "explanation": "Chữ Ii trong Unit 11 luyện âm /aɪ/."
+      },
+      {
+        "id": "anh2-u11-p3-ex6",
+        "type": "msq",
+        "question_text": "Chọn Đúng hoặc Sai: Những từ sau có thuộc bài học Unit 11 (In the playground) không?",
+        "options": [
+          "driving",
+          "sea",
+          "riding",
+          "rainbow"
+        ],
+        "correct": [
+          0,
+          2
+        ],
+        "explanation": "Đúng: driving, riding. Sai: sea, rainbow."
+      }
+    ]
+  }
+}

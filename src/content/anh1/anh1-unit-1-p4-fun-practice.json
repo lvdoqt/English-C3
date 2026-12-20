@@ -1,0 +1,185 @@
+{
+  "id": "anh1-unit-1-p4",
+  "name": "Part 4: Fun Practice & Mini-Check — In the school playground",
+  "content": {
+    "theory": {
+      "title": "Ôn tập nhanh & Trò chơi — Unit 1: In the school playground",
+      "sections": [
+        {
+          "heading": "1. Tóm tắt nhanh Unit 1: In the school playground",
+          "content": "<p><strong>Chữ cái &amp; Âm Phonics:</strong> Bb — /b/</p><p class='font-bold mt-3'>Từ vựng cần nhớ:</p><ul class='list-disc pl-6 space-y-1'><li><strong>ball</strong> /bɔːl/ — quả bóng</li><li><strong>bike</strong> /baɪk/ — xe đạp</li><li><strong>book</strong> /bʊk/ — quyển sách</li><li><strong>bag</strong> /bæɡ/ — cái cặp / túi</li><li><strong>Bill</strong> /bɪl/ — bạn Bill</li></ul><p class='font-bold mt-3'>Mẫu câu cần nhớ:</p><ul class='list-disc pl-6 space-y-1'><li><strong>Hi, I&#x27;m [name].</strong> → <em>Hi, I&#x27;m Bill.</em> (Chào hỏi và giới thiệu tên của mình.)</li><li><strong>Bye, [name].</strong> → <em>Bye, Ba.</em> (Chào tạm biệt bạn bè.)</li><li><strong>I have a [thing].</strong> → <em>I have a ball.</em> (Nói mình đang có đồ vật gì.)</li></ul>"
+        },
+        {
+          "heading": "2. Trò chơi tự luyện cùng phụ huynh",
+          "content": "<div class='bg-emerald-50 dark:bg-emerald-900/20 border-l-4 border-emerald-500 p-5 rounded-xl'><p class='text-gray-800 dark:text-gray-200'>Bố mẹ gọi tên một từ bắt đầu bằng chữ Bb (ball, bike, book, bag), bé chạm nhanh vào đồ vật đó hoặc giả vờ động tác tương ứng và đọc to &#x27;I have a ...!&#x27;</p></div>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề, âm chữ cái (Phonics) và mẫu câu của <strong>Global Success 1, Unit 1</strong> (In the school playground). Hội thoại, bài vè (Chant), câu ví dụ và bài tập được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý học cùng phụ huynh: Bấm nút loa 🔊 để bé nghe và nhắc lại chậm rãi theo giọng đọc trình duyệt, sau đó lưu từ vựng vào Sổ từ SRS bằng nút ★ để ôn tập hằng ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Ghép từ & Điền từ vui",
+    "exercises_heading": "Kiểm tra nhanh cuối Unit",
+    "practice": [
+      {
+        "id": "anh1-u1-p4-m1",
+        "type": "matching",
+        "question": "Ghép nhanh từ vựng Unit 1 với nghĩa tiếng Việt:",
+        "pairs": [
+          {
+            "left": "ball",
+            "right": "quả bóng"
+          },
+          {
+            "left": "bike",
+            "right": "xe đạp"
+          },
+          {
+            "left": "book",
+            "right": "quyển sách"
+          },
+          {
+            "left": "bag",
+            "right": "cái cặp / túi"
+          },
+          {
+            "left": "Bill",
+            "right": "bạn Bill"
+          }
+        ],
+        "explanation": "Tuyệt vời! Bé đã nhớ đủ từ vựng của cả bài học."
+      },
+      {
+        "id": "anh1-u1-p4-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Chọn từ thích hợp điền vào chỗ trống:",
+        "sentences": [
+          "Hi, I'm {0}.",
+          "I have a red {0}.",
+          "Ride the blue {0}.",
+          "Read a {0} with me."
+        ],
+        "blanks": [
+          "Bill",
+          "ball",
+          "bike",
+          "book"
+        ],
+        "explanation": "Đáp án: Bill, ball, bike, book."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh1-u1-p4-ex1",
+        "type": "mcq",
+        "question": "Chọn nghĩa đúng của từ “ball”:",
+        "options": [
+          "con vịt",
+          "quả bóng",
+          "búp bê",
+          "thịt gà"
+        ],
+        "correct": 1,
+        "explanation": "ball: quả bóng."
+      },
+      {
+        "id": "anh1-u1-p4-ex2",
+        "type": "mcq",
+        "question": "Từ tiếng Anh nào có nghĩa là “xe đạp”?",
+        "options": [
+          "fish",
+          "milk",
+          "bike",
+          "ink"
+        ],
+        "correct": 2,
+        "explanation": "“xe đạp” là “bike”."
+      },
+      {
+        "id": "anh1-u1-p4-ex3",
+        "type": "mcq",
+        "question": "Chọn nghĩa đúng của từ “book”:",
+        "options": [
+          "thịt gà",
+          "khoai tây chiên",
+          "cá / món cá",
+          "quyển sách"
+        ],
+        "correct": 3,
+        "explanation": "book: quyển sách."
+      },
+      {
+        "id": "anh1-u1-p4-ex4",
+        "type": "mcq",
+        "question": "Từ tiếng Anh nào có nghĩa là “cái cặp / túi”?",
+        "options": [
+          "bag",
+          "ink",
+          "bell",
+          "pen"
+        ],
+        "correct": 0,
+        "explanation": "“cái cặp / túi” là “bag”."
+      },
+      {
+        "id": "anh1-u1-p4-ex5",
+        "type": "matching",
+        "question": "Nối từ tiếng Anh với nghĩa tiếng Việt đúng:",
+        "pairs": [
+          {
+            "left": "ball",
+            "right": "quả bóng"
+          },
+          {
+            "left": "bike",
+            "right": "xe đạp"
+          },
+          {
+            "left": "book",
+            "right": "quyển sách"
+          },
+          {
+            "left": "bag",
+            "right": "cái cặp / túi"
+          }
+        ],
+        "explanation": "Ôn tập lại cặp từ sai (nếu có) ở Part 1."
+      },
+      {
+        "id": "anh1-u1-p4-ex6",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Chọn/kéo từ đúng vào từng câu ngắn:",
+        "sentences": [
+          "Hi, I'm {0}.",
+          "I have a red {0}.",
+          "Ride the blue {0}.",
+          "Read a {0} with me."
+        ],
+        "blanks": [
+          "Bill",
+          "ball",
+          "bike",
+          "book"
+        ],
+        "explanation": "Từ điền lần lượt là: Bill, ball, bike, book."
+      },
+      {
+        "id": "anh1-u1-p4-ex7",
+        "type": "sa",
+        "question_text": "Viết lại từ tiếng Anh có nghĩa là “quả bóng” (gợi ý chữ cái đầu: b...):",
+        "correct": "ball",
+        "explanation": "Đáp án đúng là “ball” (quả bóng)."
+      },
+      {
+        "id": "anh1-u1-p4-ex8",
+        "type": "sa",
+        "question_text": "Viết lại từ tiếng Anh có nghĩa là “xe đạp” (gợi ý chữ cái đầu: b...):",
+        "correct": "bike",
+        "explanation": "Đáp án đúng là “bike” (xe đạp)."
+      }
+    ]
+  }
+}

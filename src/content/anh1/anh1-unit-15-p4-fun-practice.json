@@ -1,0 +1,185 @@
+{
+  "id": "anh1-unit-15-p4",
+  "name": "Part 4: Fun Practice & Mini-Check — At the football match",
+  "content": {
+    "theory": {
+      "title": "Ôn tập nhanh & Trò chơi — Unit 15: At the football match",
+      "sections": [
+        {
+          "heading": "1. Tóm tắt nhanh Unit 15: At the football match",
+          "content": "<p><strong>Chữ cái &amp; Âm Phonics:</strong> Ff — /f/</p><p class='font-bold mt-3'>Từ vựng cần nhớ:</p><ul class='list-disc pl-6 space-y-1'><li><strong>face</strong> /feɪs/ — khuôn mặt</li><li><strong>father</strong> /ˈfɑːðə(r)/ — bố / ba</li><li><strong>foot</strong> /fʊt/ — bàn chân</li><li><strong>football</strong> /ˈfʊtbɔːl/ — bóng đá / quả bóng</li><li><strong>fan</strong> /fæn/ — người hâm mộ / cái quạt</li></ul><p class='font-bold mt-3'>Mẫu câu cần nhớ:</p><ul class='list-disc pl-6 space-y-1'><li><strong>Point to your [body part].</strong> → <em>Point to your face.</em> (Hướng dẫn chỉ vào bộ phận cơ thể.)</li><li><strong>Point to your foot.</strong> → <em>Point to your foot.</em> (Chỉ vào bàn chân.)</li><li><strong>My father plays football.</strong> → <em>My father plays football.</em> (Nói về bố của mình.)</li></ul>"
+        },
+        {
+          "heading": "2. Trò chơi tự luyện cùng phụ huynh",
+          "content": "<div class='bg-emerald-50 dark:bg-emerald-900/20 border-l-4 border-emerald-500 p-5 rounded-xl'><p class='text-gray-800 dark:text-gray-200'>Bố và bé đứng đối diện nhau, luân phiên nói &#x27;Point to your face!&#x27; / &#x27;Point to your foot!&#x27; rồi cùng cười vui vẻ.</p></div>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề, âm chữ cái (Phonics) và mẫu câu của <strong>Global Success 1, Unit 15</strong> (At the football match). Hội thoại, bài vè (Chant), câu ví dụ và bài tập được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý học cùng phụ huynh: Bấm nút loa 🔊 để bé nghe và nhắc lại chậm rãi theo giọng đọc trình duyệt, sau đó lưu từ vựng vào Sổ từ SRS bằng nút ★ để ôn tập hằng ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Ghép từ & Điền từ vui",
+    "exercises_heading": "Kiểm tra nhanh cuối Unit",
+    "practice": [
+      {
+        "id": "anh1-u15-p4-m1",
+        "type": "matching",
+        "question": "Ghép nhanh từ vựng Unit 15 với nghĩa tiếng Việt:",
+        "pairs": [
+          {
+            "left": "face",
+            "right": "khuôn mặt"
+          },
+          {
+            "left": "father",
+            "right": "bố / ba"
+          },
+          {
+            "left": "foot",
+            "right": "bàn chân"
+          },
+          {
+            "left": "football",
+            "right": "bóng đá / quả bóng"
+          },
+          {
+            "left": "fan",
+            "right": "người hâm mộ / cái quạt"
+          }
+        ],
+        "explanation": "Tuyệt vời! Bé đã nhớ đủ từ vựng của cả bài học."
+      },
+      {
+        "id": "anh1-u15-p4-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Chọn từ thích hợp điền vào chỗ trống:",
+        "sentences": [
+          "Wash your {0} in the morning.",
+          "My {0} likes sports.",
+          "Kick with your right {0}.",
+          "Let's play {0} today."
+        ],
+        "blanks": [
+          "face",
+          "father",
+          "foot",
+          "football"
+        ],
+        "explanation": "Đáp án: face, father, foot, football."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh1-u15-p4-ex1",
+        "type": "mcq",
+        "question": "Chọn nghĩa đúng của từ “face”:",
+        "options": [
+          "bút chì",
+          "màu đỏ",
+          "khu vườn",
+          "khuôn mặt"
+        ],
+        "correct": 3,
+        "explanation": "face: khuôn mặt."
+      },
+      {
+        "id": "anh1-u15-p4-ex2",
+        "type": "mcq",
+        "question": "Từ tiếng Anh nào có nghĩa là “bố / ba”?",
+        "options": [
+          "father",
+          "teddy bear",
+          "tiger",
+          "top"
+        ],
+        "correct": 0,
+        "explanation": "“bố / ba” là “father”."
+      },
+      {
+        "id": "anh1-u15-p4-ex3",
+        "type": "mcq",
+        "question": "Chọn nghĩa đúng của từ “foot”:",
+        "options": [
+          "khu vườn",
+          "bàn chân",
+          "cái cổng",
+          "bé gái"
+        ],
+        "correct": 1,
+        "explanation": "foot: bàn chân."
+      },
+      {
+        "id": "anh1-u15-p4-ex4",
+        "type": "mcq",
+        "question": "Từ tiếng Anh nào có nghĩa là “bóng đá / quả bóng”?",
+        "options": [
+          "top",
+          "turtle",
+          "football",
+          "toy"
+        ],
+        "correct": 2,
+        "explanation": "“bóng đá / quả bóng” là “football”."
+      },
+      {
+        "id": "anh1-u15-p4-ex5",
+        "type": "matching",
+        "question": "Nối từ tiếng Anh với nghĩa tiếng Việt đúng:",
+        "pairs": [
+          {
+            "left": "face",
+            "right": "khuôn mặt"
+          },
+          {
+            "left": "father",
+            "right": "bố / ba"
+          },
+          {
+            "left": "foot",
+            "right": "bàn chân"
+          },
+          {
+            "left": "football",
+            "right": "bóng đá / quả bóng"
+          }
+        ],
+        "explanation": "Ôn tập lại cặp từ sai (nếu có) ở Part 1."
+      },
+      {
+        "id": "anh1-u15-p4-ex6",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Chọn/kéo từ đúng vào từng câu ngắn:",
+        "sentences": [
+          "Wash your {0} in the morning.",
+          "My {0} likes sports.",
+          "Kick with your right {0}.",
+          "Let's play {0} today."
+        ],
+        "blanks": [
+          "face",
+          "father",
+          "foot",
+          "football"
+        ],
+        "explanation": "Từ điền lần lượt là: face, father, foot, football."
+      },
+      {
+        "id": "anh1-u15-p4-ex7",
+        "type": "sa",
+        "question_text": "Viết lại từ tiếng Anh có nghĩa là “khuôn mặt” (gợi ý chữ cái đầu: f...):",
+        "correct": "face",
+        "explanation": "Đáp án đúng là “face” (khuôn mặt)."
+      },
+      {
+        "id": "anh1-u15-p4-ex8",
+        "type": "sa",
+        "question_text": "Viết lại từ tiếng Anh có nghĩa là “bố / ba” (gợi ý chữ cái đầu: f...):",
+        "correct": "father",
+        "explanation": "Đáp án đúng là “father” (bố / ba)."
+      }
+    ]
+  }
+}

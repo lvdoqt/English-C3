@@ -1,0 +1,185 @@
+{
+  "id": "anh2-unit-4-p4",
+  "name": "Part 4: Fun Practice & Mini-Check — In the countryside",
+  "content": {
+    "theory": {
+      "title": "Ôn tập nhanh & Trò chơi — Unit 4: In the countryside",
+      "sections": [
+        {
+          "heading": "1. Tóm tắt nhanh Unit 4: In the countryside",
+          "content": "<p><strong>Chữ cái &amp; Âm Phonics:</strong> Rr — /r/</p><p class='font-bold mt-3'>Từ vựng cần nhớ:</p><ul class='list-disc pl-6 space-y-1'><li><strong>rainbow</strong> /ˈreɪnbəʊ/ — cầu vồng</li><li><strong>river</strong> /ˈrɪvə(r)/ — dòng sông</li><li><strong>road</strong> /rəʊd/ — con đường</li><li><strong>countryside</strong> /ˈkʌntrisaɪd/ — miền quê</li><li><strong>red</strong> /red/ — màu đỏ</li></ul><p class='font-bold mt-3'>Mẫu câu cần nhớ:</p><ul class='list-disc pl-6 space-y-1'><li><strong>What can you see?</strong> → <em>What can you see?</em> (Hỏi bạn nhìn thấy gì.)</li><li><strong>I can see a river.</strong> → <em>I can see a river.</em> (Trả lời thứ mình nhìn thấy.)</li><li><strong>I can see a rainbow.</strong> → <em>I can see a rainbow.</em> (Khoe mình thấy cầu vồng.)</li></ul>"
+        },
+        {
+          "heading": "2. Trò chơi tự luyện cùng phụ huynh",
+          "content": "<div class='bg-emerald-50 dark:bg-emerald-900/20 border-l-4 border-emerald-500 p-5 rounded-xl'><p class='text-gray-800 dark:text-gray-200'>Bé vẽ một bức tranh miền quê có cầu vồng, dòng sông và con đường, rồi trả lời câu hỏi &#x27;What can you see?&#x27; của bố mẹ.</p></div>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề, âm chữ cái (Phonics) và mẫu câu của <strong>Global Success 2, Unit 4</strong> (In the countryside). Hội thoại, bài vè (Chant), câu ví dụ và bài tập được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý học cùng phụ huynh: Bấm nút loa 🔊 để bé nghe và nhắc lại chậm rãi theo giọng đọc trình duyệt, sau đó lưu từ vựng vào Sổ từ SRS bằng nút ★ để ôn tập hằng ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Ghép từ & Điền từ vui",
+    "exercises_heading": "Kiểm tra nhanh cuối Unit",
+    "practice": [
+      {
+        "id": "anh2-u4-p4-m1",
+        "type": "matching",
+        "question": "Ghép nhanh từ vựng Unit 4 với nghĩa tiếng Việt:",
+        "pairs": [
+          {
+            "left": "rainbow",
+            "right": "cầu vồng"
+          },
+          {
+            "left": "river",
+            "right": "dòng sông"
+          },
+          {
+            "left": "road",
+            "right": "con đường"
+          },
+          {
+            "left": "countryside",
+            "right": "miền quê"
+          },
+          {
+            "left": "red",
+            "right": "màu đỏ"
+          }
+        ],
+        "explanation": "Tuyệt vời! Bé đã nhớ đủ từ vựng của cả bài học."
+      },
+      {
+        "id": "anh2-u4-p4-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Chọn từ thích hợp điền vào chỗ trống:",
+        "sentences": [
+          "Look at the colorful {0}.",
+          "Boats sail on the {0}.",
+          "Cars drive on the {0}.",
+          "It is quiet in the {0}."
+        ],
+        "blanks": [
+          "rainbow",
+          "river",
+          "road",
+          "countryside"
+        ],
+        "explanation": "Đáp án: rainbow, river, road, countryside."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh2-u4-p4-ex1",
+        "type": "mcq",
+        "question": "Chọn nghĩa đúng của từ “rainbow”:",
+        "options": [
+          "cầu vồng",
+          "đôi giày",
+          "quần đùi / quần soóc",
+          "cái kệ"
+        ],
+        "correct": 0,
+        "explanation": "rainbow: cầu vồng."
+      },
+      {
+        "id": "anh2-u4-p4-ex2",
+        "type": "mcq",
+        "question": "Từ tiếng Anh nào có nghĩa là “dòng sông”?",
+        "options": [
+          "pizza",
+          "river",
+          "popcorn",
+          "party"
+        ],
+        "correct": 1,
+        "explanation": "“dòng sông” là “river”."
+      },
+      {
+        "id": "anh2-u4-p4-ex3",
+        "type": "mcq",
+        "question": "Chọn nghĩa đúng của từ “road”:",
+        "options": [
+          "cái kệ",
+          "cái chăn",
+          "con đường",
+          "cái ấm pha trà"
+        ],
+        "correct": 2,
+        "explanation": "road: con đường."
+      },
+      {
+        "id": "anh2-u4-p4-ex4",
+        "type": "mcq",
+        "question": "Từ tiếng Anh nào có nghĩa là “miền quê”?",
+        "options": [
+          "party",
+          "plate",
+          "bike",
+          "countryside"
+        ],
+        "correct": 3,
+        "explanation": "“miền quê” là “countryside”."
+      },
+      {
+        "id": "anh2-u4-p4-ex5",
+        "type": "matching",
+        "question": "Nối từ tiếng Anh với nghĩa tiếng Việt đúng:",
+        "pairs": [
+          {
+            "left": "rainbow",
+            "right": "cầu vồng"
+          },
+          {
+            "left": "river",
+            "right": "dòng sông"
+          },
+          {
+            "left": "road",
+            "right": "con đường"
+          },
+          {
+            "left": "countryside",
+            "right": "miền quê"
+          }
+        ],
+        "explanation": "Ôn tập lại cặp từ sai (nếu có) ở Part 1."
+      },
+      {
+        "id": "anh2-u4-p4-ex6",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Chọn/kéo từ đúng vào từng câu ngắn:",
+        "sentences": [
+          "Look at the colorful {0}.",
+          "Boats sail on the {0}.",
+          "Cars drive on the {0}.",
+          "It is quiet in the {0}."
+        ],
+        "blanks": [
+          "rainbow",
+          "river",
+          "road",
+          "countryside"
+        ],
+        "explanation": "Từ điền lần lượt là: rainbow, river, road, countryside."
+      },
+      {
+        "id": "anh2-u4-p4-ex7",
+        "type": "sa",
+        "question_text": "Viết lại từ tiếng Anh có nghĩa là “cầu vồng” (gợi ý chữ cái đầu: r...):",
+        "correct": "rainbow",
+        "explanation": "Đáp án đúng là “rainbow” (cầu vồng)."
+      },
+      {
+        "id": "anh2-u4-p4-ex8",
+        "type": "sa",
+        "question_text": "Viết lại từ tiếng Anh có nghĩa là “dòng sông” (gợi ý chữ cái đầu: r...):",
+        "correct": "river",
+        "explanation": "Đáp án đúng là “river” (dòng sông)."
+      }
+    ]
+  }
+}

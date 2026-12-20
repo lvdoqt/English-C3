@@ -1,0 +1,260 @@
+{
+  "subject": "Tiếng Anh 2",
+  "subject_id": 48,
+  "lessons": [
+    {
+      "id": "anh2-review-4",
+      "name": "Review 4 (Units 13 - 16)",
+      "slug": "review-4-units-13-16",
+      "chapter": "Review 4",
+      "chapter_id": "A2",
+      "lesson_id": 20,
+      "description": "Ôn tập chữ cái Phonics, từ vựng và mẫu câu từ Unit 13 đến Unit 16 — Tiếng Anh 2 Global Success.",
+      "duration_minutes": 25,
+      "difficulty_level": "easy",
+      "is_published": true,
+      "content": {
+        "theory": {
+          "title": "Review 4: Units 13–16 (Tiếng Anh 2)",
+          "sections": [
+            {
+              "heading": "1. Tổng hợp Phonics",
+              "content": "<ul class='list-disc pl-6 space-y-2'><li><strong>Unit 13 (In the maths class):</strong> Chữ Nn — âm /n/ (eleven, thirteen, fourteen, fifteen)</li><li><strong>Unit 14 (At home):</strong> Chữ Er — âm /ə(r)/ (brother, sister, grandmother, mother)</li><li><strong>Unit 15 (In the clothes shop):</strong> Chữ Sh — âm /ʃ/ (shirts, shoes, shorts, shop)</li><li><strong>Unit 16 (At the campsite):</strong> Chữ Tt — âm /t/ (blanket, table, teapot, tent)</li></ul>"
+            },
+            {
+              "heading": "2. Tổng hợp Từ vựng",
+              "content": "<p class='font-bold mt-3'>Unit 13: In the maths class (Trong giờ học Toán)</p><ul class='list-disc pl-6 space-y-1'><li><strong>eleven</strong> /ɪˈlevn/ — số 11</li><li><strong>thirteen</strong> /ˌθɜːˈtiːn/ — số 13</li><li><strong>fourteen</strong> /ˌfɔːˈtiːn/ — số 14</li><li><strong>fifteen</strong> /ˌfɪfˈtiːn/ — số 15</li><li><strong>twelve</strong> /twelv/ — số 12</li></ul><p class='font-bold mt-3'>Unit 14: At home (Ở nhà)</p><ul class='list-disc pl-6 space-y-1'><li><strong>brother</strong> /ˈbrʌðə(r)/ — anh / em trai</li><li><strong>sister</strong> /ˈsɪstə(r)/ — chị / em gái</li><li><strong>grandmother</strong> /ˈɡrænmʌðə(r)/ — bà nội / bà ngoại</li><li><strong>mother</strong> /ˈmʌðə(r)/ — mẹ</li><li><strong>father</strong> /ˈfɑːðə(r)/ — bố / ba</li></ul><p class='font-bold mt-3'>Unit 15: In the clothes shop (Ở cửa hàng quần áo)</p><ul class='list-disc pl-6 space-y-1'><li><strong>shirts</strong> /ʃɜːts/ — những chiếc áo sơ mi</li><li><strong>shoes</strong> /ʃuːz/ — đôi giày</li><li><strong>shorts</strong> /ʃɔːts/ — quần đùi / quần soóc</li><li><strong>shop</strong> /ʃɒp/ — cửa hàng</li><li><strong>shelf</strong> /ʃelf/ — cái kệ</li></ul><p class='font-bold mt-3'>Unit 16: At the campsite (Ở khu cắm trại)</p><ul class='list-disc pl-6 space-y-1'><li><strong>blanket</strong> /ˈblæŋkɪt/ — cái chăn</li><li><strong>table</strong> /ˈteɪbl/ — cái bàn</li><li><strong>teapot</strong> /ˈtiːpɒt/ — cái ấm pha trà</li><li><strong>tent</strong> /tent/ — cái lều</li><li><strong>tree</strong> /triː/ — cái cây</li></ul>"
+            },
+            {
+              "heading": "3. Tổng hợp Mẫu câu giao tiếp",
+              "content": "<ul class='list-disc pl-6 space-y-2'><li><strong>Unit 13:</strong> What number is it? — Hỏi đây là số mấy.</li><li><strong>Unit 14:</strong> Who&#x27;s this? — Hỏi đây là ai.</li><li><strong>Unit 15:</strong> Where are the shoes? — Hỏi vị trí đồ dùng số nhiều/theo đôi.</li><li><strong>Unit 16:</strong> The teapot is near the tent. — Nói đồ vật ở gần chỗ nào.</li></ul>"
+            },
+            {
+              "heading": "Nguồn và cách sử dụng",
+              "content": "<p>Đề ôn tập bổ trợ tự biên soạn cho <strong>Global Success 2, Units 13–16</strong>. Có thể làm trực tiếp dạng bài tập hoặc vào mục Phòng Luyện Thi (25 phút bấm giờ).</p>"
+            }
+          ]
+        },
+        "exercises": [
+          {
+            "id": "anh2-r4-ex1",
+            "type": "mcq",
+            "question": "[Unit 13] Từ “eleven” có nghĩa là gì?",
+            "options": [
+              "số 11",
+              "củ khoai mỡ / khoai lang",
+              "những con yo-yo",
+              "sữa chua"
+            ],
+            "correct": 0,
+            "explanation": "eleven: số 11."
+          },
+          {
+            "id": "anh2-r4-ex2",
+            "type": "mcq",
+            "question": "[Unit 13] Từ tiếng Anh nào có nghĩa là “số 13”?",
+            "options": [
+              "zero",
+              "driving",
+              "thirteen",
+              "riding"
+            ],
+            "correct": 2,
+            "explanation": "“số 13” là “thirteen”."
+          },
+          {
+            "id": "anh2-r4-ex3",
+            "type": "mcq",
+            "question": "[Unit 14] Từ tiếng Anh nào có nghĩa là “anh / em trai”?",
+            "options": [
+              "sliding",
+              "playground",
+              "brother",
+              "cake"
+            ],
+            "correct": 2,
+            "explanation": "“anh / em trai” là “brother”."
+          },
+          {
+            "id": "anh2-r4-ex4",
+            "type": "mcq",
+            "question": "[Unit 14] Từ “sister” có nghĩa là gì?",
+            "options": [
+              "ngon tuyệt",
+              "ngựa vằn",
+              "chị / em gái",
+              "con bò u"
+            ],
+            "correct": 2,
+            "explanation": "sister: chị / em gái."
+          },
+          {
+            "id": "anh2-r4-ex5",
+            "type": "mcq",
+            "question": "[Unit 15] Từ “shirts” có nghĩa là gì?",
+            "options": [
+              "con bò u",
+              "sở thú",
+              "những chiếc áo sơ mi",
+              "con khỉ"
+            ],
+            "correct": 2,
+            "explanation": "shirts: những chiếc áo sơ mi."
+          },
+          {
+            "id": "anh2-r4-ex6",
+            "type": "mcq",
+            "question": "[Unit 15] Từ tiếng Anh nào có nghĩa là “đôi giày”?",
+            "options": [
+              "shoes",
+              "cafe",
+              "eleven",
+              "thirteen"
+            ],
+            "correct": 0,
+            "explanation": "“đôi giày” là “shoes”."
+          },
+          {
+            "id": "anh2-r4-ex7",
+            "type": "mcq",
+            "question": "[Unit 16] Từ tiếng Anh nào có nghĩa là “cái chăn”?",
+            "options": [
+              "blanket",
+              "fourteen",
+              "fifteen",
+              "twelve"
+            ],
+            "correct": 0,
+            "explanation": "“cái chăn” là “blanket”."
+          },
+          {
+            "id": "anh2-r4-ex8",
+            "type": "mcq",
+            "question": "[Unit 16] Từ “table” có nghĩa là gì?",
+            "options": [
+              "cái bàn",
+              "đang lái xe",
+              "đang đạp / cưỡi",
+              "đang trượt cầu trượt"
+            ],
+            "correct": 0,
+            "explanation": "table: cái bàn."
+          },
+          {
+            "id": "anh2-r4-ex9",
+            "type": "mcq",
+            "question": "[Unit 13] Trong bài “In the maths class”, chữ Nn luyện âm nào?",
+            "options": [
+              "/n/",
+              "/ʃ/",
+              "/t/",
+              "/p/"
+            ],
+            "correct": 0,
+            "explanation": "Unit 13 luyện chữ Nn với âm /n/."
+          },
+          {
+            "id": "anh2-r4-ex10",
+            "type": "mcq",
+            "question": "[Unit 14] Chọn từ đúng điền vào câu: “I love my ______.” (Tớ yêu bà của tớ.)",
+            "options": [
+              "zebra",
+              "zebu",
+              "zoo",
+              "grandmother"
+            ],
+            "correct": 3,
+            "explanation": "Đáp án đúng là “grandmother”."
+          },
+          {
+            "id": "anh2-r4-ex11",
+            "type": "mcq",
+            "question": "[Unit 15] Trong bài “In the clothes shop”, chữ Sh luyện âm nào?",
+            "options": [
+              "/p/",
+              "/k/",
+              "/ʃ/",
+              "/s/"
+            ],
+            "correct": 2,
+            "explanation": "Unit 15 luyện chữ Sh với âm /ʃ/."
+          },
+          {
+            "id": "anh2-r4-ex12",
+            "type": "mcq",
+            "question": "[Unit 16] Chọn từ đúng điền vào câu: “The ______ is near the tent.” (Ấm trà ở gần cái lều.)",
+            "options": [
+              "zoo",
+              "teapot",
+              "monkey",
+              "zero"
+            ],
+            "correct": 1,
+            "explanation": "Đáp án đúng là “teapot”."
+          },
+          {
+            "id": "anh2-r4-ex13",
+            "type": "msq",
+            "question_text": "Chọn Đúng hoặc Sai: Những từ dưới đây xuất hiện trong Review 4 (Units 13–16):",
+            "options": [
+              "eleven",
+              "brother",
+              "shirts",
+              "blanket"
+            ],
+            "correct": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "explanation": "Cả 4 từ đều thuộc nhóm bài ôn tập Units 13–16."
+          },
+          {
+            "id": "anh2-r4-ex14",
+            "type": "matching",
+            "question": "Ghép mỗi từ tiêu biểu của Units 13–16 với nghĩa tiếng Việt:",
+            "pairs": [
+              {
+                "left": "eleven",
+                "right": "số 11"
+              },
+              {
+                "left": "brother",
+                "right": "anh / em trai"
+              },
+              {
+                "left": "shirts",
+                "right": "những chiếc áo sơ mi"
+              },
+              {
+                "left": "blanket",
+                "right": "cái chăn"
+              }
+            ],
+            "explanation": "Bốn từ đại diện cho 4 Unit trong bài ôn tập này."
+          },
+          {
+            "id": "anh2-r4-ex15",
+            "type": "fib",
+            "mode": "easy",
+            "question_text": "Điền từ còn thiếu cho từng câu ôn tập:",
+            "sentences": [
+              "Ten plus one is {0}.",
+              "My {0} plays football with me.",
+              "Hang the clean {0} up.",
+              "The warm {0} is in the tent."
+            ],
+            "blanks": [
+              "eleven",
+              "brother",
+              "shirts",
+              "blanket"
+            ],
+            "explanation": "Đáp án: eleven, brother, shirts, blanket."
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,260 @@
+{
+  "subject": "Tiếng Anh 2",
+  "subject_id": 48,
+  "lessons": [
+    {
+      "id": "anh2-review-3",
+      "name": "Review 3 (Units 9 - 12)",
+      "slug": "review-3-units-9-12",
+      "chapter": "Review 3",
+      "chapter_id": "A2",
+      "lesson_id": 15,
+      "description": "Ôn tập chữ cái Phonics, từ vựng và mẫu câu từ Unit 9 đến Unit 12 — Tiếng Anh 2 Global Success.",
+      "duration_minutes": 25,
+      "difficulty_level": "easy",
+      "is_published": true,
+      "content": {
+        "theory": {
+          "title": "Review 3: Units 9–12 (Tiếng Anh 2)",
+          "sections": [
+            {
+              "heading": "1. Tổng hợp Phonics",
+              "content": "<ul class='list-disc pl-6 space-y-2'><li><strong>Unit 9 (In the grocery store):</strong> Chữ Yy — âm /j/ (yams, yo-yos, yogurt, store)</li><li><strong>Unit 10 (At the zoo):</strong> Chữ Zz — âm /z/ (zebra, zebu, zoo, monkey)</li><li><strong>Unit 11 (In the playground):</strong> Chữ Ii — âm /aɪ/ (driving, riding, sliding, playground)</li><li><strong>Unit 12 (At the cafe):</strong> Chữ Aa — âm /eɪ/ (cake, grapes, table, cafe)</li></ul>"
+            },
+            {
+              "heading": "2. Tổng hợp Từ vựng",
+              "content": "<p class='font-bold mt-3'>Unit 9: In the grocery store (Trong cửa hàng tạp hóa)</p><ul class='list-disc pl-6 space-y-1'><li><strong>yams</strong> /jæmz/ — củ khoai mỡ / khoai lang</li><li><strong>yo-yos</strong> /ˈjəʊjəʊz/ — những con yo-yo</li><li><strong>yogurt</strong> /ˈjɒɡət/ — sữa chua</li><li><strong>store</strong> /stɔː(r)/ — cửa hàng</li><li><strong>yummy</strong> /ˈjʌmi/ — ngon tuyệt</li></ul><p class='font-bold mt-3'>Unit 10: At the zoo (Ở sở thú)</p><ul class='list-disc pl-6 space-y-1'><li><strong>zebra</strong> /ˈzebrə/ — ngựa vằn</li><li><strong>zebu</strong> /ˈziːbuː/ — con bò u</li><li><strong>zoo</strong> /zuː/ — sở thú</li><li><strong>monkey</strong> /ˈmʌŋki/ — con khỉ</li><li><strong>zero</strong> /ˈzɪərəʊ/ — số không</li></ul><p class='font-bold mt-3'>Unit 11: In the playground (Ở sân chơi)</p><ul class='list-disc pl-6 space-y-1'><li><strong>driving</strong> /ˈdraɪvɪŋ/ — đang lái xe</li><li><strong>riding</strong> /ˈraɪdɪŋ/ — đang đạp / cưỡi</li><li><strong>sliding</strong> /ˈslaɪdɪŋ/ — đang trượt cầu trượt</li><li><strong>playground</strong> /ˈpleɪɡraʊnd/ — sân chơi</li><li><strong>bike</strong> /baɪk/ — xe đạp</li></ul><p class='font-bold mt-3'>Unit 12: At the cafe (Ở quán cà phê)</p><ul class='list-disc pl-6 space-y-1'><li><strong>cake</strong> /keɪk/ — bánh ngọt</li><li><strong>grapes</strong> /ɡreɪps/ — những quả nho</li><li><strong>table</strong> /ˈteɪbl/ — cái bàn</li><li><strong>cafe</strong> /ˈkæfeɪ/ — quán cà phê</li><li><strong>plate</strong> /pleɪt/ — cái đĩa</li></ul>"
+            },
+            {
+              "heading": "3. Tổng hợp Mẫu câu giao tiếp",
+              "content": "<ul class='list-disc pl-6 space-y-2'><li><strong>Unit 9:</strong> What do you want? — Hỏi bạn muốn mua/ăn gì.</li><li><strong>Unit 10:</strong> Do you like the zoo? — Hỏi bạn có thích sở thú không.</li><li><strong>Unit 11:</strong> They&#x27;re sliding. — Nói nhóm bạn đang trượt cầu trượt.</li><li><strong>Unit 12:</strong> The cake is on the table. — Nói một món đồ ở trên bàn (số ít).</li></ul>"
+            },
+            {
+              "heading": "Nguồn và cách sử dụng",
+              "content": "<p>Đề ôn tập bổ trợ tự biên soạn cho <strong>Global Success 2, Units 9–12</strong>. Có thể làm trực tiếp dạng bài tập hoặc vào mục Phòng Luyện Thi (25 phút bấm giờ).</p>"
+            }
+          ]
+        },
+        "exercises": [
+          {
+            "id": "anh2-r3-ex1",
+            "type": "mcq",
+            "question": "[Unit 9] Từ “yams” có nghĩa là gì?",
+            "options": [
+              "mứt",
+              "thạch",
+              "nước ép",
+              "củ khoai mỡ / khoai lang"
+            ],
+            "correct": 3,
+            "explanation": "yams: củ khoai mỡ / khoai lang."
+          },
+          {
+            "id": "anh2-r3-ex2",
+            "type": "mcq",
+            "question": "[Unit 9] Từ tiếng Anh nào có nghĩa là “những con yo-yo”?",
+            "options": [
+              "volleyball",
+              "yo-yos",
+              "market",
+              "vest"
+            ],
+            "correct": 1,
+            "explanation": "“những con yo-yo” là “yo-yos”."
+          },
+          {
+            "id": "anh2-r3-ex3",
+            "type": "mcq",
+            "question": "[Unit 10] Từ tiếng Anh nào có nghĩa là “ngựa vằn”?",
+            "options": [
+              "yams",
+              "zebra",
+              "yo-yos",
+              "yogurt"
+            ],
+            "correct": 1,
+            "explanation": "“ngựa vằn” là “zebra”."
+          },
+          {
+            "id": "anh2-r3-ex4",
+            "type": "mcq",
+            "question": "[Unit 10] Từ “zebu” có nghĩa là gì?",
+            "options": [
+              "cái hũ / lọ",
+              "con bò u",
+              "xe tải nhỏ",
+              "ngôi làng"
+            ],
+            "correct": 1,
+            "explanation": "zebu: con bò u."
+          },
+          {
+            "id": "anh2-r3-ex5",
+            "type": "mcq",
+            "question": "[Unit 11] Từ “driving” có nghĩa là gì?",
+            "options": [
+              "ngôi làng",
+              "đang lái xe",
+              "bóng chuyền",
+              "chợ"
+            ],
+            "correct": 1,
+            "explanation": "driving: đang lái xe."
+          },
+          {
+            "id": "anh2-r3-ex6",
+            "type": "mcq",
+            "question": "[Unit 11] Từ tiếng Anh nào có nghĩa là “đang đạp / cưỡi”?",
+            "options": [
+              "zebra",
+              "zebu",
+              "zoo",
+              "riding"
+            ],
+            "correct": 3,
+            "explanation": "“đang đạp / cưỡi” là “riding”."
+          },
+          {
+            "id": "anh2-r3-ex7",
+            "type": "mcq",
+            "question": "[Unit 12] Từ tiếng Anh nào có nghĩa là “bánh ngọt”?",
+            "options": [
+              "monkey",
+              "zero",
+              "driving",
+              "cake"
+            ],
+            "correct": 3,
+            "explanation": "“bánh ngọt” là “cake”."
+          },
+          {
+            "id": "anh2-r3-ex8",
+            "type": "mcq",
+            "question": "[Unit 12] Từ “grapes” có nghĩa là gì?",
+            "options": [
+              "củ khoai mỡ / khoai lang",
+              "những con yo-yo",
+              "sữa chua",
+              "những quả nho"
+            ],
+            "correct": 3,
+            "explanation": "grapes: những quả nho."
+          },
+          {
+            "id": "anh2-r3-ex9",
+            "type": "mcq",
+            "question": "[Unit 9] Trong bài “In the grocery store”, chữ Yy luyện âm nào?",
+            "options": [
+              "/dʒ/",
+              "/v/",
+              "/z/",
+              "/j/"
+            ],
+            "correct": 3,
+            "explanation": "Unit 9 luyện chữ Yy với âm /j/."
+          },
+          {
+            "id": "anh2-r3-ex10",
+            "type": "mcq",
+            "question": "[Unit 10] Chọn từ đúng điền vào câu: “Do you like the ______?” (Bạn có thích sở thú không?)",
+            "options": [
+              "jar",
+              "van",
+              "zoo",
+              "village"
+            ],
+            "correct": 2,
+            "explanation": "Đáp án đúng là “zoo”."
+          },
+          {
+            "id": "anh2-r3-ex11",
+            "type": "mcq",
+            "question": "[Unit 11] Trong bài “In the playground”, chữ Ii luyện âm nào?",
+            "options": [
+              "/j/",
+              "/aɪ/",
+              "/z/",
+              "/eɪ/"
+            ],
+            "correct": 1,
+            "explanation": "Unit 11 luyện chữ Ii với âm /aɪ/."
+          },
+          {
+            "id": "anh2-r3-ex12",
+            "type": "mcq",
+            "question": "[Unit 12] Chọn từ đúng điền vào câu: “Sit at the round ______.” (Ngồi ở cái bàn tròn nhé.)",
+            "options": [
+              "table",
+              "village",
+              "volleyball",
+              "market"
+            ],
+            "correct": 0,
+            "explanation": "Đáp án đúng là “table”."
+          },
+          {
+            "id": "anh2-r3-ex13",
+            "type": "msq",
+            "question_text": "Chọn Đúng hoặc Sai: Những từ dưới đây xuất hiện trong Review 3 (Units 9–12):",
+            "options": [
+              "yams",
+              "zebra",
+              "driving",
+              "cake"
+            ],
+            "correct": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "explanation": "Cả 4 từ đều thuộc nhóm bài ôn tập Units 9–12."
+          },
+          {
+            "id": "anh2-r3-ex14",
+            "type": "matching",
+            "question": "Ghép mỗi từ tiêu biểu của Units 9–12 với nghĩa tiếng Việt:",
+            "pairs": [
+              {
+                "left": "yams",
+                "right": "củ khoai mỡ / khoai lang"
+              },
+              {
+                "left": "zebra",
+                "right": "ngựa vằn"
+              },
+              {
+                "left": "driving",
+                "right": "đang lái xe"
+              },
+              {
+                "left": "cake",
+                "right": "bánh ngọt"
+              }
+            ],
+            "explanation": "Bốn từ đại diện cho 4 Unit trong bài ôn tập này."
+          },
+          {
+            "id": "anh2-r3-ex15",
+            "type": "fib",
+            "mode": "easy",
+            "question_text": "Điền từ còn thiếu cho từng câu ôn tập:",
+            "sentences": [
+              "My mom cooks sweet {0}.",
+              "A {0} has black stripes.",
+              "She's {0} a little car.",
+              "The sweet {0} is on the plate."
+            ],
+            "blanks": [
+              "yams",
+              "zebra",
+              "driving",
+              "cake"
+            ],
+            "explanation": "Đáp án: yams, zebra, driving, cake."
+          }
+        ]
+      }
+    }
+  ]
+}

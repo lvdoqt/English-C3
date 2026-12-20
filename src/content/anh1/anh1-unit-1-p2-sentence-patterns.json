@@ -1,0 +1,156 @@
+{
+  "id": "anh1-unit-1-p2",
+  "name": "Part 2: Sentence Patterns & Speaking — In the school playground",
+  "content": {
+    "theory": {
+      "title": "Mẫu câu & Luyện nói — Unit 1: In the school playground",
+      "sections": [
+        {
+          "heading": "1. Mẫu câu trọng tâm (Sentence Patterns) — Unit 1",
+          "content": "<div class='grid grid-cols-1 md:grid-cols-3 gap-4'><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200 text-base'>Hi, I&#x27;m [name].</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Chào hỏi và giới thiệu tên của mình.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>Hi, I&#x27;m Bill.</em></p></div><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200 text-base'>Bye, [name].</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Chào tạm biệt bạn bè.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>Bye, Ba.</em></p></div><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200 text-base'>I have a [thing].</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Nói mình đang có đồ vật gì.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>I have a ball.</em></p></div></div>"
+        },
+        {
+          "heading": "2. Model Sentences — Câu mẫu luyện nói",
+          "content": "<ul class='list-disc pl-6 space-y-2 text-base font-medium'><li>Hi, I&#x27;m Bill.</li><li>Bye, Ba.</li><li>I have a ball.</li><li>I have a red ball.</li></ul>"
+        },
+        {
+          "heading": "3. Dialogue — Hội thoại ngắn",
+          "content": "<div class='bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl p-5 space-y-2'><p><strong class='text-sky-700 dark:text-sky-300'>Bill:</strong> Hi, I&#x27;m Bill.</p><p><strong class='text-sky-700 dark:text-sky-300'>Mai:</strong> Hi, Bill. I&#x27;m Mai.</p><p><strong class='text-sky-700 dark:text-sky-300'>Bill:</strong> I have a ball. Let&#x27;s play!</p><p><strong class='text-sky-700 dark:text-sky-300'>Mai:</strong> Great! And I have a bike.</p><p><strong class='text-sky-700 dark:text-sky-300'>Bill:</strong> Oh, look! I have a book in my bag.</p><p><strong class='text-sky-700 dark:text-sky-300'>Mai:</strong> See you soon. Bye, Bill!</p></div>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề, âm chữ cái (Phonics) và mẫu câu của <strong>Global Success 1, Unit 1</strong> (In the school playground). Hội thoại, bài vè (Chant), câu ví dụ và bài tập được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý học cùng phụ huynh: Bấm nút loa 🔊 để bé nghe và nhắc lại chậm rãi theo giọng đọc trình duyệt, sau đó lưu từ vựng vào Sổ từ SRS bằng nút ★ để ôn tập hằng ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Nghe mẫu câu & Ghép nghĩa",
+    "exercises_heading": "Bài tập Mẫu câu",
+    "practice": [
+      {
+        "id": "anh1-u1-p2-au1",
+        "type": "audio",
+        "question": "Nghe câu mẫu và chọn câu đúng nhất:",
+        "term": "Hi, I'm Bill.",
+        "options": [
+          "It's a cat.",
+          "Hi, I'm Bill.",
+          "This is my bag.",
+          "Give me an apple, please."
+        ],
+        "correct": 1,
+        "explanation": "Câu vừa nghe là: “Hi, I'm Bill.”."
+      },
+      {
+        "id": "anh1-u1-p2-m1",
+        "type": "matching",
+        "question": "Ghép câu tiếng Anh ở Unit 1 với nghĩa/tình huống phù hợp:",
+        "pairs": [
+          {
+            "left": "Hi, I'm Bill.",
+            "right": "Chào hỏi và giới thiệu tên của mình."
+          },
+          {
+            "left": "Bye, Ba.",
+            "right": "Chào tạm biệt bạn bè."
+          },
+          {
+            "left": "I have a ball.",
+            "right": "Nói mình đang có đồ vật gì."
+          },
+          {
+            "left": "I have a red ball.",
+            "right": "Tớ có một quả bóng màu đỏ."
+          }
+        ],
+        "explanation": "Luyện đọc to từng câu tiếng Anh sau khi ghép xong để nhớ mẫu câu tự nhiên."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh1-u1-p2-ex1",
+        "type": "mcq",
+        "question": "Chọn từ đúng để hoàn thành câu: “I have a red ______.” (Tớ có một quả bóng màu đỏ.)",
+        "options": [
+          "cat",
+          "ball",
+          "cup",
+          "cap"
+        ],
+        "correct": 1,
+        "explanation": "Từ đúng là “ball” (quả bóng). Câu hoàn chỉnh: I have a red ball."
+      },
+      {
+        "id": "anh1-u1-p2-ex2",
+        "type": "mcq",
+        "question": "Chọn từ đúng để hoàn thành câu: “This is my blue ______.” (Đây là chiếc xe đạp màu xanh của tớ.)",
+        "options": [
+          "cup",
+          "cap",
+          "bike",
+          "apple"
+        ],
+        "correct": 2,
+        "explanation": "Từ đúng là “bike” (xe đạp). Câu hoàn chỉnh: This is my blue bike."
+      },
+      {
+        "id": "anh1-u1-p2-ex3",
+        "type": "mcq",
+        "question": "Chọn từ đúng để hoàn thành câu: “Open your ______, please.” (Hãy mở sách ra nhé.)",
+        "options": [
+          "cap",
+          "apple",
+          "can",
+          "book"
+        ],
+        "correct": 3,
+        "explanation": "Từ đúng là “book” (quyển sách). Câu hoàn chỉnh: Open your book, please."
+      },
+      {
+        "id": "anh1-u1-p2-ex4",
+        "type": "mcq",
+        "question": "Chọn từ đúng để hoàn thành câu: “The book is in my ______.” (Quyển sách ở trong cặp của tớ.)",
+        "options": [
+          "bag",
+          "apple",
+          "can",
+          "hat"
+        ],
+        "correct": 0,
+        "explanation": "Từ đúng là “bag” (cái cặp / túi). Câu hoàn chỉnh: The book is in my bag."
+      },
+      {
+        "id": "anh1-u1-p2-ex5",
+        "type": "mcq",
+        "question": "Mẫu câu “Hi, I'm Bill.” dùng khi nào?",
+        "options": [
+          "Câu đề nghị lịch sự trong phòng.",
+          "Nói vị trí đồ vật.",
+          "Chào hỏi và giới thiệu tên của mình.",
+          "Nói món ăn hoặc thức uống yêu thích."
+        ],
+        "correct": 2,
+        "explanation": "“Hi, I'm [name].” (Chào hỏi và giới thiệu tên của mình.). Ví dụ: Hi, I'm Bill."
+      },
+      {
+        "id": "anh1-u1-p2-ex6",
+        "type": "mcq",
+        "question": "Mẫu câu “Bye, Ba.” dùng khi nào?",
+        "options": [
+          "Nói vị trí đồ vật.",
+          "Nói món ăn hoặc thức uống yêu thích.",
+          "Nói mình thích uống sữa.",
+          "Chào tạm biệt bạn bè."
+        ],
+        "correct": 3,
+        "explanation": "“Bye, [name].” (Chào tạm biệt bạn bè.). Ví dụ: Bye, Ba."
+      },
+      {
+        "id": "anh1-u1-p2-ex7",
+        "type": "sa",
+        "question_text": "Điền 1 từ còn thiếu (gợi ý: quả bóng): “Hi, I'm ______.”",
+        "correct": "Bill",
+        "explanation": "Đáp án đúng là “Bill”."
+      }
+    ]
+  }
+}

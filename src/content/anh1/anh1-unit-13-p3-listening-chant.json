@@ -1,0 +1,182 @@
+{
+  "id": "anh1-unit-13-p3",
+  "name": "Part 3: Listening & Chant — In the school canteen",
+  "content": {
+    "theory": {
+      "title": "Nghe hiểu & Bài vè (Chant) — Unit 13: In the school canteen",
+      "sections": [
+        {
+          "heading": "1. Chant — Bài vè nhịp điệu Unit 13",
+          "content": "<div class='bg-amber-50 dark:bg-amber-900/20 border-l-4 border-amber-500 p-5 rounded-xl'><div class='whitespace-pre-line text-base font-medium leading-relaxed text-amber-950 dark:text-amber-100'>N, n, Nick! Hi, friend Nick!\nN, n, noodles! Hot, hot noodles!\nN, n, nuts! Crunchy nuts!\nN, n, bananas! Sweet bananas!\nHe&#x27;s having noodles, she&#x27;s having nuts,\nIn the canteen with happy smiles!</div></div>"
+        },
+        {
+          "heading": "2. Listening Script — Câu luyện nghe ngắn",
+          "content": "<ol class='list-decimal pl-6 space-y-2'><li>Nick is in the school canteen.</li><li>He&#x27;s having noodles.</li><li>She&#x27;s having bananas.</li><li>I&#x27;m having nuts.</li></ol>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề, âm chữ cái (Phonics) và mẫu câu của <strong>Global Success 1, Unit 13</strong> (In the school canteen). Hội thoại, bài vè (Chant), câu ví dụ và bài tập được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý học cùng phụ huynh: Bấm nút loa 🔊 để bé nghe và nhắc lại chậm rãi theo giọng đọc trình duyệt, sau đó lưu từ vựng vào Sổ từ SRS bằng nút ★ để ôn tập hằng ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Đọc Chant & Nghe chọn từ",
+    "exercises_heading": "Bài tập Nghe & Nhịp điệu",
+    "practice": [
+      {
+        "id": "anh1-u13-p3-read1",
+        "type": "reading",
+        "title": "Chant Unit 13: In the school canteen",
+        "text": "N, n, Nick! Hi, friend Nick!\nN, n, noodles! Hot, hot noodles!\nN, n, nuts! Crunchy nuts!\nN, n, bananas! Sweet bananas!\nHe's having noodles, she's having nuts,\nIn the canteen with happy smiles!"
+      },
+      {
+        "id": "anh1-u13-p3-au1",
+        "type": "audio",
+        "question": "Bấm loa nghe kỹ và chọn đúng từ bạn nghe được (câu 1):",
+        "term": "bananas",
+        "options": [
+          "gate",
+          "bananas",
+          "girl",
+          "goat"
+        ],
+        "correct": 1,
+        "explanation": "Từ đúng là “bananas” (những quả chuối)."
+      },
+      {
+        "id": "anh1-u13-p3-au2",
+        "type": "audio",
+        "question": "Bấm loa nghe kỹ và chọn đúng từ bạn nghe được (câu 2):",
+        "term": "Nick",
+        "options": [
+          "girl",
+          "goat",
+          "Nick",
+          "green"
+        ],
+        "correct": 2,
+        "explanation": "Từ đúng là “Nick” (bạn Nick)."
+      },
+      {
+        "id": "anh1-u13-p3-au3",
+        "type": "audio",
+        "question": "Bấm loa nghe kỹ và chọn đúng từ bạn nghe được (câu 3):",
+        "term": "noodles",
+        "options": [
+          "goat",
+          "green",
+          "hair",
+          "noodles"
+        ],
+        "correct": 3,
+        "explanation": "Từ đúng là “noodles” (mì / bún)."
+      },
+      {
+        "id": "anh1-u13-p3-m1",
+        "type": "matching",
+        "question": "Ghép từ trong bài Chant với nghĩa tiếng Việt:",
+        "pairs": [
+          {
+            "left": "bananas",
+            "right": "những quả chuối"
+          },
+          {
+            "left": "Nick",
+            "right": "bạn Nick"
+          },
+          {
+            "left": "noodles",
+            "right": "mì / bún"
+          },
+          {
+            "left": "nuts",
+            "right": "các loại hạt"
+          }
+        ],
+        "explanation": "Ôn lại từ vựng ngay sau khi nghe Chant sẽ giúp bé nhớ lâu hơn."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh1-u13-p3-ex1",
+        "type": "mcq",
+        "question": "Trong câu nghe số 1 (“______ is in the school canteen.”), từ nào phù hợp nhất?",
+        "options": [
+          "chips",
+          "fish",
+          "Nick",
+          "milk"
+        ],
+        "correct": 2,
+        "explanation": "Câu đầy đủ trong bài nghe là: “Nick is in the school canteen.”."
+      },
+      {
+        "id": "anh1-u13-p3-ex2",
+        "type": "mcq",
+        "question": "Trong câu nghe số 2 (“He's having ______.”), từ nào phù hợp nhất?",
+        "options": [
+          "fish",
+          "milk",
+          "ink",
+          "noodles"
+        ],
+        "correct": 3,
+        "explanation": "Câu đầy đủ trong bài nghe là: “He's having noodles.”."
+      },
+      {
+        "id": "anh1-u13-p3-ex3",
+        "type": "mcq",
+        "question": "Trong câu nghe số 3 (“She's having ______.”), từ nào phù hợp nhất?",
+        "options": [
+          "bananas",
+          "milk",
+          "ink",
+          "bell"
+        ],
+        "correct": 0,
+        "explanation": "Câu đầy đủ trong bài nghe là: “She's having bananas.”."
+      },
+      {
+        "id": "anh1-u13-p3-ex4",
+        "type": "mcq",
+        "question": "Chủ đề của bài Chant ở Unit 13 là gì?",
+        "options": [
+          "At the football match",
+          "In the school canteen",
+          "At home",
+          "In the school playground"
+        ],
+        "correct": 1,
+        "explanation": "Unit 13 có chủ đề: In the school canteen (Ở căng tin trường học)."
+      },
+      {
+        "id": "anh1-u13-p3-ex5",
+        "type": "mcq",
+        "question": "Âm Phonics trọng tâm trong bài Chant của Unit 13 (chữ Nn) là âm nào?",
+        "options": [
+          "/f/",
+          "/w/",
+          "/n/",
+          "/b/"
+        ],
+        "correct": 2,
+        "explanation": "Chữ Nn trong Unit 13 luyện âm /n/."
+      },
+      {
+        "id": "anh1-u13-p3-ex6",
+        "type": "msq",
+        "question_text": "Chọn Đúng hoặc Sai: Những từ sau có thuộc bài học Unit 13 (In the school canteen) không?",
+        "options": [
+          "bananas",
+          "hat",
+          "Nick",
+          "dog"
+        ],
+        "correct": [
+          0,
+          2
+        ],
+        "explanation": "Đúng: bananas, Nick. Sai: hat, dog."
+      }
+    ]
+  }
+}

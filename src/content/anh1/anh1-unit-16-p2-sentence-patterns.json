@@ -1,0 +1,156 @@
+{
+  "id": "anh1-unit-16-p2",
+  "name": "Part 2: Sentence Patterns & Speaking — At home",
+  "content": {
+    "theory": {
+      "title": "Mẫu câu & Luyện nói — Unit 16: At home",
+      "sections": [
+        {
+          "heading": "1. Mẫu câu trọng tâm (Sentence Patterns) — Unit 16",
+          "content": "<div class='grid grid-cols-1 md:grid-cols-3 gap-4'><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200 text-base'>How many windows can you see?</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Hỏi nhìn thấy bao nhiêu cửa sổ.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>How many windows can you see?</em></p></div><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200 text-base'>I can see six.</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Trả lời số lượng mình thấy.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>I can see six.</em></p></div><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200 text-base'>She&#x27;s washing the cup.</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Nói ai đó đang rửa đồ.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>She&#x27;s washing the cup.</em></p></div></div>"
+        },
+        {
+          "heading": "2. Model Sentences — Câu mẫu luyện nói",
+          "content": "<ul class='list-disc pl-6 space-y-2 text-base font-medium'><li>How many windows can you see?</li><li>I can see six.</li><li>She&#x27;s washing the cup.</li><li>She&#x27;s washing the cup.</li></ul>"
+        },
+        {
+          "heading": "3. Dialogue — Hội thoại ngắn",
+          "content": "<div class='bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl p-5 space-y-2'><p><strong class='text-sky-700 dark:text-sky-300'>Bill:</strong> Hi Wendy! How many windows can you see?</p><p><strong class='text-sky-700 dark:text-sky-300'>Wendy:</strong> I can see six windows.</p><p><strong class='text-sky-700 dark:text-sky-300'>Bill:</strong> What are you doing, Wendy?</p><p><strong class='text-sky-700 dark:text-sky-300'>Wendy:</strong> I&#x27;m washing the cup.</p><p><strong class='text-sky-700 dark:text-sky-300'>Bill:</strong> Be careful with the water!</p><p><strong class='text-sky-700 dark:text-sky-300'>Wendy:</strong> Thank you, Bill!</p></div>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề, âm chữ cái (Phonics) và mẫu câu của <strong>Global Success 1, Unit 16</strong> (At home). Hội thoại, bài vè (Chant), câu ví dụ và bài tập được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý học cùng phụ huynh: Bấm nút loa 🔊 để bé nghe và nhắc lại chậm rãi theo giọng đọc trình duyệt, sau đó lưu từ vựng vào Sổ từ SRS bằng nút ★ để ôn tập hằng ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Nghe mẫu câu & Ghép nghĩa",
+    "exercises_heading": "Bài tập Mẫu câu",
+    "practice": [
+      {
+        "id": "anh1-u16-p2-au1",
+        "type": "audio",
+        "question": "Nghe câu mẫu và chọn câu đúng nhất:",
+        "term": "How many windows can you see?",
+        "options": [
+          "How many windows can you see?",
+          "It's a bell.",
+          "There's a goat in the garden.",
+          "There's a girl by the gate."
+        ],
+        "correct": 0,
+        "explanation": "Câu vừa nghe là: “How many windows can you see?”."
+      },
+      {
+        "id": "anh1-u16-p2-m1",
+        "type": "matching",
+        "question": "Ghép câu tiếng Anh ở Unit 16 với nghĩa/tình huống phù hợp:",
+        "pairs": [
+          {
+            "left": "How many windows can you see?",
+            "right": "Hỏi nhìn thấy bao nhiêu cửa sổ."
+          },
+          {
+            "left": "I can see six.",
+            "right": "Trả lời số lượng mình thấy."
+          },
+          {
+            "left": "She's washing the cup.",
+            "right": "Nói ai đó đang rửa đồ."
+          },
+          {
+            "left": "She's washing the cup.",
+            "right": "Bạn ấy đang rửa cái cốc."
+          }
+        ],
+        "explanation": "Luyện đọc to từng câu tiếng Anh sau khi ghép xong để nhớ mẫu câu tự nhiên."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh1-u16-p2-ex1",
+        "type": "mcq",
+        "question": "Chọn từ đúng để hoàn thành câu: “She's ______ the cup.” (Bạn ấy đang rửa cái cốc.)",
+        "options": [
+          "washing",
+          "fish",
+          "milk",
+          "ink"
+        ],
+        "correct": 0,
+        "explanation": "Từ đúng là “washing” (đang rửa / giặt). Câu hoàn chỉnh: She's washing the cup."
+      },
+      {
+        "id": "anh1-u16-p2-ex2",
+        "type": "mcq",
+        "question": "Chọn từ đúng để hoàn thành câu: “I drink clean ______.” (Tớ uống nước sạch.)",
+        "options": [
+          "milk",
+          "water",
+          "ink",
+          "bell"
+        ],
+        "correct": 1,
+        "explanation": "Từ đúng là “water” (nước). Câu hoàn chỉnh: I drink clean water."
+      },
+      {
+        "id": "anh1-u16-p2-ex3",
+        "type": "mcq",
+        "question": "Chọn từ đúng để hoàn thành câu: “This is my sister ______.” (Đây là chị/em Wendy của tớ.)",
+        "options": [
+          "ink",
+          "bell",
+          "Wendy",
+          "pen"
+        ],
+        "correct": 2,
+        "explanation": "Từ đúng là “Wendy” (bạn Wendy). Câu hoàn chỉnh: This is my sister Wendy."
+      },
+      {
+        "id": "anh1-u16-p2-ex4",
+        "type": "mcq",
+        "question": "Chọn từ đúng để hoàn thành câu: “Open the ______, please.” (Mở cửa sổ ra nhé.)",
+        "options": [
+          "bell",
+          "pen",
+          "pencil",
+          "window"
+        ],
+        "correct": 3,
+        "explanation": "Từ đúng là “window” (cửa sổ). Câu hoàn chỉnh: Open the window, please."
+      },
+      {
+        "id": "anh1-u16-p2-ex5",
+        "type": "mcq",
+        "question": "Mẫu câu “How many windows can you see?” dùng khi nào?",
+        "options": [
+          "Nói mình có đồ vật gì trong phòng ăn.",
+          "Hỏi nhìn thấy bao nhiêu cửa sổ.",
+          "Nói mình thích món ăn gì.",
+          "Giới thiệu đồ vật hoặc con vật."
+        ],
+        "correct": 1,
+        "explanation": "“How many windows can you see?” (Hỏi nhìn thấy bao nhiêu cửa sổ.). Ví dụ: How many windows can you see?"
+      },
+      {
+        "id": "anh1-u16-p2-ex6",
+        "type": "mcq",
+        "question": "Mẫu câu “I can see six.” dùng khi nào?",
+        "options": [
+          "Nói mình thích món ăn gì.",
+          "Giới thiệu đồ vật hoặc con vật.",
+          "Trả lời số lượng mình thấy.",
+          "Giới thiệu đồ vật của mình."
+        ],
+        "correct": 2,
+        "explanation": "“I can see six.” (Trả lời số lượng mình thấy.). Ví dụ: I can see six."
+      },
+      {
+        "id": "anh1-u16-p2-ex7",
+        "type": "sa",
+        "question_text": "Điền 1 từ còn thiếu (gợi ý: đang rửa / giặt): “She is ______ the blue cup.”",
+        "correct": "washing",
+        "explanation": "Đáp án đúng là “washing”."
+      }
+    ]
+  }
+}

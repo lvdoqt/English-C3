@@ -1,0 +1,156 @@
+{
+  "id": "anh1-unit-4-p2",
+  "name": "Part 2: Sentence Patterns & Speaking — In the bedroom",
+  "content": {
+    "theory": {
+      "title": "Mẫu câu & Luyện nói — Unit 4: In the bedroom",
+      "sections": [
+        {
+          "heading": "1. Mẫu câu trọng tâm (Sentence Patterns) — Unit 4",
+          "content": "<div class='grid grid-cols-1 md:grid-cols-3 gap-4'><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200 text-base'>This is a [animal/thing].</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Giới thiệu con vật hoặc đồ vật.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>This is a dog.</em></p></div><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200 text-base'>Open the door, please.</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Câu đề nghị lịch sự trong phòng.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>Open the door, please.</em></p></div><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200 text-base'>It&#x27;s on the desk.</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Nói vị trí đồ vật.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>It&#x27;s on the desk.</em></p></div></div>"
+        },
+        {
+          "heading": "2. Model Sentences — Câu mẫu luyện nói",
+          "content": "<ul class='list-disc pl-6 space-y-2 text-base font-medium'><li>This is a dog.</li><li>Open the door, please.</li><li>It&#x27;s on the desk.</li><li>The book is on the desk.</li></ul>"
+        },
+        {
+          "heading": "3. Dialogue — Hội thoại ngắn",
+          "content": "<div class='bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl p-5 space-y-2'><p><strong class='text-sky-700 dark:text-sky-300'>Dan:</strong> Hi, Hoa! Come into my bedroom.</p><p><strong class='text-sky-700 dark:text-sky-300'>Hoa:</strong> Thank you. Open the door, please.</p><p><strong class='text-sky-700 dark:text-sky-300'>Dan:</strong> Look! This is my toy duck.</p><p><strong class='text-sky-700 dark:text-sky-300'>Hoa:</strong> So cute! And this is a dog.</p><p><strong class='text-sky-700 dark:text-sky-300'>Dan:</strong> Where is my doll?</p><p><strong class='text-sky-700 dark:text-sky-300'>Hoa:</strong> It&#x27;s on the desk!</p></div>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề, âm chữ cái (Phonics) và mẫu câu của <strong>Global Success 1, Unit 4</strong> (In the bedroom). Hội thoại, bài vè (Chant), câu ví dụ và bài tập được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý học cùng phụ huynh: Bấm nút loa 🔊 để bé nghe và nhắc lại chậm rãi theo giọng đọc trình duyệt, sau đó lưu từ vựng vào Sổ từ SRS bằng nút ★ để ôn tập hằng ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Nghe mẫu câu & Ghép nghĩa",
+    "exercises_heading": "Bài tập Mẫu câu",
+    "practice": [
+      {
+        "id": "anh1-u4-p2-au1",
+        "type": "audio",
+        "question": "Nghe câu mẫu và chọn câu đúng nhất:",
+        "term": "This is a dog.",
+        "options": [
+          "This is a dog.",
+          "It's a bell.",
+          "There's a goat in the garden.",
+          "There's a girl by the gate."
+        ],
+        "correct": 0,
+        "explanation": "Câu vừa nghe là: “This is a dog.”."
+      },
+      {
+        "id": "anh1-u4-p2-m1",
+        "type": "matching",
+        "question": "Ghép câu tiếng Anh ở Unit 4 với nghĩa/tình huống phù hợp:",
+        "pairs": [
+          {
+            "left": "This is a dog.",
+            "right": "Giới thiệu con vật hoặc đồ vật."
+          },
+          {
+            "left": "Open the door, please.",
+            "right": "Câu đề nghị lịch sự trong phòng."
+          },
+          {
+            "left": "It's on the desk.",
+            "right": "Nói vị trí đồ vật."
+          },
+          {
+            "left": "The book is on the desk.",
+            "right": "Quyển sách ở trên bàn học."
+          }
+        ],
+        "explanation": "Luyện đọc to từng câu tiếng Anh sau khi ghép xong để nhớ mẫu câu tự nhiên."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh1-u4-p2-ex1",
+        "type": "mcq",
+        "question": "Chọn từ đúng để hoàn thành câu: “The book is on the ______.” (Quyển sách ở trên bàn học.)",
+        "options": [
+          "desk",
+          "pen",
+          "pencil",
+          "red"
+        ],
+        "correct": 0,
+        "explanation": "Từ đúng là “desk” (bàn học). Câu hoàn chỉnh: The book is on the desk."
+      },
+      {
+        "id": "anh1-u4-p2-ex2",
+        "type": "mcq",
+        "question": "Chọn từ đúng để hoàn thành câu: “This is a brown ______.” (Đây là một chú chó màu nâu.)",
+        "options": [
+          "pencil",
+          "dog",
+          "red",
+          "garden"
+        ],
+        "correct": 1,
+        "explanation": "Từ đúng là “dog” (con chó). Câu hoàn chỉnh: This is a brown dog."
+      },
+      {
+        "id": "anh1-u4-p2-ex3",
+        "type": "mcq",
+        "question": "Chọn từ đúng để hoàn thành câu: “Open the ______, please.” (Làm ơn mở cửa ra nhé.)",
+        "options": [
+          "red",
+          "garden",
+          "door",
+          "gate"
+        ],
+        "correct": 2,
+        "explanation": "Từ đúng là “door” (cửa ra vào). Câu hoàn chỉnh: Open the door, please."
+      },
+      {
+        "id": "anh1-u4-p2-ex4",
+        "type": "mcq",
+        "question": "Chọn từ đúng để hoàn thành câu: “The toy ______ is yellow.” (Con vịt đồ chơi màu vàng.)",
+        "options": [
+          "garden",
+          "gate",
+          "girl",
+          "duck"
+        ],
+        "correct": 3,
+        "explanation": "Từ đúng là “duck” (con vịt). Câu hoàn chỉnh: The toy duck is yellow."
+      },
+      {
+        "id": "anh1-u4-p2-ex5",
+        "type": "mcq",
+        "question": "Mẫu câu “This is a dog.” dùng khi nào?",
+        "options": [
+          "Nói bạn nữ đang ăn món gì.",
+          "Giới thiệu con vật hoặc đồ vật.",
+          "Nói mình đang ăn món gì.",
+          "Nói mình nhìn thấy món đồ chơi gì."
+        ],
+        "correct": 1,
+        "explanation": "“This is a [animal/thing].” (Giới thiệu con vật hoặc đồ vật.). Ví dụ: This is a dog."
+      },
+      {
+        "id": "anh1-u4-p2-ex6",
+        "type": "mcq",
+        "question": "Mẫu câu “Open the door, please.” dùng khi nào?",
+        "options": [
+          "Nói mình đang ăn món gì.",
+          "Nói mình nhìn thấy món đồ chơi gì.",
+          "Câu đề nghị lịch sự trong phòng.",
+          "Nói thấy gấu bông."
+        ],
+        "correct": 2,
+        "explanation": "“Open the door, please.” (Câu đề nghị lịch sự trong phòng.). Ví dụ: Open the door, please."
+      },
+      {
+        "id": "anh1-u4-p2-ex7",
+        "type": "sa",
+        "question_text": "Điền 1 từ còn thiếu (gợi ý: bàn học): “My lamp is on the ______.”",
+        "correct": "desk",
+        "explanation": "Đáp án đúng là “desk”."
+      }
+    ]
+  }
+}

@@ -1,0 +1,182 @@
+{
+  "id": "anh2-unit-1-p3",
+  "name": "Part 3: Listening & Chant — At my birthday party",
+  "content": {
+    "theory": {
+      "title": "Nghe hiểu & Bài vè (Chant) — Unit 1: At my birthday party",
+      "sections": [
+        {
+          "heading": "1. Chant — Bài vè nhịp điệu Unit 1",
+          "content": "<div class='bg-amber-50 dark:bg-amber-900/20 border-l-4 border-amber-500 p-5 rounded-xl'><div class='whitespace-pre-line text-base font-medium leading-relaxed text-amber-950 dark:text-amber-100'>P, p, party! A happy party!\nP, p, pizza! Yummy pizza!\nP, p, popcorn! Crunchy popcorn!\nP, p, pasta! Warm, warm pasta!\nAt my birthday party today,\nWe eat and sing and play!</div></div>"
+        },
+        {
+          "heading": "2. Listening Script — Câu luyện nghe ngắn",
+          "content": "<ol class='list-decimal pl-6 space-y-2'><li>We are at Mai&#x27;s birthday party.</li><li>The popcorn is yummy.</li><li>The pizza is yummy.</li><li>The pasta is on the plate.</li></ol>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề, âm chữ cái (Phonics) và mẫu câu của <strong>Global Success 2, Unit 1</strong> (At my birthday party). Hội thoại, bài vè (Chant), câu ví dụ và bài tập được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý học cùng phụ huynh: Bấm nút loa 🔊 để bé nghe và nhắc lại chậm rãi theo giọng đọc trình duyệt, sau đó lưu từ vựng vào Sổ từ SRS bằng nút ★ để ôn tập hằng ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Đọc Chant & Nghe chọn từ",
+    "exercises_heading": "Bài tập Nghe & Nhịp điệu",
+    "practice": [
+      {
+        "id": "anh2-u1-p3-read1",
+        "type": "reading",
+        "title": "Chant Unit 1: At my birthday party",
+        "text": "P, p, party! A happy party!\nP, p, pizza! Yummy pizza!\nP, p, popcorn! Crunchy popcorn!\nP, p, pasta! Warm, warm pasta!\nAt my birthday party today,\nWe eat and sing and play!"
+      },
+      {
+        "id": "anh2-u1-p3-au1",
+        "type": "audio",
+        "question": "Bấm loa nghe kỹ và chọn đúng từ bạn nghe được (câu 1):",
+        "term": "pasta",
+        "options": [
+          "key",
+          "pasta",
+          "sail",
+          "sand"
+        ],
+        "correct": 1,
+        "explanation": "Từ đúng là “pasta” (mì ống)."
+      },
+      {
+        "id": "anh2-u1-p3-au2",
+        "type": "audio",
+        "question": "Bấm loa nghe kỹ và chọn đúng từ bạn nghe được (câu 2):",
+        "term": "pizza",
+        "options": [
+          "sail",
+          "sand",
+          "pizza",
+          "sea"
+        ],
+        "correct": 2,
+        "explanation": "Từ đúng là “pizza” (bánh pizza)."
+      },
+      {
+        "id": "anh2-u1-p3-au3",
+        "type": "audio",
+        "question": "Bấm loa nghe kỹ và chọn đúng từ bạn nghe được (câu 3):",
+        "term": "popcorn",
+        "options": [
+          "sand",
+          "sea",
+          "sun",
+          "popcorn"
+        ],
+        "correct": 3,
+        "explanation": "Từ đúng là “popcorn” (bắp rang bơ)."
+      },
+      {
+        "id": "anh2-u1-p3-m1",
+        "type": "matching",
+        "question": "Ghép từ trong bài Chant với nghĩa tiếng Việt:",
+        "pairs": [
+          {
+            "left": "pasta",
+            "right": "mì ống"
+          },
+          {
+            "left": "pizza",
+            "right": "bánh pizza"
+          },
+          {
+            "left": "popcorn",
+            "right": "bắp rang bơ"
+          },
+          {
+            "left": "party",
+            "right": "bữa tiệc"
+          }
+        ],
+        "explanation": "Ôn lại từ vựng ngay sau khi nghe Chant sẽ giúp bé nhớ lâu hơn."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh2-u1-p3-ex1",
+        "type": "mcq",
+        "question": "Trong câu nghe số 1 (“We are at Mai's birthday ______.”), từ nào phù hợp nhất?",
+        "options": [
+          "rainbow",
+          "river",
+          "party",
+          "road"
+        ],
+        "correct": 2,
+        "explanation": "Câu đầy đủ trong bài nghe là: “We are at Mai's birthday party.”."
+      },
+      {
+        "id": "anh2-u1-p3-ex2",
+        "type": "mcq",
+        "question": "Trong câu nghe số 2 (“The ______ is yummy.”), từ nào phù hợp nhất?",
+        "options": [
+          "river",
+          "road",
+          "countryside",
+          "popcorn"
+        ],
+        "correct": 3,
+        "explanation": "Câu đầy đủ trong bài nghe là: “The popcorn is yummy.”."
+      },
+      {
+        "id": "anh2-u1-p3-ex3",
+        "type": "mcq",
+        "question": "Trong câu nghe số 3 (“The ______ is yummy.”), từ nào phù hợp nhất?",
+        "options": [
+          "pizza",
+          "road",
+          "countryside",
+          "red"
+        ],
+        "correct": 0,
+        "explanation": "Câu đầy đủ trong bài nghe là: “The pizza is yummy.”."
+      },
+      {
+        "id": "anh2-u1-p3-ex4",
+        "type": "mcq",
+        "question": "Chủ đề của bài Chant ở Unit 1 là gì?",
+        "options": [
+          "At the seaside",
+          "At my birthday party",
+          "In the countryside",
+          "In the classroom"
+        ],
+        "correct": 1,
+        "explanation": "Unit 1 có chủ đề: At my birthday party (Ở bữa tiệc sinh nhật của tớ)."
+      },
+      {
+        "id": "anh2-u1-p3-ex5",
+        "type": "mcq",
+        "question": "Âm Phonics trọng tâm trong bài Chant của Unit 1 (chữ Pp) là âm nào?",
+        "options": [
+          "/s/",
+          "/r/",
+          "/p/",
+          "/kw/"
+        ],
+        "correct": 2,
+        "explanation": "Chữ Pp trong Unit 1 luyện âm /p/."
+      },
+      {
+        "id": "anh2-u1-p3-ex6",
+        "type": "msq",
+        "question_text": "Chọn Đúng hoặc Sai: Những từ sau có thuộc bài học Unit 1 (At my birthday party) không?",
+        "options": [
+          "pasta",
+          "kite",
+          "pizza",
+          "key"
+        ],
+        "correct": [
+          0,
+          2
+        ],
+        "explanation": "Đúng: pasta, pizza. Sai: kite, key."
+      }
+    ]
+  }
+}

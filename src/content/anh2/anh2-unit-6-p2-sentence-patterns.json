@@ -1,0 +1,156 @@
+{
+  "id": "anh2-unit-6-p2",
+  "name": "Part 2: Sentence Patterns & Speaking — On the farm",
+  "content": {
+    "theory": {
+      "title": "Mẫu câu & Luyện nói — Unit 6: On the farm",
+      "sections": [
+        {
+          "heading": "1. Mẫu câu trọng tâm (Sentence Patterns) — Unit 6",
+          "content": "<div class='grid grid-cols-1 md:grid-cols-3 gap-4'><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200 text-base'>Is there a fox?</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Hỏi có con vật/vật gì không.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>Is there a fox?</em></p></div><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200 text-base'>Yes, there is.</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Trả lời có.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>Yes, there is.</em></p></div><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200 text-base'>No, there isn&#x27;t.</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Trả lời không.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>No, there isn&#x27;t.</em></p></div></div>"
+        },
+        {
+          "heading": "2. Model Sentences — Câu mẫu luyện nói",
+          "content": "<ul class='list-disc pl-6 space-y-2 text-base font-medium'><li>Is there a fox?</li><li>Yes, there is.</li><li>No, there isn&#x27;t.</li><li>Look at the brown box.</li></ul>"
+        },
+        {
+          "heading": "3. Dialogue — Hội thoại ngắn",
+          "content": "<div class='bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl p-5 space-y-2'><p><strong class='text-sky-700 dark:text-sky-300'>Minh:</strong> We are on the farm!</p><p><strong class='text-sky-700 dark:text-sky-300'>Ann:</strong> Is there a box near the tree?</p><p><strong class='text-sky-700 dark:text-sky-300'>Minh:</strong> Yes, there is.</p><p><strong class='text-sky-700 dark:text-sky-300'>Ann:</strong> Is there a fox on the farm?</p><p><strong class='text-sky-700 dark:text-sky-300'>Minh:</strong> No, there isn&#x27;t.</p><p><strong class='text-sky-700 dark:text-sky-300'>Ann:</strong> Oh, look! There is a strong ox!</p></div>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề, âm chữ cái (Phonics) và mẫu câu của <strong>Global Success 2, Unit 6</strong> (On the farm). Hội thoại, bài vè (Chant), câu ví dụ và bài tập được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý học cùng phụ huynh: Bấm nút loa 🔊 để bé nghe và nhắc lại chậm rãi theo giọng đọc trình duyệt, sau đó lưu từ vựng vào Sổ từ SRS bằng nút ★ để ôn tập hằng ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Nghe mẫu câu & Ghép nghĩa",
+    "exercises_heading": "Bài tập Mẫu câu",
+    "practice": [
+      {
+        "id": "anh2-u6-p2-au1",
+        "type": "audio",
+        "question": "Nghe câu mẫu và chọn câu đúng nhất:",
+        "term": "Is there a fox?",
+        "options": [
+          "I want some yogurt.",
+          "I want some yo-yos.",
+          "Is there a fox?",
+          "Do you like the zoo?"
+        ],
+        "correct": 2,
+        "explanation": "Câu vừa nghe là: “Is there a fox?”."
+      },
+      {
+        "id": "anh2-u6-p2-m1",
+        "type": "matching",
+        "question": "Ghép câu tiếng Anh ở Unit 6 với nghĩa/tình huống phù hợp:",
+        "pairs": [
+          {
+            "left": "Is there a fox?",
+            "right": "Hỏi có con vật/vật gì không."
+          },
+          {
+            "left": "Yes, there is.",
+            "right": "Trả lời có."
+          },
+          {
+            "left": "No, there isn't.",
+            "right": "Trả lời không."
+          },
+          {
+            "left": "Look at the brown box.",
+            "right": "Nhìn cái hộp màu nâu kìa."
+          }
+        ],
+        "explanation": "Luyện đọc to từng câu tiếng Anh sau khi ghép xong để nhớ mẫu câu tự nhiên."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh2-u6-p2-ex1",
+        "type": "mcq",
+        "question": "Chọn từ đúng để hoàn thành câu: “Look at the brown ______.” (Nhìn cái hộp màu nâu kìa.)",
+        "options": [
+          "volleyball",
+          "market",
+          "box",
+          "vest"
+        ],
+        "correct": 2,
+        "explanation": "Từ đúng là “box” (cái hộp). Câu hoàn chỉnh: Look at the brown box."
+      },
+      {
+        "id": "anh2-u6-p2-ex2",
+        "type": "mcq",
+        "question": "Chọn từ đúng để hoàn thành câu: “Is there a ______?” (Có một con cáo phải không?)",
+        "options": [
+          "market",
+          "vest",
+          "yams",
+          "fox"
+        ],
+        "correct": 3,
+        "explanation": "Từ đúng là “fox” (con cáo). Câu hoàn chỉnh: Is there a fox?"
+      },
+      {
+        "id": "anh2-u6-p2-ex3",
+        "type": "mcq",
+        "question": "Chọn từ đúng để hoàn thành câu: “There is a big ______.” (Có một con bò đực to.)",
+        "options": [
+          "ox",
+          "vest",
+          "yams",
+          "yo-yos"
+        ],
+        "correct": 0,
+        "explanation": "Từ đúng là “ox” (con bò đực). Câu hoàn chỉnh: There is a big ox."
+      },
+      {
+        "id": "anh2-u6-p2-ex4",
+        "type": "mcq",
+        "question": "Chọn từ đúng để hoàn thành câu: “We visit a green ______.” (Chúng tớ thăm một nông trại xanh.)",
+        "options": [
+          "yams",
+          "farm",
+          "yo-yos",
+          "yogurt"
+        ],
+        "correct": 1,
+        "explanation": "Từ đúng là “farm” (nông trại). Câu hoàn chỉnh: We visit a green farm."
+      },
+      {
+        "id": "anh2-u6-p2-ex5",
+        "type": "mcq",
+        "question": "Mẫu câu “Is there a fox?” dùng khi nào?",
+        "options": [
+          "Nói thứ mình nhìn thấy.",
+          "Rủ bạn chơi cùng.",
+          "Hỏi bạn nhìn thấy gì.",
+          "Hỏi có con vật/vật gì không."
+        ],
+        "correct": 3,
+        "explanation": "“Is there a fox?” (Hỏi có con vật/vật gì không.). Ví dụ: Is there a fox?"
+      },
+      {
+        "id": "anh2-u6-p2-ex6",
+        "type": "mcq",
+        "question": "Mẫu câu “Yes, there is.” dùng khi nào?",
+        "options": [
+          "Trả lời có.",
+          "Rủ bạn chơi cùng.",
+          "Hỏi bạn nhìn thấy gì.",
+          "Trả lời thứ mình nhìn thấy."
+        ],
+        "correct": 0,
+        "explanation": "“Yes, there is.” (Trả lời có.). Ví dụ: Yes, there is."
+      },
+      {
+        "id": "anh2-u6-p2-ex7",
+        "type": "sa",
+        "question_text": "Điền 1 từ còn thiếu (gợi ý: cái hộp): “Put the toy in the ______.”",
+        "correct": "box",
+        "explanation": "Đáp án đúng là “box”."
+      }
+    ]
+  }
+}
