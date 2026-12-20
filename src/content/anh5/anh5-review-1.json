@@ -1,0 +1,324 @@
+{
+  "subject": "Tiếng Anh 5",
+  "subject_id": 51,
+  "lessons": [
+    {
+      "id": "anh5-review-1",
+      "name": "Review 1 (Units 1 - 5)",
+      "slug": "review-1-units-1-5",
+      "chapter": "Review 1",
+      "chapter_id": "A5",
+      "lesson_id": 6,
+      "description": "Ôn tập từ vựng, mẫu câu và đọc hiểu từ Unit 1 đến Unit 5 — Tiếng Anh 5 Global Success.",
+      "duration_minutes": 35,
+      "difficulty_level": "easy",
+      "is_published": true,
+      "content": {
+        "theory": {
+          "title": "Review 1: Units 1–5 (Tiếng Anh 5)",
+          "sections": [
+            {
+              "heading": "1. Tổng hợp Từ vựng",
+              "content": "<p class='font-bold mt-3'>Unit 1: All about me (Mọi điều về tớ)</p><ul class='list-disc pl-6 space-y-1'><li><strong>hobby</strong> /ˈhɒbi/ — sở thích</li><li><strong>address</strong> /əˈdres/ — địa chỉ</li><li><strong>hometown</strong> /ˈhəʊmtaʊn/ — quê hương</li><li><strong>nickname</strong> /ˈnɪkneɪm/ — biệt danh</li><li><strong>favourite</strong> /ˈfeɪvərɪt/ — yêu thích nhất</li><li><strong>neighbour</strong> /ˈneɪbə/ — hàng xóm</li></ul><p class='font-bold mt-3'>Unit 2: Our homes (Ngôi nhà của chúng ta)</p><ul class='list-disc pl-6 space-y-1'><li><strong>apartment</strong> /əˈpɑːtmənt/ — căn hộ</li><li><strong>village</strong> /ˈvɪlɪdʒ/ — làng quê</li><li><strong>city</strong> /ˈsɪti/ — thành phố</li><li><strong>balcony</strong> /ˈbælkəni/ — ban công</li><li><strong>beautiful</strong> /ˈbjuːtɪfl/ — đẹp</li><li><strong>peaceful</strong> /ˈpiːsfl/ — yên bình</li></ul><p class='font-bold mt-3'>Unit 3: My foreign friends (Những người bạn nước ngoài của tớ)</p><ul class='list-disc pl-6 space-y-1'><li><strong>nationality</strong> /ˌnæʃəˈnæləti/ — quốc tịch</li><li><strong>Japanese</strong> /ˌdʒæpəˈniːz/ — người/tiếng Nhật</li><li><strong>Australian</strong> /ɒˈstreɪliən/ — người Úc</li><li><strong>friendly</strong> /ˈfrendli/ — thân thiện</li><li><strong>language</strong> /ˈlæŋɡwɪdʒ/ — ngôn ngữ</li><li><strong>country</strong> /ˈkʌntri/ — đất nước</li></ul><p class='font-bold mt-3'>Unit 4: Our free-time activities (Các hoạt động thời gian rảnh của chúng ta)</p><ul class='list-disc pl-6 space-y-1'><li><strong>surf the Internet</strong> /sɜːf ði ˈɪntənet/ — lướt mạng</li><li><strong>go camping</strong> /ɡəʊ ˈkæmpɪŋ/ — đi cắm trại</li><li><strong>do puzzles</strong> /duː ˈpʌzlz/ — chơi xếp hình/giải đố</li><li><strong>often</strong> /ˈɒfn/ — thường xuyên</li><li><strong>usually</strong> /ˈjuːʒuəli/ — thường thường</li><li><strong>once a week</strong> /wʌns ə wiːk/ — một lần một tuần</li></ul><p class='font-bold mt-3'>Unit 5: My future job (Nghề nghiệp tương lai của tớ)</p><ul class='list-disc pl-6 space-y-1'><li><strong>pilot</strong> /ˈpaɪlət/ — phi công</li><li><strong>architect</strong> /ˈɑːkɪtekt/ — kiến trúc sư</li><li><strong>firefighter</strong> /ˈfaɪəfaɪtə/ — lính cứu hỏa</li><li><strong>journalist</strong> /ˈdʒɜːnəlɪst/ — nhà báo</li><li><strong>because</strong> /bɪˈkɒz/ — bởi vì</li><li><strong>future</strong> /ˈfjuːtʃə/ — tương lai</li></ul>"
+            },
+            {
+              "heading": "2. Tổng hợp Mẫu câu",
+              "content": "<ul class='list-disc pl-6 space-y-2'><li><strong>Unit 1:</strong> What is your hobby? — Hỏi thông tin cá nhân của bạn (địa chỉ, sở thích...).</li><li><strong>Unit 1:</strong> I&#x27;m from Da Nang, a city in Viet Nam. — Hỏi bạn đến từ đâu.</li><li><strong>Unit 2:</strong> I live in a small apartment. — Hỏi và trả lời nơi bạn sống.</li><li><strong>Unit 2:</strong> It&#x27;s quiet and beautiful. — Hỏi và miêu tả nơi ở.</li><li><strong>Unit 3:</strong> What nationality is Yuki? She is Japanese. — Hỏi và trả lời về quốc tịch.</li><li><strong>Unit 3:</strong> He speaks English and French. — Hỏi về ngôn ngữ ai đó nói.</li><li><strong>Unit 4:</strong> I usually watch cartoons. — Hỏi về hoạt động lúc rảnh.</li><li><strong>Unit 4:</strong> How often do you go camping? Twice a year. — Hỏi mức độ thường xuyên.</li><li><strong>Unit 5:</strong> I want to be a pilot. — Hỏi và nói về nghề mơ ước.</li><li><strong>Unit 5:</strong> Because I like flying. — Hỏi và giải thích lý do chọn nghề.</li></ul>"
+            },
+            {
+              "heading": "Nguồn và cách sử dụng",
+              "content": "<p>Đề ôn bổ trợ tự biên soạn cho <strong>Global Success 5, Units 1–5</strong>. Có thể làm trực tiếp hoặc vào Phòng Luyện Thi (35 phút bấm giờ).</p>"
+            }
+          ]
+        },
+        "exercises": [
+          {
+            "id": "anh5-r1-ex1",
+            "type": "mcq",
+            "question": "Từ tiếng Anh nào có nghĩa là “sở thích”?",
+            "options": [
+              "whiteboard",
+              "bookcase",
+              "hobby",
+              "projector"
+            ],
+            "correct": 2,
+            "explanation": "“sở thích” là “hobby”."
+          },
+          {
+            "id": "anh5-r1-ex2",
+            "type": "mcq",
+            "question": "[Unit 1] Điền từ đúng: “My ______ is by the sea.” (Quê tớ ở gần biển.)",
+            "options": [
+              "projector",
+              "hometown",
+              "in front of",
+              "behind"
+            ],
+            "correct": 1,
+            "explanation": "Câu đầy đủ: My hometown is by the sea."
+          },
+          {
+            "id": "anh5-r1-ex3",
+            "type": "mcq",
+            "question": "[Unit 1] Câu “What is your hobby?” dùng khi nào?",
+            "options": [
+              "Hỏi vị trí của nhiều đồ vật.",
+              "Hỏi và nói hành động đang diễn ra.",
+              "Hỏi thông tin cá nhân của bạn (địa chỉ, sở thích...).",
+              "Hỏi hành động của nhiều người."
+            ],
+            "correct": 2,
+            "explanation": "“What is your [thing]?”: Hỏi thông tin cá nhân của bạn (địa chỉ, sở thích...)."
+          },
+          {
+            "id": "anh5-r1-ex4",
+            "type": "mcq",
+            "question": "Từ “village” có nghĩa là gì?",
+            "options": [
+              "tủ sách",
+              "máy chiếu",
+              "phía trước",
+              "làng quê"
+            ],
+            "correct": 3,
+            "explanation": "village: làng quê."
+          },
+          {
+            "id": "anh5-r1-ex5",
+            "type": "mcq",
+            "question": "[Unit 2] Điền từ đúng: “There are flowers on the ______.” (Có hoa trên ban công.)",
+            "options": [
+              "in front of",
+              "behind",
+              "balcony",
+              "between"
+            ],
+            "correct": 2,
+            "explanation": "Câu đầy đủ: There are flowers on the balcony."
+          },
+          {
+            "id": "anh5-r1-ex6",
+            "type": "mcq",
+            "question": "[Unit 2] Câu “It's quiet and beautiful.” dùng khi nào?",
+            "options": [
+              "Hỏi và nói hành động đang diễn ra.",
+              "Hỏi hành động của nhiều người.",
+              "Hỏi và nói nơi đã đi.",
+              "Hỏi và miêu tả nơi ở."
+            ],
+            "correct": 3,
+            "explanation": "“What is your [place] like? – It's [adjective].”: Hỏi và miêu tả nơi ở."
+          },
+          {
+            "id": "anh5-r1-ex7",
+            "type": "mcq",
+            "question": "Từ tiếng Anh nào có nghĩa là “người Úc”?",
+            "options": [
+              "Australian",
+              "projector",
+              "in front of",
+              "behind"
+            ],
+            "correct": 0,
+            "explanation": "“người Úc” là “Australian”."
+          },
+          {
+            "id": "anh5-r1-ex8",
+            "type": "mcq",
+            "question": "[Unit 3] Điền từ đúng: “Which ______ do you speak?” (Bạn nói ngôn ngữ nào?)",
+            "options": [
+              "behind",
+              "between",
+              "skating",
+              "language"
+            ],
+            "correct": 3,
+            "explanation": "Câu đầy đủ: Which language do you speak?"
+          },
+          {
+            "id": "anh5-r1-ex9",
+            "type": "mcq",
+            "question": "[Unit 3] Câu “What nationality is Yuki? She is Japanese.” dùng khi nào?",
+            "options": [
+              "Hỏi và trả lời về quốc tịch.",
+              "Hỏi hành động của nhiều người.",
+              "Hỏi và nói nơi đã đi.",
+              "Hỏi và kể việc đã làm."
+            ],
+            "correct": 0,
+            "explanation": "“What nationality is [name]? – He/She is [nationality].”: Hỏi và trả lời về quốc tịch."
+          },
+          {
+            "id": "anh5-r1-ex10",
+            "type": "mcq",
+            "question": "Từ “often” có nghĩa là gì?",
+            "options": [
+              "phía trước",
+              "thường xuyên",
+              "phía sau",
+              "ở giữa"
+            ],
+            "correct": 1,
+            "explanation": "often: thường xuyên."
+          },
+          {
+            "id": "anh5-r1-ex11",
+            "type": "mcq",
+            "question": "[Unit 4] Điền từ đúng: “I visit my grandma ______.” (Tớ thăm bà một lần một tuần.)",
+            "options": [
+              "once a week",
+              "between",
+              "skating",
+              "fly a kite"
+            ],
+            "correct": 0,
+            "explanation": "Câu đầy đủ: I visit my grandma once a week."
+          },
+          {
+            "id": "anh5-r1-ex12",
+            "type": "mcq",
+            "question": "[Unit 4] Câu “How often do you go camping? Twice a year.” dùng khi nào?",
+            "options": [
+              "Hỏi và nói nơi đã đi.",
+              "Hỏi mức độ thường xuyên.",
+              "Hỏi và kể việc đã làm.",
+              "Hỏi và nói hoạt động cùng gia đình."
+            ],
+            "correct": 1,
+            "explanation": "“How often do you [activity]? – [frequency].”: Hỏi mức độ thường xuyên."
+          },
+          {
+            "id": "anh5-r1-ex13",
+            "type": "mcq",
+            "question": "Từ tiếng Anh nào có nghĩa là “bởi vì”?",
+            "options": [
+              "behind",
+              "between",
+              "because",
+              "skating"
+            ],
+            "correct": 2,
+            "explanation": "“bởi vì” là “because”."
+          },
+          {
+            "id": "anh5-r1-ex14",
+            "type": "mcq",
+            "question": "[Unit 5] Điền từ đúng: “My uncle is a ______.” (Chú tớ là phi công.)",
+            "options": [
+              "skating",
+              "pilot",
+              "fly a kite",
+              "cycling"
+            ],
+            "correct": 1,
+            "explanation": "Câu đầy đủ: My uncle is a pilot."
+          },
+          {
+            "id": "anh5-r1-ex15",
+            "type": "mcq",
+            "question": "[Unit 5] Câu “I want to be a pilot.” dùng khi nào?",
+            "options": [
+              "Hỏi và kể việc đã làm.",
+              "Hỏi và nói hoạt động cùng gia đình.",
+              "Hỏi và nói về nghề mơ ước.",
+              "Hỏi và kể việc đã làm cùng gia đình."
+            ],
+            "correct": 2,
+            "explanation": "“What do you want to be in the future? – I want to be [a job].”: Hỏi và nói về nghề mơ ước."
+          },
+          {
+            "id": "anh5-r1-reading1",
+            "type": "reading",
+            "question": "Read and answer.",
+            "passage": "My name is Minh and I am ten years old. My nickname is Mushroom because I am small. My hometown is Can Tho, but now I live in Ha Noi. My address is 25 Green Street. My hobby is playing chess. I play with my neighbour, Mr Hung, every weekend. He is very good at it.",
+            "questions": [
+              {
+                "question": "Why is Minh's nickname Mushroom?",
+                "options": [
+                  "He likes mushrooms",
+                  "He is small",
+                  "He is tall",
+                  "He lives in a forest"
+                ],
+                "correct": 1,
+                "explanation": "Bài viết nói 'because I am small' nên biệt danh vì cậu ấy nhỏ con."
+              },
+              {
+                "question": "Where does Minh live now?",
+                "options": [
+                  "Can Tho",
+                  "Hue",
+                  "Ha Noi",
+                  "Da Nang"
+                ],
+                "correct": 2,
+                "explanation": "Cậu ấy nói 'now I live in Ha Noi'."
+              },
+              {
+                "question": "Who does Minh play chess with?",
+                "options": [
+                  "His brother",
+                  "His neighbour",
+                  "His teacher",
+                  "His cousin"
+                ],
+                "correct": 1,
+                "explanation": "Minh chơi cờ với hàng xóm là Mr Hung."
+              }
+            ]
+          },
+          {
+            "id": "anh5-r1-m1",
+            "type": "matching",
+            "question": "Ghép từ tiêu biểu của Units 1–5 với nghĩa tiếng Việt:",
+            "pairs": [
+              {
+                "left": "hobby",
+                "right": "sở thích"
+              },
+              {
+                "left": "apartment",
+                "right": "căn hộ"
+              },
+              {
+                "left": "nationality",
+                "right": "quốc tịch"
+              },
+              {
+                "left": "surf the Internet",
+                "right": "lướt mạng"
+              },
+              {
+                "left": "pilot",
+                "right": "phi công"
+              }
+            ],
+            "explanation": "Mỗi từ đại diện cho một Unit."
+          },
+          {
+            "id": "anh5-r1-fib1",
+            "type": "fib",
+            "mode": "easy",
+            "question_text": "Điền từ còn thiếu:",
+            "sentences": [
+              "My {0} is playing the guitar.",
+              "My uncle lives in a quiet {0} near the rice fields.",
+              "Which {0} does your teacher speak?",
+              "I {0} cycle to school, almost every day.",
+              "A {0} flies airplanes to many countries."
+            ],
+            "blanks": [
+              "hobby",
+              "village",
+              "language",
+              "usually",
+              "pilot"
+            ],
+            "explanation": "Đáp án: hobby, village, language, usually, pilot."
+          }
+        ]
+      }
+    }
+  ]
+}

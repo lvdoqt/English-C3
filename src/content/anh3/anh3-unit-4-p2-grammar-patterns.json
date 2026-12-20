@@ -1,0 +1,175 @@
+{
+  "id": "anh3-unit-4-p2",
+  "name": "Part 2: Grammar & Sentence Patterns — Our bodies",
+  "content": {
+    "theory": {
+      "title": "Mẫu câu & Ngữ pháp — Unit 4: Our bodies",
+      "sections": [
+        {
+          "heading": "1. Mẫu câu & Ngữ pháp trọng tâm — Unit 4",
+          "content": "<div class='grid grid-cols-1 md:grid-cols-2 gap-4'><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200'>Lesson 1: This is my [body part].</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Giới thiệu bộ phận cơ thể của mình.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>This is my nose.</em></p></div><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200'>Lesson 2: I have [two] [body parts].</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Nói mình có mấy bộ phận cơ thể.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>I have two ears.</em></p></div></div>"
+        },
+        {
+          "heading": "2. Câu ví dụ theo từ vựng",
+          "content": "<ul class='list-disc pl-6 space-y-2'><li>Touch your head. <span class='text-xs text-gray-500'>(Hãy chạm vào đầu của bạn.)</span></li><li>Clap your hands. <span class='text-xs text-gray-500'>(Hãy vỗ tay.)</span></li><li>I have two eyes. <span class='text-xs text-gray-500'>(Mình có hai mắt.)</span></li><li>Touch your ear. <span class='text-xs text-gray-500'>(Hãy chạm vào tai bạn.)</span></li><li>This is my nose. <span class='text-xs text-gray-500'>(Đây là mũi của mình.)</span></li><li>Open your mouth. <span class='text-xs text-gray-500'>(Hãy mở miệng ra.)</span></li></ul>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 3, Unit 4</strong> (Our bodies). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Ghép câu & Điền từ",
+    "exercises_heading": "Bài tập Mẫu câu & Ngữ pháp",
+    "practice": [
+      {
+        "id": "anh3-u4-p2-m1",
+        "type": "matching",
+        "question": "Ghép câu tiếng Anh với tình huống sử dụng:",
+        "pairs": [
+          {
+            "left": "This is my nose.",
+            "right": "Giới thiệu bộ phận cơ thể của mình."
+          },
+          {
+            "left": "I have two ears.",
+            "right": "Nói mình có mấy bộ phận cơ thể."
+          }
+        ],
+        "explanation": "Mỗi mẫu câu dùng trong một tình huống giao tiếp riêng."
+      },
+      {
+        "id": "anh3-u4-p2-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Chọn từ điền vào chỗ trống:",
+        "sentences": [
+          "Touch your {0}.",
+          "I have two {0}. I can see.",
+          "Clap your {0}!",
+          "Open your {0}, please."
+        ],
+        "blanks": [
+          "head",
+          "eye",
+          "hand",
+          "mouth"
+        ],
+        "explanation": "Đáp án: head, eye, hand, mouth."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh3-u4-p2-ex1",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “Touch your ______.” (Hãy chạm vào đầu của bạn.)",
+        "options": [
+          "notebook",
+          "head",
+          "school bag",
+          "red"
+        ],
+        "correct": 1,
+        "explanation": "Câu hoàn chỉnh: Touch your head."
+      },
+      {
+        "id": "anh3-u4-p2-ex2",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “Clap your ______s.” (Hãy vỗ tay.)",
+        "options": [
+          "school bag",
+          "red",
+          "hand",
+          "blue"
+        ],
+        "correct": 2,
+        "explanation": "Câu hoàn chỉnh: Clap your hands."
+      },
+      {
+        "id": "anh3-u4-p2-ex3",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “I have two ______s.” (Mình có hai mắt.)",
+        "options": [
+          "red",
+          "blue",
+          "green",
+          "eye"
+        ],
+        "correct": 3,
+        "explanation": "Câu hoàn chỉnh: I have two eyes."
+      },
+      {
+        "id": "anh3-u4-p2-ex4",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “Touch your ______.” (Hãy chạm vào tai bạn.)",
+        "options": [
+          "ear",
+          "blue",
+          "green",
+          "yellow"
+        ],
+        "correct": 0,
+        "explanation": "Câu hoàn chỉnh: Touch your ear."
+      },
+      {
+        "id": "anh3-u4-p2-ex5",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “This is my ______.” (Đây là mũi của mình.)",
+        "options": [
+          "green",
+          "nose",
+          "yellow",
+          "pink"
+        ],
+        "correct": 1,
+        "explanation": "Câu hoàn chỉnh: This is my nose."
+      },
+      {
+        "id": "anh3-u4-p2-ex6",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “Open your ______.” (Hãy mở miệng ra.)",
+        "options": [
+          "yellow",
+          "pink",
+          "mouth",
+          "black"
+        ],
+        "correct": 2,
+        "explanation": "Câu hoàn chỉnh: Open your mouth."
+      },
+      {
+        "id": "anh3-u4-p2-ex7",
+        "type": "mcq",
+        "question": "Câu “This is my nose.” dùng khi nào?",
+        "options": [
+          "Hỏi bạn có đồ vật nào không.",
+          "Giới thiệu bộ phận cơ thể của mình.",
+          "Hỏi và nói màu sắc của một vật.",
+          "Hỏi màu của đồ vật của bạn."
+        ],
+        "correct": 1,
+        "explanation": "“This is my [body part].”: Giới thiệu bộ phận cơ thể của mình."
+      },
+      {
+        "id": "anh3-u4-p2-ex8",
+        "type": "mcq",
+        "question": "Câu “I have two ears.” dùng khi nào?",
+        "options": [
+          "Hỏi và nói màu sắc của một vật.",
+          "Hỏi màu của đồ vật của bạn.",
+          "Nói mình có mấy bộ phận cơ thể.",
+          "Hỏi và nói hoạt động giờ ra chơi."
+        ],
+        "correct": 2,
+        "explanation": "“I have [two] [body parts].”: Nói mình có mấy bộ phận cơ thể."
+      },
+      {
+        "id": "anh3-u4-p2-ex9",
+        "type": "sa",
+        "question_text": "Điền một từ còn thiếu: “Touch your ______.”",
+        "correct": "head",
+        "explanation": "Đáp án đúng là “head”."
+      }
+    ]
+  }
+}

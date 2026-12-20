@@ -1,0 +1,139 @@
+{
+  "id": "anh5-unit-4-p3",
+  "name": "Part 3: Listening & Speaking — Our free-time activities",
+  "content": {
+    "theory": {
+      "title": "Nghe & Nói — Unit 4: Our free-time activities",
+      "sections": [
+        {
+          "heading": "1. Dialogue — Hội thoại Unit 4",
+          "content": "<div class='bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl p-5 space-y-2'><p><strong class='text-sky-700 dark:text-sky-300'>Nga:</strong> What do you do in your free time, Sam?</p><p><strong class='text-sky-700 dark:text-sky-300'>Sam:</strong> I usually play football with my friends.</p><p><strong class='text-sky-700 dark:text-sky-300'>Nga:</strong> How often do you play?</p><p><strong class='text-sky-700 dark:text-sky-300'>Sam:</strong> Three times a week. What about you?</p><p><strong class='text-sky-700 dark:text-sky-300'>Nga:</strong> I like to surf the Internet.</p><p><strong class='text-sky-700 dark:text-sky-300'>Sam:</strong> How often do you do that?</p><p><strong class='text-sky-700 dark:text-sky-300'>Nga:</strong> Once a week, at the weekend.</p></div>"
+        },
+        {
+          "heading": "2. Model Sentences — Câu mẫu luyện nói",
+          "content": "<ul class='list-disc pl-6 space-y-2 font-medium'><li>I usually watch cartoons.</li><li>How often do you go camping? Twice a year.</li><li>I sometimes surf the Internet.</li><li>We go camping in summer.</li><li>My brother likes to do puzzles.</li></ul>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 5, Unit 4</strong> (Our free-time activities). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Nghe hội thoại & Chọn câu",
+    "exercises_heading": "Bài tập Nghe & Nói",
+    "practice": [
+      {
+        "id": "anh5-u4-p3-read1",
+        "type": "reading",
+        "title": "Dialogue — Our free-time activities",
+        "text": "Nga: What do you do in your free time, Sam?\nSam: I usually play football with my friends.\nNga: How often do you play?\nSam: Three times a week. What about you?\nNga: I like to surf the Internet.\nSam: How often do you do that?\nNga: Once a week, at the weekend."
+      },
+      {
+        "id": "anh5-u4-p3-au1",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "I usually play football with my friends.",
+        "options": [
+          "Yes, it was exciting, but I was tired.",
+          "I usually play football with my friends.",
+          "What do you do with your family at the weekend?",
+          "We usually visit my grandparents."
+        ],
+        "correct": 1,
+        "explanation": "Câu vừa nghe: “I usually play football with my friends.”."
+      },
+      {
+        "id": "anh5-u4-p3-au3",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "Three times a week. What about you?",
+        "options": [
+          "We usually visit my grandparents.",
+          "What do you do there?",
+          "We cook dinner together and play a board game.",
+          "Three times a week. What about you?"
+        ],
+        "correct": 3,
+        "explanation": "Câu vừa nghe: “Three times a week. What about you?”."
+      },
+      {
+        "id": "anh5-u4-p3-au5",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "How often do you do that?",
+        "options": [
+          "We cook dinner together and play a board game.",
+          "How often do you do that?",
+          "What did you do last Sunday?",
+          "We had a picnic in the park."
+        ],
+        "correct": 1,
+        "explanation": "Câu vừa nghe: “How often do you do that?”."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh5-u4-p3-ex1",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "That sounds relaxing!",
+          "I usually play football with my friends.",
+          "Did you have a good Tet holiday, Hoa?",
+          "Yes, I did. It was wonderful."
+        ],
+        "correct": 1,
+        "explanation": "Câu “I usually play football with my friends.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh5-u4-p3-ex2",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "Did you have a good Tet holiday, Hoa?",
+          "Yes, I did. It was wonderful.",
+          "Three times a week. What about you?",
+          "What did you do?"
+        ],
+        "correct": 2,
+        "explanation": "Câu “Three times a week. What about you?” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh5-u4-p3-ex3",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "Yes, I did. It was wonderful.",
+          "What did you do?",
+          "I decorated the house and made sticky rice cakes.",
+          "How often do you do that?"
+        ],
+        "correct": 3,
+        "explanation": "Câu “How often do you do that?” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh5-u4-p3-ex4",
+        "type": "msq",
+        "question_text": "Chọn Đúng/Sai: câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "What do you do in your free time, Sam?",
+          "You should eat lots of vegetables and fruit.",
+          "How often do you play?",
+          "What about sweets?"
+        ],
+        "correct": [
+          0,
+          2
+        ],
+        "explanation": "Đúng: “What do you do in your free time, Sam?”, “How often do you play?”. Hai câu còn lại thuộc Unit khác."
+      },
+      {
+        "id": "anh5-u4-p3-ex5",
+        "type": "sa",
+        "question_text": "Viết từ tiếng Anh có nghĩa là “lướt mạng” (chữ cái đầu: s...):",
+        "correct": "surf the Internet",
+        "explanation": "Đáp án: “surf the Internet”."
+      }
+    ]
+  }
+}

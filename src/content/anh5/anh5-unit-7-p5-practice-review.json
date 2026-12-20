@@ -1,0 +1,199 @@
+{
+  "id": "anh5-unit-7-p5",
+  "name": "Part 5: Practice & Review — Our favourite school activities",
+  "content": {
+    "theory": {
+      "title": "Ôn tập & Tự kiểm tra — Unit 7: Our favourite school activities",
+      "sections": [
+        {
+          "heading": "1. Tóm tắt Unit 7: Our favourite school activities",
+          "content": "<p class='font-bold'>Từ vựng:</p><ul class='list-disc pl-6 space-y-1'><li><strong>painting</strong> /ˈpeɪntɪŋ/ — vẽ tranh</li><li><strong>drama club</strong> /ˈdrɑːmə klʌb/ — câu lạc bộ kịch</li><li><strong>sports festival</strong> /spɔːts ˈfestɪvl/ — hội thao</li><li><strong>join</strong> /dʒɔɪn/ — tham gia</li><li><strong>enjoy</strong> /ɪnˈdʒɔɪ/ — thích thú</li><li><strong>practise</strong> /ˈpræktɪs/ — luyện tập</li></ul><p class='font-bold mt-3'>Mẫu câu:</p><ul class='list-disc pl-6 space-y-1'><li><strong>What do you like doing at school? – I like [V-ing].</strong> → <em>I like painting.</em> (Hỏi và nói hoạt động ở trường bạn thích.)</li><li><strong>Why do you like it? – Because it&#x27;s [adjective].</strong> → <em>Because it&#x27;s creative.</em> (Giải thích lý do thích.)</li></ul>"
+        },
+        {
+          "heading": "2. Cách tự ôn tập hiệu quả",
+          "content": "<ol class='list-decimal pl-6 space-y-2'><li>Đọc to từ vựng và mẫu câu 2 lần, che nghĩa tiếng Việt để tự kiểm tra.</li><li>Lưu 3 từ khó vào Sổ từ SRS bằng nút ★ và ôn lại ngày hôm sau.</li><li>Nói 2–3 câu về chủ đề Unit với người thân.</li></ol>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 5, Unit 7</strong> (Our favourite school activities). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Ghép từ & Điền từ",
+    "exercises_heading": "Kiểm tra cuối Unit",
+    "practice": [
+      {
+        "id": "anh5-u7-p5-m1",
+        "type": "matching",
+        "question": "Ghép nhanh từ với nghĩa:",
+        "pairs": [
+          {
+            "left": "painting",
+            "right": "vẽ tranh"
+          },
+          {
+            "left": "drama club",
+            "right": "câu lạc bộ kịch"
+          },
+          {
+            "left": "sports festival",
+            "right": "hội thao"
+          },
+          {
+            "left": "join",
+            "right": "tham gia"
+          },
+          {
+            "left": "enjoy",
+            "right": "thích thú"
+          },
+          {
+            "left": "practise",
+            "right": "luyện tập"
+          }
+        ],
+        "explanation": "Ôn lại các cặp ghép sai ở Part 1."
+      },
+      {
+        "id": "anh5-u7-p5-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Điền từ thích hợp:",
+        "sentences": [
+          "Do you want to {0} our English club?",
+          "We {0} for the school concert every Friday.",
+          "I {0} reading stories with my friends.",
+          "{0} is a fun activity with colours and brushes."
+        ],
+        "blanks": [
+          "join",
+          "practise",
+          "enjoy",
+          "Painting"
+        ],
+        "explanation": "Đáp án: join, practise, enjoy, Painting."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh5-u7-p5-ex1",
+        "type": "mcq",
+        "question": "Từ tiếng Anh nào có nghĩa là “vẽ tranh”?",
+        "options": [
+          "spring",
+          "painting",
+          "summer",
+          "autumn"
+        ],
+        "correct": 1,
+        "explanation": "“vẽ tranh” là “painting”."
+      },
+      {
+        "id": "anh5-u7-p5-ex2",
+        "type": "mcq",
+        "question": "Từ “drama club” có nghĩa là gì?",
+        "options": [
+          "thuốc",
+          "mùa xuân",
+          "câu lạc bộ kịch",
+          "mùa hè"
+        ],
+        "correct": 2,
+        "explanation": "drama club: câu lạc bộ kịch."
+      },
+      {
+        "id": "anh5-u7-p5-ex3",
+        "type": "mcq",
+        "question": "Từ tiếng Anh nào có nghĩa là “hội thao”?",
+        "options": [
+          "autumn",
+          "winter",
+          "warm",
+          "sports festival"
+        ],
+        "correct": 3,
+        "explanation": "“hội thao” là “sports festival”."
+      },
+      {
+        "id": "anh5-u7-p5-ex4",
+        "type": "mcq",
+        "question": "Từ “join” có nghĩa là gì?",
+        "options": [
+          "tham gia",
+          "mùa hè",
+          "mùa thu",
+          "mùa đông"
+        ],
+        "correct": 0,
+        "explanation": "join: tham gia."
+      },
+      {
+        "id": "anh5-u7-p5-ex5",
+        "type": "mcq",
+        "question": "Điền từ đúng: “We ______ singing together.”",
+        "options": [
+          "taxi",
+          "train",
+          "plane",
+          "enjoy"
+        ],
+        "correct": 3,
+        "explanation": "Câu đầy đủ: We enjoy singing together."
+      },
+      {
+        "id": "anh5-u7-p5-ex6",
+        "type": "matching",
+        "question": "Nối từ với nghĩa đúng:",
+        "pairs": [
+          {
+            "left": "painting",
+            "right": "vẽ tranh"
+          },
+          {
+            "left": "drama club",
+            "right": "câu lạc bộ kịch"
+          },
+          {
+            "left": "sports festival",
+            "right": "hội thao"
+          },
+          {
+            "left": "join",
+            "right": "tham gia"
+          },
+          {
+            "left": "enjoy",
+            "right": "thích thú"
+          }
+        ],
+        "explanation": "Ôn lại bảng từ vựng ở Part 1."
+      },
+      {
+        "id": "anh5-u7-p5-ex7",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Điền từ vào câu:",
+        "sentences": [
+          "Do you want to {0} our English club?",
+          "We {0} for the school concert every Friday.",
+          "I {0} reading stories with my friends.",
+          "{0} is a fun activity with colours and brushes."
+        ],
+        "blanks": [
+          "join",
+          "practise",
+          "enjoy",
+          "Painting"
+        ],
+        "explanation": "Đáp án: join, practise, enjoy, Painting."
+      },
+      {
+        "id": "anh5-u7-p5-ex8",
+        "type": "sa",
+        "question_text": "Viết từ tiếng Anh có nghĩa là “luyện tập” (chữ cái đầu: p...):",
+        "correct": "practise",
+        "explanation": "Đáp án: “practise”."
+      }
+    ]
+  }
+}

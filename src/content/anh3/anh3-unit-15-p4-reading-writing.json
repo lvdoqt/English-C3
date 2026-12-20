@@ -1,0 +1,87 @@
+{
+  "id": "anh3-unit-15-p4",
+  "name": "Part 4: Reading & Writing — At the dining table",
+  "content": {
+    "theory": {
+      "title": "Đọc & Viết — Unit 15: At the dining table",
+      "sections": [
+        {
+          "heading": "1. Reading — Dinner time",
+          "content": "<div class='bg-amber-50 dark:bg-amber-900/20 border-l-4 border-amber-500 p-5 rounded-xl whitespace-pre-line leading-relaxed'>It is dinner time. My family sits at the table. There is rice, fish and vegetables. My dad has some chicken. My sister drinks milk. I drink water. We eat and talk together. Dinner is the best time.</div>"
+        },
+        {
+          "heading": "2. Đề bài (Task) — Luyện viết",
+          "content": "<p>Write about your dinner. Say what food you have. Say what you drink. Say what you like best.</p><p class='mt-2 font-semibold'>Độ dài gợi ý: 20–40 words.</p>"
+        },
+        {
+          "heading": "3. Bài mẫu tham khảo (Model answer)",
+          "content": "<p class='italic'>At dinner, I have rice, fish and vegetables. My mother cooks chicken, too. I drink water. My brother drinks milk. I like chicken the best. Dinner is yummy.</p>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 3, Unit 15</strong> (At the dining table). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Đọc bài và nghe đọc mẫu",
+    "exercises_heading": "Bài tập Đọc hiểu & Viết",
+    "practice": [
+      {
+        "id": "anh3-u15-p4-read1",
+        "type": "reading",
+        "title": "Dinner time",
+        "text": "It is dinner time. My family sits at the table. There is rice, fish and vegetables. My dad has some chicken. My sister drinks milk. I drink water. We eat and talk together. Dinner is the best time."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh3-u15-p4-ex1",
+        "type": "reading",
+        "question": "Read the text and answer the questions.",
+        "passage": "It is dinner time. My family sits at the table. There is rice, fish and vegetables. My dad has some chicken. My sister drinks milk. I drink water. We eat and talk together. Dinner is the best time.",
+        "questions": [
+          {
+            "question": "What does the writer's dad have?",
+            "options": [
+              "Chicken",
+              "Fish",
+              "Milk",
+              "Water"
+            ],
+            "correct": 0,
+            "explanation": "My dad has some chicken."
+          },
+          {
+            "question": "What does the sister drink?",
+            "options": [
+              "Water",
+              "Juice",
+              "Tea",
+              "Milk"
+            ],
+            "correct": 3,
+            "explanation": "My sister drinks milk."
+          },
+          {
+            "question": "What does the writer drink?",
+            "options": [
+              "Milk",
+              "Water",
+              "Coffee",
+              "Juice"
+            ],
+            "correct": 1,
+            "explanation": "I drink water."
+          }
+        ]
+      },
+      {
+        "id": "anh3-u15-p4-ex2",
+        "type": "essay",
+        "question": "Write about your dinner. Say what food you have. Say what you drink. Say what you like best. (20–40 words)",
+        "answer_guide": "Bài mẫu: At dinner, I have rice, fish and vegetables. My mother cooks chicken, too. I drink water. My brother drinks milk. I like chicken the best. Dinner is yummy.",
+        "explanation": "Tự đánh giá: đúng chủ đề, câu đủ chủ ngữ – động từ, dùng từ vựng của Unit, viết hoa đầu câu và có dấu chấm."
+      }
+    ]
+  }
+}

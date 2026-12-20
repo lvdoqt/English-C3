@@ -1,0 +1,87 @@
+{
+  "id": "anh5-unit-10-p4",
+  "name": "Part 4: Reading & Writing — Our school trip",
+  "content": {
+    "theory": {
+      "title": "Đọc & Viết — Unit 10: Our school trip",
+      "sections": [
+        {
+          "heading": "1. Reading — Our Trip to the Museum",
+          "content": "<div class='bg-amber-50 dark:bg-amber-900/20 border-l-4 border-amber-500 p-5 rounded-xl whitespace-pre-line leading-relaxed'>Last Friday, our class went to the History Museum. We travelled there by coach. First, we watched a short film about old Viet Nam. Then we looked at ancient pots and coins. At the gift shop, I bought a small souvenir for my grandma. We took many photos. The trip was exciting, but we were very tired.</div>"
+        },
+        {
+          "heading": "2. Đề bài (Task) — Luyện viết",
+          "content": "<p>Write a short paragraph about a school trip you went on. Where did you go and what did you do?</p><p class='mt-2 font-semibold'>Độ dài gợi ý: 35–60 words.</p>"
+        },
+        {
+          "heading": "3. Bài mẫu tham khảo (Model answer)",
+          "content": "<p class='italic'>Last month, my class went to the zoo. We went there by coach. We saw lions, monkeys and elephants. I took many photos of the baby tigers. At the gift shop, I bought a small souvenir for my sister. The trip was exciting, but we were tired.</p>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 5, Unit 10</strong> (Our school trip). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Đọc bài và nghe đọc mẫu",
+    "exercises_heading": "Bài tập Đọc hiểu & Viết",
+    "practice": [
+      {
+        "id": "anh5-u10-p4-read1",
+        "type": "reading",
+        "title": "Our Trip to the Museum",
+        "text": "Last Friday, our class went to the History Museum. We travelled there by coach. First, we watched a short film about old Viet Nam. Then we looked at ancient pots and coins. At the gift shop, I bought a small souvenir for my grandma. We took many photos. The trip was exciting, but we were very tired."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh5-u10-p4-ex1",
+        "type": "reading",
+        "question": "Read the text and answer the questions.",
+        "passage": "Last Friday, our class went to the History Museum. We travelled there by coach. First, we watched a short film about old Viet Nam. Then we looked at ancient pots and coins. At the gift shop, I bought a small souvenir for my grandma. We took many photos. The trip was exciting, but we were very tired.",
+        "questions": [
+          {
+            "question": "How did the class travel?",
+            "options": [
+              "By train",
+              "By bus",
+              "By coach",
+              "By bike"
+            ],
+            "correct": 2,
+            "explanation": "Cả lớp đi bằng xe khách (coach)."
+          },
+          {
+            "question": "What did they watch first?",
+            "options": [
+              "A film",
+              "A play",
+              "A song",
+              "A robot show"
+            ],
+            "correct": 0,
+            "explanation": "Đầu tiên các bạn xem một bộ phim ngắn."
+          },
+          {
+            "question": "Who was the souvenir for?",
+            "options": [
+              "The teacher",
+              "The writer's mum",
+              "A friend",
+              "The writer's grandma"
+            ],
+            "correct": 3,
+            "explanation": "Tác giả mua quà lưu niệm cho bà."
+          }
+        ]
+      },
+      {
+        "id": "anh5-u10-p4-ex2",
+        "type": "essay",
+        "question": "Write a short paragraph about a school trip you went on. Where did you go and what did you do? (35–60 words)",
+        "answer_guide": "Bài mẫu: Last month, my class went to the zoo. We went there by coach. We saw lions, monkeys and elephants. I took many photos of the baby tigers. At the gift shop, I bought a small souvenir for my sister. The trip was exciting, but we were tired.",
+        "explanation": "Tự đánh giá: đúng chủ đề, câu đủ chủ ngữ – động từ, dùng từ vựng của Unit, viết hoa đầu câu và có dấu chấm."
+      }
+    ]
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "id": "anh5-unit-9-p3",
+  "name": "Part 3: Listening & Speaking — Our outdoor activities",
+  "content": {
+    "theory": {
+      "title": "Nghe & Nói — Unit 9: Our outdoor activities",
+      "sections": [
+        {
+          "heading": "1. Dialogue — Hội thoại Unit 9",
+          "content": "<div class='bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl p-5 space-y-2'><p><strong class='text-sky-700 dark:text-sky-300'>Dad:</strong> The weather is lovely today.</p><p><strong class='text-sky-700 dark:text-sky-300'>Nam:</strong> Yes! Can we go to the park?</p><p><strong class='text-sky-700 dark:text-sky-300'>Dad:</strong> Sure. What do you want to do?</p><p><strong class='text-sky-700 dark:text-sky-300'>Nam:</strong> I want to fly my kite.</p><p><strong class='text-sky-700 dark:text-sky-300'>Dad:</strong> Look! What are those children doing?</p><p><strong class='text-sky-700 dark:text-sky-300'>Nam:</strong> They are skating on the path.</p><p><strong class='text-sky-700 dark:text-sky-300'>Dad:</strong> Let&#x27;s join them after that.</p></div>"
+        },
+        {
+          "heading": "2. Model Sentences — Câu mẫu luyện nói",
+          "content": "<ul class='list-disc pl-6 space-y-2 font-medium'><li>What is Lan doing? She is cycling.</li><li>They are flying kites.</li><li>They are skating in the park.</li><li>Let&#x27;s fly a kite today.</li><li>Cycling is good for your legs.</li></ul>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 5, Unit 9</strong> (Our outdoor activities). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Nghe hội thoại & Chọn câu",
+    "exercises_heading": "Bài tập Nghe & Nói",
+    "practice": [
+      {
+        "id": "anh5-u9-p3-read1",
+        "type": "reading",
+        "title": "Dialogue — Our outdoor activities",
+        "text": "Dad: The weather is lovely today.\nNam: Yes! Can we go to the park?\nDad: Sure. What do you want to do?\nNam: I want to fly my kite.\nDad: Look! What are those children doing?\nNam: They are skating on the path.\nDad: Let's join them after that."
+      },
+      {
+        "id": "anh5-u9-p3-au1",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "Yes! Can we go to the park?",
+        "options": [
+          "Look at this photo. This is my new friend.",
+          "What's her name?",
+          "Yes! Can we go to the park?",
+          "Her name is Yuki."
+        ],
+        "correct": 2,
+        "explanation": "Câu vừa nghe: “Yes! Can we go to the park?”."
+      },
+      {
+        "id": "anh5-u9-p3-au3",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "I want to fly my kite.",
+        "options": [
+          "I want to fly my kite.",
+          "Her name is Yuki.",
+          "What nationality is she?",
+          "She is Japanese. She is very friendly."
+        ],
+        "correct": 0,
+        "explanation": "Câu vừa nghe: “I want to fly my kite.”."
+      },
+      {
+        "id": "anh5-u9-p3-au5",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "They are skating on the path.",
+        "options": [
+          "She is Japanese. She is very friendly.",
+          "What language does she speak?",
+          "They are skating on the path.",
+          "She speaks Japanese and a little English."
+        ],
+        "correct": 2,
+        "explanation": "Câu vừa nghe: “They are skating on the path.”."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh5-u9-p3-ex1",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "Because I want to help people.",
+          "That's great! And you, Lisa?",
+          "Yes! Can we go to the park?",
+          "I want to be an architect because I like drawing houses."
+        ],
+        "correct": 2,
+        "explanation": "Câu “Yes! Can we go to the park?” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh5-u9-p3-ex2",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "That's great! And you, Lisa?",
+          "I want to be an architect because I like drawing houses.",
+          "Good luck to both of you!",
+          "I want to fly my kite."
+        ],
+        "correct": 3,
+        "explanation": "Câu “I want to fly my kite.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh5-u9-p3-ex3",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "They are skating on the path.",
+          "I want to be an architect because I like drawing houses.",
+          "Good luck to both of you!",
+          "Excuse me, where is the library?"
+        ],
+        "correct": 0,
+        "explanation": "Câu “They are skating on the path.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh5-u9-p3-ex4",
+        "type": "msq",
+        "question_text": "Chọn Đúng/Sai: câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "The weather is lovely today.",
+          "We saw robots and took lots of photos.",
+          "Sure. What do you want to do?",
+          "Was it fun?"
+        ],
+        "correct": [
+          0,
+          2
+        ],
+        "explanation": "Đúng: “The weather is lovely today.”, “Sure. What do you want to do?”. Hai câu còn lại thuộc Unit khác."
+      },
+      {
+        "id": "anh5-u9-p3-ex5",
+        "type": "sa",
+        "question_text": "Viết từ tiếng Anh có nghĩa là “trượt patin” (chữ cái đầu: s...):",
+        "correct": "skating",
+        "explanation": "Đáp án: “skating”."
+      }
+    ]
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "id": "anh4-unit-14-p3",
+  "name": "Part 3: Listening & Speaking — Daily activities",
+  "content": {
+    "theory": {
+      "title": "Nghe & Nói — Unit 14: Daily activities",
+      "sections": [
+        {
+          "heading": "1. Dialogue — Hội thoại Unit 14",
+          "content": "<div class='bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl p-5 space-y-2'><p><strong class='text-sky-700 dark:text-sky-300'>Tom:</strong> What do you do after school, Hoa?</p><p><strong class='text-sky-700 dark:text-sky-300'>Hoa:</strong> I do my homework first.</p><p><strong class='text-sky-700 dark:text-sky-300'>Tom:</strong> What do you do in the evening?</p><p><strong class='text-sky-700 dark:text-sky-300'>Hoa:</strong> I help my mum and watch TV.</p><p><strong class='text-sky-700 dark:text-sky-300'>Tom:</strong> How often do you tidy your room?</p><p><strong class='text-sky-700 dark:text-sky-300'>Hoa:</strong> I tidy it every Sunday.</p><p><strong class='text-sky-700 dark:text-sky-300'>Hoa:</strong> And you?</p><p><strong class='text-sky-700 dark:text-sky-300'>Tom:</strong> I sometimes forget, but I try!</p></div>"
+        },
+        {
+          "heading": "2. Model Sentences — Câu mẫu luyện nói",
+          "content": "<ul class='list-disc pl-6 space-y-2 font-medium'><li>What do you do in the evening? – I watch TV.</li><li>How often do you tidy your room? – I often tidy it.</li><li>I brush my teeth every morning.</li><li>I do my homework after school.</li><li>She washes the dishes.</li></ul>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 4, Unit 14</strong> (Daily activities). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Nghe hội thoại & Chọn câu",
+    "exercises_heading": "Bài tập Nghe & Nói",
+    "practice": [
+      {
+        "id": "anh4-u14-p3-read1",
+        "type": "reading",
+        "title": "Dialogue — Daily activities",
+        "text": "Tom: What do you do after school, Hoa?\nHoa: I do my homework first.\nTom: What do you do in the evening?\nHoa: I help my mum and watch TV.\nTom: How often do you tidy your room?\nHoa: I tidy it every Sunday.\nHoa: And you?\nTom: I sometimes forget, but I try!"
+      },
+      {
+        "id": "anh4-u14-p3-au1",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "I do my homework first.",
+        "options": [
+          "What do you do in the evening?",
+          "I help my mum and watch TV.",
+          "How often do you tidy your room?",
+          "I do my homework first."
+        ],
+        "correct": 3,
+        "explanation": "Câu vừa nghe: “I do my homework first.”."
+      },
+      {
+        "id": "anh4-u14-p3-au3",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "I help my mum and watch TV.",
+        "options": [
+          "How often do you tidy your room?",
+          "I help my mum and watch TV.",
+          "I tidy it every Sunday.",
+          "And you?"
+        ],
+        "correct": 1,
+        "explanation": "Câu vừa nghe: “I help my mum and watch TV.”."
+      },
+      {
+        "id": "anh4-u14-p3-au5",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "I tidy it every Sunday.",
+        "options": [
+          "And you?",
+          "I sometimes forget, but I try!",
+          "What do you do at the weekend, Ben?",
+          "I tidy it every Sunday."
+        ],
+        "correct": 3,
+        "explanation": "Câu vừa nghe: “I tidy it every Sunday.”."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh4-u14-p3-ex1",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "Can I help you?",
+          "Yes, please. How much is this T-shirt?",
+          "It's eighty thousand dong.",
+          "I do my homework first."
+        ],
+        "correct": 3,
+        "explanation": "Câu “I do my homework first.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh4-u14-p3-ex2",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "I help my mum and watch TV.",
+          "Yes, please. How much is this T-shirt?",
+          "It's eighty thousand dong.",
+          "That's cheap! And how much are the shoes?"
+        ],
+        "correct": 0,
+        "explanation": "Câu “I help my mum and watch TV.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh4-u14-p3-ex3",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "It's eighty thousand dong.",
+          "I tidy it every Sunday.",
+          "That's cheap! And how much are the shoes?",
+          "They're two hundred thousand dong."
+        ],
+        "correct": 1,
+        "explanation": "Câu “I tidy it every Sunday.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh4-u14-p3-ex4",
+        "type": "msq",
+        "question_text": "Chọn Đúng/Sai: câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "What do you do after school, Hoa?",
+          "I can't ride a bike, but I can draw.",
+          "What do you do in the evening?",
+          "Wow! Can you draw me a cat?"
+        ],
+        "correct": [
+          0,
+          2
+        ],
+        "explanation": "Đúng: “What do you do after school, Hoa?”, “What do you do in the evening?”. Hai câu còn lại thuộc Unit khác."
+      },
+      {
+        "id": "anh4-u14-p3-ex5",
+        "type": "sa",
+        "question_text": "Viết từ tiếng Anh có nghĩa là “đánh (răng)” (chữ cái đầu: b...):",
+        "correct": "brush",
+        "explanation": "Đáp án: “brush”."
+      }
+    ]
+  }
+}

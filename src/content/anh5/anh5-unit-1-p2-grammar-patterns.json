@@ -1,0 +1,175 @@
+{
+  "id": "anh5-unit-1-p2",
+  "name": "Part 2: Grammar & Sentence Patterns — All about me",
+  "content": {
+    "theory": {
+      "title": "Mẫu câu & Ngữ pháp — Unit 1: All about me",
+      "sections": [
+        {
+          "heading": "1. Mẫu câu & Ngữ pháp trọng tâm — Unit 1",
+          "content": "<div class='grid grid-cols-1 md:grid-cols-2 gap-4'><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200'>Lesson 1: What is your [thing]?</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Hỏi thông tin cá nhân của bạn (địa chỉ, sở thích...).</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>What is your hobby?</em></p></div><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200'>Lesson 2: Where are you from?</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Hỏi bạn đến từ đâu.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>I&#x27;m from Da Nang, a city in Viet Nam.</em></p></div></div>"
+        },
+        {
+          "heading": "2. Câu ví dụ theo từ vựng",
+          "content": "<ul class='list-disc pl-6 space-y-2'><li>My hobby is drawing. <span class='text-xs text-gray-500'>(Sở thích của tớ là vẽ.)</span></li><li>What is your address? <span class='text-xs text-gray-500'>(Địa chỉ của bạn là gì?)</span></li><li>My hometown is by the sea. <span class='text-xs text-gray-500'>(Quê tớ ở gần biển.)</span></li><li>Her nickname is Bee. <span class='text-xs text-gray-500'>(Biệt danh của bạn ấy là Bee.)</span></li><li>Blue is my favourite colour. <span class='text-xs text-gray-500'>(Xanh dương là màu tớ thích nhất.)</span></li><li>My neighbour is very kind. <span class='text-xs text-gray-500'>(Hàng xóm của tớ rất tốt bụng.)</span></li></ul>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 5, Unit 1</strong> (All about me). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Ghép câu & Điền từ",
+    "exercises_heading": "Bài tập Mẫu câu & Ngữ pháp",
+    "practice": [
+      {
+        "id": "anh5-u1-p2-m1",
+        "type": "matching",
+        "question": "Ghép câu tiếng Anh với tình huống sử dụng:",
+        "pairs": [
+          {
+            "left": "What is your hobby?",
+            "right": "Hỏi thông tin cá nhân của bạn (địa chỉ, sở thích...)."
+          },
+          {
+            "left": "I'm from Da Nang, a city in Viet Nam.",
+            "right": "Hỏi bạn đến từ đâu."
+          }
+        ],
+        "explanation": "Mỗi mẫu câu dùng trong một tình huống giao tiếp riêng."
+      },
+      {
+        "id": "anh5-u1-p2-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Chọn từ điền vào chỗ trống:",
+        "sentences": [
+          "My {0} is playing the guitar.",
+          "Green is my {0} colour.",
+          "My {0} is a small town near the river.",
+          "Our {0} often brings us fruit."
+        ],
+        "blanks": [
+          "hobby",
+          "favourite",
+          "hometown",
+          "neighbour"
+        ],
+        "explanation": "Đáp án: hobby, favourite, hometown, neighbour."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh5-u1-p2-ex1",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “My ______ is drawing.” (Sở thích của tớ là vẽ.)",
+        "options": [
+          "Japanese",
+          "Australian",
+          "hobby",
+          "friendly"
+        ],
+        "correct": 2,
+        "explanation": "Câu hoàn chỉnh: My hobby is drawing."
+      },
+      {
+        "id": "anh5-u1-p2-ex2",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “What is your ______?” (Địa chỉ của bạn là gì?)",
+        "options": [
+          "Australian",
+          "friendly",
+          "language",
+          "address"
+        ],
+        "correct": 3,
+        "explanation": "Câu hoàn chỉnh: What is your address?"
+      },
+      {
+        "id": "anh5-u1-p2-ex3",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “My ______ is by the sea.” (Quê tớ ở gần biển.)",
+        "options": [
+          "hometown",
+          "friendly",
+          "language",
+          "country"
+        ],
+        "correct": 0,
+        "explanation": "Câu hoàn chỉnh: My hometown is by the sea."
+      },
+      {
+        "id": "anh5-u1-p2-ex4",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “Her ______ is Bee.” (Biệt danh của bạn ấy là Bee.)",
+        "options": [
+          "language",
+          "nickname",
+          "country",
+          "surf the Internet"
+        ],
+        "correct": 1,
+        "explanation": "Câu hoàn chỉnh: Her nickname is Bee."
+      },
+      {
+        "id": "anh5-u1-p2-ex5",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “Blue is my ______ colour.” (Xanh dương là màu tớ thích nhất.)",
+        "options": [
+          "country",
+          "surf the Internet",
+          "favourite",
+          "go camping"
+        ],
+        "correct": 2,
+        "explanation": "Câu hoàn chỉnh: Blue is my favourite colour."
+      },
+      {
+        "id": "anh5-u1-p2-ex6",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “My ______ is very kind.” (Hàng xóm của tớ rất tốt bụng.)",
+        "options": [
+          "surf the Internet",
+          "go camping",
+          "do puzzles",
+          "neighbour"
+        ],
+        "correct": 3,
+        "explanation": "Câu hoàn chỉnh: My neighbour is very kind."
+      },
+      {
+        "id": "anh5-u1-p2-ex7",
+        "type": "mcq",
+        "question": "Câu “What is your hobby?” dùng khi nào?",
+        "options": [
+          "Hỏi vị trí của nhiều đồ vật.",
+          "Hỏi và nói hành động đang diễn ra.",
+          "Hỏi thông tin cá nhân của bạn (địa chỉ, sở thích...).",
+          "Hỏi hành động của nhiều người."
+        ],
+        "correct": 2,
+        "explanation": "“What is your [thing]?”: Hỏi thông tin cá nhân của bạn (địa chỉ, sở thích...)."
+      },
+      {
+        "id": "anh5-u1-p2-ex8",
+        "type": "mcq",
+        "question": "Câu “I'm from Da Nang, a city in Viet Nam.” dùng khi nào?",
+        "options": [
+          "Hỏi và nói hành động đang diễn ra.",
+          "Hỏi hành động của nhiều người.",
+          "Hỏi và nói nơi đã đi.",
+          "Hỏi bạn đến từ đâu."
+        ],
+        "correct": 3,
+        "explanation": "“Where are you from?”: Hỏi bạn đến từ đâu."
+      },
+      {
+        "id": "anh5-u1-p2-ex9",
+        "type": "sa",
+        "question_text": "Điền một từ còn thiếu: “My ______ is playing the guitar.”",
+        "correct": "hobby",
+        "explanation": "Đáp án đúng là “hobby”."
+      }
+    ]
+  }
+}

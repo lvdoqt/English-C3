@@ -1,0 +1,175 @@
+{
+  "id": "anh4-unit-9-p2",
+  "name": "Part 2: Grammar & Sentence Patterns — Our sports day",
+  "content": {
+    "theory": {
+      "title": "Mẫu câu & Ngữ pháp — Unit 9: Our sports day",
+      "sections": [
+        {
+          "heading": "1. Mẫu câu & Ngữ pháp trọng tâm — Unit 9",
+          "content": "<div class='grid grid-cols-1 md:grid-cols-2 gap-4'><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200'>Lesson 1: What sports do you like? – I like [sport].</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Hỏi và trả lời về môn thể thao yêu thích.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>What sports do you like? – I like badminton.</em></p></div><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200'>Lesson 2: Do you like [sport]? – Yes, I do. / No, I don&#x27;t.</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Hỏi bạn có thích một môn thể thao không.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>Do you like football? – Yes, I do.</em></p></div></div>"
+        },
+        {
+          "heading": "2. Câu ví dụ theo từ vựng",
+          "content": "<ul class='list-disc pl-6 space-y-2'><li>Boys play football on sports day. <span class='text-xs text-gray-500'>(Các bạn nam chơi bóng đá vào ngày hội thể thao.)</span></li><li>She plays badminton well. <span class='text-xs text-gray-500'>(Cô ấy chơi cầu lông giỏi.)</span></li><li>We play basketball in the gym. <span class='text-xs text-gray-500'>(Chúng tớ chơi bóng rổ trong phòng thể dục.)</span></li><li>My brother likes table tennis. <span class='text-xs text-gray-500'>(Anh trai tớ thích bóng bàn.)</span></li><li>I win the race! <span class='text-xs text-gray-500'>(Tớ thắng cuộc đua!)</span></li><li>Our team is the best. <span class='text-xs text-gray-500'>(Đội của chúng tớ là giỏi nhất.)</span></li></ul>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 4, Unit 9</strong> (Our sports day). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Ghép câu & Điền từ",
+    "exercises_heading": "Bài tập Mẫu câu & Ngữ pháp",
+    "practice": [
+      {
+        "id": "anh4-u9-p2-m1",
+        "type": "matching",
+        "question": "Ghép câu tiếng Anh với tình huống sử dụng:",
+        "pairs": [
+          {
+            "left": "What sports do you like? – I like badminton.",
+            "right": "Hỏi và trả lời về môn thể thao yêu thích."
+          },
+          {
+            "left": "Do you like football? – Yes, I do.",
+            "right": "Hỏi bạn có thích một môn thể thao không."
+          }
+        ],
+        "explanation": "Mỗi mẫu câu dùng trong một tình huống giao tiếp riêng."
+      },
+      {
+        "id": "anh4-u9-p2-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Chọn từ điền vào chỗ trống:",
+        "sentences": [
+          "Boys kick the ball in {0}.",
+          "We hit the shuttlecock in {0}.",
+          "Our {0} wins the game.",
+          "I run fast in the {0}."
+        ],
+        "blanks": [
+          "football",
+          "badminton",
+          "team",
+          "race"
+        ],
+        "explanation": "Đáp án: football, badminton, team, race."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh4-u9-p2-ex1",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “Boys play ______ on sports day.” (Các bạn nam chơi bóng đá vào ngày hội thể thao.)",
+        "options": [
+          "shopping centre",
+          "T-shirt",
+          "football",
+          "skirt"
+        ],
+        "correct": 2,
+        "explanation": "Câu hoàn chỉnh: Boys play football on sports day."
+      },
+      {
+        "id": "anh4-u9-p2-ex2",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “She plays ______ well.” (Cô ấy chơi cầu lông giỏi.)",
+        "options": [
+          "T-shirt",
+          "skirt",
+          "shoes",
+          "badminton"
+        ],
+        "correct": 3,
+        "explanation": "Câu hoàn chỉnh: She plays badminton well."
+      },
+      {
+        "id": "anh4-u9-p2-ex3",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “We play ______ in the gym.” (Chúng tớ chơi bóng rổ trong phòng thể dục.)",
+        "options": [
+          "basketball",
+          "skirt",
+          "shoes",
+          "expensive"
+        ],
+        "correct": 0,
+        "explanation": "Câu hoàn chỉnh: We play basketball in the gym."
+      },
+      {
+        "id": "anh4-u9-p2-ex4",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “My brother likes ______.” (Anh trai tớ thích bóng bàn.)",
+        "options": [
+          "shoes",
+          "table tennis",
+          "expensive",
+          "cheap"
+        ],
+        "correct": 1,
+        "explanation": "Câu hoàn chỉnh: My brother likes table tennis."
+      },
+      {
+        "id": "anh4-u9-p2-ex5",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “I win the ______!” (Tớ thắng cuộc đua!)",
+        "options": [
+          "expensive",
+          "cheap",
+          "race",
+          "elephant"
+        ],
+        "correct": 2,
+        "explanation": "Câu hoàn chỉnh: I win the race!"
+      },
+      {
+        "id": "anh4-u9-p2-ex6",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “Our ______ is the best.” (Đội của chúng tớ là giỏi nhất.)",
+        "options": [
+          "cheap",
+          "elephant",
+          "monkey",
+          "team"
+        ],
+        "correct": 3,
+        "explanation": "Câu hoàn chỉnh: Our team is the best."
+      },
+      {
+        "id": "anh4-u9-p2-ex7",
+        "type": "mcq",
+        "question": "Câu “What sports do you like? – I like badminton.” dùng khi nào?",
+        "options": [
+          "Hỏi về quốc tịch của một người.",
+          "Hỏi và trả lời về giờ.",
+          "Hỏi và trả lời về môn thể thao yêu thích.",
+          "Hỏi giờ làm một việc hằng ngày."
+        ],
+        "correct": 2,
+        "explanation": "“What sports do you like? – I like [sport].”: Hỏi và trả lời về môn thể thao yêu thích."
+      },
+      {
+        "id": "anh4-u9-p2-ex8",
+        "type": "mcq",
+        "question": "Câu “Do you like football? – Yes, I do.” dùng khi nào?",
+        "options": [
+          "Hỏi và trả lời về giờ.",
+          "Hỏi giờ làm một việc hằng ngày.",
+          "Hỏi và trả lời hôm nay là thứ mấy.",
+          "Hỏi bạn có thích một môn thể thao không."
+        ],
+        "correct": 3,
+        "explanation": "“Do you like [sport]? – Yes, I do. / No, I don't.”: Hỏi bạn có thích một môn thể thao không."
+      },
+      {
+        "id": "anh4-u9-p2-ex9",
+        "type": "sa",
+        "question_text": "Điền một từ còn thiếu: “Boys kick the ball in ______.”",
+        "correct": "football",
+        "explanation": "Đáp án đúng là “football”."
+      }
+    ]
+  }
+}

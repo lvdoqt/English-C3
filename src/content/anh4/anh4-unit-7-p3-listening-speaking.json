@@ -1,0 +1,139 @@
+{
+  "id": "anh4-unit-7-p3",
+  "name": "Part 3: Listening & Speaking — Our timetables",
+  "content": {
+    "theory": {
+      "title": "Nghe & Nói — Unit 7: Our timetables",
+      "sections": [
+        {
+          "heading": "1. Dialogue — Hội thoại Unit 7",
+          "content": "<div class='bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl p-5 space-y-2'><p><strong class='text-sky-700 dark:text-sky-300'>Nam:</strong> What do we have today?</p><p><strong class='text-sky-700 dark:text-sky-300'>Hoa:</strong> It&#x27;s Tuesday. We have art and English.</p><p><strong class='text-sky-700 dark:text-sky-300'>Nam:</strong> Great! I love English.</p><p><strong class='text-sky-700 dark:text-sky-300'>Hoa:</strong> When do you have music?</p><p><strong class='text-sky-700 dark:text-sky-300'>Nam:</strong> I have it on Thursday.</p><p><strong class='text-sky-700 dark:text-sky-300'>Hoa:</strong> Oh, me too! Let&#x27;s check the timetable.</p><p><strong class='text-sky-700 dark:text-sky-300'>Nam:</strong> Yes, it&#x27;s on the wall.</p></div>"
+        },
+        {
+          "heading": "2. Model Sentences — Câu mẫu luyện nói",
+          "content": "<ul class='list-disc pl-6 space-y-2 font-medium'><li>What do you have on Tuesday? – I have art.</li><li>When do you have music? – I have it on Thursday.</li><li>Our timetable is on the wall.</li><li>Maths is my favourite subject.</li><li>The first lesson starts at seven.</li></ul>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 4, Unit 7</strong> (Our timetables). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Nghe hội thoại & Chọn câu",
+    "exercises_heading": "Bài tập Nghe & Nói",
+    "practice": [
+      {
+        "id": "anh4-u7-p3-read1",
+        "type": "reading",
+        "title": "Dialogue — Our timetables",
+        "text": "Nam: What do we have today?\nHoa: It's Tuesday. We have art and English.\nNam: Great! I love English.\nHoa: When do you have music?\nNam: I have it on Thursday.\nHoa: Oh, me too! Let's check the timetable.\nNam: Yes, it's on the wall."
+      },
+      {
+        "id": "anh4-u7-p3-au1",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "It's Tuesday. We have art and English.",
+        "options": [
+          "It's Tuesday. We have art and English.",
+          "Yes, there is a lot of traffic.",
+          "Thanks for your help!",
+          "Can I help you?"
+        ],
+        "correct": 0,
+        "explanation": "Câu vừa nghe: “It's Tuesday. We have art and English.”."
+      },
+      {
+        "id": "anh4-u7-p3-au3",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "When do you have music?",
+        "options": [
+          "Can I help you?",
+          "Yes, please. How much is this T-shirt?",
+          "When do you have music?",
+          "It's eighty thousand dong."
+        ],
+        "correct": 2,
+        "explanation": "Câu vừa nghe: “When do you have music?”."
+      },
+      {
+        "id": "anh4-u7-p3-au5",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "Oh, me too! Let's check the timetable.",
+        "options": [
+          "Oh, me too! Let's check the timetable.",
+          "It's eighty thousand dong.",
+          "That's cheap! And how much are the shoes?",
+          "They're two hundred thousand dong."
+        ],
+        "correct": 0,
+        "explanation": "Câu vừa nghe: “Oh, me too! Let's check the timetable.”."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh4-u7-p3-ex1",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "It's Tuesday. We have art and English.",
+          "What animal do you like?",
+          "I like dolphins. They can jump very high.",
+          "I like monkeys. They're funny."
+        ],
+        "correct": 0,
+        "explanation": "Câu “It's Tuesday. We have art and English.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh4-u7-p3-ex2",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "I like dolphins. They can jump very high.",
+          "When do you have music?",
+          "I like monkeys. They're funny.",
+          "Welcome to summer camp, everyone!"
+        ],
+        "correct": 1,
+        "explanation": "Câu “When do you have music?” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh4-u7-p3-ex3",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "I like monkeys. They're funny.",
+          "Welcome to summer camp, everyone!",
+          "Oh, me too! Let's check the timetable.",
+          "Where do we sleep?"
+        ],
+        "correct": 2,
+        "explanation": "Câu “Oh, me too! Let's check the timetable.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh4-u7-p3-ex4",
+        "type": "msq",
+        "question_text": "Chọn Đúng/Sai: câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "What do we have today?",
+          "What do you do on Wednesday?",
+          "Great! I love English.",
+          "I play football after school."
+        ],
+        "correct": [
+          0,
+          2
+        ],
+        "explanation": "Đúng: “What do we have today?”, “Great! I love English.”. Hai câu còn lại thuộc Unit khác."
+      },
+      {
+        "id": "anh4-u7-p3-ex5",
+        "type": "sa",
+        "question_text": "Viết từ tiếng Anh có nghĩa là “thời khóa biểu” (chữ cái đầu: t...):",
+        "correct": "timetable",
+        "explanation": "Đáp án: “timetable”."
+      }
+    ]
+  }
+}

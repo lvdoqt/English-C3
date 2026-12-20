@@ -1,0 +1,139 @@
+{
+  "id": "anh4-unit-13-p3",
+  "name": "Part 3: Listening & Speaking — Appearance",
+  "content": {
+    "theory": {
+      "title": "Nghe & Nói — Unit 13: Appearance",
+      "sections": [
+        {
+          "heading": "1. Dialogue — Hội thoại Unit 13",
+          "content": "<div class='bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl p-5 space-y-2'><p><strong class='text-sky-700 dark:text-sky-300'>Lan:</strong> Look at that boy. Who is he?</p><p><strong class='text-sky-700 dark:text-sky-300'>Peter:</strong> He&#x27;s my cousin, Jack.</p><p><strong class='text-sky-700 dark:text-sky-300'>Lan:</strong> What does he look like?</p><p><strong class='text-sky-700 dark:text-sky-300'>Peter:</strong> He&#x27;s tall and strong.</p><p><strong class='text-sky-700 dark:text-sky-300'>Lan:</strong> Does he have curly hair?</p><p><strong class='text-sky-700 dark:text-sky-300'>Peter:</strong> Yes, he does. And he wears glasses.</p><p><strong class='text-sky-700 dark:text-sky-300'>Lan:</strong> He looks friendly!</p></div>"
+        },
+        {
+          "heading": "2. Model Sentences — Câu mẫu luyện nói",
+          "content": "<ul class='list-disc pl-6 space-y-2 font-medium'><li>What does she look like? – She is tall and slim.</li><li>He has curly hair and wears glasses.</li><li>My brother is tall.</li><li>She is short and thin.</li><li>Her dad is slim.</li></ul>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 4, Unit 13</strong> (Appearance). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Nghe hội thoại & Chọn câu",
+    "exercises_heading": "Bài tập Nghe & Nói",
+    "practice": [
+      {
+        "id": "anh4-u13-p3-read1",
+        "type": "reading",
+        "title": "Dialogue — Appearance",
+        "text": "Lan: Look at that boy. Who is he?\nPeter: He's my cousin, Jack.\nLan: What does he look like?\nPeter: He's tall and strong.\nLan: Does he have curly hair?\nPeter: Yes, he does. And he wears glasses.\nLan: He looks friendly!"
+      },
+      {
+        "id": "anh4-u13-p3-au1",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "He's my cousin, Jack.",
+        "options": [
+          "Is there a garden?",
+          "Yes, there is. It's behind the house.",
+          "He's my cousin, Jack.",
+          "What does your father do, Mai?"
+        ],
+        "correct": 2,
+        "explanation": "Câu vừa nghe: “He's my cousin, Jack.”."
+      },
+      {
+        "id": "anh4-u13-p3-au3",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "He's tall and strong.",
+        "options": [
+          "He's tall and strong.",
+          "What does your father do, Mai?",
+          "He is a driver.",
+          "And your mother?"
+        ],
+        "correct": 0,
+        "explanation": "Câu vừa nghe: “He's tall and strong.”."
+      },
+      {
+        "id": "anh4-u13-p3-au5",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "Yes, he does. And he wears glasses.",
+        "options": [
+          "And your mother?",
+          "She is a nurse. She works in a hospital.",
+          "Yes, he does. And he wears glasses.",
+          "What does your father do?"
+        ],
+        "correct": 2,
+        "explanation": "Câu vừa nghe: “Yes, he does. And he wears glasses.”."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh4-u13-p3-ex1",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "What did you do last weekend?",
+          "We went to the zoo.",
+          "He's my cousin, Jack.",
+          "Did you see any elephants?"
+        ],
+        "correct": 2,
+        "explanation": "Câu “He's my cousin, Jack.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh4-u13-p3-ex2",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "We went to the zoo.",
+          "Did you see any elephants?",
+          "Yes, we did. They were huge!",
+          "He's tall and strong."
+        ],
+        "correct": 3,
+        "explanation": "Câu “He's tall and strong.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh4-u13-p3-ex3",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "Yes, he does. And he wears glasses.",
+          "Did you see any elephants?",
+          "Yes, we did. They were huge!",
+          "I visited my relatives last weekend."
+        ],
+        "correct": 0,
+        "explanation": "Câu “Yes, he does. And he wears glasses.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh4-u13-p3-ex4",
+        "type": "msq",
+        "question_text": "Chọn Đúng/Sai: câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "Look at that boy. Who is he?",
+          "I get up at six. And you?",
+          "What does he look like?",
+          "I get up at five thirty."
+        ],
+        "correct": [
+          0,
+          2
+        ],
+        "explanation": "Đúng: “Look at that boy. Who is he?”, “What does he look like?”. Hai câu còn lại thuộc Unit khác."
+      },
+      {
+        "id": "anh4-u13-p3-ex5",
+        "type": "sa",
+        "question_text": "Viết từ tiếng Anh có nghĩa là “cao” (chữ cái đầu: t...):",
+        "correct": "tall",
+        "explanation": "Đáp án: “tall”."
+      }
+    ]
+  }
+}

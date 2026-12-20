@@ -1,0 +1,139 @@
+{
+  "id": "anh5-unit-2-p3",
+  "name": "Part 3: Listening & Speaking — Our homes",
+  "content": {
+    "theory": {
+      "title": "Nghe & Nói — Unit 2: Our homes",
+      "sections": [
+        {
+          "heading": "1. Dialogue — Hội thoại Unit 2",
+          "content": "<div class='bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl p-5 space-y-2'><p><strong class='text-sky-700 dark:text-sky-300'>Mai:</strong> Where do you live, Ben?</p><p><strong class='text-sky-700 dark:text-sky-300'>Ben:</strong> I live in an apartment in the city.</p><p><strong class='text-sky-700 dark:text-sky-300'>Mai:</strong> What is it like?</p><p><strong class='text-sky-700 dark:text-sky-300'>Ben:</strong> It&#x27;s small but nice. It has a big balcony.</p><p><strong class='text-sky-700 dark:text-sky-300'>Ben:</strong> Where do you live, Mai?</p><p><strong class='text-sky-700 dark:text-sky-300'>Mai:</strong> I live in a village. It&#x27;s quiet and peaceful.</p><p><strong class='text-sky-700 dark:text-sky-300'>Ben:</strong> That sounds lovely!</p></div>"
+        },
+        {
+          "heading": "2. Model Sentences — Câu mẫu luyện nói",
+          "content": "<ul class='list-disc pl-6 space-y-2 font-medium'><li>I live in a small apartment.</li><li>It&#x27;s quiet and beautiful.</li><li>We live in an apartment.</li><li>My grandma lives in a village.</li><li>The city is busy and noisy.</li></ul>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 5, Unit 2</strong> (Our homes). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Nghe hội thoại & Chọn câu",
+    "exercises_heading": "Bài tập Nghe & Nói",
+    "practice": [
+      {
+        "id": "anh5-u2-p3-read1",
+        "type": "reading",
+        "title": "Dialogue — Our homes",
+        "text": "Mai: Where do you live, Ben?\nBen: I live in an apartment in the city.\nMai: What is it like?\nBen: It's small but nice. It has a big balcony.\nBen: Where do you live, Mai?\nMai: I live in a village. It's quiet and peaceful.\nBen: That sounds lovely!"
+      },
+      {
+        "id": "anh5-u2-p3-au1",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "I live in an apartment in the city.",
+        "options": [
+          "It's on the second floor.",
+          "Is it next to the computer room?",
+          "Yes, it is.",
+          "I live in an apartment in the city."
+        ],
+        "correct": 3,
+        "explanation": "Câu vừa nghe: “I live in an apartment in the city.”."
+      },
+      {
+        "id": "anh5-u2-p3-au3",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "It's small but nice. It has a big balcony.",
+        "options": [
+          "Yes, it is.",
+          "It's small but nice. It has a big balcony.",
+          "Thank you. What do you do in the music room?",
+          "We sing songs and play the piano."
+        ],
+        "correct": 1,
+        "explanation": "Câu vừa nghe: “It's small but nice. It has a big balcony.”."
+      },
+      {
+        "id": "anh5-u2-p3-au5",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "I live in a village. It's quiet and peaceful.",
+        "options": [
+          "We sing songs and play the piano.",
+          "That sounds fun!",
+          "What do you like doing at school, Minh?",
+          "I live in a village. It's quiet and peaceful."
+        ],
+        "correct": 3,
+        "explanation": "Câu vừa nghe: “I live in a village. It's quiet and peaceful.”."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh5-u2-p3-ex1",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "Thank you. What do you do in the music room?",
+          "We sing songs and play the piano.",
+          "That sounds fun!",
+          "I live in an apartment in the city."
+        ],
+        "correct": 3,
+        "explanation": "Câu “I live in an apartment in the city.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh5-u2-p3-ex2",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "It's small but nice. It has a big balcony.",
+          "We sing songs and play the piano.",
+          "That sounds fun!",
+          "What do you like doing at school, Minh?"
+        ],
+        "correct": 0,
+        "explanation": "Câu “It's small but nice. It has a big balcony.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh5-u2-p3-ex3",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "That sounds fun!",
+          "I live in a village. It's quiet and peaceful.",
+          "What do you like doing at school, Minh?",
+          "I like playing football."
+        ],
+        "correct": 1,
+        "explanation": "Câu “I live in a village. It's quiet and peaceful.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh5-u2-p3-ex4",
+        "type": "msq",
+        "question_text": "Chọn Đúng/Sai: câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "Where do you live, Ben?",
+          "I enjoy painting. I join the art club on Wednesdays.",
+          "What is it like?",
+          "Your paintings are beautiful!"
+        ],
+        "correct": [
+          0,
+          2
+        ],
+        "explanation": "Đúng: “Where do you live, Ben?”, “What is it like?”. Hai câu còn lại thuộc Unit khác."
+      },
+      {
+        "id": "anh5-u2-p3-ex5",
+        "type": "sa",
+        "question_text": "Viết từ tiếng Anh có nghĩa là “căn hộ” (chữ cái đầu: a...):",
+        "correct": "apartment",
+        "explanation": "Đáp án: “apartment”."
+      }
+    ]
+  }
+}

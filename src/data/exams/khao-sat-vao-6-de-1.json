@@ -1,0 +1,287 @@
+{
+  "id": "khao-sat-vao-6-de-1",
+  "title": "Đề khảo sát Tiếng Anh vào lớp 6 (chuẩn A2 Flyers) — Đề số 1",
+  "subtitle": "Tiểu học Lớp 5 & Chuyển cấp (30 câu · 45 phút)",
+  "category": "primary",
+  "grade": 5,
+  "durationMinutes": 45,
+  "description": "Đề tự biên soạn tổng hợp kiến thức Tiếng Anh 5 Global Success và định dạng A2 Flyers, phù hợp ôn tập chuyển cấp vào lớp 6: Phát âm & Trọng âm, Từ vựng, Ngữ pháp, Giao tiếp và Đọc hiểu.",
+  "questions": [
+    {
+      "id": "g6-q1",
+      "skill": "Phát âm & Trọng âm",
+      "question": "Choose the word whose -ed ending is pronounced /ɪd/.",
+      "options": ["worked", "played", "wanted", "cleaned"],
+      "correct": 2,
+      "explanation": "Động từ kết thúc bằng âm /t/ hoặc /d/ khi thêm -ed phát âm là /ɪd/: wanted /ˈwɒntɪd/.",
+      "reviewHref": "lessons/tieng-anh-5/anh5-unit-17-stories-for-children"
+    },
+    {
+      "id": "g6-q2",
+      "skill": "Phát âm & Trọng âm",
+      "question": "Choose the word whose 'ch' is pronounced /k/.",
+      "options": ["chicken", "chair", "cheese", "headache"],
+      "correct": 3,
+      "explanation": "'headache' /ˈhedeɪk/ có 'ch' phát âm là /k/, các từ còn lại phát âm là /tʃ/.",
+      "reviewHref": "lessons/tieng-anh-5/anh5-unit-15-our-health"
+    },
+    {
+      "id": "g6-q3",
+      "skill": "Phát âm & Trọng âm",
+      "question": "Choose the word whose main stress is placed differently from the others.",
+      "options": ["peaceful", "subway", "winter", "exciting"],
+      "correct": 3,
+      "explanation": "'exciting' nhấn âm tiết thứ 2 (/ɪkˈsaɪtɪŋ/), ba từ còn lại nhấn âm tiết thứ nhất.",
+      "reviewHref": "lessons/tieng-anh-5/anh5-unit-19-places-of-interest"
+    },
+    {
+      "id": "g6-q4",
+      "skill": "Phát âm & Trọng âm",
+      "question": "Choose the word whose underlined part is pronounced differently: [s]pring, [s]ummer, [s]ugar, [s]unny.",
+      "options": ["spring", "summer", "sugar", "sunny"],
+      "correct": 2,
+      "explanation": "'sugar' /ˈʃʊɡə(r)/ bắt đầu bằng /ʃ/, ba từ còn lại bắt đầu bằng /s/.",
+      "reviewHref": "lessons/tieng-anh-5/anh5-unit-16-seasons-and-the-weather"
+    },
+    {
+      "id": "g6-q5",
+      "skill": "Từ vựng",
+      "question": "I have a bad ___. I can't eat cold ice cream because my tooth hurts.",
+      "options": ["fever", "toothache", "headache", "sore throat"],
+      "correct": 1,
+      "explanation": "'toothache' nghĩa là đau răng.",
+      "reviewHref": "lessons/tieng-anh-5/anh5-unit-15-our-health"
+    },
+    {
+      "id": "g6-q6",
+      "skill": "Từ vựng",
+      "question": "My family crossed the wide river by ___ during our holiday.",
+      "options": ["ferry", "subway", "plane", "motorbike"],
+      "correct": 0,
+      "explanation": "'ferry' là phà/thuyền chở khách dùng để qua sông.",
+      "reviewHref": "lessons/tieng-anh-5/anh5-unit-18-means-of-transport"
+    },
+    {
+      "id": "g6-q7",
+      "skill": "Từ vựng",
+      "question": "We saw many colourful sharks and sea turtles at the ___.",
+      "options": ["pagoda", "post office", "aquarium", "stadium"],
+      "correct": 2,
+      "explanation": "'aquarium' nghĩa là thủy cung, nơi nuôi và trưng bày sinh vật biển.",
+      "reviewHref": "lessons/tieng-anh-5/anh5-unit-20-our-summer-holiday"
+    },
+    {
+      "id": "g6-q8",
+      "skill": "Từ vựng",
+      "question": "The tortoise walked slowly and steadily, so it ___ the race.",
+      "options": ["lost", "won", "slept", "bought"],
+      "correct": 1,
+      "explanation": "'won the race' = thắng cuộc đua (quá khứ của 'win').",
+      "reviewHref": "lessons/tieng-anh-5/anh5-unit-17-stories-for-children"
+    },
+    {
+      "id": "g6-q9",
+      "skill": "Từ vựng",
+      "question": "She bought a small key chain as a ___ for her cousin.",
+      "options": ["season", "character", "souvenir", "timetable"],
+      "correct": 2,
+      "explanation": "'souvenir' nghĩa là quà lưu niệm.",
+      "reviewHref": "lessons/tieng-anh-5/anh5-unit-20-our-summer-holiday"
+    },
+    {
+      "id": "g6-q10",
+      "skill": "Từ vựng",
+      "question": "In the north of Viet Nam, the weather is cool and windy in ___.",
+      "options": ["summer", "autumn", "spring", "winter"],
+      "correct": 1,
+      "explanation": "Mùa thu ('autumn') ở miền Bắc có thời tiết mát mẻ và gió nhẹ.",
+      "reviewHref": "lessons/tieng-anh-5/anh5-unit-16-seasons-and-the-weather"
+    },
+    {
+      "id": "g6-q11",
+      "skill": "Từ vựng",
+      "question": "I want to be a ___ because I love helping sick people.",
+      "options": ["pilot", "writer", "doctor", "builder"],
+      "correct": 2,
+      "explanation": "'doctor' (bác sĩ) là nghề giúp đỡ người bệnh.",
+      "reviewHref": "lessons/tieng-anh-5/anh5-unit-5-my-future-job"
+    },
+    {
+      "id": "g6-q12",
+      "skill": "Từ vựng",
+      "question": "Odd one out: Which word does NOT belong with the others?",
+      "options": ["spring", "winter", "autumn", "bridge"],
+      "correct": 3,
+      "explanation": "'bridge' (cây cầu) là công trình; ba từ còn lại đều là các mùa trong năm.",
+      "reviewHref": "lessons/tieng-anh-5/anh5-unit-16-seasons-and-the-weather"
+    },
+    {
+      "id": "g6-q13",
+      "skill": "Ngữ pháp",
+      "question": "You ___ eat too many sweets before going to bed.",
+      "options": ["should", "shouldn't", "do", "are"],
+      "correct": 1,
+      "explanation": "'shouldn't + V' dùng để khuyên không nên làm việc gì có hại cho sức khỏe.",
+      "reviewHref": "lessons/tieng-anh-5/anh5-unit-14-staying-healthy"
+    },
+    {
+      "id": "g6-q14",
+      "skill": "Ngữ pháp",
+      "question": "Where ___ you going to visit this summer holiday?",
+      "options": ["is", "am", "are", "do"],
+      "correct": 2,
+      "explanation": "Cấu trúc 'be going to' với chủ ngữ 'you' dùng 'are'.",
+      "reviewHref": "lessons/tieng-anh-5/anh5-unit-20-our-summer-holiday"
+    },
+    {
+      "id": "g6-q15",
+      "skill": "Ngữ pháp",
+      "question": "Yesterday, Minh ___ well, so his mother took him to the doctor.",
+      "options": ["doesn't feel", "didn't feel", "isn't feeling", "won't feel"],
+      "correct": 1,
+      "explanation": "'Yesterday' là dấu hiệu thì quá khứ đơn → phủ định dùng 'didn't + V nguyên mẫu'.",
+      "reviewHref": "lessons/tieng-anh-5/anh5-unit-15-our-health"
+    },
+    {
+      "id": "g6-q16",
+      "skill": "Ngữ pháp",
+      "question": "My grandparents' village is much ___ than the big city.",
+      "options": ["peaceful", "more peaceful", "most peaceful", "peacefully"],
+      "correct": 1,
+      "explanation": "So sánh hơn với tính từ dài ('peaceful') dùng 'more + tính từ + than'.",
+      "reviewHref": "lessons/tieng-anh-5/anh5-unit-19-places-of-interest"
+    },
+    {
+      "id": "g6-q17",
+      "skill": "Ngữ pháp",
+      "question": "How ___ do you brush your teeth? — Twice a day.",
+      "options": ["far", "much", "often", "old"],
+      "correct": 2,
+      "explanation": "'How often...?' hỏi tần suất, phù hợp câu trả lời 'Twice a day.'",
+      "reviewHref": "lessons/tieng-anh-5/anh5-unit-4-our-free-time-activities"
+    },
+    {
+      "id": "g6-q18",
+      "skill": "Ngữ pháp",
+      "question": "She likes ___ comics in her free time.",
+      "options": ["read", "reads", "reading", "to reading"],
+      "correct": 2,
+      "explanation": "Sau động từ 'like' diễn tả sở thích ta dùng V-ing ('reading').",
+      "reviewHref": "lessons/tieng-anh-5/anh5-unit-4-our-free-time-activities"
+    },
+    {
+      "id": "g6-q19",
+      "skill": "Ngữ pháp",
+      "question": "They travelled to Hue ___ train last Tet holiday.",
+      "options": ["by", "on", "in", "with"],
+      "correct": 0,
+      "explanation": "Đi bằng phương tiện giao thông nói chung dùng giới từ 'by' ('by train').",
+      "reviewHref": "lessons/tieng-anh-5/anh5-unit-18-means-of-transport"
+    },
+    {
+      "id": "g6-q20",
+      "skill": "Ngữ pháp",
+      "question": "There ___ four seasons in the north of Viet Nam.",
+      "options": ["is", "be", "was", "are"],
+      "correct": 3,
+      "explanation": "'four seasons' là danh từ số nhiều, nêu sự thật hiện tại → dùng 'There are'.",
+      "reviewHref": "lessons/tieng-anh-5/anh5-unit-16-seasons-and-the-weather"
+    },
+    {
+      "id": "g6-q21",
+      "skill": "Giao tiếp",
+      "question": "What's the matter with you? — ___",
+      "options": ["I'm going to Da Nang.", "I have a sore throat.", "I like autumn.", "It's about 30 km."],
+      "correct": 1,
+      "explanation": "Câu hỏi 'What's the matter?' hỏi về vấn đề sức khỏe.",
+      "reviewHref": "lessons/tieng-anh-5/anh5-unit-15-our-health"
+    },
+    {
+      "id": "g6-q22",
+      "skill": "Giao tiếp",
+      "question": "How far is it from Da Nang to Hoi An? — ___",
+      "options": ["It's about thirty kilometres.", "By bus.", "It's very peaceful.", "Next summer."],
+      "correct": 0,
+      "explanation": "'How far...?' hỏi khoảng cách nên trả lời bằng đơn vị đo khoảng cách (kilometres).",
+      "reviewHref": "lessons/tieng-anh-5/anh5-unit-19-places-of-interest"
+    },
+    {
+      "id": "g6-q23",
+      "skill": "Giao tiếp",
+      "question": "What do you think of Hoi An? — ___",
+      "options": ["I went by train.", "I think it's peaceful and beautiful.", "It's in my bag.", "Twice a week."],
+      "correct": 1,
+      "explanation": "'What do you think of...?' hỏi ý kiến/cảm nhận về một địa danh.",
+      "reviewHref": "lessons/tieng-anh-5/anh5-unit-19-places-of-interest"
+    },
+    {
+      "id": "g6-q24",
+      "skill": "Giao tiếp",
+      "question": "How can I get to the museum? — ___",
+      "options": ["You can take a bus.", "Yes, I do.", "He is clever.", "I have a fever."],
+      "correct": 0,
+      "explanation": "'How can I get to...?' hỏi phương tiện hoặc cách di chuyển đến nơi đó.",
+      "reviewHref": "lessons/tieng-anh-5/anh5-unit-18-means-of-transport"
+    },
+    {
+      "id": "g6-q25",
+      "skill": "Đọc hiểu",
+      "passage": "Last Tet holiday, Khoa's family decorated their house with yellow apricot blossoms and red lanterns. On New Year's Eve, they cooked traditional food and watched fireworks together. During the first three days of Tet, Khoa visited his grandparents and received lucky money. He felt very joyful because everyone in his family was healthy and smiling.",
+      "question": "What did Khoa's family decorate their house with?",
+      "options": ["Blue balloons", "Apricot blossoms and red lanterns", "Snowmen", "Green leaves"],
+      "correct": 1,
+      "explanation": "Trong bài: 'decorated their house with yellow apricot blossoms and red lanterns.'",
+      "reviewHref": "lessons/tieng-anh-5/anh5-unit-12-our-tet-holiday"
+    },
+    {
+      "id": "g6-q26",
+      "skill": "Đọc hiểu",
+      "passage": "Last Tet holiday, Khoa's family decorated their house with yellow apricot blossoms and red lanterns. On New Year's Eve, they cooked traditional food and watched fireworks together. During the first three days of Tet, Khoa visited his grandparents and received lucky money. He felt very joyful because everyone in his family was healthy and smiling.",
+      "question": "When did they watch fireworks?",
+      "options": ["On New Year's Eve", "Last summer", "Every Monday", "In the morning"],
+      "correct": 0,
+      "explanation": "Trong bài: 'On New Year's Eve, they cooked traditional food and watched fireworks together.'",
+      "reviewHref": "lessons/tieng-anh-5/anh5-unit-12-our-tet-holiday"
+    },
+    {
+      "id": "g6-q27",
+      "skill": "Đọc hiểu",
+      "passage": "Last Tet holiday, Khoa's family decorated their house with yellow apricot blossoms and red lanterns. On New Year's Eve, they cooked traditional food and watched fireworks together. During the first three days of Tet, Khoa visited his grandparents and received lucky money. He felt very joyful because everyone in his family was healthy and smiling.",
+      "question": "Why did Khoa feel very joyful?",
+      "options": ["He bought a plane", "He skipped school", "Everyone in his family was healthy and smiling", "It snowed all day"],
+      "correct": 2,
+      "explanation": "Trong bài: 'because everyone in his family was healthy and smiling.'",
+      "reviewHref": "lessons/tieng-anh-5/anh5-unit-12-our-tet-holiday"
+    },
+    {
+      "id": "g6-q28",
+      "skill": "Đọc hiểu",
+      "passage": "Next month, Class 5A is going to visit Phu Quoc Island for three days. They will travel there by plane because it is fast. On the first day, they plan to visit a big aquarium and learn about sea animals. On the second day, they are going to swim in the sea and play volleyball on the beach. On the last day, they will buy postcards and souvenirs for their parents.",
+      "question": "How long is Class 5A's trip to Phu Quoc Island?",
+      "options": ["One day", "Two days", "Three days", "Five days"],
+      "correct": 2,
+      "explanation": "Trong bài: 'is going to visit Phu Quoc Island for three days.'",
+      "reviewHref": "lessons/tieng-anh-5/anh5-unit-20-our-summer-holiday"
+    },
+    {
+      "id": "g6-q29",
+      "skill": "Đọc hiểu",
+      "passage": "Next month, Class 5A is going to visit Phu Quoc Island for three days. They will travel there by plane because it is fast. On the first day, they plan to visit a big aquarium and learn about sea animals. On the second day, they are going to swim in the sea and play volleyball on the beach. On the last day, they will buy postcards and souvenirs for their parents.",
+      "question": "Why will they travel by plane?",
+      "options": ["Because it is fast", "Because it is slow", "Because they like trains", "Because it is rainy"],
+      "correct": 0,
+      "explanation": "Trong bài: 'They will travel there by plane because it is fast.'",
+      "reviewHref": "lessons/tieng-anh-5/anh5-unit-18-means-of-transport"
+    },
+    {
+      "id": "g6-q30",
+      "skill": "Đọc hiểu",
+      "passage": "Next month, Class 5A is going to visit Phu Quoc Island for three days. They will travel there by plane because it is fast. On the first day, they plan to visit a big aquarium and learn about sea animals. On the second day, they are going to swim in the sea and play volleyball on the beach. On the last day, they will buy postcards and souvenirs for their parents.",
+      "question": "What will they buy on the last day?",
+      "options": ["Textbooks", "Postcards and souvenirs", "Winter coats", "Bicycles"],
+      "correct": 1,
+      "explanation": "Trong bài: 'they will buy postcards and souvenirs for their parents.'",
+      "reviewHref": "lessons/tieng-anh-5/anh5-unit-20-our-summer-holiday"
+    }
+  ]
+}

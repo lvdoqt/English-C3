@@ -1,0 +1,87 @@
+{
+  "id": "anh5-unit-18-p4",
+  "name": "Part 4: Reading & Writing — Means of transport",
+  "content": {
+    "theory": {
+      "title": "Đọc & Viết — Unit 18: Means of transport",
+      "sections": [
+        {
+          "heading": "1. Reading — Getting Around the City",
+          "content": "<div class='bg-amber-50 dark:bg-amber-900/20 border-l-4 border-amber-500 p-5 rounded-xl whitespace-pre-line leading-relaxed'>People in big cities use many means of transport. Students often go to school by bicycle or by bus. When families travel to faraway places like Da Nang or Ho Chi Minh City, they usually go by plane because it is very fast. On islands and rivers, people sometimes travel by ferry to enjoy the water.</div>"
+        },
+        {
+          "heading": "2. Đề bài (Task) — Luyện viết",
+          "content": "<p>Write a short paragraph about how you and your family travel to school and on holidays.</p><p class='mt-2 font-semibold'>Độ dài gợi ý: 35–60 words.</p>"
+        },
+        {
+          "heading": "3. Bài mẫu tham khảo (Model answer)",
+          "content": "<p class='italic'>Every morning, I go to school by bus with my classmates. It is safe and easy. My father rides his motorbike to work. On summer holidays, our family likes travelling by train or by plane. Last year, we took a train to Da Nang and enjoyed the views.</p>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 5, Unit 18</strong> (Means of transport). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Đọc bài và nghe đọc mẫu",
+    "exercises_heading": "Bài tập Đọc hiểu & Viết",
+    "practice": [
+      {
+        "id": "anh5-u18-p4-read1",
+        "type": "reading",
+        "title": "Getting Around the City",
+        "text": "People in big cities use many means of transport. Students often go to school by bicycle or by bus. When families travel to faraway places like Da Nang or Ho Chi Minh City, they usually go by plane because it is very fast. On islands and rivers, people sometimes travel by ferry to enjoy the water."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh5-u18-p4-ex1",
+        "type": "reading",
+        "question": "Read the text and answer the questions.",
+        "passage": "People in big cities use many means of transport. Students often go to school by bicycle or by bus. When families travel to faraway places like Da Nang or Ho Chi Minh City, they usually go by plane because it is very fast. On islands and rivers, people sometimes travel by ferry to enjoy the water.",
+        "questions": [
+          {
+            "question": "How do students often go to school?",
+            "options": [
+              "By plane",
+              "By ferry",
+              "By bicycle or bus",
+              "By ship"
+            ],
+            "correct": 2,
+            "explanation": "Học sinh thường đi học bằng xe đạp hoặc xe buýt."
+          },
+          {
+            "question": "Why do families go by plane to far places?",
+            "options": [
+              "Because it is very fast",
+              "Because it is free",
+              "Because it is small",
+              "Because it is slow"
+            ],
+            "correct": 0,
+            "explanation": "Đi máy bay vì rất nhanh."
+          },
+          {
+            "question": "Where do people use a ferry?",
+            "options": [
+              "In the desert",
+              "On mountains",
+              "Inside schools",
+              "On islands and rivers"
+            ],
+            "correct": 3,
+            "explanation": "Phà được dùng ở đảo và trên sông."
+          }
+        ]
+      },
+      {
+        "id": "anh5-u18-p4-ex2",
+        "type": "essay",
+        "question": "Write a short paragraph about how you and your family travel to school and on holidays. (35–60 words)",
+        "answer_guide": "Bài mẫu: Every morning, I go to school by bus with my classmates. It is safe and easy. My father rides his motorbike to work. On summer holidays, our family likes travelling by train or by plane. Last year, we took a train to Da Nang and enjoyed the views.",
+        "explanation": "Tự đánh giá: đúng chủ đề, câu đủ chủ ngữ – động từ, dùng từ vựng của Unit, viết hoa đầu câu và có dấu chấm."
+      }
+    ]
+  }
+}

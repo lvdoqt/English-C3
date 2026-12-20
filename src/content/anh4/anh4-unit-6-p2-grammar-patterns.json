@@ -1,0 +1,175 @@
+{
+  "id": "anh4-unit-6-p2",
+  "name": "Part 2: Grammar & Sentence Patterns — Our school facilities",
+  "content": {
+    "theory": {
+      "title": "Mẫu câu & Ngữ pháp — Unit 6: Our school facilities",
+      "sections": [
+        {
+          "heading": "1. Mẫu câu & Ngữ pháp trọng tâm — Unit 6",
+          "content": "<div class='grid grid-cols-1 md:grid-cols-2 gap-4'><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200'>Lesson 1: There is a [place] in my school.</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Nói trường có một địa điểm nào đó (số ít).</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>There is a library in my school.</em></p></div><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200'>Lesson 2: Are there any [places]? – Yes, there are. / No, there aren&#x27;t.</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Hỏi trường có những nơi nào đó không (số nhiều).</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>Are there any computer rooms? – Yes, there are.</em></p></div></div>"
+        },
+        {
+          "heading": "2. Câu ví dụ theo từ vựng",
+          "content": "<ul class='list-disc pl-6 space-y-2'><li>I read books in the library. <span class='text-xs text-gray-500'>(Tớ đọc sách trong thư viện.)</span></li><li>The computer room is on the second floor. <span class='text-xs text-gray-500'>(Phòng máy tính ở tầng hai.)</span></li><li>We play basketball in the gym. <span class='text-xs text-gray-500'>(Chúng tớ chơi bóng rổ trong phòng thể dục.)</span></li><li>The playground is very big. <span class='text-xs text-gray-500'>(Sân chơi rất rộng.)</span></li><li>We sing in the music room. <span class='text-xs text-gray-500'>(Chúng tớ hát trong phòng âm nhạc.)</span></li><li>We eat lunch in the canteen. <span class='text-xs text-gray-500'>(Chúng tớ ăn trưa ở căng tin.)</span></li></ul>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 4, Unit 6</strong> (Our school facilities). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Ghép câu & Điền từ",
+    "exercises_heading": "Bài tập Mẫu câu & Ngữ pháp",
+    "practice": [
+      {
+        "id": "anh4-u6-p2-m1",
+        "type": "matching",
+        "question": "Ghép câu tiếng Anh với tình huống sử dụng:",
+        "pairs": [
+          {
+            "left": "There is a library in my school.",
+            "right": "Nói trường có một địa điểm nào đó (số ít)."
+          },
+          {
+            "left": "Are there any computer rooms? – Yes, there are.",
+            "right": "Hỏi trường có những nơi nào đó không (số nhiều)."
+          }
+        ],
+        "explanation": "Mỗi mẫu câu dùng trong một tình huống giao tiếp riêng."
+      },
+      {
+        "id": "anh4-u6-p2-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Chọn từ điền vào chỗ trống:",
+        "sentences": [
+          "I borrow books from the {0}.",
+          "We play basketball in the {0}.",
+          "Children run and play in the {0}.",
+          "We have lunch in the {0}."
+        ],
+        "blanks": [
+          "library",
+          "gym",
+          "playground",
+          "canteen"
+        ],
+        "explanation": "Đáp án: library, gym, playground, canteen."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh4-u6-p2-ex1",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “I read books in the ______.” (Tớ đọc sách trong thư viện.)",
+        "options": [
+          "driver",
+          "worker",
+          "office",
+          "library"
+        ],
+        "correct": 3,
+        "explanation": "Câu hoàn chỉnh: I read books in the library."
+      },
+      {
+        "id": "anh4-u6-p2-ex2",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “The ______ is on the second floor.” (Phòng máy tính ở tầng hai.)",
+        "options": [
+          "computer room",
+          "worker",
+          "office",
+          "tall"
+        ],
+        "correct": 0,
+        "explanation": "Câu hoàn chỉnh: The computer room is on the second floor."
+      },
+      {
+        "id": "anh4-u6-p2-ex3",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “We play basketball in the ______.” (Chúng tớ chơi bóng rổ trong phòng thể dục.)",
+        "options": [
+          "office",
+          "gym",
+          "tall",
+          "short"
+        ],
+        "correct": 1,
+        "explanation": "Câu hoàn chỉnh: We play basketball in the gym."
+      },
+      {
+        "id": "anh4-u6-p2-ex4",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “The ______ is very big.” (Sân chơi rất rộng.)",
+        "options": [
+          "tall",
+          "short",
+          "playground",
+          "slim"
+        ],
+        "correct": 2,
+        "explanation": "Câu hoàn chỉnh: The playground is very big."
+      },
+      {
+        "id": "anh4-u6-p2-ex5",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “We sing in the ______.” (Chúng tớ hát trong phòng âm nhạc.)",
+        "options": [
+          "short",
+          "slim",
+          "curly",
+          "music room"
+        ],
+        "correct": 3,
+        "explanation": "Câu hoàn chỉnh: We sing in the music room."
+      },
+      {
+        "id": "anh4-u6-p2-ex6",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “We eat lunch in the ______.” (Chúng tớ ăn trưa ở căng tin.)",
+        "options": [
+          "canteen",
+          "slim",
+          "curly",
+          "glasses"
+        ],
+        "correct": 0,
+        "explanation": "Câu hoàn chỉnh: We eat lunch in the canteen."
+      },
+      {
+        "id": "anh4-u6-p2-ex7",
+        "type": "mcq",
+        "question": "Câu “There is a library in my school.” dùng khi nào?",
+        "options": [
+          "Hỏi về quốc tịch của một người.",
+          "Hỏi và trả lời về giờ.",
+          "Hỏi giờ làm một việc hằng ngày.",
+          "Nói trường có một địa điểm nào đó (số ít)."
+        ],
+        "correct": 3,
+        "explanation": "“There is a [place] in my school.”: Nói trường có một địa điểm nào đó (số ít)."
+      },
+      {
+        "id": "anh4-u6-p2-ex8",
+        "type": "mcq",
+        "question": "Câu “Are there any computer rooms? – Yes, there are.” dùng khi nào?",
+        "options": [
+          "Hỏi trường có những nơi nào đó không (số nhiều).",
+          "Hỏi và trả lời về giờ.",
+          "Hỏi giờ làm một việc hằng ngày.",
+          "Hỏi và trả lời hôm nay là thứ mấy."
+        ],
+        "correct": 0,
+        "explanation": "“Are there any [places]? – Yes, there are. / No, there aren't.”: Hỏi trường có những nơi nào đó không (số nhiều)."
+      },
+      {
+        "id": "anh4-u6-p2-ex9",
+        "type": "sa",
+        "question_text": "Điền một từ còn thiếu: “I borrow books from the ______.”",
+        "correct": "library",
+        "explanation": "Đáp án đúng là “library”."
+      }
+    ]
+  }
+}

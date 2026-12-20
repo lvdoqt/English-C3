@@ -1,0 +1,139 @@
+{
+  "id": "anh3-unit-15-p3",
+  "name": "Part 3: Listening & Speaking — At the dining table",
+  "content": {
+    "theory": {
+      "title": "Nghe & Nói — Unit 15: At the dining table",
+      "sections": [
+        {
+          "heading": "1. Dialogue — Hội thoại Unit 15",
+          "content": "<div class='bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl p-5 space-y-2'><p><strong class='text-sky-700 dark:text-sky-300'>Mum:</strong> Dinner is ready. Come to the table.</p><p><strong class='text-sky-700 dark:text-sky-300'>Nam:</strong> Wow! I&#x27;m hungry.</p><p><strong class='text-sky-700 dark:text-sky-300'>Mum:</strong> Would you like some chicken?</p><p><strong class='text-sky-700 dark:text-sky-300'>Nam:</strong> Yes, please.</p><p><strong class='text-sky-700 dark:text-sky-300'>Mum:</strong> Would you like some vegetables?</p><p><strong class='text-sky-700 dark:text-sky-300'>Nam:</strong> No, thanks. I&#x27;d like some fish.</p><p><strong class='text-sky-700 dark:text-sky-300'>Mum:</strong> Here you are.</p></div>"
+        },
+        {
+          "heading": "2. Model Sentences — Câu mẫu luyện nói",
+          "content": "<ul class='list-disc pl-6 space-y-2 font-medium'><li>I&#x27;d like some rice, please.</li><li>Would you like some milk? - Yes, please.</li><li>I eat rice every day.</li><li>The fish is delicious.</li><li>I like chicken.</li></ul>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 3, Unit 15</strong> (At the dining table). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Nghe hội thoại & Chọn câu",
+    "exercises_heading": "Bài tập Nghe & Nói",
+    "practice": [
+      {
+        "id": "anh3-u15-p3-read1",
+        "type": "reading",
+        "title": "Dialogue — At the dining table",
+        "text": "Mum: Dinner is ready. Come to the table.\nNam: Wow! I'm hungry.\nMum: Would you like some chicken?\nNam: Yes, please.\nMum: Would you like some vegetables?\nNam: No, thanks. I'd like some fish.\nMum: Here you are."
+      },
+      {
+        "id": "anh3-u15-p3-au1",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "Wow! I'm hungry.",
+        "options": [
+          "Wow! I'm hungry.",
+          "My name's Ben.",
+          "How do you spell your name?",
+          "B-E-N."
+        ],
+        "correct": 0,
+        "explanation": "Câu vừa nghe: “Wow! I'm hungry.”."
+      },
+      {
+        "id": "anh3-u15-p3-au3",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "Yes, please.",
+        "options": [
+          "B-E-N.",
+          "Nice to meet you, Ben.",
+          "Yes, please.",
+          "Nice to meet you, too."
+        ],
+        "correct": 2,
+        "explanation": "Câu vừa nghe: “Yes, please.”."
+      },
+      {
+        "id": "anh3-u15-p3-au5",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "No, thanks. I'd like some fish.",
+        "options": [
+          "No, thanks. I'd like some fish.",
+          "Nice to meet you, too.",
+          "Hi, Tom. This is my friend Mai.",
+          "Hello, Mai. Nice to meet you."
+        ],
+        "correct": 0,
+        "explanation": "Câu vừa nghe: “No, thanks. I'd like some fish.”."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh3-u15-p3-ex1",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "Wow! I'm hungry.",
+          "Wow! It's very big.",
+          "May I come in, Miss Hoa?",
+          "Yes, you can. Sit down, please."
+        ],
+        "correct": 0,
+        "explanation": "Câu “Wow! I'm hungry.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh3-u15-p3-ex2",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "May I come in, Miss Hoa?",
+          "Yes, please.",
+          "Yes, you can. Sit down, please.",
+          "Thank you."
+        ],
+        "correct": 1,
+        "explanation": "Câu “Yes, please.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh3-u15-p3-ex3",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "Yes, you can. Sit down, please.",
+          "Thank you.",
+          "No, thanks. I'd like some fish.",
+          "Open your book, Ben."
+        ],
+        "correct": 2,
+        "explanation": "Câu “No, thanks. I'd like some fish.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh3-u15-p3-ex4",
+        "type": "msq",
+        "question_text": "Chọn Đúng/Sai: câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "Dinner is ready. Come to the table.",
+          "Yes. I have a dog.",
+          "Would you like some chicken?",
+          "Where's your dog now?"
+        ],
+        "correct": [
+          0,
+          2
+        ],
+        "explanation": "Đúng: “Dinner is ready. Come to the table.”, “Would you like some chicken?”. Hai câu còn lại thuộc Unit khác."
+      },
+      {
+        "id": "anh3-u15-p3-ex5",
+        "type": "sa",
+        "question_text": "Viết từ tiếng Anh có nghĩa là “cơm, gạo” (chữ cái đầu: r...):",
+        "correct": "rice",
+        "explanation": "Đáp án: “rice”."
+      }
+    ]
+  }
+}

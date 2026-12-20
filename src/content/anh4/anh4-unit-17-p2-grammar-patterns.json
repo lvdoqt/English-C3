@@ -1,0 +1,175 @@
+{
+  "id": "anh4-unit-17-p2",
+  "name": "Part 2: Grammar & Sentence Patterns — In the city",
+  "content": {
+    "theory": {
+      "title": "Mẫu câu & Ngữ pháp — Unit 17: In the city",
+      "sections": [
+        {
+          "heading": "1. Mẫu câu & Ngữ pháp trọng tâm — Unit 17",
+          "content": "<div class='grid grid-cols-1 md:grid-cols-2 gap-4'><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200'>Lesson 1: Where&#x27;s the [place]? – It&#x27;s next to/opposite/near the [place].</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Hỏi và chỉ đường đến một nơi.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>Where&#x27;s the hospital? – It&#x27;s opposite the market.</em></p></div><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200'>Lesson 2: How do you get to [place]? – I go by [bus/bike/car].</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Hỏi cách đi đến một nơi.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>How do you get to school? – I go by bus.</em></p></div></div>"
+        },
+        {
+          "heading": "2. Câu ví dụ theo từ vựng",
+          "content": "<ul class='list-disc pl-6 space-y-2'><li>The bus stop is near my school. <span class='text-xs text-gray-500'>(Trạm xe buýt ở gần trường tớ.)</span></li><li>We cross the bridge to the park. <span class='text-xs text-gray-500'>(Chúng tớ qua cầu để đến công viên.)</span></li><li>My mum goes to the market. <span class='text-xs text-gray-500'>(Mẹ tớ đi chợ.)</span></li><li>The hospital is opposite the bank. <span class='text-xs text-gray-500'>(Bệnh viện ở đối diện ngân hàng.)</span></li><li>There is a lot of traffic. <span class='text-xs text-gray-500'>(Có rất nhiều xe cộ.)</span></li><li>This street is very busy. <span class='text-xs text-gray-500'>(Con phố này rất đông đúc.)</span></li></ul>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 4, Unit 17</strong> (In the city). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Ghép câu & Điền từ",
+    "exercises_heading": "Bài tập Mẫu câu & Ngữ pháp",
+    "practice": [
+      {
+        "id": "anh4-u17-p2-m1",
+        "type": "matching",
+        "question": "Ghép câu tiếng Anh với tình huống sử dụng:",
+        "pairs": [
+          {
+            "left": "Where's the hospital? – It's opposite the market.",
+            "right": "Hỏi và chỉ đường đến một nơi."
+          },
+          {
+            "left": "How do you get to school? – I go by bus.",
+            "right": "Hỏi cách đi đến một nơi."
+          }
+        ],
+        "explanation": "Mỗi mẫu câu dùng trong một tình huống giao tiếp riêng."
+      },
+      {
+        "id": "anh4-u17-p2-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Chọn từ điền vào chỗ trống:",
+        "sentences": [
+          "I wait for the bus at the {0}.",
+          "My grandma buys fruit at the {0}.",
+          "Cars cross the {0} over the river.",
+          "A doctor works in a {0}."
+        ],
+        "blanks": [
+          "bus stop",
+          "market",
+          "bridge",
+          "hospital"
+        ],
+        "explanation": "Đáp án: bus stop, market, bridge, hospital."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh4-u17-p2-ex1",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “The ______ is near my school.” (Trạm xe buýt ở gần trường tớ.)",
+        "options": [
+          "office",
+          "tall",
+          "bus stop",
+          "short"
+        ],
+        "correct": 2,
+        "explanation": "Câu hoàn chỉnh: The bus stop is near my school."
+      },
+      {
+        "id": "anh4-u17-p2-ex2",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “We cross the ______ to the park.” (Chúng tớ qua cầu để đến công viên.)",
+        "options": [
+          "tall",
+          "short",
+          "slim",
+          "bridge"
+        ],
+        "correct": 3,
+        "explanation": "Câu hoàn chỉnh: We cross the bridge to the park."
+      },
+      {
+        "id": "anh4-u17-p2-ex3",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “My mum goes to the ______.” (Mẹ tớ đi chợ.)",
+        "options": [
+          "market",
+          "short",
+          "slim",
+          "curly"
+        ],
+        "correct": 0,
+        "explanation": "Câu hoàn chỉnh: My mum goes to the market."
+      },
+      {
+        "id": "anh4-u17-p2-ex4",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “The ______ is opposite the bank.” (Bệnh viện ở đối diện ngân hàng.)",
+        "options": [
+          "slim",
+          "hospital",
+          "curly",
+          "glasses"
+        ],
+        "correct": 1,
+        "explanation": "Câu hoàn chỉnh: The hospital is opposite the bank."
+      },
+      {
+        "id": "anh4-u17-p2-ex5",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “There is a lot of ______.” (Có rất nhiều xe cộ.)",
+        "options": [
+          "curly",
+          "glasses",
+          "traffic",
+          "strong"
+        ],
+        "correct": 2,
+        "explanation": "Câu hoàn chỉnh: There is a lot of traffic."
+      },
+      {
+        "id": "anh4-u17-p2-ex6",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “This ______ is very busy.” (Con phố này rất đông đúc.)",
+        "options": [
+          "glasses",
+          "strong",
+          "brush",
+          "street"
+        ],
+        "correct": 3,
+        "explanation": "Câu hoàn chỉnh: This street is very busy."
+      },
+      {
+        "id": "anh4-u17-p2-ex7",
+        "type": "mcq",
+        "question": "Câu “Where's the hospital? – It's opposite the market.” dùng khi nào?",
+        "options": [
+          "Hỏi về mức độ thường xuyên.",
+          "Hỏi và trả lời về hoạt động cuối tuần.",
+          "Hỏi và chỉ đường đến một nơi.",
+          "Hỏi và kể lại việc đã làm cuối tuần trước."
+        ],
+        "correct": 2,
+        "explanation": "“Where's the [place]? – It's next to/opposite/near the [place].”: Hỏi và chỉ đường đến một nơi."
+      },
+      {
+        "id": "anh4-u17-p2-ex8",
+        "type": "mcq",
+        "question": "Câu “How do you get to school? – I go by bus.” dùng khi nào?",
+        "options": [
+          "Hỏi và trả lời về hoạt động cuối tuần.",
+          "Hỏi và kể lại việc đã làm cuối tuần trước.",
+          "Hỏi và trả lời về thời tiết.",
+          "Hỏi cách đi đến một nơi."
+        ],
+        "correct": 3,
+        "explanation": "“How do you get to [place]? – I go by [bus/bike/car].”: Hỏi cách đi đến một nơi."
+      },
+      {
+        "id": "anh4-u17-p2-ex9",
+        "type": "sa",
+        "question_text": "Điền một từ còn thiếu: “I wait for the bus at the ______.”",
+        "correct": "bus stop",
+        "explanation": "Đáp án đúng là “bus stop”."
+      }
+    ]
+  }
+}

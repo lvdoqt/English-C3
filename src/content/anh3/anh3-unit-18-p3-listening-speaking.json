@@ -1,0 +1,139 @@
+{
+  "id": "anh3-unit-18-p3",
+  "name": "Part 3: Listening & Speaking — Playing and doing",
+  "content": {
+    "theory": {
+      "title": "Nghe & Nói — Unit 18: Playing and doing",
+      "sections": [
+        {
+          "heading": "1. Dialogue — Hội thoại Unit 18",
+          "content": "<div class='bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl p-5 space-y-2'><p><strong class='text-sky-700 dark:text-sky-300'>Mum:</strong> What are you doing, Nam?</p><p><strong class='text-sky-700 dark:text-sky-300'>Nam:</strong> I&#x27;m watching TV.</p><p><strong class='text-sky-700 dark:text-sky-300'>Mum:</strong> What&#x27;s your sister doing?</p><p><strong class='text-sky-700 dark:text-sky-300'>Nam:</strong> She&#x27;s playing in the yard.</p><p><strong class='text-sky-700 dark:text-sky-300'>Mum:</strong> Let&#x27;s go and fly a kite.</p><p><strong class='text-sky-700 dark:text-sky-300'>Nam:</strong> Hooray!</p></div>"
+        },
+        {
+          "heading": "2. Model Sentences — Câu mẫu luyện nói",
+          "content": "<ul class='list-disc pl-6 space-y-2 font-medium'><li>What are you doing? - I&#x27;m riding a bike.</li><li>What&#x27;s she doing? - She&#x27;s flying a kite.</li><li>I play in the park.</li><li>The boy can run fast.</li><li>I can jump high.</li></ul>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 3, Unit 18</strong> (Playing and doing). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Nghe hội thoại & Chọn câu",
+    "exercises_heading": "Bài tập Nghe & Nói",
+    "practice": [
+      {
+        "id": "anh3-u18-p3-read1",
+        "type": "reading",
+        "title": "Dialogue — Playing and doing",
+        "text": "Mum: What are you doing, Nam?\nNam: I'm watching TV.\nMum: What's your sister doing?\nNam: She's playing in the yard.\nMum: Let's go and fly a kite.\nNam: Hooray!"
+      },
+      {
+        "id": "anh3-u18-p3-au1",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "I'm watching TV.",
+        "options": [
+          "I like football.",
+          "I don't like football. Let's play badminton.",
+          "Good idea!",
+          "I'm watching TV."
+        ],
+        "correct": 3,
+        "explanation": "Câu vừa nghe: “I'm watching TV.”."
+      },
+      {
+        "id": "anh3-u18-p3-au3",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "She's playing in the yard.",
+        "options": [
+          "Good idea!",
+          "She's playing in the yard.",
+          "Come on, let's go.",
+          "Look at this photo, Mai."
+        ],
+        "correct": 1,
+        "explanation": "Câu vừa nghe: “She's playing in the yard.”."
+      },
+      {
+        "id": "anh3-u18-p3-au5",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "Hooray!",
+        "options": [
+          "Look at this photo, Mai.",
+          "Who's that man?",
+          "He's my father.",
+          "Hooray!"
+        ],
+        "correct": 3,
+        "explanation": "Câu vừa nghe: “Hooray!”."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh3-u18-p3-ex1",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "Do you have a pet, Mai?",
+          "Yes, I do. I have a cat.",
+          "What colour is it?",
+          "I'm watching TV."
+        ],
+        "correct": 3,
+        "explanation": "Câu “I'm watching TV.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh3-u18-p3-ex2",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "She's playing in the yard.",
+          "Yes, I do. I have a cat.",
+          "What colour is it?",
+          "It's white. Do you have a pet?"
+        ],
+        "correct": 0,
+        "explanation": "Câu “She's playing in the yard.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh3-u18-p3-ex3",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "What colour is it?",
+          "Hooray!",
+          "It's white. Do you have a pet?",
+          "Yes. I have a dog."
+        ],
+        "correct": 1,
+        "explanation": "Câu “Hooray!” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh3-u18-p3-ex4",
+        "type": "msq",
+        "question_text": "Chọn Đúng/Sai: câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "What are you doing, Nam?",
+          "OK, Miss Hoa.",
+          "What's your sister doing?",
+          "Everyone, be quiet, please."
+        ],
+        "correct": [
+          0,
+          2
+        ],
+        "explanation": "Đúng: “What are you doing, Nam?”, “What's your sister doing?”. Hai câu còn lại thuộc Unit khác."
+      },
+      {
+        "id": "anh3-u18-p3-ex5",
+        "type": "sa",
+        "question_text": "Viết từ tiếng Anh có nghĩa là “chơi” (chữ cái đầu: p...):",
+        "correct": "play",
+        "explanation": "Đáp án: “play”."
+      }
+    ]
+  }
+}

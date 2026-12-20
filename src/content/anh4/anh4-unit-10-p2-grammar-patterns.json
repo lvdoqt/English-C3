@@ -1,0 +1,175 @@
+{
+  "id": "anh4-unit-10-p2",
+  "name": "Part 2: Grammar & Sentence Patterns — Our summer holidays",
+  "content": {
+    "theory": {
+      "title": "Mẫu câu & Ngữ pháp — Unit 10: Our summer holidays",
+      "sections": [
+        {
+          "heading": "1. Mẫu câu & Ngữ pháp trọng tâm — Unit 10",
+          "content": "<div class='grid grid-cols-1 md:grid-cols-2 gap-4'><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200'>Lesson 1: Where did you go on holiday? – I went to [place].</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Hỏi và trả lời về nơi đã đi nghỉ.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>Where did you go on holiday? – I went to Da Nang.</em></p></div><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200'>Lesson 2: What did you do? – I [past verb].</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Hỏi và kể lại việc đã làm.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>What did you do? – I played on the beach.</em></p></div></div>"
+        },
+        {
+          "heading": "2. Câu ví dụ theo từ vựng",
+          "content": "<ul class='list-disc pl-6 space-y-2'><li>We have a long holiday in summer. <span class='text-xs text-gray-500'>(Chúng tớ có kỳ nghỉ dài vào mùa hè.)</span></li><li>We played on the beach. <span class='text-xs text-gray-500'>(Chúng tớ đã chơi trên bãi biển.)</span></li><li>They visited an island. <span class='text-xs text-gray-500'>(Họ đã thăm một hòn đảo.)</span></li><li>I visited my grandparents. <span class='text-xs text-gray-500'>(Tớ đã thăm ông bà.)</span></li><li>I took a photo of the sea. <span class='text-xs text-gray-500'>(Tớ đã chụp một bức ảnh biển.)</span></li><li>The trip was great. <span class='text-xs text-gray-500'>(Chuyến đi thật tuyệt.)</span></li></ul>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 4, Unit 10</strong> (Our summer holidays). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Ghép câu & Điền từ",
+    "exercises_heading": "Bài tập Mẫu câu & Ngữ pháp",
+    "practice": [
+      {
+        "id": "anh4-u10-p2-m1",
+        "type": "matching",
+        "question": "Ghép câu tiếng Anh với tình huống sử dụng:",
+        "pairs": [
+          {
+            "left": "Where did you go on holiday? – I went to Da Nang.",
+            "right": "Hỏi và trả lời về nơi đã đi nghỉ."
+          },
+          {
+            "left": "What did you do? – I played on the beach.",
+            "right": "Hỏi và kể lại việc đã làm."
+          }
+        ],
+        "explanation": "Mỗi mẫu câu dùng trong một tình huống giao tiếp riêng."
+      },
+      {
+        "id": "anh4-u10-p2-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Chọn từ điền vào chỗ trống:",
+        "sentences": [
+          "We played on the {0} last summer.",
+          "I {0} my grandma last holiday.",
+          "I took a {0} of the sea.",
+          "Our {0} to the island was great."
+        ],
+        "blanks": [
+          "beach",
+          "visit",
+          "photo",
+          "trip"
+        ],
+        "explanation": "Đáp án: beach, visit, photo, trip."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh4-u10-p2-ex1",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “We have a long ______ in summer.” (Chúng tớ có kỳ nghỉ dài vào mùa hè.)",
+        "options": [
+          "giraffe",
+          "camp",
+          "tent",
+          "holiday"
+        ],
+        "correct": 3,
+        "explanation": "Câu hoàn chỉnh: We have a long holiday in summer."
+      },
+      {
+        "id": "anh4-u10-p2-ex2",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “We played on the ______.” (Chúng tớ đã chơi trên bãi biển.)",
+        "options": [
+          "beach",
+          "camp",
+          "tent",
+          "campfire"
+        ],
+        "correct": 0,
+        "explanation": "Câu hoàn chỉnh: We played on the beach."
+      },
+      {
+        "id": "anh4-u10-p2-ex3",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “They visited an ______.” (Họ đã thăm một hòn đảo.)",
+        "options": [
+          "tent",
+          "island",
+          "campfire",
+          "backpack"
+        ],
+        "correct": 1,
+        "explanation": "Câu hoàn chỉnh: They visited an island."
+      },
+      {
+        "id": "anh4-u10-p2-ex4",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “I ______ed my grandparents.” (Tớ đã thăm ông bà.)",
+        "options": [
+          "campfire",
+          "backpack",
+          "visit",
+          "hiking"
+        ],
+        "correct": 2,
+        "explanation": "Câu hoàn chỉnh: I visited my grandparents."
+      },
+      {
+        "id": "anh4-u10-p2-ex5",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “I took a ______ of the sea.” (Tớ đã chụp một bức ảnh biển.)",
+        "options": [
+          "backpack",
+          "hiking",
+          "torch",
+          "photo"
+        ],
+        "correct": 3,
+        "explanation": "Câu hoàn chỉnh: I took a photo of the sea."
+      },
+      {
+        "id": "anh4-u10-p2-ex6",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “The ______ was great.” (Chuyến đi thật tuyệt.)",
+        "options": [
+          "trip",
+          "hiking",
+          "torch",
+          "friend"
+        ],
+        "correct": 0,
+        "explanation": "Câu hoàn chỉnh: The trip was great."
+      },
+      {
+        "id": "anh4-u10-p2-ex7",
+        "type": "mcq",
+        "question": "Câu “Where did you go on holiday? – I went to Da Nang.” dùng khi nào?",
+        "options": [
+          "Hỏi môn học yêu thích.",
+          "Hỏi và nói lý do thích một môn học.",
+          "Hỏi và trả lời về môn thể thao yêu thích.",
+          "Hỏi và trả lời về nơi đã đi nghỉ."
+        ],
+        "correct": 3,
+        "explanation": "“Where did you go on holiday? – I went to [place].”: Hỏi và trả lời về nơi đã đi nghỉ."
+      },
+      {
+        "id": "anh4-u10-p2-ex8",
+        "type": "mcq",
+        "question": "Câu “What did you do? – I played on the beach.” dùng khi nào?",
+        "options": [
+          "Hỏi và kể lại việc đã làm.",
+          "Hỏi và nói lý do thích một môn học.",
+          "Hỏi và trả lời về môn thể thao yêu thích.",
+          "Hỏi bạn có thích một môn thể thao không."
+        ],
+        "correct": 0,
+        "explanation": "“What did you do? – I [past verb].”: Hỏi và kể lại việc đã làm."
+      },
+      {
+        "id": "anh4-u10-p2-ex9",
+        "type": "sa",
+        "question_text": "Điền một từ còn thiếu: “We played on the ______ last summer.”",
+        "correct": "beach",
+        "explanation": "Đáp án đúng là “beach”."
+      }
+    ]
+  }
+}

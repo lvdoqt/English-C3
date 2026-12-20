@@ -1,0 +1,175 @@
+{
+  "id": "anh5-unit-17-p2",
+  "name": "Part 2: Grammar & Sentence Patterns — Stories for children",
+  "content": {
+    "theory": {
+      "title": "Mẫu câu & Ngữ pháp — Unit 17: Stories for children",
+      "sections": [
+        {
+          "heading": "1. Mẫu câu & Ngữ pháp trọng tâm — Unit 17",
+          "content": "<div class='grid grid-cols-1 md:grid-cols-2 gap-4'><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200'>Lesson 1: Who are the main characters in the story?</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Hỏi về các nhân vật chính trong truyện.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>Who are the main characters in the story? The hare and the tortoise.</em></p></div><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200'>Lesson 2: How did the [character] act? – He/She [past verb].</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Nói về tính cách và hành động nhân vật.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>How did the ant work? It worked very hard.</em></p></div></div>"
+        },
+        {
+          "heading": "2. Câu ví dụ theo từ vựng",
+          "content": "<ul class='list-disc pl-6 space-y-2'><li>My grandma tells me a story every night. <span class='text-xs text-gray-500'>(Bà kể cho tớ một câu chuyện mỗi tối.)</span></li><li>The tortoise is a smart character. <span class='text-xs text-gray-500'>(Chú rùa là một nhân vật thông minh.)</span></li><li>The fox is very clever. <span class='text-xs text-gray-500'>(Con cáo rất thông minh.)</span></li><li>Snow White is gentle and kind. <span class='text-xs text-gray-500'>(Bạch Tuyết dịu dàng và tốt bụng.)</span></li><li>The hard-working ant saved food. <span class='text-xs text-gray-500'>(Chú kiến chăm chỉ đã tích trữ thức ăn.)</span></li><li>The tortoise won the race slowly. <span class='text-xs text-gray-500'>(Chú rùa thắng cuộc đua nhờ kiên trì.)</span></li></ul>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 5, Unit 17</strong> (Stories for children). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Ghép câu & Điền từ",
+    "exercises_heading": "Bài tập Mẫu câu & Ngữ pháp",
+    "practice": [
+      {
+        "id": "anh5-u17-p2-m1",
+        "type": "matching",
+        "question": "Ghép câu tiếng Anh với tình huống sử dụng:",
+        "pairs": [
+          {
+            "left": "Who are the main characters in the story? The hare and the tortoise.",
+            "right": "Hỏi về các nhân vật chính trong truyện."
+          },
+          {
+            "left": "How did the ant work? It worked very hard.",
+            "right": "Nói về tính cách và hành động nhân vật."
+          }
+        ],
+        "explanation": "Mỗi mẫu câu dùng trong một tình huống giao tiếp riêng."
+      },
+      {
+        "id": "anh5-u17-p2-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Chọn từ điền vào chỗ trống:",
+        "sentences": [
+          "I read an exciting {0} before bed.",
+          "My favourite {0} is the tortoise.",
+          "The {0} fox found a good idea.",
+          "The princess was very {0} to everyone."
+        ],
+        "blanks": [
+          "story",
+          "character",
+          "clever",
+          "kind"
+        ],
+        "explanation": "Đáp án: story, character, clever, kind."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh5-u17-p2-ex1",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “My grandma tells me a ______ every night.” (Bà kể cho tớ một câu chuyện mỗi tối.)",
+        "options": [
+          "Children's Day",
+          "anniversary",
+          "story",
+          "card"
+        ],
+        "correct": 2,
+        "explanation": "Câu hoàn chỉnh: My grandma tells me a story every night."
+      },
+      {
+        "id": "anh5-u17-p2-ex2",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “The tortoise is a smart ______.” (Chú rùa là một nhân vật thông minh.)",
+        "options": [
+          "anniversary",
+          "card",
+          "gift",
+          "character"
+        ],
+        "correct": 3,
+        "explanation": "Câu hoàn chỉnh: The tortoise is a smart character."
+      },
+      {
+        "id": "anh5-u17-p2-ex3",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “The fox is very ______.” (Con cáo rất thông minh.)",
+        "options": [
+          "clever",
+          "card",
+          "gift",
+          "special"
+        ],
+        "correct": 0,
+        "explanation": "Câu hoàn chỉnh: The fox is very clever."
+      },
+      {
+        "id": "anh5-u17-p2-ex4",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “Snow White is gentle and ______.” (Bạch Tuyết dịu dàng và tốt bụng.)",
+        "options": [
+          "gift",
+          "kind",
+          "special",
+          "healthy"
+        ],
+        "correct": 1,
+        "explanation": "Câu hoàn chỉnh: Snow White is gentle and kind."
+      },
+      {
+        "id": "anh5-u17-p2-ex5",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “The hard-working ______ saved food.” (Chú kiến chăm chỉ đã tích trữ thức ăn.)",
+        "options": [
+          "special",
+          "healthy",
+          "ant",
+          "vegetables"
+        ],
+        "correct": 2,
+        "explanation": "Câu hoàn chỉnh: The hard-working ant saved food."
+      },
+      {
+        "id": "anh5-u17-p2-ex6",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “The ______ won the race slowly.” (Chú rùa thắng cuộc đua nhờ kiên trì.)",
+        "options": [
+          "healthy",
+          "vegetables",
+          "sweets",
+          "tortoise"
+        ],
+        "correct": 3,
+        "explanation": "Câu hoàn chỉnh: The tortoise won the race slowly."
+      },
+      {
+        "id": "anh5-u17-p2-ex7",
+        "type": "mcq",
+        "question": "Câu “Who are the main characters in the story? The hare and the tortoise.” dùng khi nào?",
+        "options": [
+          "Đưa ra lời khuyên không nên làm gì.",
+          "Hỏi và nói về vấn đề sức khỏe.",
+          "Hỏi về các nhân vật chính trong truyện.",
+          "Hỏi về sức khỏe người khác."
+        ],
+        "correct": 2,
+        "explanation": "“Who are the main characters in the story?”: Hỏi về các nhân vật chính trong truyện."
+      },
+      {
+        "id": "anh5-u17-p2-ex8",
+        "type": "mcq",
+        "question": "Câu “How did the ant work? It worked very hard.” dùng khi nào?",
+        "options": [
+          "Hỏi và nói về vấn đề sức khỏe.",
+          "Hỏi về sức khỏe người khác.",
+          "Hỏi và nói về thời tiết theo mùa.",
+          "Nói về tính cách và hành động nhân vật."
+        ],
+        "correct": 3,
+        "explanation": "“How did the [character] act? – He/She [past verb].”: Nói về tính cách và hành động nhân vật."
+      },
+      {
+        "id": "anh5-u17-p2-ex9",
+        "type": "sa",
+        "question_text": "Điền một từ còn thiếu: “I read an exciting ______ before bed.”",
+        "correct": "story",
+        "explanation": "Đáp án đúng là “story”."
+      }
+    ]
+  }
+}

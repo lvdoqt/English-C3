@@ -1,0 +1,139 @@
+{
+  "id": "anh4-unit-19-p3",
+  "name": "Part 3: Listening & Speaking — The animal world",
+  "content": {
+    "theory": {
+      "title": "Nghe & Nói — Unit 19: The animal world",
+      "sections": [
+        {
+          "heading": "1. Dialogue — Hội thoại Unit 19",
+          "content": "<div class='bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl p-5 space-y-2'><p><strong class='text-sky-700 dark:text-sky-300'>Lan:</strong> Look! What animal is that?</p><p><strong class='text-sky-700 dark:text-sky-300'>Tom:</strong> It&#x27;s an elephant.</p><p><strong class='text-sky-700 dark:text-sky-300'>Lan:</strong> It&#x27;s so big! Can it swim?</p><p><strong class='text-sky-700 dark:text-sky-300'>Tom:</strong> Yes, it can. It likes water.</p><p><strong class='text-sky-700 dark:text-sky-300'>Lan:</strong> What animal do you like?</p><p><strong class='text-sky-700 dark:text-sky-300'>Tom:</strong> I like dolphins. They can jump very high.</p><p><strong class='text-sky-700 dark:text-sky-300'>Lan:</strong> I like monkeys. They&#x27;re funny.</p></div>"
+        },
+        {
+          "heading": "2. Model Sentences — Câu mẫu luyện nói",
+          "content": "<ul class='list-disc pl-6 space-y-2 font-medium'><li>What animal is it? – It&#x27;s a giraffe.</li><li>A monkey can climb trees, but it can&#x27;t swim.</li><li>The elephant is very big.</li><li>The monkey eats a banana.</li><li>A crocodile lives in the river.</li></ul>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 4, Unit 19</strong> (The animal world). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Nghe hội thoại & Chọn câu",
+    "exercises_heading": "Bài tập Nghe & Nói",
+    "practice": [
+      {
+        "id": "anh4-u19-p3-read1",
+        "type": "reading",
+        "title": "Dialogue — The animal world",
+        "text": "Lan: Look! What animal is that?\nTom: It's an elephant.\nLan: It's so big! Can it swim?\nTom: Yes, it can. It likes water.\nLan: What animal do you like?\nTom: I like dolphins. They can jump very high.\nLan: I like monkeys. They're funny."
+      },
+      {
+        "id": "anh4-u19-p3-au1",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "It's an elephant.",
+        "options": [
+          "It's an elephant.",
+          "Sure. Here you are!",
+          "Is there a library in your school?",
+          "Yes, there is. It's big and bright."
+        ],
+        "correct": 0,
+        "explanation": "Câu vừa nghe: “It's an elephant.”."
+      },
+      {
+        "id": "anh4-u19-p3-au3",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "Yes, it can. It likes water.",
+        "options": [
+          "Yes, there is. It's big and bright.",
+          "Is there a gym?",
+          "Yes, it can. It likes water.",
+          "No, there isn't. But there is a big playground."
+        ],
+        "correct": 2,
+        "explanation": "Câu vừa nghe: “Yes, it can. It likes water.”."
+      },
+      {
+        "id": "anh4-u19-p3-au5",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "I like dolphins. They can jump very high.",
+        "options": [
+          "I like dolphins. They can jump very high.",
+          "No, there isn't. But there is a big playground.",
+          "What do you do there?",
+          "We play football and skip rope."
+        ],
+        "correct": 0,
+        "explanation": "Câu vừa nghe: “I like dolphins. They can jump very high.”."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh4-u19-p3-ex1",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "It's an elephant.",
+          "Yes. It's small, but nice.",
+          "Where's your bedroom?",
+          "It's upstairs, next to the bathroom."
+        ],
+        "correct": 0,
+        "explanation": "Câu “It's an elephant.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh4-u19-p3-ex2",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "Where's your bedroom?",
+          "Yes, it can. It likes water.",
+          "It's upstairs, next to the bathroom.",
+          "Where's your mum?"
+        ],
+        "correct": 1,
+        "explanation": "Câu “Yes, it can. It likes water.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh4-u19-p3-ex3",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "It's upstairs, next to the bathroom.",
+          "Where's your mum?",
+          "I like dolphins. They can jump very high.",
+          "She's in the kitchen."
+        ],
+        "correct": 2,
+        "explanation": "Câu “I like dolphins. They can jump very high.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh4-u19-p3-ex4",
+        "type": "msq",
+        "question_text": "Chọn Đúng/Sai: câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "Look! What animal is that?",
+          "Hello, Nam! Are you funny?",
+          "It's so big! Can it swim?",
+          "Yes, I am! I like jokes."
+        ],
+        "correct": [
+          0,
+          2
+        ],
+        "explanation": "Đúng: “Look! What animal is that?”, “It's so big! Can it swim?”. Hai câu còn lại thuộc Unit khác."
+      },
+      {
+        "id": "anh4-u19-p3-ex5",
+        "type": "sa",
+        "question_text": "Viết từ tiếng Anh có nghĩa là “con voi” (chữ cái đầu: e...):",
+        "correct": "elephant",
+        "explanation": "Đáp án: “elephant”."
+      }
+    ]
+  }
+}

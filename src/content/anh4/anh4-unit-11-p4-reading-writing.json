@@ -1,0 +1,87 @@
+{
+  "id": "anh4-unit-11-p4",
+  "name": "Part 4: Reading & Writing — My home",
+  "content": {
+    "theory": {
+      "title": "Đọc & Viết — Unit 11: My home",
+      "sections": [
+        {
+          "heading": "1. Reading — Linh's house",
+          "content": "<div class='bg-amber-50 dark:bg-amber-900/20 border-l-4 border-amber-500 p-5 rounded-xl whitespace-pre-line leading-relaxed'>Linh lives in a small house near the park. Downstairs there is a living room and a kitchen. Upstairs there are two bedrooms and a bathroom. Behind the house there is a lovely garden. Linh likes to read on the sofa in the living room.</div>"
+        },
+        {
+          "heading": "2. Đề bài (Task) — Luyện viết",
+          "content": "<p>Write about your home. Say what rooms there are and where things are.</p><p class='mt-2 font-semibold'>Độ dài gợi ý: 25–50 words.</p>"
+        },
+        {
+          "heading": "3. Bài mẫu tham khảo (Model answer)",
+          "content": "<p class='italic'>I live in a small house. There is a living room, a kitchen and two bedrooms. My bedroom is upstairs. There is a sofa in the living room. Behind the house there is a garden with many flowers.</p>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 4, Unit 11</strong> (My home). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Đọc bài và nghe đọc mẫu",
+    "exercises_heading": "Bài tập Đọc hiểu & Viết",
+    "practice": [
+      {
+        "id": "anh4-u11-p4-read1",
+        "type": "reading",
+        "title": "Linh's house",
+        "text": "Linh lives in a small house near the park. Downstairs there is a living room and a kitchen. Upstairs there are two bedrooms and a bathroom. Behind the house there is a lovely garden. Linh likes to read on the sofa in the living room."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh4-u11-p4-ex1",
+        "type": "reading",
+        "question": "Read the text and answer the questions.",
+        "passage": "Linh lives in a small house near the park. Downstairs there is a living room and a kitchen. Upstairs there are two bedrooms and a bathroom. Behind the house there is a lovely garden. Linh likes to read on the sofa in the living room.",
+        "questions": [
+          {
+            "question": "Where is Linh's house?",
+            "options": [
+              "Near the park",
+              "Near the school",
+              "In the city",
+              "By the beach"
+            ],
+            "correct": 0,
+            "explanation": "Nhà Linh ở gần công viên."
+          },
+          {
+            "question": "How many bedrooms are there?",
+            "options": [
+              "One",
+              "Three",
+              "Two",
+              "Four"
+            ],
+            "correct": 2,
+            "explanation": "Trên lầu có hai phòng ngủ."
+          },
+          {
+            "question": "Where does Linh like to read?",
+            "options": [
+              "In the garden",
+              "In the kitchen",
+              "In her bedroom",
+              "On the sofa"
+            ],
+            "correct": 3,
+            "explanation": "Linh thích đọc sách trên ghế sô-pha."
+          }
+        ]
+      },
+      {
+        "id": "anh4-u11-p4-ex2",
+        "type": "essay",
+        "question": "Write about your home. Say what rooms there are and where things are. (25–50 words)",
+        "answer_guide": "Bài mẫu: I live in a small house. There is a living room, a kitchen and two bedrooms. My bedroom is upstairs. There is a sofa in the living room. Behind the house there is a garden with many flowers.",
+        "explanation": "Tự đánh giá: đúng chủ đề, câu đủ chủ ngữ – động từ, dùng từ vựng của Unit, viết hoa đầu câu và có dấu chấm."
+      }
+    ]
+  }
+}

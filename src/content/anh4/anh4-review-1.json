@@ -1,0 +1,324 @@
+{
+  "subject": "Tiếng Anh 4",
+  "subject_id": 50,
+  "lessons": [
+    {
+      "id": "anh4-review-1",
+      "name": "Review 1 (Units 1 - 5)",
+      "slug": "review-1-units-1-5",
+      "chapter": "Review 1",
+      "chapter_id": "A4",
+      "lesson_id": 6,
+      "description": "Ôn tập từ vựng, mẫu câu và đọc hiểu từ Unit 1 đến Unit 5 — Tiếng Anh 4 Global Success.",
+      "duration_minutes": 35,
+      "difficulty_level": "easy",
+      "is_published": true,
+      "content": {
+        "theory": {
+          "title": "Review 1: Units 1–5 (Tiếng Anh 4)",
+          "sections": [
+            {
+              "heading": "1. Tổng hợp Từ vựng",
+              "content": "<p class='font-bold mt-3'>Unit 1: My friends (Những người bạn của tớ)</p><ul class='list-disc pl-6 space-y-1'><li><strong>friend</strong> /frend/ — bạn bè</li><li><strong>funny</strong> /ˈfʌni/ — vui tính</li><li><strong>kind</strong> /kaɪnd/ — tốt bụng</li><li><strong>classmate</strong> /ˈklɑːsmeɪt/ — bạn cùng lớp</li><li><strong>nationality</strong> /ˌnæʃəˈnæləti/ — quốc tịch</li><li><strong>Vietnamese</strong> /ˌvjetnəˈmiːz/ — người Việt Nam</li></ul><p class='font-bold mt-3'>Unit 2: Time and daily routines (Thời gian và thói quen hằng ngày)</p><ul class='list-disc pl-6 space-y-1'><li><strong>get up</strong> /ˌget ˈʌp/ — thức dậy</li><li><strong>have breakfast</strong> /hæv ˈbrekfəst/ — ăn sáng</li><li><strong>go to school</strong> /ɡəʊ tə skuːl/ — đi học</li><li><strong>have dinner</strong> /hæv ˈdɪnə/ — ăn tối</li><li><strong>go to bed</strong> /ɡəʊ tə bed/ — đi ngủ</li><li><strong>o&#x27;clock</strong> /əˈklɒk/ — giờ đúng</li></ul><p class='font-bold mt-3'>Unit 3: My week (Một tuần của tớ)</p><ul class='list-disc pl-6 space-y-1'><li><strong>Monday</strong> /ˈmʌndeɪ/ — thứ Hai</li><li><strong>Wednesday</strong> /ˈwenzdeɪ/ — thứ Tư</li><li><strong>Friday</strong> /ˈfraɪdeɪ/ — thứ Sáu</li><li><strong>Saturday</strong> /ˈsætədeɪ/ — thứ Bảy</li><li><strong>Sunday</strong> /ˈsʌndeɪ/ — Chủ nhật</li><li><strong>weekend</strong> /ˌwiːkˈend/ — cuối tuần</li></ul><p class='font-bold mt-3'>Unit 4: My birthday party (Bữa tiệc sinh nhật của tớ)</p><ul class='list-disc pl-6 space-y-1'><li><strong>birthday</strong> /ˈbɜːθdeɪ/ — sinh nhật</li><li><strong>January</strong> /ˈdʒænjuəri/ — tháng Một</li><li><strong>March</strong> /mɑːtʃ/ — tháng Ba</li><li><strong>October</strong> /ɒkˈtəʊbə/ — tháng Mười</li><li><strong>present</strong> /ˈpreznt/ — món quà</li><li><strong>candle</strong> /ˈkændl/ — ngọn nến</li></ul><p class='font-bold mt-3'>Unit 5: Things we can do (Những điều chúng ta có thể làm)</p><ul class='list-disc pl-6 space-y-1'><li><strong>swim</strong> /swɪm/ — bơi</li><li><strong>skate</strong> /skeɪt/ — trượt patin</li><li><strong>draw</strong> /drɔː/ — vẽ</li><li><strong>cook</strong> /kʊk/ — nấu ăn</li><li><strong>ride a bike</strong> /raɪd ə baɪk/ — đi xe đạp</li><li><strong>sing</strong> /sɪŋ/ — hát</li></ul>"
+            },
+            {
+              "heading": "2. Tổng hợp Mẫu câu",
+              "content": "<ul class='list-disc pl-6 space-y-2'><li><strong>Unit 1:</strong> Where are you from? – I&#x27;m from Viet Nam. — Hỏi và trả lời bạn đến từ nước nào.</li><li><strong>Unit 1:</strong> What nationality is Tom? – He is Australian. — Hỏi về quốc tịch của một người.</li><li><strong>Unit 2:</strong> What time is it? – It&#x27;s seven fifteen. — Hỏi và trả lời về giờ.</li><li><strong>Unit 2:</strong> What time do you get up? – I get up at six. — Hỏi giờ làm một việc hằng ngày.</li><li><strong>Unit 3:</strong> What day is it today? – It&#x27;s Friday. — Hỏi và trả lời hôm nay là thứ mấy.</li><li><strong>Unit 3:</strong> What do you do on Saturday? – I visit my grandma. — Hỏi bạn làm gì vào một ngày trong tuần.</li><li><strong>Unit 4:</strong> When&#x27;s your birthday? – It&#x27;s on the fifth of March. — Hỏi và trả lời ngày sinh nhật.</li><li><strong>Unit 4:</strong> Would you like some cake? – Yes, please. — Mời ai đó ăn hoặc uống.</li><li><strong>Unit 5:</strong> I can swim, but I can&#x27;t skate. — Nói bạn có thể hoặc không thể làm gì.</li><li><strong>Unit 5:</strong> Can you draw? – Yes, I can. — Hỏi ai đó có làm được việc gì không.</li></ul>"
+            },
+            {
+              "heading": "Nguồn và cách sử dụng",
+              "content": "<p>Đề ôn bổ trợ tự biên soạn cho <strong>Global Success 4, Units 1–5</strong>. Có thể làm trực tiếp hoặc vào Phòng Luyện Thi (35 phút bấm giờ).</p>"
+            }
+          ]
+        },
+        "exercises": [
+          {
+            "id": "anh4-r1-ex1",
+            "type": "mcq",
+            "question": "Từ tiếng Anh nào có nghĩa là “bạn bè”?",
+            "options": [
+              "maths",
+              "science",
+              "friend",
+              "art"
+            ],
+            "correct": 2,
+            "explanation": "“bạn bè” là “friend”."
+          },
+          {
+            "id": "anh4-r1-ex2",
+            "type": "mcq",
+            "question": "[Unit 1] Điền từ đúng: “Tom is ______ to everyone.” (Tom tốt bụng với mọi người.)",
+            "options": [
+              "art",
+              "kind",
+              "PE",
+              "IT"
+            ],
+            "correct": 1,
+            "explanation": "Câu đầy đủ: Tom is kind to everyone."
+          },
+          {
+            "id": "anh4-r1-ex3",
+            "type": "mcq",
+            "question": "[Unit 1] Câu “Where are you from? – I'm from Viet Nam.” dùng khi nào?",
+            "options": [
+              "Hỏi và nói lý do thích một môn học.",
+              "Hỏi và trả lời về môn thể thao yêu thích.",
+              "Hỏi và trả lời bạn đến từ nước nào.",
+              "Hỏi bạn có thích một môn thể thao không."
+            ],
+            "correct": 2,
+            "explanation": "“Where are you from? – I'm from [country].”: Hỏi và trả lời bạn đến từ nước nào."
+          },
+          {
+            "id": "anh4-r1-ex4",
+            "type": "mcq",
+            "question": "Từ “have breakfast” có nghĩa là gì?",
+            "options": [
+              "môn Khoa học",
+              "môn Mỹ thuật",
+              "môn Thể dục",
+              "ăn sáng"
+            ],
+            "correct": 3,
+            "explanation": "have breakfast: ăn sáng."
+          },
+          {
+            "id": "anh4-r1-ex5",
+            "type": "mcq",
+            "question": "[Unit 2] Điền từ đúng: “They ______ at six thirty.” (Họ ăn tối lúc sáu giờ rưỡi.)",
+            "options": [
+              "PE",
+              "IT",
+              "have dinner",
+              "football"
+            ],
+            "correct": 2,
+            "explanation": "Câu đầy đủ: They have dinner at six thirty."
+          },
+          {
+            "id": "anh4-r1-ex6",
+            "type": "mcq",
+            "question": "[Unit 2] Câu “What time do you get up? – I get up at six.” dùng khi nào?",
+            "options": [
+              "Hỏi và trả lời về môn thể thao yêu thích.",
+              "Hỏi bạn có thích một môn thể thao không.",
+              "Hỏi và trả lời về nơi đã đi nghỉ.",
+              "Hỏi giờ làm một việc hằng ngày."
+            ],
+            "correct": 3,
+            "explanation": "“What time do you [activity]? – I [activity] at [time].”: Hỏi giờ làm một việc hằng ngày."
+          },
+          {
+            "id": "anh4-r1-ex7",
+            "type": "mcq",
+            "question": "Từ tiếng Anh nào có nghĩa là “thứ Sáu”?",
+            "options": [
+              "Friday",
+              "art",
+              "PE",
+              "IT"
+            ],
+            "correct": 0,
+            "explanation": "“thứ Sáu” là “Friday”."
+          },
+          {
+            "id": "anh4-r1-ex8",
+            "type": "mcq",
+            "question": "[Unit 3] Điền từ đúng: “We have no school on ______.” (Chủ nhật chúng tớ không đi học.)",
+            "options": [
+              "IT",
+              "football",
+              "badminton",
+              "Sunday"
+            ],
+            "correct": 3,
+            "explanation": "Câu đầy đủ: We have no school on Sunday."
+          },
+          {
+            "id": "anh4-r1-ex9",
+            "type": "mcq",
+            "question": "[Unit 3] Câu “What day is it today? – It's Friday.” dùng khi nào?",
+            "options": [
+              "Hỏi và trả lời hôm nay là thứ mấy.",
+              "Hỏi bạn có thích một môn thể thao không.",
+              "Hỏi và trả lời về nơi đã đi nghỉ.",
+              "Hỏi và kể lại việc đã làm."
+            ],
+            "correct": 0,
+            "explanation": "“What day is it today? – It's [day].”: Hỏi và trả lời hôm nay là thứ mấy."
+          },
+          {
+            "id": "anh4-r1-ex10",
+            "type": "mcq",
+            "question": "Từ “October” có nghĩa là gì?",
+            "options": [
+              "môn Thể dục",
+              "tháng Mười",
+              "môn Tiếng Việt",
+              "môn Tin học"
+            ],
+            "correct": 1,
+            "explanation": "October: tháng Mười."
+          },
+          {
+            "id": "anh4-r1-ex11",
+            "type": "mcq",
+            "question": "[Unit 4] Điền từ đúng: “There are ten ______s on the cake.” (Có mười ngọn nến trên chiếc bánh.)",
+            "options": [
+              "candle",
+              "football",
+              "badminton",
+              "basketball"
+            ],
+            "correct": 0,
+            "explanation": "Câu đầy đủ: There are ten candles on the cake."
+          },
+          {
+            "id": "anh4-r1-ex12",
+            "type": "mcq",
+            "question": "[Unit 4] Câu “Would you like some cake? – Yes, please.” dùng khi nào?",
+            "options": [
+              "Hỏi và trả lời về nơi đã đi nghỉ.",
+              "Mời ai đó ăn hoặc uống.",
+              "Hỏi và kể lại việc đã làm.",
+              "Hỏi và trả lời đồ vật ở đâu."
+            ],
+            "correct": 1,
+            "explanation": "“Would you like [food]? – Yes, please. / No, thanks.”: Mời ai đó ăn hoặc uống."
+          },
+          {
+            "id": "anh4-r1-ex13",
+            "type": "mcq",
+            "question": "Từ tiếng Anh nào có nghĩa là “đi xe đạp”?",
+            "options": [
+              "IT",
+              "football",
+              "ride a bike",
+              "badminton"
+            ],
+            "correct": 2,
+            "explanation": "“đi xe đạp” là “ride a bike”."
+          },
+          {
+            "id": "anh4-r1-ex14",
+            "type": "mcq",
+            "question": "[Unit 5] Điền từ đúng: “I can ______ very well.” (Tớ có thể bơi rất giỏi.)",
+            "options": [
+              "badminton",
+              "swim",
+              "basketball",
+              "table tennis"
+            ],
+            "correct": 1,
+            "explanation": "Câu đầy đủ: I can swim very well."
+          },
+          {
+            "id": "anh4-r1-ex15",
+            "type": "mcq",
+            "question": "[Unit 5] Câu “I can swim, but I can't skate.” dùng khi nào?",
+            "options": [
+              "Hỏi và kể lại việc đã làm.",
+              "Hỏi và trả lời đồ vật ở đâu.",
+              "Nói bạn có thể hoặc không thể làm gì.",
+              "Giới thiệu các phòng trong nhà."
+            ],
+            "correct": 2,
+            "explanation": "“I can [verb]. / I can't [verb].”: Nói bạn có thể hoặc không thể làm gì."
+          },
+          {
+            "id": "anh4-r1-reading1",
+            "type": "reading",
+            "question": "Read and answer.",
+            "passage": "Today we have a new classmate. Her name is Kim and she is from Singapore. She is kind and funny. She likes reading books and playing badminton. At break time, we play together in the yard. I think Kim will be a good friend.",
+            "questions": [
+              {
+                "question": "Where is Kim from?",
+                "options": [
+                  "Viet Nam",
+                  "Singapore",
+                  "Australia",
+                  "Japan"
+                ],
+                "correct": 1,
+                "explanation": "Bài viết nói Kim đến từ Singapore."
+              },
+              {
+                "question": "What is Kim like?",
+                "options": [
+                  "Shy and quiet",
+                  "Tall and strong",
+                  "Kind and funny",
+                  "Old and angry"
+                ],
+                "correct": 2,
+                "explanation": "Kim tốt bụng và vui tính (kind and funny)."
+              },
+              {
+                "question": "What do they do at break time?",
+                "options": [
+                  "Read books",
+                  "Play together",
+                  "Sleep",
+                  "Cook"
+                ],
+                "correct": 1,
+                "explanation": "Giờ ra chơi các bạn chơi cùng nhau."
+              }
+            ]
+          },
+          {
+            "id": "anh4-r1-m1",
+            "type": "matching",
+            "question": "Ghép từ tiêu biểu của Units 1–5 với nghĩa tiếng Việt:",
+            "pairs": [
+              {
+                "left": "friend",
+                "right": "bạn bè"
+              },
+              {
+                "left": "get up",
+                "right": "thức dậy"
+              },
+              {
+                "left": "Monday",
+                "right": "thứ Hai"
+              },
+              {
+                "left": "birthday",
+                "right": "sinh nhật"
+              },
+              {
+                "left": "swim",
+                "right": "bơi"
+              }
+            ],
+            "explanation": "Mỗi từ đại diện cho một Unit."
+          },
+          {
+            "id": "anh4-r1-fib1",
+            "type": "fib",
+            "mode": "easy",
+            "question_text": "Điền từ còn thiếu:",
+            "sentences": [
+              "My {0} is from Japan.",
+              "I {0} at six o'clock every day.",
+              "Today is {0}. Tomorrow is Tuesday.",
+              "My {0} is in May.",
+              "I can {0} in the pool."
+            ],
+            "blanks": [
+              "friend",
+              "get up",
+              "Monday",
+              "birthday",
+              "swim"
+            ],
+            "explanation": "Đáp án: friend, get up, Monday, birthday, swim."
+          }
+        ]
+      }
+    }
+  ]
+}

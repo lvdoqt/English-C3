@@ -1,0 +1,87 @@
+{
+  "id": "anh3-unit-7-p4",
+  "name": "Part 4: Reading & Writing — Classroom instructions",
+  "content": {
+    "theory": {
+      "title": "Đọc & Viết — Unit 7: Classroom instructions",
+      "sections": [
+        {
+          "heading": "1. Reading — English class",
+          "content": "<div class='bg-amber-50 dark:bg-amber-900/20 border-l-4 border-amber-500 p-5 rounded-xl whitespace-pre-line leading-relaxed'>It is English class. Miss Hoa says, &quot;Stand up, please.&quot; We stand up. She says, &quot;Sit down.&quot; We sit down. Then we open our books. We read a story. The class is quiet and happy.</div>"
+        },
+        {
+          "heading": "2. Đề bài (Task) — Luyện viết",
+          "content": "<p>Write what your teacher says in class. Write three instructions. Say what you do.</p><p class='mt-2 font-semibold'>Độ dài gợi ý: 20–40 words.</p>"
+        },
+        {
+          "heading": "3. Bài mẫu tham khảo (Model answer)",
+          "content": "<p class='italic'>My teacher says, &quot;Stand up.&quot; I stand up. She says, &quot;Open your book.&quot; I open my book. Then she says, &quot;Be quiet, please.&quot; I am quiet and listen to her.</p>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 3, Unit 7</strong> (Classroom instructions). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Đọc bài và nghe đọc mẫu",
+    "exercises_heading": "Bài tập Đọc hiểu & Viết",
+    "practice": [
+      {
+        "id": "anh3-u7-p4-read1",
+        "type": "reading",
+        "title": "English class",
+        "text": "It is English class. Miss Hoa says, \"Stand up, please.\" We stand up. She says, \"Sit down.\" We sit down. Then we open our books. We read a story. The class is quiet and happy."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh3-u7-p4-ex1",
+        "type": "reading",
+        "question": "Read the text and answer the questions.",
+        "passage": "It is English class. Miss Hoa says, \"Stand up, please.\" We stand up. She says, \"Sit down.\" We sit down. Then we open our books. We read a story. The class is quiet and happy.",
+        "questions": [
+          {
+            "question": "Who is the teacher?",
+            "options": [
+              "Miss Lan",
+              "Miss Hoa",
+              "Miss Mai",
+              "Mr Nam"
+            ],
+            "correct": 1,
+            "explanation": "Teacher là Miss Hoa."
+          },
+          {
+            "question": "What do the children do after they sit down?",
+            "options": [
+              "Sing",
+              "Run",
+              "Open their books",
+              "Go home"
+            ],
+            "correct": 2,
+            "explanation": "Họ mở sách (open our books)."
+          },
+          {
+            "question": "How is the class?",
+            "options": [
+              "Quiet and happy",
+              "Loud",
+              "Sad",
+              "Late"
+            ],
+            "correct": 0,
+            "explanation": "The class is quiet and happy."
+          }
+        ]
+      },
+      {
+        "id": "anh3-u7-p4-ex2",
+        "type": "essay",
+        "question": "Write what your teacher says in class. Write three instructions. Say what you do. (20–40 words)",
+        "answer_guide": "Bài mẫu: My teacher says, \"Stand up.\" I stand up. She says, \"Open your book.\" I open my book. Then she says, \"Be quiet, please.\" I am quiet and listen to her.",
+        "explanation": "Tự đánh giá: đúng chủ đề, câu đủ chủ ngữ – động từ, dùng từ vựng của Unit, viết hoa đầu câu và có dấu chấm."
+      }
+    ]
+  }
+}

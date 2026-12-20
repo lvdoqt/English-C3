@@ -1,0 +1,175 @@
+{
+  "id": "anh4-unit-4-p2",
+  "name": "Part 2: Grammar & Sentence Patterns — My birthday party",
+  "content": {
+    "theory": {
+      "title": "Mẫu câu & Ngữ pháp — Unit 4: My birthday party",
+      "sections": [
+        {
+          "heading": "1. Mẫu câu & Ngữ pháp trọng tâm — Unit 4",
+          "content": "<div class='grid grid-cols-1 md:grid-cols-2 gap-4'><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200'>Lesson 1: When&#x27;s your birthday? – It&#x27;s on the [date] of [month].</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Hỏi và trả lời ngày sinh nhật.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>When&#x27;s your birthday? – It&#x27;s on the fifth of March.</em></p></div><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200'>Lesson 2: Would you like [food]? – Yes, please. / No, thanks.</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Mời ai đó ăn hoặc uống.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>Would you like some cake? – Yes, please.</em></p></div></div>"
+        },
+        {
+          "heading": "2. Câu ví dụ theo từ vựng",
+          "content": "<ul class='list-disc pl-6 space-y-2'><li>My birthday is in May. <span class='text-xs text-gray-500'>(Sinh nhật tớ vào tháng Năm.)</span></li><li>It is cold in January. <span class='text-xs text-gray-500'>(Tháng Một trời lạnh.)</span></li><li>Her birthday is in March. <span class='text-xs text-gray-500'>(Sinh nhật cô ấy vào tháng Ba.)</span></li><li>We have a party in October. <span class='text-xs text-gray-500'>(Chúng tớ có một bữa tiệc vào tháng Mười.)</span></li><li>I have a present for you. <span class='text-xs text-gray-500'>(Tớ có một món quà cho bạn.)</span></li><li>There are ten candles on the cake. <span class='text-xs text-gray-500'>(Có mười ngọn nến trên chiếc bánh.)</span></li></ul>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 4, Unit 4</strong> (My birthday party). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Ghép câu & Điền từ",
+    "exercises_heading": "Bài tập Mẫu câu & Ngữ pháp",
+    "practice": [
+      {
+        "id": "anh4-u4-p2-m1",
+        "type": "matching",
+        "question": "Ghép câu tiếng Anh với tình huống sử dụng:",
+        "pairs": [
+          {
+            "left": "When's your birthday? – It's on the fifth of March.",
+            "right": "Hỏi và trả lời ngày sinh nhật."
+          },
+          {
+            "left": "Would you like some cake? – Yes, please.",
+            "right": "Mời ai đó ăn hoặc uống."
+          }
+        ],
+        "explanation": "Mỗi mẫu câu dùng trong một tình huống giao tiếp riêng."
+      },
+      {
+        "id": "anh4-u4-p2-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Chọn từ điền vào chỗ trống:",
+        "sentences": [
+          "My {0} is in May.",
+          "There are nine {0} on the cake.",
+          "I have a {0} for my friend.",
+          "The first month of the year is {0}."
+        ],
+        "blanks": [
+          "birthday",
+          "candles",
+          "present",
+          "January"
+        ],
+        "explanation": "Đáp án: birthday, candles, present, January."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh4-u4-p2-ex1",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “My ______ is in May.” (Sinh nhật tớ vào tháng Năm.)",
+        "options": [
+          "IT",
+          "birthday",
+          "football",
+          "badminton"
+        ],
+        "correct": 1,
+        "explanation": "Câu hoàn chỉnh: My birthday is in May."
+      },
+      {
+        "id": "anh4-u4-p2-ex2",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “It is cold in ______.” (Tháng Một trời lạnh.)",
+        "options": [
+          "football",
+          "badminton",
+          "January",
+          "basketball"
+        ],
+        "correct": 2,
+        "explanation": "Câu hoàn chỉnh: It is cold in January."
+      },
+      {
+        "id": "anh4-u4-p2-ex3",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “Her birthday is in ______.” (Sinh nhật cô ấy vào tháng Ba.)",
+        "options": [
+          "badminton",
+          "basketball",
+          "table tennis",
+          "March"
+        ],
+        "correct": 3,
+        "explanation": "Câu hoàn chỉnh: Her birthday is in March."
+      },
+      {
+        "id": "anh4-u4-p2-ex4",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “We have a party in ______.” (Chúng tớ có một bữa tiệc vào tháng Mười.)",
+        "options": [
+          "October",
+          "basketball",
+          "table tennis",
+          "race"
+        ],
+        "correct": 0,
+        "explanation": "Câu hoàn chỉnh: We have a party in October."
+      },
+      {
+        "id": "anh4-u4-p2-ex5",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “I have a ______ for you.” (Tớ có một món quà cho bạn.)",
+        "options": [
+          "table tennis",
+          "present",
+          "race",
+          "team"
+        ],
+        "correct": 1,
+        "explanation": "Câu hoàn chỉnh: I have a present for you."
+      },
+      {
+        "id": "anh4-u4-p2-ex6",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “There are ten ______s on the cake.” (Có mười ngọn nến trên chiếc bánh.)",
+        "options": [
+          "race",
+          "team",
+          "candle",
+          "holiday"
+        ],
+        "correct": 2,
+        "explanation": "Câu hoàn chỉnh: There are ten candles on the cake."
+      },
+      {
+        "id": "anh4-u4-p2-ex7",
+        "type": "mcq",
+        "question": "Câu “When's your birthday? – It's on the fifth of March.” dùng khi nào?",
+        "options": [
+          "Hỏi và nói lý do thích một môn học.",
+          "Hỏi và trả lời ngày sinh nhật.",
+          "Hỏi và trả lời về môn thể thao yêu thích.",
+          "Hỏi bạn có thích một môn thể thao không."
+        ],
+        "correct": 1,
+        "explanation": "“When's your birthday? – It's on the [date] of [month].”: Hỏi và trả lời ngày sinh nhật."
+      },
+      {
+        "id": "anh4-u4-p2-ex8",
+        "type": "mcq",
+        "question": "Câu “Would you like some cake? – Yes, please.” dùng khi nào?",
+        "options": [
+          "Hỏi và trả lời về môn thể thao yêu thích.",
+          "Hỏi bạn có thích một môn thể thao không.",
+          "Mời ai đó ăn hoặc uống.",
+          "Hỏi và trả lời về nơi đã đi nghỉ."
+        ],
+        "correct": 2,
+        "explanation": "“Would you like [food]? – Yes, please. / No, thanks.”: Mời ai đó ăn hoặc uống."
+      },
+      {
+        "id": "anh4-u4-p2-ex9",
+        "type": "sa",
+        "question_text": "Điền một từ còn thiếu: “My ______ is in May.”",
+        "correct": "birthday",
+        "explanation": "Đáp án đúng là “birthday”."
+      }
+    ]
+  }
+}

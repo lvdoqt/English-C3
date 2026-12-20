@@ -1,0 +1,175 @@
+{
+  "id": "anh4-unit-2-p2",
+  "name": "Part 2: Grammar & Sentence Patterns — Time and daily routines",
+  "content": {
+    "theory": {
+      "title": "Mẫu câu & Ngữ pháp — Unit 2: Time and daily routines",
+      "sections": [
+        {
+          "heading": "1. Mẫu câu & Ngữ pháp trọng tâm — Unit 2",
+          "content": "<div class='grid grid-cols-1 md:grid-cols-2 gap-4'><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200'>Lesson 1: What time is it? – It&#x27;s [time].</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Hỏi và trả lời về giờ.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>What time is it? – It&#x27;s seven fifteen.</em></p></div><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200'>Lesson 2: What time do you [activity]? – I [activity] at [time].</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Hỏi giờ làm một việc hằng ngày.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>What time do you get up? – I get up at six.</em></p></div></div>"
+        },
+        {
+          "heading": "2. Câu ví dụ theo từ vựng",
+          "content": "<ul class='list-disc pl-6 space-y-2'><li>I get up at six o&#x27;clock. <span class='text-xs text-gray-500'>(Tớ thức dậy lúc sáu giờ.)</span></li><li>We have breakfast at seven. <span class='text-xs text-gray-500'>(Chúng tớ ăn sáng lúc bảy giờ.)</span></li><li>I go to school by bike. <span class='text-xs text-gray-500'>(Tớ đi học bằng xe đạp.)</span></li><li>They have dinner at six thirty. <span class='text-xs text-gray-500'>(Họ ăn tối lúc sáu giờ rưỡi.)</span></li><li>I go to bed at nine. <span class='text-xs text-gray-500'>(Tớ đi ngủ lúc chín giờ.)</span></li><li>It is five o&#x27;clock. <span class='text-xs text-gray-500'>(Bây giờ là năm giờ đúng.)</span></li></ul>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 4, Unit 2</strong> (Time and daily routines). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Ghép câu & Điền từ",
+    "exercises_heading": "Bài tập Mẫu câu & Ngữ pháp",
+    "practice": [
+      {
+        "id": "anh4-u2-p2-m1",
+        "type": "matching",
+        "question": "Ghép câu tiếng Anh với tình huống sử dụng:",
+        "pairs": [
+          {
+            "left": "What time is it? – It's seven fifteen.",
+            "right": "Hỏi và trả lời về giờ."
+          },
+          {
+            "left": "What time do you get up? – I get up at six.",
+            "right": "Hỏi giờ làm một việc hằng ngày."
+          }
+        ],
+        "explanation": "Mỗi mẫu câu dùng trong một tình huống giao tiếp riêng."
+      },
+      {
+        "id": "anh4-u2-p2-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Chọn từ điền vào chỗ trống:",
+        "sentences": [
+          "I {0} at six o'clock every day.",
+          "We {0} at seven in the morning.",
+          "It is eight {0}.",
+          "I {0} at nine in the evening."
+        ],
+        "blanks": [
+          "get up",
+          "have breakfast",
+          "o'clock",
+          "go to bed"
+        ],
+        "explanation": "Đáp án: get up, have breakfast, o'clock, go to bed."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh4-u2-p2-ex1",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “I ______ at six o'clock.” (Tớ thức dậy lúc sáu giờ.)",
+        "options": [
+          "swim",
+          "skate",
+          "draw",
+          "get up"
+        ],
+        "correct": 3,
+        "explanation": "Câu hoàn chỉnh: I get up at six o'clock."
+      },
+      {
+        "id": "anh4-u2-p2-ex2",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “We ______ at seven.” (Chúng tớ ăn sáng lúc bảy giờ.)",
+        "options": [
+          "have breakfast",
+          "skate",
+          "draw",
+          "cook"
+        ],
+        "correct": 0,
+        "explanation": "Câu hoàn chỉnh: We have breakfast at seven."
+      },
+      {
+        "id": "anh4-u2-p2-ex3",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “I ______ by bike.” (Tớ đi học bằng xe đạp.)",
+        "options": [
+          "draw",
+          "go to school",
+          "cook",
+          "ride a bike"
+        ],
+        "correct": 1,
+        "explanation": "Câu hoàn chỉnh: I go to school by bike."
+      },
+      {
+        "id": "anh4-u2-p2-ex4",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “They ______ at six thirty.” (Họ ăn tối lúc sáu giờ rưỡi.)",
+        "options": [
+          "cook",
+          "ride a bike",
+          "have dinner",
+          "sing"
+        ],
+        "correct": 2,
+        "explanation": "Câu hoàn chỉnh: They have dinner at six thirty."
+      },
+      {
+        "id": "anh4-u2-p2-ex5",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “I ______ at nine.” (Tớ đi ngủ lúc chín giờ.)",
+        "options": [
+          "ride a bike",
+          "sing",
+          "library",
+          "go to bed"
+        ],
+        "correct": 3,
+        "explanation": "Câu hoàn chỉnh: I go to bed at nine."
+      },
+      {
+        "id": "anh4-u2-p2-ex6",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “It is five ______.” (Bây giờ là năm giờ đúng.)",
+        "options": [
+          "o'clock",
+          "sing",
+          "library",
+          "computer room"
+        ],
+        "correct": 0,
+        "explanation": "Câu hoàn chỉnh: It is five o'clock."
+      },
+      {
+        "id": "anh4-u2-p2-ex7",
+        "type": "mcq",
+        "question": "Câu “What time is it? – It's seven fifteen.” dùng khi nào?",
+        "options": [
+          "Hỏi và trả lời về hoạt động cuối tuần.",
+          "Hỏi và kể lại việc đã làm cuối tuần trước.",
+          "Hỏi và trả lời về thời tiết.",
+          "Hỏi và trả lời về giờ."
+        ],
+        "correct": 3,
+        "explanation": "“What time is it? – It's [time].”: Hỏi và trả lời về giờ."
+      },
+      {
+        "id": "anh4-u2-p2-ex8",
+        "type": "mcq",
+        "question": "Câu “What time do you get up? – I get up at six.” dùng khi nào?",
+        "options": [
+          "Hỏi giờ làm một việc hằng ngày.",
+          "Hỏi và kể lại việc đã làm cuối tuần trước.",
+          "Hỏi và trả lời về thời tiết.",
+          "Hỏi thời tiết ở một nơi nào đó."
+        ],
+        "correct": 0,
+        "explanation": "“What time do you [activity]? – I [activity] at [time].”: Hỏi giờ làm một việc hằng ngày."
+      },
+      {
+        "id": "anh4-u2-p2-ex9",
+        "type": "sa",
+        "question_text": "Điền một từ còn thiếu: “I ______ at six o'clock every day.”",
+        "correct": "get up",
+        "explanation": "Đáp án đúng là “get up”."
+      }
+    ]
+  }
+}

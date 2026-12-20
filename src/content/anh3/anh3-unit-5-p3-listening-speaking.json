@@ -1,0 +1,139 @@
+{
+  "id": "anh3-unit-5-p3",
+  "name": "Part 3: Listening & Speaking — My hobbies",
+  "content": {
+    "theory": {
+      "title": "Nghe & Nói — Unit 5: My hobbies",
+      "sections": [
+        {
+          "heading": "1. Dialogue — Hội thoại Unit 5",
+          "content": "<div class='bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl p-5 space-y-2'><p><strong class='text-sky-700 dark:text-sky-300'>Mai:</strong> What&#x27;s your hobby, Nam?</p><p><strong class='text-sky-700 dark:text-sky-300'>Nam:</strong> I like drawing.</p><p><strong class='text-sky-700 dark:text-sky-300'>Nam:</strong> Do you like drawing, Mai?</p><p><strong class='text-sky-700 dark:text-sky-300'>Mai:</strong> No, I don&#x27;t. I like dancing.</p><p><strong class='text-sky-700 dark:text-sky-300'>Nam:</strong> Do you like singing?</p><p><strong class='text-sky-700 dark:text-sky-300'>Mai:</strong> Yes, I do!</p></div>"
+        },
+        {
+          "heading": "2. Model Sentences — Câu mẫu luyện nói",
+          "content": "<ul class='list-disc pl-6 space-y-2 font-medium'><li>What&#x27;s your hobby? - I like swimming.</li><li>Do you like singing? - Yes, I do.</li><li>Reading is my hobby.</li><li>I like to swim.</li><li>I draw a house.</li></ul>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 3, Unit 5</strong> (My hobbies). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Nghe hội thoại & Chọn câu",
+    "exercises_heading": "Bài tập Nghe & Nói",
+    "practice": [
+      {
+        "id": "anh3-u5-p3-read1",
+        "type": "reading",
+        "title": "Dialogue — My hobbies",
+        "text": "Mai: What's your hobby, Nam?\nNam: I like drawing.\nNam: Do you like drawing, Mai?\nMai: No, I don't. I like dancing.\nNam: Do you like singing?\nMai: Yes, I do!"
+      },
+      {
+        "id": "anh3-u5-p3-au1",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "I like drawing.",
+        "options": [
+          "Dinner is ready. Come to the table.",
+          "Wow! I'm hungry.",
+          "I like drawing.",
+          "Would you like some chicken?"
+        ],
+        "correct": 2,
+        "explanation": "Câu vừa nghe: “I like drawing.”."
+      },
+      {
+        "id": "anh3-u5-p3-au3",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "No, I don't. I like dancing.",
+        "options": [
+          "No, I don't. I like dancing.",
+          "Would you like some chicken?",
+          "Yes, please.",
+          "Would you like some vegetables?"
+        ],
+        "correct": 0,
+        "explanation": "Câu vừa nghe: “No, I don't. I like dancing.”."
+      },
+      {
+        "id": "anh3-u5-p3-au5",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "Yes, I do!",
+        "options": [
+          "Would you like some vegetables?",
+          "No, thanks. I'd like some fish.",
+          "Yes, I do!",
+          "Here you are."
+        ],
+        "correct": 2,
+        "explanation": "Câu vừa nghe: “Yes, I do!”."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh3-u5-p3-ex1",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "What colour is it?",
+          "It's white. Do you have a pet?",
+          "I like drawing.",
+          "Yes. I have a dog."
+        ],
+        "correct": 2,
+        "explanation": "Câu “I like drawing.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh3-u5-p3-ex2",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "It's white. Do you have a pet?",
+          "Yes. I have a dog.",
+          "Where's your dog now?",
+          "No, I don't. I like dancing."
+        ],
+        "correct": 3,
+        "explanation": "Câu “No, I don't. I like dancing.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh3-u5-p3-ex3",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "Yes, I do!",
+          "Yes. I have a dog.",
+          "Where's your dog now?",
+          "It's in the yard."
+        ],
+        "correct": 0,
+        "explanation": "Câu “Yes, I do!” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh3-u5-p3-ex4",
+        "type": "msq",
+        "question_text": "Chọn Đúng/Sai: câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "What's your hobby, Nam?",
+          "OK. What do you do at the park?",
+          "Do you like drawing, Mai?",
+          "I cycle and play badminton."
+        ],
+        "correct": [
+          0,
+          2
+        ],
+        "explanation": "Đúng: “What's your hobby, Nam?”, “Do you like drawing, Mai?”. Hai câu còn lại thuộc Unit khác."
+      },
+      {
+        "id": "anh3-u5-p3-ex5",
+        "type": "sa",
+        "question_text": "Viết từ tiếng Anh có nghĩa là “sở thích” (chữ cái đầu: h...):",
+        "correct": "hobby",
+        "explanation": "Đáp án: “hobby”."
+      }
+    ]
+  }
+}

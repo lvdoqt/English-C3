@@ -1,0 +1,139 @@
+{
+  "id": "anh3-unit-19-p3",
+  "name": "Part 3: Listening & Speaking — Outdoor activities",
+  "content": {
+    "theory": {
+      "title": "Nghe & Nói — Unit 19: Outdoor activities",
+      "sections": [
+        {
+          "heading": "1. Dialogue — Hội thoại Unit 19",
+          "content": "<div class='bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl p-5 space-y-2'><p><strong class='text-sky-700 dark:text-sky-300'>Lan:</strong> It&#x27;s sunny today. Let&#x27;s go outside.</p><p><strong class='text-sky-700 dark:text-sky-300'>Tom:</strong> Great idea! Where?</p><p><strong class='text-sky-700 dark:text-sky-300'>Lan:</strong> Let&#x27;s go to the park.</p><p><strong class='text-sky-700 dark:text-sky-300'>Tom:</strong> OK. What do you do at the park?</p><p><strong class='text-sky-700 dark:text-sky-300'>Lan:</strong> I cycle and play badminton.</p><p><strong class='text-sky-700 dark:text-sky-300'>Tom:</strong> I like cycling, too. Let&#x27;s go.</p></div>"
+        },
+        {
+          "heading": "2. Model Sentences — Câu mẫu luyện nói",
+          "content": "<ul class='list-disc pl-6 space-y-2 font-medium'><li>Let&#x27;s have a picnic at the park. - Great idea!</li><li>What do you do at the beach? - I build sandcastles.</li><li>We go to the park.</li><li>I swim at the beach.</li><li>We have a picnic on Sunday.</li></ul>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 3, Unit 19</strong> (Outdoor activities). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Nghe hội thoại & Chọn câu",
+    "exercises_heading": "Bài tập Nghe & Nói",
+    "practice": [
+      {
+        "id": "anh3-u19-p3-read1",
+        "type": "reading",
+        "title": "Dialogue — Outdoor activities",
+        "text": "Lan: It's sunny today. Let's go outside.\nTom: Great idea! Where?\nLan: Let's go to the park.\nTom: OK. What do you do at the park?\nLan: I cycle and play badminton.\nTom: I like cycling, too. Let's go."
+      },
+      {
+        "id": "anh3-u19-p3-au1",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "Great idea! Where?",
+        "options": [
+          "Great idea! Where?",
+          "Yes, it is. Come in.",
+          "Is there a garden?",
+          "Yes, there is. It's behind the house."
+        ],
+        "correct": 0,
+        "explanation": "Câu vừa nghe: “Great idea! Where?”."
+      },
+      {
+        "id": "anh3-u19-p3-au3",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "OK. What do you do at the park?",
+        "options": [
+          "Yes, there is. It's behind the house.",
+          "Is there a kitchen?",
+          "OK. What do you do at the park?",
+          "Yes, there is. My mum is in there."
+        ],
+        "correct": 2,
+        "explanation": "Câu vừa nghe: “OK. What do you do at the park?”."
+      },
+      {
+        "id": "anh3-u19-p3-au5",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "I like cycling, too. Let's go.",
+        "options": [
+          "I like cycling, too. Let's go.",
+          "Yes, there is. My mum is in there.",
+          "This is my bedroom.",
+          "It's nice! Where's your desk?"
+        ],
+        "correct": 0,
+        "explanation": "Câu vừa nghe: “I like cycling, too. Let's go.”."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh3-u19-p3-ex1",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "Great idea! Where?",
+          "It's sunny today. Let's go outside.",
+          "Let's go to the park.",
+          "OK. What do you do at the park?"
+        ],
+        "correct": 0,
+        "explanation": "Câu “Great idea! Where?” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh3-u19-p3-ex2",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "Great idea! Where?",
+          "OK. What do you do at the park?",
+          "Let's go to the park.",
+          "I cycle and play badminton."
+        ],
+        "correct": 1,
+        "explanation": "Câu “OK. What do you do at the park?” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh3-u19-p3-ex3",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "Let's go to the park.",
+          "OK. What do you do at the park?",
+          "I like cycling, too. Let's go.",
+          "I cycle and play badminton."
+        ],
+        "correct": 2,
+        "explanation": "Câu “I like cycling, too. Let's go.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh3-u19-p3-ex4",
+        "type": "msq",
+        "question_text": "Chọn Đúng/Sai: câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "It's sunny today. Let's go outside.",
+          "He's my father.",
+          "Let's go to the park.",
+          "And who's that girl?"
+        ],
+        "correct": [
+          0,
+          2
+        ],
+        "explanation": "Đúng: “It's sunny today. Let's go outside.”, “Let's go to the park.”. Hai câu còn lại thuộc Unit khác."
+      },
+      {
+        "id": "anh3-u19-p3-ex5",
+        "type": "sa",
+        "question_text": "Viết từ tiếng Anh có nghĩa là “công viên” (chữ cái đầu: p...):",
+        "correct": "park",
+        "explanation": "Đáp án: “park”."
+      }
+    ]
+  }
+}

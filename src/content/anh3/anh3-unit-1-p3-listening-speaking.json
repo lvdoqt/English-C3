@@ -1,0 +1,139 @@
+{
+  "id": "anh3-unit-1-p3",
+  "name": "Part 3: Listening & Speaking — Hello",
+  "content": {
+    "theory": {
+      "title": "Nghe & Nói — Unit 1: Hello",
+      "sections": [
+        {
+          "heading": "1. Dialogue — Hội thoại Unit 1",
+          "content": "<div class='bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl p-5 space-y-2'><p><strong class='text-sky-700 dark:text-sky-300'>Mai:</strong> Hello, I&#x27;m Mai.</p><p><strong class='text-sky-700 dark:text-sky-300'>Tom:</strong> Hi, Mai. I&#x27;m Tom.</p><p><strong class='text-sky-700 dark:text-sky-300'>Mai:</strong> How are you, Tom?</p><p><strong class='text-sky-700 dark:text-sky-300'>Tom:</strong> I&#x27;m fine, thanks. And you?</p><p><strong class='text-sky-700 dark:text-sky-300'>Mai:</strong> I&#x27;m fine, too.</p><p><strong class='text-sky-700 dark:text-sky-300'>Tom:</strong> Goodbye, Mai!</p><p><strong class='text-sky-700 dark:text-sky-300'>Mai:</strong> Bye, Tom!</p></div>"
+        },
+        {
+          "heading": "2. Model Sentences — Câu mẫu luyện nói",
+          "content": "<ul class='list-disc pl-6 space-y-2 font-medium'><li>Hello, I&#x27;m Nam.</li><li>How are you? - I&#x27;m fine, thanks.</li><li>Hello, I&#x27;m Mai.</li><li>Hi, Nam!</li><li>Goodbye, Miss Hoa.</li></ul>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 3, Unit 1</strong> (Hello). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Nghe hội thoại & Chọn câu",
+    "exercises_heading": "Bài tập Nghe & Nói",
+    "practice": [
+      {
+        "id": "anh3-u1-p3-read1",
+        "type": "reading",
+        "title": "Dialogue — Hello",
+        "text": "Mai: Hello, I'm Mai.\nTom: Hi, Mai. I'm Tom.\nMai: How are you, Tom?\nTom: I'm fine, thanks. And you?\nMai: I'm fine, too.\nTom: Goodbye, Mai!\nMai: Bye, Tom!"
+      },
+      {
+        "id": "anh3-u1-p3-au1",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "Hi, Mai. I'm Tom.",
+        "options": [
+          "Touch your head.",
+          "OK. This is my head.",
+          "Hi, Mai. I'm Tom.",
+          "Touch your nose."
+        ],
+        "correct": 2,
+        "explanation": "Câu vừa nghe: “Hi, Mai. I'm Tom.”."
+      },
+      {
+        "id": "anh3-u1-p3-au3",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "I'm fine, thanks. And you?",
+        "options": [
+          "I'm fine, thanks. And you?",
+          "Touch your nose.",
+          "This is my nose.",
+          "How many eyes do you have?"
+        ],
+        "correct": 0,
+        "explanation": "Câu vừa nghe: “I'm fine, thanks. And you?”."
+      },
+      {
+        "id": "anh3-u1-p3-au5",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "Goodbye, Mai!",
+        "options": [
+          "How many eyes do you have?",
+          "I have two eyes.",
+          "Goodbye, Mai!",
+          "Good job, Ben!"
+        ],
+        "correct": 2,
+        "explanation": "Câu vừa nghe: “Goodbye, Mai!”."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh3-u1-p3-ex1",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "OK. This is my head.",
+          "Touch your nose.",
+          "Hi, Mai. I'm Tom.",
+          "This is my nose."
+        ],
+        "correct": 2,
+        "explanation": "Câu “Hi, Mai. I'm Tom.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh3-u1-p3-ex2",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "Touch your nose.",
+          "This is my nose.",
+          "How many eyes do you have?",
+          "I'm fine, thanks. And you?"
+        ],
+        "correct": 3,
+        "explanation": "Câu “I'm fine, thanks. And you?” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh3-u1-p3-ex3",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "Goodbye, Mai!",
+          "This is my nose.",
+          "How many eyes do you have?",
+          "I have two eyes."
+        ],
+        "correct": 0,
+        "explanation": "Câu “Goodbye, Mai!” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh3-u1-p3-ex4",
+        "type": "msq",
+        "question_text": "Chọn Đúng/Sai: câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "Hello, I'm Mai.",
+          "I have two eyes.",
+          "How are you, Tom?",
+          "Good job, Ben!"
+        ],
+        "correct": [
+          0,
+          2
+        ],
+        "explanation": "Đúng: “Hello, I'm Mai.”, “How are you, Tom?”. Hai câu còn lại thuộc Unit khác."
+      },
+      {
+        "id": "anh3-u1-p3-ex5",
+        "type": "sa",
+        "question_text": "Viết từ tiếng Anh có nghĩa là “xin chào” (chữ cái đầu: h...):",
+        "correct": "hello",
+        "explanation": "Đáp án: “hello”."
+      }
+    ]
+  }
+}

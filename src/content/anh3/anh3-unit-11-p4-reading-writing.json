@@ -1,0 +1,87 @@
+{
+  "id": "anh3-unit-11-p4",
+  "name": "Part 4: Reading & Writing — My family",
+  "content": {
+    "theory": {
+      "title": "Đọc & Viết — Unit 11: My family",
+      "sections": [
+        {
+          "heading": "1. Reading — My family photo",
+          "content": "<div class='bg-amber-50 dark:bg-amber-900/20 border-l-4 border-amber-500 p-5 rounded-xl whitespace-pre-line leading-relaxed'>This is a photo of my family. My father is tall. My mother is short. My grandmother is next to her. My brother is ten years old. I am eight. We love each other very much.</div>"
+        },
+        {
+          "heading": "2. Đề bài (Task) — Luyện viết",
+          "content": "<p>Write about your family. Say who is in your family. Say how old one person is. Say what that person is like.</p><p class='mt-2 font-semibold'>Độ dài gợi ý: 20–40 words.</p>"
+        },
+        {
+          "heading": "3. Bài mẫu tham khảo (Model answer)",
+          "content": "<p class='italic'>I have four people in my family. This is my mother. She is kind and funny. This is my father. He is tall. I have a brother. He is ten years old.</p>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 3, Unit 11</strong> (My family). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Đọc bài và nghe đọc mẫu",
+    "exercises_heading": "Bài tập Đọc hiểu & Viết",
+    "practice": [
+      {
+        "id": "anh3-u11-p4-read1",
+        "type": "reading",
+        "title": "My family photo",
+        "text": "This is a photo of my family. My father is tall. My mother is short. My grandmother is next to her. My brother is ten years old. I am eight. We love each other very much."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh3-u11-p4-ex1",
+        "type": "reading",
+        "question": "Read the text and answer the questions.",
+        "passage": "This is a photo of my family. My father is tall. My mother is short. My grandmother is next to her. My brother is ten years old. I am eight. We love each other very much.",
+        "questions": [
+          {
+            "question": "Who is tall?",
+            "options": [
+              "Mother",
+              "Brother",
+              "Father",
+              "Grandmother"
+            ],
+            "correct": 2,
+            "explanation": "My father is tall."
+          },
+          {
+            "question": "How old is the brother?",
+            "options": [
+              "Six",
+              "Ten",
+              "Eight",
+              "Seven"
+            ],
+            "correct": 1,
+            "explanation": "He is ten years old."
+          },
+          {
+            "question": "Who is next to the mother?",
+            "options": [
+              "Grandmother",
+              "Father",
+              "Sister",
+              "Brother"
+            ],
+            "correct": 0,
+            "explanation": "Bà đứng cạnh mẹ."
+          }
+        ]
+      },
+      {
+        "id": "anh3-u11-p4-ex2",
+        "type": "essay",
+        "question": "Write about your family. Say who is in your family. Say how old one person is. Say what that person is like. (20–40 words)",
+        "answer_guide": "Bài mẫu: I have four people in my family. This is my mother. She is kind and funny. This is my father. He is tall. I have a brother. He is ten years old.",
+        "explanation": "Tự đánh giá: đúng chủ đề, câu đủ chủ ngữ – động từ, dùng từ vựng của Unit, viết hoa đầu câu và có dấu chấm."
+      }
+    ]
+  }
+}

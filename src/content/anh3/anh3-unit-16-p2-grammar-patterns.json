@@ -1,0 +1,175 @@
+{
+  "id": "anh3-unit-16-p2",
+  "name": "Part 2: Grammar & Sentence Patterns — My pets",
+  "content": {
+    "theory": {
+      "title": "Mẫu câu & Ngữ pháp — Unit 16: My pets",
+      "sections": [
+        {
+          "heading": "1. Mẫu câu & Ngữ pháp trọng tâm — Unit 16",
+          "content": "<div class='grid grid-cols-1 md:grid-cols-2 gap-4'><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200'>Lesson 1: Do you have a pet? - Yes, I do. I have a [pet].</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Hỏi và nói về thú cưng.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>Do you have a pet? - Yes, I do. I have a cat.</em></p></div><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200'>Lesson 2: Where&#x27;s the [pet]? - It&#x27;s [on / under / in] the [thing].</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Hỏi và nói vị trí thú cưng.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>Where&#x27;s the cat? - It&#x27;s under the chair.</em></p></div></div>"
+        },
+        {
+          "heading": "2. Câu ví dụ theo từ vựng",
+          "content": "<ul class='list-disc pl-6 space-y-2'><li>My dog is brown. <span class='text-xs text-gray-500'>(Con chó của mình màu nâu.)</span></li><li>The cat is sleeping. <span class='text-xs text-gray-500'>(Con mèo đang ngủ.)</span></li><li>The bird can fly. <span class='text-xs text-gray-500'>(Con chim biết bay.)</span></li><li>I have a gold fish. <span class='text-xs text-gray-500'>(Mình có một con cá vàng.)</span></li><li>The rabbit is white. <span class='text-xs text-gray-500'>(Con thỏ màu trắng.)</span></li><li>My parrot can talk. <span class='text-xs text-gray-500'>(Con vẹt của mình biết nói.)</span></li></ul>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 3, Unit 16</strong> (My pets). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Ghép câu & Điền từ",
+    "exercises_heading": "Bài tập Mẫu câu & Ngữ pháp",
+    "practice": [
+      {
+        "id": "anh3-u16-p2-m1",
+        "type": "matching",
+        "question": "Ghép câu tiếng Anh với tình huống sử dụng:",
+        "pairs": [
+          {
+            "left": "Do you have a pet? - Yes, I do. I have a cat.",
+            "right": "Hỏi và nói về thú cưng."
+          },
+          {
+            "left": "Where's the cat? - It's under the chair.",
+            "right": "Hỏi và nói vị trí thú cưng."
+          }
+        ],
+        "explanation": "Mỗi mẫu câu dùng trong một tình huống giao tiếp riêng."
+      },
+      {
+        "id": "anh3-u16-p2-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Chọn từ điền vào chỗ trống:",
+        "sentences": [
+          "The {0} says woof.",
+          "The {0} drinks milk and says meow.",
+          "The {0} has long ears and eats carrots.",
+          "My {0} can talk and fly."
+        ],
+        "blanks": [
+          "dog",
+          "cat",
+          "rabbit",
+          "parrot"
+        ],
+        "explanation": "Đáp án: dog, cat, rabbit, parrot."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh3-u16-p2-ex1",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “My ______ is brown.” (Con chó của mình màu nâu.)",
+        "options": [
+          "hide-and-seek",
+          "dog",
+          "father",
+          "mother"
+        ],
+        "correct": 1,
+        "explanation": "Câu hoàn chỉnh: My dog is brown."
+      },
+      {
+        "id": "anh3-u16-p2-ex2",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “The ______ is sleeping.” (Con mèo đang ngủ.)",
+        "options": [
+          "father",
+          "mother",
+          "cat",
+          "brother"
+        ],
+        "correct": 2,
+        "explanation": "Câu hoàn chỉnh: The cat is sleeping."
+      },
+      {
+        "id": "anh3-u16-p2-ex3",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “The ______ can fly.” (Con chim biết bay.)",
+        "options": [
+          "mother",
+          "brother",
+          "sister",
+          "bird"
+        ],
+        "correct": 3,
+        "explanation": "Câu hoàn chỉnh: The bird can fly."
+      },
+      {
+        "id": "anh3-u16-p2-ex4",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “I have a gold ______.” (Mình có một con cá vàng.)",
+        "options": [
+          "fish",
+          "brother",
+          "sister",
+          "grandmother"
+        ],
+        "correct": 0,
+        "explanation": "Câu hoàn chỉnh: I have a gold fish."
+      },
+      {
+        "id": "anh3-u16-p2-ex5",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “The ______ is white.” (Con thỏ màu trắng.)",
+        "options": [
+          "sister",
+          "rabbit",
+          "grandmother",
+          "grandfather"
+        ],
+        "correct": 1,
+        "explanation": "Câu hoàn chỉnh: The rabbit is white."
+      },
+      {
+        "id": "anh3-u16-p2-ex6",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “My ______ can talk.” (Con vẹt của mình biết nói.)",
+        "options": [
+          "grandmother",
+          "grandfather",
+          "parrot",
+          "doctor"
+        ],
+        "correct": 2,
+        "explanation": "Câu hoàn chỉnh: My parrot can talk."
+      },
+      {
+        "id": "anh3-u16-p2-ex7",
+        "type": "mcq",
+        "question": "Câu “Do you have a pet? - Yes, I do. I have a cat.” dùng khi nào?",
+        "options": [
+          "Hỏi và trả lời đây là đồ vật gì.",
+          "Hỏi và nói về thú cưng.",
+          "Hỏi bạn có đồ vật nào không.",
+          "Hỏi và nói màu sắc của một vật."
+        ],
+        "correct": 1,
+        "explanation": "“Do you have a pet? - Yes, I do. I have a [pet].”: Hỏi và nói về thú cưng."
+      },
+      {
+        "id": "anh3-u16-p2-ex8",
+        "type": "mcq",
+        "question": "Câu “Where's the cat? - It's under the chair.” dùng khi nào?",
+        "options": [
+          "Hỏi bạn có đồ vật nào không.",
+          "Hỏi và nói màu sắc của một vật.",
+          "Hỏi và nói vị trí thú cưng.",
+          "Hỏi màu của đồ vật của bạn."
+        ],
+        "correct": 2,
+        "explanation": "“Where's the [pet]? - It's [on / under / in] the [thing].”: Hỏi và nói vị trí thú cưng."
+      },
+      {
+        "id": "anh3-u16-p2-ex9",
+        "type": "sa",
+        "question_text": "Điền một từ còn thiếu: “The ______ says woof.”",
+        "correct": "dog",
+        "explanation": "Đáp án đúng là “dog”."
+      }
+    ]
+  }
+}

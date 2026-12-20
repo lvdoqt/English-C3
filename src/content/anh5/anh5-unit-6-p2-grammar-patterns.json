@@ -1,0 +1,175 @@
+{
+  "id": "anh5-unit-6-p2",
+  "name": "Part 2: Grammar & Sentence Patterns — Our school rooms",
+  "content": {
+    "theory": {
+      "title": "Mẫu câu & Ngữ pháp — Unit 6: Our school rooms",
+      "sections": [
+        {
+          "heading": "1. Mẫu câu & Ngữ pháp trọng tâm — Unit 6",
+          "content": "<div class='grid grid-cols-1 md:grid-cols-2 gap-4'><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200'>Lesson 1: Where is the [room]? – It&#x27;s [position].</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Hỏi và nói vị trí phòng ở trường.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>Where is the library? It&#x27;s on the first floor.</em></p></div><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200'>Lesson 2: What do you do in the [room]? – We [activity].</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Hỏi về hoạt động trong phòng.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>We sing and play music in the music room.</em></p></div></div>"
+        },
+        {
+          "heading": "2. Câu ví dụ theo từ vựng",
+          "content": "<ul class='list-disc pl-6 space-y-2'><li>I read books in the library. <span class='text-xs text-gray-500'>(Tớ đọc sách trong thư viện.)</span></li><li>We have IT lessons in the computer room. <span class='text-xs text-gray-500'>(Chúng tớ học tin học trong phòng máy tính.)</span></li><li>The music room has a piano. <span class='text-xs text-gray-500'>(Phòng âm nhạc có một cây đàn piano.)</span></li><li>We play basketball in the gym. <span class='text-xs text-gray-500'>(Chúng tớ chơi bóng rổ trong phòng thể dục.)</span></li><li>The art room is on the second floor. <span class='text-xs text-gray-500'>(Phòng mỹ thuật ở tầng hai.)</span></li><li>The gym is next to the canteen. <span class='text-xs text-gray-500'>(Phòng thể dục ở cạnh căng tin.)</span></li></ul>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 5, Unit 6</strong> (Our school rooms). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Ghép câu & Điền từ",
+    "exercises_heading": "Bài tập Mẫu câu & Ngữ pháp",
+    "practice": [
+      {
+        "id": "anh5-u6-p2-m1",
+        "type": "matching",
+        "question": "Ghép câu tiếng Anh với tình huống sử dụng:",
+        "pairs": [
+          {
+            "left": "Where is the library? It's on the first floor.",
+            "right": "Hỏi và nói vị trí phòng ở trường."
+          },
+          {
+            "left": "We sing and play music in the music room.",
+            "right": "Hỏi về hoạt động trong phòng."
+          }
+        ],
+        "explanation": "Mỗi mẫu câu dùng trong một tình huống giao tiếp riêng."
+      },
+      {
+        "id": "anh5-u6-p2-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Chọn từ điền vào chỗ trống:",
+        "sentences": [
+          "We borrow story books from the {0}.",
+          "The art room is on the second {0}.",
+          "The canteen is {0} the playground.",
+          "We play volleyball in the {0} when it rains."
+        ],
+        "blanks": [
+          "library",
+          "floor",
+          "next to",
+          "gym"
+        ],
+        "explanation": "Đáp án: library, floor, next to, gym."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh5-u6-p2-ex1",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “I read books in the ______.” (Tớ đọc sách trong thư viện.)",
+        "options": [
+          "firework",
+          "sticky rice cake",
+          "celebrate",
+          "library"
+        ],
+        "correct": 3,
+        "explanation": "Câu hoàn chỉnh: I read books in the library."
+      },
+      {
+        "id": "anh5-u6-p2-ex2",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “We have IT lessons in the ______.” (Chúng tớ học tin học trong phòng máy tính.)",
+        "options": [
+          "computer room",
+          "sticky rice cake",
+          "celebrate",
+          "wish"
+        ],
+        "correct": 0,
+        "explanation": "Câu hoàn chỉnh: We have IT lessons in the computer room."
+      },
+      {
+        "id": "anh5-u6-p2-ex3",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “The ______ has a piano.” (Phòng âm nhạc có một cây đàn piano.)",
+        "options": [
+          "celebrate",
+          "music room",
+          "wish",
+          "Teachers' Day"
+        ],
+        "correct": 1,
+        "explanation": "Câu hoàn chỉnh: The music room has a piano."
+      },
+      {
+        "id": "anh5-u6-p2-ex4",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “We play basketball in the ______.” (Chúng tớ chơi bóng rổ trong phòng thể dục.)",
+        "options": [
+          "wish",
+          "Teachers' Day",
+          "gym",
+          "Children's Day"
+        ],
+        "correct": 2,
+        "explanation": "Câu hoàn chỉnh: We play basketball in the gym."
+      },
+      {
+        "id": "anh5-u6-p2-ex5",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “The art room is on the second ______.” (Phòng mỹ thuật ở tầng hai.)",
+        "options": [
+          "Teachers' Day",
+          "Children's Day",
+          "anniversary",
+          "floor"
+        ],
+        "correct": 3,
+        "explanation": "Câu hoàn chỉnh: The art room is on the second floor."
+      },
+      {
+        "id": "anh5-u6-p2-ex6",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “The gym is ______ the canteen.” (Phòng thể dục ở cạnh căng tin.)",
+        "options": [
+          "next to",
+          "Children's Day",
+          "anniversary",
+          "card"
+        ],
+        "correct": 0,
+        "explanation": "Câu hoàn chỉnh: The gym is next to the canteen."
+      },
+      {
+        "id": "anh5-u6-p2-ex7",
+        "type": "mcq",
+        "question": "Câu “Where is the library? It's on the first floor.” dùng khi nào?",
+        "options": [
+          "Hỏi bạn đến từ đâu.",
+          "Hỏi và trả lời nơi bạn sống.",
+          "Hỏi và miêu tả nơi ở.",
+          "Hỏi và nói vị trí phòng ở trường."
+        ],
+        "correct": 3,
+        "explanation": "“Where is the [room]? – It's [position].”: Hỏi và nói vị trí phòng ở trường."
+      },
+      {
+        "id": "anh5-u6-p2-ex8",
+        "type": "mcq",
+        "question": "Câu “We sing and play music in the music room.” dùng khi nào?",
+        "options": [
+          "Hỏi về hoạt động trong phòng.",
+          "Hỏi và trả lời nơi bạn sống.",
+          "Hỏi và miêu tả nơi ở.",
+          "Hỏi và trả lời về quốc tịch."
+        ],
+        "correct": 0,
+        "explanation": "“What do you do in the [room]? – We [activity].”: Hỏi về hoạt động trong phòng."
+      },
+      {
+        "id": "anh5-u6-p2-ex9",
+        "type": "sa",
+        "question_text": "Điền một từ còn thiếu: “We borrow story books from the ______.”",
+        "correct": "library",
+        "explanation": "Đáp án đúng là “library”."
+      }
+    ]
+  }
+}

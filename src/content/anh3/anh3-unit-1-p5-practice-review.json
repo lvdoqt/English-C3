@@ -1,0 +1,199 @@
+{
+  "id": "anh3-unit-1-p5",
+  "name": "Part 5: Practice & Review — Hello",
+  "content": {
+    "theory": {
+      "title": "Ôn tập & Tự kiểm tra — Unit 1: Hello",
+      "sections": [
+        {
+          "heading": "1. Tóm tắt Unit 1: Hello",
+          "content": "<p class='font-bold'>Từ vựng:</p><ul class='list-disc pl-6 space-y-1'><li><strong>hello</strong> /həˈləʊ/ — xin chào</li><li><strong>hi</strong> /haɪ/ — chào (thân mật)</li><li><strong>goodbye</strong> /ˌɡʊdˈbaɪ/ — tạm biệt</li><li><strong>bye</strong> /baɪ/ — tạm biệt (thân mật)</li><li><strong>fine</strong> /faɪn/ — khỏe</li><li><strong>thanks</strong> /θæŋks/ — cảm ơn</li></ul><p class='font-bold mt-3'>Mẫu câu:</p><ul class='list-disc pl-6 space-y-1'><li><strong>Hello, I&#x27;m [name].</strong> → <em>Hello, I&#x27;m Nam.</em> (Dùng để chào và giới thiệu tên mình.)</li><li><strong>How are you? - I&#x27;m [fine].</strong> → <em>How are you? - I&#x27;m fine, thanks.</em> (Hỏi thăm sức khỏe và trả lời.)</li></ul>"
+        },
+        {
+          "heading": "2. Cách tự ôn tập hiệu quả",
+          "content": "<ol class='list-decimal pl-6 space-y-2'><li>Đọc to từ vựng và mẫu câu 2 lần, che nghĩa tiếng Việt để tự kiểm tra.</li><li>Lưu 3 từ khó vào Sổ từ SRS bằng nút ★ và ôn lại ngày hôm sau.</li><li>Nói 2–3 câu về chủ đề Unit với người thân.</li></ol>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 3, Unit 1</strong> (Hello). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Ghép từ & Điền từ",
+    "exercises_heading": "Kiểm tra cuối Unit",
+    "practice": [
+      {
+        "id": "anh3-u1-p5-m1",
+        "type": "matching",
+        "question": "Ghép nhanh từ với nghĩa:",
+        "pairs": [
+          {
+            "left": "hello",
+            "right": "xin chào"
+          },
+          {
+            "left": "hi",
+            "right": "chào (thân mật)"
+          },
+          {
+            "left": "goodbye",
+            "right": "tạm biệt"
+          },
+          {
+            "left": "bye",
+            "right": "tạm biệt (thân mật)"
+          },
+          {
+            "left": "fine",
+            "right": "khỏe"
+          },
+          {
+            "left": "thanks",
+            "right": "cảm ơn"
+          }
+        ],
+        "explanation": "Ôn lại các cặp ghép sai ở Part 1."
+      },
+      {
+        "id": "anh3-u1-p5-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Điền từ thích hợp:",
+        "sentences": [
+          "{0}, I'm Lan. Nice to meet you.",
+          "I'm {0}, thank you.",
+          "{0}, Mr Binh! See you tomorrow.",
+          "{0} for the pencil, Mai."
+        ],
+        "blanks": [
+          "hello",
+          "fine",
+          "goodbye",
+          "thanks"
+        ],
+        "explanation": "Đáp án: hello, fine, goodbye, thanks."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh3-u1-p5-ex1",
+        "type": "mcq",
+        "question": "Từ tiếng Anh nào có nghĩa là “xin chào”?",
+        "options": [
+          "library",
+          "gym",
+          "playground",
+          "hello"
+        ],
+        "correct": 3,
+        "explanation": "“xin chào” là “hello”."
+      },
+      {
+        "id": "anh3-u1-p5-ex2",
+        "type": "mcq",
+        "question": "Từ “hi” có nghĩa là gì?",
+        "options": [
+          "chào (thân mật)",
+          "phòng thể dục",
+          "sân chơi",
+          "lớp học"
+        ],
+        "correct": 0,
+        "explanation": "hi: chào (thân mật)."
+      },
+      {
+        "id": "anh3-u1-p5-ex3",
+        "type": "mcq",
+        "question": "Từ tiếng Anh nào có nghĩa là “tạm biệt”?",
+        "options": [
+          "playground",
+          "goodbye",
+          "classroom",
+          "computer room"
+        ],
+        "correct": 1,
+        "explanation": "“tạm biệt” là “goodbye”."
+      },
+      {
+        "id": "anh3-u1-p5-ex4",
+        "type": "mcq",
+        "question": "Từ “bye” có nghĩa là gì?",
+        "options": [
+          "lớp học",
+          "phòng máy tính",
+          "tạm biệt (thân mật)",
+          "đứng lên"
+        ],
+        "correct": 2,
+        "explanation": "bye: tạm biệt (thân mật)."
+      },
+      {
+        "id": "anh3-u1-p5-ex5",
+        "type": "mcq",
+        "question": "Điền từ đúng: “I'm ______, thank you.”",
+        "options": [
+          "gym",
+          "fine",
+          "playground",
+          "classroom"
+        ],
+        "correct": 1,
+        "explanation": "Câu đầy đủ: I'm fine, thank you."
+      },
+      {
+        "id": "anh3-u1-p5-ex6",
+        "type": "matching",
+        "question": "Nối từ với nghĩa đúng:",
+        "pairs": [
+          {
+            "left": "hello",
+            "right": "xin chào"
+          },
+          {
+            "left": "hi",
+            "right": "chào (thân mật)"
+          },
+          {
+            "left": "goodbye",
+            "right": "tạm biệt"
+          },
+          {
+            "left": "bye",
+            "right": "tạm biệt (thân mật)"
+          },
+          {
+            "left": "fine",
+            "right": "khỏe"
+          }
+        ],
+        "explanation": "Ôn lại bảng từ vựng ở Part 1."
+      },
+      {
+        "id": "anh3-u1-p5-ex7",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Điền từ vào câu:",
+        "sentences": [
+          "{0}, I'm Lan. Nice to meet you.",
+          "I'm {0}, thank you.",
+          "{0}, Mr Binh! See you tomorrow.",
+          "{0} for the pencil, Mai."
+        ],
+        "blanks": [
+          "hello",
+          "fine",
+          "goodbye",
+          "thanks"
+        ],
+        "explanation": "Đáp án: hello, fine, goodbye, thanks."
+      },
+      {
+        "id": "anh3-u1-p5-ex8",
+        "type": "sa",
+        "question_text": "Viết từ tiếng Anh có nghĩa là “cảm ơn” (chữ cái đầu: t...):",
+        "correct": "thanks",
+        "explanation": "Đáp án: “thanks”."
+      }
+    ]
+  }
+}

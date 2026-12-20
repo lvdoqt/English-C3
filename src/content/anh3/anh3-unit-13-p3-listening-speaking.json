@@ -1,0 +1,139 @@
+{
+  "id": "anh3-unit-13-p3",
+  "name": "Part 3: Listening & Speaking — My house",
+  "content": {
+    "theory": {
+      "title": "Nghe & Nói — Unit 13: My house",
+      "sections": [
+        {
+          "heading": "1. Dialogue — Hội thoại Unit 13",
+          "content": "<div class='bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl p-5 space-y-2'><p><strong class='text-sky-700 dark:text-sky-300'>Mai:</strong> Is this your house, Nam?</p><p><strong class='text-sky-700 dark:text-sky-300'>Nam:</strong> Yes, it is. Come in.</p><p><strong class='text-sky-700 dark:text-sky-300'>Mai:</strong> Is there a garden?</p><p><strong class='text-sky-700 dark:text-sky-300'>Nam:</strong> Yes, there is. It&#x27;s behind the house.</p><p><strong class='text-sky-700 dark:text-sky-300'>Mai:</strong> Is there a kitchen?</p><p><strong class='text-sky-700 dark:text-sky-300'>Nam:</strong> Yes, there is. My mum is in there.</p></div>"
+        },
+        {
+          "heading": "2. Model Sentences — Câu mẫu luyện nói",
+          "content": "<ul class='list-disc pl-6 space-y-2 font-medium'><li>There is a table in the kitchen.</li><li>Is there a garden? - Yes, there is.</li><li>My house is small.</li><li>We watch TV in the living room.</li><li>Mum is in the kitchen.</li></ul>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 3, Unit 13</strong> (My house). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Nghe hội thoại & Chọn câu",
+    "exercises_heading": "Bài tập Nghe & Nói",
+    "practice": [
+      {
+        "id": "anh3-u13-p3-read1",
+        "type": "reading",
+        "title": "Dialogue — My house",
+        "text": "Mai: Is this your house, Nam?\nNam: Yes, it is. Come in.\nMai: Is there a garden?\nNam: Yes, there is. It's behind the house.\nMai: Is there a kitchen?\nNam: Yes, there is. My mum is in there."
+      },
+      {
+        "id": "anh3-u13-p3-au1",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "Yes, it is. Come in.",
+        "options": [
+          "Where's your dog now?",
+          "It's in the yard.",
+          "Yes, it is. Come in.",
+          "Look! I have a new robot."
+        ],
+        "correct": 2,
+        "explanation": "Câu vừa nghe: “Yes, it is. Come in.”."
+      },
+      {
+        "id": "anh3-u13-p3-au3",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "Yes, there is. It's behind the house.",
+        "options": [
+          "Yes, there is. It's behind the house.",
+          "Look! I have a new robot.",
+          "Wow! It's cool.",
+          "Do you have a robot?"
+        ],
+        "correct": 0,
+        "explanation": "Câu vừa nghe: “Yes, there is. It's behind the house.”."
+      },
+      {
+        "id": "anh3-u13-p3-au5",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "Yes, there is. My mum is in there.",
+        "options": [
+          "Do you have a robot?",
+          "No, I don't. I have a doll.",
+          "Yes, there is. My mum is in there.",
+          "Let's play together."
+        ],
+        "correct": 2,
+        "explanation": "Câu vừa nghe: “Yes, there is. My mum is in there.”."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh3-u13-p3-ex1",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "Yes, I do. They're strong.",
+          "Hello, I'm Mai.",
+          "Yes, it is. Come in.",
+          "Hi, Mai. I'm Tom."
+        ],
+        "correct": 2,
+        "explanation": "Câu “Yes, it is. Come in.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh3-u13-p3-ex2",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "Hello, I'm Mai.",
+          "Hi, Mai. I'm Tom.",
+          "How are you, Tom?",
+          "Yes, there is. It's behind the house."
+        ],
+        "correct": 3,
+        "explanation": "Câu “Yes, there is. It's behind the house.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh3-u13-p3-ex3",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "Yes, there is. My mum is in there.",
+          "Hi, Mai. I'm Tom.",
+          "How are you, Tom?",
+          "I'm fine, thanks. And you?"
+        ],
+        "correct": 0,
+        "explanation": "Câu “Yes, there is. My mum is in there.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh3-u13-p3-ex4",
+        "type": "msq",
+        "question_text": "Chọn Đúng/Sai: câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "Is this your house, Nam?",
+          "Look at my new bag.",
+          "Is there a garden?",
+          "It's nice! What colour is it?"
+        ],
+        "correct": [
+          0,
+          2
+        ],
+        "explanation": "Đúng: “Is this your house, Nam?”, “Is there a garden?”. Hai câu còn lại thuộc Unit khác."
+      },
+      {
+        "id": "anh3-u13-p3-ex5",
+        "type": "sa",
+        "question_text": "Viết từ tiếng Anh có nghĩa là “ngôi nhà” (chữ cái đầu: h...):",
+        "correct": "house",
+        "explanation": "Đáp án: “house”."
+      }
+    ]
+  }
+}

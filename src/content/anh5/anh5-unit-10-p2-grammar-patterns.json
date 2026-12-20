@@ -1,0 +1,175 @@
+{
+  "id": "anh5-unit-10-p2",
+  "name": "Part 2: Grammar & Sentence Patterns — Our school trip",
+  "content": {
+    "theory": {
+      "title": "Mẫu câu & Ngữ pháp — Unit 10: Our school trip",
+      "sections": [
+        {
+          "heading": "1. Mẫu câu & Ngữ pháp trọng tâm — Unit 10",
+          "content": "<div class='grid grid-cols-1 md:grid-cols-2 gap-4'><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200'>Lesson 1: Where did you go on your school trip? – We went to [place].</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Hỏi và nói nơi đã đi.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>We went to the History Museum.</em></p></div><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200'>Lesson 2: What did you do there? – We [past verb].</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Hỏi và kể việc đã làm.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>We took photos and bought souvenirs.</em></p></div></div>"
+        },
+        {
+          "heading": "2. Câu ví dụ theo từ vựng",
+          "content": "<ul class='list-disc pl-6 space-y-2'><li>We visited a museum. <span class='text-xs text-gray-500'>(Chúng tớ đã tham quan một bảo tàng.)</span></li><li>I bought a souvenir for my mum. <span class='text-xs text-gray-500'>(Tớ đã mua quà lưu niệm cho mẹ.)</span></li><li>We went there by coach. <span class='text-xs text-gray-500'>(Chúng tớ đã đến đó bằng xe khách.)</span></li><li>We took photos of the old statues. <span class='text-xs text-gray-500'>(Chúng tớ đã chụp ảnh các bức tượng cổ.)</span></li><li>The trip was exciting. <span class='text-xs text-gray-500'>(Chuyến đi thật thú vị.)</span></li><li>I was tired after the walk. <span class='text-xs text-gray-500'>(Tớ đã mệt sau chuyến đi bộ.)</span></li></ul>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 5, Unit 10</strong> (Our school trip). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Ghép câu & Điền từ",
+    "exercises_heading": "Bài tập Mẫu câu & Ngữ pháp",
+    "practice": [
+      {
+        "id": "anh5-u10-p2-m1",
+        "type": "matching",
+        "question": "Ghép câu tiếng Anh với tình huống sử dụng:",
+        "pairs": [
+          {
+            "left": "We went to the History Museum.",
+            "right": "Hỏi và nói nơi đã đi."
+          },
+          {
+            "left": "We took photos and bought souvenirs.",
+            "right": "Hỏi và kể việc đã làm."
+          }
+        ],
+        "explanation": "Mỗi mẫu câu dùng trong một tình huống giao tiếp riêng."
+      },
+      {
+        "id": "anh5-u10-p2-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Chọn từ điền vào chỗ trống:",
+        "sentences": [
+          "We learned about old tools in the {0}.",
+          "I bought a {0} for my friend at the gift shop.",
+          "We were {0} after walking all day.",
+          "The whole class went to the farm by {0}."
+        ],
+        "blanks": [
+          "museum",
+          "souvenir",
+          "tired",
+          "coach"
+        ],
+        "explanation": "Đáp án: museum, souvenir, tired, coach."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh5-u10-p2-ex1",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “We visited a ______.” (Chúng tớ đã tham quan một bảo tàng.)",
+        "options": [
+          "camping",
+          "island",
+          "aquarium",
+          "museum"
+        ],
+        "correct": 3,
+        "explanation": "Câu hoàn chỉnh: We visited a museum."
+      },
+      {
+        "id": "anh5-u10-p2-ex2",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “I bought a ______ for my mum.” (Tớ đã mua quà lưu niệm cho mẹ.)",
+        "options": [
+          "souvenir",
+          "island",
+          "aquarium",
+          "postcards"
+        ],
+        "correct": 0,
+        "explanation": "Câu hoàn chỉnh: I bought a souvenir for my mum."
+      },
+      {
+        "id": "anh5-u10-p2-ex3",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “We went there by ______.” (Chúng tớ đã đến đó bằng xe khách.)",
+        "options": [
+          "aquarium",
+          "coach",
+          "postcards",
+          "hobby"
+        ],
+        "correct": 1,
+        "explanation": "Câu hoàn chỉnh: We went there by coach."
+      },
+      {
+        "id": "anh5-u10-p2-ex4",
+        "type": "mcq",
+        "question": "Từ “take photos” có nghĩa là gì?",
+        "options": [
+          "mát mẻ",
+          "câu chuyện",
+          "nhân vật",
+          "chụp ảnh"
+        ],
+        "correct": 3,
+        "explanation": "take photos: chụp ảnh."
+      },
+      {
+        "id": "anh5-u10-p2-ex5",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “The trip was ______.” (Chuyến đi thật thú vị.)",
+        "options": [
+          "hobby",
+          "address",
+          "hometown",
+          "exciting"
+        ],
+        "correct": 3,
+        "explanation": "Câu hoàn chỉnh: The trip was exciting."
+      },
+      {
+        "id": "anh5-u10-p2-ex6",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “I was ______ after the walk.” (Tớ đã mệt sau chuyến đi bộ.)",
+        "options": [
+          "tired",
+          "address",
+          "hometown",
+          "nickname"
+        ],
+        "correct": 0,
+        "explanation": "Câu hoàn chỉnh: I was tired after the walk."
+      },
+      {
+        "id": "anh5-u10-p2-ex7",
+        "type": "mcq",
+        "question": "Câu “We went to the History Museum.” dùng khi nào?",
+        "options": [
+          "Hỏi và nói vị trí đồ vật trong lớp.",
+          "Hỏi vị trí của nhiều đồ vật.",
+          "Hỏi và nói hành động đang diễn ra.",
+          "Hỏi và nói nơi đã đi."
+        ],
+        "correct": 3,
+        "explanation": "“Where did you go on your school trip? – We went to [place].”: Hỏi và nói nơi đã đi."
+      },
+      {
+        "id": "anh5-u10-p2-ex8",
+        "type": "mcq",
+        "question": "Câu “We took photos and bought souvenirs.” dùng khi nào?",
+        "options": [
+          "Hỏi và kể việc đã làm.",
+          "Hỏi vị trí của nhiều đồ vật.",
+          "Hỏi và nói hành động đang diễn ra.",
+          "Hỏi hành động của nhiều người."
+        ],
+        "correct": 0,
+        "explanation": "“What did you do there? – We [past verb].”: Hỏi và kể việc đã làm."
+      },
+      {
+        "id": "anh5-u10-p2-ex9",
+        "type": "sa",
+        "question_text": "Điền một từ còn thiếu: “We learned about old tools in the ______.”",
+        "correct": "museum",
+        "explanation": "Đáp án đúng là “museum”."
+      }
+    ]
+  }
+}

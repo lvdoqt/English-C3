@@ -1,0 +1,175 @@
+{
+  "id": "anh5-unit-11-p2",
+  "name": "Part 2: Grammar & Sentence Patterns — Family time",
+  "content": {
+    "theory": {
+      "title": "Mẫu câu & Ngữ pháp — Unit 11: Family time",
+      "sections": [
+        {
+          "heading": "1. Mẫu câu & Ngữ pháp trọng tâm — Unit 11",
+          "content": "<div class='grid grid-cols-1 md:grid-cols-2 gap-4'><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200'>Lesson 1: What do you do with your family at the weekend? – We [activity].</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Hỏi và nói hoạt động cùng gia đình.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>We have a picnic.</em></p></div><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200'>Lesson 2: What did you do with your family last [time]? – We [past verb].</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Hỏi và kể việc đã làm cùng gia đình.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>We visited my grandparents.</em></p></div></div>"
+        },
+        {
+          "heading": "2. Câu ví dụ theo từ vựng",
+          "content": "<ul class='list-disc pl-6 space-y-2'><li>I visit my grandparents on Sundays. <span class='text-xs text-gray-500'>(Tớ thăm ông bà vào các Chủ nhật.)</span></li><li>We have a picnic by the river. <span class='text-xs text-gray-500'>(Chúng tớ đi dã ngoại bên sông.)</span></li><li>I help Mum with the housework. <span class='text-xs text-gray-500'>(Tớ giúp mẹ làm việc nhà.)</span></li><li>We play a board game after dinner. <span class='text-xs text-gray-500'>(Chúng tớ chơi trò chơi bàn cờ sau bữa tối.)</span></li><li>We cook dinner together. <span class='text-xs text-gray-500'>(Chúng tớ cùng nhau nấu bữa tối.)</span></li><li>We relax on Sunday afternoon. <span class='text-xs text-gray-500'>(Chúng tớ thư giãn vào chiều Chủ nhật.)</span></li></ul>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 5, Unit 11</strong> (Family time). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Ghép câu & Điền từ",
+    "exercises_heading": "Bài tập Mẫu câu & Ngữ pháp",
+    "practice": [
+      {
+        "id": "anh5-u11-p2-m1",
+        "type": "matching",
+        "question": "Ghép câu tiếng Anh với tình huống sử dụng:",
+        "pairs": [
+          {
+            "left": "We have a picnic.",
+            "right": "Hỏi và nói hoạt động cùng gia đình."
+          },
+          {
+            "left": "We visited my grandparents.",
+            "right": "Hỏi và kể việc đã làm cùng gia đình."
+          }
+        ],
+        "explanation": "Mỗi mẫu câu dùng trong một tình huống giao tiếp riêng."
+      },
+      {
+        "id": "anh5-u11-p2-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Chọn từ điền vào chỗ trống:",
+        "sentences": [
+          "We eat sandwiches at a {0} by the lake.",
+          "My brother and I do the {0} every Saturday.",
+          "My {0} live in the countryside.",
+          "After dinner, we {0} in front of the TV."
+        ],
+        "blanks": [
+          "picnic",
+          "housework",
+          "grandparents",
+          "relax"
+        ],
+        "explanation": "Đáp án: picnic, housework, grandparents, relax."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh5-u11-p2-ex1",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “I visit my ______ on Sundays.” (Tớ thăm ông bà vào các Chủ nhật.)",
+        "options": [
+          "grandparents",
+          "village",
+          "city",
+          "balcony"
+        ],
+        "correct": 0,
+        "explanation": "Câu hoàn chỉnh: I visit my grandparents on Sundays."
+      },
+      {
+        "id": "anh5-u11-p2-ex2",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “We have a ______ by the river.” (Chúng tớ đi dã ngoại bên sông.)",
+        "options": [
+          "city",
+          "picnic",
+          "balcony",
+          "beautiful"
+        ],
+        "correct": 1,
+        "explanation": "Câu hoàn chỉnh: We have a picnic by the river."
+      },
+      {
+        "id": "anh5-u11-p2-ex3",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “I help Mum with the ______.” (Tớ giúp mẹ làm việc nhà.)",
+        "options": [
+          "balcony",
+          "beautiful",
+          "housework",
+          "peaceful"
+        ],
+        "correct": 2,
+        "explanation": "Câu hoàn chỉnh: I help Mum with the housework."
+      },
+      {
+        "id": "anh5-u11-p2-ex4",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “We play a ______ after dinner.” (Chúng tớ chơi trò chơi bàn cờ sau bữa tối.)",
+        "options": [
+          "beautiful",
+          "peaceful",
+          "nationality",
+          "board game"
+        ],
+        "correct": 3,
+        "explanation": "Câu hoàn chỉnh: We play a board game after dinner."
+      },
+      {
+        "id": "anh5-u11-p2-ex5",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “We cook dinner ______.” (Chúng tớ cùng nhau nấu bữa tối.)",
+        "options": [
+          "together",
+          "peaceful",
+          "nationality",
+          "Japanese"
+        ],
+        "correct": 0,
+        "explanation": "Câu hoàn chỉnh: We cook dinner together."
+      },
+      {
+        "id": "anh5-u11-p2-ex6",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “We ______ on Sunday afternoon.” (Chúng tớ thư giãn vào chiều Chủ nhật.)",
+        "options": [
+          "nationality",
+          "relax",
+          "Japanese",
+          "Australian"
+        ],
+        "correct": 1,
+        "explanation": "Câu hoàn chỉnh: We relax on Sunday afternoon."
+      },
+      {
+        "id": "anh5-u11-p2-ex7",
+        "type": "mcq",
+        "question": "Câu “We have a picnic.” dùng khi nào?",
+        "options": [
+          "Hỏi và nói hoạt động cùng gia đình.",
+          "Hỏi và nói về vấn đề sức khỏe.",
+          "Hỏi về sức khỏe người khác.",
+          "Hỏi và nói về thời tiết theo mùa."
+        ],
+        "correct": 0,
+        "explanation": "“What do you do with your family at the weekend? – We [activity].”: Hỏi và nói hoạt động cùng gia đình."
+      },
+      {
+        "id": "anh5-u11-p2-ex8",
+        "type": "mcq",
+        "question": "Câu “We visited my grandparents.” dùng khi nào?",
+        "options": [
+          "Hỏi về sức khỏe người khác.",
+          "Hỏi và kể việc đã làm cùng gia đình.",
+          "Hỏi và nói về thời tiết theo mùa.",
+          "Hỏi và nói về trang phục theo mùa."
+        ],
+        "correct": 1,
+        "explanation": "“What did you do with your family last [time]? – We [past verb].”: Hỏi và kể việc đã làm cùng gia đình."
+      },
+      {
+        "id": "anh5-u11-p2-ex9",
+        "type": "sa",
+        "question_text": "Điền một từ còn thiếu: “We eat sandwiches at a ______ by the lake.”",
+        "correct": "picnic",
+        "explanation": "Đáp án đúng là “picnic”."
+      }
+    ]
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "id": "anh3-unit-4-p4",
+  "name": "Part 4: Reading & Writing — Our bodies",
+  "content": {
+    "theory": {
+      "title": "Đọc & Viết — Unit 4: Our bodies",
+      "sections": [
+        {
+          "heading": "1. Reading — A funny robot",
+          "content": "<div class='bg-amber-50 dark:bg-amber-900/20 border-l-4 border-amber-500 p-5 rounded-xl whitespace-pre-line leading-relaxed'>Look at my robot. It has a big head and two small eyes. It has one nose and a wide mouth. It has two ears and two hands. It can clap its hands. I love my funny robot.</div>"
+        },
+        {
+          "heading": "2. Đề bài (Task) — Luyện viết",
+          "content": "<p>Draw a funny monster and write about it. Say how many eyes it has. Say what its mouth and nose look like.</p><p class='mt-2 font-semibold'>Độ dài gợi ý: 20–40 words.</p>"
+        },
+        {
+          "heading": "3. Bài mẫu tham khảo (Model answer)",
+          "content": "<p class='italic'>My monster has a big head. It has three eyes and one small nose. It has a very wide mouth. It has two big ears. It looks funny, and I like it.</p>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 3, Unit 4</strong> (Our bodies). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Đọc bài và nghe đọc mẫu",
+    "exercises_heading": "Bài tập Đọc hiểu & Viết",
+    "practice": [
+      {
+        "id": "anh3-u4-p4-read1",
+        "type": "reading",
+        "title": "A funny robot",
+        "text": "Look at my robot. It has a big head and two small eyes. It has one nose and a wide mouth. It has two ears and two hands. It can clap its hands. I love my funny robot."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh3-u4-p4-ex1",
+        "type": "reading",
+        "question": "Read the text and answer the questions.",
+        "passage": "Look at my robot. It has a big head and two small eyes. It has one nose and a wide mouth. It has two ears and two hands. It can clap its hands. I love my funny robot.",
+        "questions": [
+          {
+            "question": "How many eyes does the robot have?",
+            "options": [
+              "One",
+              "Two",
+              "Three",
+              "Four"
+            ],
+            "correct": 1,
+            "explanation": "Robot có two small eyes."
+          },
+          {
+            "question": "What can the robot do?",
+            "options": [
+              "Jump",
+              "Sing",
+              "Run",
+              "Clap its hands"
+            ],
+            "correct": 3,
+            "explanation": "It can clap its hands."
+          },
+          {
+            "question": "What is big?",
+            "options": [
+              "The nose",
+              "The head",
+              "The hand",
+              "The ear"
+            ],
+            "correct": 1,
+            "explanation": "Robot has a big head."
+          }
+        ]
+      },
+      {
+        "id": "anh3-u4-p4-ex2",
+        "type": "essay",
+        "question": "Draw a funny monster and write about it. Say how many eyes it has. Say what its mouth and nose look like. (20–40 words)",
+        "answer_guide": "Bài mẫu: My monster has a big head. It has three eyes and one small nose. It has a very wide mouth. It has two big ears. It looks funny, and I like it.",
+        "explanation": "Tự đánh giá: đúng chủ đề, câu đủ chủ ngữ – động từ, dùng từ vựng của Unit, viết hoa đầu câu và có dấu chấm."
+      }
+    ]
+  }
+}

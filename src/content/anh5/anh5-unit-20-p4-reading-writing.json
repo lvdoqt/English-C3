@@ -1,0 +1,87 @@
+{
+  "id": "anh5-unit-20-p4",
+  "name": "Part 4: Reading & Writing — Our summer holiday",
+  "content": {
+    "theory": {
+      "title": "Đọc & Viết — Unit 20: Our summer holiday",
+      "sections": [
+        {
+          "heading": "1. Reading — Summer Plans",
+          "content": "<div class='bg-amber-50 dark:bg-amber-900/20 border-l-4 border-amber-500 p-5 rounded-xl whitespace-pre-line leading-relaxed'>School is almost over, and our summer holiday is coming. My family is going to visit Nha Trang next month. We are going to take a boat to a small island and explore the aquarium there. I am also going to swim in the sea and buy a nice souvenir for my best friend.</div>"
+        },
+        {
+          "heading": "2. Đề bài (Task) — Luyện viết",
+          "content": "<p>Write a short paragraph about your plans for the next summer holiday.</p><p class='mt-2 font-semibold'>Độ dài gợi ý: 35–60 words.</p>"
+        },
+        {
+          "heading": "3. Bài mẫu tham khảo (Model answer)",
+          "content": "<p class='italic'>This summer holiday, I am going to visit Phu Quoc Island with my family. We are going to travel there by plane. I am going to swim in the blue sea, visit the big aquarium, and eat fresh seafood. I will also buy some souvenirs and postcards for my friends.</p>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 5, Unit 20</strong> (Our summer holiday). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Đọc bài và nghe đọc mẫu",
+    "exercises_heading": "Bài tập Đọc hiểu & Viết",
+    "practice": [
+      {
+        "id": "anh5-u20-p4-read1",
+        "type": "reading",
+        "title": "Summer Plans",
+        "text": "School is almost over, and our summer holiday is coming. My family is going to visit Nha Trang next month. We are going to take a boat to a small island and explore the aquarium there. I am also going to swim in the sea and buy a nice souvenir for my best friend."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh5-u20-p4-ex1",
+        "type": "reading",
+        "question": "Read the text and answer the questions.",
+        "passage": "School is almost over, and our summer holiday is coming. My family is going to visit Nha Trang next month. We are going to take a boat to a small island and explore the aquarium there. I am also going to swim in the sea and buy a nice souvenir for my best friend.",
+        "questions": [
+          {
+            "question": "Where is the family going to visit?",
+            "options": [
+              "Sa Pa",
+              "Ha Noi",
+              "Nha Trang",
+              "Can Tho"
+            ],
+            "correct": 2,
+            "explanation": "Gia đình sẽ đi thăm Nha Trang."
+          },
+          {
+            "question": "How will they reach the small island?",
+            "options": [
+              "By train",
+              "By boat",
+              "By subway",
+              "By bus"
+            ],
+            "correct": 1,
+            "explanation": "Họ sẽ đi thuyền ra đảo nhỏ."
+          },
+          {
+            "question": "What will the writer buy for a best friend?",
+            "options": [
+              "A souvenir",
+              "A bike",
+              "A dog",
+              "A desk"
+            ],
+            "correct": 0,
+            "explanation": "Người viết sẽ mua một món quà lưu niệm."
+          }
+        ]
+      },
+      {
+        "id": "anh5-u20-p4-ex2",
+        "type": "essay",
+        "question": "Write a short paragraph about your plans for the next summer holiday. (35–60 words)",
+        "answer_guide": "Bài mẫu: This summer holiday, I am going to visit Phu Quoc Island with my family. We are going to travel there by plane. I am going to swim in the blue sea, visit the big aquarium, and eat fresh seafood. I will also buy some souvenirs and postcards for my friends.",
+        "explanation": "Tự đánh giá: đúng chủ đề, câu đủ chủ ngữ – động từ, dùng từ vựng của Unit, viết hoa đầu câu và có dấu chấm."
+      }
+    ]
+  }
+}

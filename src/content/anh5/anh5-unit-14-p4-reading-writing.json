@@ -1,0 +1,87 @@
+{
+  "id": "anh5-unit-14-p4",
+  "name": "Part 4: Reading & Writing — Staying healthy",
+  "content": {
+    "theory": {
+      "title": "Đọc & Viết — Unit 14: Staying healthy",
+      "sections": [
+        {
+          "heading": "1. Reading — Tips for Healthy Kids",
+          "content": "<div class='bg-amber-50 dark:bg-amber-900/20 border-l-4 border-amber-500 p-5 rounded-xl whitespace-pre-line leading-relaxed'>Do you want to be strong and healthy? First, you should eat vegetables and fruit every day. Second, you should exercise for at least thirty minutes. Third, you should sleep early, because tired children cannot study well. You shouldn&#x27;t eat too many sweets or drink fizzy drinks. Water and milk are much better for you.</div>"
+        },
+        {
+          "heading": "2. Đề bài (Task) — Luyện viết",
+          "content": "<p>Write a short paragraph giving advice on how to stay healthy.</p><p class='mt-2 font-semibold'>Độ dài gợi ý: 35–60 words.</p>"
+        },
+        {
+          "heading": "3. Bài mẫu tham khảo (Model answer)",
+          "content": "<p class='italic'>If you want to stay healthy, you should eat vegetables and fruit every day. You should exercise in the morning and sleep for nine hours. You shouldn&#x27;t eat too many sweets or drink fizzy drinks. You should drink water instead. These habits are easy, and they make you strong.</p>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 5, Unit 14</strong> (Staying healthy). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Đọc bài và nghe đọc mẫu",
+    "exercises_heading": "Bài tập Đọc hiểu & Viết",
+    "practice": [
+      {
+        "id": "anh5-u14-p4-read1",
+        "type": "reading",
+        "title": "Tips for Healthy Kids",
+        "text": "Do you want to be strong and healthy? First, you should eat vegetables and fruit every day. Second, you should exercise for at least thirty minutes. Third, you should sleep early, because tired children cannot study well. You shouldn't eat too many sweets or drink fizzy drinks. Water and milk are much better for you."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh5-u14-p4-ex1",
+        "type": "reading",
+        "question": "Read the text and answer the questions.",
+        "passage": "Do you want to be strong and healthy? First, you should eat vegetables and fruit every day. Second, you should exercise for at least thirty minutes. Third, you should sleep early, because tired children cannot study well. You shouldn't eat too many sweets or drink fizzy drinks. Water and milk are much better for you.",
+        "questions": [
+          {
+            "question": "How long should you exercise?",
+            "options": [
+              "Ten minutes",
+              "Ten hours",
+              "An hour and a half",
+              "At least thirty minutes"
+            ],
+            "correct": 3,
+            "explanation": "Bài viết khuyên tập ít nhất ba mươi phút."
+          },
+          {
+            "question": "What shouldn't you drink?",
+            "options": [
+              "Fizzy drinks",
+              "Water",
+              "Milk",
+              "Juice"
+            ],
+            "correct": 0,
+            "explanation": "Không nên uống nước có ga."
+          },
+          {
+            "question": "Why should you sleep early?",
+            "options": [
+              "To watch TV",
+              "To eat more",
+              "To study well",
+              "To play games"
+            ],
+            "correct": 2,
+            "explanation": "Trẻ mệt không học tốt được."
+          }
+        ]
+      },
+      {
+        "id": "anh5-u14-p4-ex2",
+        "type": "essay",
+        "question": "Write a short paragraph giving advice on how to stay healthy. (35–60 words)",
+        "answer_guide": "Bài mẫu: If you want to stay healthy, you should eat vegetables and fruit every day. You should exercise in the morning and sleep for nine hours. You shouldn't eat too many sweets or drink fizzy drinks. You should drink water instead. These habits are easy, and they make you strong.",
+        "explanation": "Tự đánh giá: đúng chủ đề, câu đủ chủ ngữ – động từ, dùng từ vựng của Unit, viết hoa đầu câu và có dấu chấm."
+      }
+    ]
+  }
+}

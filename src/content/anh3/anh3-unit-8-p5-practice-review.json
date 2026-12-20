@@ -1,0 +1,199 @@
+{
+  "id": "anh3-unit-8-p5",
+  "name": "Part 5: Practice & Review — My school things",
+  "content": {
+    "theory": {
+      "title": "Ôn tập & Tự kiểm tra — Unit 8: My school things",
+      "sections": [
+        {
+          "heading": "1. Tóm tắt Unit 8: My school things",
+          "content": "<p class='font-bold'>Từ vựng:</p><ul class='list-disc pl-6 space-y-1'><li><strong>pencil</strong> /ˈpensl/ — bút chì</li><li><strong>pen</strong> /pen/ — bút mực</li><li><strong>ruler</strong> /ˈruːlə/ — thước kẻ</li><li><strong>rubber</strong> /ˈrʌbə/ — cục tẩy</li><li><strong>notebook</strong> /ˈnəʊtbʊk/ — vở</li><li><strong>school bag</strong> /skuːl bæɡ/ — cặp sách</li></ul><p class='font-bold mt-3'>Mẫu câu:</p><ul class='list-disc pl-6 space-y-1'><li><strong>What&#x27;s this? - It&#x27;s a [thing].</strong> → <em>What&#x27;s this? - It&#x27;s a ruler.</em> (Hỏi và trả lời đây là đồ vật gì.)</li><li><strong>Do you have a [thing]? - Yes, I do. / No, I don&#x27;t.</strong> → <em>Do you have a pen? - Yes, I do.</em> (Hỏi bạn có đồ vật nào không.)</li></ul>"
+        },
+        {
+          "heading": "2. Cách tự ôn tập hiệu quả",
+          "content": "<ol class='list-decimal pl-6 space-y-2'><li>Đọc to từ vựng và mẫu câu 2 lần, che nghĩa tiếng Việt để tự kiểm tra.</li><li>Lưu 3 từ khó vào Sổ từ SRS bằng nút ★ và ôn lại ngày hôm sau.</li><li>Nói 2–3 câu về chủ đề Unit với người thân.</li></ol>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 3, Unit 8</strong> (My school things). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Ghép từ & Điền từ",
+    "exercises_heading": "Kiểm tra cuối Unit",
+    "practice": [
+      {
+        "id": "anh3-u8-p5-m1",
+        "type": "matching",
+        "question": "Ghép nhanh từ với nghĩa:",
+        "pairs": [
+          {
+            "left": "pencil",
+            "right": "bút chì"
+          },
+          {
+            "left": "pen",
+            "right": "bút mực"
+          },
+          {
+            "left": "ruler",
+            "right": "thước kẻ"
+          },
+          {
+            "left": "rubber",
+            "right": "cục tẩy"
+          },
+          {
+            "left": "notebook",
+            "right": "vở"
+          },
+          {
+            "left": "school bag",
+            "right": "cặp sách"
+          }
+        ],
+        "explanation": "Ôn lại các cặp ghép sai ở Part 1."
+      },
+      {
+        "id": "anh3-u8-p5-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Điền từ thích hợp:",
+        "sentences": [
+          "I write with a {0}.",
+          "Use the {0} to draw a line.",
+          "Use a {0} to clean the mistake.",
+          "My books are in my {0}."
+        ],
+        "blanks": [
+          "pencil",
+          "ruler",
+          "rubber",
+          "school bag"
+        ],
+        "explanation": "Đáp án: pencil, ruler, rubber, school bag."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh3-u8-p5-ex1",
+        "type": "mcq",
+        "question": "Từ tiếng Anh nào có nghĩa là “bút chì”?",
+        "options": [
+          "zebra",
+          "giraffe",
+          "pencil",
+          "crocodile"
+        ],
+        "correct": 2,
+        "explanation": "“bút chì” là “pencil”."
+      },
+      {
+        "id": "anh3-u8-p5-ex2",
+        "type": "mcq",
+        "question": "Từ “pen” có nghĩa là gì?",
+        "options": [
+          "con hổ",
+          "con ngựa vằn",
+          "hươu cao cổ",
+          "bút mực"
+        ],
+        "correct": 3,
+        "explanation": "pen: bút mực."
+      },
+      {
+        "id": "anh3-u8-p5-ex3",
+        "type": "mcq",
+        "question": "Từ tiếng Anh nào có nghĩa là “thước kẻ”?",
+        "options": [
+          "ruler",
+          "crocodile",
+          "hello",
+          "hi"
+        ],
+        "correct": 0,
+        "explanation": "“thước kẻ” là “ruler”."
+      },
+      {
+        "id": "anh3-u8-p5-ex4",
+        "type": "mcq",
+        "question": "Từ “rubber” có nghĩa là gì?",
+        "options": [
+          "hươu cao cổ",
+          "cục tẩy",
+          "con cá sấu",
+          "xin chào"
+        ],
+        "correct": 1,
+        "explanation": "rubber: cục tẩy."
+      },
+      {
+        "id": "anh3-u8-p5-ex5",
+        "type": "mcq",
+        "question": "Điền từ đúng: “My ______ is new.”",
+        "options": [
+          "notebook",
+          "this",
+          "that",
+          "boy"
+        ],
+        "correct": 0,
+        "explanation": "Câu đầy đủ: My notebook is new."
+      },
+      {
+        "id": "anh3-u8-p5-ex6",
+        "type": "matching",
+        "question": "Nối từ với nghĩa đúng:",
+        "pairs": [
+          {
+            "left": "pencil",
+            "right": "bút chì"
+          },
+          {
+            "left": "pen",
+            "right": "bút mực"
+          },
+          {
+            "left": "ruler",
+            "right": "thước kẻ"
+          },
+          {
+            "left": "rubber",
+            "right": "cục tẩy"
+          },
+          {
+            "left": "notebook",
+            "right": "vở"
+          }
+        ],
+        "explanation": "Ôn lại bảng từ vựng ở Part 1."
+      },
+      {
+        "id": "anh3-u8-p5-ex7",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Điền từ vào câu:",
+        "sentences": [
+          "I write with a {0}.",
+          "Use the {0} to draw a line.",
+          "Use a {0} to clean the mistake.",
+          "My books are in my {0}."
+        ],
+        "blanks": [
+          "pencil",
+          "ruler",
+          "rubber",
+          "school bag"
+        ],
+        "explanation": "Đáp án: pencil, ruler, rubber, school bag."
+      },
+      {
+        "id": "anh3-u8-p5-ex8",
+        "type": "sa",
+        "question_text": "Viết từ tiếng Anh có nghĩa là “cặp sách” (chữ cái đầu: s...):",
+        "correct": "school bag",
+        "explanation": "Đáp án: “school bag”."
+      }
+    ]
+  }
+}

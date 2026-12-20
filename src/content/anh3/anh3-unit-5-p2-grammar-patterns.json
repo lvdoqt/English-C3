@@ -1,0 +1,175 @@
+{
+  "id": "anh3-unit-5-p2",
+  "name": "Part 2: Grammar & Sentence Patterns — My hobbies",
+  "content": {
+    "theory": {
+      "title": "Mẫu câu & Ngữ pháp — Unit 5: My hobbies",
+      "sections": [
+        {
+          "heading": "1. Mẫu câu & Ngữ pháp trọng tâm — Unit 5",
+          "content": "<div class='grid grid-cols-1 md:grid-cols-2 gap-4'><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200'>Lesson 1: What&#x27;s your hobby? - I like [verb-ing].</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Hỏi và nói sở thích.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>What&#x27;s your hobby? - I like swimming.</em></p></div><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200'>Lesson 2: Do you like [verb-ing]? - Yes, I do. / No, I don&#x27;t.</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Hỏi bạn có thích hoạt động nào không.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>Do you like singing? - Yes, I do.</em></p></div></div>"
+        },
+        {
+          "heading": "2. Câu ví dụ theo từ vựng",
+          "content": "<ul class='list-disc pl-6 space-y-2'><li>Reading is my hobby. <span class='text-xs text-gray-500'>(Đọc sách là sở thích của mình.)</span></li><li>I like to swim. <span class='text-xs text-gray-500'>(Mình thích bơi.)</span></li><li>I draw a house. <span class='text-xs text-gray-500'>(Mình vẽ một ngôi nhà.)</span></li><li>Let&#x27;s sing a song. <span class='text-xs text-gray-500'>(Chúng mình hãy hát một bài nhé.)</span></li><li>She likes to dance. <span class='text-xs text-gray-500'>(Cô ấy thích nhảy múa.)</span></li><li>My mum can cook. <span class='text-xs text-gray-500'>(Mẹ mình biết nấu ăn.)</span></li></ul>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 3, Unit 5</strong> (My hobbies). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Ghép câu & Điền từ",
+    "exercises_heading": "Bài tập Mẫu câu & Ngữ pháp",
+    "practice": [
+      {
+        "id": "anh3-u5-p2-m1",
+        "type": "matching",
+        "question": "Ghép câu tiếng Anh với tình huống sử dụng:",
+        "pairs": [
+          {
+            "left": "What's your hobby? - I like swimming.",
+            "right": "Hỏi và nói sở thích."
+          },
+          {
+            "left": "Do you like singing? - Yes, I do.",
+            "right": "Hỏi bạn có thích hoạt động nào không."
+          }
+        ],
+        "explanation": "Mỗi mẫu câu dùng trong một tình huống giao tiếp riêng."
+      },
+      {
+        "id": "anh3-u5-p2-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Chọn từ điền vào chỗ trống:",
+        "sentences": [
+          "Singing is my {0}.",
+          "I like to {0} in the pool.",
+          "Let's {0} a picture.",
+          "My dad can {0} noodles."
+        ],
+        "blanks": [
+          "hobby",
+          "swim",
+          "draw",
+          "cook"
+        ],
+        "explanation": "Đáp án: hobby, swim, draw, cook."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh3-u5-p2-ex1",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “Reading is my ______.” (Đọc sách là sở thích của mình.)",
+        "options": [
+          "skipping",
+          "badminton",
+          "hobby",
+          "hide-and-seek"
+        ],
+        "correct": 2,
+        "explanation": "Câu hoàn chỉnh: Reading is my hobby."
+      },
+      {
+        "id": "anh3-u5-p2-ex2",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “I like to ______.” (Mình thích bơi.)",
+        "options": [
+          "badminton",
+          "hide-and-seek",
+          "father",
+          "swim"
+        ],
+        "correct": 3,
+        "explanation": "Câu hoàn chỉnh: I like to swim."
+      },
+      {
+        "id": "anh3-u5-p2-ex3",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “I ______ a house.” (Mình vẽ một ngôi nhà.)",
+        "options": [
+          "draw",
+          "hide-and-seek",
+          "father",
+          "mother"
+        ],
+        "correct": 0,
+        "explanation": "Câu hoàn chỉnh: I draw a house."
+      },
+      {
+        "id": "anh3-u5-p2-ex4",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “Let's ______ a song.” (Chúng mình hãy hát một bài nhé.)",
+        "options": [
+          "father",
+          "sing",
+          "mother",
+          "brother"
+        ],
+        "correct": 1,
+        "explanation": "Câu hoàn chỉnh: Let's sing a song."
+      },
+      {
+        "id": "anh3-u5-p2-ex5",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “She likes to ______.” (Cô ấy thích nhảy múa.)",
+        "options": [
+          "mother",
+          "brother",
+          "dance",
+          "sister"
+        ],
+        "correct": 2,
+        "explanation": "Câu hoàn chỉnh: She likes to dance."
+      },
+      {
+        "id": "anh3-u5-p2-ex6",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “My mum can ______.” (Mẹ mình biết nấu ăn.)",
+        "options": [
+          "brother",
+          "sister",
+          "grandmother",
+          "cook"
+        ],
+        "correct": 3,
+        "explanation": "Câu hoàn chỉnh: My mum can cook."
+      },
+      {
+        "id": "anh3-u5-p2-ex7",
+        "type": "mcq",
+        "question": "Câu “What's your hobby? - I like swimming.” dùng khi nào?",
+        "options": [
+          "Đề nghị lịch sự khi muốn ăn hoặc uống gì.",
+          "Mời ai đó ăn hoặc uống.",
+          "Hỏi và nói sở thích.",
+          "Hỏi và nói về thú cưng."
+        ],
+        "correct": 2,
+        "explanation": "“What's your hobby? - I like [verb-ing].”: Hỏi và nói sở thích."
+      },
+      {
+        "id": "anh3-u5-p2-ex8",
+        "type": "mcq",
+        "question": "Câu “Do you like singing? - Yes, I do.” dùng khi nào?",
+        "options": [
+          "Mời ai đó ăn hoặc uống.",
+          "Hỏi và nói về thú cưng.",
+          "Hỏi và nói vị trí thú cưng.",
+          "Hỏi bạn có thích hoạt động nào không."
+        ],
+        "correct": 3,
+        "explanation": "“Do you like [verb-ing]? - Yes, I do. / No, I don't.”: Hỏi bạn có thích hoạt động nào không."
+      },
+      {
+        "id": "anh3-u5-p2-ex9",
+        "type": "sa",
+        "question_text": "Điền một từ còn thiếu: “Singing is my ______.”",
+        "correct": "hobby",
+        "explanation": "Đáp án đúng là “hobby”."
+      }
+    ]
+  }
+}

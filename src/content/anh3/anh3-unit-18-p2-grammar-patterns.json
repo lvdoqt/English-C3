@@ -1,0 +1,175 @@
+{
+  "id": "anh3-unit-18-p2",
+  "name": "Part 2: Grammar & Sentence Patterns — Playing and doing",
+  "content": {
+    "theory": {
+      "title": "Mẫu câu & Ngữ pháp — Unit 18: Playing and doing",
+      "sections": [
+        {
+          "heading": "1. Mẫu câu & Ngữ pháp trọng tâm — Unit 18",
+          "content": "<div class='grid grid-cols-1 md:grid-cols-2 gap-4'><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200'>Lesson 1: What are you doing? - I&#x27;m [verb-ing].</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Hỏi và nói việc đang làm.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>What are you doing? - I&#x27;m riding a bike.</em></p></div><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200'>Lesson 2: What&#x27;s he / she doing? - He&#x27;s / She&#x27;s [verb-ing].</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Hỏi và nói việc người khác đang làm.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>What&#x27;s she doing? - She&#x27;s flying a kite.</em></p></div></div>"
+        },
+        {
+          "heading": "2. Câu ví dụ theo từ vựng",
+          "content": "<ul class='list-disc pl-6 space-y-2'><li>I play in the park. <span class='text-xs text-gray-500'>(Mình chơi ở công viên.)</span></li><li>The boy can run fast. <span class='text-xs text-gray-500'>(Cậu bé chạy rất nhanh.)</span></li><li>I can jump high. <span class='text-xs text-gray-500'>(Mình nhảy được cao.)</span></li><li>I ride a bike to school. <span class='text-xs text-gray-500'>(Mình đi xe đạp đến trường.)</span></li><li>We fly a kite on Sunday. <span class='text-xs text-gray-500'>(Chúng mình thả diều vào Chủ nhật.)</span></li><li>My brother likes to watch TV. <span class='text-xs text-gray-500'>(Em trai mình thích xem TV.)</span></li></ul>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 3, Unit 18</strong> (Playing and doing). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Ghép câu & Điền từ",
+    "exercises_heading": "Bài tập Mẫu câu & Ngữ pháp",
+    "practice": [
+      {
+        "id": "anh3-u18-p2-m1",
+        "type": "matching",
+        "question": "Ghép câu tiếng Anh với tình huống sử dụng:",
+        "pairs": [
+          {
+            "left": "What are you doing? - I'm riding a bike.",
+            "right": "Hỏi và nói việc đang làm."
+          },
+          {
+            "left": "What's she doing? - She's flying a kite.",
+            "right": "Hỏi và nói việc người khác đang làm."
+          }
+        ],
+        "explanation": "Mỗi mẫu câu dùng trong một tình huống giao tiếp riêng."
+      },
+      {
+        "id": "anh3-u18-p2-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Chọn từ điền vào chỗ trống:",
+        "sentences": [
+          "I can {0} very fast.",
+          "Frogs can {0} high.",
+          "I {0} with my friends after school.",
+          "We {0} in the evening."
+        ],
+        "blanks": [
+          "run",
+          "jump",
+          "play",
+          "watch TV"
+        ],
+        "explanation": "Đáp án: run, jump, play, watch TV."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh3-u18-p2-ex1",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “I ______ in the park.” (Mình chơi ở công viên.)",
+        "options": [
+          "lamp",
+          "wardrobe",
+          "poster",
+          "play"
+        ],
+        "correct": 3,
+        "explanation": "Câu hoàn chỉnh: I play in the park."
+      },
+      {
+        "id": "anh3-u18-p2-ex2",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “The boy can ______ fast.” (Cậu bé chạy rất nhanh.)",
+        "options": [
+          "run",
+          "wardrobe",
+          "poster",
+          "rice"
+        ],
+        "correct": 0,
+        "explanation": "Câu hoàn chỉnh: The boy can run fast."
+      },
+      {
+        "id": "anh3-u18-p2-ex3",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “I can ______ high.” (Mình nhảy được cao.)",
+        "options": [
+          "poster",
+          "jump",
+          "rice",
+          "fish"
+        ],
+        "correct": 1,
+        "explanation": "Câu hoàn chỉnh: I can jump high."
+      },
+      {
+        "id": "anh3-u18-p2-ex4",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “I ______ to school.” (Mình đi xe đạp đến trường.)",
+        "options": [
+          "rice",
+          "fish",
+          "ride a bike",
+          "chicken"
+        ],
+        "correct": 2,
+        "explanation": "Câu hoàn chỉnh: I ride a bike to school."
+      },
+      {
+        "id": "anh3-u18-p2-ex5",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “We ______ on Sunday.” (Chúng mình thả diều vào Chủ nhật.)",
+        "options": [
+          "fish",
+          "chicken",
+          "vegetables",
+          "fly a kite"
+        ],
+        "correct": 3,
+        "explanation": "Câu hoàn chỉnh: We fly a kite on Sunday."
+      },
+      {
+        "id": "anh3-u18-p2-ex6",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “My brother likes to ______.” (Em trai mình thích xem TV.)",
+        "options": [
+          "watch TV",
+          "chicken",
+          "vegetables",
+          "milk"
+        ],
+        "correct": 0,
+        "explanation": "Câu hoàn chỉnh: My brother likes to watch TV."
+      },
+      {
+        "id": "anh3-u18-p2-ex7",
+        "type": "mcq",
+        "question": "Câu “What are you doing? - I'm riding a bike.” dùng khi nào?",
+        "options": [
+          "Hỏi thăm sức khỏe và trả lời.",
+          "Hỏi và nói tên.",
+          "Hỏi cách đánh vần tên.",
+          "Hỏi và nói việc đang làm."
+        ],
+        "correct": 3,
+        "explanation": "“What are you doing? - I'm [verb-ing].”: Hỏi và nói việc đang làm."
+      },
+      {
+        "id": "anh3-u18-p2-ex8",
+        "type": "mcq",
+        "question": "Câu “What's she doing? - She's flying a kite.” dùng khi nào?",
+        "options": [
+          "Hỏi và nói việc người khác đang làm.",
+          "Hỏi và nói tên.",
+          "Hỏi cách đánh vần tên.",
+          "Giới thiệu người ở gần."
+        ],
+        "correct": 0,
+        "explanation": "“What's he / she doing? - He's / She's [verb-ing].”: Hỏi và nói việc người khác đang làm."
+      },
+      {
+        "id": "anh3-u18-p2-ex9",
+        "type": "sa",
+        "question_text": "Điền một từ còn thiếu: “I can ______ very fast.”",
+        "correct": "run",
+        "explanation": "Đáp án đúng là “run”."
+      }
+    ]
+  }
+}

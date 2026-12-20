@@ -1,0 +1,87 @@
+{
+  "id": "anh4-unit-5-p4",
+  "name": "Part 4: Reading & Writing — Things we can do",
+  "content": {
+    "theory": {
+      "title": "Đọc & Viết — Unit 5: Things we can do",
+      "sections": [
+        {
+          "heading": "1. Reading — The talent show",
+          "content": "<div class='bg-amber-50 dark:bg-amber-900/20 border-l-4 border-amber-500 p-5 rounded-xl whitespace-pre-line leading-relaxed'>Our school has a talent show today. Mai can sing a beautiful song. Tom can ride a bike on one wheel. Hoa can draw a big dragon in one minute. I can&#x27;t sing or draw, but I can dance. Everyone claps for us. It is a fun day.</div>"
+        },
+        {
+          "heading": "2. Đề bài (Task) — Luyện viết",
+          "content": "<p>Write about what you can and can&#x27;t do.</p><p class='mt-2 font-semibold'>Độ dài gợi ý: 25–50 words.</p>"
+        },
+        {
+          "heading": "3. Bài mẫu tham khảo (Model answer)",
+          "content": "<p class='italic'>I can swim and I can ride a bike. I can sing English songs too. I can&#x27;t skate and I can&#x27;t cook. My brother can cook noodles. He is good at it. I want to learn to skate this summer.</p>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 4, Unit 5</strong> (Things we can do). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Đọc bài và nghe đọc mẫu",
+    "exercises_heading": "Bài tập Đọc hiểu & Viết",
+    "practice": [
+      {
+        "id": "anh4-u5-p4-read1",
+        "type": "reading",
+        "title": "The talent show",
+        "text": "Our school has a talent show today. Mai can sing a beautiful song. Tom can ride a bike on one wheel. Hoa can draw a big dragon in one minute. I can't sing or draw, but I can dance. Everyone claps for us. It is a fun day."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh4-u5-p4-ex1",
+        "type": "reading",
+        "question": "Read the text and answer the questions.",
+        "passage": "Our school has a talent show today. Mai can sing a beautiful song. Tom can ride a bike on one wheel. Hoa can draw a big dragon in one minute. I can't sing or draw, but I can dance. Everyone claps for us. It is a fun day.",
+        "questions": [
+          {
+            "question": "What can Mai do?",
+            "options": [
+              "Draw",
+              "Sing",
+              "Dance",
+              "Swim"
+            ],
+            "correct": 1,
+            "explanation": "Mai có thể hát một bài hát hay."
+          },
+          {
+            "question": "Who can draw a dragon?",
+            "options": [
+              "Tom",
+              "Mai",
+              "The writer",
+              "Hoa"
+            ],
+            "correct": 3,
+            "explanation": "Hoa vẽ được một con rồng."
+          },
+          {
+            "question": "What can the writer do?",
+            "options": [
+              "Dance",
+              "Cook",
+              "Sing",
+              "Skate"
+            ],
+            "correct": 0,
+            "explanation": "Người viết không hát hay vẽ được nhưng biết nhảy."
+          }
+        ]
+      },
+      {
+        "id": "anh4-u5-p4-ex2",
+        "type": "essay",
+        "question": "Write about what you can and can't do. (25–50 words)",
+        "answer_guide": "Bài mẫu: I can swim and I can ride a bike. I can sing English songs too. I can't skate and I can't cook. My brother can cook noodles. He is good at it. I want to learn to skate this summer.",
+        "explanation": "Tự đánh giá: đúng chủ đề, câu đủ chủ ngữ – động từ, dùng từ vựng của Unit, viết hoa đầu câu và có dấu chấm."
+      }
+    ]
+  }
+}

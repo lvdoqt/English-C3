@@ -1,0 +1,199 @@
+{
+  "id": "anh5-unit-16-p5",
+  "name": "Part 5: Practice & Review — Seasons and the weather",
+  "content": {
+    "theory": {
+      "title": "Ôn tập & Tự kiểm tra — Unit 16: Seasons and the weather",
+      "sections": [
+        {
+          "heading": "1. Tóm tắt Unit 16: Seasons and the weather",
+          "content": "<p class='font-bold'>Từ vựng:</p><ul class='list-disc pl-6 space-y-1'><li><strong>spring</strong> /sprɪŋ/ — mùa xuân</li><li><strong>summer</strong> /ˈsʌmə(r)/ — mùa hè</li><li><strong>autumn</strong> /ˈɔːtəm/ — mùa thu</li><li><strong>winter</strong> /ˈwɪntə(r)/ — mùa đông</li><li><strong>warm</strong> /wɔːm/ — ấm áp</li><li><strong>cool</strong> /kuːl/ — mát mẻ</li></ul><p class='font-bold mt-3'>Mẫu câu:</p><ul class='list-disc pl-6 space-y-1'><li><strong>How&#x27;s the weather in [season]? – It&#x27;s [weather].</strong> → <em>How&#x27;s the weather in winter? It&#x27;s cold and windy.</em> (Hỏi và nói về thời tiết theo mùa.)</li><li><strong>What do you wear in [season]? – I wear [clothes].</strong> → <em>What do you wear in summer? I wear a T-shirt and shorts.</em> (Hỏi và nói về trang phục theo mùa.)</li></ul>"
+        },
+        {
+          "heading": "2. Cách tự ôn tập hiệu quả",
+          "content": "<ol class='list-decimal pl-6 space-y-2'><li>Đọc to từ vựng và mẫu câu 2 lần, che nghĩa tiếng Việt để tự kiểm tra.</li><li>Lưu 3 từ khó vào Sổ từ SRS bằng nút ★ và ôn lại ngày hôm sau.</li><li>Nói 2–3 câu về chủ đề Unit với người thân.</li></ol>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 5, Unit 16</strong> (Seasons and the weather). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Ghép từ & Điền từ",
+    "exercises_heading": "Kiểm tra cuối Unit",
+    "practice": [
+      {
+        "id": "anh5-u16-p5-m1",
+        "type": "matching",
+        "question": "Ghép nhanh từ với nghĩa:",
+        "pairs": [
+          {
+            "left": "spring",
+            "right": "mùa xuân"
+          },
+          {
+            "left": "summer",
+            "right": "mùa hè"
+          },
+          {
+            "left": "autumn",
+            "right": "mùa thu"
+          },
+          {
+            "left": "winter",
+            "right": "mùa đông"
+          },
+          {
+            "left": "warm",
+            "right": "ấm áp"
+          },
+          {
+            "left": "cool",
+            "right": "mát mẻ"
+          }
+        ],
+        "explanation": "Ôn lại các cặp ghép sai ở Part 1."
+      },
+      {
+        "id": "anh5-u16-p5-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Điền từ thích hợp:",
+        "sentences": [
+          "There are many flowers in {0}.",
+          "It is very hot in {0}.",
+          "The weather is {0} in autumn.",
+          "We wear warm coats in {0}."
+        ],
+        "blanks": [
+          "spring",
+          "summer",
+          "cool",
+          "winter"
+        ],
+        "explanation": "Đáp án: spring, summer, cool, winter."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh5-u16-p5-ex1",
+        "type": "mcq",
+        "question": "Từ tiếng Anh nào có nghĩa là “mùa xuân”?",
+        "options": [
+          "neighbour",
+          "apartment",
+          "spring",
+          "village"
+        ],
+        "correct": 2,
+        "explanation": "“mùa xuân” là “spring”."
+      },
+      {
+        "id": "anh5-u16-p5-ex2",
+        "type": "mcq",
+        "question": "Từ “summer” có nghĩa là gì?",
+        "options": [
+          "thủy cung",
+          "bưu thiếp",
+          "sở thích",
+          "mùa hè"
+        ],
+        "correct": 3,
+        "explanation": "summer: mùa hè."
+      },
+      {
+        "id": "anh5-u16-p5-ex3",
+        "type": "mcq",
+        "question": "Từ tiếng Anh nào có nghĩa là “mùa thu”?",
+        "options": [
+          "autumn",
+          "village",
+          "city",
+          "balcony"
+        ],
+        "correct": 0,
+        "explanation": "“mùa thu” là “autumn”."
+      },
+      {
+        "id": "anh5-u16-p5-ex4",
+        "type": "mcq",
+        "question": "Từ “winter” có nghĩa là gì?",
+        "options": [
+          "sở thích",
+          "mùa đông",
+          "địa chỉ",
+          "quê hương"
+        ],
+        "correct": 1,
+        "explanation": "winter: mùa đông."
+      },
+      {
+        "id": "anh5-u16-p5-ex5",
+        "type": "mcq",
+        "question": "Điền từ đúng: “It is ______ today.”",
+        "options": [
+          "warm",
+          "painting",
+          "drama club",
+          "sports festival"
+        ],
+        "correct": 0,
+        "explanation": "Câu đầy đủ: It is warm today."
+      },
+      {
+        "id": "anh5-u16-p5-ex6",
+        "type": "matching",
+        "question": "Nối từ với nghĩa đúng:",
+        "pairs": [
+          {
+            "left": "spring",
+            "right": "mùa xuân"
+          },
+          {
+            "left": "summer",
+            "right": "mùa hè"
+          },
+          {
+            "left": "autumn",
+            "right": "mùa thu"
+          },
+          {
+            "left": "winter",
+            "right": "mùa đông"
+          },
+          {
+            "left": "warm",
+            "right": "ấm áp"
+          }
+        ],
+        "explanation": "Ôn lại bảng từ vựng ở Part 1."
+      },
+      {
+        "id": "anh5-u16-p5-ex7",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Điền từ vào câu:",
+        "sentences": [
+          "There are many flowers in {0}.",
+          "It is very hot in {0}.",
+          "The weather is {0} in autumn.",
+          "We wear warm coats in {0}."
+        ],
+        "blanks": [
+          "spring",
+          "summer",
+          "cool",
+          "winter"
+        ],
+        "explanation": "Đáp án: spring, summer, cool, winter."
+      },
+      {
+        "id": "anh5-u16-p5-ex8",
+        "type": "sa",
+        "question_text": "Viết từ tiếng Anh có nghĩa là “mát mẻ” (chữ cái đầu: c...):",
+        "correct": "cool",
+        "explanation": "Đáp án: “cool”."
+      }
+    ]
+  }
+}

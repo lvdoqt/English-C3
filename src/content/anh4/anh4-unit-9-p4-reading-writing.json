@@ -1,0 +1,87 @@
+{
+  "id": "anh4-unit-9-p4",
+  "name": "Part 4: Reading & Writing — Our sports day",
+  "content": {
+    "theory": {
+      "title": "Đọc & Viết — Unit 9: Our sports day",
+      "sections": [
+        {
+          "heading": "1. Reading — Sports day",
+          "content": "<div class='bg-amber-50 dark:bg-amber-900/20 border-l-4 border-amber-500 p-5 rounded-xl whitespace-pre-line leading-relaxed'>It is sports day at our school. The sun is bright and the playground is full of children. My friends play football and basketball. My sister plays table tennis. I run in the big race. I am not first, but I am happy because my team wins.</div>"
+        },
+        {
+          "heading": "2. Đề bài (Task) — Luyện viết",
+          "content": "<p>Write about sports day at your school. Say what sports you like and play.</p><p class='mt-2 font-semibold'>Độ dài gợi ý: 25–50 words.</p>"
+        },
+        {
+          "heading": "3. Bài mẫu tham khảo (Model answer)",
+          "content": "<p class='italic'>We have sports day in November. I like football and badminton. I play football with my team. My best friend runs in the race. We cheer for each other. Sports day is fun and exciting for everyone.</p>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 4, Unit 9</strong> (Our sports day). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Đọc bài và nghe đọc mẫu",
+    "exercises_heading": "Bài tập Đọc hiểu & Viết",
+    "practice": [
+      {
+        "id": "anh4-u9-p4-read1",
+        "type": "reading",
+        "title": "Sports day",
+        "text": "It is sports day at our school. The sun is bright and the playground is full of children. My friends play football and basketball. My sister plays table tennis. I run in the big race. I am not first, but I am happy because my team wins."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh4-u9-p4-ex1",
+        "type": "reading",
+        "question": "Read the text and answer the questions.",
+        "passage": "It is sports day at our school. The sun is bright and the playground is full of children. My friends play football and basketball. My sister plays table tennis. I run in the big race. I am not first, but I am happy because my team wins.",
+        "questions": [
+          {
+            "question": "Where is the sports day?",
+            "options": [
+              "At the park",
+              "At school",
+              "At home",
+              "In the gym"
+            ],
+            "correct": 1,
+            "explanation": "Ngày hội thể thao diễn ra ở trường."
+          },
+          {
+            "question": "What does the writer's sister play?",
+            "options": [
+              "Football",
+              "Basketball",
+              "Badminton",
+              "Table tennis"
+            ],
+            "correct": 3,
+            "explanation": "Chị gái chơi bóng bàn."
+          },
+          {
+            "question": "Why is the writer happy?",
+            "options": [
+              "He is first",
+              "His team wins",
+              "He plays football",
+              "It is sunny"
+            ],
+            "correct": 1,
+            "explanation": "Vì đội của bạn ấy thắng."
+          }
+        ]
+      },
+      {
+        "id": "anh4-u9-p4-ex2",
+        "type": "essay",
+        "question": "Write about sports day at your school. Say what sports you like and play. (25–50 words)",
+        "answer_guide": "Bài mẫu: We have sports day in November. I like football and badminton. I play football with my team. My best friend runs in the race. We cheer for each other. Sports day is fun and exciting for everyone.",
+        "explanation": "Tự đánh giá: đúng chủ đề, câu đủ chủ ngữ – động từ, dùng từ vựng của Unit, viết hoa đầu câu và có dấu chấm."
+      }
+    ]
+  }
+}

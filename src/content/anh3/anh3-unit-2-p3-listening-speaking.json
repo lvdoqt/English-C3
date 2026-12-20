@@ -1,0 +1,139 @@
+{
+  "id": "anh3-unit-2-p3",
+  "name": "Part 3: Listening & Speaking — Our names",
+  "content": {
+    "theory": {
+      "title": "Nghe & Nói — Unit 2: Our names",
+      "sections": [
+        {
+          "heading": "1. Dialogue — Hội thoại Unit 2",
+          "content": "<div class='bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl p-5 space-y-2'><p><strong class='text-sky-700 dark:text-sky-300'>Teacher:</strong> Hello! What&#x27;s your name?</p><p><strong class='text-sky-700 dark:text-sky-300'>Ben:</strong> My name&#x27;s Ben.</p><p><strong class='text-sky-700 dark:text-sky-300'>Teacher:</strong> How do you spell your name?</p><p><strong class='text-sky-700 dark:text-sky-300'>Ben:</strong> B-E-N.</p><p><strong class='text-sky-700 dark:text-sky-300'>Teacher:</strong> Nice to meet you, Ben.</p><p><strong class='text-sky-700 dark:text-sky-300'>Ben:</strong> Nice to meet you, too.</p></div>"
+        },
+        {
+          "heading": "2. Model Sentences — Câu mẫu luyện nói",
+          "content": "<ul class='list-disc pl-6 space-y-2 font-medium'><li>What&#x27;s your name? - My name&#x27;s Quan.</li><li>How do you spell your name? - L-A-N.</li><li>My name is Peter.</li><li>Can you spell your name?</li><li>Nice to meet you.</li></ul>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 3, Unit 2</strong> (Our names). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Nghe hội thoại & Chọn câu",
+    "exercises_heading": "Bài tập Nghe & Nói",
+    "practice": [
+      {
+        "id": "anh3-u2-p3-read1",
+        "type": "reading",
+        "title": "Dialogue — Our names",
+        "text": "Teacher: Hello! What's your name?\nBen: My name's Ben.\nTeacher: How do you spell your name?\nBen: B-E-N.\nTeacher: Nice to meet you, Ben.\nBen: Nice to meet you, too."
+      },
+      {
+        "id": "anh3-u2-p3-au1",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "My name's Ben.",
+        "options": [
+          "Yes, it is. That is the playground.",
+          "Wow! It's very big.",
+          "May I come in, Miss Hoa?",
+          "My name's Ben."
+        ],
+        "correct": 3,
+        "explanation": "Câu vừa nghe: “My name's Ben.”."
+      },
+      {
+        "id": "anh3-u2-p3-au3",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "B-E-N.",
+        "options": [
+          "May I come in, Miss Hoa?",
+          "B-E-N.",
+          "Yes, you can. Sit down, please.",
+          "Thank you."
+        ],
+        "correct": 1,
+        "explanation": "Câu vừa nghe: “B-E-N.”."
+      },
+      {
+        "id": "anh3-u2-p3-au5",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "Nice to meet you, too.",
+        "options": [
+          "Thank you.",
+          "Open your book, Ben.",
+          "OK, Miss Hoa.",
+          "Nice to meet you, too."
+        ],
+        "correct": 3,
+        "explanation": "Câu vừa nghe: “Nice to meet you, too.”."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh3-u2-p3-ex1",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "Yes, you can. Sit down, please.",
+          "Thank you.",
+          "Open your book, Ben.",
+          "My name's Ben."
+        ],
+        "correct": 3,
+        "explanation": "Câu “My name's Ben.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh3-u2-p3-ex2",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "B-E-N.",
+          "Thank you.",
+          "Open your book, Ben.",
+          "OK, Miss Hoa."
+        ],
+        "correct": 0,
+        "explanation": "Câu “B-E-N.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh3-u2-p3-ex3",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "Open your book, Ben.",
+          "Nice to meet you, too.",
+          "OK, Miss Hoa.",
+          "Everyone, be quiet, please."
+        ],
+        "correct": 1,
+        "explanation": "Câu “Nice to meet you, too.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh3-u2-p3-ex4",
+        "type": "msq",
+        "question_text": "Chọn Đúng/Sai: câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "Hello! What's your name?",
+          "Do you have a pencil?",
+          "How do you spell your name?",
+          "Yes, I do. Here you are."
+        ],
+        "correct": [
+          0,
+          2
+        ],
+        "explanation": "Đúng: “Hello! What's your name?”, “How do you spell your name?”. Hai câu còn lại thuộc Unit khác."
+      },
+      {
+        "id": "anh3-u2-p3-ex5",
+        "type": "sa",
+        "question_text": "Viết từ tiếng Anh có nghĩa là “tên” (chữ cái đầu: n...):",
+        "correct": "name",
+        "explanation": "Đáp án: “name”."
+      }
+    ]
+  }
+}

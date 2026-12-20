@@ -2,7 +2,7 @@ import * as fs from 'fs';
 import * as path from 'path';
 import { getAllLessons, type Exercise } from './lessons';
 
-export type ExamCategory = 'thpt' | 'vao-10' | 'review-45' | 'quick-15';
+export type ExamCategory = 'thpt' | 'vao-10' | 'primary' | 'review-45' | 'quick-15';
 
 export interface ExamQuestion {
   id: string;

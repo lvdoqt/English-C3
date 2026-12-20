@@ -1,0 +1,175 @@
+{
+  "id": "anh5-unit-12-p2",
+  "name": "Part 2: Grammar & Sentence Patterns — Our Tet holiday",
+  "content": {
+    "theory": {
+      "title": "Mẫu câu & Ngữ pháp — Unit 12: Our Tet holiday",
+      "sections": [
+        {
+          "heading": "1. Mẫu câu & Ngữ pháp trọng tâm — Unit 12",
+          "content": "<div class='grid grid-cols-1 md:grid-cols-2 gap-4'><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200'>Lesson 1: What did you do at Tet? – I [past verb].</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Hỏi và kể việc đã làm dịp Tết.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>I decorated the house.</em></p></div><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200'>Lesson 2: Did you [verb] at Tet? – Yes, I did. / No, I didn&#x27;t.</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Hỏi có/không về việc đã làm.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>Did you watch fireworks? Yes, I did.</em></p></div></div>"
+        },
+        {
+          "heading": "2. Câu ví dụ theo từ vựng",
+          "content": "<ul class='list-disc pl-6 space-y-2'><li>I got lucky money from my aunt. <span class='text-xs text-gray-500'>(Tớ nhận được tiền lì xì từ dì.)</span></li><li>We decorated the house with flowers. <span class='text-xs text-gray-500'>(Chúng tớ đã trang trí nhà bằng hoa.)</span></li><li>The firework show was amazing. <span class='text-xs text-gray-500'>(Màn pháo hoa thật tuyệt vời.)</span></li><li>We made sticky rice cakes with Grandpa. <span class='text-xs text-gray-500'>(Chúng tớ đã gói bánh chưng cùng ông.)</span></li><li>Many people celebrate Tet at home. <span class='text-xs text-gray-500'>(Nhiều người đón Tết ở nhà.)</span></li><li>I made a wish for good health. <span class='text-xs text-gray-500'>(Tớ đã ước mong có sức khỏe tốt.)</span></li></ul>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 5, Unit 12</strong> (Our Tet holiday). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Ghép câu & Điền từ",
+    "exercises_heading": "Bài tập Mẫu câu & Ngữ pháp",
+    "practice": [
+      {
+        "id": "anh5-u12-p2-m1",
+        "type": "matching",
+        "question": "Ghép câu tiếng Anh với tình huống sử dụng:",
+        "pairs": [
+          {
+            "left": "I decorated the house.",
+            "right": "Hỏi và kể việc đã làm dịp Tết."
+          },
+          {
+            "left": "Did you watch fireworks? Yes, I did.",
+            "right": "Hỏi có/không về việc đã làm."
+          }
+        ],
+        "explanation": "Mỗi mẫu câu dùng trong một tình huống giao tiếp riêng."
+      },
+      {
+        "id": "anh5-u12-p2-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Chọn từ điền vào chỗ trống:",
+        "sentences": [
+          "Children get {0} from their grandparents at Tet.",
+          "We {0} the living room with flowers and lanterns.",
+          "The sky was bright with colourful {0}.",
+          "My family will {0} Tet at home."
+        ],
+        "blanks": [
+          "lucky money",
+          "decorate",
+          "firework",
+          "celebrate"
+        ],
+        "explanation": "Đáp án: lucky money, decorate, firework, celebrate."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh5-u12-p2-ex1",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “I got ______ from my aunt.” (Tớ nhận được tiền lì xì từ dì.)",
+        "options": [
+          "surf the Internet",
+          "lucky money",
+          "go camping",
+          "do puzzles"
+        ],
+        "correct": 1,
+        "explanation": "Câu hoàn chỉnh: I got lucky money from my aunt."
+      },
+      {
+        "id": "anh5-u12-p2-ex2",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “We ______d the house with flowers.” (Chúng tớ đã trang trí nhà bằng hoa.)",
+        "options": [
+          "go camping",
+          "do puzzles",
+          "decorate",
+          "often"
+        ],
+        "correct": 2,
+        "explanation": "Câu hoàn chỉnh: We decorated the house with flowers."
+      },
+      {
+        "id": "anh5-u12-p2-ex3",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “The ______ show was amazing.” (Màn pháo hoa thật tuyệt vời.)",
+        "options": [
+          "do puzzles",
+          "often",
+          "usually",
+          "firework"
+        ],
+        "correct": 3,
+        "explanation": "Câu hoàn chỉnh: The firework show was amazing."
+      },
+      {
+        "id": "anh5-u12-p2-ex4",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “We made ______s with Grandpa.” (Chúng tớ đã gói bánh chưng cùng ông.)",
+        "options": [
+          "sticky rice cake",
+          "often",
+          "usually",
+          "once a week"
+        ],
+        "correct": 0,
+        "explanation": "Câu hoàn chỉnh: We made sticky rice cakes with Grandpa."
+      },
+      {
+        "id": "anh5-u12-p2-ex5",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “Many people ______ Tet at home.” (Nhiều người đón Tết ở nhà.)",
+        "options": [
+          "usually",
+          "celebrate",
+          "once a week",
+          "pilot"
+        ],
+        "correct": 1,
+        "explanation": "Câu hoàn chỉnh: Many people celebrate Tet at home."
+      },
+      {
+        "id": "anh5-u12-p2-ex6",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “I made a ______ for good health.” (Tớ đã ước mong có sức khỏe tốt.)",
+        "options": [
+          "once a week",
+          "pilot",
+          "wish",
+          "architect"
+        ],
+        "correct": 2,
+        "explanation": "Câu hoàn chỉnh: I made a wish for good health."
+      },
+      {
+        "id": "anh5-u12-p2-ex7",
+        "type": "mcq",
+        "question": "Câu “I decorated the house.” dùng khi nào?",
+        "options": [
+          "Hỏi bạn đến từ đâu.",
+          "Hỏi và kể việc đã làm dịp Tết.",
+          "Hỏi và trả lời nơi bạn sống.",
+          "Hỏi và miêu tả nơi ở."
+        ],
+        "correct": 1,
+        "explanation": "“What did you do at Tet? – I [past verb].”: Hỏi và kể việc đã làm dịp Tết."
+      },
+      {
+        "id": "anh5-u12-p2-ex8",
+        "type": "mcq",
+        "question": "Câu “Did you watch fireworks? Yes, I did.” dùng khi nào?",
+        "options": [
+          "Hỏi và trả lời nơi bạn sống.",
+          "Hỏi và miêu tả nơi ở.",
+          "Hỏi có/không về việc đã làm.",
+          "Hỏi và trả lời về quốc tịch."
+        ],
+        "correct": 2,
+        "explanation": "“Did you [verb] at Tet? – Yes, I did. / No, I didn't.”: Hỏi có/không về việc đã làm."
+      },
+      {
+        "id": "anh5-u12-p2-ex9",
+        "type": "sa",
+        "question_text": "Điền một từ còn thiếu: “Children get ______ from their grandparents at Tet.”",
+        "correct": "lucky money",
+        "explanation": "Đáp án đúng là “lucky money”."
+      }
+    ]
+  }
+}

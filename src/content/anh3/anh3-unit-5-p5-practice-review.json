@@ -1,0 +1,199 @@
+{
+  "id": "anh3-unit-5-p5",
+  "name": "Part 5: Practice & Review — My hobbies",
+  "content": {
+    "theory": {
+      "title": "Ôn tập & Tự kiểm tra — Unit 5: My hobbies",
+      "sections": [
+        {
+          "heading": "1. Tóm tắt Unit 5: My hobbies",
+          "content": "<p class='font-bold'>Từ vựng:</p><ul class='list-disc pl-6 space-y-1'><li><strong>hobby</strong> /ˈhɒbi/ — sở thích</li><li><strong>swim</strong> /swɪm/ — bơi</li><li><strong>draw</strong> /drɔː/ — vẽ</li><li><strong>sing</strong> /sɪŋ/ — hát</li><li><strong>dance</strong> /dɑːns/ — nhảy, múa</li><li><strong>cook</strong> /kʊk/ — nấu ăn</li></ul><p class='font-bold mt-3'>Mẫu câu:</p><ul class='list-disc pl-6 space-y-1'><li><strong>What&#x27;s your hobby? - I like [verb-ing].</strong> → <em>What&#x27;s your hobby? - I like swimming.</em> (Hỏi và nói sở thích.)</li><li><strong>Do you like [verb-ing]? - Yes, I do. / No, I don&#x27;t.</strong> → <em>Do you like singing? - Yes, I do.</em> (Hỏi bạn có thích hoạt động nào không.)</li></ul>"
+        },
+        {
+          "heading": "2. Cách tự ôn tập hiệu quả",
+          "content": "<ol class='list-decimal pl-6 space-y-2'><li>Đọc to từ vựng và mẫu câu 2 lần, che nghĩa tiếng Việt để tự kiểm tra.</li><li>Lưu 3 từ khó vào Sổ từ SRS bằng nút ★ và ôn lại ngày hôm sau.</li><li>Nói 2–3 câu về chủ đề Unit với người thân.</li></ol>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 3, Unit 5</strong> (My hobbies). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Ghép từ & Điền từ",
+    "exercises_heading": "Kiểm tra cuối Unit",
+    "practice": [
+      {
+        "id": "anh3-u5-p5-m1",
+        "type": "matching",
+        "question": "Ghép nhanh từ với nghĩa:",
+        "pairs": [
+          {
+            "left": "hobby",
+            "right": "sở thích"
+          },
+          {
+            "left": "swim",
+            "right": "bơi"
+          },
+          {
+            "left": "draw",
+            "right": "vẽ"
+          },
+          {
+            "left": "sing",
+            "right": "hát"
+          },
+          {
+            "left": "dance",
+            "right": "nhảy, múa"
+          },
+          {
+            "left": "cook",
+            "right": "nấu ăn"
+          }
+        ],
+        "explanation": "Ôn lại các cặp ghép sai ở Part 1."
+      },
+      {
+        "id": "anh3-u5-p5-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Điền từ thích hợp:",
+        "sentences": [
+          "Singing is my {0}.",
+          "I like to {0} in the pool.",
+          "Let's {0} a picture.",
+          "My dad can {0} noodles."
+        ],
+        "blanks": [
+          "hobby",
+          "swim",
+          "draw",
+          "cook"
+        ],
+        "explanation": "Đáp án: hobby, swim, draw, cook."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh3-u5-p5-ex1",
+        "type": "mcq",
+        "question": "Từ tiếng Anh nào có nghĩa là “sở thích”?",
+        "options": [
+          "cook",
+          "school",
+          "library",
+          "hobby"
+        ],
+        "correct": 3,
+        "explanation": "“sở thích” là “hobby”."
+      },
+      {
+        "id": "anh3-u5-p5-ex2",
+        "type": "mcq",
+        "question": "Từ “swim” có nghĩa là gì?",
+        "options": [
+          "bơi",
+          "nấu ăn",
+          "trường học",
+          "thư viện"
+        ],
+        "correct": 0,
+        "explanation": "swim: bơi."
+      },
+      {
+        "id": "anh3-u5-p5-ex3",
+        "type": "mcq",
+        "question": "Từ tiếng Anh nào có nghĩa là “vẽ”?",
+        "options": [
+          "library",
+          "draw",
+          "gym",
+          "playground"
+        ],
+        "correct": 1,
+        "explanation": "“vẽ” là “draw”."
+      },
+      {
+        "id": "anh3-u5-p5-ex4",
+        "type": "mcq",
+        "question": "Từ “sing” có nghĩa là gì?",
+        "options": [
+          "thư viện",
+          "phòng thể dục",
+          "hát",
+          "sân chơi"
+        ],
+        "correct": 2,
+        "explanation": "sing: hát."
+      },
+      {
+        "id": "anh3-u5-p5-ex5",
+        "type": "mcq",
+        "question": "Điền từ đúng: “She likes to ______.”",
+        "options": [
+          "open",
+          "dance",
+          "close",
+          "come in"
+        ],
+        "correct": 1,
+        "explanation": "Câu đầy đủ: She likes to dance."
+      },
+      {
+        "id": "anh3-u5-p5-ex6",
+        "type": "matching",
+        "question": "Nối từ với nghĩa đúng:",
+        "pairs": [
+          {
+            "left": "hobby",
+            "right": "sở thích"
+          },
+          {
+            "left": "swim",
+            "right": "bơi"
+          },
+          {
+            "left": "draw",
+            "right": "vẽ"
+          },
+          {
+            "left": "sing",
+            "right": "hát"
+          },
+          {
+            "left": "dance",
+            "right": "nhảy, múa"
+          }
+        ],
+        "explanation": "Ôn lại bảng từ vựng ở Part 1."
+      },
+      {
+        "id": "anh3-u5-p5-ex7",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Điền từ vào câu:",
+        "sentences": [
+          "Singing is my {0}.",
+          "I like to {0} in the pool.",
+          "Let's {0} a picture.",
+          "My dad can {0} noodles."
+        ],
+        "blanks": [
+          "hobby",
+          "swim",
+          "draw",
+          "cook"
+        ],
+        "explanation": "Đáp án: hobby, swim, draw, cook."
+      },
+      {
+        "id": "anh3-u5-p5-ex8",
+        "type": "sa",
+        "question_text": "Viết từ tiếng Anh có nghĩa là “nấu ăn” (chữ cái đầu: c...):",
+        "correct": "cook",
+        "explanation": "Đáp án: “cook”."
+      }
+    ]
+  }
+}

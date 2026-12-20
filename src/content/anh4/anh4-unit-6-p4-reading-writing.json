@@ -1,0 +1,87 @@
+{
+  "id": "anh4-unit-6-p4",
+  "name": "Part 4: Reading & Writing — Our school facilities",
+  "content": {
+    "theory": {
+      "title": "Đọc & Viết — Unit 6: Our school facilities",
+      "sections": [
+        {
+          "heading": "1. Reading — My school",
+          "content": "<div class='bg-amber-50 dark:bg-amber-900/20 border-l-4 border-amber-500 p-5 rounded-xl whitespace-pre-line leading-relaxed'>My school is new and big. There is a library with many story books. There are two computer rooms and one music room. There is also a large playground with green trees. I love the music room because we sing there every Thursday.</div>"
+        },
+        {
+          "heading": "2. Đề bài (Task) — Luyện viết",
+          "content": "<p>Write about your school. Say what rooms and places there are.</p><p class='mt-2 font-semibold'>Độ dài gợi ý: 25–50 words.</p>"
+        },
+        {
+          "heading": "3. Bài mẫu tham khảo (Model answer)",
+          "content": "<p class='italic'>My school is big and beautiful. There is a library and a music room. There are two computer rooms. There is a large playground too. I like the library because I can read many interesting books there.</p>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 4, Unit 6</strong> (Our school facilities). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Đọc bài và nghe đọc mẫu",
+    "exercises_heading": "Bài tập Đọc hiểu & Viết",
+    "practice": [
+      {
+        "id": "anh4-u6-p4-read1",
+        "type": "reading",
+        "title": "My school",
+        "text": "My school is new and big. There is a library with many story books. There are two computer rooms and one music room. There is also a large playground with green trees. I love the music room because we sing there every Thursday."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh4-u6-p4-ex1",
+        "type": "reading",
+        "question": "Read the text and answer the questions.",
+        "passage": "My school is new and big. There is a library with many story books. There are two computer rooms and one music room. There is also a large playground with green trees. I love the music room because we sing there every Thursday.",
+        "questions": [
+          {
+            "question": "What is in the library?",
+            "options": [
+              "Computers",
+              "Story books",
+              "Trees",
+              "Pianos"
+            ],
+            "correct": 1,
+            "explanation": "Thư viện có nhiều sách truyện."
+          },
+          {
+            "question": "How many computer rooms are there?",
+            "options": [
+              "One",
+              "Two",
+              "Three",
+              "Four"
+            ],
+            "correct": 1,
+            "explanation": "Có hai phòng máy tính."
+          },
+          {
+            "question": "Why does the writer love the music room?",
+            "options": [
+              "It is new",
+              "It is big",
+              "They eat there",
+              "They sing there"
+            ],
+            "correct": 3,
+            "explanation": "Vì các bạn hát ở đó vào mỗi thứ Năm."
+          }
+        ]
+      },
+      {
+        "id": "anh4-u6-p4-ex2",
+        "type": "essay",
+        "question": "Write about your school. Say what rooms and places there are. (25–50 words)",
+        "answer_guide": "Bài mẫu: My school is big and beautiful. There is a library and a music room. There are two computer rooms. There is a large playground too. I like the library because I can read many interesting books there.",
+        "explanation": "Tự đánh giá: đúng chủ đề, câu đủ chủ ngữ – động từ, dùng từ vựng của Unit, viết hoa đầu câu và có dấu chấm."
+      }
+    ]
+  }
+}

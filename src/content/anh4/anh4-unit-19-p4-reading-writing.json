@@ -1,0 +1,87 @@
+{
+  "id": "anh4-unit-19-p4",
+  "name": "Part 4: Reading & Writing — The animal world",
+  "content": {
+    "theory": {
+      "title": "Đọc & Viết — Unit 19: The animal world",
+      "sections": [
+        {
+          "heading": "1. Reading — At the zoo",
+          "content": "<div class='bg-amber-50 dark:bg-amber-900/20 border-l-4 border-amber-500 p-5 rounded-xl whitespace-pre-line leading-relaxed'>Yesterday we visited the zoo. We saw a tall giraffe eating leaves from a tree. A monkey jumped from branch to branch. The crocodile slept near the water and did not move. My favourite animal was the tiger because it is strong and beautiful.</div>"
+        },
+        {
+          "heading": "2. Đề bài (Task) — Luyện viết",
+          "content": "<p>Write about your favourite animal. Say what it looks like and what it can do.</p><p class='mt-2 font-semibold'>Độ dài gợi ý: 25–50 words.</p>"
+        },
+        {
+          "heading": "3. Bài mẫu tham khảo (Model answer)",
+          "content": "<p class='italic'>My favourite animal is the dolphin. It is grey and very clever. It lives in the sea. It can swim fast and jump high. Dolphins can&#x27;t walk. I like dolphins because they are friendly and fun.</p>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 4, Unit 19</strong> (The animal world). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Đọc bài và nghe đọc mẫu",
+    "exercises_heading": "Bài tập Đọc hiểu & Viết",
+    "practice": [
+      {
+        "id": "anh4-u19-p4-read1",
+        "type": "reading",
+        "title": "At the zoo",
+        "text": "Yesterday we visited the zoo. We saw a tall giraffe eating leaves from a tree. A monkey jumped from branch to branch. The crocodile slept near the water and did not move. My favourite animal was the tiger because it is strong and beautiful."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh4-u19-p4-ex1",
+        "type": "reading",
+        "question": "Read the text and answer the questions.",
+        "passage": "Yesterday we visited the zoo. We saw a tall giraffe eating leaves from a tree. A monkey jumped from branch to branch. The crocodile slept near the water and did not move. My favourite animal was the tiger because it is strong and beautiful.",
+        "questions": [
+          {
+            "question": "What was the giraffe eating?",
+            "options": [
+              "Bananas",
+              "Leaves",
+              "Fish",
+              "Grass"
+            ],
+            "correct": 1,
+            "explanation": "Hươu cao cổ ăn lá cây."
+          },
+          {
+            "question": "Where did the crocodile sleep?",
+            "options": [
+              "In a tree",
+              "In a cave",
+              "Near the water",
+              "In a house"
+            ],
+            "correct": 2,
+            "explanation": "Cá sấu ngủ gần mặt nước."
+          },
+          {
+            "question": "What was the writer's favourite animal?",
+            "options": [
+              "The monkey",
+              "The giraffe",
+              "The crocodile",
+              "The tiger"
+            ],
+            "correct": 3,
+            "explanation": "Bạn ấy thích nhất con hổ."
+          }
+        ]
+      },
+      {
+        "id": "anh4-u19-p4-ex2",
+        "type": "essay",
+        "question": "Write about your favourite animal. Say what it looks like and what it can do. (25–50 words)",
+        "answer_guide": "Bài mẫu: My favourite animal is the dolphin. It is grey and very clever. It lives in the sea. It can swim fast and jump high. Dolphins can't walk. I like dolphins because they are friendly and fun.",
+        "explanation": "Tự đánh giá: đúng chủ đề, câu đủ chủ ngữ – động từ, dùng từ vựng của Unit, viết hoa đầu câu và có dấu chấm."
+      }
+    ]
+  }
+}

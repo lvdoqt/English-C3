@@ -1,0 +1,175 @@
+{
+  "id": "anh3-unit-10-p2",
+  "name": "Part 2: Grammar & Sentence Patterns — Break time activities",
+  "content": {
+    "theory": {
+      "title": "Mẫu câu & Ngữ pháp — Unit 10: Break time activities",
+      "sections": [
+        {
+          "heading": "1. Mẫu câu & Ngữ pháp trọng tâm — Unit 10",
+          "content": "<div class='grid grid-cols-1 md:grid-cols-2 gap-4'><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200'>Lesson 1: What do you do at break time? - I play [game].</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Hỏi và nói hoạt động giờ ra chơi.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>What do you do at break time? - I play chess.</em></p></div><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200'>Lesson 2: Let&#x27;s play [game]. - OK, let&#x27;s go.</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Rủ bạn cùng chơi.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>Let&#x27;s play badminton. - OK, let&#x27;s go.</em></p></div></div>"
+        },
+        {
+          "heading": "2. Câu ví dụ theo từ vựng",
+          "content": "<ul class='list-disc pl-6 space-y-2'><li>We play football at break time. <span class='text-xs text-gray-500'>(Chúng mình chơi bóng đá giờ ra chơi.)</span></li><li>He likes basketball. <span class='text-xs text-gray-500'>(Cậu ấy thích bóng rổ.)</span></li><li>I play chess with Nam. <span class='text-xs text-gray-500'>(Mình chơi cờ vua với Nam.)</span></li><li>She likes skipping. <span class='text-xs text-gray-500'>(Cô ấy thích nhảy dây.)</span></li><li>Let&#x27;s play badminton. <span class='text-xs text-gray-500'>(Chúng mình chơi cầu lông nhé.)</span></li><li>We play hide-and-seek. <span class='text-xs text-gray-500'>(Chúng mình chơi trốn tìm.)</span></li></ul>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 3, Unit 10</strong> (Break time activities). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Ghép câu & Điền từ",
+    "exercises_heading": "Bài tập Mẫu câu & Ngữ pháp",
+    "practice": [
+      {
+        "id": "anh3-u10-p2-m1",
+        "type": "matching",
+        "question": "Ghép câu tiếng Anh với tình huống sử dụng:",
+        "pairs": [
+          {
+            "left": "What do you do at break time? - I play chess.",
+            "right": "Hỏi và nói hoạt động giờ ra chơi."
+          },
+          {
+            "left": "Let's play badminton. - OK, let's go.",
+            "right": "Rủ bạn cùng chơi."
+          }
+        ],
+        "explanation": "Mỗi mẫu câu dùng trong một tình huống giao tiếp riêng."
+      },
+      {
+        "id": "anh3-u10-p2-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Chọn từ điền vào chỗ trống:",
+        "sentences": [
+          "We play {0} on the grass.",
+          "I play {0} with my brother.",
+          "She likes {0} with a rope.",
+          "Let's play {0}. I hide first."
+        ],
+        "blanks": [
+          "football",
+          "chess",
+          "skipping",
+          "hide-and-seek"
+        ],
+        "explanation": "Đáp án: football, chess, skipping, hide-and-seek."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh3-u10-p2-ex1",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “We play ______ at break time.” (Chúng mình chơi bóng đá giờ ra chơi.)",
+        "options": [
+          "cycle",
+          "elephant",
+          "monkey",
+          "football"
+        ],
+        "correct": 3,
+        "explanation": "Câu hoàn chỉnh: We play football at break time."
+      },
+      {
+        "id": "anh3-u10-p2-ex2",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “He likes ______.” (Cậu ấy thích bóng rổ.)",
+        "options": [
+          "basketball",
+          "elephant",
+          "monkey",
+          "tiger"
+        ],
+        "correct": 0,
+        "explanation": "Câu hoàn chỉnh: He likes basketball."
+      },
+      {
+        "id": "anh3-u10-p2-ex3",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “I play ______ with Nam.” (Mình chơi cờ vua với Nam.)",
+        "options": [
+          "monkey",
+          "chess",
+          "tiger",
+          "zebra"
+        ],
+        "correct": 1,
+        "explanation": "Câu hoàn chỉnh: I play chess with Nam."
+      },
+      {
+        "id": "anh3-u10-p2-ex4",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “She likes ______.” (Cô ấy thích nhảy dây.)",
+        "options": [
+          "tiger",
+          "zebra",
+          "skipping",
+          "giraffe"
+        ],
+        "correct": 2,
+        "explanation": "Câu hoàn chỉnh: She likes skipping."
+      },
+      {
+        "id": "anh3-u10-p2-ex5",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “Let's play ______.” (Chúng mình chơi cầu lông nhé.)",
+        "options": [
+          "zebra",
+          "giraffe",
+          "crocodile",
+          "badminton"
+        ],
+        "correct": 3,
+        "explanation": "Câu hoàn chỉnh: Let's play badminton."
+      },
+      {
+        "id": "anh3-u10-p2-ex6",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “We play ______.” (Chúng mình chơi trốn tìm.)",
+        "options": [
+          "hide-and-seek",
+          "giraffe",
+          "crocodile",
+          "hello"
+        ],
+        "correct": 0,
+        "explanation": "Câu hoàn chỉnh: We play hide-and-seek."
+      },
+      {
+        "id": "anh3-u10-p2-ex7",
+        "type": "mcq",
+        "question": "Câu “What do you do at break time? - I play chess.” dùng khi nào?",
+        "options": [
+          "Hỏi và trả lời đây là đồ vật gì.",
+          "Hỏi bạn có đồ vật nào không.",
+          "Hỏi và nói màu sắc của một vật.",
+          "Hỏi và nói hoạt động giờ ra chơi."
+        ],
+        "correct": 3,
+        "explanation": "“What do you do at break time? - I play [game].”: Hỏi và nói hoạt động giờ ra chơi."
+      },
+      {
+        "id": "anh3-u10-p2-ex8",
+        "type": "mcq",
+        "question": "Câu “Let's play badminton. - OK, let's go.” dùng khi nào?",
+        "options": [
+          "Rủ bạn cùng chơi.",
+          "Hỏi bạn có đồ vật nào không.",
+          "Hỏi và nói màu sắc của một vật.",
+          "Hỏi màu của đồ vật của bạn."
+        ],
+        "correct": 0,
+        "explanation": "“Let's play [game]. - OK, let's go.”: Rủ bạn cùng chơi."
+      },
+      {
+        "id": "anh3-u10-p2-ex9",
+        "type": "sa",
+        "question_text": "Điền một từ còn thiếu: “We play ______ on the grass.”",
+        "correct": "football",
+        "explanation": "Đáp án đúng là “football”."
+      }
+    ]
+  }
+}

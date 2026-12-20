@@ -102,8 +102,9 @@ function stripHtmlForText(html: string): string {
     .replace(/&lt;/g, '<')
     .replace(/&gt;/g, '>')
     .replace(/&quot;/g, '"')
-    .replace(/&#39;|&apos;/g, "'")
+    .replace(/&#x27;|&#39;|&apos;/gi, "'")
     .replace(/&nbsp;/g, ' ')
+    .replace(/&#(\d+);/g, (_, num) => String.fromCharCode(parseInt(num, 10)))
     .replace(/[ \t]+/g, ' ')
     .trim();
 }
@@ -111,16 +112,28 @@ function stripHtmlForText(html: string): string {
 let speakingSentences: string[] = [];
 if (isSpeakingLesson && subLesson.content?.theory?.sections) {
   const sections = subLesson.content.theory.sections;
-  const preferred = sections.filter(s => /model|mẫu|sample|dialogue|everyday|hội thoại|ví dụ/i.test(s.heading));
-  const pool = preferred.length > 0 ? preferred : sections.filter(s => !/nguồn|đánh giá|rubric/i.test(s.heading));
+  const preferredStrict = sections.filter(s => /model|sample|dialogue|everyday|hội thoại/i.test(s.heading));
+  const preferredLoose = sections.filter(s => /mẫu|ví dụ/i.test(s.heading));
+  const pool = preferredStrict.length > 0
+    ? preferredStrict
+    : preferredLoose.length > 0
+      ? preferredLoose
+      : sections.filter(s => !/nguồn|đánh giá|rubric/i.test(s.heading));
   const candidates: string[] = [];
   const minSpeakLen = currentGradeNum > 0 && currentGradeNum <= 5 ? 8 : 18;
   for (const sec of pool) {
     const plain = stripHtmlForText(sec.content);
     for (const part of plain.split(/(?<=[.!?])\s+|\n+/)) {
       const s = part.replace(/^[A-Za-z]+:\s*/, '').trim();
-      // Keep clean English model sentences (avoid Vietnamese-heavy instruction lines)
-      if (s.length >= minSpeakLen && s.length <= 160 && /[a-zA-Z]/.test(s) && !/[ăâđêôơưàáảãạằắẳẵặầấẩẫậèéẻẽẹềếểễệìíỉĩịòóỏõọồốổỗộờớởỡợùúủũụừứửữựỳýỷỹỵ]/i.test(s)) {
+      // Keep clean English model sentences (exclude placeholders like [name], Vietnamese text, or rubric lines)
+      if (
+        s.length >= minSpeakLen &&
+        s.length <= 160 &&
+        !/\[[^\]]+\]/.test(s) &&
+        !/^[A-Z][a-z]+\s+sentences?$/i.test(s) &&
+        /[a-zA-Z]/.test(s) &&
+        !/[ăâđêôơưàáảãạằắẳẵặầấẩẫậèéẻẽẹềếểễệìíỉĩịòóỏõọồốổỗộờớởỡợùúủũụừứửữựỳýỷỹỵ]/i.test(s)
+      ) {
         candidates.push(s);
       }
     }

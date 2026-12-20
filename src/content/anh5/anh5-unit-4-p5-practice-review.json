@@ -1,0 +1,199 @@
+{
+  "id": "anh5-unit-4-p5",
+  "name": "Part 5: Practice & Review — Our free-time activities",
+  "content": {
+    "theory": {
+      "title": "Ôn tập & Tự kiểm tra — Unit 4: Our free-time activities",
+      "sections": [
+        {
+          "heading": "1. Tóm tắt Unit 4: Our free-time activities",
+          "content": "<p class='font-bold'>Từ vựng:</p><ul class='list-disc pl-6 space-y-1'><li><strong>surf the Internet</strong> /sɜːf ði ˈɪntənet/ — lướt mạng</li><li><strong>go camping</strong> /ɡəʊ ˈkæmpɪŋ/ — đi cắm trại</li><li><strong>do puzzles</strong> /duː ˈpʌzlz/ — chơi xếp hình/giải đố</li><li><strong>often</strong> /ˈɒfn/ — thường xuyên</li><li><strong>usually</strong> /ˈjuːʒuəli/ — thường thường</li><li><strong>once a week</strong> /wʌns ə wiːk/ — một lần một tuần</li></ul><p class='font-bold mt-3'>Mẫu câu:</p><ul class='list-disc pl-6 space-y-1'><li><strong>What do you do in your free time? – I [activity].</strong> → <em>I usually watch cartoons.</em> (Hỏi về hoạt động lúc rảnh.)</li><li><strong>How often do you [activity]? – [frequency].</strong> → <em>How often do you go camping? Twice a year.</em> (Hỏi mức độ thường xuyên.)</li></ul>"
+        },
+        {
+          "heading": "2. Cách tự ôn tập hiệu quả",
+          "content": "<ol class='list-decimal pl-6 space-y-2'><li>Đọc to từ vựng và mẫu câu 2 lần, che nghĩa tiếng Việt để tự kiểm tra.</li><li>Lưu 3 từ khó vào Sổ từ SRS bằng nút ★ và ôn lại ngày hôm sau.</li><li>Nói 2–3 câu về chủ đề Unit với người thân.</li></ol>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 5, Unit 4</strong> (Our free-time activities). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Ghép từ & Điền từ",
+    "exercises_heading": "Kiểm tra cuối Unit",
+    "practice": [
+      {
+        "id": "anh5-u4-p5-m1",
+        "type": "matching",
+        "question": "Ghép nhanh từ với nghĩa:",
+        "pairs": [
+          {
+            "left": "surf the Internet",
+            "right": "lướt mạng"
+          },
+          {
+            "left": "go camping",
+            "right": "đi cắm trại"
+          },
+          {
+            "left": "do puzzles",
+            "right": "chơi xếp hình/giải đố"
+          },
+          {
+            "left": "often",
+            "right": "thường xuyên"
+          },
+          {
+            "left": "usually",
+            "right": "thường thường"
+          },
+          {
+            "left": "once a week",
+            "right": "một lần một tuần"
+          }
+        ],
+        "explanation": "Ôn lại các cặp ghép sai ở Part 1."
+      },
+      {
+        "id": "anh5-u4-p5-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Điền từ thích hợp:",
+        "sentences": [
+          "I {0} cycle to school, almost every day.",
+          "I visit my grandma {0}, always on Sunday.",
+          "My friends and I like to {0} on rainy days.",
+          "Nam wants to find a map online, so he will {0}."
+        ],
+        "blanks": [
+          "usually",
+          "once a week",
+          "do puzzles",
+          "surf the Internet"
+        ],
+        "explanation": "Đáp án: usually, once a week, do puzzles, surf the Internet."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh5-u4-p5-ex1",
+        "type": "mcq",
+        "question": "Từ tiếng Anh nào có nghĩa là “lướt mạng”?",
+        "options": [
+          "hometown",
+          "nickname",
+          "surf the Internet",
+          "favourite"
+        ],
+        "correct": 2,
+        "explanation": "“lướt mạng” là “surf the Internet”."
+      },
+      {
+        "id": "anh5-u4-p5-ex2",
+        "type": "mcq",
+        "question": "Từ “go camping” có nghĩa là gì?",
+        "options": [
+          "địa chỉ",
+          "quê hương",
+          "biệt danh",
+          "đi cắm trại"
+        ],
+        "correct": 3,
+        "explanation": "go camping: đi cắm trại."
+      },
+      {
+        "id": "anh5-u4-p5-ex3",
+        "type": "mcq",
+        "question": "Từ tiếng Anh nào có nghĩa là “chơi xếp hình/giải đố”?",
+        "options": [
+          "do puzzles",
+          "favourite",
+          "neighbour",
+          "apartment"
+        ],
+        "correct": 0,
+        "explanation": "“chơi xếp hình/giải đố” là “do puzzles”."
+      },
+      {
+        "id": "anh5-u4-p5-ex4",
+        "type": "mcq",
+        "question": "Từ “often” có nghĩa là gì?",
+        "options": [
+          "biệt danh",
+          "thường xuyên",
+          "yêu thích nhất",
+          "hàng xóm"
+        ],
+        "correct": 1,
+        "explanation": "often: thường xuyên."
+      },
+      {
+        "id": "anh5-u4-p5-ex5",
+        "type": "mcq",
+        "question": "Điền từ đúng: “She ______ reads at night.”",
+        "options": [
+          "usually",
+          "balcony",
+          "beautiful",
+          "peaceful"
+        ],
+        "correct": 0,
+        "explanation": "Câu đầy đủ: She usually reads at night."
+      },
+      {
+        "id": "anh5-u4-p5-ex6",
+        "type": "matching",
+        "question": "Nối từ với nghĩa đúng:",
+        "pairs": [
+          {
+            "left": "surf the Internet",
+            "right": "lướt mạng"
+          },
+          {
+            "left": "go camping",
+            "right": "đi cắm trại"
+          },
+          {
+            "left": "do puzzles",
+            "right": "chơi xếp hình/giải đố"
+          },
+          {
+            "left": "often",
+            "right": "thường xuyên"
+          },
+          {
+            "left": "usually",
+            "right": "thường thường"
+          }
+        ],
+        "explanation": "Ôn lại bảng từ vựng ở Part 1."
+      },
+      {
+        "id": "anh5-u4-p5-ex7",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Điền từ vào câu:",
+        "sentences": [
+          "I {0} cycle to school, almost every day.",
+          "I visit my grandma {0}, always on Sunday.",
+          "My friends and I like to {0} on rainy days.",
+          "Nam wants to find a map online, so he will {0}."
+        ],
+        "blanks": [
+          "usually",
+          "once a week",
+          "do puzzles",
+          "surf the Internet"
+        ],
+        "explanation": "Đáp án: usually, once a week, do puzzles, surf the Internet."
+      },
+      {
+        "id": "anh5-u4-p5-ex8",
+        "type": "sa",
+        "question_text": "Viết từ tiếng Anh có nghĩa là “một lần một tuần” (chữ cái đầu: o...):",
+        "correct": "once a week",
+        "explanation": "Đáp án: “once a week”."
+      }
+    ]
+  }
+}

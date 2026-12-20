@@ -1,0 +1,199 @@
+{
+  "id": "anh3-unit-12-p5",
+  "name": "Part 5: Practice & Review — Jobs",
+  "content": {
+    "theory": {
+      "title": "Ôn tập & Tự kiểm tra — Unit 12: Jobs",
+      "sections": [
+        {
+          "heading": "1. Tóm tắt Unit 12: Jobs",
+          "content": "<p class='font-bold'>Từ vựng:</p><ul class='list-disc pl-6 space-y-1'><li><strong>doctor</strong> /ˈdɒktə/ — bác sĩ</li><li><strong>nurse</strong> /nɜːs/ — y tá</li><li><strong>farmer</strong> /ˈfɑːmə/ — nông dân</li><li><strong>driver</strong> /ˈdraɪvə/ — tài xế</li><li><strong>singer</strong> /ˈsɪŋə/ — ca sĩ</li><li><strong>worker</strong> /ˈwɜːkə/ — công nhân</li></ul><p class='font-bold mt-3'>Mẫu câu:</p><ul class='list-disc pl-6 space-y-1'><li><strong>What does your [person] do? - He&#x27;s / She&#x27;s a [job].</strong> → <em>What does your father do? - He&#x27;s a driver.</em> (Hỏi và nói nghề nghiệp của người khác.)</li><li><strong>What do you want to be? - I want to be a [job].</strong> → <em>What do you want to be? - I want to be a doctor.</em> (Hỏi và nói về nghề mơ ước.)</li></ul>"
+        },
+        {
+          "heading": "2. Cách tự ôn tập hiệu quả",
+          "content": "<ol class='list-decimal pl-6 space-y-2'><li>Đọc to từ vựng và mẫu câu 2 lần, che nghĩa tiếng Việt để tự kiểm tra.</li><li>Lưu 3 từ khó vào Sổ từ SRS bằng nút ★ và ôn lại ngày hôm sau.</li><li>Nói 2–3 câu về chủ đề Unit với người thân.</li></ol>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 3, Unit 12</strong> (Jobs). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Ghép từ & Điền từ",
+    "exercises_heading": "Kiểm tra cuối Unit",
+    "practice": [
+      {
+        "id": "anh3-u12-p5-m1",
+        "type": "matching",
+        "question": "Ghép nhanh từ với nghĩa:",
+        "pairs": [
+          {
+            "left": "doctor",
+            "right": "bác sĩ"
+          },
+          {
+            "left": "nurse",
+            "right": "y tá"
+          },
+          {
+            "left": "farmer",
+            "right": "nông dân"
+          },
+          {
+            "left": "driver",
+            "right": "tài xế"
+          },
+          {
+            "left": "singer",
+            "right": "ca sĩ"
+          },
+          {
+            "left": "worker",
+            "right": "công nhân"
+          }
+        ],
+        "explanation": "Ôn lại các cặp ghép sai ở Part 1."
+      },
+      {
+        "id": "anh3-u12-p5-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Điền từ thích hợp:",
+        "sentences": [
+          "The {0} works in a hospital.",
+          "A {0} grows rice in the field.",
+          "The {0} drives a bus.",
+          "The {0} sings on the stage."
+        ],
+        "blanks": [
+          "doctor",
+          "farmer",
+          "driver",
+          "singer"
+        ],
+        "explanation": "Đáp án: doctor, farmer, driver, singer."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh3-u12-p5-ex1",
+        "type": "mcq",
+        "question": "Từ tiếng Anh nào có nghĩa là “bác sĩ”?",
+        "options": [
+          "monkey",
+          "tiger",
+          "doctor",
+          "zebra"
+        ],
+        "correct": 2,
+        "explanation": "“bác sĩ” là “doctor”."
+      },
+      {
+        "id": "anh3-u12-p5-ex2",
+        "type": "mcq",
+        "question": "Từ “nurse” có nghĩa là gì?",
+        "options": [
+          "đạp xe",
+          "con voi",
+          "con khỉ",
+          "y tá"
+        ],
+        "correct": 3,
+        "explanation": "nurse: y tá."
+      },
+      {
+        "id": "anh3-u12-p5-ex3",
+        "type": "mcq",
+        "question": "Từ tiếng Anh nào có nghĩa là “nông dân”?",
+        "options": [
+          "farmer",
+          "zebra",
+          "giraffe",
+          "crocodile"
+        ],
+        "correct": 0,
+        "explanation": "“nông dân” là “farmer”."
+      },
+      {
+        "id": "anh3-u12-p5-ex4",
+        "type": "mcq",
+        "question": "Từ “driver” có nghĩa là gì?",
+        "options": [
+          "con khỉ",
+          "tài xế",
+          "con hổ",
+          "con ngựa vằn"
+        ],
+        "correct": 1,
+        "explanation": "driver: tài xế."
+      },
+      {
+        "id": "anh3-u12-p5-ex5",
+        "type": "mcq",
+        "question": "Điền từ đúng: “She is a famous ______.”",
+        "options": [
+          "singer",
+          "head",
+          "hand",
+          "eye"
+        ],
+        "correct": 0,
+        "explanation": "Câu đầy đủ: She is a famous singer."
+      },
+      {
+        "id": "anh3-u12-p5-ex6",
+        "type": "matching",
+        "question": "Nối từ với nghĩa đúng:",
+        "pairs": [
+          {
+            "left": "doctor",
+            "right": "bác sĩ"
+          },
+          {
+            "left": "nurse",
+            "right": "y tá"
+          },
+          {
+            "left": "farmer",
+            "right": "nông dân"
+          },
+          {
+            "left": "driver",
+            "right": "tài xế"
+          },
+          {
+            "left": "singer",
+            "right": "ca sĩ"
+          }
+        ],
+        "explanation": "Ôn lại bảng từ vựng ở Part 1."
+      },
+      {
+        "id": "anh3-u12-p5-ex7",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Điền từ vào câu:",
+        "sentences": [
+          "The {0} works in a hospital.",
+          "A {0} grows rice in the field.",
+          "The {0} drives a bus.",
+          "The {0} sings on the stage."
+        ],
+        "blanks": [
+          "doctor",
+          "farmer",
+          "driver",
+          "singer"
+        ],
+        "explanation": "Đáp án: doctor, farmer, driver, singer."
+      },
+      {
+        "id": "anh3-u12-p5-ex8",
+        "type": "sa",
+        "question_text": "Viết từ tiếng Anh có nghĩa là “công nhân” (chữ cái đầu: w...):",
+        "correct": "worker",
+        "explanation": "Đáp án: “worker”."
+      }
+    ]
+  }
+}

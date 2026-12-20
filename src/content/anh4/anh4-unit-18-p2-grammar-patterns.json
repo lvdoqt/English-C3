@@ -1,0 +1,175 @@
+{
+  "id": "anh4-unit-18-p2",
+  "name": "Part 2: Grammar & Sentence Patterns — At the shopping centre",
+  "content": {
+    "theory": {
+      "title": "Mẫu câu & Ngữ pháp — Unit 18: At the shopping centre",
+      "sections": [
+        {
+          "heading": "1. Mẫu câu & Ngữ pháp trọng tâm — Unit 18",
+          "content": "<div class='grid grid-cols-1 md:grid-cols-2 gap-4'><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200'>Lesson 1: How much is the [item]? – It&#x27;s [price] dong.</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Hỏi và trả lời giá của một món đồ (số ít).</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>How much is the T-shirt? – It&#x27;s eighty thousand dong.</em></p></div><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200'>Lesson 2: How much are the [items]? – They&#x27;re [price] dong.</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Hỏi giá của các món đồ (số nhiều).</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>How much are the shoes? – They&#x27;re two hundred thousand dong.</em></p></div></div>"
+        },
+        {
+          "heading": "2. Câu ví dụ theo từ vựng",
+          "content": "<ul class='list-disc pl-6 space-y-2'><li>We go to the shopping centre on Sunday. <span class='text-xs text-gray-500'>(Chúng tớ đến trung tâm mua sắm vào Chủ nhật.)</span></li><li>I want a blue T-shirt. <span class='text-xs text-gray-500'>(Tớ muốn một chiếc áo phông màu xanh.)</span></li><li>This skirt is nice. <span class='text-xs text-gray-500'>(Chiếc chân váy này đẹp.)</span></li><li>These shoes are too small. <span class='text-xs text-gray-500'>(Đôi giày này quá nhỏ.)</span></li><li>The coat is expensive. <span class='text-xs text-gray-500'>(Chiếc áo khoác này đắt.)</span></li><li>The hat is cheap. <span class='text-xs text-gray-500'>(Chiếc mũ này rẻ.)</span></li></ul>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 4, Unit 18</strong> (At the shopping centre). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Ghép câu & Điền từ",
+    "exercises_heading": "Bài tập Mẫu câu & Ngữ pháp",
+    "practice": [
+      {
+        "id": "anh4-u18-p2-m1",
+        "type": "matching",
+        "question": "Ghép câu tiếng Anh với tình huống sử dụng:",
+        "pairs": [
+          {
+            "left": "How much is the T-shirt? – It's eighty thousand dong.",
+            "right": "Hỏi và trả lời giá của một món đồ (số ít)."
+          },
+          {
+            "left": "How much are the shoes? – They're two hundred thousand dong.",
+            "right": "Hỏi giá của các món đồ (số nhiều)."
+          }
+        ],
+        "explanation": "Mỗi mẫu câu dùng trong một tình huống giao tiếp riêng."
+      },
+      {
+        "id": "anh4-u18-p2-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Chọn từ điền vào chỗ trống:",
+        "sentences": [
+          "My mum buys clothes at the {0}.",
+          "I wear a {0} and shorts in summer.",
+          "This coat costs a lot. It is {0}.",
+          "These pens are only five thousand dong. They are {0}."
+        ],
+        "blanks": [
+          "shopping centre",
+          "T-shirt",
+          "expensive",
+          "cheap"
+        ],
+        "explanation": "Đáp án: shopping centre, T-shirt, expensive, cheap."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh4-u18-p2-ex1",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “We go to the ______ on Sunday.” (Chúng tớ đến trung tâm mua sắm vào Chủ nhật.)",
+        "options": [
+          "watch TV",
+          "often",
+          "zoo",
+          "shopping centre"
+        ],
+        "correct": 3,
+        "explanation": "Câu hoàn chỉnh: We go to the shopping centre on Sunday."
+      },
+      {
+        "id": "anh4-u18-p2-ex2",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “I want a blue ______.” (Tớ muốn một chiếc áo phông màu xanh.)",
+        "options": [
+          "T-shirt",
+          "often",
+          "zoo",
+          "park"
+        ],
+        "correct": 0,
+        "explanation": "Câu hoàn chỉnh: I want a blue T-shirt."
+      },
+      {
+        "id": "anh4-u18-p2-ex3",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “This ______ is nice.” (Chiếc chân váy này đẹp.)",
+        "options": [
+          "zoo",
+          "skirt",
+          "park",
+          "cinema"
+        ],
+        "correct": 1,
+        "explanation": "Câu hoàn chỉnh: This skirt is nice."
+      },
+      {
+        "id": "anh4-u18-p2-ex4",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “These ______ are too small.” (Đôi giày này quá nhỏ.)",
+        "options": [
+          "park",
+          "cinema",
+          "shoes",
+          "picnic"
+        ],
+        "correct": 2,
+        "explanation": "Câu hoàn chỉnh: These shoes are too small."
+      },
+      {
+        "id": "anh4-u18-p2-ex5",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “The coat is ______.” (Chiếc áo khoác này đắt.)",
+        "options": [
+          "cinema",
+          "picnic",
+          "relatives",
+          "expensive"
+        ],
+        "correct": 3,
+        "explanation": "Câu hoàn chỉnh: The coat is expensive."
+      },
+      {
+        "id": "anh4-u18-p2-ex6",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “The hat is ______.” (Chiếc mũ này rẻ.)",
+        "options": [
+          "cheap",
+          "picnic",
+          "relatives",
+          "last weekend"
+        ],
+        "correct": 0,
+        "explanation": "Câu hoàn chỉnh: The hat is cheap."
+      },
+      {
+        "id": "anh4-u18-p2-ex7",
+        "type": "mcq",
+        "question": "Câu “How much is the T-shirt? – It's eighty thousand dong.” dùng khi nào?",
+        "options": [
+          "Hỏi về quốc tịch của một người.",
+          "Hỏi và trả lời về giờ.",
+          "Hỏi giờ làm một việc hằng ngày.",
+          "Hỏi và trả lời giá của một món đồ (số ít)."
+        ],
+        "correct": 3,
+        "explanation": "“How much is the [item]? – It's [price] dong.”: Hỏi và trả lời giá của một món đồ (số ít)."
+      },
+      {
+        "id": "anh4-u18-p2-ex8",
+        "type": "mcq",
+        "question": "Câu “How much are the shoes? – They're two hundred thousand dong.” dùng khi nào?",
+        "options": [
+          "Hỏi giá của các món đồ (số nhiều).",
+          "Hỏi và trả lời về giờ.",
+          "Hỏi giờ làm một việc hằng ngày.",
+          "Hỏi và trả lời hôm nay là thứ mấy."
+        ],
+        "correct": 0,
+        "explanation": "“How much are the [items]? – They're [price] dong.”: Hỏi giá của các món đồ (số nhiều)."
+      },
+      {
+        "id": "anh4-u18-p2-ex9",
+        "type": "sa",
+        "question_text": "Điền một từ còn thiếu: “My mum buys clothes at the ______.”",
+        "correct": "shopping centre",
+        "explanation": "Đáp án đúng là “shopping centre”."
+      }
+    ]
+  }
+}

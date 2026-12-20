@@ -1,0 +1,139 @@
+{
+  "id": "anh4-unit-12-p3",
+  "name": "Part 3: Listening & Speaking — Jobs",
+  "content": {
+    "theory": {
+      "title": "Nghe & Nói — Unit 12: Jobs",
+      "sections": [
+        {
+          "heading": "1. Dialogue — Hội thoại Unit 12",
+          "content": "<div class='bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl p-5 space-y-2'><p><strong class='text-sky-700 dark:text-sky-300'>Tom:</strong> What does your father do, Mai?</p><p><strong class='text-sky-700 dark:text-sky-300'>Mai:</strong> He is a driver.</p><p><strong class='text-sky-700 dark:text-sky-300'>Tom:</strong> And your mother?</p><p><strong class='text-sky-700 dark:text-sky-300'>Mai:</strong> She is a nurse. She works in a hospital.</p><p><strong class='text-sky-700 dark:text-sky-300'>Mai:</strong> What does your father do?</p><p><strong class='text-sky-700 dark:text-sky-300'>Tom:</strong> He is a farmer. He works in the field.</p><p><strong class='text-sky-700 dark:text-sky-300'>Mai:</strong> That&#x27;s a good job!</p></div>"
+        },
+        {
+          "heading": "2. Model Sentences — Câu mẫu luyện nói",
+          "content": "<ul class='list-disc pl-6 space-y-2 font-medium'><li>What does your mother do? – She is a nurse.</li><li>Where does he work? – He works in an office.</li><li>A doctor helps sick people.</li><li>My aunt is a nurse.</li><li>The farmer works in the field.</li></ul>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 4, Unit 12</strong> (Jobs). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Nghe hội thoại & Chọn câu",
+    "exercises_heading": "Bài tập Nghe & Nói",
+    "practice": [
+      {
+        "id": "anh4-u12-p3-read1",
+        "type": "reading",
+        "title": "Dialogue — Jobs",
+        "text": "Tom: What does your father do, Mai?\nMai: He is a driver.\nTom: And your mother?\nMai: She is a nurse. She works in a hospital.\nMai: What does your father do?\nTom: He is a farmer. He works in the field.\nMai: That's a good job!"
+      },
+      {
+        "id": "anh4-u12-p3-au1",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "He is a driver.",
+        "options": [
+          "Do you like badminton?",
+          "He is a driver.",
+          "No, I don't. It's difficult for me.",
+          "I play badminton in the team."
+        ],
+        "correct": 1,
+        "explanation": "Câu vừa nghe: “He is a driver.”."
+      },
+      {
+        "id": "anh4-u12-p3-au3",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "She is a nurse. She works in a hospital.",
+        "options": [
+          "I play badminton in the team.",
+          "Good luck, Lan!",
+          "Where did you go on holiday, Nam?",
+          "She is a nurse. She works in a hospital."
+        ],
+        "correct": 3,
+        "explanation": "Câu vừa nghe: “She is a nurse. She works in a hospital.”."
+      },
+      {
+        "id": "anh4-u12-p3-au5",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "He is a farmer. He works in the field.",
+        "options": [
+          "Where did you go on holiday, Nam?",
+          "He is a farmer. He works in the field.",
+          "I went to Nha Trang.",
+          "What did you do there?"
+        ],
+        "correct": 1,
+        "explanation": "Câu vừa nghe: “He is a farmer. He works in the field.”."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh4-u12-p3-ex1",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "He is a farmer. He works in the field.",
+          "He is a driver.",
+          "That's a good job!",
+          "Look at that boy. Who is he?"
+        ],
+        "correct": 1,
+        "explanation": "Câu “He is a driver.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh4-u12-p3-ex2",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "That's a good job!",
+          "Look at that boy. Who is he?",
+          "She is a nurse. She works in a hospital.",
+          "He's my cousin, Jack."
+        ],
+        "correct": 2,
+        "explanation": "Câu “She is a nurse. She works in a hospital.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh4-u12-p3-ex3",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "Look at that boy. Who is he?",
+          "He's my cousin, Jack.",
+          "What does he look like?",
+          "He is a farmer. He works in the field."
+        ],
+        "correct": 3,
+        "explanation": "Câu “He is a farmer. He works in the field.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh4-u12-p3-ex4",
+        "type": "msq",
+        "question_text": "Chọn Đúng/Sai: câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "What does your father do, Mai?",
+          "Yes, it can. It likes water.",
+          "And your mother?",
+          "What animal do you like?"
+        ],
+        "correct": [
+          0,
+          2
+        ],
+        "explanation": "Đúng: “What does your father do, Mai?”, “And your mother?”. Hai câu còn lại thuộc Unit khác."
+      },
+      {
+        "id": "anh4-u12-p3-ex5",
+        "type": "sa",
+        "question_text": "Viết từ tiếng Anh có nghĩa là “bác sĩ” (chữ cái đầu: d...):",
+        "correct": "doctor",
+        "explanation": "Đáp án: “doctor”."
+      }
+    ]
+  }
+}

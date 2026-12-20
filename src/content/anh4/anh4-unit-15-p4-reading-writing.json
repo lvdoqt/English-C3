@@ -1,0 +1,87 @@
+{
+  "id": "anh4-unit-15-p4",
+  "name": "Part 4: Reading & Writing — My family's weekends",
+  "content": {
+    "theory": {
+      "title": "Đọc & Viết — Unit 15: My family's weekends",
+      "sections": [
+        {
+          "heading": "1. Reading — Last weekend",
+          "content": "<div class='bg-amber-50 dark:bg-amber-900/20 border-l-4 border-amber-500 p-5 rounded-xl whitespace-pre-line leading-relaxed'>Last weekend my family had a picnic in the park. My mum made sandwiches and my dad brought a ball. We played games and ate under a big tree. In the afternoon, we went to the cinema and watched a funny film. It was a lovely weekend.</div>"
+        },
+        {
+          "heading": "2. Đề bài (Task) — Luyện viết",
+          "content": "<p>Write about what you did last weekend.</p><p class='mt-2 font-semibold'>Độ dài gợi ý: 25–50 words.</p>"
+        },
+        {
+          "heading": "3. Bài mẫu tham khảo (Model answer)",
+          "content": "<p class='italic'>Last weekend I went to the park with my family. We had a picnic under a tree. I played badminton with my brother. In the afternoon, we watched a film at the cinema. I had a great weekend.</p>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 4, Unit 15</strong> (My family&#x27;s weekends). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Đọc bài và nghe đọc mẫu",
+    "exercises_heading": "Bài tập Đọc hiểu & Viết",
+    "practice": [
+      {
+        "id": "anh4-u15-p4-read1",
+        "type": "reading",
+        "title": "Last weekend",
+        "text": "Last weekend my family had a picnic in the park. My mum made sandwiches and my dad brought a ball. We played games and ate under a big tree. In the afternoon, we went to the cinema and watched a funny film. It was a lovely weekend."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh4-u15-p4-ex1",
+        "type": "reading",
+        "question": "Read the text and answer the questions.",
+        "passage": "Last weekend my family had a picnic in the park. My mum made sandwiches and my dad brought a ball. We played games and ate under a big tree. In the afternoon, we went to the cinema and watched a funny film. It was a lovely weekend.",
+        "questions": [
+          {
+            "question": "Where did the family have a picnic?",
+            "options": [
+              "At the zoo",
+              "At the beach",
+              "At home",
+              "In the park"
+            ],
+            "correct": 3,
+            "explanation": "Gia đình đi dã ngoại ở công viên."
+          },
+          {
+            "question": "What did Mum make?",
+            "options": [
+              "Sandwiches",
+              "Noodles",
+              "Cakes",
+              "Soup"
+            ],
+            "correct": 0,
+            "explanation": "Mẹ làm bánh mì kẹp."
+          },
+          {
+            "question": "What did they do in the afternoon?",
+            "options": [
+              "Played football",
+              "Went to the zoo",
+              "Watched a film",
+              "Visited relatives"
+            ],
+            "correct": 2,
+            "explanation": "Buổi chiều họ đi xem phim."
+          }
+        ]
+      },
+      {
+        "id": "anh4-u15-p4-ex2",
+        "type": "essay",
+        "question": "Write about what you did last weekend. (25–50 words)",
+        "answer_guide": "Bài mẫu: Last weekend I went to the park with my family. We had a picnic under a tree. I played badminton with my brother. In the afternoon, we watched a film at the cinema. I had a great weekend.",
+        "explanation": "Tự đánh giá: đúng chủ đề, câu đủ chủ ngữ – động từ, dùng từ vựng của Unit, viết hoa đầu câu và có dấu chấm."
+      }
+    ]
+  }
+}

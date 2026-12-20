@@ -1,0 +1,139 @@
+{
+  "id": "anh4-unit-8-p3",
+  "name": "Part 3: Listening & Speaking — My favourite subjects",
+  "content": {
+    "theory": {
+      "title": "Nghe & Nói — Unit 8: My favourite subjects",
+      "sections": [
+        {
+          "heading": "1. Dialogue — Hội thoại Unit 8",
+          "content": "<div class='bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl p-5 space-y-2'><p><strong class='text-sky-700 dark:text-sky-300'>Mai:</strong> What&#x27;s your favourite subject, Nam?</p><p><strong class='text-sky-700 dark:text-sky-300'>Nam:</strong> It&#x27;s science.</p><p><strong class='text-sky-700 dark:text-sky-300'>Mai:</strong> Why do you like it?</p><p><strong class='text-sky-700 dark:text-sky-300'>Nam:</strong> Because I like doing experiments.</p><p><strong class='text-sky-700 dark:text-sky-300'>Nam:</strong> What about you?</p><p><strong class='text-sky-700 dark:text-sky-300'>Mai:</strong> I like art. I love drawing and painting.</p><p><strong class='text-sky-700 dark:text-sky-300'>Nam:</strong> You draw very well!</p></div>"
+        },
+        {
+          "heading": "2. Model Sentences — Câu mẫu luyện nói",
+          "content": "<ul class='list-disc pl-6 space-y-2 font-medium'><li>What&#x27;s your favourite subject? – It&#x27;s science.</li><li>Why do you like PE? – Because I love running.</li><li>I am good at maths.</li><li>Science is interesting.</li><li>We paint in art class.</li></ul>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 4, Unit 8</strong> (My favourite subjects). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Nghe hội thoại & Chọn câu",
+    "exercises_heading": "Bài tập Nghe & Nói",
+    "practice": [
+      {
+        "id": "anh4-u8-p3-read1",
+        "type": "reading",
+        "title": "Dialogue — My favourite subjects",
+        "text": "Mai: What's your favourite subject, Nam?\nNam: It's science.\nMai: Why do you like it?\nNam: Because I like doing experiments.\nNam: What about you?\nMai: I like art. I love drawing and painting.\nNam: You draw very well!"
+      },
+      {
+        "id": "anh4-u8-p3-au1",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "It's science.",
+        "options": [
+          "Where do we sleep?",
+          "It's science.",
+          "You sleep in tents.",
+          "What are we doing today?"
+        ],
+        "correct": 1,
+        "explanation": "Câu vừa nghe: “It's science.”."
+      },
+      {
+        "id": "anh4-u8-p3-au3",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "Because I like doing experiments.",
+        "options": [
+          "What are we doing today?",
+          "We're going hiking in the morning.",
+          "Great! And in the evening?",
+          "Because I like doing experiments."
+        ],
+        "correct": 3,
+        "explanation": "Câu vừa nghe: “Because I like doing experiments.”."
+      },
+      {
+        "id": "anh4-u8-p3-au5",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "I like art. I love drawing and painting.",
+        "options": [
+          "Great! And in the evening?",
+          "I like art. I love drawing and painting.",
+          "We sing around the campfire.",
+          "Let's pack our backpacks!"
+        ],
+        "correct": 1,
+        "explanation": "Câu vừa nghe: “I like art. I love drawing and painting.”."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh4-u8-p3-ex1",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "It's seven o'clock.",
+          "It's science.",
+          "Oh! I go to school at seven fifteen.",
+          "What time do you get up?"
+        ],
+        "correct": 1,
+        "explanation": "Câu “It's science.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh4-u8-p3-ex2",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "Oh! I go to school at seven fifteen.",
+          "What time do you get up?",
+          "Because I like doing experiments.",
+          "I get up at six. And you?"
+        ],
+        "correct": 2,
+        "explanation": "Câu “Because I like doing experiments.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh4-u8-p3-ex3",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "What time do you get up?",
+          "I get up at six. And you?",
+          "I get up at five thirty.",
+          "I like art. I love drawing and painting."
+        ],
+        "correct": 3,
+        "explanation": "Câu “I like art. I love drawing and painting.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh4-u8-p3-ex4",
+        "type": "msq",
+        "question_text": "Chọn Đúng/Sai: câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "What's your favourite subject, Nam?",
+          "No, there isn't. But there is a big playground.",
+          "Why do you like it?",
+          "What do you do there?"
+        ],
+        "correct": [
+          0,
+          2
+        ],
+        "explanation": "Đúng: “What's your favourite subject, Nam?”, “Why do you like it?”. Hai câu còn lại thuộc Unit khác."
+      },
+      {
+        "id": "anh4-u8-p3-ex5",
+        "type": "sa",
+        "question_text": "Viết từ tiếng Anh có nghĩa là “môn Toán” (chữ cái đầu: m...):",
+        "correct": "maths",
+        "explanation": "Đáp án: “maths”."
+      }
+    ]
+  }
+}

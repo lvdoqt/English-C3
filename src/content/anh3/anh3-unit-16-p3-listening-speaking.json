@@ -1,0 +1,139 @@
+{
+  "id": "anh3-unit-16-p3",
+  "name": "Part 3: Listening & Speaking — My pets",
+  "content": {
+    "theory": {
+      "title": "Nghe & Nói — Unit 16: My pets",
+      "sections": [
+        {
+          "heading": "1. Dialogue — Hội thoại Unit 16",
+          "content": "<div class='bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl p-5 space-y-2'><p><strong class='text-sky-700 dark:text-sky-300'>Tom:</strong> Do you have a pet, Mai?</p><p><strong class='text-sky-700 dark:text-sky-300'>Mai:</strong> Yes, I do. I have a cat.</p><p><strong class='text-sky-700 dark:text-sky-300'>Tom:</strong> What colour is it?</p><p><strong class='text-sky-700 dark:text-sky-300'>Mai:</strong> It&#x27;s white. Do you have a pet?</p><p><strong class='text-sky-700 dark:text-sky-300'>Tom:</strong> Yes. I have a dog.</p><p><strong class='text-sky-700 dark:text-sky-300'>Mai:</strong> Where&#x27;s your dog now?</p><p><strong class='text-sky-700 dark:text-sky-300'>Tom:</strong> It&#x27;s in the yard.</p></div>"
+        },
+        {
+          "heading": "2. Model Sentences — Câu mẫu luyện nói",
+          "content": "<ul class='list-disc pl-6 space-y-2 font-medium'><li>Do you have a pet? - Yes, I do. I have a cat.</li><li>Where&#x27;s the cat? - It&#x27;s under the chair.</li><li>My dog is brown.</li><li>The cat is sleeping.</li><li>The bird can fly.</li></ul>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 3, Unit 16</strong> (My pets). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Nghe hội thoại & Chọn câu",
+    "exercises_heading": "Bài tập Nghe & Nói",
+    "practice": [
+      {
+        "id": "anh3-u16-p3-read1",
+        "type": "reading",
+        "title": "Dialogue — My pets",
+        "text": "Tom: Do you have a pet, Mai?\nMai: Yes, I do. I have a cat.\nTom: What colour is it?\nMai: It's white. Do you have a pet?\nTom: Yes. I have a dog.\nMai: Where's your dog now?\nTom: It's in the yard."
+      },
+      {
+        "id": "anh3-u16-p3-au1",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "Yes, I do. I have a cat.",
+        "options": [
+          "Good job, Ben!",
+          "Yes, I do. I have a cat.",
+          "What's your hobby, Nam?",
+          "I like drawing."
+        ],
+        "correct": 1,
+        "explanation": "Câu vừa nghe: “Yes, I do. I have a cat.”."
+      },
+      {
+        "id": "anh3-u16-p3-au3",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "It's white. Do you have a pet?",
+        "options": [
+          "I like drawing.",
+          "Do you like drawing, Mai?",
+          "No, I don't. I like dancing.",
+          "It's white. Do you have a pet?"
+        ],
+        "correct": 3,
+        "explanation": "Câu vừa nghe: “It's white. Do you have a pet?”."
+      },
+      {
+        "id": "anh3-u16-p3-au5",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "Where's your dog now?",
+        "options": [
+          "No, I don't. I like dancing.",
+          "Where's your dog now?",
+          "Do you like singing?",
+          "Yes, I do!"
+        ],
+        "correct": 1,
+        "explanation": "Câu vừa nghe: “Where's your dog now?”."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh3-u16-p3-ex1",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "I like pink, too!",
+          "Yes, I do. I have a cat.",
+          "It's break time. Let's play.",
+          "OK. What do you like?"
+        ],
+        "correct": 1,
+        "explanation": "Câu “Yes, I do. I have a cat.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh3-u16-p3-ex2",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "It's break time. Let's play.",
+          "OK. What do you like?",
+          "It's white. Do you have a pet?",
+          "I like football."
+        ],
+        "correct": 2,
+        "explanation": "Câu “It's white. Do you have a pet?” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh3-u16-p3-ex3",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "OK. What do you like?",
+          "I like football.",
+          "I don't like football. Let's play badminton.",
+          "Where's your dog now?"
+        ],
+        "correct": 3,
+        "explanation": "Câu “Where's your dog now?” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh3-u16-p3-ex4",
+        "type": "msq",
+        "question_text": "Chọn Đúng/Sai: câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "Do you have a pet, Mai?",
+          "How many monkeys are there?",
+          "What colour is it?",
+          "There are five."
+        ],
+        "correct": [
+          0,
+          2
+        ],
+        "explanation": "Đúng: “Do you have a pet, Mai?”, “What colour is it?”. Hai câu còn lại thuộc Unit khác."
+      },
+      {
+        "id": "anh3-u16-p3-ex5",
+        "type": "sa",
+        "question_text": "Viết từ tiếng Anh có nghĩa là “con chó” (chữ cái đầu: d...):",
+        "correct": "dog",
+        "explanation": "Đáp án: “dog”."
+      }
+    ]
+  }
+}

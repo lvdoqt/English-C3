@@ -1,0 +1,139 @@
+{
+  "id": "anh4-unit-10-p3",
+  "name": "Part 3: Listening & Speaking — Our summer holidays",
+  "content": {
+    "theory": {
+      "title": "Nghe & Nói — Unit 10: Our summer holidays",
+      "sections": [
+        {
+          "heading": "1. Dialogue — Hội thoại Unit 10",
+          "content": "<div class='bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl p-5 space-y-2'><p><strong class='text-sky-700 dark:text-sky-300'>Mai:</strong> Where did you go on holiday, Nam?</p><p><strong class='text-sky-700 dark:text-sky-300'>Nam:</strong> I went to Nha Trang.</p><p><strong class='text-sky-700 dark:text-sky-300'>Mai:</strong> What did you do there?</p><p><strong class='text-sky-700 dark:text-sky-300'>Nam:</strong> I swam in the sea and played on the beach.</p><p><strong class='text-sky-700 dark:text-sky-300'>Mai:</strong> Did you take photos?</p><p><strong class='text-sky-700 dark:text-sky-300'>Nam:</strong> Yes, I did. Look at this photo!</p><p><strong class='text-sky-700 dark:text-sky-300'>Mai:</strong> Wow! It&#x27;s beautiful.</p></div>"
+        },
+        {
+          "heading": "2. Model Sentences — Câu mẫu luyện nói",
+          "content": "<ul class='list-disc pl-6 space-y-2 font-medium'><li>Where did you go on holiday? – I went to Da Nang.</li><li>What did you do? – I played on the beach.</li><li>We have a long holiday in summer.</li><li>We played on the beach.</li><li>They visited an island.</li></ul>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 4, Unit 10</strong> (Our summer holidays). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Nghe hội thoại & Chọn câu",
+    "exercises_heading": "Bài tập Nghe & Nói",
+    "practice": [
+      {
+        "id": "anh4-u10-p3-read1",
+        "type": "reading",
+        "title": "Dialogue — Our summer holidays",
+        "text": "Mai: Where did you go on holiday, Nam?\nNam: I went to Nha Trang.\nMai: What did you do there?\nNam: I swam in the sea and played on the beach.\nMai: Did you take photos?\nNam: Yes, I did. Look at this photo!\nMai: Wow! It's beautiful."
+      },
+      {
+        "id": "anh4-u10-p3-au1",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "I went to Nha Trang.",
+        "options": [
+          "Great! I have a present for you.",
+          "Thank you! Would you like some juice?",
+          "Yes, please.",
+          "I went to Nha Trang."
+        ],
+        "correct": 3,
+        "explanation": "Câu vừa nghe: “I went to Nha Trang.”."
+      },
+      {
+        "id": "anh4-u10-p3-au3",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "I swam in the sea and played on the beach.",
+        "options": [
+          "Yes, please.",
+          "I swam in the sea and played on the beach.",
+          "Can you swim, Linda?",
+          "Yes, I can. I swim every Sunday."
+        ],
+        "correct": 1,
+        "explanation": "Câu vừa nghe: “I swam in the sea and played on the beach.”."
+      },
+      {
+        "id": "anh4-u10-p3-au5",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "Yes, I did. Look at this photo!",
+        "options": [
+          "Yes, I can. I swim every Sunday.",
+          "Can you skate?",
+          "No, I can't. But I can ride a bike.",
+          "Yes, I did. Look at this photo!"
+        ],
+        "correct": 3,
+        "explanation": "Câu vừa nghe: “Yes, I did. Look at this photo!”."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh4-u10-p3-ex1",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "Great! I love English.",
+          "When do you have music?",
+          "I have it on Thursday.",
+          "I went to Nha Trang."
+        ],
+        "correct": 3,
+        "explanation": "Câu “I went to Nha Trang.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh4-u10-p3-ex2",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "I swam in the sea and played on the beach.",
+          "When do you have music?",
+          "I have it on Thursday.",
+          "Oh, me too! Let's check the timetable."
+        ],
+        "correct": 0,
+        "explanation": "Câu “I swam in the sea and played on the beach.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh4-u10-p3-ex3",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "I have it on Thursday.",
+          "Yes, I did. Look at this photo!",
+          "Oh, me too! Let's check the timetable.",
+          "Yes, it's on the wall."
+        ],
+        "correct": 1,
+        "explanation": "Câu “Yes, I did. Look at this photo!” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh4-u10-p3-ex4",
+        "type": "msq",
+        "question_text": "Chọn Đúng/Sai: câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "Where did you go on holiday, Nam?",
+          "Look at that boy. Who is he?",
+          "What did you do there?",
+          "He's my cousin, Jack."
+        ],
+        "correct": [
+          0,
+          2
+        ],
+        "explanation": "Đúng: “Where did you go on holiday, Nam?”, “What did you do there?”. Hai câu còn lại thuộc Unit khác."
+      },
+      {
+        "id": "anh4-u10-p3-ex5",
+        "type": "sa",
+        "question_text": "Viết từ tiếng Anh có nghĩa là “kỳ nghỉ” (chữ cái đầu: h...):",
+        "correct": "holiday",
+        "explanation": "Đáp án: “holiday”."
+      }
+    ]
+  }
+}

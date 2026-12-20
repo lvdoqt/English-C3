@@ -1,0 +1,87 @@
+{
+  "id": "anh4-unit-12-p4",
+  "name": "Part 4: Reading & Writing — Jobs",
+  "content": {
+    "theory": {
+      "title": "Đọc & Viết — Unit 12: Jobs",
+      "sections": [
+        {
+          "heading": "1. Reading — Jobs in my family",
+          "content": "<div class='bg-amber-50 dark:bg-amber-900/20 border-l-4 border-amber-500 p-5 rounded-xl whitespace-pre-line leading-relaxed'>There are many jobs in my family. My grandpa is a farmer and he grows rice. My dad is a driver and he drives a big truck. My mum is a doctor. She works in a hospital and helps sick people. I want to be a nurse.</div>"
+        },
+        {
+          "heading": "2. Đề bài (Task) — Luyện viết",
+          "content": "<p>Write about the jobs of your family members.</p><p class='mt-2 font-semibold'>Độ dài gợi ý: 25–50 words.</p>"
+        },
+        {
+          "heading": "3. Bài mẫu tham khảo (Model answer)",
+          "content": "<p class='italic'>My father is a driver. He drives a bus in the city. My mother is a nurse. She works in a hospital and helps sick people. My uncle is a farmer. He works in the field. I love my family.</p>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 4, Unit 12</strong> (Jobs). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Đọc bài và nghe đọc mẫu",
+    "exercises_heading": "Bài tập Đọc hiểu & Viết",
+    "practice": [
+      {
+        "id": "anh4-u12-p4-read1",
+        "type": "reading",
+        "title": "Jobs in my family",
+        "text": "There are many jobs in my family. My grandpa is a farmer and he grows rice. My dad is a driver and he drives a big truck. My mum is a doctor. She works in a hospital and helps sick people. I want to be a nurse."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh4-u12-p4-ex1",
+        "type": "reading",
+        "question": "Read the text and answer the questions.",
+        "passage": "There are many jobs in my family. My grandpa is a farmer and he grows rice. My dad is a driver and he drives a big truck. My mum is a doctor. She works in a hospital and helps sick people. I want to be a nurse.",
+        "questions": [
+          {
+            "question": "What does the writer's grandpa do?",
+            "options": [
+              "He is a driver",
+              "He is a doctor",
+              "He is a worker",
+              "He is a farmer"
+            ],
+            "correct": 3,
+            "explanation": "Ông là nông dân và trồng lúa."
+          },
+          {
+            "question": "What does the writer's dad drive?",
+            "options": [
+              "A big truck",
+              "A bus",
+              "A taxi",
+              "A tractor"
+            ],
+            "correct": 0,
+            "explanation": "Bố lái một chiếc xe tải lớn."
+          },
+          {
+            "question": "What does the writer want to be?",
+            "options": [
+              "A doctor",
+              "A nurse",
+              "A farmer",
+              "A driver"
+            ],
+            "correct": 1,
+            "explanation": "Bạn ấy muốn trở thành y tá."
+          }
+        ]
+      },
+      {
+        "id": "anh4-u12-p4-ex2",
+        "type": "essay",
+        "question": "Write about the jobs of your family members. (25–50 words)",
+        "answer_guide": "Bài mẫu: My father is a driver. He drives a bus in the city. My mother is a nurse. She works in a hospital and helps sick people. My uncle is a farmer. He works in the field. I love my family.",
+        "explanation": "Tự đánh giá: đúng chủ đề, câu đủ chủ ngữ – động từ, dùng từ vựng của Unit, viết hoa đầu câu và có dấu chấm."
+      }
+    ]
+  }
+}

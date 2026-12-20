@@ -12,6 +12,7 @@ const primaryExamGrades = examGrades.filter(g => g <= 5);
 const categoryMeta: Record<string, { label: string; color: string }> = {
   'thpt': { label: 'Tốt nghiệp THPT', color: 'bg-violet-100 text-violet-700 dark:bg-violet-900/40 dark:text-violet-300' },
   'vao-10': { label: 'Thi vào lớp 10', color: 'bg-rose-100 text-rose-700 dark:bg-rose-900/40 dark:text-rose-300' },
+  'primary': { label: 'Tiểu học & Vào lớp 6', color: 'bg-sky-100 text-sky-700 dark:bg-sky-900/40 dark:text-sky-300' },
   'review-45': { label: 'Đề ôn Review', color: 'bg-blue-100 text-blue-700 dark:bg-blue-900/40 dark:text-blue-300' },
   'quick-15': { label: 'Kiểm tra 15 phút', color: 'bg-emerald-100 text-emerald-700 dark:bg-emerald-900/40 dark:text-emerald-300' },
 };
@@ -75,6 +76,7 @@ const examHubJsonLd = [
         <button type="button" data-cat="all" class="exam-tab px-4 py-2 rounded-xl text-sm font-bold bg-blue-600 text-white cursor-pointer">Tất cả ({exams.length})</button>
         <button type="button" data-cat="thpt" class="exam-tab px-4 py-2 rounded-xl text-sm font-semibold bg-gray-100 dark:bg-gray-700 text-gray-700 dark:text-gray-200 cursor-pointer">Tốt nghiệp THPT</button>
         <button type="button" data-cat="vao-10" class="exam-tab px-4 py-2 rounded-xl text-sm font-semibold bg-gray-100 dark:bg-gray-700 text-gray-700 dark:text-gray-200 cursor-pointer">Thi vào 10</button>
+        <button type="button" data-cat="primary" class="exam-tab px-4 py-2 rounded-xl text-sm font-semibold bg-gray-100 dark:bg-gray-700 text-gray-700 dark:text-gray-200 cursor-pointer">Tiểu học &amp; Vào 6</button>
         <button type="button" data-cat="review-45" class="exam-tab px-4 py-2 rounded-xl text-sm font-semibold bg-gray-100 dark:bg-gray-700 text-gray-700 dark:text-gray-200 cursor-pointer">Đề ôn Review</button>
         <button type="button" data-cat="quick-15" class="exam-tab px-4 py-2 rounded-xl text-sm font-semibold bg-gray-100 dark:bg-gray-700 text-gray-700 dark:text-gray-200 cursor-pointer">Kiểm tra 15 phút</button>
       </div>

@@ -1,0 +1,87 @@
+{
+  "id": "anh3-unit-20-p4",
+  "name": "Part 4: Reading & Writing — At the zoo",
+  "content": {
+    "theory": {
+      "title": "Đọc & Viết — Unit 20: At the zoo",
+      "sections": [
+        {
+          "heading": "1. Reading — A trip to the zoo",
+          "content": "<div class='bg-amber-50 dark:bg-amber-900/20 border-l-4 border-amber-500 p-5 rounded-xl whitespace-pre-line leading-relaxed'>Today our class goes to the zoo. We see a big elephant and two tall giraffes. Five monkeys jump in the trees. A tiger sleeps under a rock. I like the zebras best. They are so beautiful.</div>"
+        },
+        {
+          "heading": "2. Đề bài (Task) — Luyện viết",
+          "content": "<p>Write about the zoo. Say what animals you see. Say how many. Say which animal you like and why.</p><p class='mt-2 font-semibold'>Độ dài gợi ý: 20–40 words.</p>"
+        },
+        {
+          "heading": "3. Bài mẫu tham khảo (Model answer)",
+          "content": "<p class='italic'>At the zoo, I see an elephant, two tigers and four monkeys. The elephant is very big. The monkeys are funny. I like the giraffe best because it is tall.</p>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 3, Unit 20</strong> (At the zoo). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Đọc bài và nghe đọc mẫu",
+    "exercises_heading": "Bài tập Đọc hiểu & Viết",
+    "practice": [
+      {
+        "id": "anh3-u20-p4-read1",
+        "type": "reading",
+        "title": "A trip to the zoo",
+        "text": "Today our class goes to the zoo. We see a big elephant and two tall giraffes. Five monkeys jump in the trees. A tiger sleeps under a rock. I like the zebras best. They are so beautiful."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh3-u20-p4-ex1",
+        "type": "reading",
+        "question": "Read the text and answer the questions.",
+        "passage": "Today our class goes to the zoo. We see a big elephant and two tall giraffes. Five monkeys jump in the trees. A tiger sleeps under a rock. I like the zebras best. They are so beautiful.",
+        "questions": [
+          {
+            "question": "How many giraffes do they see?",
+            "options": [
+              "One",
+              "Three",
+              "Four",
+              "Two"
+            ],
+            "correct": 3,
+            "explanation": "Two tall giraffes."
+          },
+          {
+            "question": "Where does the tiger sleep?",
+            "options": [
+              "Under a rock",
+              "In a tree",
+              "In the water",
+              "In a car"
+            ],
+            "correct": 0,
+            "explanation": "A tiger sleeps under a rock."
+          },
+          {
+            "question": "What animal does the writer like best?",
+            "options": [
+              "Monkeys",
+              "Zebras",
+              "Elephants",
+              "Tigers"
+            ],
+            "correct": 1,
+            "explanation": "I like the zebras best."
+          }
+        ]
+      },
+      {
+        "id": "anh3-u20-p4-ex2",
+        "type": "essay",
+        "question": "Write about the zoo. Say what animals you see. Say how many. Say which animal you like and why. (20–40 words)",
+        "answer_guide": "Bài mẫu: At the zoo, I see an elephant, two tigers and four monkeys. The elephant is very big. The monkeys are funny. I like the giraffe best because it is tall.",
+        "explanation": "Tự đánh giá: đúng chủ đề, câu đủ chủ ngữ – động từ, dùng từ vựng của Unit, viết hoa đầu câu và có dấu chấm."
+      }
+    ]
+  }
+}

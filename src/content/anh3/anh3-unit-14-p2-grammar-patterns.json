@@ -1,0 +1,175 @@
+{
+  "id": "anh3-unit-14-p2",
+  "name": "Part 2: Grammar & Sentence Patterns — My bedroom",
+  "content": {
+    "theory": {
+      "title": "Mẫu câu & Ngữ pháp — Unit 14: My bedroom",
+      "sections": [
+        {
+          "heading": "1. Mẫu câu & Ngữ pháp trọng tâm — Unit 14",
+          "content": "<div class='grid grid-cols-1 md:grid-cols-2 gap-4'><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200'>Lesson 1: Where&#x27;s the [thing]? - It&#x27;s [on / under / next to] the [thing].</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Hỏi và nói vị trí của đồ vật.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>Where&#x27;s the lamp? - It&#x27;s on the desk.</em></p></div><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200'>Lesson 2: What&#x27;s in your room? - There is a [thing].</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Hỏi và nói trong phòng có gì.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>What&#x27;s in your room? - There is a bed.</em></p></div></div>"
+        },
+        {
+          "heading": "2. Câu ví dụ theo từ vựng",
+          "content": "<ul class='list-disc pl-6 space-y-2'><li>My bed is soft. <span class='text-xs text-gray-500'>(Giường của mình mềm.)</span></li><li>I do homework at my desk. <span class='text-xs text-gray-500'>(Mình làm bài tập ở bàn học.)</span></li><li>The chair is brown. <span class='text-xs text-gray-500'>(Cái ghế màu nâu.)</span></li><li>Turn on the lamp. <span class='text-xs text-gray-500'>(Hãy bật đèn bàn lên.)</span></li><li>My clothes are in the wardrobe. <span class='text-xs text-gray-500'>(Quần áo của mình ở trong tủ.)</span></li><li>I have a poster on the wall. <span class='text-xs text-gray-500'>(Mình có một tấm áp phích trên tường.)</span></li></ul>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 3, Unit 14</strong> (My bedroom). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Ghép câu & Điền từ",
+    "exercises_heading": "Bài tập Mẫu câu & Ngữ pháp",
+    "practice": [
+      {
+        "id": "anh3-u14-p2-m1",
+        "type": "matching",
+        "question": "Ghép câu tiếng Anh với tình huống sử dụng:",
+        "pairs": [
+          {
+            "left": "Where's the lamp? - It's on the desk.",
+            "right": "Hỏi và nói vị trí của đồ vật."
+          },
+          {
+            "left": "What's in your room? - There is a bed.",
+            "right": "Hỏi và nói trong phòng có gì."
+          }
+        ],
+        "explanation": "Mỗi mẫu câu dùng trong một tình huống giao tiếp riêng."
+      },
+      {
+        "id": "anh3-u14-p2-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Chọn từ điền vào chỗ trống:",
+        "sentences": [
+          "I sleep in my {0}.",
+          "I sit on the {0} at my desk.",
+          "My shirts are in the {0}.",
+          "The {0} is on the wall."
+        ],
+        "blanks": [
+          "bed",
+          "chair",
+          "wardrobe",
+          "poster"
+        ],
+        "explanation": "Đáp án: bed, chair, wardrobe, poster."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh3-u14-p2-ex1",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “My ______ is soft.” (Giường của mình mềm.)",
+        "options": [
+          "sit down",
+          "open",
+          "close",
+          "bed"
+        ],
+        "correct": 3,
+        "explanation": "Câu hoàn chỉnh: My bed is soft."
+      },
+      {
+        "id": "anh3-u14-p2-ex2",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “I do homework at my ______.” (Mình làm bài tập ở bàn học.)",
+        "options": [
+          "desk",
+          "open",
+          "close",
+          "come in"
+        ],
+        "correct": 0,
+        "explanation": "Câu hoàn chỉnh: I do homework at my desk."
+      },
+      {
+        "id": "anh3-u14-p2-ex3",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “The ______ is brown.” (Cái ghế màu nâu.)",
+        "options": [
+          "close",
+          "chair",
+          "come in",
+          "be quiet"
+        ],
+        "correct": 1,
+        "explanation": "Câu hoàn chỉnh: The chair is brown."
+      },
+      {
+        "id": "anh3-u14-p2-ex4",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “Turn on the ______.” (Hãy bật đèn bàn lên.)",
+        "options": [
+          "come in",
+          "be quiet",
+          "lamp",
+          "pencil"
+        ],
+        "correct": 2,
+        "explanation": "Câu hoàn chỉnh: Turn on the lamp."
+      },
+      {
+        "id": "anh3-u14-p2-ex5",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “My clothes are in the ______.” (Quần áo của mình ở trong tủ.)",
+        "options": [
+          "be quiet",
+          "pencil",
+          "pen",
+          "wardrobe"
+        ],
+        "correct": 3,
+        "explanation": "Câu hoàn chỉnh: My clothes are in the wardrobe."
+      },
+      {
+        "id": "anh3-u14-p2-ex6",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “I have a ______ on the wall.” (Mình có một tấm áp phích trên tường.)",
+        "options": [
+          "poster",
+          "pencil",
+          "pen",
+          "ruler"
+        ],
+        "correct": 0,
+        "explanation": "Câu hoàn chỉnh: I have a poster on the wall."
+      },
+      {
+        "id": "anh3-u14-p2-ex7",
+        "type": "mcq",
+        "question": "Câu “Where's the lamp? - It's on the desk.” dùng khi nào?",
+        "options": [
+          "Đề nghị lịch sự khi muốn ăn hoặc uống gì.",
+          "Mời ai đó ăn hoặc uống.",
+          "Hỏi và nói về thú cưng.",
+          "Hỏi và nói vị trí của đồ vật."
+        ],
+        "correct": 3,
+        "explanation": "“Where's the [thing]? - It's [on / under / next to] the [thing].”: Hỏi và nói vị trí của đồ vật."
+      },
+      {
+        "id": "anh3-u14-p2-ex8",
+        "type": "mcq",
+        "question": "Câu “What's in your room? - There is a bed.” dùng khi nào?",
+        "options": [
+          "Hỏi và nói trong phòng có gì.",
+          "Mời ai đó ăn hoặc uống.",
+          "Hỏi và nói về thú cưng.",
+          "Hỏi và nói vị trí thú cưng."
+        ],
+        "correct": 0,
+        "explanation": "“What's in your room? - There is a [thing].”: Hỏi và nói trong phòng có gì."
+      },
+      {
+        "id": "anh3-u14-p2-ex9",
+        "type": "sa",
+        "question_text": "Điền một từ còn thiếu: “I sleep in my ______.”",
+        "correct": "bed",
+        "explanation": "Đáp án đúng là “bed”."
+      }
+    ]
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "id": "anh4-unit-13-p4",
+  "name": "Part 4: Reading & Writing — Appearance",
+  "content": {
+    "theory": {
+      "title": "Đọc & Viết — Unit 13: Appearance",
+      "sections": [
+        {
+          "heading": "1. Reading — My grandpa",
+          "content": "<div class='bg-amber-50 dark:bg-amber-900/20 border-l-4 border-amber-500 p-5 rounded-xl whitespace-pre-line leading-relaxed'>My grandpa is seventy years old. He is tall and slim. He has short white hair and he wears glasses. He is strong because he works in the garden every day. He is kind and he tells me funny stories before bed.</div>"
+        },
+        {
+          "heading": "2. Đề bài (Task) — Luyện viết",
+          "content": "<p>Describe a person in your family or a friend. Say what he or she looks like.</p><p class='mt-2 font-semibold'>Độ dài gợi ý: 25–50 words.</p>"
+        },
+        {
+          "heading": "3. Bài mẫu tham khảo (Model answer)",
+          "content": "<p class='italic'>My cousin Mai is eleven years old. She is tall and slim. She has long black hair and big brown eyes. She wears glasses. She is kind and friendly. We often play badminton together at the weekend.</p>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 4, Unit 13</strong> (Appearance). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Đọc bài và nghe đọc mẫu",
+    "exercises_heading": "Bài tập Đọc hiểu & Viết",
+    "practice": [
+      {
+        "id": "anh4-u13-p4-read1",
+        "type": "reading",
+        "title": "My grandpa",
+        "text": "My grandpa is seventy years old. He is tall and slim. He has short white hair and he wears glasses. He is strong because he works in the garden every day. He is kind and he tells me funny stories before bed."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh4-u13-p4-ex1",
+        "type": "reading",
+        "question": "Read the text and answer the questions.",
+        "passage": "My grandpa is seventy years old. He is tall and slim. He has short white hair and he wears glasses. He is strong because he works in the garden every day. He is kind and he tells me funny stories before bed.",
+        "questions": [
+          {
+            "question": "How old is the writer's grandpa?",
+            "options": [
+              "Fifty",
+              "Sixty",
+              "Seventy",
+              "Eighty"
+            ],
+            "correct": 2,
+            "explanation": "Ông bảy mươi tuổi."
+          },
+          {
+            "question": "What does he look like?",
+            "options": [
+              "Short and fat",
+              "Tall and slim",
+              "Short and slim",
+              "Tall and young"
+            ],
+            "correct": 1,
+            "explanation": "Ông cao và mảnh khảnh."
+          },
+          {
+            "question": "Why is he strong?",
+            "options": [
+              "He swims",
+              "He plays football",
+              "He runs",
+              "He works in the garden"
+            ],
+            "correct": 3,
+            "explanation": "Vì ông làm vườn mỗi ngày."
+          }
+        ]
+      },
+      {
+        "id": "anh4-u13-p4-ex2",
+        "type": "essay",
+        "question": "Describe a person in your family or a friend. Say what he or she looks like. (25–50 words)",
+        "answer_guide": "Bài mẫu: My cousin Mai is eleven years old. She is tall and slim. She has long black hair and big brown eyes. She wears glasses. She is kind and friendly. We often play badminton together at the weekend.",
+        "explanation": "Tự đánh giá: đúng chủ đề, câu đủ chủ ngữ – động từ, dùng từ vựng của Unit, viết hoa đầu câu và có dấu chấm."
+      }
+    ]
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "id": "anh5-unit-15-p3",
+  "name": "Part 3: Listening & Speaking — Our health",
+  "content": {
+    "theory": {
+      "title": "Nghe & Nói — Unit 15: Our health",
+      "sections": [
+        {
+          "heading": "1. Dialogue — Hội thoại Unit 15",
+          "content": "<div class='bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl p-5 space-y-2'><p><strong class='text-sky-700 dark:text-sky-300'>Teacher:</strong> What&#x27;s the matter, Lan?</p><p><strong class='text-sky-700 dark:text-sky-300'>Lan:</strong> I have a headache and a sore throat.</p><p><strong class='text-sky-700 dark:text-sky-300'>Teacher:</strong> Do you have a fever?</p><p><strong class='text-sky-700 dark:text-sky-300'>Lan:</strong> Yes, I think so.</p><p><strong class='text-sky-700 dark:text-sky-300'>Teacher:</strong> You should go home and see a doctor.</p><p><strong class='text-sky-700 dark:text-sky-300'>Lan:</strong> Okay. Should I take medicine?</p><p><strong class='text-sky-700 dark:text-sky-300'>Teacher:</strong> Yes, and drink warm water.</p></div>"
+        },
+        {
+          "heading": "2. Model Sentences — Câu mẫu luyện nói",
+          "content": "<ul class='list-disc pl-6 space-y-2 font-medium'><li>What&#x27;s the matter? I have a headache.</li><li>What&#x27;s the matter with Nam? He has a toothache.</li><li>I have a headache.</li><li>He has a toothache.</li><li>I had a stomach ache last night.</li></ul>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 5, Unit 15</strong> (Our health). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Nghe hội thoại & Chọn câu",
+    "exercises_heading": "Bài tập Nghe & Nói",
+    "practice": [
+      {
+        "id": "anh5-u15-p3-read1",
+        "type": "reading",
+        "title": "Dialogue — Our health",
+        "text": "Teacher: What's the matter, Lan?\nLan: I have a headache and a sore throat.\nTeacher: Do you have a fever?\nLan: Yes, I think so.\nTeacher: You should go home and see a doctor.\nLan: Okay. Should I take medicine?\nTeacher: Yes, and drink warm water."
+      },
+      {
+        "id": "anh5-u15-p3-au1",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "I have a headache and a sore throat.",
+        "options": [
+          "I have a headache and a sore throat.",
+          "What happened in the end?",
+          "The ant had plenty of food for winter.",
+          "What a great story! It teaches us to work hard."
+        ],
+        "correct": 0,
+        "explanation": "Câu vừa nghe: “I have a headache and a sore throat.”."
+      },
+      {
+        "id": "anh5-u15-p3-au3",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "Yes, I think so.",
+        "options": [
+          "What a great story! It teaches us to work hard.",
+          "Where do you want to visit this weekend, Mai?",
+          "Yes, I think so.",
+          "I want to visit the history museum."
+        ],
+        "correct": 2,
+        "explanation": "Câu vừa nghe: “Yes, I think so.”."
+      },
+      {
+        "id": "anh5-u15-p3-au5",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "Okay. Should I take medicine?",
+        "options": [
+          "Okay. Should I take medicine?",
+          "I want to visit the history museum.",
+          "How can you get there?",
+          "I can take a bus. It's cheap and safe."
+        ],
+        "correct": 0,
+        "explanation": "Câu vừa nghe: “Okay. Should I take medicine?”."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh5-u15-p3-ex1",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "I have a headache and a sore throat.",
+          "I like swimming. What is your favourite hobby?",
+          "I love reading comic books.",
+          "Where do you live, Ben?"
+        ],
+        "correct": 0,
+        "explanation": "Câu “I have a headache and a sore throat.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh5-u15-p3-ex2",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "I love reading comic books.",
+          "Yes, I think so.",
+          "Where do you live, Ben?",
+          "I live in an apartment in the city."
+        ],
+        "correct": 1,
+        "explanation": "Câu “Yes, I think so.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh5-u15-p3-ex3",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "Where do you live, Ben?",
+          "I live in an apartment in the city.",
+          "Okay. Should I take medicine?",
+          "What is it like?"
+        ],
+        "correct": 2,
+        "explanation": "Câu “Okay. Should I take medicine?” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh5-u15-p3-ex4",
+        "type": "msq",
+        "question_text": "Chọn Đúng/Sai: câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "What's the matter, Lan?",
+          "How did you get there?",
+          "Do you have a fever?",
+          "We went by coach."
+        ],
+        "correct": [
+          0,
+          2
+        ],
+        "explanation": "Đúng: “What's the matter, Lan?”, “Do you have a fever?”. Hai câu còn lại thuộc Unit khác."
+      },
+      {
+        "id": "anh5-u15-p3-ex5",
+        "type": "sa",
+        "question_text": "Viết từ tiếng Anh có nghĩa là “đau đầu” (chữ cái đầu: h...):",
+        "correct": "headache",
+        "explanation": "Đáp án: “headache”."
+      }
+    ]
+  }
+}

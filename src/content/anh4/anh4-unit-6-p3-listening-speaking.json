@@ -1,0 +1,139 @@
+{
+  "id": "anh4-unit-6-p3",
+  "name": "Part 3: Listening & Speaking — Our school facilities",
+  "content": {
+    "theory": {
+      "title": "Nghe & Nói — Unit 6: Our school facilities",
+      "sections": [
+        {
+          "heading": "1. Dialogue — Hội thoại Unit 6",
+          "content": "<div class='bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl p-5 space-y-2'><p><strong class='text-sky-700 dark:text-sky-300'>Tom:</strong> Is there a library in your school?</p><p><strong class='text-sky-700 dark:text-sky-300'>Mai:</strong> Yes, there is. It&#x27;s big and bright.</p><p><strong class='text-sky-700 dark:text-sky-300'>Tom:</strong> Is there a gym?</p><p><strong class='text-sky-700 dark:text-sky-300'>Mai:</strong> No, there isn&#x27;t. But there is a big playground.</p><p><strong class='text-sky-700 dark:text-sky-300'>Tom:</strong> What do you do there?</p><p><strong class='text-sky-700 dark:text-sky-300'>Mai:</strong> We play football and skip rope.</p><p><strong class='text-sky-700 dark:text-sky-300'>Tom:</strong> Your school sounds great!</p></div>"
+        },
+        {
+          "heading": "2. Model Sentences — Câu mẫu luyện nói",
+          "content": "<ul class='list-disc pl-6 space-y-2 font-medium'><li>There is a library in my school.</li><li>Are there any computer rooms? – Yes, there are.</li><li>I read books in the library.</li><li>The computer room is on the second floor.</li><li>We play basketball in the gym.</li></ul>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 4, Unit 6</strong> (Our school facilities). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Nghe hội thoại & Chọn câu",
+    "exercises_heading": "Bài tập Nghe & Nói",
+    "practice": [
+      {
+        "id": "anh4-u6-p3-read1",
+        "type": "reading",
+        "title": "Dialogue — Our school facilities",
+        "text": "Tom: Is there a library in your school?\nMai: Yes, there is. It's big and bright.\nTom: Is there a gym?\nMai: No, there isn't. But there is a big playground.\nTom: What do you do there?\nMai: We play football and skip rope.\nTom: Your school sounds great!"
+      },
+      {
+        "id": "anh4-u6-p3-au1",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "Yes, there is. It's big and bright.",
+        "options": [
+          "What did you do last weekend?",
+          "We went to the zoo.",
+          "Did you see any elephants?",
+          "Yes, there is. It's big and bright."
+        ],
+        "correct": 3,
+        "explanation": "Câu vừa nghe: “Yes, there is. It's big and bright.”."
+      },
+      {
+        "id": "anh4-u6-p3-au3",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "No, there isn't. But there is a big playground.",
+        "options": [
+          "Did you see any elephants?",
+          "No, there isn't. But there is a big playground.",
+          "Yes, we did. They were huge!",
+          "I visited my relatives last weekend."
+        ],
+        "correct": 1,
+        "explanation": "Câu vừa nghe: “No, there isn't. But there is a big playground.”."
+      },
+      {
+        "id": "anh4-u6-p3-au5",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "We play football and skip rope.",
+        "options": [
+          "I visited my relatives last weekend.",
+          "What's the weather like today?",
+          "It's rainy and cloudy.",
+          "We play football and skip rope."
+        ],
+        "correct": 3,
+        "explanation": "Câu vừa nghe: “We play football and skip rope.”."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh4-u6-p3-ex1",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "I like sunny days best.",
+          "Excuse me. Where's the market?",
+          "It's next to the bridge.",
+          "Yes, there is. It's big and bright."
+        ],
+        "correct": 3,
+        "explanation": "Câu “Yes, there is. It's big and bright.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh4-u6-p3-ex2",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "No, there isn't. But there is a big playground.",
+          "Excuse me. Where's the market?",
+          "It's next to the bridge.",
+          "Is it far from here?"
+        ],
+        "correct": 0,
+        "explanation": "Câu “No, there isn't. But there is a big playground.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh4-u6-p3-ex3",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "It's next to the bridge.",
+          "We play football and skip rope.",
+          "Is it far from here?",
+          "No, it isn't. It's near the bus stop."
+        ],
+        "correct": 1,
+        "explanation": "Câu “We play football and skip rope.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh4-u6-p3-ex4",
+        "type": "msq",
+        "question_text": "Chọn Đúng/Sai: câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "Is there a library in your school?",
+          "You sleep in tents.",
+          "Is there a gym?",
+          "What are we doing today?"
+        ],
+        "correct": [
+          0,
+          2
+        ],
+        "explanation": "Đúng: “Is there a library in your school?”, “Is there a gym?”. Hai câu còn lại thuộc Unit khác."
+      },
+      {
+        "id": "anh4-u6-p3-ex5",
+        "type": "sa",
+        "question_text": "Viết từ tiếng Anh có nghĩa là “thư viện” (chữ cái đầu: l...):",
+        "correct": "library",
+        "explanation": "Đáp án: “library”."
+      }
+    ]
+  }
+}

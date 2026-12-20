@@ -1,0 +1,139 @@
+{
+  "id": "anh5-unit-16-p3",
+  "name": "Part 3: Listening & Speaking — Seasons and the weather",
+  "content": {
+    "theory": {
+      "title": "Nghe & Nói — Unit 16: Seasons and the weather",
+      "sections": [
+        {
+          "heading": "1. Dialogue — Hội thoại Unit 16",
+          "content": "<div class='bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl p-5 space-y-2'><p><strong class='text-sky-700 dark:text-sky-300'>Lan:</strong> What&#x27;s your favourite season, Tom?</p><p><strong class='text-sky-700 dark:text-sky-300'>Tom:</strong> I like autumn because it&#x27;s cool.</p><p><strong class='text-sky-700 dark:text-sky-300'>Lan:</strong> How&#x27;s the weather in winter in your town?</p><p><strong class='text-sky-700 dark:text-sky-300'>Tom:</strong> It&#x27;s very cold. What about Ha Noi?</p><p><strong class='text-sky-700 dark:text-sky-300'>Lan:</strong> In spring, it&#x27;s warm and rainy. Summer is hot.</p><p><strong class='text-sky-700 dark:text-sky-300'>Tom:</strong> What do you wear in winter?</p><p><strong class='text-sky-700 dark:text-sky-300'>Lan:</strong> I wear a warm coat and a scarf.</p></div>"
+        },
+        {
+          "heading": "2. Model Sentences — Câu mẫu luyện nói",
+          "content": "<ul class='list-disc pl-6 space-y-2 font-medium'><li>How&#x27;s the weather in winter? It&#x27;s cold and windy.</li><li>What do you wear in summer? I wear a T-shirt and shorts.</li><li>Flowers bloom in spring.</li><li>It is hot and sunny in summer.</li><li>The weather is cool in autumn.</li></ul>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 5, Unit 16</strong> (Seasons and the weather). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Nghe hội thoại & Chọn câu",
+    "exercises_heading": "Bài tập Nghe & Nói",
+    "practice": [
+      {
+        "id": "anh5-u16-p3-read1",
+        "type": "reading",
+        "title": "Dialogue — Seasons and the weather",
+        "text": "Lan: What's your favourite season, Tom?\nTom: I like autumn because it's cool.\nLan: How's the weather in winter in your town?\nTom: It's very cold. What about Ha Noi?\nLan: In spring, it's warm and rainy. Summer is hot.\nTom: What do you wear in winter?\nLan: I wear a warm coat and a scarf."
+      },
+      {
+        "id": "anh5-u16-p3-au1",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "I like autumn because it's cool.",
+        "options": [
+          "Where are you going to visit this summer, Nam?",
+          "I like autumn because it's cool.",
+          "I'm going to visit a beautiful island with my family.",
+          "What are you going to do there?"
+        ],
+        "correct": 1,
+        "explanation": "Câu vừa nghe: “I like autumn because it's cool.”."
+      },
+      {
+        "id": "anh5-u16-p3-au3",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "It's very cold. What about Ha Noi?",
+        "options": [
+          "What are you going to do there?",
+          "We are going to visit the aquarium and go swimming.",
+          "Sounds fun! Are you going to buy souvenirs?",
+          "It's very cold. What about Ha Noi?"
+        ],
+        "correct": 3,
+        "explanation": "Câu vừa nghe: “It's very cold. What about Ha Noi?”."
+      },
+      {
+        "id": "anh5-u16-p3-au5",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "What do you wear in winter?",
+        "options": [
+          "Sounds fun! Are you going to buy souvenirs?",
+          "What do you wear in winter?",
+          "Yes, I will buy postcards for our class.",
+          "Have a wonderful summer holiday!"
+        ],
+        "correct": 1,
+        "explanation": "Câu vừa nghe: “What do you wear in winter?”."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh5-u16-p3-ex1",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "Three times a week. What about you?",
+          "I like autumn because it's cool.",
+          "I like to surf the Internet.",
+          "How often do you do that?"
+        ],
+        "correct": 1,
+        "explanation": "Câu “I like autumn because it's cool.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh5-u16-p3-ex2",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "I like to surf the Internet.",
+          "How often do you do that?",
+          "It's very cold. What about Ha Noi?",
+          "Once a week, at the weekend."
+        ],
+        "correct": 2,
+        "explanation": "Câu “It's very cold. What about Ha Noi?” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh5-u16-p3-ex3",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "How often do you do that?",
+          "Once a week, at the weekend.",
+          "What do you want to be, Quan?",
+          "What do you wear in winter?"
+        ],
+        "correct": 3,
+        "explanation": "Câu “What do you wear in winter?” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh5-u16-p3-ex4",
+        "type": "msq",
+        "question_text": "Chọn Đúng/Sai: câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "What's your favourite season, Tom?",
+          "I made a card and gave it to my teacher.",
+          "How's the weather in winter in your town?",
+          "How lovely! What about you, Mai?"
+        ],
+        "correct": [
+          0,
+          2
+        ],
+        "explanation": "Đúng: “What's your favourite season, Tom?”, “How's the weather in winter in your town?”. Hai câu còn lại thuộc Unit khác."
+      },
+      {
+        "id": "anh5-u16-p3-ex5",
+        "type": "sa",
+        "question_text": "Viết từ tiếng Anh có nghĩa là “mùa xuân” (chữ cái đầu: s...):",
+        "correct": "spring",
+        "explanation": "Đáp án: “spring”."
+      }
+    ]
+  }
+}

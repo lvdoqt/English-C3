@@ -1,0 +1,87 @@
+{
+  "id": "anh3-unit-13-p4",
+  "name": "Part 4: Reading & Writing — My house",
+  "content": {
+    "theory": {
+      "title": "Đọc & Viết — Unit 13: My house",
+      "sections": [
+        {
+          "heading": "1. Reading — My new house",
+          "content": "<div class='bg-amber-50 dark:bg-amber-900/20 border-l-4 border-amber-500 p-5 rounded-xl whitespace-pre-line leading-relaxed'>I have a new house. It has a living room, a kitchen and two bathrooms. There is a small garden in front. There is a big yard behind. My dog plays in the yard every day.</div>"
+        },
+        {
+          "heading": "2. Đề bài (Task) — Luyện viết",
+          "content": "<p>Write about your house. Say what rooms it has. Say where there is a garden. Say your favourite room.</p><p class='mt-2 font-semibold'>Độ dài gợi ý: 20–40 words.</p>"
+        },
+        {
+          "heading": "3. Bài mẫu tham khảo (Model answer)",
+          "content": "<p class='italic'>My house is small but nice. It has a living room, a kitchen and a bathroom. There is a garden in front of the house. I like the living room best.</p>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 3, Unit 13</strong> (My house). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Đọc bài và nghe đọc mẫu",
+    "exercises_heading": "Bài tập Đọc hiểu & Viết",
+    "practice": [
+      {
+        "id": "anh3-u13-p4-read1",
+        "type": "reading",
+        "title": "My new house",
+        "text": "I have a new house. It has a living room, a kitchen and two bathrooms. There is a small garden in front. There is a big yard behind. My dog plays in the yard every day."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh3-u13-p4-ex1",
+        "type": "reading",
+        "question": "Read the text and answer the questions.",
+        "passage": "I have a new house. It has a living room, a kitchen and two bathrooms. There is a small garden in front. There is a big yard behind. My dog plays in the yard every day.",
+        "questions": [
+          {
+            "question": "How many bathrooms are there?",
+            "options": [
+              "One",
+              "Three",
+              "Two",
+              "Four"
+            ],
+            "correct": 2,
+            "explanation": "Có two bathrooms."
+          },
+          {
+            "question": "Where is the small garden?",
+            "options": [
+              "Behind the house",
+              "In front",
+              "In the kitchen",
+              "On the roof"
+            ],
+            "correct": 1,
+            "explanation": "The garden is in front."
+          },
+          {
+            "question": "Who plays in the yard?",
+            "options": [
+              "The cat",
+              "The writer's dog",
+              "A bird",
+              "The baby"
+            ],
+            "correct": 1,
+            "explanation": "My dog plays in the yard."
+          }
+        ]
+      },
+      {
+        "id": "anh3-u13-p4-ex2",
+        "type": "essay",
+        "question": "Write about your house. Say what rooms it has. Say where there is a garden. Say your favourite room. (20–40 words)",
+        "answer_guide": "Bài mẫu: My house is small but nice. It has a living room, a kitchen and a bathroom. There is a garden in front of the house. I like the living room best.",
+        "explanation": "Tự đánh giá: đúng chủ đề, câu đủ chủ ngữ – động từ, dùng từ vựng của Unit, viết hoa đầu câu và có dấu chấm."
+      }
+    ]
+  }
+}

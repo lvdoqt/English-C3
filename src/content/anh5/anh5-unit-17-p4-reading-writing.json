@@ -1,0 +1,87 @@
+{
+  "id": "anh5-unit-17-p4",
+  "name": "Part 4: Reading & Writing — Stories for children",
+  "content": {
+    "theory": {
+      "title": "Đọc & Viết — Unit 17: Stories for children",
+      "sections": [
+        {
+          "heading": "1. Reading — The Tortoise and the Hare",
+          "content": "<div class='bg-amber-50 dark:bg-amber-900/20 border-l-4 border-amber-500 p-5 rounded-xl whitespace-pre-line leading-relaxed'>One day, a fast hare laughed at a slow tortoise and asked for a race. The hare ran very quickly and soon stopped to sleep under a tree. The tortoise did not stop. He walked slowly and steadily along the path. When the hare woke up, the tortoise was already at the finish line and won the race.</div>"
+        },
+        {
+          "heading": "2. Đề bài (Task) — Luyện viết",
+          "content": "<p>Write a short paragraph about a children&#x27;s story you like and its main character.</p><p class='mt-2 font-semibold'>Độ dài gợi ý: 35–60 words.</p>"
+        },
+        {
+          "heading": "3. Bài mẫu tham khảo (Model answer)",
+          "content": "<p class='italic'>My favourite story is The Tortoise and the Hare. The main characters are a fast hare and a slow tortoise. The hare was proud and slept during the race. The tortoise walked slowly and never gave up, so he won. This story teaches me to be patient.</p>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 5, Unit 17</strong> (Stories for children). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Đọc bài và nghe đọc mẫu",
+    "exercises_heading": "Bài tập Đọc hiểu & Viết",
+    "practice": [
+      {
+        "id": "anh5-u17-p4-read1",
+        "type": "reading",
+        "title": "The Tortoise and the Hare",
+        "text": "One day, a fast hare laughed at a slow tortoise and asked for a race. The hare ran very quickly and soon stopped to sleep under a tree. The tortoise did not stop. He walked slowly and steadily along the path. When the hare woke up, the tortoise was already at the finish line and won the race."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh5-u17-p4-ex1",
+        "type": "reading",
+        "question": "Read the text and answer the questions.",
+        "passage": "One day, a fast hare laughed at a slow tortoise and asked for a race. The hare ran very quickly and soon stopped to sleep under a tree. The tortoise did not stop. He walked slowly and steadily along the path. When the hare woke up, the tortoise was already at the finish line and won the race.",
+        "questions": [
+          {
+            "question": "What did the hare do during the race?",
+            "options": [
+              "He stopped to sleep",
+              "He helped the tortoise",
+              "He went home",
+              "He drank milk"
+            ],
+            "correct": 0,
+            "explanation": "Con thỏ dừng lại ngủ dưới gốc cây."
+          },
+          {
+            "question": "How did the tortoise walk?",
+            "options": [
+              "Very fast",
+              "Slowly and steadily",
+              "Backward",
+              "With the hare"
+            ],
+            "correct": 1,
+            "explanation": "Con rùa bước chậm rãi và bền bỉ."
+          },
+          {
+            "question": "Who won the race?",
+            "options": [
+              "The fox",
+              "The hare",
+              "The tortoise",
+              "The ant"
+            ],
+            "correct": 2,
+            "explanation": "Chú rùa đã chiến thắng cuộc đua."
+          }
+        ]
+      },
+      {
+        "id": "anh5-u17-p4-ex2",
+        "type": "essay",
+        "question": "Write a short paragraph about a children's story you like and its main character. (35–60 words)",
+        "answer_guide": "Bài mẫu: My favourite story is The Tortoise and the Hare. The main characters are a fast hare and a slow tortoise. The hare was proud and slept during the race. The tortoise walked slowly and never gave up, so he won. This story teaches me to be patient.",
+        "explanation": "Tự đánh giá: đúng chủ đề, câu đủ chủ ngữ – động từ, dùng từ vựng của Unit, viết hoa đầu câu và có dấu chấm."
+      }
+    ]
+  }
+}

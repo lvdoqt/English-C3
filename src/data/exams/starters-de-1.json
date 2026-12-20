@@ -1,0 +1,194 @@
+{
+  "id": "starters-de-1",
+  "title": "Đề luyện tập chuẩn Cambridge Pre A1 Starters — Đề số 1",
+  "subtitle": "Tiểu học Lớp 1–2 (20 câu · 25 phút)",
+  "category": "primary",
+  "grade": 2,
+  "durationMinutes": 25,
+  "description": "Đề tự biên soạn theo định dạng Pre A1 Starters dành cho học sinh lớp 1–2: Từ vựng quen thuộc, Phonics, Mẫu câu giao tiếp và Đọc hiểu câu ngắn.",
+  "questions": [
+    {
+      "id": "st-q1",
+      "skill": "Từ vựng",
+      "question": "Which word means 'quả bóng'?",
+      "options": ["book", "ball", "bike", "bag"],
+      "correct": 1,
+      "explanation": "'ball' nghĩa là quả bóng. 'book' là sách, 'bike' là xe đạp, 'bag' là cặp sách.",
+      "reviewHref": "lessons/tieng-anh-1/anh1-unit-1-in-the-school-playground"
+    },
+    {
+      "id": "st-q2",
+      "skill": "Từ vựng",
+      "question": "You can drink milk from a ___.",
+      "options": ["car", "cat", "cup", "cap"],
+      "correct": 2,
+      "explanation": "'cup' nghĩa là cái cốc, dùng để uống sữa hoặc nước.",
+      "reviewHref": "lessons/tieng-anh-1/anh1-unit-2-in-the-dining-room"
+    },
+    {
+      "id": "st-q3",
+      "skill": "Phonics",
+      "question": "Which word starts with the sound /æ/ (letter A)?",
+      "options": ["apple", "door", "desk", "fish"],
+      "correct": 0,
+      "explanation": "'apple' /ˈæpl/ bắt đầu bằng chữ A và âm /æ/.",
+      "reviewHref": "lessons/tieng-anh-1/anh1-unit-3-at-the-street-market"
+    },
+    {
+      "id": "st-q4",
+      "skill": "Từ vựng",
+      "question": "Look! A yellow ___ is swimming in the water.",
+      "options": ["desk", "door", "duck", "doll"],
+      "correct": 2,
+      "explanation": "'duck' (con vịt) là con vật biết bơi trong nước.",
+      "reviewHref": "lessons/tieng-anh-1/anh1-unit-4-in-the-bedroom"
+    },
+    {
+      "id": "st-q5",
+      "skill": "Phonics",
+      "question": "Which word starts with the sound /p/ (letter P)?",
+      "options": ["kite", "popcorn", "juice", "zebra"],
+      "correct": 1,
+      "explanation": "'popcorn' /ˈpɒpkɔːn/ bắt đầu bằng chữ P và âm /p/.",
+      "reviewHref": "lessons/tieng-anh-2/anh2-unit-1-at-my-birthday-party"
+    },
+    {
+      "id": "st-q6",
+      "skill": "Từ vựng",
+      "question": "We build sandcastles on the ___ at the seaside.",
+      "options": ["sand", "river", "road", "tent"],
+      "correct": 0,
+      "explanation": "'sand' (cát) là thứ ở bãi biển để chơi xây lâu đài cát.",
+      "reviewHref": "lessons/tieng-anh-2/anh2-unit-3-at-the-seaside"
+    },
+    {
+      "id": "st-q7",
+      "skill": "Từ vựng",
+      "question": "A ___ has black and white stripes at the zoo.",
+      "options": ["monkey", "zebra", "goat", "duck"],
+      "correct": 1,
+      "explanation": "'zebra' (ngựa vằn) có sọc đen trắng.",
+      "reviewHref": "lessons/tieng-anh-2/anh2-unit-10-at-the-zoo"
+    },
+    {
+      "id": "st-q8",
+      "skill": "Phonics",
+      "question": "Which word has the sound /ʃ/ (sh)?",
+      "options": ["shirt", "table", "van", "fox"],
+      "correct": 0,
+      "explanation": "'shirt' /ʃɜːt/ có cụm âm 'sh' phát âm là /ʃ/.",
+      "reviewHref": "lessons/tieng-anh-2/anh2-unit-15-in-the-clothes-shop"
+    },
+    {
+      "id": "st-q9",
+      "skill": "Từ vựng",
+      "question": "What number comes right after twelve (12)?",
+      "options": ["eleven", "thirteen", "fourteen", "fifteen"],
+      "correct": 1,
+      "explanation": "Số liền sau 12 (twelve) là 13 (thirteen).",
+      "reviewHref": "lessons/tieng-anh-2/anh2-unit-13-in-the-maths-class"
+    },
+    {
+      "id": "st-q10",
+      "skill": "Từ vựng",
+      "question": "We sleep inside a ___ at the campsite.",
+      "options": ["table", "teapot", "tent", "kite"],
+      "correct": 2,
+      "explanation": "'tent' nghĩa là cái lều dùng để ngủ khi cắm trại.",
+      "reviewHref": "lessons/tieng-anh-2/anh2-unit-16-at-the-campsite"
+    },
+    {
+      "id": "st-q11",
+      "skill": "Giao tiếp",
+      "question": "Tom: 'Hi, I'm Tom.' — Mai: '___'",
+      "options": ["Yes, it is.", "Hi, Tom. I'm Mai.", "No, thanks.", "It's a cup."],
+      "correct": 1,
+      "explanation": "Khi bạn chào và giới thiệu tên, ta đáp lại bằng cách chào và giới thiệu tên mình.",
+      "reviewHref": "lessons/tieng-anh-1/anh1-unit-1-in-the-school-playground"
+    },
+    {
+      "id": "st-q12",
+      "skill": "Giao tiếp",
+      "question": "Is he flying a kite? — Yes, ___.",
+      "options": ["he is", "she is", "it isn't", "I am"],
+      "correct": 0,
+      "explanation": "Câu hỏi bắt đầu bằng 'Is he...?' thì trả lời khẳng định là 'Yes, he is.'",
+      "reviewHref": "lessons/tieng-anh-2/anh2-unit-2-in-the-backyard"
+    },
+    {
+      "id": "st-q13",
+      "skill": "Giao tiếp",
+      "question": "Pass me the jam, please. — ___",
+      "options": ["Bye, Bill.", "Here you are.", "He's running.", "Touch your head."],
+      "correct": 1,
+      "explanation": "Khi ai đó nhờ đưa đồ ('Pass me..., please.'), ta đưa và nói 'Here you are.'",
+      "reviewHref": "lessons/tieng-anh-2/anh2-unit-7-in-the-kitchen"
+    },
+    {
+      "id": "st-q14",
+      "skill": "Giao tiếp",
+      "question": "Who's this? — ___ is my sister.",
+      "options": ["This", "They", "What", "Where"],
+      "correct": 0,
+      "explanation": "Trả lời cho câu hỏi 'Who's this?' bằng 'This is my sister.'",
+      "reviewHref": "lessons/tieng-anh-2/anh2-unit-14-at-home"
+    },
+    {
+      "id": "st-q15",
+      "skill": "Ngữ pháp",
+      "question": "The cake ___ on the table.",
+      "options": ["am", "is", "are", "do"],
+      "correct": 1,
+      "explanation": "'The cake' là danh từ số ít nên đi với động từ 'is'.",
+      "reviewHref": "lessons/tieng-anh-2/anh2-unit-12-at-the-cafe"
+    },
+    {
+      "id": "st-q16",
+      "skill": "Ngữ pháp",
+      "question": "The grapes ___ on the table.",
+      "options": ["is", "am", "are", "be"],
+      "correct": 2,
+      "explanation": "'The grapes' là danh từ số nhiều nên đi với động từ 'are'.",
+      "reviewHref": "lessons/tieng-anh-2/anh2-unit-12-at-the-cafe"
+    },
+    {
+      "id": "st-q17",
+      "skill": "Ngữ pháp",
+      "question": "Where are the shoes? — ___ over there.",
+      "options": ["It's", "He's", "She's", "They're"],
+      "correct": 3,
+      "explanation": "'shoes' là số nhiều nên dùng đại từ 'They're' (= They are).",
+      "reviewHref": "lessons/tieng-anh-2/anh2-unit-15-in-the-clothes-shop"
+    },
+    {
+      "id": "st-q18",
+      "skill": "Đọc hiểu",
+      "passage": "Hi! I am Mai. Today is my birthday party. The pizza and popcorn are on the table. My friend Nam likes pizza. I like sweet popcorn. We are very happy!",
+      "question": "What party is it today?",
+      "options": ["A school party", "Mai's birthday party", "A tea party", "A zoo party"],
+      "correct": 1,
+      "explanation": "Trong đoạn văn: 'Today is my birthday party.' (của Mai).",
+      "reviewHref": "lessons/tieng-anh-2/anh2-unit-1-at-my-birthday-party"
+    },
+    {
+      "id": "st-q19",
+      "skill": "Đọc hiểu",
+      "passage": "Hi! I am Mai. Today is my birthday party. The pizza and popcorn are on the table. My friend Nam likes pizza. I like sweet popcorn. We are very happy!",
+      "question": "What does Nam like?",
+      "options": ["Popcorn", "Milk", "Pizza", "Grapes"],
+      "correct": 2,
+      "explanation": "Câu trong bài: 'My friend Nam likes pizza.'",
+      "reviewHref": "lessons/tieng-anh-2/anh2-unit-1-at-my-birthday-party"
+    },
+    {
+      "id": "st-q20",
+      "skill": "Đọc hiểu",
+      "passage": "Hi! I am Mai. Today is my birthday party. The pizza and popcorn are on the table. My friend Nam likes pizza. I like sweet popcorn. We are very happy!",
+      "question": "Where are the pizza and popcorn?",
+      "options": ["On the table", "In the tent", "On the bed", "In the bag"],
+      "correct": 0,
+      "explanation": "Câu trong bài: 'The pizza and popcorn are on the table.'",
+      "reviewHref": "lessons/tieng-anh-2/anh2-unit-1-at-my-birthday-party"
+    }
+  ]
+}

@@ -1,0 +1,324 @@
+{
+  "subject": "Tiếng Anh 3",
+  "subject_id": 49,
+  "lessons": [
+    {
+      "id": "anh3-review-3",
+      "name": "Review 3 (Units 11 - 15)",
+      "slug": "review-3-units-11-15",
+      "chapter": "Review 3",
+      "chapter_id": "A3",
+      "lesson_id": 18,
+      "description": "Ôn tập từ vựng, mẫu câu và đọc hiểu từ Unit 11 đến Unit 15 — Tiếng Anh 3 Global Success.",
+      "duration_minutes": 35,
+      "difficulty_level": "easy",
+      "is_published": true,
+      "content": {
+        "theory": {
+          "title": "Review 3: Units 11–15 (Tiếng Anh 3)",
+          "sections": [
+            {
+              "heading": "1. Tổng hợp Từ vựng",
+              "content": "<p class='font-bold mt-3'>Unit 11: My family (Gia đình của tớ)</p><ul class='list-disc pl-6 space-y-1'><li><strong>father</strong> /ˈfɑːðə/ — bố</li><li><strong>mother</strong> /ˈmʌðə/ — mẹ</li><li><strong>brother</strong> /ˈbrʌðə/ — anh/em trai</li><li><strong>sister</strong> /ˈsɪstə/ — chị/em gái</li><li><strong>grandmother</strong> /ˈɡrænmʌðə/ — bà</li><li><strong>grandfather</strong> /ˈɡrænfɑːðə/ — ông</li></ul><p class='font-bold mt-3'>Unit 12: Jobs (Nghề nghiệp)</p><ul class='list-disc pl-6 space-y-1'><li><strong>doctor</strong> /ˈdɒktə/ — bác sĩ</li><li><strong>nurse</strong> /nɜːs/ — y tá</li><li><strong>farmer</strong> /ˈfɑːmə/ — nông dân</li><li><strong>driver</strong> /ˈdraɪvə/ — tài xế</li><li><strong>singer</strong> /ˈsɪŋə/ — ca sĩ</li><li><strong>worker</strong> /ˈwɜːkə/ — công nhân</li></ul><p class='font-bold mt-3'>Unit 13: My house (Ngôi nhà của tớ)</p><ul class='list-disc pl-6 space-y-1'><li><strong>house</strong> /haʊs/ — ngôi nhà</li><li><strong>living room</strong> /ˈlɪvɪŋ ruːm/ — phòng khách</li><li><strong>kitchen</strong> /ˈkɪtʃɪn/ — nhà bếp</li><li><strong>bathroom</strong> /ˈbɑːθruːm/ — phòng tắm</li><li><strong>garden</strong> /ˈɡɑːdn/ — khu vườn</li><li><strong>yard</strong> /jɑːd/ — sân</li></ul><p class='font-bold mt-3'>Unit 14: My bedroom (Phòng ngủ của tớ)</p><ul class='list-disc pl-6 space-y-1'><li><strong>bed</strong> /bed/ — giường</li><li><strong>desk</strong> /desk/ — bàn học</li><li><strong>chair</strong> /tʃeə/ — cái ghế</li><li><strong>lamp</strong> /læmp/ — đèn bàn</li><li><strong>wardrobe</strong> /ˈwɔːdrəʊb/ — tủ quần áo</li><li><strong>poster</strong> /ˈpəʊstə/ — áp phích</li></ul><p class='font-bold mt-3'>Unit 15: At the dining table (Bên bàn ăn)</p><ul class='list-disc pl-6 space-y-1'><li><strong>rice</strong> /raɪs/ — cơm, gạo</li><li><strong>fish</strong> /fɪʃ/ — cá</li><li><strong>chicken</strong> /ˈtʃɪkɪn/ — thịt gà</li><li><strong>vegetables</strong> /ˈvedʒtəblz/ — rau củ</li><li><strong>milk</strong> /mɪlk/ — sữa</li><li><strong>water</strong> /ˈwɔːtə/ — nước</li></ul>"
+            },
+            {
+              "heading": "2. Tổng hợp Mẫu câu",
+              "content": "<ul class='list-disc pl-6 space-y-2'><li><strong>Unit 11:</strong> Who&#x27;s that? - She&#x27;s my sister. — Hỏi và nói người đó là ai trong gia đình.</li><li><strong>Unit 11:</strong> How old is your brother? - He&#x27;s ten. — Hỏi tuổi người thân.</li><li><strong>Unit 12:</strong> What does your father do? - He&#x27;s a driver. — Hỏi và nói nghề nghiệp của người khác.</li><li><strong>Unit 12:</strong> What do you want to be? - I want to be a doctor. — Hỏi và nói về nghề mơ ước.</li><li><strong>Unit 13:</strong> There is a table in the kitchen. — Nói có một vật ở đâu đó.</li><li><strong>Unit 13:</strong> Is there a garden? - Yes, there is. — Hỏi có vật nào đó ở nhà không.</li><li><strong>Unit 14:</strong> Where&#x27;s the lamp? - It&#x27;s on the desk. — Hỏi và nói vị trí của đồ vật.</li><li><strong>Unit 14:</strong> What&#x27;s in your room? - There is a bed. — Hỏi và nói trong phòng có gì.</li><li><strong>Unit 15:</strong> I&#x27;d like some rice, please. — Đề nghị lịch sự khi muốn ăn hoặc uống gì.</li><li><strong>Unit 15:</strong> Would you like some milk? - Yes, please. — Mời ai đó ăn hoặc uống.</li></ul>"
+            },
+            {
+              "heading": "Nguồn và cách sử dụng",
+              "content": "<p>Đề ôn bổ trợ tự biên soạn cho <strong>Global Success 3, Units 11–15</strong>. Có thể làm trực tiếp hoặc vào Phòng Luyện Thi (35 phút bấm giờ).</p>"
+            }
+          ]
+        },
+        "exercises": [
+          {
+            "id": "anh3-r3-ex1",
+            "type": "mcq",
+            "question": "Từ tiếng Anh nào có nghĩa là “bố”?",
+            "options": [
+              "father",
+              "thanks",
+              "name",
+              "spell"
+            ],
+            "correct": 0,
+            "explanation": "“bố” là “father”."
+          },
+          {
+            "id": "anh3-r3-ex2",
+            "type": "mcq",
+            "question": "[Unit 11] Điền từ đúng: “My ______ is ten.” (Anh trai mình mười tuổi.)",
+            "options": [
+              "teacher",
+              "this",
+              "that",
+              "brother"
+            ],
+            "correct": 3,
+            "explanation": "Câu đầy đủ: My brother is ten."
+          },
+          {
+            "id": "anh3-r3-ex3",
+            "type": "mcq",
+            "question": "[Unit 11] Câu “Who's that? - She's my sister.” dùng khi nào?",
+            "options": [
+              "Hỏi và nói người đó là ai trong gia đình.",
+              "Hỏi cách đánh vần tên.",
+              "Giới thiệu người ở gần.",
+              "Hỏi người ở xa là ai."
+            ],
+            "correct": 0,
+            "explanation": "“Who's that? - He's / She's my [family member].”: Hỏi và nói người đó là ai trong gia đình."
+          },
+          {
+            "id": "anh3-r3-ex4",
+            "type": "mcq",
+            "question": "Từ “nurse” có nghĩa là gì?",
+            "options": [
+              "cảm ơn",
+              "y tá",
+              "tên",
+              "đánh vần"
+            ],
+            "correct": 1,
+            "explanation": "nurse: y tá."
+          },
+          {
+            "id": "anh3-r3-ex5",
+            "type": "mcq",
+            "question": "[Unit 12] Điền từ đúng: “My uncle is a ______.” (Chú mình là tài xế.)",
+            "options": [
+              "driver",
+              "this",
+              "that",
+              "boy"
+            ],
+            "correct": 0,
+            "explanation": "Câu đầy đủ: My uncle is a driver."
+          },
+          {
+            "id": "anh3-r3-ex6",
+            "type": "mcq",
+            "question": "[Unit 12] Câu “What do you want to be? - I want to be a doctor.” dùng khi nào?",
+            "options": [
+              "Giới thiệu người ở gần.",
+              "Hỏi và nói về nghề mơ ước.",
+              "Hỏi người ở xa là ai.",
+              "Giới thiệu bộ phận cơ thể của mình."
+            ],
+            "correct": 1,
+            "explanation": "“What do you want to be? - I want to be a [job].”: Hỏi và nói về nghề mơ ước."
+          },
+          {
+            "id": "anh3-r3-ex7",
+            "type": "mcq",
+            "question": "Từ tiếng Anh nào có nghĩa là “nhà bếp”?",
+            "options": [
+              "spell",
+              "nice",
+              "kitchen",
+              "meet"
+            ],
+            "correct": 2,
+            "explanation": "“nhà bếp” là “kitchen”."
+          },
+          {
+            "id": "anh3-r3-ex8",
+            "type": "mcq",
+            "question": "[Unit 13] Điền từ đúng: “There are flowers in the ______.” (Có hoa trong vườn.)",
+            "options": [
+              "that",
+              "garden",
+              "boy",
+              "girl"
+            ],
+            "correct": 1,
+            "explanation": "Câu đầy đủ: There are flowers in the garden."
+          },
+          {
+            "id": "anh3-r3-ex9",
+            "type": "mcq",
+            "question": "[Unit 13] Câu “There is a table in the kitchen.” dùng khi nào?",
+            "options": [
+              "Hỏi người ở xa là ai.",
+              "Giới thiệu bộ phận cơ thể của mình.",
+              "Nói có một vật ở đâu đó.",
+              "Nói mình có mấy bộ phận cơ thể."
+            ],
+            "correct": 2,
+            "explanation": "“There is a [thing] in the [place].”: Nói có một vật ở đâu đó."
+          },
+          {
+            "id": "anh3-r3-ex10",
+            "type": "mcq",
+            "question": "Từ “lamp” có nghĩa là gì?",
+            "options": [
+              "đánh vần",
+              "vui, tốt",
+              "gặp",
+              "đèn bàn"
+            ],
+            "correct": 3,
+            "explanation": "lamp: đèn bàn."
+          },
+          {
+            "id": "anh3-r3-ex11",
+            "type": "mcq",
+            "question": "[Unit 14] Điền từ đúng: “I have a ______ on the wall.” (Mình có một tấm áp phích trên tường.)",
+            "options": [
+              "boy",
+              "girl",
+              "poster",
+              "old"
+            ],
+            "correct": 2,
+            "explanation": "Câu đầy đủ: I have a poster on the wall."
+          },
+          {
+            "id": "anh3-r3-ex12",
+            "type": "mcq",
+            "question": "[Unit 14] Câu “What's in your room? - There is a bed.” dùng khi nào?",
+            "options": [
+              "Giới thiệu bộ phận cơ thể của mình.",
+              "Nói mình có mấy bộ phận cơ thể.",
+              "Hỏi và nói sở thích.",
+              "Hỏi và nói trong phòng có gì."
+            ],
+            "correct": 3,
+            "explanation": "“What's in your room? - There is a [thing].”: Hỏi và nói trong phòng có gì."
+          },
+          {
+            "id": "anh3-r3-ex13",
+            "type": "mcq",
+            "question": "Từ tiếng Anh nào có nghĩa là “sữa”?",
+            "options": [
+              "milk",
+              "meet",
+              "friend",
+              "teacher"
+            ],
+            "correct": 0,
+            "explanation": "“sữa” là “milk”."
+          },
+          {
+            "id": "anh3-r3-ex14",
+            "type": "mcq",
+            "question": "[Unit 15] Điền từ đúng: “I eat ______ every day.” (Mình ăn cơm mỗi ngày.)",
+            "options": [
+              "girl",
+              "old",
+              "yes",
+              "rice"
+            ],
+            "correct": 3,
+            "explanation": "Câu đầy đủ: I eat rice every day."
+          },
+          {
+            "id": "anh3-r3-ex15",
+            "type": "mcq",
+            "question": "[Unit 15] Câu “I'd like some rice, please.” dùng khi nào?",
+            "options": [
+              "Đề nghị lịch sự khi muốn ăn hoặc uống gì.",
+              "Nói mình có mấy bộ phận cơ thể.",
+              "Hỏi và nói sở thích.",
+              "Hỏi bạn có thích hoạt động nào không."
+            ],
+            "correct": 0,
+            "explanation": "“I'd like some [food / drink], please.”: Đề nghị lịch sự khi muốn ăn hoặc uống gì."
+          },
+          {
+            "id": "anh3-r3-reading1",
+            "type": "reading",
+            "question": "Read and answer.",
+            "passage": "This is a photo of my family. My father is tall. My mother is short. My grandmother is next to her. My brother is ten years old. I am eight. We love each other very much.",
+            "questions": [
+              {
+                "question": "Who is tall?",
+                "options": [
+                  "Mother",
+                  "Brother",
+                  "Father",
+                  "Grandmother"
+                ],
+                "correct": 2,
+                "explanation": "My father is tall."
+              },
+              {
+                "question": "How old is the brother?",
+                "options": [
+                  "Six",
+                  "Ten",
+                  "Eight",
+                  "Seven"
+                ],
+                "correct": 1,
+                "explanation": "He is ten years old."
+              },
+              {
+                "question": "Who is next to the mother?",
+                "options": [
+                  "Grandmother",
+                  "Father",
+                  "Sister",
+                  "Brother"
+                ],
+                "correct": 0,
+                "explanation": "Bà đứng cạnh mẹ."
+              }
+            ]
+          },
+          {
+            "id": "anh3-r3-m1",
+            "type": "matching",
+            "question": "Ghép từ tiêu biểu của Units 11–15 với nghĩa tiếng Việt:",
+            "pairs": [
+              {
+                "left": "father",
+                "right": "bố"
+              },
+              {
+                "left": "doctor",
+                "right": "bác sĩ"
+              },
+              {
+                "left": "house",
+                "right": "ngôi nhà"
+              },
+              {
+                "left": "bed",
+                "right": "giường"
+              },
+              {
+                "left": "rice",
+                "right": "cơm, gạo"
+              }
+            ],
+            "explanation": "Mỗi từ đại diện cho một Unit."
+          },
+          {
+            "id": "anh3-r3-fib1",
+            "type": "fib",
+            "mode": "easy",
+            "question_text": "Điền từ còn thiếu:",
+            "sentences": [
+              "My {0} is a doctor. He is tall.",
+              "The {0} works in a hospital.",
+              "We cook in the {0}.",
+              "I sleep in my {0}.",
+              "We eat {0} with fish."
+            ],
+            "blanks": [
+              "father",
+              "doctor",
+              "kitchen",
+              "bed",
+              "rice"
+            ],
+            "explanation": "Đáp án: father, doctor, kitchen, bed, rice."
+          }
+        ]
+      }
+    }
+  ]
+}

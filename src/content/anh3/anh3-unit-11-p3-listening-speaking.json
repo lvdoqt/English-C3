@@ -1,0 +1,139 @@
+{
+  "id": "anh3-unit-11-p3",
+  "name": "Part 3: Listening & Speaking — My family",
+  "content": {
+    "theory": {
+      "title": "Nghe & Nói — Unit 11: My family",
+      "sections": [
+        {
+          "heading": "1. Dialogue — Hội thoại Unit 11",
+          "content": "<div class='bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl p-5 space-y-2'><p><strong class='text-sky-700 dark:text-sky-300'>Tom:</strong> Look at this photo, Mai.</p><p><strong class='text-sky-700 dark:text-sky-300'>Mai:</strong> Who&#x27;s that man?</p><p><strong class='text-sky-700 dark:text-sky-300'>Tom:</strong> He&#x27;s my father.</p><p><strong class='text-sky-700 dark:text-sky-300'>Mai:</strong> And who&#x27;s that girl?</p><p><strong class='text-sky-700 dark:text-sky-300'>Tom:</strong> She&#x27;s my sister. She&#x27;s six years old.</p><p><strong class='text-sky-700 dark:text-sky-300'>Mai:</strong> You have a nice family.</p></div>"
+        },
+        {
+          "heading": "2. Model Sentences — Câu mẫu luyện nói",
+          "content": "<ul class='list-disc pl-6 space-y-2 font-medium'><li>Who&#x27;s that? - She&#x27;s my sister.</li><li>How old is your brother? - He&#x27;s ten.</li><li>My father is tall.</li><li>My mother is kind.</li><li>My brother is ten.</li></ul>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 3, Unit 11</strong> (My family). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Nghe hội thoại & Chọn câu",
+    "exercises_heading": "Bài tập Nghe & Nói",
+    "practice": [
+      {
+        "id": "anh3-u11-p3-read1",
+        "type": "reading",
+        "title": "Dialogue — My family",
+        "text": "Tom: Look at this photo, Mai.\nMai: Who's that man?\nTom: He's my father.\nMai: And who's that girl?\nTom: She's my sister. She's six years old.\nMai: You have a nice family."
+      },
+      {
+        "id": "anh3-u11-p3-au1",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "Who's that man?",
+        "options": [
+          "Who's that man?",
+          "He's my father.",
+          "And who's that girl?",
+          "She's my sister. She's six years old."
+        ],
+        "correct": 0,
+        "explanation": "Câu vừa nghe: “Who's that man?”."
+      },
+      {
+        "id": "anh3-u11-p3-au3",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "And who's that girl?",
+        "options": [
+          "She's my sister. She's six years old.",
+          "You have a nice family.",
+          "And who's that girl?",
+          "What does your mother do, Lan?"
+        ],
+        "correct": 2,
+        "explanation": "Câu vừa nghe: “And who's that girl?”."
+      },
+      {
+        "id": "anh3-u11-p3-au5",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "You have a nice family.",
+        "options": [
+          "You have a nice family.",
+          "What does your mother do, Lan?",
+          "She's a nurse.",
+          "What does your father do?"
+        ],
+        "correct": 0,
+        "explanation": "Câu vừa nghe: “You have a nice family.”."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh3-u11-p3-ex1",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "Who's that man?",
+          "I like your poster.",
+          "Dinner is ready. Come to the table.",
+          "Wow! I'm hungry."
+        ],
+        "correct": 0,
+        "explanation": "Câu “Who's that man?” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh3-u11-p3-ex2",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "Dinner is ready. Come to the table.",
+          "And who's that girl?",
+          "Wow! I'm hungry.",
+          "Would you like some chicken?"
+        ],
+        "correct": 1,
+        "explanation": "Câu “And who's that girl?” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh3-u11-p3-ex3",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "Wow! I'm hungry.",
+          "Would you like some chicken?",
+          "You have a nice family.",
+          "Yes, please."
+        ],
+        "correct": 2,
+        "explanation": "Câu “You have a nice family.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh3-u11-p3-ex4",
+        "type": "msq",
+        "question_text": "Chọn Đúng/Sai: câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "Look at this photo, Mai.",
+          "Goodbye, Mai!",
+          "He's my father.",
+          "Bye, Tom!"
+        ],
+        "correct": [
+          0,
+          2
+        ],
+        "explanation": "Đúng: “Look at this photo, Mai.”, “He's my father.”. Hai câu còn lại thuộc Unit khác."
+      },
+      {
+        "id": "anh3-u11-p3-ex5",
+        "type": "sa",
+        "question_text": "Viết từ tiếng Anh có nghĩa là “bố” (chữ cái đầu: f...):",
+        "correct": "father",
+        "explanation": "Đáp án: “father”."
+      }
+    ]
+  }
+}

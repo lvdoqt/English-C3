@@ -1,0 +1,87 @@
+{
+  "id": "anh4-unit-17-p4",
+  "name": "Part 4: Reading & Writing — In the city",
+  "content": {
+    "theory": {
+      "title": "Đọc & Viết — Unit 17: In the city",
+      "sections": [
+        {
+          "heading": "1. Reading — My busy city",
+          "content": "<div class='bg-amber-50 dark:bg-amber-900/20 border-l-4 border-amber-500 p-5 rounded-xl whitespace-pre-line leading-relaxed'>I live in a big city. There is a lot of traffic in the morning. Near my house there is a market, a hospital and a long bridge. I go to school by bus. The bus stop is at the end of my street. I like my city, but it is noisy.</div>"
+        },
+        {
+          "heading": "2. Đề bài (Task) — Luyện viết",
+          "content": "<p>Write about the place where you live. Say what there is in your street or city.</p><p class='mt-2 font-semibold'>Độ dài gợi ý: 25–50 words.</p>"
+        },
+        {
+          "heading": "3. Bài mẫu tham khảo (Model answer)",
+          "content": "<p class='italic'>I live in a busy city. There is a market and a hospital near my house. There is also a bridge over the river. I go to school by bus. The bus stop is next to my school. I like my city.</p>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 4, Unit 17</strong> (In the city). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Đọc bài và nghe đọc mẫu",
+    "exercises_heading": "Bài tập Đọc hiểu & Viết",
+    "practice": [
+      {
+        "id": "anh4-u17-p4-read1",
+        "type": "reading",
+        "title": "My busy city",
+        "text": "I live in a big city. There is a lot of traffic in the morning. Near my house there is a market, a hospital and a long bridge. I go to school by bus. The bus stop is at the end of my street. I like my city, but it is noisy."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh4-u17-p4-ex1",
+        "type": "reading",
+        "question": "Read the text and answer the questions.",
+        "passage": "I live in a big city. There is a lot of traffic in the morning. Near my house there is a market, a hospital and a long bridge. I go to school by bus. The bus stop is at the end of my street. I like my city, but it is noisy.",
+        "questions": [
+          {
+            "question": "When is there a lot of traffic?",
+            "options": [
+              "At night",
+              "In the afternoon",
+              "At noon",
+              "In the morning"
+            ],
+            "correct": 3,
+            "explanation": "Buổi sáng xe cộ rất đông."
+          },
+          {
+            "question": "How does the writer go to school?",
+            "options": [
+              "By bus",
+              "By bike",
+              "On foot",
+              "By car"
+            ],
+            "correct": 0,
+            "explanation": "Bạn ấy đi học bằng xe buýt."
+          },
+          {
+            "question": "What does the writer say about the city?",
+            "options": [
+              "It is small",
+              "It is noisy",
+              "It is cold",
+              "It is quiet"
+            ],
+            "correct": 1,
+            "explanation": "Bạn ấy nói thành phố ồn ào."
+          }
+        ]
+      },
+      {
+        "id": "anh4-u17-p4-ex2",
+        "type": "essay",
+        "question": "Write about the place where you live. Say what there is in your street or city. (25–50 words)",
+        "answer_guide": "Bài mẫu: I live in a busy city. There is a market and a hospital near my house. There is also a bridge over the river. I go to school by bus. The bus stop is next to my school. I like my city.",
+        "explanation": "Tự đánh giá: đúng chủ đề, câu đủ chủ ngữ – động từ, dùng từ vựng của Unit, viết hoa đầu câu và có dấu chấm."
+      }
+    ]
+  }
+}

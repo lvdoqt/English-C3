@@ -1,0 +1,87 @@
+{
+  "id": "anh3-unit-18-p4",
+  "name": "Part 4: Reading & Writing — Playing and doing",
+  "content": {
+    "theory": {
+      "title": "Đọc & Viết — Unit 18: Playing and doing",
+      "sections": [
+        {
+          "heading": "1. Reading — Sunday in the park",
+          "content": "<div class='bg-amber-50 dark:bg-amber-900/20 border-l-4 border-amber-500 p-5 rounded-xl whitespace-pre-line leading-relaxed'>It is Sunday. We are in the park. My father is riding a bike. My mother is walking. My brother is flying a kite. I am running with my dog. We are all very happy today.</div>"
+        },
+        {
+          "heading": "2. Đề bài (Task) — Luyện viết",
+          "content": "<p>Write about what people are doing now. Say what you are doing. Say what your friend or family is doing.</p><p class='mt-2 font-semibold'>Độ dài gợi ý: 20–40 words.</p>"
+        },
+        {
+          "heading": "3. Bài mẫu tham khảo (Model answer)",
+          "content": "<p class='italic'>I am in the park with my family. I am riding a bike. My brother is flying a kite. My mother is watching us. We are having fun today.</p>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 3, Unit 18</strong> (Playing and doing). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Đọc bài và nghe đọc mẫu",
+    "exercises_heading": "Bài tập Đọc hiểu & Viết",
+    "practice": [
+      {
+        "id": "anh3-u18-p4-read1",
+        "type": "reading",
+        "title": "Sunday in the park",
+        "text": "It is Sunday. We are in the park. My father is riding a bike. My mother is walking. My brother is flying a kite. I am running with my dog. We are all very happy today."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh3-u18-p4-ex1",
+        "type": "reading",
+        "question": "Read the text and answer the questions.",
+        "passage": "It is Sunday. We are in the park. My father is riding a bike. My mother is walking. My brother is flying a kite. I am running with my dog. We are all very happy today.",
+        "questions": [
+          {
+            "question": "What is the father doing?",
+            "options": [
+              "Walking",
+              "Flying a kite",
+              "Riding a bike",
+              "Running"
+            ],
+            "correct": 2,
+            "explanation": "My father is riding a bike."
+          },
+          {
+            "question": "Who is flying a kite?",
+            "options": [
+              "The writer",
+              "The brother",
+              "The mother",
+              "The dog"
+            ],
+            "correct": 1,
+            "explanation": "My brother is flying a kite."
+          },
+          {
+            "question": "Who runs with the dog?",
+            "options": [
+              "The writer",
+              "The father",
+              "The mother",
+              "The brother"
+            ],
+            "correct": 0,
+            "explanation": "I am running with my dog."
+          }
+        ]
+      },
+      {
+        "id": "anh3-u18-p4-ex2",
+        "type": "essay",
+        "question": "Write about what people are doing now. Say what you are doing. Say what your friend or family is doing. (20–40 words)",
+        "answer_guide": "Bài mẫu: I am in the park with my family. I am riding a bike. My brother is flying a kite. My mother is watching us. We are having fun today.",
+        "explanation": "Tự đánh giá: đúng chủ đề, câu đủ chủ ngữ – động từ, dùng từ vựng của Unit, viết hoa đầu câu và có dấu chấm."
+      }
+    ]
+  }
+}

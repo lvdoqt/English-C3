@@ -1,0 +1,139 @@
+{
+  "id": "anh5-unit-18-p3",
+  "name": "Part 3: Listening & Speaking — Means of transport",
+  "content": {
+    "theory": {
+      "title": "Nghe & Nói — Unit 18: Means of transport",
+      "sections": [
+        {
+          "heading": "1. Dialogue — Hội thoại Unit 18",
+          "content": "<div class='bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl p-5 space-y-2'><p><strong class='text-sky-700 dark:text-sky-300'>Nam:</strong> Where do you want to visit this weekend, Mai?</p><p><strong class='text-sky-700 dark:text-sky-300'>Mai:</strong> I want to visit the history museum.</p><p><strong class='text-sky-700 dark:text-sky-300'>Nam:</strong> How can you get there?</p><p><strong class='text-sky-700 dark:text-sky-300'>Mai:</strong> I can take a bus. It&#x27;s cheap and safe.</p><p><strong class='text-sky-700 dark:text-sky-300'>Nam:</strong> How about going to Da Nang in summer?</p><p><strong class='text-sky-700 dark:text-sky-300'>Mai:</strong> We can go by plane or by train.</p><p><strong class='text-sky-700 dark:text-sky-300'>Nam:</strong> Going by train is fun because we see nice views!</p></div>"
+        },
+        {
+          "heading": "2. Model Sentences — Câu mẫu luyện nói",
+          "content": "<ul class='list-disc pl-6 space-y-2 font-medium'><li>Where do you want to visit? I want to visit Ha Long Bay.</li><li>How can I get to the museum? You can take a bus.</li><li>I go to school by bus.</li><li>We took a taxi to the station.</li><li>My family travelled to Hue by train.</li></ul>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 5, Unit 18</strong> (Means of transport). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Nghe hội thoại & Chọn câu",
+    "exercises_heading": "Bài tập Nghe & Nói",
+    "practice": [
+      {
+        "id": "anh5-u18-p3-read1",
+        "type": "reading",
+        "title": "Dialogue — Means of transport",
+        "text": "Nam: Where do you want to visit this weekend, Mai?\nMai: I want to visit the history museum.\nNam: How can you get there?\nMai: I can take a bus. It's cheap and safe.\nNam: How about going to Da Nang in summer?\nMai: We can go by plane or by train.\nNam: Going by train is fun because we see nice views!"
+      },
+      {
+        "id": "anh5-u18-p3-au1",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "I want to visit the history museum.",
+        "options": [
+          "Once a week, at the weekend.",
+          "What do you want to be, Quan?",
+          "I want to be a firefighter.",
+          "I want to visit the history museum."
+        ],
+        "correct": 3,
+        "explanation": "Câu vừa nghe: “I want to visit the history museum.”."
+      },
+      {
+        "id": "anh5-u18-p3-au3",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "I can take a bus. It's cheap and safe.",
+        "options": [
+          "I want to be a firefighter.",
+          "I can take a bus. It's cheap and safe.",
+          "Why do you want to be a firefighter?",
+          "Because I want to help people."
+        ],
+        "correct": 1,
+        "explanation": "Câu vừa nghe: “I can take a bus. It's cheap and safe.”."
+      },
+      {
+        "id": "anh5-u18-p3-au5",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "We can go by plane or by train.",
+        "options": [
+          "Because I want to help people.",
+          "That's great! And you, Lisa?",
+          "I want to be an architect because I like drawing houses.",
+          "We can go by plane or by train."
+        ],
+        "correct": 3,
+        "explanation": "Câu vừa nghe: “We can go by plane or by train.”."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh5-u18-p3-ex1",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "Let's join them after that.",
+          "Where did you go on your school trip, Bill?",
+          "We went to the science museum.",
+          "I want to visit the history museum."
+        ],
+        "correct": 3,
+        "explanation": "Câu “I want to visit the history museum.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh5-u18-p3-ex2",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "I can take a bus. It's cheap and safe.",
+          "Where did you go on your school trip, Bill?",
+          "We went to the science museum.",
+          "How did you get there?"
+        ],
+        "correct": 0,
+        "explanation": "Câu “I can take a bus. It's cheap and safe.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh5-u18-p3-ex3",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "We went to the science museum.",
+          "We can go by plane or by train.",
+          "How did you get there?",
+          "We went by coach."
+        ],
+        "correct": 1,
+        "explanation": "Câu “We can go by plane or by train.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh5-u18-p3-ex4",
+        "type": "msq",
+        "question_text": "Chọn Đúng/Sai: câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "Where do you want to visit this weekend, Mai?",
+          "I'm going to visit a beautiful island with my family.",
+          "How can you get there?",
+          "What are you going to do there?"
+        ],
+        "correct": [
+          0,
+          2
+        ],
+        "explanation": "Đúng: “Where do you want to visit this weekend, Mai?”, “How can you get there?”. Hai câu còn lại thuộc Unit khác."
+      },
+      {
+        "id": "anh5-u18-p3-ex5",
+        "type": "sa",
+        "question_text": "Viết từ tiếng Anh có nghĩa là “xe buýt” (chữ cái đầu: b...):",
+        "correct": "bus",
+        "explanation": "Đáp án: “bus”."
+      }
+    ]
+  }
+}

@@ -1,0 +1,324 @@
+{
+  "subject": "Tiếng Anh 4",
+  "subject_id": 50,
+  "lessons": [
+    {
+      "id": "anh4-review-4",
+      "name": "Review 4 (Units 16 - 20)",
+      "slug": "review-4-units-16-20",
+      "chapter": "Review 4",
+      "chapter_id": "A4",
+      "lesson_id": 24,
+      "description": "Ôn tập từ vựng, mẫu câu và đọc hiểu từ Unit 16 đến Unit 20 — Tiếng Anh 4 Global Success.",
+      "duration_minutes": 35,
+      "difficulty_level": "easy",
+      "is_published": true,
+      "content": {
+        "theory": {
+          "title": "Review 4: Units 16–20 (Tiếng Anh 4)",
+          "sections": [
+            {
+              "heading": "1. Tổng hợp Từ vựng",
+              "content": "<p class='font-bold mt-3'>Unit 16: Weather (Thời tiết)</p><ul class='list-disc pl-6 space-y-1'><li><strong>sunny</strong> /ˈsʌni/ — có nắng</li><li><strong>rainy</strong> /ˈreɪni/ — có mưa</li><li><strong>windy</strong> /ˈwɪndi/ — có gió</li><li><strong>cloudy</strong> /ˈklaʊdi/ — nhiều mây</li><li><strong>cold</strong> /kəʊld/ — lạnh</li><li><strong>umbrella</strong> /ʌmˈbrelə/ — cái ô</li></ul><p class='font-bold mt-3'>Unit 17: In the city (Ở thành phố)</p><ul class='list-disc pl-6 space-y-1'><li><strong>bus stop</strong> /ˈbʌs stɒp/ — trạm xe buýt</li><li><strong>bridge</strong> /brɪdʒ/ — cây cầu</li><li><strong>market</strong> /ˈmɑːkɪt/ — chợ</li><li><strong>hospital</strong> /ˈhɒspɪtl/ — bệnh viện</li><li><strong>traffic</strong> /ˈtræfɪk/ — giao thông</li><li><strong>street</strong> /striːt/ — con phố</li></ul><p class='font-bold mt-3'>Unit 18: At the shopping centre (Ở trung tâm mua sắm)</p><ul class='list-disc pl-6 space-y-1'><li><strong>shopping centre</strong> /ˈʃɒpɪŋ ˌsentə/ — trung tâm mua sắm</li><li><strong>T-shirt</strong> /ˈtiː ʃɜːt/ — áo phông</li><li><strong>skirt</strong> /skɜːt/ — chân váy</li><li><strong>shoes</strong> /ʃuːz/ — đôi giày</li><li><strong>expensive</strong> /ɪkˈspensɪv/ — đắt</li><li><strong>cheap</strong> /tʃiːp/ — rẻ</li></ul><p class='font-bold mt-3'>Unit 19: The animal world (Thế giới động vật)</p><ul class='list-disc pl-6 space-y-1'><li><strong>elephant</strong> /ˈelɪfənt/ — con voi</li><li><strong>monkey</strong> /ˈmʌŋki/ — con khỉ</li><li><strong>crocodile</strong> /ˈkrɒkədaɪl/ — cá sấu</li><li><strong>dolphin</strong> /ˈdɒlfɪn/ — cá heo</li><li><strong>tiger</strong> /ˈtaɪɡə/ — con hổ</li><li><strong>giraffe</strong> /dʒɪˈrɑːf/ — hươu cao cổ</li></ul><p class='font-bold mt-3'>Unit 20: At summer camp (Ở trại hè)</p><ul class='list-disc pl-6 space-y-1'><li><strong>camp</strong> /kæmp/ — trại</li><li><strong>tent</strong> /tent/ — cái lều</li><li><strong>campfire</strong> /ˈkæmpfaɪə/ — lửa trại</li><li><strong>backpack</strong> /ˈbækpæk/ — ba lô</li><li><strong>hiking</strong> /ˈhaɪkɪŋ/ — đi bộ đường dài</li><li><strong>torch</strong> /tɔːtʃ/ — đèn pin</li></ul>"
+            },
+            {
+              "heading": "2. Tổng hợp Mẫu câu",
+              "content": "<ul class='list-disc pl-6 space-y-2'><li><strong>Unit 16:</strong> What&#x27;s the weather like today? – It&#x27;s rainy. — Hỏi và trả lời về thời tiết.</li><li><strong>Unit 16:</strong> What&#x27;s the weather like in Ha Noi? – It&#x27;s cold. — Hỏi thời tiết ở một nơi nào đó.</li><li><strong>Unit 17:</strong> Where&#x27;s the hospital? – It&#x27;s opposite the market. — Hỏi và chỉ đường đến một nơi.</li><li><strong>Unit 17:</strong> How do you get to school? – I go by bus. — Hỏi cách đi đến một nơi.</li><li><strong>Unit 18:</strong> How much is the T-shirt? – It&#x27;s eighty thousand dong. — Hỏi và trả lời giá của một món đồ (số ít).</li><li><strong>Unit 18:</strong> How much are the shoes? – They&#x27;re two hundred thousand dong. — Hỏi giá của các món đồ (số nhiều).</li><li><strong>Unit 19:</strong> What animal is it? – It&#x27;s a giraffe. — Hỏi và trả lời con vật nào.</li><li><strong>Unit 19:</strong> A monkey can climb trees, but it can&#x27;t swim. — Nói con vật làm được hoặc không làm được gì.</li><li><strong>Unit 20:</strong> What are you doing? – I&#x27;m putting up a tent. — Hỏi và nói về việc đang làm.</li><li><strong>Unit 20:</strong> Let&#x27;s go hiking! – Great idea! — Rủ ai đó cùng làm gì.</li></ul>"
+            },
+            {
+              "heading": "Nguồn và cách sử dụng",
+              "content": "<p>Đề ôn bổ trợ tự biên soạn cho <strong>Global Success 4, Units 16–20</strong>. Có thể làm trực tiếp hoặc vào Phòng Luyện Thi (35 phút bấm giờ).</p>"
+            }
+          ]
+        },
+        "exercises": [
+          {
+            "id": "anh4-r4-ex1",
+            "type": "mcq",
+            "question": "Từ tiếng Anh nào có nghĩa là “có nắng”?",
+            "options": [
+              "IT",
+              "sunny",
+              "football",
+              "badminton"
+            ],
+            "correct": 1,
+            "explanation": "“có nắng” là “sunny”."
+          },
+          {
+            "id": "anh4-r4-ex2",
+            "type": "mcq",
+            "question": "[Unit 16] Điền từ đúng: “It is ______, so we fly kites.” (Trời có gió nên chúng tớ thả diều.)",
+            "options": [
+              "windy",
+              "beach",
+              "island",
+              "visit"
+            ],
+            "correct": 0,
+            "explanation": "Câu đầy đủ: It is windy, so we fly kites."
+          },
+          {
+            "id": "anh4-r4-ex3",
+            "type": "mcq",
+            "question": "[Unit 16] Câu “What's the weather like today? – It's rainy.” dùng khi nào?",
+            "options": [
+              "Hỏi bạn có thích một môn thể thao không.",
+              "Hỏi và trả lời về thời tiết.",
+              "Hỏi và trả lời về nơi đã đi nghỉ.",
+              "Hỏi và kể lại việc đã làm."
+            ],
+            "correct": 1,
+            "explanation": "“What's the weather like today? – It's [weather].”: Hỏi và trả lời về thời tiết."
+          },
+          {
+            "id": "anh4-r4-ex4",
+            "type": "mcq",
+            "question": "Từ “bridge” có nghĩa là gì?",
+            "options": [
+              "môn Tiếng Việt",
+              "môn Tin học",
+              "cây cầu",
+              "bóng đá"
+            ],
+            "correct": 2,
+            "explanation": "bridge: cây cầu."
+          },
+          {
+            "id": "anh4-r4-ex5",
+            "type": "mcq",
+            "question": "[Unit 17] Điền từ đúng: “The ______ is opposite the bank.” (Bệnh viện ở đối diện ngân hàng.)",
+            "options": [
+              "island",
+              "hospital",
+              "visit",
+              "photo"
+            ],
+            "correct": 1,
+            "explanation": "Câu đầy đủ: The hospital is opposite the bank."
+          },
+          {
+            "id": "anh4-r4-ex6",
+            "type": "mcq",
+            "question": "[Unit 17] Câu “How do you get to school? – I go by bus.” dùng khi nào?",
+            "options": [
+              "Hỏi và trả lời về nơi đã đi nghỉ.",
+              "Hỏi và kể lại việc đã làm.",
+              "Hỏi cách đi đến một nơi.",
+              "Hỏi và trả lời đồ vật ở đâu."
+            ],
+            "correct": 2,
+            "explanation": "“How do you get to [place]? – I go by [bus/bike/car].”: Hỏi cách đi đến một nơi."
+          },
+          {
+            "id": "anh4-r4-ex7",
+            "type": "mcq",
+            "question": "Từ tiếng Anh nào có nghĩa là “chân váy”?",
+            "options": [
+              "badminton",
+              "basketball",
+              "table tennis",
+              "skirt"
+            ],
+            "correct": 3,
+            "explanation": "“chân váy” là “skirt”."
+          },
+          {
+            "id": "anh4-r4-ex8",
+            "type": "mcq",
+            "question": "[Unit 18] Điền từ đúng: “The coat is ______.” (Chiếc áo khoác này đắt.)",
+            "options": [
+              "visit",
+              "photo",
+              "expensive",
+              "trip"
+            ],
+            "correct": 2,
+            "explanation": "Câu đầy đủ: The coat is expensive."
+          },
+          {
+            "id": "anh4-r4-ex9",
+            "type": "mcq",
+            "question": "[Unit 18] Câu “How much is the T-shirt? – It's eighty thousand dong.” dùng khi nào?",
+            "options": [
+              "Hỏi và kể lại việc đã làm.",
+              "Hỏi và trả lời đồ vật ở đâu.",
+              "Giới thiệu các phòng trong nhà.",
+              "Hỏi và trả lời giá của một món đồ (số ít)."
+            ],
+            "correct": 3,
+            "explanation": "“How much is the [item]? – It's [price] dong.”: Hỏi và trả lời giá của một món đồ (số ít)."
+          },
+          {
+            "id": "anh4-r4-ex10",
+            "type": "mcq",
+            "question": "Từ “dolphin” có nghĩa là gì?",
+            "options": [
+              "cá heo",
+              "bóng đá",
+              "cầu lông",
+              "bóng rổ"
+            ],
+            "correct": 0,
+            "explanation": "dolphin: cá heo."
+          },
+          {
+            "id": "anh4-r4-ex11",
+            "type": "mcq",
+            "question": "[Unit 19] Điền từ đúng: “The ______ has a long neck.” (Hươu cao cổ có cái cổ dài.)",
+            "options": [
+              "photo",
+              "trip",
+              "living room",
+              "giraffe"
+            ],
+            "correct": 3,
+            "explanation": "Câu đầy đủ: The giraffe has a long neck."
+          },
+          {
+            "id": "anh4-r4-ex12",
+            "type": "mcq",
+            "question": "[Unit 19] Câu “A monkey can climb trees, but it can't swim.” dùng khi nào?",
+            "options": [
+              "Nói con vật làm được hoặc không làm được gì.",
+              "Hỏi và trả lời đồ vật ở đâu.",
+              "Giới thiệu các phòng trong nhà.",
+              "Hỏi và trả lời về nghề nghiệp của người thân."
+            ],
+            "correct": 0,
+            "explanation": "“It can [verb]. / It can't [verb].”: Nói con vật làm được hoặc không làm được gì."
+          },
+          {
+            "id": "anh4-r4-ex13",
+            "type": "mcq",
+            "question": "Từ tiếng Anh nào có nghĩa là “đi bộ đường dài”?",
+            "options": [
+              "table tennis",
+              "hiking",
+              "race",
+              "team"
+            ],
+            "correct": 1,
+            "explanation": "“đi bộ đường dài” là “hiking”."
+          },
+          {
+            "id": "anh4-r4-ex14",
+            "type": "mcq",
+            "question": "[Unit 20] Điền từ đúng: “I go to summer ______ in July.” (Tớ đi trại hè vào tháng Bảy.)",
+            "options": [
+              "camp",
+              "trip",
+              "living room",
+              "bedroom"
+            ],
+            "correct": 0,
+            "explanation": "Câu đầy đủ: I go to summer camp in July."
+          },
+          {
+            "id": "anh4-r4-ex15",
+            "type": "mcq",
+            "question": "[Unit 20] Câu “What are you doing? – I'm putting up a tent.” dùng khi nào?",
+            "options": [
+              "Giới thiệu các phòng trong nhà.",
+              "Hỏi và nói về việc đang làm.",
+              "Hỏi và trả lời về nghề nghiệp của người thân.",
+              "Hỏi và trả lời nơi làm việc."
+            ],
+            "correct": 1,
+            "explanation": "“What are you doing? – I'm [verb-ing].”: Hỏi và nói về việc đang làm."
+          },
+          {
+            "id": "anh4-r4-reading1",
+            "type": "reading",
+            "question": "Read and answer.",
+            "passage": "In my town, the weather changes a lot. In spring it is warm and sometimes rainy. Summer is hot and sunny, so we swim in the river. In autumn it is windy and we fly kites. Winter is cold and cloudy. I always take a coat then.",
+            "questions": [
+              {
+                "question": "What is summer like in the town?",
+                "options": [
+                  "Cold and cloudy",
+                  "Hot and sunny",
+                  "Windy and cool",
+                  "Warm and rainy"
+                ],
+                "correct": 1,
+                "explanation": "Mùa hè nóng và có nắng."
+              },
+              {
+                "question": "What do they do in autumn?",
+                "options": [
+                  "Swim",
+                  "Wear coats",
+                  "Fly kites",
+                  "Plant trees"
+                ],
+                "correct": 2,
+                "explanation": "Mùa thu có gió nên thả diều."
+              },
+              {
+                "question": "When does the writer take a coat?",
+                "options": [
+                  "In winter",
+                  "In summer",
+                  "In spring",
+                  "In autumn"
+                ],
+                "correct": 0,
+                "explanation": "Mùa đông trời lạnh nên mang áo khoác."
+              }
+            ]
+          },
+          {
+            "id": "anh4-r4-m1",
+            "type": "matching",
+            "question": "Ghép từ tiêu biểu của Units 16–20 với nghĩa tiếng Việt:",
+            "pairs": [
+              {
+                "left": "sunny",
+                "right": "có nắng"
+              },
+              {
+                "left": "bus stop",
+                "right": "trạm xe buýt"
+              },
+              {
+                "left": "shopping centre",
+                "right": "trung tâm mua sắm"
+              },
+              {
+                "left": "elephant",
+                "right": "con voi"
+              },
+              {
+                "left": "camp",
+                "right": "trại"
+              }
+            ],
+            "explanation": "Mỗi từ đại diện cho một Unit."
+          },
+          {
+            "id": "anh4-r4-fib1",
+            "type": "fib",
+            "mode": "easy",
+            "question_text": "Điền từ còn thiếu:",
+            "sentences": [
+              "The sun is bright. It is {0}.",
+              "I wait for the bus at the {0}.",
+              "My mum buys clothes at the {0}.",
+              "The {0} has a long trunk.",
+              "We sleep in a {0} at camp."
+            ],
+            "blanks": [
+              "sunny",
+              "bus stop",
+              "shopping centre",
+              "elephant",
+              "tent"
+            ],
+            "explanation": "Đáp án: sunny, bus stop, shopping centre, elephant, tent."
+          }
+        ]
+      }
+    }
+  ]
+}

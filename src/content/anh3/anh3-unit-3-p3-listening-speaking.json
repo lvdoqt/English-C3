@@ -1,0 +1,139 @@
+{
+  "id": "anh3-unit-3-p3",
+  "name": "Part 3: Listening & Speaking — Our friends",
+  "content": {
+    "theory": {
+      "title": "Nghe & Nói — Unit 3: Our friends",
+      "sections": [
+        {
+          "heading": "1. Dialogue — Hội thoại Unit 3",
+          "content": "<div class='bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl p-5 space-y-2'><p><strong class='text-sky-700 dark:text-sky-300'>Lan:</strong> Hi, Tom. This is my friend Mai.</p><p><strong class='text-sky-700 dark:text-sky-300'>Tom:</strong> Hello, Mai. Nice to meet you.</p><p><strong class='text-sky-700 dark:text-sky-300'>Mai:</strong> Nice to meet you, too.</p><p><strong class='text-sky-700 dark:text-sky-300'>Tom:</strong> Is that boy your friend?</p><p><strong class='text-sky-700 dark:text-sky-300'>Lan:</strong> Yes, he is. His name is Nam.</p><p><strong class='text-sky-700 dark:text-sky-300'>Tom:</strong> How old is he?</p><p><strong class='text-sky-700 dark:text-sky-300'>Lan:</strong> He is eight years old.</p></div>"
+        },
+        {
+          "heading": "2. Model Sentences — Câu mẫu luyện nói",
+          "content": "<ul class='list-disc pl-6 space-y-2 font-medium'><li>This is my friend Nam.</li><li>Is that Mai? - Yes, it is.</li><li>This is my friend.</li><li>That is my bag.</li><li>He is a nice boy.</li></ul>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 3, Unit 3</strong> (Our friends). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Nghe hội thoại & Chọn câu",
+    "exercises_heading": "Bài tập Nghe & Nói",
+    "practice": [
+      {
+        "id": "anh3-u3-p3-read1",
+        "type": "reading",
+        "title": "Dialogue — Our friends",
+        "text": "Lan: Hi, Tom. This is my friend Mai.\nTom: Hello, Mai. Nice to meet you.\nMai: Nice to meet you, too.\nTom: Is that boy your friend?\nLan: Yes, he is. His name is Nam.\nTom: How old is he?\nLan: He is eight years old."
+      },
+      {
+        "id": "anh3-u3-p3-au1",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "Hello, Mai. Nice to meet you.",
+        "options": [
+          "Hello, Mai. Nice to meet you.",
+          "It's pink. What colour is your bag?",
+          "It's blue.",
+          "I like blue."
+        ],
+        "correct": 0,
+        "explanation": "Câu vừa nghe: “Hello, Mai. Nice to meet you.”."
+      },
+      {
+        "id": "anh3-u3-p3-au3",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "Is that boy your friend?",
+        "options": [
+          "I like blue.",
+          "I like pink, too!",
+          "Is that boy your friend?",
+          "It's break time. Let's play."
+        ],
+        "correct": 2,
+        "explanation": "Câu vừa nghe: “Is that boy your friend?”."
+      },
+      {
+        "id": "anh3-u3-p3-au5",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "How old is he?",
+        "options": [
+          "How old is he?",
+          "It's break time. Let's play.",
+          "OK. What do you like?",
+          "I like football."
+        ],
+        "correct": 0,
+        "explanation": "Câu vừa nghe: “How old is he?”."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh3-u3-p3-ex1",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "Hello, Mai. Nice to meet you.",
+          "OK. What do you like?",
+          "I like football.",
+          "I don't like football. Let's play badminton."
+        ],
+        "correct": 0,
+        "explanation": "Câu “Hello, Mai. Nice to meet you.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh3-u3-p3-ex2",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "I like football.",
+          "Is that boy your friend?",
+          "I don't like football. Let's play badminton.",
+          "Good idea!"
+        ],
+        "correct": 1,
+        "explanation": "Câu “Is that boy your friend?” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh3-u3-p3-ex3",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "I don't like football. Let's play badminton.",
+          "Good idea!",
+          "How old is he?",
+          "Come on, let's go."
+        ],
+        "correct": 2,
+        "explanation": "Câu “How old is he?” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh3-u3-p3-ex4",
+        "type": "msq",
+        "question_text": "Chọn Đúng/Sai: câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "Hi, Tom. This is my friend Mai.",
+          "She's a nurse.",
+          "Nice to meet you, too.",
+          "What does your father do?"
+        ],
+        "correct": [
+          0,
+          2
+        ],
+        "explanation": "Đúng: “Hi, Tom. This is my friend Mai.”, “Nice to meet you, too.”. Hai câu còn lại thuộc Unit khác."
+      },
+      {
+        "id": "anh3-u3-p3-ex5",
+        "type": "sa",
+        "question_text": "Viết từ tiếng Anh có nghĩa là “đây, này (gần)” (chữ cái đầu: t...):",
+        "correct": "this",
+        "explanation": "Đáp án: “this”."
+      }
+    ]
+  }
+}

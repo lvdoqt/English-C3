@@ -1,0 +1,175 @@
+{
+  "id": "anh3-unit-11-p2",
+  "name": "Part 2: Grammar & Sentence Patterns — My family",
+  "content": {
+    "theory": {
+      "title": "Mẫu câu & Ngữ pháp — Unit 11: My family",
+      "sections": [
+        {
+          "heading": "1. Mẫu câu & Ngữ pháp trọng tâm — Unit 11",
+          "content": "<div class='grid grid-cols-1 md:grid-cols-2 gap-4'><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200'>Lesson 1: Who&#x27;s that? - He&#x27;s / She&#x27;s my [family member].</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Hỏi và nói người đó là ai trong gia đình.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>Who&#x27;s that? - She&#x27;s my sister.</em></p></div><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200'>Lesson 2: How old is your [family member]? - He&#x27;s / She&#x27;s [number].</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Hỏi tuổi người thân.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>How old is your brother? - He&#x27;s ten.</em></p></div></div>"
+        },
+        {
+          "heading": "2. Câu ví dụ theo từ vựng",
+          "content": "<ul class='list-disc pl-6 space-y-2'><li>My father is tall. <span class='text-xs text-gray-500'>(Bố mình cao.)</span></li><li>My mother is kind. <span class='text-xs text-gray-500'>(Mẹ mình tốt bụng.)</span></li><li>My brother is ten. <span class='text-xs text-gray-500'>(Anh trai mình mười tuổi.)</span></li><li>My sister is young. <span class='text-xs text-gray-500'>(Em gái mình còn nhỏ.)</span></li><li>My grandmother is old. <span class='text-xs text-gray-500'>(Bà mình đã già.)</span></li><li>My grandfather is funny. <span class='text-xs text-gray-500'>(Ông mình rất hài hước.)</span></li></ul>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 3, Unit 11</strong> (My family). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Ghép câu & Điền từ",
+    "exercises_heading": "Bài tập Mẫu câu & Ngữ pháp",
+    "practice": [
+      {
+        "id": "anh3-u11-p2-m1",
+        "type": "matching",
+        "question": "Ghép câu tiếng Anh với tình huống sử dụng:",
+        "pairs": [
+          {
+            "left": "Who's that? - She's my sister.",
+            "right": "Hỏi và nói người đó là ai trong gia đình."
+          },
+          {
+            "left": "How old is your brother? - He's ten.",
+            "right": "Hỏi tuổi người thân."
+          }
+        ],
+        "explanation": "Mỗi mẫu câu dùng trong một tình huống giao tiếp riêng."
+      },
+      {
+        "id": "anh3-u11-p2-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Chọn từ điền vào chỗ trống:",
+        "sentences": [
+          "My {0} is a doctor. He is tall.",
+          "My {0} cooks dinner.",
+          "My {0} is my mother's mother.",
+          "My little {0} is five years old."
+        ],
+        "blanks": [
+          "father",
+          "mother",
+          "grandmother",
+          "sister"
+        ],
+        "explanation": "Đáp án: father, mother, grandmother, sister."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh3-u11-p2-ex1",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “My ______ is tall.” (Bố mình cao.)",
+        "options": [
+          "father",
+          "fine",
+          "thanks",
+          "name"
+        ],
+        "correct": 0,
+        "explanation": "Câu hoàn chỉnh: My father is tall."
+      },
+      {
+        "id": "anh3-u11-p2-ex2",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “My ______ is kind.” (Mẹ mình tốt bụng.)",
+        "options": [
+          "thanks",
+          "mother",
+          "name",
+          "spell"
+        ],
+        "correct": 1,
+        "explanation": "Câu hoàn chỉnh: My mother is kind."
+      },
+      {
+        "id": "anh3-u11-p2-ex3",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “My ______ is ten.” (Anh trai mình mười tuổi.)",
+        "options": [
+          "name",
+          "spell",
+          "brother",
+          "nice"
+        ],
+        "correct": 2,
+        "explanation": "Câu hoàn chỉnh: My brother is ten."
+      },
+      {
+        "id": "anh3-u11-p2-ex4",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “My ______ is young.” (Em gái mình còn nhỏ.)",
+        "options": [
+          "spell",
+          "nice",
+          "meet",
+          "sister"
+        ],
+        "correct": 3,
+        "explanation": "Câu hoàn chỉnh: My sister is young."
+      },
+      {
+        "id": "anh3-u11-p2-ex5",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “My ______ is old.” (Bà mình đã già.)",
+        "options": [
+          "grandmother",
+          "nice",
+          "meet",
+          "friend"
+        ],
+        "correct": 0,
+        "explanation": "Câu hoàn chỉnh: My grandmother is old."
+      },
+      {
+        "id": "anh3-u11-p2-ex6",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “My ______ is funny.” (Ông mình rất hài hước.)",
+        "options": [
+          "meet",
+          "grandfather",
+          "friend",
+          "teacher"
+        ],
+        "correct": 1,
+        "explanation": "Câu hoàn chỉnh: My grandfather is funny."
+      },
+      {
+        "id": "anh3-u11-p2-ex7",
+        "type": "mcq",
+        "question": "Câu “Who's that? - She's my sister.” dùng khi nào?",
+        "options": [
+          "Hỏi và nói người đó là ai trong gia đình.",
+          "Đề nghị lịch sự khi muốn ăn hoặc uống gì.",
+          "Mời ai đó ăn hoặc uống.",
+          "Hỏi và nói về thú cưng."
+        ],
+        "correct": 0,
+        "explanation": "“Who's that? - He's / She's my [family member].”: Hỏi và nói người đó là ai trong gia đình."
+      },
+      {
+        "id": "anh3-u11-p2-ex8",
+        "type": "mcq",
+        "question": "Câu “How old is your brother? - He's ten.” dùng khi nào?",
+        "options": [
+          "Mời ai đó ăn hoặc uống.",
+          "Hỏi tuổi người thân.",
+          "Hỏi và nói về thú cưng.",
+          "Hỏi và nói vị trí thú cưng."
+        ],
+        "correct": 1,
+        "explanation": "“How old is your [family member]? - He's / She's [number].”: Hỏi tuổi người thân."
+      },
+      {
+        "id": "anh3-u11-p2-ex9",
+        "type": "sa",
+        "question_text": "Điền một từ còn thiếu: “My ______ is a doctor. He is tall.”",
+        "correct": "father",
+        "explanation": "Đáp án đúng là “father”."
+      }
+    ]
+  }
+}

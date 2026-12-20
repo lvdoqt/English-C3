@@ -1,0 +1,87 @@
+{
+  "id": "anh3-unit-5-p4",
+  "name": "Part 4: Reading & Writing — My hobbies",
+  "content": {
+    "theory": {
+      "title": "Đọc & Viết — Unit 5: My hobbies",
+      "sections": [
+        {
+          "heading": "1. Reading — Hobbies in my family",
+          "content": "<div class='bg-amber-50 dark:bg-amber-900/20 border-l-4 border-amber-500 p-5 rounded-xl whitespace-pre-line leading-relaxed'>My family has many hobbies. My dad likes cooking. My mum likes singing. My sister likes dancing. I like swimming. On Sunday, we all do our hobbies at home. We have so much fun.</div>"
+        },
+        {
+          "heading": "2. Đề bài (Task) — Luyện viết",
+          "content": "<p>Write about your hobbies. Say what you like to do. Say what your friend likes to do.</p><p class='mt-2 font-semibold'>Độ dài gợi ý: 20–40 words.</p>"
+        },
+        {
+          "heading": "3. Bài mẫu tham khảo (Model answer)",
+          "content": "<p class='italic'>My hobby is drawing. I like drawing animals and flowers. I also like singing. My friend Nam likes swimming. He swims every weekend. Hobbies are fun for us.</p>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 3, Unit 5</strong> (My hobbies). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Đọc bài và nghe đọc mẫu",
+    "exercises_heading": "Bài tập Đọc hiểu & Viết",
+    "practice": [
+      {
+        "id": "anh3-u5-p4-read1",
+        "type": "reading",
+        "title": "Hobbies in my family",
+        "text": "My family has many hobbies. My dad likes cooking. My mum likes singing. My sister likes dancing. I like swimming. On Sunday, we all do our hobbies at home. We have so much fun."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh3-u5-p4-ex1",
+        "type": "reading",
+        "question": "Read the text and answer the questions.",
+        "passage": "My family has many hobbies. My dad likes cooking. My mum likes singing. My sister likes dancing. I like swimming. On Sunday, we all do our hobbies at home. We have so much fun.",
+        "questions": [
+          {
+            "question": "Who likes cooking?",
+            "options": [
+              "Mum",
+              "Sister",
+              "Dad",
+              "I"
+            ],
+            "correct": 2,
+            "explanation": "My dad likes cooking."
+          },
+          {
+            "question": "What does the sister like?",
+            "options": [
+              "Dancing",
+              "Singing",
+              "Swimming",
+              "Drawing"
+            ],
+            "correct": 0,
+            "explanation": "My sister likes dancing."
+          },
+          {
+            "question": "When do they do their hobbies?",
+            "options": [
+              "Monday",
+              "On Sunday",
+              "On Friday",
+              "At night"
+            ],
+            "correct": 1,
+            "explanation": "On Sunday, we all do our hobbies."
+          }
+        ]
+      },
+      {
+        "id": "anh3-u5-p4-ex2",
+        "type": "essay",
+        "question": "Write about your hobbies. Say what you like to do. Say what your friend likes to do. (20–40 words)",
+        "answer_guide": "Bài mẫu: My hobby is drawing. I like drawing animals and flowers. I also like singing. My friend Nam likes swimming. He swims every weekend. Hobbies are fun for us.",
+        "explanation": "Tự đánh giá: đúng chủ đề, câu đủ chủ ngữ – động từ, dùng từ vựng của Unit, viết hoa đầu câu và có dấu chấm."
+      }
+    ]
+  }
+}

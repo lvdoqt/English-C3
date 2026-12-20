@@ -1,0 +1,175 @@
+{
+  "id": "anh3-unit-15-p2",
+  "name": "Part 2: Grammar & Sentence Patterns — At the dining table",
+  "content": {
+    "theory": {
+      "title": "Mẫu câu & Ngữ pháp — Unit 15: At the dining table",
+      "sections": [
+        {
+          "heading": "1. Mẫu câu & Ngữ pháp trọng tâm — Unit 15",
+          "content": "<div class='grid grid-cols-1 md:grid-cols-2 gap-4'><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200'>Lesson 1: I&#x27;d like some [food / drink], please.</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Đề nghị lịch sự khi muốn ăn hoặc uống gì.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>I&#x27;d like some rice, please.</em></p></div><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200'>Lesson 2: Would you like some [food]? - Yes, please. / No, thanks.</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Mời ai đó ăn hoặc uống.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>Would you like some milk? - Yes, please.</em></p></div></div>"
+        },
+        {
+          "heading": "2. Câu ví dụ theo từ vựng",
+          "content": "<ul class='list-disc pl-6 space-y-2'><li>I eat rice every day. <span class='text-xs text-gray-500'>(Mình ăn cơm mỗi ngày.)</span></li><li>The fish is delicious. <span class='text-xs text-gray-500'>(Món cá rất ngon.)</span></li><li>I like chicken. <span class='text-xs text-gray-500'>(Mình thích thịt gà.)</span></li><li>Vegetables are good for you. <span class='text-xs text-gray-500'>(Rau củ tốt cho sức khỏe.)</span></li><li>I drink milk every morning. <span class='text-xs text-gray-500'>(Mình uống sữa mỗi sáng.)</span></li><li>Can I have some water? <span class='text-xs text-gray-500'>(Cho mình xin ít nước được không?)</span></li></ul>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 3, Unit 15</strong> (At the dining table). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Ghép câu & Điền từ",
+    "exercises_heading": "Bài tập Mẫu câu & Ngữ pháp",
+    "practice": [
+      {
+        "id": "anh3-u15-p2-m1",
+        "type": "matching",
+        "question": "Ghép câu tiếng Anh với tình huống sử dụng:",
+        "pairs": [
+          {
+            "left": "I'd like some rice, please.",
+            "right": "Đề nghị lịch sự khi muốn ăn hoặc uống gì."
+          },
+          {
+            "left": "Would you like some milk? - Yes, please.",
+            "right": "Mời ai đó ăn hoặc uống."
+          }
+        ],
+        "explanation": "Mỗi mẫu câu dùng trong một tình huống giao tiếp riêng."
+      },
+      {
+        "id": "anh3-u15-p2-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Chọn từ điền vào chỗ trống:",
+        "sentences": [
+          "We eat {0} with fish.",
+          "Cows give us {0}.",
+          "I'd like some {0}, please. I'm thirsty.",
+          "Carrots and beans are {0}."
+        ],
+        "blanks": [
+          "rice",
+          "milk",
+          "water",
+          "vegetables"
+        ],
+        "explanation": "Đáp án: rice, milk, water, vegetables."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh3-u15-p2-ex1",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “I eat ______ every day.” (Mình ăn cơm mỗi ngày.)",
+        "options": [
+          "rice",
+          "red",
+          "blue",
+          "green"
+        ],
+        "correct": 0,
+        "explanation": "Câu hoàn chỉnh: I eat rice every day."
+      },
+      {
+        "id": "anh3-u15-p2-ex2",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “The ______ is delicious.” (Món cá rất ngon.)",
+        "options": [
+          "blue",
+          "fish",
+          "green",
+          "yellow"
+        ],
+        "correct": 1,
+        "explanation": "Câu hoàn chỉnh: The fish is delicious."
+      },
+      {
+        "id": "anh3-u15-p2-ex3",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “I like ______.” (Mình thích thịt gà.)",
+        "options": [
+          "green",
+          "yellow",
+          "chicken",
+          "pink"
+        ],
+        "correct": 2,
+        "explanation": "Câu hoàn chỉnh: I like chicken."
+      },
+      {
+        "id": "anh3-u15-p2-ex4",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “______ are good for you.” (Rau củ tốt cho sức khỏe.)",
+        "options": [
+          "yellow",
+          "pink",
+          "black",
+          "vegetables"
+        ],
+        "correct": 3,
+        "explanation": "Câu hoàn chỉnh: Vegetables are good for you."
+      },
+      {
+        "id": "anh3-u15-p2-ex5",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “I drink ______ every morning.” (Mình uống sữa mỗi sáng.)",
+        "options": [
+          "milk",
+          "pink",
+          "black",
+          "football"
+        ],
+        "correct": 0,
+        "explanation": "Câu hoàn chỉnh: I drink milk every morning."
+      },
+      {
+        "id": "anh3-u15-p2-ex6",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “Can I have some ______?” (Cho mình xin ít nước được không?)",
+        "options": [
+          "black",
+          "water",
+          "football",
+          "basketball"
+        ],
+        "correct": 1,
+        "explanation": "Câu hoàn chỉnh: Can I have some water?"
+      },
+      {
+        "id": "anh3-u15-p2-ex7",
+        "type": "mcq",
+        "question": "Câu “I'd like some rice, please.” dùng khi nào?",
+        "options": [
+          "Đề nghị lịch sự khi muốn ăn hoặc uống gì.",
+          "Hỏi thăm sức khỏe và trả lời.",
+          "Hỏi và nói tên.",
+          "Hỏi cách đánh vần tên."
+        ],
+        "correct": 0,
+        "explanation": "“I'd like some [food / drink], please.”: Đề nghị lịch sự khi muốn ăn hoặc uống gì."
+      },
+      {
+        "id": "anh3-u15-p2-ex8",
+        "type": "mcq",
+        "question": "Câu “Would you like some milk? - Yes, please.” dùng khi nào?",
+        "options": [
+          "Hỏi và nói tên.",
+          "Mời ai đó ăn hoặc uống.",
+          "Hỏi cách đánh vần tên.",
+          "Giới thiệu người ở gần."
+        ],
+        "correct": 1,
+        "explanation": "“Would you like some [food]? - Yes, please. / No, thanks.”: Mời ai đó ăn hoặc uống."
+      },
+      {
+        "id": "anh3-u15-p2-ex9",
+        "type": "sa",
+        "question_text": "Điền một từ còn thiếu: “We eat ______ with fish.”",
+        "correct": "rice",
+        "explanation": "Đáp án đúng là “rice”."
+      }
+    ]
+  }
+}

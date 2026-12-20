@@ -1,0 +1,175 @@
+{
+  "id": "anh3-unit-9-p2",
+  "name": "Part 2: Grammar & Sentence Patterns — Colours",
+  "content": {
+    "theory": {
+      "title": "Mẫu câu & Ngữ pháp — Unit 9: Colours",
+      "sections": [
+        {
+          "heading": "1. Mẫu câu & Ngữ pháp trọng tâm — Unit 9",
+          "content": "<div class='grid grid-cols-1 md:grid-cols-2 gap-4'><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200'>Lesson 1: What colour is it? - It&#x27;s [colour].</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Hỏi và nói màu sắc của một vật.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>What colour is it? - It&#x27;s red.</em></p></div><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200'>Lesson 2: What colour is your [thing]? - It&#x27;s [colour].</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Hỏi màu của đồ vật của bạn.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>What colour is your bag? - It&#x27;s blue.</em></p></div></div>"
+        },
+        {
+          "heading": "2. Câu ví dụ theo từ vựng",
+          "content": "<ul class='list-disc pl-6 space-y-2'><li>The apple is red. <span class='text-xs text-gray-500'>(Quả táo màu đỏ.)</span></li><li>The sky is blue. <span class='text-xs text-gray-500'>(Bầu trời màu xanh dương.)</span></li><li>The grass is green. <span class='text-xs text-gray-500'>(Cỏ màu xanh lá.)</span></li><li>I have a yellow hat. <span class='text-xs text-gray-500'>(Mình có một chiếc mũ màu vàng.)</span></li><li>Her dress is pink. <span class='text-xs text-gray-500'>(Váy của cô ấy màu hồng.)</span></li><li>My cat is black. <span class='text-xs text-gray-500'>(Con mèo của mình màu đen.)</span></li></ul>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 3, Unit 9</strong> (Colours). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Ghép câu & Điền từ",
+    "exercises_heading": "Bài tập Mẫu câu & Ngữ pháp",
+    "practice": [
+      {
+        "id": "anh3-u9-p2-m1",
+        "type": "matching",
+        "question": "Ghép câu tiếng Anh với tình huống sử dụng:",
+        "pairs": [
+          {
+            "left": "What colour is it? - It's red.",
+            "right": "Hỏi và nói màu sắc của một vật."
+          },
+          {
+            "left": "What colour is your bag? - It's blue.",
+            "right": "Hỏi màu của đồ vật của bạn."
+          }
+        ],
+        "explanation": "Mỗi mẫu câu dùng trong một tình huống giao tiếp riêng."
+      },
+      {
+        "id": "anh3-u9-p2-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Chọn từ điền vào chỗ trống:",
+        "sentences": [
+          "The sun is {0}.",
+          "The sea is {0}.",
+          "Leaves are {0}.",
+          "A tomato is {0}."
+        ],
+        "blanks": [
+          "yellow",
+          "blue",
+          "green",
+          "red"
+        ],
+        "explanation": "Đáp án: yellow, blue, green, red."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh3-u9-p2-ex1",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “The apple is ______.” (Quả táo màu đỏ.)",
+        "options": [
+          "play",
+          "run",
+          "red",
+          "jump"
+        ],
+        "correct": 2,
+        "explanation": "Câu hoàn chỉnh: The apple is red."
+      },
+      {
+        "id": "anh3-u9-p2-ex2",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “The sky is ______.” (Bầu trời màu xanh dương.)",
+        "options": [
+          "run",
+          "jump",
+          "ride a bike",
+          "blue"
+        ],
+        "correct": 3,
+        "explanation": "Câu hoàn chỉnh: The sky is blue."
+      },
+      {
+        "id": "anh3-u9-p2-ex3",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “The grass is ______.” (Cỏ màu xanh lá.)",
+        "options": [
+          "green",
+          "jump",
+          "ride a bike",
+          "fly a kite"
+        ],
+        "correct": 0,
+        "explanation": "Câu hoàn chỉnh: The grass is green."
+      },
+      {
+        "id": "anh3-u9-p2-ex4",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “I have a ______ hat.” (Mình có một chiếc mũ màu vàng.)",
+        "options": [
+          "ride a bike",
+          "yellow",
+          "fly a kite",
+          "watch TV"
+        ],
+        "correct": 1,
+        "explanation": "Câu hoàn chỉnh: I have a yellow hat."
+      },
+      {
+        "id": "anh3-u9-p2-ex5",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “Her dress is ______.” (Váy của cô ấy màu hồng.)",
+        "options": [
+          "fly a kite",
+          "watch TV",
+          "pink",
+          "park"
+        ],
+        "correct": 2,
+        "explanation": "Câu hoàn chỉnh: Her dress is pink."
+      },
+      {
+        "id": "anh3-u9-p2-ex6",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “My cat is ______.” (Con mèo của mình màu đen.)",
+        "options": [
+          "watch TV",
+          "park",
+          "beach",
+          "black"
+        ],
+        "correct": 3,
+        "explanation": "Câu hoàn chỉnh: My cat is black."
+      },
+      {
+        "id": "anh3-u9-p2-ex7",
+        "type": "mcq",
+        "question": "Câu “What colour is it? - It's red.” dùng khi nào?",
+        "options": [
+          "Hỏi thăm sức khỏe và trả lời.",
+          "Hỏi và nói tên.",
+          "Hỏi và nói màu sắc của một vật.",
+          "Hỏi cách đánh vần tên."
+        ],
+        "correct": 2,
+        "explanation": "“What colour is it? - It's [colour].”: Hỏi và nói màu sắc của một vật."
+      },
+      {
+        "id": "anh3-u9-p2-ex8",
+        "type": "mcq",
+        "question": "Câu “What colour is your bag? - It's blue.” dùng khi nào?",
+        "options": [
+          "Hỏi và nói tên.",
+          "Hỏi cách đánh vần tên.",
+          "Giới thiệu người ở gần.",
+          "Hỏi màu của đồ vật của bạn."
+        ],
+        "correct": 3,
+        "explanation": "“What colour is your [thing]? - It's [colour].”: Hỏi màu của đồ vật của bạn."
+      },
+      {
+        "id": "anh3-u9-p2-ex9",
+        "type": "sa",
+        "question_text": "Điền một từ còn thiếu: “The sun is ______.”",
+        "correct": "yellow",
+        "explanation": "Đáp án đúng là “yellow”."
+      }
+    ]
+  }
+}

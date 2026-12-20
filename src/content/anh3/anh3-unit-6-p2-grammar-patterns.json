@@ -1,0 +1,175 @@
+{
+  "id": "anh3-unit-6-p2",
+  "name": "Part 2: Grammar & Sentence Patterns — Our school",
+  "content": {
+    "theory": {
+      "title": "Mẫu câu & Ngữ pháp — Unit 6: Our school",
+      "sections": [
+        {
+          "heading": "1. Mẫu câu & Ngữ pháp trọng tâm — Unit 6",
+          "content": "<div class='grid grid-cols-1 md:grid-cols-2 gap-4'><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200'>Lesson 1: This is the [place].</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Giới thiệu một nơi trong trường.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>This is the library.</em></p></div><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200'>Lesson 2: Is the [place] big? - Yes, it is. / No, it isn&#x27;t.</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Hỏi về đặc điểm của nơi chốn.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>Is the gym big? - Yes, it is.</em></p></div></div>"
+        },
+        {
+          "heading": "2. Câu ví dụ theo từ vựng",
+          "content": "<ul class='list-disc pl-6 space-y-2'><li>This is my school. <span class='text-xs text-gray-500'>(Đây là trường của mình.)</span></li><li>I read books in the library. <span class='text-xs text-gray-500'>(Mình đọc sách ở thư viện.)</span></li><li>We play games in the gym. <span class='text-xs text-gray-500'>(Chúng mình chơi trò chơi trong phòng thể dục.)</span></li><li>The playground is big. <span class='text-xs text-gray-500'>(Sân chơi rất rộng.)</span></li><li>My classroom is clean. <span class='text-xs text-gray-500'>(Lớp học của mình sạch sẽ.)</span></li><li>The computer room is new. <span class='text-xs text-gray-500'>(Phòng máy tính còn mới.)</span></li></ul>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 3, Unit 6</strong> (Our school). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Ghép câu & Điền từ",
+    "exercises_heading": "Bài tập Mẫu câu & Ngữ pháp",
+    "practice": [
+      {
+        "id": "anh3-u6-p2-m1",
+        "type": "matching",
+        "question": "Ghép câu tiếng Anh với tình huống sử dụng:",
+        "pairs": [
+          {
+            "left": "This is the library.",
+            "right": "Giới thiệu một nơi trong trường."
+          },
+          {
+            "left": "Is the gym big? - Yes, it is.",
+            "right": "Hỏi về đặc điểm của nơi chốn."
+          }
+        ],
+        "explanation": "Mỗi mẫu câu dùng trong một tình huống giao tiếp riêng."
+      },
+      {
+        "id": "anh3-u6-p2-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Chọn từ điền vào chỗ trống:",
+        "sentences": [
+          "I go to {0} every morning.",
+          "We read books in the {0}.",
+          "The {0} is big and green.",
+          "Our {0} is clean."
+        ],
+        "blanks": [
+          "school",
+          "library",
+          "playground",
+          "classroom"
+        ],
+        "explanation": "Đáp án: school, library, playground, classroom."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh3-u6-p2-ex1",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “This is my ______.” (Đây là trường của mình.)",
+        "options": [
+          "farmer",
+          "driver",
+          "singer",
+          "school"
+        ],
+        "correct": 3,
+        "explanation": "Câu hoàn chỉnh: This is my school."
+      },
+      {
+        "id": "anh3-u6-p2-ex2",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “I read books in the ______.” (Mình đọc sách ở thư viện.)",
+        "options": [
+          "library",
+          "driver",
+          "singer",
+          "worker"
+        ],
+        "correct": 0,
+        "explanation": "Câu hoàn chỉnh: I read books in the library."
+      },
+      {
+        "id": "anh3-u6-p2-ex3",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “We play games in the ______.” (Chúng mình chơi trò chơi trong phòng thể dục.)",
+        "options": [
+          "singer",
+          "gym",
+          "worker",
+          "house"
+        ],
+        "correct": 1,
+        "explanation": "Câu hoàn chỉnh: We play games in the gym."
+      },
+      {
+        "id": "anh3-u6-p2-ex4",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “The ______ is big.” (Sân chơi rất rộng.)",
+        "options": [
+          "worker",
+          "house",
+          "playground",
+          "living room"
+        ],
+        "correct": 2,
+        "explanation": "Câu hoàn chỉnh: The playground is big."
+      },
+      {
+        "id": "anh3-u6-p2-ex5",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “My ______ is clean.” (Lớp học của mình sạch sẽ.)",
+        "options": [
+          "house",
+          "living room",
+          "kitchen",
+          "classroom"
+        ],
+        "correct": 3,
+        "explanation": "Câu hoàn chỉnh: My classroom is clean."
+      },
+      {
+        "id": "anh3-u6-p2-ex6",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “The ______ is new.” (Phòng máy tính còn mới.)",
+        "options": [
+          "computer room",
+          "living room",
+          "kitchen",
+          "bathroom"
+        ],
+        "correct": 0,
+        "explanation": "Câu hoàn chỉnh: The computer room is new."
+      },
+      {
+        "id": "anh3-u6-p2-ex7",
+        "type": "mcq",
+        "question": "Câu “This is the library.” dùng khi nào?",
+        "options": [
+          "Hỏi thăm sức khỏe và trả lời.",
+          "Hỏi và nói tên.",
+          "Hỏi cách đánh vần tên.",
+          "Giới thiệu một nơi trong trường."
+        ],
+        "correct": 3,
+        "explanation": "“This is the [place].”: Giới thiệu một nơi trong trường."
+      },
+      {
+        "id": "anh3-u6-p2-ex8",
+        "type": "mcq",
+        "question": "Câu “Is the gym big? - Yes, it is.” dùng khi nào?",
+        "options": [
+          "Hỏi về đặc điểm của nơi chốn.",
+          "Hỏi và nói tên.",
+          "Hỏi cách đánh vần tên.",
+          "Giới thiệu người ở gần."
+        ],
+        "correct": 0,
+        "explanation": "“Is the [place] big? - Yes, it is. / No, it isn't.”: Hỏi về đặc điểm của nơi chốn."
+      },
+      {
+        "id": "anh3-u6-p2-ex9",
+        "type": "sa",
+        "question_text": "Điền một từ còn thiếu: “I go to ______ every morning.”",
+        "correct": "school",
+        "explanation": "Đáp án đúng là “school”."
+      }
+    ]
+  }
+}

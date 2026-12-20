@@ -1,0 +1,87 @@
+{
+  "id": "anh5-unit-5-p4",
+  "name": "Part 4: Reading & Writing — My future job",
+  "content": {
+    "theory": {
+      "title": "Đọc & Viết — Unit 5: My future job",
+      "sections": [
+        {
+          "heading": "1. Reading — Our Dreams",
+          "content": "<div class='bg-amber-50 dark:bg-amber-900/20 border-l-4 border-amber-500 p-5 rounded-xl whitespace-pre-line leading-relaxed'>My friends have different dreams for the future. Tuan wants to be a pilot because he loves airplanes and the sky. Lan wants to be a journalist because she likes writing stories. Bao wants to be an architect. He draws beautiful houses in his notebook. I want to be a doctor because I want to help sick people.</div>"
+        },
+        {
+          "heading": "2. Đề bài (Task) — Luyện viết",
+          "content": "<p>Write a short paragraph about your future job and give reasons.</p><p class='mt-2 font-semibold'>Độ dài gợi ý: 35–60 words.</p>"
+        },
+        {
+          "heading": "3. Bài mẫu tham khảo (Model answer)",
+          "content": "<p class='italic'>In the future, I want to be a journalist. I want this job because I like writing and meeting new people. I will travel to many places and write interesting stories. I will study hard and read many books. My mother says this job is exciting, and I agree.</p>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 5, Unit 5</strong> (My future job). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Đọc bài và nghe đọc mẫu",
+    "exercises_heading": "Bài tập Đọc hiểu & Viết",
+    "practice": [
+      {
+        "id": "anh5-u5-p4-read1",
+        "type": "reading",
+        "title": "Our Dreams",
+        "text": "My friends have different dreams for the future. Tuan wants to be a pilot because he loves airplanes and the sky. Lan wants to be a journalist because she likes writing stories. Bao wants to be an architect. He draws beautiful houses in his notebook. I want to be a doctor because I want to help sick people."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh5-u5-p4-ex1",
+        "type": "reading",
+        "question": "Read the text and answer the questions.",
+        "passage": "My friends have different dreams for the future. Tuan wants to be a pilot because he loves airplanes and the sky. Lan wants to be a journalist because she likes writing stories. Bao wants to be an architect. He draws beautiful houses in his notebook. I want to be a doctor because I want to help sick people.",
+        "questions": [
+          {
+            "question": "Why does Tuan want to be a pilot?",
+            "options": [
+              "He likes drawing",
+              "He loves airplanes",
+              "He likes writing",
+              "He likes helping people"
+            ],
+            "correct": 1,
+            "explanation": "Tuan thích máy bay và bầu trời."
+          },
+          {
+            "question": "Who wants to be a journalist?",
+            "options": [
+              "Bao",
+              "Tuan",
+              "Lan",
+              "The writer"
+            ],
+            "correct": 2,
+            "explanation": "Lan muốn làm nhà báo vì thích viết truyện."
+          },
+          {
+            "question": "What does Bao draw in his notebook?",
+            "options": [
+              "Airplanes",
+              "Beautiful houses",
+              "Animals",
+              "Doctors"
+            ],
+            "correct": 1,
+            "explanation": "Bao vẽ những ngôi nhà đẹp, vì cậu muốn làm kiến trúc sư."
+          }
+        ]
+      },
+      {
+        "id": "anh5-u5-p4-ex2",
+        "type": "essay",
+        "question": "Write a short paragraph about your future job and give reasons. (35–60 words)",
+        "answer_guide": "Bài mẫu: In the future, I want to be a journalist. I want this job because I like writing and meeting new people. I will travel to many places and write interesting stories. I will study hard and read many books. My mother says this job is exciting, and I agree.",
+        "explanation": "Tự đánh giá: đúng chủ đề, câu đủ chủ ngữ – động từ, dùng từ vựng của Unit, viết hoa đầu câu và có dấu chấm."
+      }
+    ]
+  }
+}

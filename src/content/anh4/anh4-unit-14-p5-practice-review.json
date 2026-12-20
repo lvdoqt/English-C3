@@ -1,0 +1,199 @@
+{
+  "id": "anh4-unit-14-p5",
+  "name": "Part 5: Practice & Review — Daily activities",
+  "content": {
+    "theory": {
+      "title": "Ôn tập & Tự kiểm tra — Unit 14: Daily activities",
+      "sections": [
+        {
+          "heading": "1. Tóm tắt Unit 14: Daily activities",
+          "content": "<p class='font-bold'>Từ vựng:</p><ul class='list-disc pl-6 space-y-1'><li><strong>brush</strong> /brʌʃ/ — đánh (răng)</li><li><strong>homework</strong> /ˈhəʊmwɜːk/ — bài tập về nhà</li><li><strong>wash</strong> /wɒʃ/ — rửa</li><li><strong>tidy</strong> /ˈtaɪdi/ — dọn dẹp</li><li><strong>watch TV</strong> /wɒtʃ ˌtiː ˈviː/ — xem ti vi</li><li><strong>often</strong> /ˈɒfn/ — thường xuyên</li></ul><p class='font-bold mt-3'>Mẫu câu:</p><ul class='list-disc pl-6 space-y-1'><li><strong>What do you do in the [morning/evening]? – I [activity].</strong> → <em>What do you do in the evening? – I watch TV.</em> (Hỏi và trả lời về hoạt động trong ngày.)</li><li><strong>How often do you [activity]? – I [always/often/sometimes] [activity].</strong> → <em>How often do you tidy your room? – I often tidy it.</em> (Hỏi về mức độ thường xuyên.)</li></ul>"
+        },
+        {
+          "heading": "2. Cách tự ôn tập hiệu quả",
+          "content": "<ol class='list-decimal pl-6 space-y-2'><li>Đọc to từ vựng và mẫu câu 2 lần, che nghĩa tiếng Việt để tự kiểm tra.</li><li>Lưu 3 từ khó vào Sổ từ SRS bằng nút ★ và ôn lại ngày hôm sau.</li><li>Nói 2–3 câu về chủ đề Unit với người thân.</li></ol>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 4, Unit 14</strong> (Daily activities). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Ghép từ & Điền từ",
+    "exercises_heading": "Kiểm tra cuối Unit",
+    "practice": [
+      {
+        "id": "anh4-u14-p5-m1",
+        "type": "matching",
+        "question": "Ghép nhanh từ với nghĩa:",
+        "pairs": [
+          {
+            "left": "brush",
+            "right": "đánh (răng)"
+          },
+          {
+            "left": "homework",
+            "right": "bài tập về nhà"
+          },
+          {
+            "left": "wash",
+            "right": "rửa"
+          },
+          {
+            "left": "tidy",
+            "right": "dọn dẹp"
+          },
+          {
+            "left": "watch TV",
+            "right": "xem ti vi"
+          },
+          {
+            "left": "often",
+            "right": "thường xuyên"
+          }
+        ],
+        "explanation": "Ôn lại các cặp ghép sai ở Part 1."
+      },
+      {
+        "id": "anh4-u14-p5-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Điền từ thích hợp:",
+        "sentences": [
+          "I {0} my teeth twice a day.",
+          "I do my {0} after school.",
+          "I {0} my room every Sunday.",
+          "We {0} cartoons in the evening."
+        ],
+        "blanks": [
+          "brush",
+          "homework",
+          "tidy",
+          "watch TV"
+        ],
+        "explanation": "Đáp án: brush, homework, tidy, watch TV."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh4-u14-p5-ex1",
+        "type": "mcq",
+        "question": "Từ tiếng Anh nào có nghĩa là “đánh (răng)”?",
+        "options": [
+          "brush",
+          "holiday",
+          "beach",
+          "island"
+        ],
+        "correct": 0,
+        "explanation": "“đánh (răng)” là “brush”."
+      },
+      {
+        "id": "anh4-u14-p5-ex2",
+        "type": "mcq",
+        "question": "Từ “homework” có nghĩa là gì?",
+        "options": [
+          "bóng bàn",
+          "bài tập về nhà",
+          "cuộc đua",
+          "đội"
+        ],
+        "correct": 1,
+        "explanation": "homework: bài tập về nhà."
+      },
+      {
+        "id": "anh4-u14-p5-ex3",
+        "type": "mcq",
+        "question": "Từ tiếng Anh nào có nghĩa là “rửa”?",
+        "options": [
+          "island",
+          "visit",
+          "wash",
+          "photo"
+        ],
+        "correct": 2,
+        "explanation": "“rửa” là “wash”."
+      },
+      {
+        "id": "anh4-u14-p5-ex4",
+        "type": "mcq",
+        "question": "Từ “tidy” có nghĩa là gì?",
+        "options": [
+          "đội",
+          "kỳ nghỉ",
+          "bãi biển",
+          "dọn dẹp"
+        ],
+        "correct": 3,
+        "explanation": "tidy: dọn dẹp."
+      },
+      {
+        "id": "anh4-u14-p5-ex5",
+        "type": "mcq",
+        "question": "Điền từ đúng: “We ______ in the evening.”",
+        "options": [
+          "tidy",
+          "often",
+          "watch TV",
+          "zoo"
+        ],
+        "correct": 2,
+        "explanation": "Câu đầy đủ: We watch TV in the evening."
+      },
+      {
+        "id": "anh4-u14-p5-ex6",
+        "type": "matching",
+        "question": "Nối từ với nghĩa đúng:",
+        "pairs": [
+          {
+            "left": "brush",
+            "right": "đánh (răng)"
+          },
+          {
+            "left": "homework",
+            "right": "bài tập về nhà"
+          },
+          {
+            "left": "wash",
+            "right": "rửa"
+          },
+          {
+            "left": "tidy",
+            "right": "dọn dẹp"
+          },
+          {
+            "left": "watch TV",
+            "right": "xem ti vi"
+          }
+        ],
+        "explanation": "Ôn lại bảng từ vựng ở Part 1."
+      },
+      {
+        "id": "anh4-u14-p5-ex7",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Điền từ vào câu:",
+        "sentences": [
+          "I {0} my teeth twice a day.",
+          "I do my {0} after school.",
+          "I {0} my room every Sunday.",
+          "We {0} cartoons in the evening."
+        ],
+        "blanks": [
+          "brush",
+          "homework",
+          "tidy",
+          "watch TV"
+        ],
+        "explanation": "Đáp án: brush, homework, tidy, watch TV."
+      },
+      {
+        "id": "anh4-u14-p5-ex8",
+        "type": "sa",
+        "question_text": "Viết từ tiếng Anh có nghĩa là “thường xuyên” (chữ cái đầu: o...):",
+        "correct": "often",
+        "explanation": "Đáp án: “often”."
+      }
+    ]
+  }
+}

@@ -1,0 +1,175 @@
+{
+  "id": "anh5-unit-9-p2",
+  "name": "Part 2: Grammar & Sentence Patterns — Our outdoor activities",
+  "content": {
+    "theory": {
+      "title": "Mẫu câu & Ngữ pháp — Unit 9: Our outdoor activities",
+      "sections": [
+        {
+          "heading": "1. Mẫu câu & Ngữ pháp trọng tâm — Unit 9",
+          "content": "<div class='grid grid-cols-1 md:grid-cols-2 gap-4'><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200'>Lesson 1: What is [name] doing? – He/She is [V-ing].</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Hỏi và nói hành động đang diễn ra.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>What is Lan doing? She is cycling.</em></p></div><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200'>Lesson 2: What are they doing? – They are [V-ing].</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Hỏi hành động của nhiều người.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>They are flying kites.</em></p></div></div>"
+        },
+        {
+          "heading": "2. Câu ví dụ theo từ vựng",
+          "content": "<ul class='list-disc pl-6 space-y-2'><li>They are skating in the park. <span class='text-xs text-gray-500'>(Họ đang trượt patin trong công viên.)</span></li><li>Let&#x27;s fly a kite today. <span class='text-xs text-gray-500'>(Hôm nay hãy cùng thả diều nhé.)</span></li><li>Cycling is good for your legs. <span class='text-xs text-gray-500'>(Đạp xe tốt cho đôi chân.)</span></li><li>Children run in the playground. <span class='text-xs text-gray-500'>(Trẻ em chạy trong sân chơi.)</span></li><li>The weather is nice today. <span class='text-xs text-gray-500'>(Hôm nay thời tiết đẹp.)</span></li><li>I&#x27;m skating at the moment. <span class='text-xs text-gray-500'>(Lúc này tớ đang trượt patin.)</span></li></ul>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 5, Unit 9</strong> (Our outdoor activities). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Ghép câu & Điền từ",
+    "exercises_heading": "Bài tập Mẫu câu & Ngữ pháp",
+    "practice": [
+      {
+        "id": "anh5-u9-p2-m1",
+        "type": "matching",
+        "question": "Ghép câu tiếng Anh với tình huống sử dụng:",
+        "pairs": [
+          {
+            "left": "What is Lan doing? She is cycling.",
+            "right": "Hỏi và nói hành động đang diễn ra."
+          },
+          {
+            "left": "They are flying kites.",
+            "right": "Hỏi hành động của nhiều người."
+          }
+        ],
+        "explanation": "Mỗi mẫu câu dùng trong một tình huống giao tiếp riêng."
+      },
+      {
+        "id": "anh5-u9-p2-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Chọn từ điền vào chỗ trống:",
+        "sentences": [
+          "The children are playing on the {0}.",
+          "My brother is {0} on the path with his new skates.",
+          "The {0} is sunny, so we can play outside.",
+          "I am doing my homework {0}."
+        ],
+        "blanks": [
+          "playground",
+          "skating",
+          "weather",
+          "at the moment"
+        ],
+        "explanation": "Đáp án: playground, skating, weather, at the moment."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh5-u9-p2-ex1",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “They are ______ in the park.” (Họ đang trượt patin trong công viên.)",
+        "options": [
+          "tortoise",
+          "bus",
+          "skating",
+          "taxi"
+        ],
+        "correct": 2,
+        "explanation": "Câu hoàn chỉnh: They are skating in the park."
+      },
+      {
+        "id": "anh5-u9-p2-ex2",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “Let's ______ today.” (Hôm nay hãy cùng thả diều nhé.)",
+        "options": [
+          "bus",
+          "taxi",
+          "train",
+          "fly a kite"
+        ],
+        "correct": 3,
+        "explanation": "Câu hoàn chỉnh: Let's fly a kite today."
+      },
+      {
+        "id": "anh5-u9-p2-ex3",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “______ is good for your legs.” (Đạp xe tốt cho đôi chân.)",
+        "options": [
+          "cycling",
+          "taxi",
+          "train",
+          "plane"
+        ],
+        "correct": 0,
+        "explanation": "Câu hoàn chỉnh: Cycling is good for your legs."
+      },
+      {
+        "id": "anh5-u9-p2-ex4",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “Children run in the ______.” (Trẻ em chạy trong sân chơi.)",
+        "options": [
+          "train",
+          "playground",
+          "plane",
+          "subway"
+        ],
+        "correct": 1,
+        "explanation": "Câu hoàn chỉnh: Children run in the playground."
+      },
+      {
+        "id": "anh5-u9-p2-ex5",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “The ______ is nice today.” (Hôm nay thời tiết đẹp.)",
+        "options": [
+          "plane",
+          "subway",
+          "weather",
+          "ferry"
+        ],
+        "correct": 2,
+        "explanation": "Câu hoàn chỉnh: The weather is nice today."
+      },
+      {
+        "id": "anh5-u9-p2-ex6",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “I'm skating ______.” (Lúc này tớ đang trượt patin.)",
+        "options": [
+          "subway",
+          "ferry",
+          "fantastic",
+          "at the moment"
+        ],
+        "correct": 3,
+        "explanation": "Câu hoàn chỉnh: I'm skating at the moment."
+      },
+      {
+        "id": "anh5-u9-p2-ex7",
+        "type": "mcq",
+        "question": "Câu “What is Lan doing? She is cycling.” dùng khi nào?",
+        "options": [
+          "Hỏi bạn đến từ đâu.",
+          "Hỏi và trả lời nơi bạn sống.",
+          "Hỏi và nói hành động đang diễn ra.",
+          "Hỏi và miêu tả nơi ở."
+        ],
+        "correct": 2,
+        "explanation": "“What is [name] doing? – He/She is [V-ing].”: Hỏi và nói hành động đang diễn ra."
+      },
+      {
+        "id": "anh5-u9-p2-ex8",
+        "type": "mcq",
+        "question": "Câu “They are flying kites.” dùng khi nào?",
+        "options": [
+          "Hỏi và trả lời nơi bạn sống.",
+          "Hỏi và miêu tả nơi ở.",
+          "Hỏi và trả lời về quốc tịch.",
+          "Hỏi hành động của nhiều người."
+        ],
+        "correct": 3,
+        "explanation": "“What are they doing? – They are [V-ing].”: Hỏi hành động của nhiều người."
+      },
+      {
+        "id": "anh5-u9-p2-ex9",
+        "type": "sa",
+        "question_text": "Điền một từ còn thiếu: “The children are playing on the ______.”",
+        "correct": "playground",
+        "explanation": "Đáp án đúng là “playground”."
+      }
+    ]
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "id": "anh5-unit-11-p3",
+  "name": "Part 3: Listening & Speaking — Family time",
+  "content": {
+    "theory": {
+      "title": "Nghe & Nói — Unit 11: Family time",
+      "sections": [
+        {
+          "heading": "1. Dialogue — Hội thoại Unit 11",
+          "content": "<div class='bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl p-5 space-y-2'><p><strong class='text-sky-700 dark:text-sky-300'>Sue:</strong> What do you do with your family at the weekend?</p><p><strong class='text-sky-700 dark:text-sky-300'>Long:</strong> We usually visit my grandparents.</p><p><strong class='text-sky-700 dark:text-sky-300'>Sue:</strong> What do you do there?</p><p><strong class='text-sky-700 dark:text-sky-300'>Long:</strong> We cook dinner together and play a board game.</p><p><strong class='text-sky-700 dark:text-sky-300'>Long:</strong> What did you do last Sunday?</p><p><strong class='text-sky-700 dark:text-sky-300'>Sue:</strong> We had a picnic in the park.</p><p><strong class='text-sky-700 dark:text-sky-300'>Long:</strong> That sounds relaxing!</p></div>"
+        },
+        {
+          "heading": "2. Model Sentences — Câu mẫu luyện nói",
+          "content": "<ul class='list-disc pl-6 space-y-2 font-medium'><li>We have a picnic.</li><li>We visited my grandparents.</li><li>I visit my grandparents on Sundays.</li><li>We have a picnic by the river.</li><li>I help Mum with the housework.</li></ul>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 5, Unit 11</strong> (Family time). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Nghe hội thoại & Chọn câu",
+    "exercises_heading": "Bài tập Nghe & Nói",
+    "practice": [
+      {
+        "id": "anh5-u11-p3-read1",
+        "type": "reading",
+        "title": "Dialogue — Family time",
+        "text": "Sue: What do you do with your family at the weekend?\nLong: We usually visit my grandparents.\nSue: What do you do there?\nLong: We cook dinner together and play a board game.\nLong: What did you do last Sunday?\nSue: We had a picnic in the park.\nLong: That sounds relaxing!"
+      },
+      {
+        "id": "anh5-u11-p3-au1",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "We usually visit my grandparents.",
+        "options": [
+          "We usually visit my grandparents.",
+          "Your paintings are beautiful!",
+          "Our classroom is new, Tom.",
+          "Yes! Where is the whiteboard?"
+        ],
+        "correct": 0,
+        "explanation": "Câu vừa nghe: “We usually visit my grandparents.”."
+      },
+      {
+        "id": "anh5-u11-p3-au3",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "We cook dinner together and play a board game.",
+        "options": [
+          "Yes! Where is the whiteboard?",
+          "It's in front of the class.",
+          "We cook dinner together and play a board game.",
+          "Where is the projector?"
+        ],
+        "correct": 2,
+        "explanation": "Câu vừa nghe: “We cook dinner together and play a board game.”."
+      },
+      {
+        "id": "anh5-u11-p3-au5",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "We had a picnic in the park.",
+        "options": [
+          "We had a picnic in the park.",
+          "Where is the projector?",
+          "It's on the ceiling above the teacher's desk.",
+          "And where are the books?"
+        ],
+        "correct": 0,
+        "explanation": "Câu vừa nghe: “We had a picnic in the park.”."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh5-u11-p3-ex1",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "We usually visit my grandparents.",
+          "Was it fun?",
+          "Yes, it was exciting, but I was tired.",
+          "What do you do with your family at the weekend?"
+        ],
+        "correct": 0,
+        "explanation": "Câu “We usually visit my grandparents.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh5-u11-p3-ex2",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "Yes, it was exciting, but I was tired.",
+          "We cook dinner together and play a board game.",
+          "What do you do with your family at the weekend?",
+          "We usually visit my grandparents."
+        ],
+        "correct": 1,
+        "explanation": "Câu “We cook dinner together and play a board game.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh5-u11-p3-ex3",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "What do you do with your family at the weekend?",
+          "We usually visit my grandparents.",
+          "We had a picnic in the park.",
+          "What do you do there?"
+        ],
+        "correct": 2,
+        "explanation": "Câu “We had a picnic in the park.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh5-u11-p3-ex4",
+        "type": "msq",
+        "question_text": "Chọn Đúng/Sai: câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "What do you do with your family at the weekend?",
+          "I'm reading The Ant and the Grasshopper.",
+          "What do you do there?",
+          "Who are the main characters?"
+        ],
+        "correct": [
+          0,
+          2
+        ],
+        "explanation": "Đúng: “What do you do with your family at the weekend?”, “What do you do there?”. Hai câu còn lại thuộc Unit khác."
+      },
+      {
+        "id": "anh5-u11-p3-ex5",
+        "type": "sa",
+        "question_text": "Viết từ tiếng Anh có nghĩa là “ông bà” (chữ cái đầu: g...):",
+        "correct": "grandparents",
+        "explanation": "Đáp án: “grandparents”."
+      }
+    ]
+  }
+}

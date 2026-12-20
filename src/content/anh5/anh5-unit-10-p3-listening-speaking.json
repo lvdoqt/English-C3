@@ -1,0 +1,139 @@
+{
+  "id": "anh5-unit-10-p3",
+  "name": "Part 3: Listening & Speaking — Our school trip",
+  "content": {
+    "theory": {
+      "title": "Nghe & Nói — Unit 10: Our school trip",
+      "sections": [
+        {
+          "heading": "1. Dialogue — Hội thoại Unit 10",
+          "content": "<div class='bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl p-5 space-y-2'><p><strong class='text-sky-700 dark:text-sky-300'>Hoa:</strong> Where did you go on your school trip, Bill?</p><p><strong class='text-sky-700 dark:text-sky-300'>Bill:</strong> We went to the science museum.</p><p><strong class='text-sky-700 dark:text-sky-300'>Hoa:</strong> How did you get there?</p><p><strong class='text-sky-700 dark:text-sky-300'>Bill:</strong> We went by coach.</p><p><strong class='text-sky-700 dark:text-sky-300'>Hoa:</strong> What did you do there?</p><p><strong class='text-sky-700 dark:text-sky-300'>Bill:</strong> We saw robots and took lots of photos.</p><p><strong class='text-sky-700 dark:text-sky-300'>Hoa:</strong> Was it fun?</p><p><strong class='text-sky-700 dark:text-sky-300'>Bill:</strong> Yes, it was exciting, but I was tired.</p></div>"
+        },
+        {
+          "heading": "2. Model Sentences — Câu mẫu luyện nói",
+          "content": "<ul class='list-disc pl-6 space-y-2 font-medium'><li>We went to the History Museum.</li><li>We took photos and bought souvenirs.</li><li>We visited a museum.</li><li>I bought a souvenir for my mum.</li><li>We went there by coach.</li></ul>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 5, Unit 10</strong> (Our school trip). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Nghe hội thoại & Chọn câu",
+    "exercises_heading": "Bài tập Nghe & Nói",
+    "practice": [
+      {
+        "id": "anh5-u10-p3-read1",
+        "type": "reading",
+        "title": "Dialogue — Our school trip",
+        "text": "Hoa: Where did you go on your school trip, Bill?\nBill: We went to the science museum.\nHoa: How did you get there?\nBill: We went by coach.\nHoa: What did you do there?\nBill: We saw robots and took lots of photos.\nHoa: Was it fun?\nBill: Yes, it was exciting, but I was tired."
+      },
+      {
+        "id": "anh5-u10-p3-au1",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "We went to the science museum.",
+        "options": [
+          "Because I want to help people.",
+          "That's great! And you, Lisa?",
+          "I want to be an architect because I like drawing houses.",
+          "We went to the science museum."
+        ],
+        "correct": 3,
+        "explanation": "Câu vừa nghe: “We went to the science museum.”."
+      },
+      {
+        "id": "anh5-u10-p3-au3",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "We went by coach.",
+        "options": [
+          "I want to be an architect because I like drawing houses.",
+          "We went by coach.",
+          "Good luck to both of you!",
+          "Excuse me, where is the library?"
+        ],
+        "correct": 1,
+        "explanation": "Câu vừa nghe: “We went by coach.”."
+      },
+      {
+        "id": "anh5-u10-p3-au5",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "We saw robots and took lots of photos.",
+        "options": [
+          "Excuse me, where is the library?",
+          "It's on the second floor.",
+          "Is it next to the computer room?",
+          "We saw robots and took lots of photos."
+        ],
+        "correct": 3,
+        "explanation": "Câu vừa nghe: “We saw robots and took lots of photos.”."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh5-u10-p3-ex1",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "Yes! Where is the whiteboard?",
+          "It's in front of the class.",
+          "Where is the projector?",
+          "We went to the science museum."
+        ],
+        "correct": 3,
+        "explanation": "Câu “We went to the science museum.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh5-u10-p3-ex2",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "We went by coach.",
+          "It's in front of the class.",
+          "Where is the projector?",
+          "It's on the ceiling above the teacher's desk."
+        ],
+        "correct": 0,
+        "explanation": "Câu “We went by coach.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh5-u10-p3-ex3",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "Where is the projector?",
+          "We saw robots and took lots of photos.",
+          "It's on the ceiling above the teacher's desk.",
+          "And where are the books?"
+        ],
+        "correct": 1,
+        "explanation": "Câu “We saw robots and took lots of photos.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh5-u10-p3-ex4",
+        "type": "msq",
+        "question_text": "Chọn Đúng/Sai: câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "Where did you go on your school trip, Bill?",
+          "It was a special day for all of us.",
+          "How did you get there?",
+          "How can I stay healthy?"
+        ],
+        "correct": [
+          0,
+          2
+        ],
+        "explanation": "Đúng: “Where did you go on your school trip, Bill?”, “How did you get there?”. Hai câu còn lại thuộc Unit khác."
+      },
+      {
+        "id": "anh5-u10-p3-ex5",
+        "type": "sa",
+        "question_text": "Viết từ tiếng Anh có nghĩa là “bảo tàng” (chữ cái đầu: m...):",
+        "correct": "museum",
+        "explanation": "Đáp án: “museum”."
+      }
+    ]
+  }
+}

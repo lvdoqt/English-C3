@@ -1,0 +1,175 @@
+{
+  "id": "anh5-unit-18-p2",
+  "name": "Part 2: Grammar & Sentence Patterns — Means of transport",
+  "content": {
+    "theory": {
+      "title": "Mẫu câu & Ngữ pháp — Unit 18: Means of transport",
+      "sections": [
+        {
+          "heading": "1. Mẫu câu & Ngữ pháp trọng tâm — Unit 18",
+          "content": "<div class='grid grid-cols-1 md:grid-cols-2 gap-4'><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200'>Lesson 1: Where do you want to visit? – I want to visit [place].</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Hỏi và nói nơi muốn đến thăm.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>Where do you want to visit? I want to visit Ha Long Bay.</em></p></div><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200'>Lesson 2: How can I get to [place]? – You can take a [transport].</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Hỏi và chỉ phương tiện đi lại.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>How can I get to the museum? You can take a bus.</em></p></div></div>"
+        },
+        {
+          "heading": "2. Câu ví dụ theo từ vựng",
+          "content": "<ul class='list-disc pl-6 space-y-2'><li>I go to school by bus. <span class='text-xs text-gray-500'>(Tớ đi học bằng xe buýt.)</span></li><li>We took a taxi to the station. <span class='text-xs text-gray-500'>(Chúng tớ đi tắc-xi đến nhà ga.)</span></li><li>My family travelled to Hue by train. <span class='text-xs text-gray-500'>(Gia đình tớ đi Huế bằng tàu hỏa.)</span></li><li>They went to Da Nang by plane. <span class='text-xs text-gray-500'>(Họ đi Đà Nẵng bằng máy bay.)</span></li><li>The subway is fast in big cities. <span class='text-xs text-gray-500'>(Tàu điện ngầm rất nhanh ở thành phố lớn.)</span></li><li>We crossed the river by ferry. <span class='text-xs text-gray-500'>(Chúng tớ qua sông bằng phà.)</span></li></ul>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 5, Unit 18</strong> (Means of transport). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Ghép câu & Điền từ",
+    "exercises_heading": "Bài tập Mẫu câu & Ngữ pháp",
+    "practice": [
+      {
+        "id": "anh5-u18-p2-m1",
+        "type": "matching",
+        "question": "Ghép câu tiếng Anh với tình huống sử dụng:",
+        "pairs": [
+          {
+            "left": "Where do you want to visit? I want to visit Ha Long Bay.",
+            "right": "Hỏi và nói nơi muốn đến thăm."
+          },
+          {
+            "left": "How can I get to the museum? You can take a bus.",
+            "right": "Hỏi và chỉ phương tiện đi lại."
+          }
+        ],
+        "explanation": "Mỗi mẫu câu dùng trong một tình huống giao tiếp riêng."
+      },
+      {
+        "id": "anh5-u18-p2-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Chọn từ điền vào chỗ trống:",
+        "sentences": [
+          "We take a {0} to the airport.",
+          "Going by {0} is very fast.",
+          "The {0} runs under the city streets.",
+          "Boats and a {0} cross the wide river."
+        ],
+        "blanks": [
+          "taxi",
+          "plane",
+          "subway",
+          "ferry"
+        ],
+        "explanation": "Đáp án: taxi, plane, subway, ferry."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh5-u18-p2-ex1",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “I go to school by ______.” (Tớ đi học bằng xe buýt.)",
+        "options": [
+          "headache",
+          "toothache",
+          "stomach ache",
+          "bus"
+        ],
+        "correct": 3,
+        "explanation": "Câu hoàn chỉnh: I go to school by bus."
+      },
+      {
+        "id": "anh5-u18-p2-ex2",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “We took a ______ to the station.” (Chúng tớ đi tắc-xi đến nhà ga.)",
+        "options": [
+          "taxi",
+          "toothache",
+          "stomach ache",
+          "sore throat"
+        ],
+        "correct": 0,
+        "explanation": "Câu hoàn chỉnh: We took a taxi to the station."
+      },
+      {
+        "id": "anh5-u18-p2-ex3",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “My family travelled to Hue by ______.” (Gia đình tớ đi Huế bằng tàu hỏa.)",
+        "options": [
+          "stomach ache",
+          "train",
+          "sore throat",
+          "fever"
+        ],
+        "correct": 1,
+        "explanation": "Câu hoàn chỉnh: My family travelled to Hue by train."
+      },
+      {
+        "id": "anh5-u18-p2-ex4",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “They went to Da Nang by ______.” (Họ đi Đà Nẵng bằng máy bay.)",
+        "options": [
+          "sore throat",
+          "fever",
+          "plane",
+          "medicine"
+        ],
+        "correct": 2,
+        "explanation": "Câu hoàn chỉnh: They went to Da Nang by plane."
+      },
+      {
+        "id": "anh5-u18-p2-ex5",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “The ______ is fast in big cities.” (Tàu điện ngầm rất nhanh ở thành phố lớn.)",
+        "options": [
+          "fever",
+          "medicine",
+          "spring",
+          "subway"
+        ],
+        "correct": 3,
+        "explanation": "Câu hoàn chỉnh: The subway is fast in big cities."
+      },
+      {
+        "id": "anh5-u18-p2-ex6",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “We crossed the river by ______.” (Chúng tớ qua sông bằng phà.)",
+        "options": [
+          "ferry",
+          "medicine",
+          "spring",
+          "summer"
+        ],
+        "correct": 0,
+        "explanation": "Câu hoàn chỉnh: We crossed the river by ferry."
+      },
+      {
+        "id": "anh5-u18-p2-ex7",
+        "type": "mcq",
+        "question": "Câu “Where do you want to visit? I want to visit Ha Long Bay.” dùng khi nào?",
+        "options": [
+          "Hỏi bạn đến từ đâu.",
+          "Hỏi và trả lời nơi bạn sống.",
+          "Hỏi và miêu tả nơi ở.",
+          "Hỏi và nói nơi muốn đến thăm."
+        ],
+        "correct": 3,
+        "explanation": "“Where do you want to visit? – I want to visit [place].”: Hỏi và nói nơi muốn đến thăm."
+      },
+      {
+        "id": "anh5-u18-p2-ex8",
+        "type": "mcq",
+        "question": "Câu “How can I get to the museum? You can take a bus.” dùng khi nào?",
+        "options": [
+          "Hỏi và chỉ phương tiện đi lại.",
+          "Hỏi và trả lời nơi bạn sống.",
+          "Hỏi và miêu tả nơi ở.",
+          "Hỏi và trả lời về quốc tịch."
+        ],
+        "correct": 0,
+        "explanation": "“How can I get to [place]? – You can take a [transport].”: Hỏi và chỉ phương tiện đi lại."
+      },
+      {
+        "id": "anh5-u18-p2-ex9",
+        "type": "sa",
+        "question_text": "Điền một từ còn thiếu: “We take a ______ to the airport.”",
+        "correct": "taxi",
+        "explanation": "Đáp án đúng là “taxi”."
+      }
+    ]
+  }
+}

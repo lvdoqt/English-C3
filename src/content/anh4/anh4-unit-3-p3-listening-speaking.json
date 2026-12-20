@@ -1,0 +1,139 @@
+{
+  "id": "anh4-unit-3-p3",
+  "name": "Part 3: Listening & Speaking — My week",
+  "content": {
+    "theory": {
+      "title": "Nghe & Nói — Unit 3: My week",
+      "sections": [
+        {
+          "heading": "1. Dialogue — Hội thoại Unit 3",
+          "content": "<div class='bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl p-5 space-y-2'><p><strong class='text-sky-700 dark:text-sky-300'>Lan:</strong> What day is it today?</p><p><strong class='text-sky-700 dark:text-sky-300'>Peter:</strong> It&#x27;s Wednesday.</p><p><strong class='text-sky-700 dark:text-sky-300'>Lan:</strong> What do you do on Wednesday?</p><p><strong class='text-sky-700 dark:text-sky-300'>Peter:</strong> I play football after school.</p><p><strong class='text-sky-700 dark:text-sky-300'>Lan:</strong> What do you do at the weekend?</p><p><strong class='text-sky-700 dark:text-sky-300'>Peter:</strong> I stay at home on Saturday.</p><p><strong class='text-sky-700 dark:text-sky-300'>Lan:</strong> And on Sunday?</p><p><strong class='text-sky-700 dark:text-sky-300'>Peter:</strong> I visit my grandma. She cooks nice food.</p></div>"
+        },
+        {
+          "heading": "2. Model Sentences — Câu mẫu luyện nói",
+          "content": "<ul class='list-disc pl-6 space-y-2 font-medium'><li>What day is it today? – It&#x27;s Friday.</li><li>What do you do on Saturday? – I visit my grandma.</li><li>We have English on Monday.</li><li>I play football on Wednesday.</li><li>Friday is a busy day.</li></ul>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 4, Unit 3</strong> (My week). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Nghe hội thoại & Chọn câu",
+    "exercises_heading": "Bài tập Nghe & Nói",
+    "practice": [
+      {
+        "id": "anh4-u3-p3-read1",
+        "type": "reading",
+        "title": "Dialogue — My week",
+        "text": "Lan: What day is it today?\nPeter: It's Wednesday.\nLan: What do you do on Wednesday?\nPeter: I play football after school.\nLan: What do you do at the weekend?\nPeter: I stay at home on Saturday.\nLan: And on Sunday?\nPeter: I visit my grandma. She cooks nice food."
+      },
+      {
+        "id": "anh4-u3-p3-au1",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "It's Wednesday.",
+        "options": [
+          "It's Wednesday.",
+          "Why do you like it?",
+          "Because I like doing experiments.",
+          "What about you?"
+        ],
+        "correct": 0,
+        "explanation": "Câu vừa nghe: “It's Wednesday.”."
+      },
+      {
+        "id": "anh4-u3-p3-au3",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "I play football after school.",
+        "options": [
+          "What about you?",
+          "I like art. I love drawing and painting.",
+          "I play football after school.",
+          "You draw very well!"
+        ],
+        "correct": 2,
+        "explanation": "Câu vừa nghe: “I play football after school.”."
+      },
+      {
+        "id": "anh4-u3-p3-au5",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "I stay at home on Saturday.",
+        "options": [
+          "I stay at home on Saturday.",
+          "You draw very well!",
+          "Our sports day is on Friday.",
+          "Great! What sports do you like?"
+        ],
+        "correct": 0,
+        "explanation": "Câu vừa nghe: “I stay at home on Saturday.”."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh4-u3-p3-ex1",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "It's Wednesday.",
+          "Our sports day is on Friday.",
+          "Great! What sports do you like?",
+          "I like football and table tennis."
+        ],
+        "correct": 0,
+        "explanation": "Câu “It's Wednesday.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh4-u3-p3-ex2",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "Great! What sports do you like?",
+          "I play football after school.",
+          "I like football and table tennis.",
+          "Do you like badminton?"
+        ],
+        "correct": 1,
+        "explanation": "Câu “I play football after school.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh4-u3-p3-ex3",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "I like football and table tennis.",
+          "Do you like badminton?",
+          "I stay at home on Saturday.",
+          "No, I don't. It's difficult for me."
+        ],
+        "correct": 2,
+        "explanation": "Câu “I stay at home on Saturday.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh4-u3-p3-ex4",
+        "type": "msq",
+        "question_text": "Chọn Đúng/Sai: câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "What day is it today?",
+          "Yes, I did. Look at this photo!",
+          "What do you do on Wednesday?",
+          "Wow! It's beautiful."
+        ],
+        "correct": [
+          0,
+          2
+        ],
+        "explanation": "Đúng: “What day is it today?”, “What do you do on Wednesday?”. Hai câu còn lại thuộc Unit khác."
+      },
+      {
+        "id": "anh4-u3-p3-ex5",
+        "type": "sa",
+        "question_text": "Viết từ tiếng Anh có nghĩa là “thứ Hai” (chữ cái đầu: M...):",
+        "correct": "Monday",
+        "explanation": "Đáp án: “Monday”."
+      }
+    ]
+  }
+}

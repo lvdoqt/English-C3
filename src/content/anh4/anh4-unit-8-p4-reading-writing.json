@@ -1,0 +1,87 @@
+{
+  "id": "anh4-unit-8-p4",
+  "name": "Part 4: Reading & Writing — My favourite subjects",
+  "content": {
+    "theory": {
+      "title": "Đọc & Viết — Unit 8: My favourite subjects",
+      "sections": [
+        {
+          "heading": "1. Reading — Three friends, three subjects",
+          "content": "<div class='bg-amber-50 dark:bg-amber-900/20 border-l-4 border-amber-500 p-5 rounded-xl whitespace-pre-line leading-relaxed'>Anna likes maths because she loves numbers. Ben likes PE because he is strong and likes running. Carl likes IT because he can use computers and make games. They are different, but they are good friends and they help each other.</div>"
+        },
+        {
+          "heading": "2. Đề bài (Task) — Luyện viết",
+          "content": "<p>Write about your favourite subject and give a reason.</p><p class='mt-2 font-semibold'>Độ dài gợi ý: 25–50 words.</p>"
+        },
+        {
+          "heading": "3. Bài mẫu tham khảo (Model answer)",
+          "content": "<p class='italic'>My favourite subject is art. I like it because I love drawing and painting. We have art on Tuesday. My teacher is very kind. I draw flowers, animals and my family. I also like English and maths.</p>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 4, Unit 8</strong> (My favourite subjects). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Đọc bài và nghe đọc mẫu",
+    "exercises_heading": "Bài tập Đọc hiểu & Viết",
+    "practice": [
+      {
+        "id": "anh4-u8-p4-read1",
+        "type": "reading",
+        "title": "Three friends, three subjects",
+        "text": "Anna likes maths because she loves numbers. Ben likes PE because he is strong and likes running. Carl likes IT because he can use computers and make games. They are different, but they are good friends and they help each other."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh4-u8-p4-ex1",
+        "type": "reading",
+        "question": "Read the text and answer the questions.",
+        "passage": "Anna likes maths because she loves numbers. Ben likes PE because he is strong and likes running. Carl likes IT because he can use computers and make games. They are different, but they are good friends and they help each other.",
+        "questions": [
+          {
+            "question": "Why does Anna like maths?",
+            "options": [
+              "She loves numbers",
+              "She loves running",
+              "She loves games",
+              "She loves songs"
+            ],
+            "correct": 0,
+            "explanation": "Anna thích những con số."
+          },
+          {
+            "question": "Which subject does Ben like?",
+            "options": [
+              "IT",
+              "Science",
+              "Maths",
+              "PE"
+            ],
+            "correct": 3,
+            "explanation": "Ben thích môn thể dục."
+          },
+          {
+            "question": "What can Carl do in IT?",
+            "options": [
+              "Run fast",
+              "Paint pictures",
+              "Make games",
+              "Count numbers"
+            ],
+            "correct": 2,
+            "explanation": "Carl tạo ra trò chơi bằng máy tính."
+          }
+        ]
+      },
+      {
+        "id": "anh4-u8-p4-ex2",
+        "type": "essay",
+        "question": "Write about your favourite subject and give a reason. (25–50 words)",
+        "answer_guide": "Bài mẫu: My favourite subject is art. I like it because I love drawing and painting. We have art on Tuesday. My teacher is very kind. I draw flowers, animals and my family. I also like English and maths.",
+        "explanation": "Tự đánh giá: đúng chủ đề, câu đủ chủ ngữ – động từ, dùng từ vựng của Unit, viết hoa đầu câu và có dấu chấm."
+      }
+    ]
+  }
+}

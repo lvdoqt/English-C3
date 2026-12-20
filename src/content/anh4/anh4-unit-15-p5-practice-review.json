@@ -1,0 +1,199 @@
+{
+  "id": "anh4-unit-15-p5",
+  "name": "Part 5: Practice & Review — My family's weekends",
+  "content": {
+    "theory": {
+      "title": "Ôn tập & Tự kiểm tra — Unit 15: My family's weekends",
+      "sections": [
+        {
+          "heading": "1. Tóm tắt Unit 15: My family's weekends",
+          "content": "<p class='font-bold'>Từ vựng:</p><ul class='list-disc pl-6 space-y-1'><li><strong>zoo</strong> /zuː/ — sở thú</li><li><strong>park</strong> /pɑːk/ — công viên</li><li><strong>cinema</strong> /ˈsɪnəmə/ — rạp chiếu phim</li><li><strong>picnic</strong> /ˈpɪknɪk/ — chuyến dã ngoại</li><li><strong>relatives</strong> /ˈrelətɪvz/ — họ hàng</li><li><strong>last weekend</strong> /lɑːst ˌwiːkˈend/ — cuối tuần trước</li></ul><p class='font-bold mt-3'>Mẫu câu:</p><ul class='list-disc pl-6 space-y-1'><li><strong>What do you do at the weekend? – We [activity].</strong> → <em>What do you do at the weekend? – We go to the park.</em> (Hỏi và trả lời về hoạt động cuối tuần.)</li><li><strong>What did you do last weekend? – I [past verb].</strong> → <em>What did you do last weekend? – I visited my relatives.</em> (Hỏi và kể lại việc đã làm cuối tuần trước.)</li></ul>"
+        },
+        {
+          "heading": "2. Cách tự ôn tập hiệu quả",
+          "content": "<ol class='list-decimal pl-6 space-y-2'><li>Đọc to từ vựng và mẫu câu 2 lần, che nghĩa tiếng Việt để tự kiểm tra.</li><li>Lưu 3 từ khó vào Sổ từ SRS bằng nút ★ và ôn lại ngày hôm sau.</li><li>Nói 2–3 câu về chủ đề Unit với người thân.</li></ol>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 4, Unit 15</strong> (My family&#x27;s weekends). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Ghép từ & Điền từ",
+    "exercises_heading": "Kiểm tra cuối Unit",
+    "practice": [
+      {
+        "id": "anh4-u15-p5-m1",
+        "type": "matching",
+        "question": "Ghép nhanh từ với nghĩa:",
+        "pairs": [
+          {
+            "left": "zoo",
+            "right": "sở thú"
+          },
+          {
+            "left": "park",
+            "right": "công viên"
+          },
+          {
+            "left": "cinema",
+            "right": "rạp chiếu phim"
+          },
+          {
+            "left": "picnic",
+            "right": "chuyến dã ngoại"
+          },
+          {
+            "left": "relatives",
+            "right": "họ hàng"
+          },
+          {
+            "left": "last weekend",
+            "right": "cuối tuần trước"
+          }
+        ],
+        "explanation": "Ôn lại các cặp ghép sai ở Part 1."
+      },
+      {
+        "id": "anh4-u15-p5-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Điền từ thích hợp:",
+        "sentences": [
+          "We saw tigers at the {0}.",
+          "We watched a film at the {0}.",
+          "We had a {0} with sandwiches and fruit.",
+          "I visited my {0} on Sunday."
+        ],
+        "blanks": [
+          "zoo",
+          "cinema",
+          "picnic",
+          "relatives"
+        ],
+        "explanation": "Đáp án: zoo, cinema, picnic, relatives."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh4-u15-p5-ex1",
+        "type": "mcq",
+        "question": "Từ tiếng Anh nào có nghĩa là “sở thú”?",
+        "options": [
+          "often",
+          "zoo",
+          "park",
+          "cinema"
+        ],
+        "correct": 1,
+        "explanation": "“sở thú” là “zoo”."
+      },
+      {
+        "id": "anh4-u15-p5-ex2",
+        "type": "mcq",
+        "question": "Từ “park” có nghĩa là gì?",
+        "options": [
+          "rửa",
+          "dọn dẹp",
+          "công viên",
+          "xem ti vi"
+        ],
+        "correct": 2,
+        "explanation": "park: công viên."
+      },
+      {
+        "id": "anh4-u15-p5-ex3",
+        "type": "mcq",
+        "question": "Từ tiếng Anh nào có nghĩa là “rạp chiếu phim”?",
+        "options": [
+          "park",
+          "picnic",
+          "relatives",
+          "cinema"
+        ],
+        "correct": 3,
+        "explanation": "“rạp chiếu phim” là “cinema”."
+      },
+      {
+        "id": "anh4-u15-p5-ex4",
+        "type": "mcq",
+        "question": "Từ “picnic” có nghĩa là gì?",
+        "options": [
+          "chuyến dã ngoại",
+          "xem ti vi",
+          "thường xuyên",
+          "sở thú"
+        ],
+        "correct": 0,
+        "explanation": "picnic: chuyến dã ngoại."
+      },
+      {
+        "id": "anh4-u15-p5-ex5",
+        "type": "mcq",
+        "question": "Điền từ đúng: “I visited my ______ last weekend.”",
+        "options": [
+          "giraffe",
+          "camp",
+          "tent",
+          "relatives"
+        ],
+        "correct": 3,
+        "explanation": "Câu đầy đủ: I visited my relatives last weekend."
+      },
+      {
+        "id": "anh4-u15-p5-ex6",
+        "type": "matching",
+        "question": "Nối từ với nghĩa đúng:",
+        "pairs": [
+          {
+            "left": "zoo",
+            "right": "sở thú"
+          },
+          {
+            "left": "park",
+            "right": "công viên"
+          },
+          {
+            "left": "cinema",
+            "right": "rạp chiếu phim"
+          },
+          {
+            "left": "picnic",
+            "right": "chuyến dã ngoại"
+          },
+          {
+            "left": "relatives",
+            "right": "họ hàng"
+          }
+        ],
+        "explanation": "Ôn lại bảng từ vựng ở Part 1."
+      },
+      {
+        "id": "anh4-u15-p5-ex7",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Điền từ vào câu:",
+        "sentences": [
+          "We saw tigers at the {0}.",
+          "We watched a film at the {0}.",
+          "We had a {0} with sandwiches and fruit.",
+          "I visited my {0} on Sunday."
+        ],
+        "blanks": [
+          "zoo",
+          "cinema",
+          "picnic",
+          "relatives"
+        ],
+        "explanation": "Đáp án: zoo, cinema, picnic, relatives."
+      },
+      {
+        "id": "anh4-u15-p5-ex8",
+        "type": "sa",
+        "question_text": "Viết từ tiếng Anh có nghĩa là “cuối tuần trước” (chữ cái đầu: l...):",
+        "correct": "last weekend",
+        "explanation": "Đáp án: “last weekend”."
+      }
+    ]
+  }
+}

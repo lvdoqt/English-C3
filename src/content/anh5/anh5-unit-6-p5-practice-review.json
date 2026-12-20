@@ -1,0 +1,199 @@
+{
+  "id": "anh5-unit-6-p5",
+  "name": "Part 5: Practice & Review — Our school rooms",
+  "content": {
+    "theory": {
+      "title": "Ôn tập & Tự kiểm tra — Unit 6: Our school rooms",
+      "sections": [
+        {
+          "heading": "1. Tóm tắt Unit 6: Our school rooms",
+          "content": "<p class='font-bold'>Từ vựng:</p><ul class='list-disc pl-6 space-y-1'><li><strong>library</strong> /ˈlaɪbrəri/ — thư viện</li><li><strong>computer room</strong> /kəmˈpjuːtə ruːm/ — phòng máy tính</li><li><strong>music room</strong> /ˈmjuːzɪk ruːm/ — phòng âm nhạc</li><li><strong>gym</strong> /dʒɪm/ — phòng thể dục</li><li><strong>floor</strong> /flɔː/ — tầng</li><li><strong>next to</strong> /ˈnekst tuː/ — bên cạnh</li></ul><p class='font-bold mt-3'>Mẫu câu:</p><ul class='list-disc pl-6 space-y-1'><li><strong>Where is the [room]? – It&#x27;s [position].</strong> → <em>Where is the library? It&#x27;s on the first floor.</em> (Hỏi và nói vị trí phòng ở trường.)</li><li><strong>What do you do in the [room]? – We [activity].</strong> → <em>We sing and play music in the music room.</em> (Hỏi về hoạt động trong phòng.)</li></ul>"
+        },
+        {
+          "heading": "2. Cách tự ôn tập hiệu quả",
+          "content": "<ol class='list-decimal pl-6 space-y-2'><li>Đọc to từ vựng và mẫu câu 2 lần, che nghĩa tiếng Việt để tự kiểm tra.</li><li>Lưu 3 từ khó vào Sổ từ SRS bằng nút ★ và ôn lại ngày hôm sau.</li><li>Nói 2–3 câu về chủ đề Unit với người thân.</li></ol>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 5, Unit 6</strong> (Our school rooms). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Ghép từ & Điền từ",
+    "exercises_heading": "Kiểm tra cuối Unit",
+    "practice": [
+      {
+        "id": "anh5-u6-p5-m1",
+        "type": "matching",
+        "question": "Ghép nhanh từ với nghĩa:",
+        "pairs": [
+          {
+            "left": "library",
+            "right": "thư viện"
+          },
+          {
+            "left": "computer room",
+            "right": "phòng máy tính"
+          },
+          {
+            "left": "music room",
+            "right": "phòng âm nhạc"
+          },
+          {
+            "left": "gym",
+            "right": "phòng thể dục"
+          },
+          {
+            "left": "floor",
+            "right": "tầng"
+          },
+          {
+            "left": "next to",
+            "right": "bên cạnh"
+          }
+        ],
+        "explanation": "Ôn lại các cặp ghép sai ở Part 1."
+      },
+      {
+        "id": "anh5-u6-p5-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Điền từ thích hợp:",
+        "sentences": [
+          "We borrow story books from the {0}.",
+          "The art room is on the second {0}.",
+          "The canteen is {0} the playground.",
+          "We play volleyball in the {0} when it rains."
+        ],
+        "blanks": [
+          "library",
+          "floor",
+          "next to",
+          "gym"
+        ],
+        "explanation": "Đáp án: library, floor, next to, gym."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh5-u6-p5-ex1",
+        "type": "mcq",
+        "question": "Từ tiếng Anh nào có nghĩa là “thư viện”?",
+        "options": [
+          "library",
+          "picnic",
+          "housework",
+          "board game"
+        ],
+        "correct": 0,
+        "explanation": "“thư viện” là “library”."
+      },
+      {
+        "id": "anh5-u6-p5-ex2",
+        "type": "mcq",
+        "question": "Từ “computer room” có nghĩa là gì?",
+        "options": [
+          "ông bà",
+          "phòng máy tính",
+          "buổi dã ngoại",
+          "việc nhà"
+        ],
+        "correct": 1,
+        "explanation": "computer room: phòng máy tính."
+      },
+      {
+        "id": "anh5-u6-p5-ex3",
+        "type": "mcq",
+        "question": "Từ tiếng Anh nào có nghĩa là “phòng âm nhạc”?",
+        "options": [
+          "board game",
+          "together",
+          "music room",
+          "relax"
+        ],
+        "correct": 2,
+        "explanation": "“phòng âm nhạc” là “music room”."
+      },
+      {
+        "id": "anh5-u6-p5-ex4",
+        "type": "mcq",
+        "question": "Từ “gym” có nghĩa là gì?",
+        "options": [
+          "việc nhà",
+          "trò chơi bàn cờ",
+          "cùng nhau",
+          "phòng thể dục"
+        ],
+        "correct": 3,
+        "explanation": "gym: phòng thể dục."
+      },
+      {
+        "id": "anh5-u6-p5-ex5",
+        "type": "mcq",
+        "question": "Điền từ đúng: “The art room is on the second ______.”",
+        "options": [
+          "Teachers' Day",
+          "Children's Day",
+          "floor",
+          "anniversary"
+        ],
+        "correct": 2,
+        "explanation": "Câu đầy đủ: The art room is on the second floor."
+      },
+      {
+        "id": "anh5-u6-p5-ex6",
+        "type": "matching",
+        "question": "Nối từ với nghĩa đúng:",
+        "pairs": [
+          {
+            "left": "library",
+            "right": "thư viện"
+          },
+          {
+            "left": "computer room",
+            "right": "phòng máy tính"
+          },
+          {
+            "left": "music room",
+            "right": "phòng âm nhạc"
+          },
+          {
+            "left": "gym",
+            "right": "phòng thể dục"
+          },
+          {
+            "left": "floor",
+            "right": "tầng"
+          }
+        ],
+        "explanation": "Ôn lại bảng từ vựng ở Part 1."
+      },
+      {
+        "id": "anh5-u6-p5-ex7",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Điền từ vào câu:",
+        "sentences": [
+          "We borrow story books from the {0}.",
+          "The art room is on the second {0}.",
+          "The canteen is {0} the playground.",
+          "We play volleyball in the {0} when it rains."
+        ],
+        "blanks": [
+          "library",
+          "floor",
+          "next to",
+          "gym"
+        ],
+        "explanation": "Đáp án: library, floor, next to, gym."
+      },
+      {
+        "id": "anh5-u6-p5-ex8",
+        "type": "sa",
+        "question_text": "Viết từ tiếng Anh có nghĩa là “bên cạnh” (chữ cái đầu: n...):",
+        "correct": "next to",
+        "explanation": "Đáp án: “next to”."
+      }
+    ]
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "id": "anh3-unit-4-p3",
+  "name": "Part 3: Listening & Speaking — Our bodies",
+  "content": {
+    "theory": {
+      "title": "Nghe & Nói — Unit 4: Our bodies",
+      "sections": [
+        {
+          "heading": "1. Dialogue — Hội thoại Unit 4",
+          "content": "<div class='bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl p-5 space-y-2'><p><strong class='text-sky-700 dark:text-sky-300'>Teacher:</strong> Touch your head.</p><p><strong class='text-sky-700 dark:text-sky-300'>Ben:</strong> OK. This is my head.</p><p><strong class='text-sky-700 dark:text-sky-300'>Teacher:</strong> Touch your nose.</p><p><strong class='text-sky-700 dark:text-sky-300'>Ben:</strong> This is my nose.</p><p><strong class='text-sky-700 dark:text-sky-300'>Teacher:</strong> How many eyes do you have?</p><p><strong class='text-sky-700 dark:text-sky-300'>Ben:</strong> I have two eyes.</p><p><strong class='text-sky-700 dark:text-sky-300'>Teacher:</strong> Good job, Ben!</p></div>"
+        },
+        {
+          "heading": "2. Model Sentences — Câu mẫu luyện nói",
+          "content": "<ul class='list-disc pl-6 space-y-2 font-medium'><li>This is my nose.</li><li>I have two ears.</li><li>Touch your head.</li><li>Clap your hands.</li><li>I have two eyes.</li></ul>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 3, Unit 4</strong> (Our bodies). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Nghe hội thoại & Chọn câu",
+    "exercises_heading": "Bài tập Nghe & Nói",
+    "practice": [
+      {
+        "id": "anh3-u4-p3-read1",
+        "type": "reading",
+        "title": "Dialogue — Our bodies",
+        "text": "Teacher: Touch your head.\nBen: OK. This is my head.\nTeacher: Touch your nose.\nBen: This is my nose.\nTeacher: How many eyes do you have?\nBen: I have two eyes.\nTeacher: Good job, Ben!"
+      },
+      {
+        "id": "anh3-u4-p3-au1",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "OK. This is my head.",
+        "options": [
+          "She's a nurse.",
+          "OK. This is my head.",
+          "What does your father do?",
+          "He's a farmer."
+        ],
+        "correct": 1,
+        "explanation": "Câu vừa nghe: “OK. This is my head.”."
+      },
+      {
+        "id": "anh3-u4-p3-au3",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "This is my nose.",
+        "options": [
+          "He's a farmer.",
+          "What does your father do, Nam?",
+          "He's a driver.",
+          "This is my nose."
+        ],
+        "correct": 3,
+        "explanation": "Câu vừa nghe: “This is my nose.”."
+      },
+      {
+        "id": "anh3-u4-p3-au5",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "I have two eyes.",
+        "options": [
+          "He's a driver.",
+          "I have two eyes.",
+          "Is this your house, Nam?",
+          "Yes, it is. Come in."
+        ],
+        "correct": 1,
+        "explanation": "Câu vừa nghe: “I have two eyes.”."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh3-u4-p3-ex1",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "Is there a garden?",
+          "OK. This is my head.",
+          "Yes, there is. It's behind the house.",
+          "Is there a kitchen?"
+        ],
+        "correct": 1,
+        "explanation": "Câu “OK. This is my head.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh3-u4-p3-ex2",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "Yes, there is. It's behind the house.",
+          "Is there a kitchen?",
+          "This is my nose.",
+          "Yes, there is. My mum is in there."
+        ],
+        "correct": 2,
+        "explanation": "Câu “This is my nose.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh3-u4-p3-ex3",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "Is there a kitchen?",
+          "Yes, there is. My mum is in there.",
+          "This is my bedroom.",
+          "I have two eyes."
+        ],
+        "correct": 3,
+        "explanation": "Câu “I have two eyes.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh3-u4-p3-ex4",
+        "type": "msq",
+        "question_text": "Chọn Đúng/Sai: câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "Touch your head.",
+          "Here you are.",
+          "Touch your nose.",
+          "Do you have a pet, Mai?"
+        ],
+        "correct": [
+          0,
+          2
+        ],
+        "explanation": "Đúng: “Touch your head.”, “Touch your nose.”. Hai câu còn lại thuộc Unit khác."
+      },
+      {
+        "id": "anh3-u4-p3-ex5",
+        "type": "sa",
+        "question_text": "Viết từ tiếng Anh có nghĩa là “cái đầu” (chữ cái đầu: h...):",
+        "correct": "head",
+        "explanation": "Đáp án: “head”."
+      }
+    ]
+  }
+}

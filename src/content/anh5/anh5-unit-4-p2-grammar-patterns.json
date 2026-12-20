@@ -1,0 +1,175 @@
+{
+  "id": "anh5-unit-4-p2",
+  "name": "Part 2: Grammar & Sentence Patterns — Our free-time activities",
+  "content": {
+    "theory": {
+      "title": "Mẫu câu & Ngữ pháp — Unit 4: Our free-time activities",
+      "sections": [
+        {
+          "heading": "1. Mẫu câu & Ngữ pháp trọng tâm — Unit 4",
+          "content": "<div class='grid grid-cols-1 md:grid-cols-2 gap-4'><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200'>Lesson 1: What do you do in your free time? – I [activity].</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Hỏi về hoạt động lúc rảnh.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>I usually watch cartoons.</em></p></div><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200'>Lesson 2: How often do you [activity]? – [frequency].</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Hỏi mức độ thường xuyên.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>How often do you go camping? Twice a year.</em></p></div></div>"
+        },
+        {
+          "heading": "2. Câu ví dụ theo từ vựng",
+          "content": "<ul class='list-disc pl-6 space-y-2'><li>I sometimes surf the Internet. <span class='text-xs text-gray-500'>(Tớ thỉnh thoảng lướt mạng.)</span></li><li>We go camping in summer. <span class='text-xs text-gray-500'>(Chúng tớ đi cắm trại vào mùa hè.)</span></li><li>My brother likes to do puzzles. <span class='text-xs text-gray-500'>(Anh tớ thích chơi giải đố.)</span></li><li>I often cycle after school. <span class='text-xs text-gray-500'>(Tớ thường đạp xe sau giờ học.)</span></li><li>She usually reads at night. <span class='text-xs text-gray-500'>(Cô ấy thường đọc sách vào buổi tối.)</span></li><li>I visit my grandma once a week. <span class='text-xs text-gray-500'>(Tớ thăm bà một lần một tuần.)</span></li></ul>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 5, Unit 4</strong> (Our free-time activities). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Ghép câu & Điền từ",
+    "exercises_heading": "Bài tập Mẫu câu & Ngữ pháp",
+    "practice": [
+      {
+        "id": "anh5-u4-p2-m1",
+        "type": "matching",
+        "question": "Ghép câu tiếng Anh với tình huống sử dụng:",
+        "pairs": [
+          {
+            "left": "I usually watch cartoons.",
+            "right": "Hỏi về hoạt động lúc rảnh."
+          },
+          {
+            "left": "How often do you go camping? Twice a year.",
+            "right": "Hỏi mức độ thường xuyên."
+          }
+        ],
+        "explanation": "Mỗi mẫu câu dùng trong một tình huống giao tiếp riêng."
+      },
+      {
+        "id": "anh5-u4-p2-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Chọn từ điền vào chỗ trống:",
+        "sentences": [
+          "I {0} cycle to school, almost every day.",
+          "I visit my grandma {0}, always on Sunday.",
+          "My friends and I like to {0} on rainy days.",
+          "Nam wants to find a map online, so he will {0}."
+        ],
+        "blanks": [
+          "usually",
+          "once a week",
+          "do puzzles",
+          "surf the Internet"
+        ],
+        "explanation": "Đáp án: usually, once a week, do puzzles, surf the Internet."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh5-u4-p2-ex1",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “I sometimes ______.” (Tớ thỉnh thoảng lướt mạng.)",
+        "options": [
+          "behind",
+          "surf the Internet",
+          "between",
+          "skating"
+        ],
+        "correct": 1,
+        "explanation": "Câu hoàn chỉnh: I sometimes surf the Internet."
+      },
+      {
+        "id": "anh5-u4-p2-ex2",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “We ______ in summer.” (Chúng tớ đi cắm trại vào mùa hè.)",
+        "options": [
+          "between",
+          "skating",
+          "go camping",
+          "fly a kite"
+        ],
+        "correct": 2,
+        "explanation": "Câu hoàn chỉnh: We go camping in summer."
+      },
+      {
+        "id": "anh5-u4-p2-ex3",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “My brother likes to ______.” (Anh tớ thích chơi giải đố.)",
+        "options": [
+          "skating",
+          "fly a kite",
+          "cycling",
+          "do puzzles"
+        ],
+        "correct": 3,
+        "explanation": "Câu hoàn chỉnh: My brother likes to do puzzles."
+      },
+      {
+        "id": "anh5-u4-p2-ex4",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “I ______ cycle after school.” (Tớ thường đạp xe sau giờ học.)",
+        "options": [
+          "often",
+          "fly a kite",
+          "cycling",
+          "playground"
+        ],
+        "correct": 0,
+        "explanation": "Câu hoàn chỉnh: I often cycle after school."
+      },
+      {
+        "id": "anh5-u4-p2-ex5",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “She ______ reads at night.” (Cô ấy thường đọc sách vào buổi tối.)",
+        "options": [
+          "cycling",
+          "usually",
+          "playground",
+          "weather"
+        ],
+        "correct": 1,
+        "explanation": "Câu hoàn chỉnh: She usually reads at night."
+      },
+      {
+        "id": "anh5-u4-p2-ex6",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “I visit my grandma ______.” (Tớ thăm bà một lần một tuần.)",
+        "options": [
+          "playground",
+          "weather",
+          "once a week",
+          "at the moment"
+        ],
+        "correct": 2,
+        "explanation": "Câu hoàn chỉnh: I visit my grandma once a week."
+      },
+      {
+        "id": "anh5-u4-p2-ex7",
+        "type": "mcq",
+        "question": "Câu “I usually watch cartoons.” dùng khi nào?",
+        "options": [
+          "Hỏi vị trí của nhiều đồ vật.",
+          "Hỏi về hoạt động lúc rảnh.",
+          "Hỏi và nói hành động đang diễn ra.",
+          "Hỏi hành động của nhiều người."
+        ],
+        "correct": 1,
+        "explanation": "“What do you do in your free time? – I [activity].”: Hỏi về hoạt động lúc rảnh."
+      },
+      {
+        "id": "anh5-u4-p2-ex8",
+        "type": "mcq",
+        "question": "Câu “How often do you go camping? Twice a year.” dùng khi nào?",
+        "options": [
+          "Hỏi và nói hành động đang diễn ra.",
+          "Hỏi hành động của nhiều người.",
+          "Hỏi mức độ thường xuyên.",
+          "Hỏi và nói nơi đã đi."
+        ],
+        "correct": 2,
+        "explanation": "“How often do you [activity]? – [frequency].”: Hỏi mức độ thường xuyên."
+      },
+      {
+        "id": "anh5-u4-p2-ex9",
+        "type": "sa",
+        "question_text": "Điền một từ còn thiếu: “I ______ cycle to school, almost every day.”",
+        "correct": "usually",
+        "explanation": "Đáp án đúng là “usually”."
+      }
+    ]
+  }
+}

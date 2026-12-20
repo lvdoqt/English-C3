@@ -1,0 +1,87 @@
+{
+  "id": "anh4-unit-14-p4",
+  "name": "Part 4: Reading & Writing — Daily activities",
+  "content": {
+    "theory": {
+      "title": "Đọc & Viết — Unit 14: Daily activities",
+      "sections": [
+        {
+          "heading": "1. Reading — A busy day",
+          "content": "<div class='bg-amber-50 dark:bg-amber-900/20 border-l-4 border-amber-500 p-5 rounded-xl whitespace-pre-line leading-relaxed'>Nam has a busy day. In the morning, he brushes his teeth and goes to school. After school, he does his homework. In the evening, he washes the dishes with his sister. Then he watches TV for half an hour. At nine o&#x27;clock, he goes to bed.</div>"
+        },
+        {
+          "heading": "2. Đề bài (Task) — Luyện viết",
+          "content": "<p>Write about your daily activities. Say what you do in the morning, after school and in the evening.</p><p class='mt-2 font-semibold'>Độ dài gợi ý: 25–50 words.</p>"
+        },
+        {
+          "heading": "3. Bài mẫu tham khảo (Model answer)",
+          "content": "<p class='italic'>In the morning I brush my teeth and go to school. After school I do my homework. In the evening I help my mum wash the dishes. I often watch TV for half an hour. Then I go to bed.</p>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 4, Unit 14</strong> (Daily activities). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Đọc bài và nghe đọc mẫu",
+    "exercises_heading": "Bài tập Đọc hiểu & Viết",
+    "practice": [
+      {
+        "id": "anh4-u14-p4-read1",
+        "type": "reading",
+        "title": "A busy day",
+        "text": "Nam has a busy day. In the morning, he brushes his teeth and goes to school. After school, he does his homework. In the evening, he washes the dishes with his sister. Then he watches TV for half an hour. At nine o'clock, he goes to bed."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh4-u14-p4-ex1",
+        "type": "reading",
+        "question": "Read the text and answer the questions.",
+        "passage": "Nam has a busy day. In the morning, he brushes his teeth and goes to school. After school, he does his homework. In the evening, he washes the dishes with his sister. Then he watches TV for half an hour. At nine o'clock, he goes to bed.",
+        "questions": [
+          {
+            "question": "What does Nam do after school?",
+            "options": [
+              "Watches TV",
+              "Does his homework",
+              "Washes dishes",
+              "Goes to bed"
+            ],
+            "correct": 1,
+            "explanation": "Sau giờ học Nam làm bài tập."
+          },
+          {
+            "question": "Who washes the dishes with Nam?",
+            "options": [
+              "His mum",
+              "His dad",
+              "His friend",
+              "His sister"
+            ],
+            "correct": 3,
+            "explanation": "Nam rửa bát cùng chị/em gái."
+          },
+          {
+            "question": "How long does Nam watch TV?",
+            "options": [
+              "One hour",
+              "Half an hour",
+              "Two hours",
+              "Ten minutes"
+            ],
+            "correct": 1,
+            "explanation": "Bạn ấy xem TV nửa tiếng."
+          }
+        ]
+      },
+      {
+        "id": "anh4-u14-p4-ex2",
+        "type": "essay",
+        "question": "Write about your daily activities. Say what you do in the morning, after school and in the evening. (25–50 words)",
+        "answer_guide": "Bài mẫu: In the morning I brush my teeth and go to school. After school I do my homework. In the evening I help my mum wash the dishes. I often watch TV for half an hour. Then I go to bed.",
+        "explanation": "Tự đánh giá: đúng chủ đề, câu đủ chủ ngữ – động từ, dùng từ vựng của Unit, viết hoa đầu câu và có dấu chấm."
+      }
+    ]
+  }
+}

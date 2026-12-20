@@ -1,0 +1,87 @@
+{
+  "id": "anh4-unit-10-p4",
+  "name": "Part 4: Reading & Writing — Our summer holidays",
+  "content": {
+    "theory": {
+      "title": "Đọc & Viết — Unit 10: Our summer holidays",
+      "sections": [
+        {
+          "heading": "1. Reading — A trip to the island",
+          "content": "<div class='bg-amber-50 dark:bg-amber-900/20 border-l-4 border-amber-500 p-5 rounded-xl whitespace-pre-line leading-relaxed'>Last summer, my family went to an island. We travelled by boat and it took one hour. We swam in the clear sea and played on the beach. We ate fresh fish for dinner. I took many photos. It was the best holiday ever.</div>"
+        },
+        {
+          "heading": "2. Đề bài (Task) — Luyện viết",
+          "content": "<p>Write about your last summer holiday. Say where you went and what you did.</p><p class='mt-2 font-semibold'>Độ dài gợi ý: 25–50 words.</p>"
+        },
+        {
+          "heading": "3. Bài mẫu tham khảo (Model answer)",
+          "content": "<p class='italic'>Last summer I went to Da Nang with my family. We travelled by train. I swam in the sea and played on the beach. I visited my aunt and took many photos. It was a great holiday.</p>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 4, Unit 10</strong> (Our summer holidays). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Đọc bài và nghe đọc mẫu",
+    "exercises_heading": "Bài tập Đọc hiểu & Viết",
+    "practice": [
+      {
+        "id": "anh4-u10-p4-read1",
+        "type": "reading",
+        "title": "A trip to the island",
+        "text": "Last summer, my family went to an island. We travelled by boat and it took one hour. We swam in the clear sea and played on the beach. We ate fresh fish for dinner. I took many photos. It was the best holiday ever."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh4-u10-p4-ex1",
+        "type": "reading",
+        "question": "Read the text and answer the questions.",
+        "passage": "Last summer, my family went to an island. We travelled by boat and it took one hour. We swam in the clear sea and played on the beach. We ate fresh fish for dinner. I took many photos. It was the best holiday ever.",
+        "questions": [
+          {
+            "question": "How did they travel to the island?",
+            "options": [
+              "By car",
+              "By plane",
+              "By train",
+              "By boat"
+            ],
+            "correct": 3,
+            "explanation": "Họ đi bằng thuyền (boat)."
+          },
+          {
+            "question": "What did they eat for dinner?",
+            "options": [
+              "Chicken",
+              "Fresh fish",
+              "Noodles",
+              "Pizza"
+            ],
+            "correct": 1,
+            "explanation": "Họ ăn cá tươi vào bữa tối."
+          },
+          {
+            "question": "What did the writer take?",
+            "options": [
+              "Many photos",
+              "Many shells",
+              "A boat",
+              "A map"
+            ],
+            "correct": 0,
+            "explanation": "Bạn ấy chụp nhiều ảnh."
+          }
+        ]
+      },
+      {
+        "id": "anh4-u10-p4-ex2",
+        "type": "essay",
+        "question": "Write about your last summer holiday. Say where you went and what you did. (25–50 words)",
+        "answer_guide": "Bài mẫu: Last summer I went to Da Nang with my family. We travelled by train. I swam in the sea and played on the beach. I visited my aunt and took many photos. It was a great holiday.",
+        "explanation": "Tự đánh giá: đúng chủ đề, câu đủ chủ ngữ – động từ, dùng từ vựng của Unit, viết hoa đầu câu và có dấu chấm."
+      }
+    ]
+  }
+}

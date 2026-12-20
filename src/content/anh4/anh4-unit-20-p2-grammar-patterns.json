@@ -1,0 +1,175 @@
+{
+  "id": "anh4-unit-20-p2",
+  "name": "Part 2: Grammar & Sentence Patterns — At summer camp",
+  "content": {
+    "theory": {
+      "title": "Mẫu câu & Ngữ pháp — Unit 20: At summer camp",
+      "sections": [
+        {
+          "heading": "1. Mẫu câu & Ngữ pháp trọng tâm — Unit 20",
+          "content": "<div class='grid grid-cols-1 md:grid-cols-2 gap-4'><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200'>Lesson 1: What are you doing? – I&#x27;m [verb-ing].</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Hỏi và nói về việc đang làm.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>What are you doing? – I&#x27;m putting up a tent.</em></p></div><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200'>Lesson 2: Let&#x27;s [verb]! – Great idea!</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Rủ ai đó cùng làm gì.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>Let&#x27;s go hiking! – Great idea!</em></p></div></div>"
+        },
+        {
+          "heading": "2. Câu ví dụ theo từ vựng",
+          "content": "<ul class='list-disc pl-6 space-y-2'><li>I go to summer camp in July. <span class='text-xs text-gray-500'>(Tớ đi trại hè vào tháng Bảy.)</span></li><li>We sleep in a tent. <span class='text-xs text-gray-500'>(Chúng tớ ngủ trong lều.)</span></li><li>We sing around the campfire. <span class='text-xs text-gray-500'>(Chúng tớ hát quanh đống lửa trại.)</span></li><li>Pack your backpack, please. <span class='text-xs text-gray-500'>(Hãy chuẩn bị ba lô của bạn.)</span></li><li>We go hiking in the mountains. <span class='text-xs text-gray-500'>(Chúng tớ đi bộ đường dài trên núi.)</span></li><li>I use a torch at night. <span class='text-xs text-gray-500'>(Tớ dùng đèn pin vào ban đêm.)</span></li></ul>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 4, Unit 20</strong> (At summer camp). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Ghép câu & Điền từ",
+    "exercises_heading": "Bài tập Mẫu câu & Ngữ pháp",
+    "practice": [
+      {
+        "id": "anh4-u20-p2-m1",
+        "type": "matching",
+        "question": "Ghép câu tiếng Anh với tình huống sử dụng:",
+        "pairs": [
+          {
+            "left": "What are you doing? – I'm putting up a tent.",
+            "right": "Hỏi và nói về việc đang làm."
+          },
+          {
+            "left": "Let's go hiking! – Great idea!",
+            "right": "Rủ ai đó cùng làm gì."
+          }
+        ],
+        "explanation": "Mỗi mẫu câu dùng trong một tình huống giao tiếp riêng."
+      },
+      {
+        "id": "anh4-u20-p2-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Chọn từ điền vào chỗ trống:",
+        "sentences": [
+          "We sleep in a {0} at camp.",
+          "We sing songs around the {0}.",
+          "I put my clothes in my {0}.",
+          "It is dark, so I use a {0}."
+        ],
+        "blanks": [
+          "tent",
+          "campfire",
+          "backpack",
+          "torch"
+        ],
+        "explanation": "Đáp án: tent, campfire, backpack, torch."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh4-u20-p2-ex1",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “I go to summer ______ in July.” (Tớ đi trại hè vào tháng Bảy.)",
+        "options": [
+          "skirt",
+          "camp",
+          "shoes",
+          "expensive"
+        ],
+        "correct": 1,
+        "explanation": "Câu hoàn chỉnh: I go to summer camp in July."
+      },
+      {
+        "id": "anh4-u20-p2-ex2",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “We sleep in a ______.” (Chúng tớ ngủ trong lều.)",
+        "options": [
+          "shoes",
+          "expensive",
+          "tent",
+          "cheap"
+        ],
+        "correct": 2,
+        "explanation": "Câu hoàn chỉnh: We sleep in a tent."
+      },
+      {
+        "id": "anh4-u20-p2-ex3",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “We sing around the ______.” (Chúng tớ hát quanh đống lửa trại.)",
+        "options": [
+          "expensive",
+          "cheap",
+          "elephant",
+          "campfire"
+        ],
+        "correct": 3,
+        "explanation": "Câu hoàn chỉnh: We sing around the campfire."
+      },
+      {
+        "id": "anh4-u20-p2-ex4",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “Pack your ______, please.” (Hãy chuẩn bị ba lô của bạn.)",
+        "options": [
+          "backpack",
+          "cheap",
+          "elephant",
+          "monkey"
+        ],
+        "correct": 0,
+        "explanation": "Câu hoàn chỉnh: Pack your backpack, please."
+      },
+      {
+        "id": "anh4-u20-p2-ex5",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “We go ______ in the mountains.” (Chúng tớ đi bộ đường dài trên núi.)",
+        "options": [
+          "elephant",
+          "hiking",
+          "monkey",
+          "crocodile"
+        ],
+        "correct": 1,
+        "explanation": "Câu hoàn chỉnh: We go hiking in the mountains."
+      },
+      {
+        "id": "anh4-u20-p2-ex6",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “I use a ______ at night.” (Tớ dùng đèn pin vào ban đêm.)",
+        "options": [
+          "monkey",
+          "crocodile",
+          "torch",
+          "dolphin"
+        ],
+        "correct": 2,
+        "explanation": "Câu hoàn chỉnh: I use a torch at night."
+      },
+      {
+        "id": "anh4-u20-p2-ex7",
+        "type": "mcq",
+        "question": "Câu “What are you doing? – I'm putting up a tent.” dùng khi nào?",
+        "options": [
+          "Hỏi về mức độ thường xuyên.",
+          "Hỏi và nói về việc đang làm.",
+          "Hỏi và trả lời về hoạt động cuối tuần.",
+          "Hỏi và kể lại việc đã làm cuối tuần trước."
+        ],
+        "correct": 1,
+        "explanation": "“What are you doing? – I'm [verb-ing].”: Hỏi và nói về việc đang làm."
+      },
+      {
+        "id": "anh4-u20-p2-ex8",
+        "type": "mcq",
+        "question": "Câu “Let's go hiking! – Great idea!” dùng khi nào?",
+        "options": [
+          "Hỏi và trả lời về hoạt động cuối tuần.",
+          "Hỏi và kể lại việc đã làm cuối tuần trước.",
+          "Rủ ai đó cùng làm gì.",
+          "Hỏi và trả lời về thời tiết."
+        ],
+        "correct": 2,
+        "explanation": "“Let's [verb]! – Great idea!”: Rủ ai đó cùng làm gì."
+      },
+      {
+        "id": "anh4-u20-p2-ex9",
+        "type": "sa",
+        "question_text": "Điền một từ còn thiếu: “We sleep in a ______ at camp.”",
+        "correct": "tent",
+        "explanation": "Đáp án đúng là “tent”."
+      }
+    ]
+  }
+}

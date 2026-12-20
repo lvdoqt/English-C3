@@ -1,0 +1,87 @@
+{
+  "id": "anh4-unit-16-p4",
+  "name": "Part 4: Reading & Writing — Weather",
+  "content": {
+    "theory": {
+      "title": "Đọc & Viết — Unit 16: Weather",
+      "sections": [
+        {
+          "heading": "1. Reading — Weather in my town",
+          "content": "<div class='bg-amber-50 dark:bg-amber-900/20 border-l-4 border-amber-500 p-5 rounded-xl whitespace-pre-line leading-relaxed'>In my town, the weather changes a lot. In spring it is warm and sometimes rainy. Summer is hot and sunny, so we swim in the river. In autumn it is windy and we fly kites. Winter is cold and cloudy. I always take a coat then.</div>"
+        },
+        {
+          "heading": "2. Đề bài (Task) — Luyện viết",
+          "content": "<p>Write about the weather in your town in different seasons.</p><p class='mt-2 font-semibold'>Độ dài gợi ý: 25–50 words.</p>"
+        },
+        {
+          "heading": "3. Bài mẫu tham khảo (Model answer)",
+          "content": "<p class='italic'>In my town it is hot and sunny in summer. In autumn it is windy and cool. Winter is cold and cloudy. It is rainy in spring. I like sunny days because I can play outside with my friends.</p>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 4, Unit 16</strong> (Weather). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Đọc bài và nghe đọc mẫu",
+    "exercises_heading": "Bài tập Đọc hiểu & Viết",
+    "practice": [
+      {
+        "id": "anh4-u16-p4-read1",
+        "type": "reading",
+        "title": "Weather in my town",
+        "text": "In my town, the weather changes a lot. In spring it is warm and sometimes rainy. Summer is hot and sunny, so we swim in the river. In autumn it is windy and we fly kites. Winter is cold and cloudy. I always take a coat then."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh4-u16-p4-ex1",
+        "type": "reading",
+        "question": "Read the text and answer the questions.",
+        "passage": "In my town, the weather changes a lot. In spring it is warm and sometimes rainy. Summer is hot and sunny, so we swim in the river. In autumn it is windy and we fly kites. Winter is cold and cloudy. I always take a coat then.",
+        "questions": [
+          {
+            "question": "What is summer like in the town?",
+            "options": [
+              "Cold and cloudy",
+              "Hot and sunny",
+              "Windy and cool",
+              "Warm and rainy"
+            ],
+            "correct": 1,
+            "explanation": "Mùa hè nóng và có nắng."
+          },
+          {
+            "question": "What do they do in autumn?",
+            "options": [
+              "Swim",
+              "Wear coats",
+              "Fly kites",
+              "Plant trees"
+            ],
+            "correct": 2,
+            "explanation": "Mùa thu có gió nên thả diều."
+          },
+          {
+            "question": "When does the writer take a coat?",
+            "options": [
+              "In winter",
+              "In summer",
+              "In spring",
+              "In autumn"
+            ],
+            "correct": 0,
+            "explanation": "Mùa đông trời lạnh nên mang áo khoác."
+          }
+        ]
+      },
+      {
+        "id": "anh4-u16-p4-ex2",
+        "type": "essay",
+        "question": "Write about the weather in your town in different seasons. (25–50 words)",
+        "answer_guide": "Bài mẫu: In my town it is hot and sunny in summer. In autumn it is windy and cool. Winter is cold and cloudy. It is rainy in spring. I like sunny days because I can play outside with my friends.",
+        "explanation": "Tự đánh giá: đúng chủ đề, câu đủ chủ ngữ – động từ, dùng từ vựng của Unit, viết hoa đầu câu và có dấu chấm."
+      }
+    ]
+  }
+}

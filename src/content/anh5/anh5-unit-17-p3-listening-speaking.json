@@ -1,0 +1,139 @@
+{
+  "id": "anh5-unit-17-p3",
+  "name": "Part 3: Listening & Speaking — Stories for children",
+  "content": {
+    "theory": {
+      "title": "Nghe & Nói — Unit 17: Stories for children",
+      "sections": [
+        {
+          "heading": "1. Dialogue — Hội thoại Unit 17",
+          "content": "<div class='bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl p-5 space-y-2'><p><strong class='text-sky-700 dark:text-sky-300'>Minh:</strong> What are you reading, Hoa?</p><p><strong class='text-sky-700 dark:text-sky-300'>Hoa:</strong> I&#x27;m reading The Ant and the Grasshopper.</p><p><strong class='text-sky-700 dark:text-sky-300'>Minh:</strong> Who are the main characters?</p><p><strong class='text-sky-700 dark:text-sky-300'>Hoa:</strong> The hard-working ant and the lazy grasshopper.</p><p><strong class='text-sky-700 dark:text-sky-300'>Minh:</strong> What happened in the end?</p><p><strong class='text-sky-700 dark:text-sky-300'>Hoa:</strong> The ant had plenty of food for winter.</p><p><strong class='text-sky-700 dark:text-sky-300'>Minh:</strong> What a great story! It teaches us to work hard.</p></div>"
+        },
+        {
+          "heading": "2. Model Sentences — Câu mẫu luyện nói",
+          "content": "<ul class='list-disc pl-6 space-y-2 font-medium'><li>Who are the main characters in the story? The hare and the tortoise.</li><li>How did the ant work? It worked very hard.</li><li>My grandma tells me a story every night.</li><li>The tortoise is a smart character.</li><li>The fox is very clever.</li></ul>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 5, Unit 17</strong> (Stories for children). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Nghe hội thoại & Chọn câu",
+    "exercises_heading": "Bài tập Nghe & Nói",
+    "practice": [
+      {
+        "id": "anh5-u17-p3-read1",
+        "type": "reading",
+        "title": "Dialogue — Stories for children",
+        "text": "Minh: What are you reading, Hoa?\nHoa: I'm reading The Ant and the Grasshopper.\nMinh: Who are the main characters?\nHoa: The hard-working ant and the lazy grasshopper.\nMinh: What happened in the end?\nHoa: The ant had plenty of food for winter.\nMinh: What a great story! It teaches us to work hard."
+      },
+      {
+        "id": "anh5-u17-p3-au1",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "I'm reading The Ant and the Grasshopper.",
+        "options": [
+          "It's small but nice. It has a big balcony.",
+          "Where do you live, Mai?",
+          "I'm reading The Ant and the Grasshopper.",
+          "I live in a village. It's quiet and peaceful."
+        ],
+        "correct": 2,
+        "explanation": "Câu vừa nghe: “I'm reading The Ant and the Grasshopper.”."
+      },
+      {
+        "id": "anh5-u17-p3-au3",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "The hard-working ant and the lazy grasshopper.",
+        "options": [
+          "The hard-working ant and the lazy grasshopper.",
+          "I live in a village. It's quiet and peaceful.",
+          "That sounds lovely!",
+          "Look at this photo. This is my new friend."
+        ],
+        "correct": 0,
+        "explanation": "Câu vừa nghe: “The hard-working ant and the lazy grasshopper.”."
+      },
+      {
+        "id": "anh5-u17-p3-au5",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "The ant had plenty of food for winter.",
+        "options": [
+          "Look at this photo. This is my new friend.",
+          "What's her name?",
+          "The ant had plenty of food for winter.",
+          "Her name is Yuki."
+        ],
+        "correct": 2,
+        "explanation": "Câu vừa nghe: “The ant had plenty of food for winter.”."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh5-u17-p3-ex1",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "I like playing football.",
+          "Why do you like it?",
+          "I'm reading The Ant and the Grasshopper.",
+          "Because it's exciting and healthy."
+        ],
+        "correct": 2,
+        "explanation": "Câu “I'm reading The Ant and the Grasshopper.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh5-u17-p3-ex2",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "Why do you like it?",
+          "Because it's exciting and healthy.",
+          "What about you?",
+          "The hard-working ant and the lazy grasshopper."
+        ],
+        "correct": 3,
+        "explanation": "Câu “The hard-working ant and the lazy grasshopper.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh5-u17-p3-ex3",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "The ant had plenty of food for winter.",
+          "Because it's exciting and healthy.",
+          "What about you?",
+          "I enjoy painting. I join the art club on Wednesdays."
+        ],
+        "correct": 0,
+        "explanation": "Câu “The ant had plenty of food for winter.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh5-u17-p3-ex4",
+        "type": "msq",
+        "question_text": "Chọn Đúng/Sai: câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "What are you reading, Hoa?",
+          "What do you wear in winter?",
+          "Who are the main characters?",
+          "I wear a warm coat and a scarf."
+        ],
+        "correct": [
+          0,
+          2
+        ],
+        "explanation": "Đúng: “What are you reading, Hoa?”, “Who are the main characters?”. Hai câu còn lại thuộc Unit khác."
+      },
+      {
+        "id": "anh5-u17-p3-ex5",
+        "type": "sa",
+        "question_text": "Viết từ tiếng Anh có nghĩa là “câu chuyện” (chữ cái đầu: s...):",
+        "correct": "story",
+        "explanation": "Đáp án: “story”."
+      }
+    ]
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "id": "anh3-unit-12-p3",
+  "name": "Part 3: Listening & Speaking — Jobs",
+  "content": {
+    "theory": {
+      "title": "Nghe & Nói — Unit 12: Jobs",
+      "sections": [
+        {
+          "heading": "1. Dialogue — Hội thoại Unit 12",
+          "content": "<div class='bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl p-5 space-y-2'><p><strong class='text-sky-700 dark:text-sky-300'>Nam:</strong> What does your mother do, Lan?</p><p><strong class='text-sky-700 dark:text-sky-300'>Lan:</strong> She&#x27;s a nurse.</p><p><strong class='text-sky-700 dark:text-sky-300'>Nam:</strong> What does your father do?</p><p><strong class='text-sky-700 dark:text-sky-300'>Lan:</strong> He&#x27;s a farmer.</p><p><strong class='text-sky-700 dark:text-sky-300'>Lan:</strong> What does your father do, Nam?</p><p><strong class='text-sky-700 dark:text-sky-300'>Nam:</strong> He&#x27;s a driver.</p></div>"
+        },
+        {
+          "heading": "2. Model Sentences — Câu mẫu luyện nói",
+          "content": "<ul class='list-disc pl-6 space-y-2 font-medium'><li>What does your father do? - He&#x27;s a driver.</li><li>What do you want to be? - I want to be a doctor.</li><li>A doctor helps sick people.</li><li>My aunt is a nurse.</li><li>The farmer has a cow.</li></ul>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 3, Unit 12</strong> (Jobs). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Nghe hội thoại & Chọn câu",
+    "exercises_heading": "Bài tập Nghe & Nói",
+    "practice": [
+      {
+        "id": "anh3-u12-p3-read1",
+        "type": "reading",
+        "title": "Dialogue — Jobs",
+        "text": "Nam: What does your mother do, Lan?\nLan: She's a nurse.\nNam: What does your father do?\nLan: He's a farmer.\nLan: What does your father do, Nam?\nNam: He's a driver."
+      },
+      {
+        "id": "anh3-u12-p3-au1",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "She's a nurse.",
+        "options": [
+          "It's nice! Where's your desk?",
+          "She's a nurse.",
+          "It's next to the window.",
+          "Where's the lamp?"
+        ],
+        "correct": 1,
+        "explanation": "Câu vừa nghe: “She's a nurse.”."
+      },
+      {
+        "id": "anh3-u12-p3-au3",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "He's a farmer.",
+        "options": [
+          "Where's the lamp?",
+          "It's on the desk.",
+          "I like your poster.",
+          "He's a farmer."
+        ],
+        "correct": 3,
+        "explanation": "Câu vừa nghe: “He's a farmer.”."
+      },
+      {
+        "id": "anh3-u12-p3-au5",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "He's a driver.",
+        "options": [
+          "I like your poster.",
+          "He's a driver.",
+          "Dinner is ready. Come to the table.",
+          "Wow! I'm hungry."
+        ],
+        "correct": 1,
+        "explanation": "Câu vừa nghe: “He's a driver.”."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh3-u12-p3-ex1",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "Let's play together.",
+          "She's a nurse.",
+          "Great idea!",
+          "What are you doing, Nam?"
+        ],
+        "correct": 1,
+        "explanation": "Câu “She's a nurse.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh3-u12-p3-ex2",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "Great idea!",
+          "What are you doing, Nam?",
+          "He's a farmer.",
+          "I'm watching TV."
+        ],
+        "correct": 2,
+        "explanation": "Câu “He's a farmer.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh3-u12-p3-ex3",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "What are you doing, Nam?",
+          "I'm watching TV.",
+          "What's your sister doing?",
+          "He's a driver."
+        ],
+        "correct": 3,
+        "explanation": "Câu “He's a driver.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh3-u12-p3-ex4",
+        "type": "msq",
+        "question_text": "Chọn Đúng/Sai: câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "What does your mother do, Lan?",
+          "Do you like drawing, Mai?",
+          "What does your father do?",
+          "No, I don't. I like dancing."
+        ],
+        "correct": [
+          0,
+          2
+        ],
+        "explanation": "Đúng: “What does your mother do, Lan?”, “What does your father do?”. Hai câu còn lại thuộc Unit khác."
+      },
+      {
+        "id": "anh3-u12-p3-ex5",
+        "type": "sa",
+        "question_text": "Viết từ tiếng Anh có nghĩa là “bác sĩ” (chữ cái đầu: d...):",
+        "correct": "doctor",
+        "explanation": "Đáp án: “doctor”."
+      }
+    ]
+  }
+}

@@ -1,0 +1,324 @@
+{
+  "subject": "Tiếng Anh 3",
+  "subject_id": 49,
+  "lessons": [
+    {
+      "id": "anh3-review-4",
+      "name": "Review 4 (Units 16 - 20)",
+      "slug": "review-4-units-16-20",
+      "chapter": "Review 4",
+      "chapter_id": "A3",
+      "lesson_id": 24,
+      "description": "Ôn tập từ vựng, mẫu câu và đọc hiểu từ Unit 16 đến Unit 20 — Tiếng Anh 3 Global Success.",
+      "duration_minutes": 35,
+      "difficulty_level": "easy",
+      "is_published": true,
+      "content": {
+        "theory": {
+          "title": "Review 4: Units 16–20 (Tiếng Anh 3)",
+          "sections": [
+            {
+              "heading": "1. Tổng hợp Từ vựng",
+              "content": "<p class='font-bold mt-3'>Unit 16: My pets (Thú cưng của tớ)</p><ul class='list-disc pl-6 space-y-1'><li><strong>dog</strong> /dɒɡ/ — con chó</li><li><strong>cat</strong> /kæt/ — con mèo</li><li><strong>bird</strong> /bɜːd/ — con chim</li><li><strong>fish</strong> /fɪʃ/ — con cá</li><li><strong>rabbit</strong> /ˈræbɪt/ — con thỏ</li><li><strong>parrot</strong> /ˈpærət/ — con vẹt</li></ul><p class='font-bold mt-3'>Unit 17: Our toys (Đồ chơi của chúng ta)</p><ul class='list-disc pl-6 space-y-1'><li><strong>doll</strong> /dɒl/ — búp bê</li><li><strong>robot</strong> /ˈrəʊbɒt/ — người máy</li><li><strong>kite</strong> /kaɪt/ — con diều</li><li><strong>teddy bear</strong> /ˈtedi beə/ — gấu bông</li><li><strong>car</strong> /kɑː/ — ô tô đồ chơi</li><li><strong>ball</strong> /bɔːl/ — quả bóng</li></ul><p class='font-bold mt-3'>Unit 18: Playing and doing (Vui chơi và hoạt động)</p><ul class='list-disc pl-6 space-y-1'><li><strong>play</strong> /pleɪ/ — chơi</li><li><strong>run</strong> /rʌn/ — chạy</li><li><strong>jump</strong> /dʒʌmp/ — nhảy</li><li><strong>ride a bike</strong> /raɪd ə baɪk/ — đi xe đạp</li><li><strong>fly a kite</strong> /flaɪ ə kaɪt/ — thả diều</li><li><strong>watch TV</strong> /wɒtʃ ˌtiː ˈviː/ — xem TV</li></ul><p class='font-bold mt-3'>Unit 19: Outdoor activities (Hoạt động ngoài trời)</p><ul class='list-disc pl-6 space-y-1'><li><strong>park</strong> /pɑːk/ — công viên</li><li><strong>beach</strong> /biːtʃ/ — bãi biển</li><li><strong>picnic</strong> /ˈpɪknɪk/ — buổi dã ngoại</li><li><strong>walk</strong> /wɔːk/ — đi bộ</li><li><strong>sandcastle</strong> /ˈsændkɑːsl/ — lâu đài cát</li><li><strong>cycle</strong> /ˈsaɪkl/ — đạp xe</li></ul><p class='font-bold mt-3'>Unit 20: At the zoo (Ở sở thú)</p><ul class='list-disc pl-6 space-y-1'><li><strong>elephant</strong> /ˈelɪfənt/ — con voi</li><li><strong>monkey</strong> /ˈmʌŋki/ — con khỉ</li><li><strong>tiger</strong> /ˈtaɪɡə/ — con hổ</li><li><strong>zebra</strong> /ˈzebrə/ — con ngựa vằn</li><li><strong>giraffe</strong> /dʒɪˈrɑːf/ — hươu cao cổ</li><li><strong>crocodile</strong> /ˈkrɒkədaɪl/ — con cá sấu</li></ul>"
+            },
+            {
+              "heading": "2. Tổng hợp Mẫu câu",
+              "content": "<ul class='list-disc pl-6 space-y-2'><li><strong>Unit 16:</strong> Do you have a pet? - Yes, I do. I have a cat. — Hỏi và nói về thú cưng.</li><li><strong>Unit 16:</strong> Where&#x27;s the cat? - It&#x27;s under the chair. — Hỏi và nói vị trí thú cưng.</li><li><strong>Unit 17:</strong> I have a kite. — Nói mình có món đồ chơi nào.</li><li><strong>Unit 17:</strong> Do you have a robot? - Yes, I do. — Hỏi bạn có đồ chơi nào không.</li><li><strong>Unit 18:</strong> What are you doing? - I&#x27;m riding a bike. — Hỏi và nói việc đang làm.</li><li><strong>Unit 18:</strong> What&#x27;s she doing? - She&#x27;s flying a kite. — Hỏi và nói việc người khác đang làm.</li><li><strong>Unit 19:</strong> Let&#x27;s have a picnic at the park. - Great idea! — Rủ bạn làm gì ngoài trời.</li><li><strong>Unit 19:</strong> What do you do at the beach? - I build sandcastles. — Hỏi và nói hoạt động ở một nơi.</li><li><strong>Unit 20:</strong> Look at the monkeys. They&#x27;re funny. — Chỉ vào động vật và miêu tả chúng.</li><li><strong>Unit 20:</strong> How many tigers are there? - There are two. — Hỏi và nói số lượng con vật.</li></ul>"
+            },
+            {
+              "heading": "Nguồn và cách sử dụng",
+              "content": "<p>Đề ôn bổ trợ tự biên soạn cho <strong>Global Success 3, Units 16–20</strong>. Có thể làm trực tiếp hoặc vào Phòng Luyện Thi (35 phút bấm giờ).</p>"
+            }
+          ]
+        },
+        "exercises": [
+          {
+            "id": "anh3-r4-ex1",
+            "type": "mcq",
+            "question": "Từ tiếng Anh nào có nghĩa là “con chó”?",
+            "options": [
+              "notebook",
+              "dog",
+              "school bag",
+              "red"
+            ],
+            "correct": 1,
+            "explanation": "“con chó” là “dog”."
+          },
+          {
+            "id": "anh3-r4-ex2",
+            "type": "mcq",
+            "question": "[Unit 16] Điền từ đúng: “The ______ can fly.” (Con chim biết bay.)",
+            "options": [
+              "bird",
+              "football",
+              "basketball",
+              "chess"
+            ],
+            "correct": 0,
+            "explanation": "Câu đầy đủ: The bird can fly."
+          },
+          {
+            "id": "anh3-r4-ex3",
+            "type": "mcq",
+            "question": "[Unit 16] Câu “Do you have a pet? - Yes, I do. I have a cat.” dùng khi nào?",
+            "options": [
+              "Hỏi màu của đồ vật của bạn.",
+              "Hỏi và nói về thú cưng.",
+              "Hỏi và nói hoạt động giờ ra chơi.",
+              "Rủ bạn cùng chơi."
+            ],
+            "correct": 1,
+            "explanation": "“Do you have a pet? - Yes, I do. I have a [pet].”: Hỏi và nói về thú cưng."
+          },
+          {
+            "id": "anh3-r4-ex4",
+            "type": "mcq",
+            "question": "Từ “robot” có nghĩa là gì?",
+            "options": [
+              "vở",
+              "cặp sách",
+              "người máy",
+              "màu đỏ"
+            ],
+            "correct": 2,
+            "explanation": "robot: người máy."
+          },
+          {
+            "id": "anh3-r4-ex5",
+            "type": "mcq",
+            "question": "[Unit 17] Điền từ đúng: “I sleep with my ______.” (Mình ngủ cùng gấu bông.)",
+            "options": [
+              "basketball",
+              "teddy bear",
+              "chess",
+              "skipping"
+            ],
+            "correct": 1,
+            "explanation": "Câu đầy đủ: I sleep with my teddy bear."
+          },
+          {
+            "id": "anh3-r4-ex6",
+            "type": "mcq",
+            "question": "[Unit 17] Câu “Do you have a robot? - Yes, I do.” dùng khi nào?",
+            "options": [
+              "Hỏi và nói hoạt động giờ ra chơi.",
+              "Rủ bạn cùng chơi.",
+              "Hỏi bạn có đồ chơi nào không.",
+              "Hỏi và nói người đó là ai trong gia đình."
+            ],
+            "correct": 2,
+            "explanation": "“Do you have a [toy]? - Yes, I do. / No, I don't.”: Hỏi bạn có đồ chơi nào không."
+          },
+          {
+            "id": "anh3-r4-ex7",
+            "type": "mcq",
+            "question": "Từ tiếng Anh nào có nghĩa là “nhảy”?",
+            "options": [
+              "red",
+              "blue",
+              "green",
+              "jump"
+            ],
+            "correct": 3,
+            "explanation": "“nhảy” là “jump”."
+          },
+          {
+            "id": "anh3-r4-ex8",
+            "type": "mcq",
+            "question": "[Unit 18] Điền từ đúng: “We ______ on Sunday.” (Chúng mình thả diều vào Chủ nhật.)",
+            "options": [
+              "chess",
+              "skipping",
+              "fly a kite",
+              "badminton"
+            ],
+            "correct": 2,
+            "explanation": "Câu đầy đủ: We fly a kite on Sunday."
+          },
+          {
+            "id": "anh3-r4-ex9",
+            "type": "mcq",
+            "question": "[Unit 18] Câu “What are you doing? - I'm riding a bike.” dùng khi nào?",
+            "options": [
+              "Rủ bạn cùng chơi.",
+              "Hỏi và nói người đó là ai trong gia đình.",
+              "Hỏi tuổi người thân.",
+              "Hỏi và nói việc đang làm."
+            ],
+            "correct": 3,
+            "explanation": "“What are you doing? - I'm [verb-ing].”: Hỏi và nói việc đang làm."
+          },
+          {
+            "id": "anh3-r4-ex10",
+            "type": "mcq",
+            "question": "Từ “walk” có nghĩa là gì?",
+            "options": [
+              "đi bộ",
+              "màu đỏ",
+              "màu xanh dương",
+              "màu xanh lá"
+            ],
+            "correct": 0,
+            "explanation": "walk: đi bộ."
+          },
+          {
+            "id": "anh3-r4-ex11",
+            "type": "mcq",
+            "question": "[Unit 19] Điền từ đúng: “I ______ around the lake.” (Mình đạp xe quanh hồ.)",
+            "options": [
+              "skipping",
+              "badminton",
+              "hide-and-seek",
+              "cycle"
+            ],
+            "correct": 3,
+            "explanation": "Câu đầy đủ: I cycle around the lake."
+          },
+          {
+            "id": "anh3-r4-ex12",
+            "type": "mcq",
+            "question": "[Unit 19] Câu “What do you do at the beach? - I build sandcastles.” dùng khi nào?",
+            "options": [
+              "Hỏi và nói hoạt động ở một nơi.",
+              "Hỏi và nói người đó là ai trong gia đình.",
+              "Hỏi tuổi người thân.",
+              "Hỏi và nói nghề nghiệp của người khác."
+            ],
+            "correct": 0,
+            "explanation": "“What do you do at the [place]? - I [verb].”: Hỏi và nói hoạt động ở một nơi."
+          },
+          {
+            "id": "anh3-r4-ex13",
+            "type": "mcq",
+            "question": "Từ tiếng Anh nào có nghĩa là “hươu cao cổ”?",
+            "options": [
+              "green",
+              "giraffe",
+              "yellow",
+              "pink"
+            ],
+            "correct": 1,
+            "explanation": "“hươu cao cổ” là “giraffe”."
+          },
+          {
+            "id": "anh3-r4-ex14",
+            "type": "mcq",
+            "question": "[Unit 20] Điền từ đúng: “The ______ is big.” (Con voi rất to.)",
+            "options": [
+              "elephant",
+              "badminton",
+              "hide-and-seek",
+              "father"
+            ],
+            "correct": 0,
+            "explanation": "Câu đầy đủ: The elephant is big."
+          },
+          {
+            "id": "anh3-r4-ex15",
+            "type": "mcq",
+            "question": "[Unit 20] Câu “Look at the monkeys. They're funny.” dùng khi nào?",
+            "options": [
+              "Hỏi tuổi người thân.",
+              "Chỉ vào động vật và miêu tả chúng.",
+              "Hỏi và nói nghề nghiệp của người khác.",
+              "Hỏi và nói về nghề mơ ước."
+            ],
+            "correct": 1,
+            "explanation": "“Look at the [animals]. They're [adjective].”: Chỉ vào động vật và miêu tả chúng."
+          },
+          {
+            "id": "anh3-r4-reading1",
+            "type": "reading",
+            "question": "Read and answer.",
+            "passage": "I have three pets. I have a dog, a cat and a fish. The dog is big and brown. The cat is small and white. The fish is in a bowl on the desk. I love my pets.",
+            "questions": [
+              {
+                "question": "How many pets does the writer have?",
+                "options": [
+                  "Two",
+                  "Three",
+                  "One",
+                  "Four"
+                ],
+                "correct": 1,
+                "explanation": "Có ba thú cưng (three pets)."
+              },
+              {
+                "question": "What colour is the cat?",
+                "options": [
+                  "Brown",
+                  "Black",
+                  "Yellow",
+                  "White"
+                ],
+                "correct": 3,
+                "explanation": "The cat is small and white."
+              },
+              {
+                "question": "Where is the fish?",
+                "options": [
+                  "In the yard",
+                  "On the bed",
+                  "In a bowl on the desk",
+                  "In the kitchen"
+                ],
+                "correct": 2,
+                "explanation": "The fish is in a bowl on the desk."
+              }
+            ]
+          },
+          {
+            "id": "anh3-r4-m1",
+            "type": "matching",
+            "question": "Ghép từ tiêu biểu của Units 16–20 với nghĩa tiếng Việt:",
+            "pairs": [
+              {
+                "left": "dog",
+                "right": "con chó"
+              },
+              {
+                "left": "doll",
+                "right": "búp bê"
+              },
+              {
+                "left": "play",
+                "right": "chơi"
+              },
+              {
+                "left": "park",
+                "right": "công viên"
+              },
+              {
+                "left": "elephant",
+                "right": "con voi"
+              }
+            ],
+            "explanation": "Mỗi từ đại diện cho một Unit."
+          },
+          {
+            "id": "anh3-r4-fib1",
+            "type": "fib",
+            "mode": "easy",
+            "question_text": "Điền từ còn thiếu:",
+            "sentences": [
+              "The {0} says woof.",
+              "The {0} can walk and talk.",
+              "I can {0} very fast.",
+              "We play on the grass in the {0}.",
+              "The {0} has a long trunk."
+            ],
+            "blanks": [
+              "dog",
+              "robot",
+              "run",
+              "park",
+              "elephant"
+            ],
+            "explanation": "Đáp án: dog, robot, run, park, elephant."
+          }
+        ]
+      }
+    }
+  ]
+}

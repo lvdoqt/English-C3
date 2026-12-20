@@ -1,0 +1,175 @@
+{
+  "id": "anh5-unit-16-p2",
+  "name": "Part 2: Grammar & Sentence Patterns — Seasons and the weather",
+  "content": {
+    "theory": {
+      "title": "Mẫu câu & Ngữ pháp — Unit 16: Seasons and the weather",
+      "sections": [
+        {
+          "heading": "1. Mẫu câu & Ngữ pháp trọng tâm — Unit 16",
+          "content": "<div class='grid grid-cols-1 md:grid-cols-2 gap-4'><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200'>Lesson 1: How&#x27;s the weather in [season]? – It&#x27;s [weather].</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Hỏi và nói về thời tiết theo mùa.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>How&#x27;s the weather in winter? It&#x27;s cold and windy.</em></p></div><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200'>Lesson 2: What do you wear in [season]? – I wear [clothes].</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Hỏi và nói về trang phục theo mùa.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>What do you wear in summer? I wear a T-shirt and shorts.</em></p></div></div>"
+        },
+        {
+          "heading": "2. Câu ví dụ theo từ vựng",
+          "content": "<ul class='list-disc pl-6 space-y-2'><li>Flowers bloom in spring. <span class='text-xs text-gray-500'>(Hoa nở vào mùa xuân.)</span></li><li>It is hot and sunny in summer. <span class='text-xs text-gray-500'>(Trời nóng và có nắng vào mùa hè.)</span></li><li>The weather is cool in autumn. <span class='text-xs text-gray-500'>(Thời tiết mát mẻ vào mùa thu.)</span></li><li>I wear a warm coat in winter. <span class='text-xs text-gray-500'>(Tớ mặc áo khoác ấm vào mùa đông.)</span></li><li>It is warm today. <span class='text-xs text-gray-500'>(Hôm nay trời ấm áp.)</span></li><li>The evening wind feels cool. <span class='text-xs text-gray-500'>(Gió buổi tối thật mát mẻ.)</span></li></ul>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 5, Unit 16</strong> (Seasons and the weather). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Ghép câu & Điền từ",
+    "exercises_heading": "Bài tập Mẫu câu & Ngữ pháp",
+    "practice": [
+      {
+        "id": "anh5-u16-p2-m1",
+        "type": "matching",
+        "question": "Ghép câu tiếng Anh với tình huống sử dụng:",
+        "pairs": [
+          {
+            "left": "How's the weather in winter? It's cold and windy.",
+            "right": "Hỏi và nói về thời tiết theo mùa."
+          },
+          {
+            "left": "What do you wear in summer? I wear a T-shirt and shorts.",
+            "right": "Hỏi và nói về trang phục theo mùa."
+          }
+        ],
+        "explanation": "Mỗi mẫu câu dùng trong một tình huống giao tiếp riêng."
+      },
+      {
+        "id": "anh5-u16-p2-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Chọn từ điền vào chỗ trống:",
+        "sentences": [
+          "There are many flowers in {0}.",
+          "It is very hot in {0}.",
+          "The weather is {0} in autumn.",
+          "We wear warm coats in {0}."
+        ],
+        "blanks": [
+          "spring",
+          "summer",
+          "cool",
+          "winter"
+        ],
+        "explanation": "Đáp án: spring, summer, cool, winter."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh5-u16-p2-ex1",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “Flowers bloom in ______.” (Hoa nở vào mùa xuân.)",
+        "options": [
+          "housework",
+          "spring",
+          "board game",
+          "together"
+        ],
+        "correct": 1,
+        "explanation": "Câu hoàn chỉnh: Flowers bloom in spring."
+      },
+      {
+        "id": "anh5-u16-p2-ex2",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “It is hot and sunny in ______.” (Trời nóng và có nắng vào mùa hè.)",
+        "options": [
+          "board game",
+          "together",
+          "summer",
+          "relax"
+        ],
+        "correct": 2,
+        "explanation": "Câu hoàn chỉnh: It is hot and sunny in summer."
+      },
+      {
+        "id": "anh5-u16-p2-ex3",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “The weather is cool in ______.” (Thời tiết mát mẻ vào mùa thu.)",
+        "options": [
+          "together",
+          "relax",
+          "lucky money",
+          "autumn"
+        ],
+        "correct": 3,
+        "explanation": "Câu hoàn chỉnh: The weather is cool in autumn."
+      },
+      {
+        "id": "anh5-u16-p2-ex4",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “I wear a warm coat in ______.” (Tớ mặc áo khoác ấm vào mùa đông.)",
+        "options": [
+          "winter",
+          "relax",
+          "lucky money",
+          "decorate"
+        ],
+        "correct": 0,
+        "explanation": "Câu hoàn chỉnh: I wear a warm coat in winter."
+      },
+      {
+        "id": "anh5-u16-p2-ex5",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “It is ______ today.” (Hôm nay trời ấm áp.)",
+        "options": [
+          "lucky money",
+          "warm",
+          "decorate",
+          "firework"
+        ],
+        "correct": 1,
+        "explanation": "Câu hoàn chỉnh: It is warm today."
+      },
+      {
+        "id": "anh5-u16-p2-ex6",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “The evening wind feels ______.” (Gió buổi tối thật mát mẻ.)",
+        "options": [
+          "decorate",
+          "firework",
+          "cool",
+          "sticky rice cake"
+        ],
+        "correct": 2,
+        "explanation": "Câu hoàn chỉnh: The evening wind feels cool."
+      },
+      {
+        "id": "anh5-u16-p2-ex7",
+        "type": "mcq",
+        "question": "Câu “How's the weather in winter? It's cold and windy.” dùng khi nào?",
+        "options": [
+          "Hỏi và nói vị trí đồ vật trong lớp.",
+          "Hỏi và nói về thời tiết theo mùa.",
+          "Hỏi vị trí của nhiều đồ vật.",
+          "Hỏi và nói hành động đang diễn ra."
+        ],
+        "correct": 1,
+        "explanation": "“How's the weather in [season]? – It's [weather].”: Hỏi và nói về thời tiết theo mùa."
+      },
+      {
+        "id": "anh5-u16-p2-ex8",
+        "type": "mcq",
+        "question": "Câu “What do you wear in summer? I wear a T-shirt and shorts.” dùng khi nào?",
+        "options": [
+          "Hỏi vị trí của nhiều đồ vật.",
+          "Hỏi và nói hành động đang diễn ra.",
+          "Hỏi và nói về trang phục theo mùa.",
+          "Hỏi hành động của nhiều người."
+        ],
+        "correct": 2,
+        "explanation": "“What do you wear in [season]? – I wear [clothes].”: Hỏi và nói về trang phục theo mùa."
+      },
+      {
+        "id": "anh5-u16-p2-ex9",
+        "type": "sa",
+        "question_text": "Điền một từ còn thiếu: “There are many flowers in ______.”",
+        "correct": "spring",
+        "explanation": "Đáp án đúng là “spring”."
+      }
+    ]
+  }
+}

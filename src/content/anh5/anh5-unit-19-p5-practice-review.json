@@ -1,0 +1,199 @@
+{
+  "id": "anh5-unit-19-p5",
+  "name": "Part 5: Practice & Review — Places of interest",
+  "content": {
+    "theory": {
+      "title": "Ôn tập & Tự kiểm tra — Unit 19: Places of interest",
+      "sections": [
+        {
+          "heading": "1. Tóm tắt Unit 19: Places of interest",
+          "content": "<p class='font-bold'>Từ vựng:</p><ul class='list-disc pl-6 space-y-1'><li><strong>peaceful</strong> /ˈpiːsfl/ — yên bình</li><li><strong>exciting</strong> /ɪkˈsaɪtɪŋ/ — thú vị, hào hứng</li><li><strong>beautiful</strong> /ˈbjuːtɪfl/ — xinh đẹp</li><li><strong>fantastic</strong> /fænˈtæstɪk/ — tuyệt vời</li><li><strong>pagoda</strong> /pəˈɡəʊdə/ — ngôi chùa</li><li><strong>bridge</strong> /brɪdʒ/ — cây cầu</li></ul><p class='font-bold mt-3'>Mẫu câu:</p><ul class='list-disc pl-6 space-y-1'><li><strong>What do you think of [place]? – I think it&#x27;s [adjective].</strong> → <em>What do you think of Hoi An? I think it&#x27;s peaceful and beautiful.</em> (Hỏi và nêu cảm nhận về địa danh.)</li><li><strong>How far is it from [A] to [B]?</strong> → <em>How far is it from Ha Noi to Hai Phong?</em> (Hỏi khoảng cách giữa hai địa điểm.)</li></ul>"
+        },
+        {
+          "heading": "2. Cách tự ôn tập hiệu quả",
+          "content": "<ol class='list-decimal pl-6 space-y-2'><li>Đọc to từ vựng và mẫu câu 2 lần, che nghĩa tiếng Việt để tự kiểm tra.</li><li>Lưu 3 từ khó vào Sổ từ SRS bằng nút ★ và ôn lại ngày hôm sau.</li><li>Nói 2–3 câu về chủ đề Unit với người thân.</li></ol>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 5, Unit 19</strong> (Places of interest). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Ghép từ & Điền từ",
+    "exercises_heading": "Kiểm tra cuối Unit",
+    "practice": [
+      {
+        "id": "anh5-u19-p5-m1",
+        "type": "matching",
+        "question": "Ghép nhanh từ với nghĩa:",
+        "pairs": [
+          {
+            "left": "peaceful",
+            "right": "yên bình"
+          },
+          {
+            "left": "exciting",
+            "right": "thú vị, hào hứng"
+          },
+          {
+            "left": "beautiful",
+            "right": "xinh đẹp"
+          },
+          {
+            "left": "fantastic",
+            "right": "tuyệt vời"
+          },
+          {
+            "left": "pagoda",
+            "right": "ngôi chùa"
+          },
+          {
+            "left": "bridge",
+            "right": "cây cầu"
+          }
+        ],
+        "explanation": "Ôn lại các cặp ghép sai ở Part 1."
+      },
+      {
+        "id": "anh5-u19-p5-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Điền từ thích hợp:",
+        "sentences": [
+          "The morning by the lake is {0}.",
+          "The Dragon {0} shines at night.",
+          "We saw an old {0} on the hill.",
+          "I think Ha Long Bay is {0}."
+        ],
+        "blanks": [
+          "peaceful",
+          "bridge",
+          "pagoda",
+          "fantastic"
+        ],
+        "explanation": "Đáp án: peaceful, bridge, pagoda, fantastic."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh5-u19-p5-ex1",
+        "type": "mcq",
+        "question": "Từ tiếng Anh nào có nghĩa là “yên bình”?",
+        "options": [
+          "winter",
+          "peaceful",
+          "warm",
+          "cool"
+        ],
+        "correct": 1,
+        "explanation": "“yên bình” là “peaceful”."
+      },
+      {
+        "id": "anh5-u19-p5-ex2",
+        "type": "mcq",
+        "question": "Từ “exciting” có nghĩa là gì?",
+        "options": [
+          "đau răng",
+          "đau bụng",
+          "thú vị, hào hứng",
+          "đau họng"
+        ],
+        "correct": 2,
+        "explanation": "exciting: thú vị, hào hứng."
+      },
+      {
+        "id": "anh5-u19-p5-ex3",
+        "type": "mcq",
+        "question": "Từ tiếng Anh nào có nghĩa là “xinh đẹp”?",
+        "options": [
+          "cool",
+          "story",
+          "character",
+          "beautiful"
+        ],
+        "correct": 3,
+        "explanation": "“xinh đẹp” là “beautiful”."
+      },
+      {
+        "id": "anh5-u19-p5-ex4",
+        "type": "mcq",
+        "question": "Từ “fantastic” có nghĩa là gì?",
+        "options": [
+          "tuyệt vời",
+          "đau họng",
+          "sốt",
+          "thuốc"
+        ],
+        "correct": 0,
+        "explanation": "fantastic: tuyệt vời."
+      },
+      {
+        "id": "anh5-u19-p5-ex5",
+        "type": "mcq",
+        "question": "Điền từ đúng: “We visited an old ______ in Hue.”",
+        "options": [
+          "Australian",
+          "friendly",
+          "language",
+          "pagoda"
+        ],
+        "correct": 3,
+        "explanation": "Câu đầy đủ: We visited an old pagoda in Hue."
+      },
+      {
+        "id": "anh5-u19-p5-ex6",
+        "type": "matching",
+        "question": "Nối từ với nghĩa đúng:",
+        "pairs": [
+          {
+            "left": "peaceful",
+            "right": "yên bình"
+          },
+          {
+            "left": "exciting",
+            "right": "thú vị, hào hứng"
+          },
+          {
+            "left": "beautiful",
+            "right": "xinh đẹp"
+          },
+          {
+            "left": "fantastic",
+            "right": "tuyệt vời"
+          },
+          {
+            "left": "pagoda",
+            "right": "ngôi chùa"
+          }
+        ],
+        "explanation": "Ôn lại bảng từ vựng ở Part 1."
+      },
+      {
+        "id": "anh5-u19-p5-ex7",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Điền từ vào câu:",
+        "sentences": [
+          "The morning by the lake is {0}.",
+          "The Dragon {0} shines at night.",
+          "We saw an old {0} on the hill.",
+          "I think Ha Long Bay is {0}."
+        ],
+        "blanks": [
+          "peaceful",
+          "bridge",
+          "pagoda",
+          "fantastic"
+        ],
+        "explanation": "Đáp án: peaceful, bridge, pagoda, fantastic."
+      },
+      {
+        "id": "anh5-u19-p5-ex8",
+        "type": "sa",
+        "question_text": "Viết từ tiếng Anh có nghĩa là “cây cầu” (chữ cái đầu: b...):",
+        "correct": "bridge",
+        "explanation": "Đáp án: “bridge”."
+      }
+    ]
+  }
+}

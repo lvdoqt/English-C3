@@ -1,0 +1,175 @@
+{
+  "id": "anh3-unit-12-p2",
+  "name": "Part 2: Grammar & Sentence Patterns — Jobs",
+  "content": {
+    "theory": {
+      "title": "Mẫu câu & Ngữ pháp — Unit 12: Jobs",
+      "sections": [
+        {
+          "heading": "1. Mẫu câu & Ngữ pháp trọng tâm — Unit 12",
+          "content": "<div class='grid grid-cols-1 md:grid-cols-2 gap-4'><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200'>Lesson 1: What does your [person] do? - He&#x27;s / She&#x27;s a [job].</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Hỏi và nói nghề nghiệp của người khác.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>What does your father do? - He&#x27;s a driver.</em></p></div><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200'>Lesson 2: What do you want to be? - I want to be a [job].</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Hỏi và nói về nghề mơ ước.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>What do you want to be? - I want to be a doctor.</em></p></div></div>"
+        },
+        {
+          "heading": "2. Câu ví dụ theo từ vựng",
+          "content": "<ul class='list-disc pl-6 space-y-2'><li>A doctor helps sick people. <span class='text-xs text-gray-500'>(Bác sĩ giúp người bị ốm.)</span></li><li>My aunt is a nurse. <span class='text-xs text-gray-500'>(Dì mình là y tá.)</span></li><li>The farmer has a cow. <span class='text-xs text-gray-500'>(Bác nông dân có một con bò.)</span></li><li>My uncle is a driver. <span class='text-xs text-gray-500'>(Chú mình là tài xế.)</span></li><li>She is a famous singer. <span class='text-xs text-gray-500'>(Cô ấy là một ca sĩ nổi tiếng.)</span></li><li>He is a factory worker. <span class='text-xs text-gray-500'>(Ông ấy là công nhân nhà máy.)</span></li></ul>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 3, Unit 12</strong> (Jobs). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Ghép câu & Điền từ",
+    "exercises_heading": "Bài tập Mẫu câu & Ngữ pháp",
+    "practice": [
+      {
+        "id": "anh3-u12-p2-m1",
+        "type": "matching",
+        "question": "Ghép câu tiếng Anh với tình huống sử dụng:",
+        "pairs": [
+          {
+            "left": "What does your father do? - He's a driver.",
+            "right": "Hỏi và nói nghề nghiệp của người khác."
+          },
+          {
+            "left": "What do you want to be? - I want to be a doctor.",
+            "right": "Hỏi và nói về nghề mơ ước."
+          }
+        ],
+        "explanation": "Mỗi mẫu câu dùng trong một tình huống giao tiếp riêng."
+      },
+      {
+        "id": "anh3-u12-p2-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Chọn từ điền vào chỗ trống:",
+        "sentences": [
+          "The {0} works in a hospital.",
+          "A {0} grows rice in the field.",
+          "The {0} drives a bus.",
+          "The {0} sings on the stage."
+        ],
+        "blanks": [
+          "doctor",
+          "farmer",
+          "driver",
+          "singer"
+        ],
+        "explanation": "Đáp án: doctor, farmer, driver, singer."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh3-u12-p2-ex1",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “A ______ helps sick people.” (Bác sĩ giúp người bị ốm.)",
+        "options": [
+          "girl",
+          "doctor",
+          "old",
+          "yes"
+        ],
+        "correct": 1,
+        "explanation": "Câu hoàn chỉnh: A doctor helps sick people."
+      },
+      {
+        "id": "anh3-u12-p2-ex2",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “My aunt is a ______.” (Dì mình là y tá.)",
+        "options": [
+          "old",
+          "yes",
+          "nurse",
+          "head"
+        ],
+        "correct": 2,
+        "explanation": "Câu hoàn chỉnh: My aunt is a nurse."
+      },
+      {
+        "id": "anh3-u12-p2-ex3",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “The ______ has a cow.” (Bác nông dân có một con bò.)",
+        "options": [
+          "yes",
+          "head",
+          "hand",
+          "farmer"
+        ],
+        "correct": 3,
+        "explanation": "Câu hoàn chỉnh: The farmer has a cow."
+      },
+      {
+        "id": "anh3-u12-p2-ex4",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “My uncle is a ______.” (Chú mình là tài xế.)",
+        "options": [
+          "driver",
+          "head",
+          "hand",
+          "eye"
+        ],
+        "correct": 0,
+        "explanation": "Câu hoàn chỉnh: My uncle is a driver."
+      },
+      {
+        "id": "anh3-u12-p2-ex5",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “She is a famous ______.” (Cô ấy là một ca sĩ nổi tiếng.)",
+        "options": [
+          "hand",
+          "singer",
+          "eye",
+          "ear"
+        ],
+        "correct": 1,
+        "explanation": "Câu hoàn chỉnh: She is a famous singer."
+      },
+      {
+        "id": "anh3-u12-p2-ex6",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “He is a factory ______.” (Ông ấy là công nhân nhà máy.)",
+        "options": [
+          "eye",
+          "ear",
+          "worker",
+          "nose"
+        ],
+        "correct": 2,
+        "explanation": "Câu hoàn chỉnh: He is a factory worker."
+      },
+      {
+        "id": "anh3-u12-p2-ex7",
+        "type": "mcq",
+        "question": "Câu “What does your father do? - He's a driver.” dùng khi nào?",
+        "options": [
+          "Hỏi thăm sức khỏe và trả lời.",
+          "Hỏi và nói nghề nghiệp của người khác.",
+          "Hỏi và nói tên.",
+          "Hỏi cách đánh vần tên."
+        ],
+        "correct": 1,
+        "explanation": "“What does your [person] do? - He's / She's a [job].”: Hỏi và nói nghề nghiệp của người khác."
+      },
+      {
+        "id": "anh3-u12-p2-ex8",
+        "type": "mcq",
+        "question": "Câu “What do you want to be? - I want to be a doctor.” dùng khi nào?",
+        "options": [
+          "Hỏi và nói tên.",
+          "Hỏi cách đánh vần tên.",
+          "Hỏi và nói về nghề mơ ước.",
+          "Giới thiệu người ở gần."
+        ],
+        "correct": 2,
+        "explanation": "“What do you want to be? - I want to be a [job].”: Hỏi và nói về nghề mơ ước."
+      },
+      {
+        "id": "anh3-u12-p2-ex9",
+        "type": "sa",
+        "question_text": "Điền một từ còn thiếu: “The ______ works in a hospital.”",
+        "correct": "doctor",
+        "explanation": "Đáp án đúng là “doctor”."
+      }
+    ]
+  }
+}

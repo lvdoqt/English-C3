@@ -1,0 +1,87 @@
+{
+  "id": "anh5-unit-9-p4",
+  "name": "Part 4: Reading & Writing — Our outdoor activities",
+  "content": {
+    "theory": {
+      "title": "Đọc & Viết — Unit 9: Our outdoor activities",
+      "sections": [
+        {
+          "heading": "1. Reading — A Sunny Day in the Park",
+          "content": "<div class='bg-amber-50 dark:bg-amber-900/20 border-l-4 border-amber-500 p-5 rounded-xl whitespace-pre-line leading-relaxed'>It is a sunny Sunday, and the park is full of people. Some children are skating on the path. Two boys are flying a red kite near the lake. An old man is cycling slowly. My friends and I are playing badminton on the grass. The weather is perfect, and everybody looks happy.</div>"
+        },
+        {
+          "heading": "2. Đề bài (Task) — Luyện viết",
+          "content": "<p>Write a short paragraph about what people are doing in a park (or other outdoor place) now.</p><p class='mt-2 font-semibold'>Độ dài gợi ý: 35–60 words.</p>"
+        },
+        {
+          "heading": "3. Bài mẫu tham khảo (Model answer)",
+          "content": "<p class='italic'>It is Sunday morning and I am in the park with my family. The weather is sunny and warm. My brother is flying a kite near the lake. My parents are cycling on the path. Some children are skating. I am taking photos of them. We are all very happy.</p>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 5, Unit 9</strong> (Our outdoor activities). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Đọc bài và nghe đọc mẫu",
+    "exercises_heading": "Bài tập Đọc hiểu & Viết",
+    "practice": [
+      {
+        "id": "anh5-u9-p4-read1",
+        "type": "reading",
+        "title": "A Sunny Day in the Park",
+        "text": "It is a sunny Sunday, and the park is full of people. Some children are skating on the path. Two boys are flying a red kite near the lake. An old man is cycling slowly. My friends and I are playing badminton on the grass. The weather is perfect, and everybody looks happy."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh5-u9-p4-ex1",
+        "type": "reading",
+        "question": "Read the text and answer the questions.",
+        "passage": "It is a sunny Sunday, and the park is full of people. Some children are skating on the path. Two boys are flying a red kite near the lake. An old man is cycling slowly. My friends and I are playing badminton on the grass. The weather is perfect, and everybody looks happy.",
+        "questions": [
+          {
+            "question": "What is the weather like?",
+            "options": [
+              "Rainy",
+              "Sunny",
+              "Cold",
+              "Windy and cloudy"
+            ],
+            "correct": 1,
+            "explanation": "Bài viết nói 'It is a sunny Sunday'."
+          },
+          {
+            "question": "What are the two boys doing?",
+            "options": [
+              "Skating",
+              "Cycling",
+              "Flying a kite",
+              "Playing badminton"
+            ],
+            "correct": 2,
+            "explanation": "Hai cậu bé đang thả diều đỏ."
+          },
+          {
+            "question": "Who is cycling?",
+            "options": [
+              "An old man",
+              "The writer",
+              "Two boys",
+              "A girl"
+            ],
+            "correct": 0,
+            "explanation": "Một ông cụ đang đạp xe chậm rãi."
+          }
+        ]
+      },
+      {
+        "id": "anh5-u9-p4-ex2",
+        "type": "essay",
+        "question": "Write a short paragraph about what people are doing in a park (or other outdoor place) now. (35–60 words)",
+        "answer_guide": "Bài mẫu: It is Sunday morning and I am in the park with my family. The weather is sunny and warm. My brother is flying a kite near the lake. My parents are cycling on the path. Some children are skating. I am taking photos of them. We are all very happy.",
+        "explanation": "Tự đánh giá: đúng chủ đề, câu đủ chủ ngữ – động từ, dùng từ vựng của Unit, viết hoa đầu câu và có dấu chấm."
+      }
+    ]
+  }
+}

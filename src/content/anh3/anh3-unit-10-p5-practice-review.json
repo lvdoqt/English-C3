@@ -1,0 +1,199 @@
+{
+  "id": "anh3-unit-10-p5",
+  "name": "Part 5: Practice & Review — Break time activities",
+  "content": {
+    "theory": {
+      "title": "Ôn tập & Tự kiểm tra — Unit 10: Break time activities",
+      "sections": [
+        {
+          "heading": "1. Tóm tắt Unit 10: Break time activities",
+          "content": "<p class='font-bold'>Từ vựng:</p><ul class='list-disc pl-6 space-y-1'><li><strong>football</strong> /ˈfʊtbɔːl/ — bóng đá</li><li><strong>basketball</strong> /ˈbɑːskɪtbɔːl/ — bóng rổ</li><li><strong>chess</strong> /tʃes/ — cờ vua</li><li><strong>skipping</strong> /ˈskɪpɪŋ/ — nhảy dây</li><li><strong>badminton</strong> /ˈbædmɪntən/ — cầu lông</li><li><strong>hide-and-seek</strong> /ˌhaɪd ən ˈsiːk/ — trò trốn tìm</li></ul><p class='font-bold mt-3'>Mẫu câu:</p><ul class='list-disc pl-6 space-y-1'><li><strong>What do you do at break time? - I play [game].</strong> → <em>What do you do at break time? - I play chess.</em> (Hỏi và nói hoạt động giờ ra chơi.)</li><li><strong>Let&#x27;s play [game]. - OK, let&#x27;s go.</strong> → <em>Let&#x27;s play badminton. - OK, let&#x27;s go.</em> (Rủ bạn cùng chơi.)</li></ul>"
+        },
+        {
+          "heading": "2. Cách tự ôn tập hiệu quả",
+          "content": "<ol class='list-decimal pl-6 space-y-2'><li>Đọc to từ vựng và mẫu câu 2 lần, che nghĩa tiếng Việt để tự kiểm tra.</li><li>Lưu 3 từ khó vào Sổ từ SRS bằng nút ★ và ôn lại ngày hôm sau.</li><li>Nói 2–3 câu về chủ đề Unit với người thân.</li></ol>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 3, Unit 10</strong> (Break time activities). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Ghép từ & Điền từ",
+    "exercises_heading": "Kiểm tra cuối Unit",
+    "practice": [
+      {
+        "id": "anh3-u10-p5-m1",
+        "type": "matching",
+        "question": "Ghép nhanh từ với nghĩa:",
+        "pairs": [
+          {
+            "left": "football",
+            "right": "bóng đá"
+          },
+          {
+            "left": "basketball",
+            "right": "bóng rổ"
+          },
+          {
+            "left": "chess",
+            "right": "cờ vua"
+          },
+          {
+            "left": "skipping",
+            "right": "nhảy dây"
+          },
+          {
+            "left": "badminton",
+            "right": "cầu lông"
+          },
+          {
+            "left": "hide-and-seek",
+            "right": "trò trốn tìm"
+          }
+        ],
+        "explanation": "Ôn lại các cặp ghép sai ở Part 1."
+      },
+      {
+        "id": "anh3-u10-p5-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Điền từ thích hợp:",
+        "sentences": [
+          "We play {0} on the grass.",
+          "I play {0} with my brother.",
+          "She likes {0} with a rope.",
+          "Let's play {0}. I hide first."
+        ],
+        "blanks": [
+          "football",
+          "chess",
+          "skipping",
+          "hide-and-seek"
+        ],
+        "explanation": "Đáp án: football, chess, skipping, hide-and-seek."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh3-u10-p5-ex1",
+        "type": "mcq",
+        "question": "Từ tiếng Anh nào có nghĩa là “bóng đá”?",
+        "options": [
+          "football",
+          "chess",
+          "skipping",
+          "badminton"
+        ],
+        "correct": 0,
+        "explanation": "“bóng đá” là “football”."
+      },
+      {
+        "id": "anh3-u10-p5-ex2",
+        "type": "mcq",
+        "question": "Từ “basketball” có nghĩa là gì?",
+        "options": [
+          "bóng đá",
+          "bóng rổ",
+          "cờ vua",
+          "nhảy dây"
+        ],
+        "correct": 1,
+        "explanation": "basketball: bóng rổ."
+      },
+      {
+        "id": "anh3-u10-p5-ex3",
+        "type": "mcq",
+        "question": "Từ tiếng Anh nào có nghĩa là “cờ vua”?",
+        "options": [
+          "badminton",
+          "hide-and-seek",
+          "chess",
+          "father"
+        ],
+        "correct": 2,
+        "explanation": "“cờ vua” là “chess”."
+      },
+      {
+        "id": "anh3-u10-p5-ex4",
+        "type": "mcq",
+        "question": "Từ “skipping” có nghĩa là gì?",
+        "options": [
+          "cờ vua",
+          "cầu lông",
+          "trò trốn tìm",
+          "nhảy dây"
+        ],
+        "correct": 3,
+        "explanation": "skipping: nhảy dây."
+      },
+      {
+        "id": "anh3-u10-p5-ex5",
+        "type": "mcq",
+        "question": "Điền từ đúng: “Let's play ______.”",
+        "options": [
+          "bathroom",
+          "garden",
+          "badminton",
+          "yard"
+        ],
+        "correct": 2,
+        "explanation": "Câu đầy đủ: Let's play badminton."
+      },
+      {
+        "id": "anh3-u10-p5-ex6",
+        "type": "matching",
+        "question": "Nối từ với nghĩa đúng:",
+        "pairs": [
+          {
+            "left": "football",
+            "right": "bóng đá"
+          },
+          {
+            "left": "basketball",
+            "right": "bóng rổ"
+          },
+          {
+            "left": "chess",
+            "right": "cờ vua"
+          },
+          {
+            "left": "skipping",
+            "right": "nhảy dây"
+          },
+          {
+            "left": "badminton",
+            "right": "cầu lông"
+          }
+        ],
+        "explanation": "Ôn lại bảng từ vựng ở Part 1."
+      },
+      {
+        "id": "anh3-u10-p5-ex7",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Điền từ vào câu:",
+        "sentences": [
+          "We play {0} on the grass.",
+          "I play {0} with my brother.",
+          "She likes {0} with a rope.",
+          "Let's play {0}. I hide first."
+        ],
+        "blanks": [
+          "football",
+          "chess",
+          "skipping",
+          "hide-and-seek"
+        ],
+        "explanation": "Đáp án: football, chess, skipping, hide-and-seek."
+      },
+      {
+        "id": "anh3-u10-p5-ex8",
+        "type": "sa",
+        "question_text": "Viết từ tiếng Anh có nghĩa là “trò trốn tìm” (chữ cái đầu: h...):",
+        "correct": "hide-and-seek",
+        "explanation": "Đáp án: “hide-and-seek”."
+      }
+    ]
+  }
+}

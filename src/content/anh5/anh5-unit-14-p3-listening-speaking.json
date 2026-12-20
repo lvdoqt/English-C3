@@ -1,0 +1,139 @@
+{
+  "id": "anh5-unit-14-p3",
+  "name": "Part 3: Listening & Speaking — Staying healthy",
+  "content": {
+    "theory": {
+      "title": "Nghe & Nói — Unit 14: Staying healthy",
+      "sections": [
+        {
+          "heading": "1. Dialogue — Hội thoại Unit 14",
+          "content": "<div class='bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl p-5 space-y-2'><p><strong class='text-sky-700 dark:text-sky-300'>Doctor:</strong> How can I stay healthy?</p><p><strong class='text-sky-700 dark:text-sky-300'>Nurse:</strong> You should eat lots of vegetables and fruit.</p><p><strong class='text-sky-700 dark:text-sky-300'>Doctor:</strong> What about sweets?</p><p><strong class='text-sky-700 dark:text-sky-300'>Nurse:</strong> You shouldn&#x27;t eat too many sweets.</p><p><strong class='text-sky-700 dark:text-sky-300'>Doctor:</strong> Should I drink fizzy drinks?</p><p><strong class='text-sky-700 dark:text-sky-300'>Nurse:</strong> No, you shouldn&#x27;t. Drink water instead.</p><p><strong class='text-sky-700 dark:text-sky-300'>Doctor:</strong> And I should exercise and sleep well.</p></div>"
+        },
+        {
+          "heading": "2. Model Sentences — Câu mẫu luyện nói",
+          "content": "<ul class='list-disc pl-6 space-y-2 font-medium'><li>You should eat more vegetables.</li><li>You shouldn&#x27;t eat too many sweets.</li><li>Fruit is healthy food.</li><li>You should eat vegetables every day.</li><li>Too many sweets are bad for your teeth.</li></ul>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 5, Unit 14</strong> (Staying healthy). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Nghe hội thoại & Chọn câu",
+    "exercises_heading": "Bài tập Nghe & Nói",
+    "practice": [
+      {
+        "id": "anh5-u14-p3-read1",
+        "type": "reading",
+        "title": "Dialogue — Staying healthy",
+        "text": "Doctor: How can I stay healthy?\nNurse: You should eat lots of vegetables and fruit.\nDoctor: What about sweets?\nNurse: You shouldn't eat too many sweets.\nDoctor: Should I drink fizzy drinks?\nNurse: No, you shouldn't. Drink water instead.\nDoctor: And I should exercise and sleep well."
+      },
+      {
+        "id": "anh5-u14-p3-au1",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "You should eat lots of vegetables and fruit.",
+        "options": [
+          "I have a headache and a sore throat.",
+          "Do you have a fever?",
+          "Yes, I think so.",
+          "You should eat lots of vegetables and fruit."
+        ],
+        "correct": 3,
+        "explanation": "Câu vừa nghe: “You should eat lots of vegetables and fruit.”."
+      },
+      {
+        "id": "anh5-u14-p3-au3",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "You shouldn't eat too many sweets.",
+        "options": [
+          "Yes, I think so.",
+          "You shouldn't eat too many sweets.",
+          "You should go home and see a doctor.",
+          "Okay. Should I take medicine?"
+        ],
+        "correct": 1,
+        "explanation": "Câu vừa nghe: “You shouldn't eat too many sweets.”."
+      },
+      {
+        "id": "anh5-u14-p3-au5",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "No, you shouldn't. Drink water instead.",
+        "options": [
+          "Okay. Should I take medicine?",
+          "Yes, and drink warm water.",
+          "What's your favourite season, Tom?",
+          "No, you shouldn't. Drink water instead."
+        ],
+        "correct": 3,
+        "explanation": "Câu vừa nghe: “No, you shouldn't. Drink water instead.”."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh5-u14-p3-ex1",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "What do you think of Hoi An, Linh?",
+          "I think it's peaceful and beautiful.",
+          "Did you visit any old places there?",
+          "You should eat lots of vegetables and fruit."
+        ],
+        "correct": 3,
+        "explanation": "Câu “You should eat lots of vegetables and fruit.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh5-u14-p3-ex2",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "You shouldn't eat too many sweets.",
+          "I think it's peaceful and beautiful.",
+          "Did you visit any old places there?",
+          "Yes, we saw a lovely bridge and an old pagoda."
+        ],
+        "correct": 0,
+        "explanation": "Câu “You shouldn't eat too many sweets.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh5-u14-p3-ex3",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "Did you visit any old places there?",
+          "No, you shouldn't. Drink water instead.",
+          "Yes, we saw a lovely bridge and an old pagoda.",
+          "How far is it from Da Nang to Hoi An?"
+        ],
+        "correct": 1,
+        "explanation": "Câu “No, you shouldn't. Drink water instead.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh5-u14-p3-ex4",
+        "type": "msq",
+        "question_text": "Chọn Đúng/Sai: câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "How can I stay healthy?",
+          "What do you like doing at school, Minh?",
+          "What about sweets?",
+          "I like playing football."
+        ],
+        "correct": [
+          0,
+          2
+        ],
+        "explanation": "Đúng: “How can I stay healthy?”, “What about sweets?”. Hai câu còn lại thuộc Unit khác."
+      },
+      {
+        "id": "anh5-u14-p3-ex5",
+        "type": "sa",
+        "question_text": "Viết từ tiếng Anh có nghĩa là “khỏe mạnh, lành mạnh” (chữ cái đầu: h...):",
+        "correct": "healthy",
+        "explanation": "Đáp án: “healthy”."
+      }
+    ]
+  }
+}

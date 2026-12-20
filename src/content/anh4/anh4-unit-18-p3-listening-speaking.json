@@ -1,0 +1,139 @@
+{
+  "id": "anh4-unit-18-p3",
+  "name": "Part 3: Listening & Speaking — At the shopping centre",
+  "content": {
+    "theory": {
+      "title": "Nghe & Nói — Unit 18: At the shopping centre",
+      "sections": [
+        {
+          "heading": "1. Dialogue — Hội thoại Unit 18",
+          "content": "<div class='bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl p-5 space-y-2'><p><strong class='text-sky-700 dark:text-sky-300'>Shop assistant:</strong> Can I help you?</p><p><strong class='text-sky-700 dark:text-sky-300'>Mai:</strong> Yes, please. How much is this T-shirt?</p><p><strong class='text-sky-700 dark:text-sky-300'>Shop assistant:</strong> It&#x27;s eighty thousand dong.</p><p><strong class='text-sky-700 dark:text-sky-300'>Mai:</strong> That&#x27;s cheap! And how much are the shoes?</p><p><strong class='text-sky-700 dark:text-sky-300'>Shop assistant:</strong> They&#x27;re two hundred thousand dong.</p><p><strong class='text-sky-700 dark:text-sky-300'>Mai:</strong> Oh, that&#x27;s expensive. I&#x27;ll take the T-shirt.</p><p><strong class='text-sky-700 dark:text-sky-300'>Shop assistant:</strong> Here you are. Thank you!</p></div>"
+        },
+        {
+          "heading": "2. Model Sentences — Câu mẫu luyện nói",
+          "content": "<ul class='list-disc pl-6 space-y-2 font-medium'><li>How much is the T-shirt? – It&#x27;s eighty thousand dong.</li><li>How much are the shoes? – They&#x27;re two hundred thousand dong.</li><li>We go to the shopping centre on Sunday.</li><li>I want a blue T-shirt.</li><li>This skirt is nice.</li></ul>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 4, Unit 18</strong> (At the shopping centre). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Nghe hội thoại & Chọn câu",
+    "exercises_heading": "Bài tập Nghe & Nói",
+    "practice": [
+      {
+        "id": "anh4-u18-p3-read1",
+        "type": "reading",
+        "title": "Dialogue — At the shopping centre",
+        "text": "Shop assistant: Can I help you?\nMai: Yes, please. How much is this T-shirt?\nShop assistant: It's eighty thousand dong.\nMai: That's cheap! And how much are the shoes?\nShop assistant: They're two hundred thousand dong.\nMai: Oh, that's expensive. I'll take the T-shirt.\nShop assistant: Here you are. Thank you!"
+      },
+      {
+        "id": "anh4-u18-p3-au1",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "Yes, please. How much is this T-shirt?",
+        "options": [
+          "What do you do at the weekend?",
+          "I stay at home on Saturday.",
+          "And on Sunday?",
+          "Yes, please. How much is this T-shirt?"
+        ],
+        "correct": 3,
+        "explanation": "Câu vừa nghe: “Yes, please. How much is this T-shirt?”."
+      },
+      {
+        "id": "anh4-u18-p3-au3",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "That's cheap! And how much are the shoes?",
+        "options": [
+          "And on Sunday?",
+          "That's cheap! And how much are the shoes?",
+          "I visit my grandma. She cooks nice food.",
+          "When's your birthday, Tom?"
+        ],
+        "correct": 1,
+        "explanation": "Câu vừa nghe: “That's cheap! And how much are the shoes?”."
+      },
+      {
+        "id": "anh4-u18-p3-au5",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "Oh, that's expensive. I'll take the T-shirt.",
+        "options": [
+          "When's your birthday, Tom?",
+          "It's on the tenth of October.",
+          "Mine is on the third of March.",
+          "Oh, that's expensive. I'll take the T-shirt."
+        ],
+        "correct": 3,
+        "explanation": "Câu vừa nghe: “Oh, that's expensive. I'll take the T-shirt.”."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh4-u18-p3-ex1",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "Because I like doing experiments.",
+          "What about you?",
+          "I like art. I love drawing and painting.",
+          "Yes, please. How much is this T-shirt?"
+        ],
+        "correct": 3,
+        "explanation": "Câu “Yes, please. How much is this T-shirt?” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh4-u18-p3-ex2",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "That's cheap! And how much are the shoes?",
+          "What about you?",
+          "I like art. I love drawing and painting.",
+          "You draw very well!"
+        ],
+        "correct": 0,
+        "explanation": "Câu “That's cheap! And how much are the shoes?” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh4-u18-p3-ex3",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "I like art. I love drawing and painting.",
+          "Oh, that's expensive. I'll take the T-shirt.",
+          "You draw very well!",
+          "Our sports day is on Friday."
+        ],
+        "correct": 1,
+        "explanation": "Câu “Oh, that's expensive. I'll take the T-shirt.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh4-u18-p3-ex4",
+        "type": "msq",
+        "question_text": "Chọn Đúng/Sai: câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "Can I help you?",
+          "They're two hundred thousand dong.",
+          "It's eighty thousand dong.",
+          "Oh, that's expensive. I'll take the T-shirt."
+        ],
+        "correct": [
+          0,
+          2
+        ],
+        "explanation": "Đúng: “Can I help you?”, “It's eighty thousand dong.”. Hai câu còn lại thuộc Unit khác."
+      },
+      {
+        "id": "anh4-u18-p3-ex5",
+        "type": "sa",
+        "question_text": "Viết từ tiếng Anh có nghĩa là “trung tâm mua sắm” (chữ cái đầu: s...):",
+        "correct": "shopping centre",
+        "explanation": "Đáp án: “shopping centre”."
+      }
+    ]
+  }
+}

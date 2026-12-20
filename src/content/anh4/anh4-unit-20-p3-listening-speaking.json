@@ -1,0 +1,139 @@
+{
+  "id": "anh4-unit-20-p3",
+  "name": "Part 3: Listening & Speaking — At summer camp",
+  "content": {
+    "theory": {
+      "title": "Nghe & Nói — Unit 20: At summer camp",
+      "sections": [
+        {
+          "heading": "1. Dialogue — Hội thoại Unit 20",
+          "content": "<div class='bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl p-5 space-y-2'><p><strong class='text-sky-700 dark:text-sky-300'>Leader:</strong> Welcome to summer camp, everyone!</p><p><strong class='text-sky-700 dark:text-sky-300'>Nam:</strong> Where do we sleep?</p><p><strong class='text-sky-700 dark:text-sky-300'>Leader:</strong> You sleep in tents.</p><p><strong class='text-sky-700 dark:text-sky-300'>Mai:</strong> What are we doing today?</p><p><strong class='text-sky-700 dark:text-sky-300'>Leader:</strong> We&#x27;re going hiking in the morning.</p><p><strong class='text-sky-700 dark:text-sky-300'>Mai:</strong> Great! And in the evening?</p><p><strong class='text-sky-700 dark:text-sky-300'>Leader:</strong> We sing around the campfire.</p><p><strong class='text-sky-700 dark:text-sky-300'>Nam:</strong> Let&#x27;s pack our backpacks!</p></div>"
+        },
+        {
+          "heading": "2. Model Sentences — Câu mẫu luyện nói",
+          "content": "<ul class='list-disc pl-6 space-y-2 font-medium'><li>What are you doing? – I&#x27;m putting up a tent.</li><li>Let&#x27;s go hiking! – Great idea!</li><li>I go to summer camp in July.</li><li>We sleep in a tent.</li><li>We sing around the campfire.</li></ul>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 4, Unit 20</strong> (At summer camp). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Nghe hội thoại & Chọn câu",
+    "exercises_heading": "Bài tập Nghe & Nói",
+    "practice": [
+      {
+        "id": "anh4-u20-p3-read1",
+        "type": "reading",
+        "title": "Dialogue — At summer camp",
+        "text": "Leader: Welcome to summer camp, everyone!\nNam: Where do we sleep?\nLeader: You sleep in tents.\nMai: What are we doing today?\nLeader: We're going hiking in the morning.\nMai: Great! And in the evening?\nLeader: We sing around the campfire.\nNam: Let's pack our backpacks!"
+      },
+      {
+        "id": "anh4-u20-p3-au1",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "Where do we sleep?",
+        "options": [
+          "Why do you like it?",
+          "Where do we sleep?",
+          "Because I like doing experiments.",
+          "What about you?"
+        ],
+        "correct": 1,
+        "explanation": "Câu vừa nghe: “Where do we sleep?”."
+      },
+      {
+        "id": "anh4-u20-p3-au3",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "What are we doing today?",
+        "options": [
+          "What about you?",
+          "I like art. I love drawing and painting.",
+          "You draw very well!",
+          "What are we doing today?"
+        ],
+        "correct": 3,
+        "explanation": "Câu vừa nghe: “What are we doing today?”."
+      },
+      {
+        "id": "anh4-u20-p3-au5",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "Great! And in the evening?",
+        "options": [
+          "You draw very well!",
+          "Great! And in the evening?",
+          "Our sports day is on Friday.",
+          "Great! What sports do you like?"
+        ],
+        "correct": 1,
+        "explanation": "Câu vừa nghe: “Great! And in the evening?”."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh4-u20-p3-ex1",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "Yes, he does. And he wears glasses.",
+          "Where do we sleep?",
+          "He looks friendly!",
+          "What do you do after school, Hoa?"
+        ],
+        "correct": 1,
+        "explanation": "Câu “Where do we sleep?” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh4-u20-p3-ex2",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "He looks friendly!",
+          "What do you do after school, Hoa?",
+          "What are we doing today?",
+          "I do my homework first."
+        ],
+        "correct": 2,
+        "explanation": "Câu “What are we doing today?” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh4-u20-p3-ex3",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "What do you do after school, Hoa?",
+          "I do my homework first.",
+          "What do you do in the evening?",
+          "Great! And in the evening?"
+        ],
+        "correct": 3,
+        "explanation": "Câu “Great! And in the evening?” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh4-u20-p3-ex4",
+        "type": "msq",
+        "question_text": "Chọn Đúng/Sai: câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "Welcome to summer camp, everyone!",
+          "Thank you! Would you like some juice?",
+          "You sleep in tents.",
+          "Yes, please."
+        ],
+        "correct": [
+          0,
+          2
+        ],
+        "explanation": "Đúng: “Welcome to summer camp, everyone!”, “You sleep in tents.”. Hai câu còn lại thuộc Unit khác."
+      },
+      {
+        "id": "anh4-u20-p3-ex5",
+        "type": "sa",
+        "question_text": "Viết từ tiếng Anh có nghĩa là “trại” (chữ cái đầu: c...):",
+        "correct": "camp",
+        "explanation": "Đáp án: “camp”."
+      }
+    ]
+  }
+}

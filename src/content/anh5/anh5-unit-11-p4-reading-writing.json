@@ -1,0 +1,87 @@
+{
+  "id": "anh5-unit-11-p4",
+  "name": "Part 4: Reading & Writing — Family time",
+  "content": {
+    "theory": {
+      "title": "Đọc & Viết — Unit 11: Family time",
+      "sections": [
+        {
+          "heading": "1. Reading — Sunday with My Family",
+          "content": "<div class='bg-amber-50 dark:bg-amber-900/20 border-l-4 border-amber-500 p-5 rounded-xl whitespace-pre-line leading-relaxed'>Sunday is our family day. In the morning, my parents and I do the housework together. I sweep the floor, and my dad washes the car. In the afternoon, we go to my grandparents&#x27; house. We cook a big lunch, and then we play a board game. Last Sunday, my grandpa won, and everyone laughed.</div>"
+        },
+        {
+          "heading": "2. Đề bài (Task) — Luyện viết",
+          "content": "<p>Write a short paragraph about what you and your family do together.</p><p class='mt-2 font-semibold'>Độ dài gợi ý: 35–60 words.</p>"
+        },
+        {
+          "heading": "3. Bài mẫu tham khảo (Model answer)",
+          "content": "<p class='italic'>My family has fun time on Sunday. In the morning, we do the housework together. In the afternoon, we sometimes have a picnic or visit my grandparents. In the evening, we play a board game and relax. I love Sundays because everyone is at home and we are happy.</p>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 5, Unit 11</strong> (Family time). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Đọc bài và nghe đọc mẫu",
+    "exercises_heading": "Bài tập Đọc hiểu & Viết",
+    "practice": [
+      {
+        "id": "anh5-u11-p4-read1",
+        "type": "reading",
+        "title": "Sunday with My Family",
+        "text": "Sunday is our family day. In the morning, my parents and I do the housework together. I sweep the floor, and my dad washes the car. In the afternoon, we go to my grandparents' house. We cook a big lunch, and then we play a board game. Last Sunday, my grandpa won, and everyone laughed."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh5-u11-p4-ex1",
+        "type": "reading",
+        "question": "Read the text and answer the questions.",
+        "passage": "Sunday is our family day. In the morning, my parents and I do the housework together. I sweep the floor, and my dad washes the car. In the afternoon, we go to my grandparents' house. We cook a big lunch, and then we play a board game. Last Sunday, my grandpa won, and everyone laughed.",
+        "questions": [
+          {
+            "question": "What does the writer do in the morning?",
+            "options": [
+              "Plays board games",
+              "Visits grandparents",
+              "Has a picnic",
+              "Does the housework"
+            ],
+            "correct": 3,
+            "explanation": "Buổi sáng cả nhà làm việc nhà cùng nhau."
+          },
+          {
+            "question": "Where do they go in the afternoon?",
+            "options": [
+              "To the park",
+              "To the market",
+              "To the grandparents' house",
+              "To the cinema"
+            ],
+            "correct": 2,
+            "explanation": "Buổi chiều họ đến nhà ông bà."
+          },
+          {
+            "question": "Who won the game last Sunday?",
+            "options": [
+              "Dad",
+              "Grandpa",
+              "The writer",
+              "Mum"
+            ],
+            "correct": 1,
+            "explanation": "Ông đã thắng trò chơi."
+          }
+        ]
+      },
+      {
+        "id": "anh5-u11-p4-ex2",
+        "type": "essay",
+        "question": "Write a short paragraph about what you and your family do together. (35–60 words)",
+        "answer_guide": "Bài mẫu: My family has fun time on Sunday. In the morning, we do the housework together. In the afternoon, we sometimes have a picnic or visit my grandparents. In the evening, we play a board game and relax. I love Sundays because everyone is at home and we are happy.",
+        "explanation": "Tự đánh giá: đúng chủ đề, câu đủ chủ ngữ – động từ, dùng từ vựng của Unit, viết hoa đầu câu và có dấu chấm."
+      }
+    ]
+  }
+}

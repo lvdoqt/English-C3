@@ -1,0 +1,87 @@
+{
+  "id": "anh4-unit-18-p4",
+  "name": "Part 4: Reading & Writing — At the shopping centre",
+  "content": {
+    "theory": {
+      "title": "Đọc & Viết — Unit 18: At the shopping centre",
+      "sections": [
+        {
+          "heading": "1. Reading — Shopping with Mum",
+          "content": "<div class='bg-amber-50 dark:bg-amber-900/20 border-l-4 border-amber-500 p-5 rounded-xl whitespace-pre-line leading-relaxed'>On Saturday, I go to the shopping centre with my mum. I need a new skirt for school. There are many shops. We find a nice blue skirt. It is not expensive. Mum also buys me a pair of white shoes. I am very happy.</div>"
+        },
+        {
+          "heading": "2. Đề bài (Task) — Luyện viết",
+          "content": "<p>Write about a shopping trip. Say what you buy and how much it is.</p><p class='mt-2 font-semibold'>Độ dài gợi ý: 25–50 words.</p>"
+        },
+        {
+          "heading": "3. Bài mẫu tham khảo (Model answer)",
+          "content": "<p class='italic'>On Sunday I went to the shopping centre with my dad. I bought a red T-shirt. It is eighty thousand dong. It is cheap. My dad bought new shoes. They are expensive. We had a nice day.</p>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 4, Unit 18</strong> (At the shopping centre). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Đọc bài và nghe đọc mẫu",
+    "exercises_heading": "Bài tập Đọc hiểu & Viết",
+    "practice": [
+      {
+        "id": "anh4-u18-p4-read1",
+        "type": "reading",
+        "title": "Shopping with Mum",
+        "text": "On Saturday, I go to the shopping centre with my mum. I need a new skirt for school. There are many shops. We find a nice blue skirt. It is not expensive. Mum also buys me a pair of white shoes. I am very happy."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh4-u18-p4-ex1",
+        "type": "reading",
+        "question": "Read the text and answer the questions.",
+        "passage": "On Saturday, I go to the shopping centre with my mum. I need a new skirt for school. There are many shops. We find a nice blue skirt. It is not expensive. Mum also buys me a pair of white shoes. I am very happy.",
+        "questions": [
+          {
+            "question": "Who goes shopping with the writer?",
+            "options": [
+              "Her friend",
+              "Her sister",
+              "Her mum",
+              "Her dad"
+            ],
+            "correct": 2,
+            "explanation": "Bạn ấy đi cùng mẹ."
+          },
+          {
+            "question": "What does she need?",
+            "options": [
+              "A skirt",
+              "A T-shirt",
+              "A coat",
+              "A hat"
+            ],
+            "correct": 0,
+            "explanation": "Bạn ấy cần một chiếc chân váy mới."
+          },
+          {
+            "question": "What colour are the shoes?",
+            "options": [
+              "Blue",
+              "Black",
+              "Red",
+              "White"
+            ],
+            "correct": 3,
+            "explanation": "Đôi giày màu trắng."
+          }
+        ]
+      },
+      {
+        "id": "anh4-u18-p4-ex2",
+        "type": "essay",
+        "question": "Write about a shopping trip. Say what you buy and how much it is. (25–50 words)",
+        "answer_guide": "Bài mẫu: On Sunday I went to the shopping centre with my dad. I bought a red T-shirt. It is eighty thousand dong. It is cheap. My dad bought new shoes. They are expensive. We had a nice day.",
+        "explanation": "Tự đánh giá: đúng chủ đề, câu đủ chủ ngữ – động từ, dùng từ vựng của Unit, viết hoa đầu câu và có dấu chấm."
+      }
+    ]
+  }
+}

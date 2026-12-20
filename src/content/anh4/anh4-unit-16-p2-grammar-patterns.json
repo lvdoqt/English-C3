@@ -1,0 +1,175 @@
+{
+  "id": "anh4-unit-16-p2",
+  "name": "Part 2: Grammar & Sentence Patterns — Weather",
+  "content": {
+    "theory": {
+      "title": "Mẫu câu & Ngữ pháp — Unit 16: Weather",
+      "sections": [
+        {
+          "heading": "1. Mẫu câu & Ngữ pháp trọng tâm — Unit 16",
+          "content": "<div class='grid grid-cols-1 md:grid-cols-2 gap-4'><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200'>Lesson 1: What&#x27;s the weather like today? – It&#x27;s [weather].</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Hỏi và trả lời về thời tiết.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>What&#x27;s the weather like today? – It&#x27;s rainy.</em></p></div><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200'>Lesson 2: What&#x27;s the weather like in [place]? – It&#x27;s [weather].</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Hỏi thời tiết ở một nơi nào đó.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>What&#x27;s the weather like in Ha Noi? – It&#x27;s cold.</em></p></div></div>"
+        },
+        {
+          "heading": "2. Câu ví dụ theo từ vựng",
+          "content": "<ul class='list-disc pl-6 space-y-2'><li>It is sunny today. <span class='text-xs text-gray-500'>(Hôm nay trời nắng.)</span></li><li>It is rainy in June. <span class='text-xs text-gray-500'>(Tháng Sáu trời mưa.)</span></li><li>It is windy, so we fly kites. <span class='text-xs text-gray-500'>(Trời có gió nên chúng tớ thả diều.)</span></li><li>It is cloudy this morning. <span class='text-xs text-gray-500'>(Sáng nay trời nhiều mây.)</span></li><li>It is cold in winter. <span class='text-xs text-gray-500'>(Mùa đông trời lạnh.)</span></li><li>Take an umbrella with you. <span class='text-xs text-gray-500'>(Hãy mang theo một cái ô.)</span></li></ul>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 4, Unit 16</strong> (Weather). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Ghép câu & Điền từ",
+    "exercises_heading": "Bài tập Mẫu câu & Ngữ pháp",
+    "practice": [
+      {
+        "id": "anh4-u16-p2-m1",
+        "type": "matching",
+        "question": "Ghép câu tiếng Anh với tình huống sử dụng:",
+        "pairs": [
+          {
+            "left": "What's the weather like today? – It's rainy.",
+            "right": "Hỏi và trả lời về thời tiết."
+          },
+          {
+            "left": "What's the weather like in Ha Noi? – It's cold.",
+            "right": "Hỏi thời tiết ở một nơi nào đó."
+          }
+        ],
+        "explanation": "Mỗi mẫu câu dùng trong một tình huống giao tiếp riêng."
+      },
+      {
+        "id": "anh4-u16-p2-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Chọn từ điền vào chỗ trống:",
+        "sentences": [
+          "The sun is bright. It is {0}.",
+          "It is {0}. Take your umbrella!",
+          "It is {0}. Let's fly a kite.",
+          "Wear a coat! It is {0} today."
+        ],
+        "blanks": [
+          "sunny",
+          "rainy",
+          "windy",
+          "cold"
+        ],
+        "explanation": "Đáp án: sunny, rainy, windy, cold."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh4-u16-p2-ex1",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “It is ______ today.” (Hôm nay trời nắng.)",
+        "options": [
+          "living room",
+          "sunny",
+          "bedroom",
+          "kitchen"
+        ],
+        "correct": 1,
+        "explanation": "Câu hoàn chỉnh: It is sunny today."
+      },
+      {
+        "id": "anh4-u16-p2-ex2",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “It is ______ in June.” (Tháng Sáu trời mưa.)",
+        "options": [
+          "bedroom",
+          "kitchen",
+          "rainy",
+          "bathroom"
+        ],
+        "correct": 2,
+        "explanation": "Câu hoàn chỉnh: It is rainy in June."
+      },
+      {
+        "id": "anh4-u16-p2-ex3",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “It is ______, so we fly kites.” (Trời có gió nên chúng tớ thả diều.)",
+        "options": [
+          "kitchen",
+          "bathroom",
+          "garden",
+          "windy"
+        ],
+        "correct": 3,
+        "explanation": "Câu hoàn chỉnh: It is windy, so we fly kites."
+      },
+      {
+        "id": "anh4-u16-p2-ex4",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “It is ______ this morning.” (Sáng nay trời nhiều mây.)",
+        "options": [
+          "cloudy",
+          "bathroom",
+          "garden",
+          "sofa"
+        ],
+        "correct": 0,
+        "explanation": "Câu hoàn chỉnh: It is cloudy this morning."
+      },
+      {
+        "id": "anh4-u16-p2-ex5",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “It is ______ in winter.” (Mùa đông trời lạnh.)",
+        "options": [
+          "garden",
+          "cold",
+          "sofa",
+          "doctor"
+        ],
+        "correct": 1,
+        "explanation": "Câu hoàn chỉnh: It is cold in winter."
+      },
+      {
+        "id": "anh4-u16-p2-ex6",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “Take an ______ with you.” (Hãy mang theo một cái ô.)",
+        "options": [
+          "sofa",
+          "doctor",
+          "umbrella",
+          "nurse"
+        ],
+        "correct": 2,
+        "explanation": "Câu hoàn chỉnh: Take an umbrella with you."
+      },
+      {
+        "id": "anh4-u16-p2-ex7",
+        "type": "mcq",
+        "question": "Câu “What's the weather like today? – It's rainy.” dùng khi nào?",
+        "options": [
+          "Hỏi môn học yêu thích.",
+          "Hỏi và trả lời về thời tiết.",
+          "Hỏi và nói lý do thích một môn học.",
+          "Hỏi và trả lời về môn thể thao yêu thích."
+        ],
+        "correct": 1,
+        "explanation": "“What's the weather like today? – It's [weather].”: Hỏi và trả lời về thời tiết."
+      },
+      {
+        "id": "anh4-u16-p2-ex8",
+        "type": "mcq",
+        "question": "Câu “What's the weather like in Ha Noi? – It's cold.” dùng khi nào?",
+        "options": [
+          "Hỏi và nói lý do thích một môn học.",
+          "Hỏi và trả lời về môn thể thao yêu thích.",
+          "Hỏi thời tiết ở một nơi nào đó.",
+          "Hỏi bạn có thích một môn thể thao không."
+        ],
+        "correct": 2,
+        "explanation": "“What's the weather like in [place]? – It's [weather].”: Hỏi thời tiết ở một nơi nào đó."
+      },
+      {
+        "id": "anh4-u16-p2-ex9",
+        "type": "sa",
+        "question_text": "Điền một từ còn thiếu: “The sun is bright. It is ______.”",
+        "correct": "sunny",
+        "explanation": "Đáp án đúng là “sunny”."
+      }
+    ]
+  }
+}

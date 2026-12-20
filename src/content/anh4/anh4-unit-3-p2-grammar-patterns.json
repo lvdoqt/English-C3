@@ -1,0 +1,175 @@
+{
+  "id": "anh4-unit-3-p2",
+  "name": "Part 2: Grammar & Sentence Patterns — My week",
+  "content": {
+    "theory": {
+      "title": "Mẫu câu & Ngữ pháp — Unit 3: My week",
+      "sections": [
+        {
+          "heading": "1. Mẫu câu & Ngữ pháp trọng tâm — Unit 3",
+          "content": "<div class='grid grid-cols-1 md:grid-cols-2 gap-4'><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200'>Lesson 1: What day is it today? – It&#x27;s [day].</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Hỏi và trả lời hôm nay là thứ mấy.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>What day is it today? – It&#x27;s Friday.</em></p></div><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200'>Lesson 2: What do you do on [day]? – I [activity].</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Hỏi bạn làm gì vào một ngày trong tuần.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>What do you do on Saturday? – I visit my grandma.</em></p></div></div>"
+        },
+        {
+          "heading": "2. Câu ví dụ theo từ vựng",
+          "content": "<ul class='list-disc pl-6 space-y-2'><li>We have English on Monday. <span class='text-xs text-gray-500'>(Chúng tớ học tiếng Anh vào thứ Hai.)</span></li><li>I play football on Wednesday. <span class='text-xs text-gray-500'>(Tớ chơi bóng đá vào thứ Tư.)</span></li><li>Friday is a busy day. <span class='text-xs text-gray-500'>(Thứ Sáu là một ngày bận rộn.)</span></li><li>I visit my grandma on Saturday. <span class='text-xs text-gray-500'>(Tớ thăm bà vào thứ Bảy.)</span></li><li>We have no school on Sunday. <span class='text-xs text-gray-500'>(Chủ nhật chúng tớ không đi học.)</span></li><li>I relax at the weekend. <span class='text-xs text-gray-500'>(Tớ nghỉ ngơi vào cuối tuần.)</span></li></ul>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 4, Unit 3</strong> (My week). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Ghép câu & Điền từ",
+    "exercises_heading": "Bài tập Mẫu câu & Ngữ pháp",
+    "practice": [
+      {
+        "id": "anh4-u3-p2-m1",
+        "type": "matching",
+        "question": "Ghép câu tiếng Anh với tình huống sử dụng:",
+        "pairs": [
+          {
+            "left": "What day is it today? – It's Friday.",
+            "right": "Hỏi và trả lời hôm nay là thứ mấy."
+          },
+          {
+            "left": "What do you do on Saturday? – I visit my grandma.",
+            "right": "Hỏi bạn làm gì vào một ngày trong tuần."
+          }
+        ],
+        "explanation": "Mỗi mẫu câu dùng trong một tình huống giao tiếp riêng."
+      },
+      {
+        "id": "anh4-u3-p2-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Chọn từ điền vào chỗ trống:",
+        "sentences": [
+          "Today is {0}. Tomorrow is Tuesday.",
+          "We do not go to school on {0}.",
+          "Saturday and Sunday are the {0}.",
+          "The day before Saturday is {0}."
+        ],
+        "blanks": [
+          "Monday",
+          "Sunday",
+          "weekend",
+          "Friday"
+        ],
+        "explanation": "Đáp án: Monday, Sunday, weekend, Friday."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh4-u3-p2-ex1",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “We have English on ______.” (Chúng tớ học tiếng Anh vào thứ Hai.)",
+        "options": [
+          "Monday",
+          "canteen",
+          "timetable",
+          "subject"
+        ],
+        "correct": 0,
+        "explanation": "Câu hoàn chỉnh: We have English on Monday."
+      },
+      {
+        "id": "anh4-u3-p2-ex2",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “I play football on ______.” (Tớ chơi bóng đá vào thứ Tư.)",
+        "options": [
+          "timetable",
+          "Wednesday",
+          "subject",
+          "lesson"
+        ],
+        "correct": 1,
+        "explanation": "Câu hoàn chỉnh: I play football on Wednesday."
+      },
+      {
+        "id": "anh4-u3-p2-ex3",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “______ is a busy day.” (Thứ Sáu là một ngày bận rộn.)",
+        "options": [
+          "subject",
+          "lesson",
+          "Friday",
+          "Tuesday"
+        ],
+        "correct": 2,
+        "explanation": "Câu hoàn chỉnh: Friday is a busy day."
+      },
+      {
+        "id": "anh4-u3-p2-ex4",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “I visit my grandma on ______.” (Tớ thăm bà vào thứ Bảy.)",
+        "options": [
+          "lesson",
+          "Tuesday",
+          "Thursday",
+          "Saturday"
+        ],
+        "correct": 3,
+        "explanation": "Câu hoàn chỉnh: I visit my grandma on Saturday."
+      },
+      {
+        "id": "anh4-u3-p2-ex5",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “We have no school on ______.” (Chủ nhật chúng tớ không đi học.)",
+        "options": [
+          "Sunday",
+          "Tuesday",
+          "Thursday",
+          "today"
+        ],
+        "correct": 0,
+        "explanation": "Câu hoàn chỉnh: We have no school on Sunday."
+      },
+      {
+        "id": "anh4-u3-p2-ex6",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “I relax at the ______.” (Tớ nghỉ ngơi vào cuối tuần.)",
+        "options": [
+          "Thursday",
+          "weekend",
+          "today",
+          "maths"
+        ],
+        "correct": 1,
+        "explanation": "Câu hoàn chỉnh: I relax at the weekend."
+      },
+      {
+        "id": "anh4-u3-p2-ex7",
+        "type": "mcq",
+        "question": "Câu “What day is it today? – It's Friday.” dùng khi nào?",
+        "options": [
+          "Hỏi và trả lời hôm nay là thứ mấy.",
+          "Hỏi về quốc tịch của một người.",
+          "Hỏi và trả lời về giờ.",
+          "Hỏi giờ làm một việc hằng ngày."
+        ],
+        "correct": 0,
+        "explanation": "“What day is it today? – It's [day].”: Hỏi và trả lời hôm nay là thứ mấy."
+      },
+      {
+        "id": "anh4-u3-p2-ex8",
+        "type": "mcq",
+        "question": "Câu “What do you do on Saturday? – I visit my grandma.” dùng khi nào?",
+        "options": [
+          "Hỏi và trả lời về giờ.",
+          "Hỏi bạn làm gì vào một ngày trong tuần.",
+          "Hỏi giờ làm một việc hằng ngày.",
+          "Hỏi và trả lời hôm nay là thứ mấy."
+        ],
+        "correct": 1,
+        "explanation": "“What do you do on [day]? – I [activity].”: Hỏi bạn làm gì vào một ngày trong tuần."
+      },
+      {
+        "id": "anh4-u3-p2-ex9",
+        "type": "sa",
+        "question_text": "Điền một từ còn thiếu: “Today is ______. Tomorrow is Tuesday.”",
+        "correct": "Monday",
+        "explanation": "Đáp án đúng là “Monday”."
+      }
+    ]
+  }
+}

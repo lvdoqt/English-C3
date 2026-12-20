@@ -1,0 +1,87 @@
+{
+  "id": "anh5-unit-7-p4",
+  "name": "Part 4: Reading & Writing — Our favourite school activities",
+  "content": {
+    "theory": {
+      "title": "Đọc & Viết — Unit 7: Our favourite school activities",
+      "sections": [
+        {
+          "heading": "1. Reading — Club Day",
+          "content": "<div class='bg-amber-50 dark:bg-amber-900/20 border-l-4 border-amber-500 p-5 rounded-xl whitespace-pre-line leading-relaxed'>Every Thursday afternoon is Club Day at our school. Students can join the drama club, the art club or the chess club. I am in the drama club. We practise a short play and enjoy acting together. Next month, we will perform for our parents. I feel a little nervous, but I am also very excited.</div>"
+        },
+        {
+          "heading": "2. Đề bài (Task) — Luyện viết",
+          "content": "<p>Write a short paragraph about your favourite school activity and why you like it.</p><p class='mt-2 font-semibold'>Độ dài gợi ý: 35–60 words.</p>"
+        },
+        {
+          "heading": "3. Bài mẫu tham khảo (Model answer)",
+          "content": "<p class='italic'>My favourite school activity is painting. I join the art club every Wednesday afternoon. We paint flowers, animals and our school. I like it because it is creative and relaxing. I practise a lot, and my teacher says my pictures are lovely. I want to join the next art festival.</p>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 5, Unit 7</strong> (Our favourite school activities). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Đọc bài và nghe đọc mẫu",
+    "exercises_heading": "Bài tập Đọc hiểu & Viết",
+    "practice": [
+      {
+        "id": "anh5-u7-p4-read1",
+        "type": "reading",
+        "title": "Club Day",
+        "text": "Every Thursday afternoon is Club Day at our school. Students can join the drama club, the art club or the chess club. I am in the drama club. We practise a short play and enjoy acting together. Next month, we will perform for our parents. I feel a little nervous, but I am also very excited."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh5-u7-p4-ex1",
+        "type": "reading",
+        "question": "Read the text and answer the questions.",
+        "passage": "Every Thursday afternoon is Club Day at our school. Students can join the drama club, the art club or the chess club. I am in the drama club. We practise a short play and enjoy acting together. Next month, we will perform for our parents. I feel a little nervous, but I am also very excited.",
+        "questions": [
+          {
+            "question": "When is Club Day?",
+            "options": [
+              "Every Monday",
+              "Every Wednesday",
+              "Every Friday",
+              "Every Thursday"
+            ],
+            "correct": 3,
+            "explanation": "Club Day diễn ra vào chiều thứ Năm hàng tuần."
+          },
+          {
+            "question": "Which club is the writer in?",
+            "options": [
+              "The art club",
+              "The drama club",
+              "The chess club",
+              "The music club"
+            ],
+            "correct": 1,
+            "explanation": "Tác giả tham gia câu lạc bộ kịch."
+          },
+          {
+            "question": "Who will watch the play?",
+            "options": [
+              "The teachers",
+              "The writer's friends",
+              "The parents",
+              "The principal"
+            ],
+            "correct": 2,
+            "explanation": "Tháng sau các bạn sẽ biểu diễn cho phụ huynh xem."
+          }
+        ]
+      },
+      {
+        "id": "anh5-u7-p4-ex2",
+        "type": "essay",
+        "question": "Write a short paragraph about your favourite school activity and why you like it. (35–60 words)",
+        "answer_guide": "Bài mẫu: My favourite school activity is painting. I join the art club every Wednesday afternoon. We paint flowers, animals and our school. I like it because it is creative and relaxing. I practise a lot, and my teacher says my pictures are lovely. I want to join the next art festival.",
+        "explanation": "Tự đánh giá: đúng chủ đề, câu đủ chủ ngữ – động từ, dùng từ vựng của Unit, viết hoa đầu câu và có dấu chấm."
+      }
+    ]
+  }
+}

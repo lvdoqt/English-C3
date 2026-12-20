@@ -1,0 +1,87 @@
+{
+  "id": "anh5-unit-8-p4",
+  "name": "Part 4: Reading & Writing — In our classroom",
+  "content": {
+    "theory": {
+      "title": "Đọc & Viết — Unit 8: In our classroom",
+      "sections": [
+        {
+          "heading": "1. Reading — My Classroom",
+          "content": "<div class='bg-amber-50 dark:bg-amber-900/20 border-l-4 border-amber-500 p-5 rounded-xl whitespace-pre-line leading-relaxed'>My classroom is bright and clean. The whiteboard is in front of the class, and the projector is above it. There are two big windows on the left. A bookcase stands behind the door, and a clock hangs between the windows. My desk is near the window, so I can see the playground and the trees.</div>"
+        },
+        {
+          "heading": "2. Đề bài (Task) — Luyện viết",
+          "content": "<p>Write a short paragraph about your classroom. Say what is in it and where things are.</p><p class='mt-2 font-semibold'>Độ dài gợi ý: 35–60 words.</p>"
+        },
+        {
+          "heading": "3. Bài mẫu tham khảo (Model answer)",
+          "content": "<p class='italic'>My classroom is big and bright. The whiteboard is in front of the class. There is a bookcase behind the door and a clock between the two windows. My desk is next to the window. I sit in front of my best friend, Hoa. I love my classroom.</p>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 5, Unit 8</strong> (In our classroom). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Đọc bài và nghe đọc mẫu",
+    "exercises_heading": "Bài tập Đọc hiểu & Viết",
+    "practice": [
+      {
+        "id": "anh5-u8-p4-read1",
+        "type": "reading",
+        "title": "My Classroom",
+        "text": "My classroom is bright and clean. The whiteboard is in front of the class, and the projector is above it. There are two big windows on the left. A bookcase stands behind the door, and a clock hangs between the windows. My desk is near the window, so I can see the playground and the trees."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh5-u8-p4-ex1",
+        "type": "reading",
+        "question": "Read the text and answer the questions.",
+        "passage": "My classroom is bright and clean. The whiteboard is in front of the class, and the projector is above it. There are two big windows on the left. A bookcase stands behind the door, and a clock hangs between the windows. My desk is near the window, so I can see the playground and the trees.",
+        "questions": [
+          {
+            "question": "Where is the whiteboard?",
+            "options": [
+              "Behind the door",
+              "In front of the class",
+              "Between the windows",
+              "Near the playground"
+            ],
+            "correct": 1,
+            "explanation": "Bảng trắng ở phía trước lớp."
+          },
+          {
+            "question": "Where is the bookcase?",
+            "options": [
+              "Behind the door",
+              "Between windows",
+              "Above the board",
+              "Near the desk"
+            ],
+            "correct": 0,
+            "explanation": "Tủ sách đứng ở sau cánh cửa."
+          },
+          {
+            "question": "What can the writer see from the desk?",
+            "options": [
+              "The street",
+              "The library",
+              "The playground and trees",
+              "The gym"
+            ],
+            "correct": 2,
+            "explanation": "Bàn gần cửa sổ nên thấy sân chơi và cây."
+          }
+        ]
+      },
+      {
+        "id": "anh5-u8-p4-ex2",
+        "type": "essay",
+        "question": "Write a short paragraph about your classroom. Say what is in it and where things are. (35–60 words)",
+        "answer_guide": "Bài mẫu: My classroom is big and bright. The whiteboard is in front of the class. There is a bookcase behind the door and a clock between the two windows. My desk is next to the window. I sit in front of my best friend, Hoa. I love my classroom.",
+        "explanation": "Tự đánh giá: đúng chủ đề, câu đủ chủ ngữ – động từ, dùng từ vựng của Unit, viết hoa đầu câu và có dấu chấm."
+      }
+    ]
+  }
+}

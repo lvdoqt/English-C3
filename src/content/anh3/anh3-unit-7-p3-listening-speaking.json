@@ -1,0 +1,139 @@
+{
+  "id": "anh3-unit-7-p3",
+  "name": "Part 3: Listening & Speaking — Classroom instructions",
+  "content": {
+    "theory": {
+      "title": "Nghe & Nói — Unit 7: Classroom instructions",
+      "sections": [
+        {
+          "heading": "1. Dialogue — Hội thoại Unit 7",
+          "content": "<div class='bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl p-5 space-y-2'><p><strong class='text-sky-700 dark:text-sky-300'>Ben:</strong> May I come in, Miss Hoa?</p><p><strong class='text-sky-700 dark:text-sky-300'>Teacher:</strong> Yes, you can. Sit down, please.</p><p><strong class='text-sky-700 dark:text-sky-300'>Ben:</strong> Thank you.</p><p><strong class='text-sky-700 dark:text-sky-300'>Teacher:</strong> Open your book, Ben.</p><p><strong class='text-sky-700 dark:text-sky-300'>Ben:</strong> OK, Miss Hoa.</p><p><strong class='text-sky-700 dark:text-sky-300'>Teacher:</strong> Everyone, be quiet, please.</p><p><strong class='text-sky-700 dark:text-sky-300'>Ben:</strong> Yes, Miss Hoa.</p></div>"
+        },
+        {
+          "heading": "2. Model Sentences — Câu mẫu luyện nói",
+          "content": "<ul class='list-disc pl-6 space-y-2 font-medium'><li>Open your book, please.</li><li>May I come in? - Yes, you can.</li><li>Please stand up.</li><li>Please sit down.</li><li>Open your book.</li></ul>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 3, Unit 7</strong> (Classroom instructions). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Nghe hội thoại & Chọn câu",
+    "exercises_heading": "Bài tập Nghe & Nói",
+    "practice": [
+      {
+        "id": "anh3-u7-p3-read1",
+        "type": "reading",
+        "title": "Dialogue — Classroom instructions",
+        "text": "Ben: May I come in, Miss Hoa?\nTeacher: Yes, you can. Sit down, please.\nBen: Thank you.\nTeacher: Open your book, Ben.\nBen: OK, Miss Hoa.\nTeacher: Everyone, be quiet, please.\nBen: Yes, Miss Hoa."
+      },
+      {
+        "id": "anh3-u7-p3-au1",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "Yes, you can. Sit down, please.",
+        "options": [
+          "Yes, you can. Sit down, please.",
+          "How many monkeys are there?",
+          "There are five.",
+          "Do you like tigers?"
+        ],
+        "correct": 0,
+        "explanation": "Câu vừa nghe: “Yes, you can. Sit down, please.”."
+      },
+      {
+        "id": "anh3-u7-p3-au3",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "Open your book, Ben.",
+        "options": [
+          "Do you like tigers?",
+          "Yes, I do. They're strong.",
+          "Open your book, Ben.",
+          "Hello, I'm Mai."
+        ],
+        "correct": 2,
+        "explanation": "Câu vừa nghe: “Open your book, Ben.”."
+      },
+      {
+        "id": "anh3-u7-p3-au5",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "Everyone, be quiet, please.",
+        "options": [
+          "Everyone, be quiet, please.",
+          "Hello, I'm Mai.",
+          "Hi, Mai. I'm Tom.",
+          "How are you, Tom?"
+        ],
+        "correct": 0,
+        "explanation": "Câu vừa nghe: “Everyone, be quiet, please.”."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh3-u7-p3-ex1",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "Yes, you can. Sit down, please.",
+          "How do you spell your name?",
+          "B-E-N.",
+          "Nice to meet you, Ben."
+        ],
+        "correct": 0,
+        "explanation": "Câu “Yes, you can. Sit down, please.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh3-u7-p3-ex2",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "B-E-N.",
+          "Open your book, Ben.",
+          "Nice to meet you, Ben.",
+          "Nice to meet you, too."
+        ],
+        "correct": 1,
+        "explanation": "Câu “Open your book, Ben.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh3-u7-p3-ex3",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "Nice to meet you, Ben.",
+          "Nice to meet you, too.",
+          "Everyone, be quiet, please.",
+          "Hi, Tom. This is my friend Mai."
+        ],
+        "correct": 2,
+        "explanation": "Câu “Everyone, be quiet, please.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh3-u7-p3-ex4",
+        "type": "msq",
+        "question_text": "Chọn Đúng/Sai: câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "May I come in, Miss Hoa?",
+          "Wow! It's very big.",
+          "Thank you.",
+          "Yes, you can. Sit down, please."
+        ],
+        "correct": [
+          0,
+          2
+        ],
+        "explanation": "Đúng: “May I come in, Miss Hoa?”, “Thank you.”. Hai câu còn lại thuộc Unit khác."
+      },
+      {
+        "id": "anh3-u7-p3-ex5",
+        "type": "sa",
+        "question_text": "Viết từ tiếng Anh có nghĩa là “đứng lên” (chữ cái đầu: s...):",
+        "correct": "stand up",
+        "explanation": "Đáp án: “stand up”."
+      }
+    ]
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "id": "anh4-unit-9-p3",
+  "name": "Part 3: Listening & Speaking — Our sports day",
+  "content": {
+    "theory": {
+      "title": "Nghe & Nói — Unit 9: Our sports day",
+      "sections": [
+        {
+          "heading": "1. Dialogue — Hội thoại Unit 9",
+          "content": "<div class='bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl p-5 space-y-2'><p><strong class='text-sky-700 dark:text-sky-300'>Tom:</strong> Our sports day is on Friday.</p><p><strong class='text-sky-700 dark:text-sky-300'>Lan:</strong> Great! What sports do you like?</p><p><strong class='text-sky-700 dark:text-sky-300'>Tom:</strong> I like football and table tennis.</p><p><strong class='text-sky-700 dark:text-sky-300'>Lan:</strong> Do you like badminton?</p><p><strong class='text-sky-700 dark:text-sky-300'>Tom:</strong> No, I don&#x27;t. It&#x27;s difficult for me.</p><p><strong class='text-sky-700 dark:text-sky-300'>Lan:</strong> I play badminton in the team.</p><p><strong class='text-sky-700 dark:text-sky-300'>Tom:</strong> Good luck, Lan!</p></div>"
+        },
+        {
+          "heading": "2. Model Sentences — Câu mẫu luyện nói",
+          "content": "<ul class='list-disc pl-6 space-y-2 font-medium'><li>What sports do you like? – I like badminton.</li><li>Do you like football? – Yes, I do.</li><li>Boys play football on sports day.</li><li>She plays badminton well.</li><li>We play basketball in the gym.</li></ul>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 4, Unit 9</strong> (Our sports day). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Nghe hội thoại & Chọn câu",
+    "exercises_heading": "Bài tập Nghe & Nói",
+    "practice": [
+      {
+        "id": "anh4-u9-p3-read1",
+        "type": "reading",
+        "title": "Dialogue — Our sports day",
+        "text": "Tom: Our sports day is on Friday.\nLan: Great! What sports do you like?\nTom: I like football and table tennis.\nLan: Do you like badminton?\nTom: No, I don't. It's difficult for me.\nLan: I play badminton in the team.\nTom: Good luck, Lan!"
+      },
+      {
+        "id": "anh4-u9-p3-au1",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "Great! What sports do you like?",
+        "options": [
+          "What time do you get up?",
+          "I get up at six. And you?",
+          "Great! What sports do you like?",
+          "I get up at five thirty."
+        ],
+        "correct": 2,
+        "explanation": "Câu vừa nghe: “Great! What sports do you like?”."
+      },
+      {
+        "id": "anh4-u9-p3-au3",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "Do you like badminton?",
+        "options": [
+          "Do you like badminton?",
+          "I get up at five thirty.",
+          "That's early! What time do you go to bed?",
+          "I go to bed at nine o'clock."
+        ],
+        "correct": 0,
+        "explanation": "Câu vừa nghe: “Do you like badminton?”."
+      },
+      {
+        "id": "anh4-u9-p3-au5",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "I play badminton in the team.",
+        "options": [
+          "I go to bed at nine o'clock.",
+          "What day is it today?",
+          "I play badminton in the team.",
+          "It's Wednesday."
+        ],
+        "correct": 2,
+        "explanation": "Câu vừa nghe: “I play badminton in the team.”."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh4-u9-p3-ex1",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "Great! I have a present for you.",
+          "Thank you! Would you like some juice?",
+          "Great! What sports do you like?",
+          "Yes, please."
+        ],
+        "correct": 2,
+        "explanation": "Câu “Great! What sports do you like?” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh4-u9-p3-ex2",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "Thank you! Would you like some juice?",
+          "Yes, please.",
+          "Can you swim, Linda?",
+          "Do you like badminton?"
+        ],
+        "correct": 3,
+        "explanation": "Câu “Do you like badminton?” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh4-u9-p3-ex3",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "I play badminton in the team.",
+          "Yes, please.",
+          "Can you swim, Linda?",
+          "Yes, I can. I swim every Sunday."
+        ],
+        "correct": 0,
+        "explanation": "Câu “I play badminton in the team.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh4-u9-p3-ex4",
+        "type": "msq",
+        "question_text": "Chọn Đúng/Sai: câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "Our sports day is on Friday.",
+          "Good luck, Lan!",
+          "I like football and table tennis.",
+          "Where did you go on holiday, Nam?"
+        ],
+        "correct": [
+          0,
+          2
+        ],
+        "explanation": "Đúng: “Our sports day is on Friday.”, “I like football and table tennis.”. Hai câu còn lại thuộc Unit khác."
+      },
+      {
+        "id": "anh4-u9-p3-ex5",
+        "type": "sa",
+        "question_text": "Viết từ tiếng Anh có nghĩa là “bóng đá” (chữ cái đầu: f...):",
+        "correct": "football",
+        "explanation": "Đáp án: “football”."
+      }
+    ]
+  }
+}

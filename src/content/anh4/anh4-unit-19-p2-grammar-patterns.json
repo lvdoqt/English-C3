@@ -1,0 +1,175 @@
+{
+  "id": "anh4-unit-19-p2",
+  "name": "Part 2: Grammar & Sentence Patterns — The animal world",
+  "content": {
+    "theory": {
+      "title": "Mẫu câu & Ngữ pháp — Unit 19: The animal world",
+      "sections": [
+        {
+          "heading": "1. Mẫu câu & Ngữ pháp trọng tâm — Unit 19",
+          "content": "<div class='grid grid-cols-1 md:grid-cols-2 gap-4'><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200'>Lesson 1: What animal is it? – It&#x27;s a/an [animal].</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Hỏi và trả lời con vật nào.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>What animal is it? – It&#x27;s a giraffe.</em></p></div><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200'>Lesson 2: It can [verb]. / It can&#x27;t [verb].</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Nói con vật làm được hoặc không làm được gì.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>A monkey can climb trees, but it can&#x27;t swim.</em></p></div></div>"
+        },
+        {
+          "heading": "2. Câu ví dụ theo từ vựng",
+          "content": "<ul class='list-disc pl-6 space-y-2'><li>The elephant is very big. <span class='text-xs text-gray-500'>(Con voi rất to.)</span></li><li>The monkey eats a banana. <span class='text-xs text-gray-500'>(Con khỉ ăn một quả chuối.)</span></li><li>A crocodile lives in the river. <span class='text-xs text-gray-500'>(Cá sấu sống ở sông.)</span></li><li>The dolphin can jump high. <span class='text-xs text-gray-500'>(Cá heo có thể nhảy cao.)</span></li><li>The tiger is fast and strong. <span class='text-xs text-gray-500'>(Con hổ nhanh và khỏe.)</span></li><li>The giraffe has a long neck. <span class='text-xs text-gray-500'>(Hươu cao cổ có cái cổ dài.)</span></li></ul>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 4, Unit 19</strong> (The animal world). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Ghép câu & Điền từ",
+    "exercises_heading": "Bài tập Mẫu câu & Ngữ pháp",
+    "practice": [
+      {
+        "id": "anh4-u19-p2-m1",
+        "type": "matching",
+        "question": "Ghép câu tiếng Anh với tình huống sử dụng:",
+        "pairs": [
+          {
+            "left": "What animal is it? – It's a giraffe.",
+            "right": "Hỏi và trả lời con vật nào."
+          },
+          {
+            "left": "A monkey can climb trees, but it can't swim.",
+            "right": "Nói con vật làm được hoặc không làm được gì."
+          }
+        ],
+        "explanation": "Mỗi mẫu câu dùng trong một tình huống giao tiếp riêng."
+      },
+      {
+        "id": "anh4-u19-p2-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Chọn từ điền vào chỗ trống:",
+        "sentences": [
+          "The {0} has a long trunk.",
+          "The {0} loves bananas and climbing trees.",
+          "The {0} has a very long neck.",
+          "A {0} swims in the sea and jumps high."
+        ],
+        "blanks": [
+          "elephant",
+          "monkey",
+          "giraffe",
+          "dolphin"
+        ],
+        "explanation": "Đáp án: elephant, monkey, giraffe, dolphin."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh4-u19-p2-ex1",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “The ______ is very big.” (Con voi rất to.)",
+        "options": [
+          "elephant",
+          "cloudy",
+          "cold",
+          "umbrella"
+        ],
+        "correct": 0,
+        "explanation": "Câu hoàn chỉnh: The elephant is very big."
+      },
+      {
+        "id": "anh4-u19-p2-ex2",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “The ______ eats a banana.” (Con khỉ ăn một quả chuối.)",
+        "options": [
+          "cold",
+          "monkey",
+          "umbrella",
+          "bus stop"
+        ],
+        "correct": 1,
+        "explanation": "Câu hoàn chỉnh: The monkey eats a banana."
+      },
+      {
+        "id": "anh4-u19-p2-ex3",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “A ______ lives in the river.” (Cá sấu sống ở sông.)",
+        "options": [
+          "umbrella",
+          "bus stop",
+          "crocodile",
+          "bridge"
+        ],
+        "correct": 2,
+        "explanation": "Câu hoàn chỉnh: A crocodile lives in the river."
+      },
+      {
+        "id": "anh4-u19-p2-ex4",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “The ______ can jump high.” (Cá heo có thể nhảy cao.)",
+        "options": [
+          "bus stop",
+          "bridge",
+          "market",
+          "dolphin"
+        ],
+        "correct": 3,
+        "explanation": "Câu hoàn chỉnh: The dolphin can jump high."
+      },
+      {
+        "id": "anh4-u19-p2-ex5",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “The ______ is fast and strong.” (Con hổ nhanh và khỏe.)",
+        "options": [
+          "tiger",
+          "bridge",
+          "market",
+          "hospital"
+        ],
+        "correct": 0,
+        "explanation": "Câu hoàn chỉnh: The tiger is fast and strong."
+      },
+      {
+        "id": "anh4-u19-p2-ex6",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “The ______ has a long neck.” (Hươu cao cổ có cái cổ dài.)",
+        "options": [
+          "market",
+          "giraffe",
+          "hospital",
+          "traffic"
+        ],
+        "correct": 1,
+        "explanation": "Câu hoàn chỉnh: The giraffe has a long neck."
+      },
+      {
+        "id": "anh4-u19-p2-ex7",
+        "type": "mcq",
+        "question": "Câu “What animal is it? – It's a giraffe.” dùng khi nào?",
+        "options": [
+          "Hỏi và trả lời con vật nào.",
+          "Hỏi môn học yêu thích.",
+          "Hỏi và nói lý do thích một môn học.",
+          "Hỏi và trả lời về môn thể thao yêu thích."
+        ],
+        "correct": 0,
+        "explanation": "“What animal is it? – It's a/an [animal].”: Hỏi và trả lời con vật nào."
+      },
+      {
+        "id": "anh4-u19-p2-ex8",
+        "type": "mcq",
+        "question": "Câu “A monkey can climb trees, but it can't swim.” dùng khi nào?",
+        "options": [
+          "Hỏi và nói lý do thích một môn học.",
+          "Nói con vật làm được hoặc không làm được gì.",
+          "Hỏi và trả lời về môn thể thao yêu thích.",
+          "Hỏi bạn có thích một môn thể thao không."
+        ],
+        "correct": 1,
+        "explanation": "“It can [verb]. / It can't [verb].”: Nói con vật làm được hoặc không làm được gì."
+      },
+      {
+        "id": "anh4-u19-p2-ex9",
+        "type": "sa",
+        "question_text": "Điền một từ còn thiếu: “The ______ has a long trunk.”",
+        "correct": "elephant",
+        "explanation": "Đáp án đúng là “elephant”."
+      }
+    ]
+  }
+}

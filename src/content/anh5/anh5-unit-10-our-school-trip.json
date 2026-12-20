@@ -1,0 +1,77 @@
+{
+  "subject": "Tiếng Anh 5",
+  "subject_id": 51,
+  "lessons": [
+    {
+      "id": "anh5-unit-10-our-school-trip",
+      "name": "Unit 10: Our school trip",
+      "slug": "unit-10-our-school-trip",
+      "chapter": "Unit 10: Our school trip",
+      "chapter_id": "A5",
+      "lesson_id": 11,
+      "description": "Chuyến đi của trường — từ vựng, mẫu câu, nghe nói, đọc viết Tiếng Anh 5.",
+      "duration_minutes": 95,
+      "difficulty_level": "easy",
+      "is_published": true,
+      "has_sub_lessons": true,
+      "learning_objectives": [
+        "Ghi nhớ 6 từ vựng chủ đề Chuyến đi của trường.",
+        "Dùng được mẫu câu: “We went to the History Museum.”",
+        "Nghe hiểu và nói theo hội thoại ngắn.",
+        "Đọc đoạn văn ngắn và viết vài câu về chủ đề của Unit."
+      ],
+      "sub_lessons": [
+        {
+          "id": "anh5-unit-10-p1",
+          "name": "Part 1: Vocabulary & Phonics",
+          "slug": "p1-vocabulary-phonics",
+          "description": "Từ vựng chủ đề kèm Flashcard có đọc mẫu và luyện ngữ âm.",
+          "duration_minutes": 20,
+          "difficulty_level": "easy",
+          "order": 1,
+          "file": "anh5-unit-10-p1-vocabulary-phonics.json"
+        },
+        {
+          "id": "anh5-unit-10-p2",
+          "name": "Part 2: Grammar & Sentence Patterns",
+          "slug": "p2-grammar-patterns",
+          "description": "Hai mẫu câu trọng tâm và luyện tập ngữ pháp cơ bản.",
+          "duration_minutes": 20,
+          "difficulty_level": "easy",
+          "order": 2,
+          "file": "anh5-unit-10-p2-grammar-patterns.json"
+        },
+        {
+          "id": "anh5-unit-10-p3",
+          "name": "Part 3: Listening & Speaking",
+          "slug": "p3-listening-speaking",
+          "description": "Nghe hội thoại ngắn và luyện nói theo câu mẫu.",
+          "duration_minutes": 20,
+          "difficulty_level": "medium",
+          "order": 3,
+          "file": "anh5-unit-10-p3-listening-speaking.json"
+        },
+        {
+          "id": "anh5-unit-10-p4",
+          "name": "Part 4: Reading & Writing",
+          "slug": "p4-reading-writing",
+          "description": "Đọc đoạn ngắn, trả lời câu hỏi và viết đoạn văn ngắn.",
+          "duration_minutes": 25,
+          "difficulty_level": "medium",
+          "order": 4,
+          "file": "anh5-unit-10-p4-reading-writing.json"
+        },
+        {
+          "id": "anh5-unit-10-p5",
+          "name": "Part 5: Practice & Review",
+          "slug": "p5-practice-review",
+          "description": "Tổng ôn Unit và kiểm tra nhanh.",
+          "duration_minutes": 15,
+          "difficulty_level": "medium",
+          "order": 5,
+          "file": "anh5-unit-10-p5-practice-review.json"
+        }
+      ]
+    }
+  ]
+}

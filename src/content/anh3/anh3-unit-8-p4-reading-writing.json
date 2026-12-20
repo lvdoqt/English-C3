@@ -1,0 +1,87 @@
+{
+  "id": "anh3-unit-8-p4",
+  "name": "Part 4: Reading & Writing — My school things",
+  "content": {
+    "theory": {
+      "title": "Đọc & Viết — Unit 8: My school things",
+      "sections": [
+        {
+          "heading": "1. Reading — In my school bag",
+          "content": "<div class='bg-amber-50 dark:bg-amber-900/20 border-l-4 border-amber-500 p-5 rounded-xl whitespace-pre-line leading-relaxed'>Look at my school bag. It is red. It has two notebooks, one pen and three pencils. It has a ruler and a small rubber, too. I take my school bag to school every day.</div>"
+        },
+        {
+          "heading": "2. Đề bài (Task) — Luyện viết",
+          "content": "<p>Write about things in your school bag. Say what you have. Say how many. Say which thing you like best.</p><p class='mt-2 font-semibold'>Độ dài gợi ý: 20–40 words.</p>"
+        },
+        {
+          "heading": "3. Bài mẫu tham khảo (Model answer)",
+          "content": "<p class='italic'>I have a blue school bag. In my bag, I have two notebooks, a pen and a ruler. I have four pencils too. I like my new pencil case the best.</p>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 3, Unit 8</strong> (My school things). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Đọc bài và nghe đọc mẫu",
+    "exercises_heading": "Bài tập Đọc hiểu & Viết",
+    "practice": [
+      {
+        "id": "anh3-u8-p4-read1",
+        "type": "reading",
+        "title": "In my school bag",
+        "text": "Look at my school bag. It is red. It has two notebooks, one pen and three pencils. It has a ruler and a small rubber, too. I take my school bag to school every day."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh3-u8-p4-ex1",
+        "type": "reading",
+        "question": "Read the text and answer the questions.",
+        "passage": "Look at my school bag. It is red. It has two notebooks, one pen and three pencils. It has a ruler and a small rubber, too. I take my school bag to school every day.",
+        "questions": [
+          {
+            "question": "What colour is the school bag?",
+            "options": [
+              "Blue",
+              "Green",
+              "Yellow",
+              "Red"
+            ],
+            "correct": 3,
+            "explanation": "Cặp màu đỏ (red)."
+          },
+          {
+            "question": "How many pencils are in the bag?",
+            "options": [
+              "Three",
+              "One",
+              "Two",
+              "Four"
+            ],
+            "correct": 0,
+            "explanation": "Có three pencils."
+          },
+          {
+            "question": "When does the writer take the bag to school?",
+            "options": [
+              "On Sunday",
+              "Every day",
+              "At night",
+              "On holiday"
+            ],
+            "correct": 1,
+            "explanation": "Mỗi ngày (every day)."
+          }
+        ]
+      },
+      {
+        "id": "anh3-u8-p4-ex2",
+        "type": "essay",
+        "question": "Write about things in your school bag. Say what you have. Say how many. Say which thing you like best. (20–40 words)",
+        "answer_guide": "Bài mẫu: I have a blue school bag. In my bag, I have two notebooks, a pen and a ruler. I have four pencils too. I like my new pencil case the best.",
+        "explanation": "Tự đánh giá: đúng chủ đề, câu đủ chủ ngữ – động từ, dùng từ vựng của Unit, viết hoa đầu câu và có dấu chấm."
+      }
+    ]
+  }
+}

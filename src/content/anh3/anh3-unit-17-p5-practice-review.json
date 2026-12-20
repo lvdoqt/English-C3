@@ -1,0 +1,199 @@
+{
+  "id": "anh3-unit-17-p5",
+  "name": "Part 5: Practice & Review — Our toys",
+  "content": {
+    "theory": {
+      "title": "Ôn tập & Tự kiểm tra — Unit 17: Our toys",
+      "sections": [
+        {
+          "heading": "1. Tóm tắt Unit 17: Our toys",
+          "content": "<p class='font-bold'>Từ vựng:</p><ul class='list-disc pl-6 space-y-1'><li><strong>doll</strong> /dɒl/ — búp bê</li><li><strong>robot</strong> /ˈrəʊbɒt/ — người máy</li><li><strong>kite</strong> /kaɪt/ — con diều</li><li><strong>teddy bear</strong> /ˈtedi beə/ — gấu bông</li><li><strong>car</strong> /kɑː/ — ô tô đồ chơi</li><li><strong>ball</strong> /bɔːl/ — quả bóng</li></ul><p class='font-bold mt-3'>Mẫu câu:</p><ul class='list-disc pl-6 space-y-1'><li><strong>I have a [toy].</strong> → <em>I have a kite.</em> (Nói mình có món đồ chơi nào.)</li><li><strong>Do you have a [toy]? - Yes, I do. / No, I don&#x27;t.</strong> → <em>Do you have a robot? - Yes, I do.</em> (Hỏi bạn có đồ chơi nào không.)</li></ul>"
+        },
+        {
+          "heading": "2. Cách tự ôn tập hiệu quả",
+          "content": "<ol class='list-decimal pl-6 space-y-2'><li>Đọc to từ vựng và mẫu câu 2 lần, che nghĩa tiếng Việt để tự kiểm tra.</li><li>Lưu 3 từ khó vào Sổ từ SRS bằng nút ★ và ôn lại ngày hôm sau.</li><li>Nói 2–3 câu về chủ đề Unit với người thân.</li></ol>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 3, Unit 17</strong> (Our toys). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Ghép từ & Điền từ",
+    "exercises_heading": "Kiểm tra cuối Unit",
+    "practice": [
+      {
+        "id": "anh3-u17-p5-m1",
+        "type": "matching",
+        "question": "Ghép nhanh từ với nghĩa:",
+        "pairs": [
+          {
+            "left": "doll",
+            "right": "búp bê"
+          },
+          {
+            "left": "robot",
+            "right": "người máy"
+          },
+          {
+            "left": "kite",
+            "right": "con diều"
+          },
+          {
+            "left": "teddy bear",
+            "right": "gấu bông"
+          },
+          {
+            "left": "car",
+            "right": "ô tô đồ chơi"
+          },
+          {
+            "left": "ball",
+            "right": "quả bóng"
+          }
+        ],
+        "explanation": "Ôn lại các cặp ghép sai ở Part 1."
+      },
+      {
+        "id": "anh3-u17-p5-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Điền từ thích hợp:",
+        "sentences": [
+          "The {0} can walk and talk.",
+          "A {0} flies in the sky.",
+          "She hugs her {0} at night.",
+          "Let's kick the {0}!"
+        ],
+        "blanks": [
+          "robot",
+          "kite",
+          "teddy bear",
+          "ball"
+        ],
+        "explanation": "Đáp án: robot, kite, teddy bear, ball."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh3-u17-p5-ex1",
+        "type": "mcq",
+        "question": "Từ tiếng Anh nào có nghĩa là “búp bê”?",
+        "options": [
+          "nose",
+          "mouth",
+          "hobby",
+          "doll"
+        ],
+        "correct": 3,
+        "explanation": "“búp bê” là “doll”."
+      },
+      {
+        "id": "anh3-u17-p5-ex2",
+        "type": "mcq",
+        "question": "Từ “robot” có nghĩa là gì?",
+        "options": [
+          "người máy",
+          "bàn tay",
+          "con mắt",
+          "cái tai"
+        ],
+        "correct": 0,
+        "explanation": "robot: người máy."
+      },
+      {
+        "id": "anh3-u17-p5-ex3",
+        "type": "mcq",
+        "question": "Từ tiếng Anh nào có nghĩa là “con diều”?",
+        "options": [
+          "hobby",
+          "kite",
+          "swim",
+          "draw"
+        ],
+        "correct": 1,
+        "explanation": "“con diều” là “kite”."
+      },
+      {
+        "id": "anh3-u17-p5-ex4",
+        "type": "mcq",
+        "question": "Từ “teddy bear” có nghĩa là gì?",
+        "options": [
+          "cái tai",
+          "cái mũi",
+          "gấu bông",
+          "cái miệng"
+        ],
+        "correct": 2,
+        "explanation": "teddy bear: gấu bông."
+      },
+      {
+        "id": "anh3-u17-p5-ex5",
+        "type": "mcq",
+        "question": "Điền từ đúng: “He has a toy ______.”",
+        "options": [
+          "basketball",
+          "car",
+          "chess",
+          "skipping"
+        ],
+        "correct": 1,
+        "explanation": "Câu đầy đủ: He has a toy car."
+      },
+      {
+        "id": "anh3-u17-p5-ex6",
+        "type": "matching",
+        "question": "Nối từ với nghĩa đúng:",
+        "pairs": [
+          {
+            "left": "doll",
+            "right": "búp bê"
+          },
+          {
+            "left": "robot",
+            "right": "người máy"
+          },
+          {
+            "left": "kite",
+            "right": "con diều"
+          },
+          {
+            "left": "teddy bear",
+            "right": "gấu bông"
+          },
+          {
+            "left": "car",
+            "right": "ô tô đồ chơi"
+          }
+        ],
+        "explanation": "Ôn lại bảng từ vựng ở Part 1."
+      },
+      {
+        "id": "anh3-u17-p5-ex7",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Điền từ vào câu:",
+        "sentences": [
+          "The {0} can walk and talk.",
+          "A {0} flies in the sky.",
+          "She hugs her {0} at night.",
+          "Let's kick the {0}!"
+        ],
+        "blanks": [
+          "robot",
+          "kite",
+          "teddy bear",
+          "ball"
+        ],
+        "explanation": "Đáp án: robot, kite, teddy bear, ball."
+      },
+      {
+        "id": "anh3-u17-p5-ex8",
+        "type": "sa",
+        "question_text": "Viết từ tiếng Anh có nghĩa là “quả bóng” (chữ cái đầu: b...):",
+        "correct": "ball",
+        "explanation": "Đáp án: “ball”."
+      }
+    ]
+  }
+}

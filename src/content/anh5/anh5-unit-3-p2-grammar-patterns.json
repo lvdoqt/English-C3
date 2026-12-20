@@ -1,0 +1,175 @@
+{
+  "id": "anh5-unit-3-p2",
+  "name": "Part 2: Grammar & Sentence Patterns — My foreign friends",
+  "content": {
+    "theory": {
+      "title": "Mẫu câu & Ngữ pháp — Unit 3: My foreign friends",
+      "sections": [
+        {
+          "heading": "1. Mẫu câu & Ngữ pháp trọng tâm — Unit 3",
+          "content": "<div class='grid grid-cols-1 md:grid-cols-2 gap-4'><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200'>Lesson 1: What nationality is [name]? – He/She is [nationality].</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Hỏi và trả lời về quốc tịch.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>What nationality is Yuki? She is Japanese.</em></p></div><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200'>Lesson 2: What language does [name] speak? – He/She speaks [language].</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Hỏi về ngôn ngữ ai đó nói.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>He speaks English and French.</em></p></div></div>"
+        },
+        {
+          "heading": "2. Câu ví dụ theo từ vựng",
+          "content": "<ul class='list-disc pl-6 space-y-2'><li>What is your nationality? <span class='text-xs text-gray-500'>(Quốc tịch của bạn là gì?)</span></li><li>My pen friend is Japanese. <span class='text-xs text-gray-500'>(Bạn qua thư của tớ là người Nhật.)</span></li><li>Tom is Australian. <span class='text-xs text-gray-500'>(Tom là người Úc.)</span></li><li>She is friendly to everyone. <span class='text-xs text-gray-500'>(Cô ấy thân thiện với mọi người.)</span></li><li>Which language do you speak? <span class='text-xs text-gray-500'>(Bạn nói ngôn ngữ nào?)</span></li><li>Which country is he from? <span class='text-xs text-gray-500'>(Cậu ấy đến từ nước nào?)</span></li></ul>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 5, Unit 3</strong> (My foreign friends). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Ghép câu & Điền từ",
+    "exercises_heading": "Bài tập Mẫu câu & Ngữ pháp",
+    "practice": [
+      {
+        "id": "anh5-u3-p2-m1",
+        "type": "matching",
+        "question": "Ghép câu tiếng Anh với tình huống sử dụng:",
+        "pairs": [
+          {
+            "left": "What nationality is Yuki? She is Japanese.",
+            "right": "Hỏi và trả lời về quốc tịch."
+          },
+          {
+            "left": "He speaks English and French.",
+            "right": "Hỏi về ngôn ngữ ai đó nói."
+          }
+        ],
+        "explanation": "Mỗi mẫu câu dùng trong một tình huống giao tiếp riêng."
+      },
+      {
+        "id": "anh5-u3-p2-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Chọn từ điền vào chỗ trống:",
+        "sentences": [
+          "Which {0} does your teacher speak?",
+          "My new classmate is very {0} and always smiles.",
+          "Her {0} is Australian.",
+          "Viet Nam is a beautiful {0} in Asia."
+        ],
+        "blanks": [
+          "language",
+          "friendly",
+          "nationality",
+          "country"
+        ],
+        "explanation": "Đáp án: language, friendly, nationality, country."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh5-u3-p2-ex1",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “What is your ______?” (Quốc tịch của bạn là gì?)",
+        "options": [
+          "nationality",
+          "next to",
+          "painting",
+          "drama club"
+        ],
+        "correct": 0,
+        "explanation": "Câu hoàn chỉnh: What is your nationality?"
+      },
+      {
+        "id": "anh5-u3-p2-ex2",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “My pen friend is ______.” (Bạn qua thư của tớ là người Nhật.)",
+        "options": [
+          "painting",
+          "Japanese",
+          "drama club",
+          "sports festival"
+        ],
+        "correct": 1,
+        "explanation": "Câu hoàn chỉnh: My pen friend is Japanese."
+      },
+      {
+        "id": "anh5-u3-p2-ex3",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “Tom is ______.” (Tom là người Úc.)",
+        "options": [
+          "drama club",
+          "sports festival",
+          "Australian",
+          "join"
+        ],
+        "correct": 2,
+        "explanation": "Câu hoàn chỉnh: Tom is Australian."
+      },
+      {
+        "id": "anh5-u3-p2-ex4",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “She is ______ to everyone.” (Cô ấy thân thiện với mọi người.)",
+        "options": [
+          "sports festival",
+          "join",
+          "enjoy",
+          "friendly"
+        ],
+        "correct": 3,
+        "explanation": "Câu hoàn chỉnh: She is friendly to everyone."
+      },
+      {
+        "id": "anh5-u3-p2-ex5",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “Which ______ do you speak?” (Bạn nói ngôn ngữ nào?)",
+        "options": [
+          "language",
+          "join",
+          "enjoy",
+          "practise"
+        ],
+        "correct": 0,
+        "explanation": "Câu hoàn chỉnh: Which language do you speak?"
+      },
+      {
+        "id": "anh5-u3-p2-ex6",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “Which ______ is he from?” (Cậu ấy đến từ nước nào?)",
+        "options": [
+          "enjoy",
+          "country",
+          "practise",
+          "whiteboard"
+        ],
+        "correct": 1,
+        "explanation": "Câu hoàn chỉnh: Which country is he from?"
+      },
+      {
+        "id": "anh5-u3-p2-ex7",
+        "type": "mcq",
+        "question": "Câu “What nationality is Yuki? She is Japanese.” dùng khi nào?",
+        "options": [
+          "Hỏi và trả lời về quốc tịch.",
+          "Hỏi bạn đến từ đâu.",
+          "Hỏi và trả lời nơi bạn sống.",
+          "Hỏi và miêu tả nơi ở."
+        ],
+        "correct": 0,
+        "explanation": "“What nationality is [name]? – He/She is [nationality].”: Hỏi và trả lời về quốc tịch."
+      },
+      {
+        "id": "anh5-u3-p2-ex8",
+        "type": "mcq",
+        "question": "Câu “He speaks English and French.” dùng khi nào?",
+        "options": [
+          "Hỏi và trả lời nơi bạn sống.",
+          "Hỏi về ngôn ngữ ai đó nói.",
+          "Hỏi và miêu tả nơi ở.",
+          "Hỏi và trả lời về quốc tịch."
+        ],
+        "correct": 1,
+        "explanation": "“What language does [name] speak? – He/She speaks [language].”: Hỏi về ngôn ngữ ai đó nói."
+      },
+      {
+        "id": "anh5-u3-p2-ex9",
+        "type": "sa",
+        "question_text": "Điền một từ còn thiếu: “Which ______ does your teacher speak?”",
+        "correct": "language",
+        "explanation": "Đáp án đúng là “language”."
+      }
+    ]
+  }
+}

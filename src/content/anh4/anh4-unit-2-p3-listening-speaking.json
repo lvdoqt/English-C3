@@ -1,0 +1,139 @@
+{
+  "id": "anh4-unit-2-p3",
+  "name": "Part 3: Listening & Speaking — Time and daily routines",
+  "content": {
+    "theory": {
+      "title": "Nghe & Nói — Unit 2: Time and daily routines",
+      "sections": [
+        {
+          "heading": "1. Dialogue — Hội thoại Unit 2",
+          "content": "<div class='bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl p-5 space-y-2'><p><strong class='text-sky-700 dark:text-sky-300'>Nam:</strong> What time is it, Mai?</p><p><strong class='text-sky-700 dark:text-sky-300'>Mai:</strong> It&#x27;s seven o&#x27;clock.</p><p><strong class='text-sky-700 dark:text-sky-300'>Nam:</strong> Oh! I go to school at seven fifteen.</p><p><strong class='text-sky-700 dark:text-sky-300'>Mai:</strong> What time do you get up?</p><p><strong class='text-sky-700 dark:text-sky-300'>Nam:</strong> I get up at six. And you?</p><p><strong class='text-sky-700 dark:text-sky-300'>Mai:</strong> I get up at five thirty.</p><p><strong class='text-sky-700 dark:text-sky-300'>Nam:</strong> That&#x27;s early! What time do you go to bed?</p><p><strong class='text-sky-700 dark:text-sky-300'>Mai:</strong> I go to bed at nine o&#x27;clock.</p></div>"
+        },
+        {
+          "heading": "2. Model Sentences — Câu mẫu luyện nói",
+          "content": "<ul class='list-disc pl-6 space-y-2 font-medium'><li>What time is it? – It&#x27;s seven fifteen.</li><li>What time do you get up? – I get up at six.</li><li>I get up at six o&#x27;clock.</li><li>We have breakfast at seven.</li><li>I go to school by bike.</li></ul>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 4, Unit 2</strong> (Time and daily routines). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Nghe hội thoại & Chọn câu",
+    "exercises_heading": "Bài tập Nghe & Nói",
+    "practice": [
+      {
+        "id": "anh4-u2-p3-read1",
+        "type": "reading",
+        "title": "Dialogue — Time and daily routines",
+        "text": "Nam: What time is it, Mai?\nMai: It's seven o'clock.\nNam: Oh! I go to school at seven fifteen.\nMai: What time do you get up?\nNam: I get up at six. And you?\nMai: I get up at five thirty.\nNam: That's early! What time do you go to bed?\nMai: I go to bed at nine o'clock."
+      },
+      {
+        "id": "anh4-u2-p3-au1",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "It's seven o'clock.",
+        "options": [
+          "Sure. Here you are!",
+          "Is there a library in your school?",
+          "Yes, there is. It's big and bright.",
+          "It's seven o'clock."
+        ],
+        "correct": 3,
+        "explanation": "Câu vừa nghe: “It's seven o'clock.”."
+      },
+      {
+        "id": "anh4-u2-p3-au3",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "What time do you get up?",
+        "options": [
+          "Yes, there is. It's big and bright.",
+          "What time do you get up?",
+          "Is there a gym?",
+          "No, there isn't. But there is a big playground."
+        ],
+        "correct": 1,
+        "explanation": "Câu vừa nghe: “What time do you get up?”."
+      },
+      {
+        "id": "anh4-u2-p3-au5",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "I get up at five thirty.",
+        "options": [
+          "No, there isn't. But there is a big playground.",
+          "What do you do there?",
+          "We play football and skip rope.",
+          "I get up at five thirty."
+        ],
+        "correct": 3,
+        "explanation": "Câu vừa nghe: “I get up at five thirty.”."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh4-u2-p3-ex1",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "Is there a gym?",
+          "No, there isn't. But there is a big playground.",
+          "What do you do there?",
+          "It's seven o'clock."
+        ],
+        "correct": 3,
+        "explanation": "Câu “It's seven o'clock.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh4-u2-p3-ex2",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "What time do you get up?",
+          "No, there isn't. But there is a big playground.",
+          "What do you do there?",
+          "We play football and skip rope."
+        ],
+        "correct": 0,
+        "explanation": "Câu “What time do you get up?” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh4-u2-p3-ex3",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "What do you do there?",
+          "I get up at five thirty.",
+          "We play football and skip rope.",
+          "Your school sounds great!"
+        ],
+        "correct": 1,
+        "explanation": "Câu “I get up at five thirty.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh4-u2-p3-ex4",
+        "type": "msq",
+        "question_text": "Chọn Đúng/Sai: câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "What time is it, Mai?",
+          "When do you have music?",
+          "Oh! I go to school at seven fifteen.",
+          "I have it on Thursday."
+        ],
+        "correct": [
+          0,
+          2
+        ],
+        "explanation": "Đúng: “What time is it, Mai?”, “Oh! I go to school at seven fifteen.”. Hai câu còn lại thuộc Unit khác."
+      },
+      {
+        "id": "anh4-u2-p3-ex5",
+        "type": "sa",
+        "question_text": "Viết từ tiếng Anh có nghĩa là “thức dậy” (chữ cái đầu: g...):",
+        "correct": "get up",
+        "explanation": "Đáp án: “get up”."
+      }
+    ]
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "id": "anh5-unit-3-p3",
+  "name": "Part 3: Listening & Speaking — My foreign friends",
+  "content": {
+    "theory": {
+      "title": "Nghe & Nói — Unit 3: My foreign friends",
+      "sections": [
+        {
+          "heading": "1. Dialogue — Hội thoại Unit 3",
+          "content": "<div class='bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl p-5 space-y-2'><p><strong class='text-sky-700 dark:text-sky-300'>Hoa:</strong> Look at this photo. This is my new friend.</p><p><strong class='text-sky-700 dark:text-sky-300'>Peter:</strong> What&#x27;s her name?</p><p><strong class='text-sky-700 dark:text-sky-300'>Hoa:</strong> Her name is Yuki.</p><p><strong class='text-sky-700 dark:text-sky-300'>Peter:</strong> What nationality is she?</p><p><strong class='text-sky-700 dark:text-sky-300'>Hoa:</strong> She is Japanese. She is very friendly.</p><p><strong class='text-sky-700 dark:text-sky-300'>Peter:</strong> What language does she speak?</p><p><strong class='text-sky-700 dark:text-sky-300'>Hoa:</strong> She speaks Japanese and a little English.</p></div>"
+        },
+        {
+          "heading": "2. Model Sentences — Câu mẫu luyện nói",
+          "content": "<ul class='list-disc pl-6 space-y-2 font-medium'><li>What nationality is Yuki? She is Japanese.</li><li>He speaks English and French.</li><li>What is your nationality?</li><li>My pen friend is Japanese.</li><li>Tom is Australian.</li></ul>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 5, Unit 3</strong> (My foreign friends). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Nghe hội thoại & Chọn câu",
+    "exercises_heading": "Bài tập Nghe & Nói",
+    "practice": [
+      {
+        "id": "anh5-u3-p3-read1",
+        "type": "reading",
+        "title": "Dialogue — My foreign friends",
+        "text": "Hoa: Look at this photo. This is my new friend.\nPeter: What's her name?\nHoa: Her name is Yuki.\nPeter: What nationality is she?\nHoa: She is Japanese. She is very friendly.\nPeter: What language does she speak?\nHoa: She speaks Japanese and a little English."
+      },
+      {
+        "id": "anh5-u3-p3-au1",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "What's her name?",
+        "options": [
+          "What's her name?",
+          "It's on the ceiling above the teacher's desk.",
+          "And where are the books?",
+          "They're in the bookcase behind the door."
+        ],
+        "correct": 0,
+        "explanation": "Câu vừa nghe: “What's her name?”."
+      },
+      {
+        "id": "anh5-u3-p3-au3",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "What nationality is she?",
+        "options": [
+          "They're in the bookcase behind the door.",
+          "The weather is lovely today.",
+          "What nationality is she?",
+          "Yes! Can we go to the park?"
+        ],
+        "correct": 2,
+        "explanation": "Câu vừa nghe: “What nationality is she?”."
+      },
+      {
+        "id": "anh5-u3-p3-au5",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "What language does she speak?",
+        "options": [
+          "What language does she speak?",
+          "Yes! Can we go to the park?",
+          "Sure. What do you want to do?",
+          "I want to fly my kite."
+        ],
+        "correct": 0,
+        "explanation": "Câu vừa nghe: “What language does she speak?”."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh5-u3-p3-ex1",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "What's her name?",
+          "Sure. What do you want to do?",
+          "I want to fly my kite.",
+          "Look! What are those children doing?"
+        ],
+        "correct": 0,
+        "explanation": "Câu “What's her name?” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh5-u3-p3-ex2",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "I want to fly my kite.",
+          "What nationality is she?",
+          "Look! What are those children doing?",
+          "They are skating on the path."
+        ],
+        "correct": 1,
+        "explanation": "Câu “What nationality is she?” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh5-u3-p3-ex3",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "Look! What are those children doing?",
+          "They are skating on the path.",
+          "What language does she speak?",
+          "Let's join them after that."
+        ],
+        "correct": 2,
+        "explanation": "Câu “What language does she speak?” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh5-u3-p3-ex4",
+        "type": "msq",
+        "question_text": "Chọn Đúng/Sai: câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "Look at this photo. This is my new friend.",
+          "Yes, it was exciting, but I was tired.",
+          "Her name is Yuki.",
+          "What do you do with your family at the weekend?"
+        ],
+        "correct": [
+          0,
+          2
+        ],
+        "explanation": "Đúng: “Look at this photo. This is my new friend.”, “Her name is Yuki.”. Hai câu còn lại thuộc Unit khác."
+      },
+      {
+        "id": "anh5-u3-p3-ex5",
+        "type": "sa",
+        "question_text": "Viết từ tiếng Anh có nghĩa là “quốc tịch” (chữ cái đầu: n...):",
+        "correct": "nationality",
+        "explanation": "Đáp án: “nationality”."
+      }
+    ]
+  }
+}

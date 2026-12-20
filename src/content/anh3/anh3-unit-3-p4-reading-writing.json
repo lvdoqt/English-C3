@@ -1,0 +1,87 @@
+{
+  "id": "anh3-unit-3-p4",
+  "name": "Part 4: Reading & Writing — Our friends",
+  "content": {
+    "theory": {
+      "title": "Đọc & Viết — Unit 3: Our friends",
+      "sections": [
+        {
+          "heading": "1. Reading — My best friends",
+          "content": "<div class='bg-amber-50 dark:bg-amber-900/20 border-l-4 border-amber-500 p-5 rounded-xl whitespace-pre-line leading-relaxed'>I have two good friends. This is Mai. She is a girl and she is nine years old. That is Nam. He is a boy and he is eight. We play together in the school yard every day.</div>"
+        },
+        {
+          "heading": "2. Đề bài (Task) — Luyện viết",
+          "content": "<p>Write about your friend. Say who this is. Say if he or she is a boy or a girl. Say how old your friend is.</p><p class='mt-2 font-semibold'>Độ dài gợi ý: 20–40 words.</p>"
+        },
+        {
+          "heading": "3. Bài mẫu tham khảo (Model answer)",
+          "content": "<p class='italic'>This is my friend Linh. She is a girl. She is eight years old. She is kind and funny. We sit together in class. I like Linh very much.</p>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 3, Unit 3</strong> (Our friends). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Đọc bài và nghe đọc mẫu",
+    "exercises_heading": "Bài tập Đọc hiểu & Viết",
+    "practice": [
+      {
+        "id": "anh3-u3-p4-read1",
+        "type": "reading",
+        "title": "My best friends",
+        "text": "I have two good friends. This is Mai. She is a girl and she is nine years old. That is Nam. He is a boy and he is eight. We play together in the school yard every day."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh3-u3-p4-ex1",
+        "type": "reading",
+        "question": "Read the text and answer the questions.",
+        "passage": "I have two good friends. This is Mai. She is a girl and she is nine years old. That is Nam. He is a boy and he is eight. We play together in the school yard every day.",
+        "questions": [
+          {
+            "question": "How old is Mai?",
+            "options": [
+              "Seven",
+              "Eight",
+              "Ten",
+              "Nine"
+            ],
+            "correct": 3,
+            "explanation": "Mai is nine years old."
+          },
+          {
+            "question": "Who is Nam?",
+            "options": [
+              "A girl",
+              "A teacher",
+              "A boy",
+              "A dog"
+            ],
+            "correct": 2,
+            "explanation": "Nam is a boy."
+          },
+          {
+            "question": "Where do they play?",
+            "options": [
+              "At home",
+              "In the school yard",
+              "In the zoo",
+              "In a shop"
+            ],
+            "correct": 1,
+            "explanation": "They play in the school yard."
+          }
+        ]
+      },
+      {
+        "id": "anh3-u3-p4-ex2",
+        "type": "essay",
+        "question": "Write about your friend. Say who this is. Say if he or she is a boy or a girl. Say how old your friend is. (20–40 words)",
+        "answer_guide": "Bài mẫu: This is my friend Linh. She is a girl. She is eight years old. She is kind and funny. We sit together in class. I like Linh very much.",
+        "explanation": "Tự đánh giá: đúng chủ đề, câu đủ chủ ngữ – động từ, dùng từ vựng của Unit, viết hoa đầu câu và có dấu chấm."
+      }
+    ]
+  }
+}

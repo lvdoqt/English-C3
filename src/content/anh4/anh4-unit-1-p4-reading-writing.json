@@ -1,0 +1,87 @@
+{
+  "id": "anh4-unit-1-p4",
+  "name": "Part 4: Reading & Writing — My friends",
+  "content": {
+    "theory": {
+      "title": "Đọc & Viết — Unit 1: My friends",
+      "sections": [
+        {
+          "heading": "1. Reading — My new classmate",
+          "content": "<div class='bg-amber-50 dark:bg-amber-900/20 border-l-4 border-amber-500 p-5 rounded-xl whitespace-pre-line leading-relaxed'>Today we have a new classmate. Her name is Kim and she is from Singapore. She is kind and funny. She likes reading books and playing badminton. At break time, we play together in the yard. I think Kim will be a good friend.</div>"
+        },
+        {
+          "heading": "2. Đề bài (Task) — Luyện viết",
+          "content": "<p>Write about your best friend. Say his or her name, nationality and what he or she is like.</p><p class='mt-2 font-semibold'>Độ dài gợi ý: 25–50 words.</p>"
+        },
+        {
+          "heading": "3. Bài mẫu tham khảo (Model answer)",
+          "content": "<p class='italic'>My best friend is Linh. She is Vietnamese and she is ten years old. She is kind and funny. She is in my class. We like playing badminton together. I love my friend very much.</p>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 4, Unit 1</strong> (My friends). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Đọc bài và nghe đọc mẫu",
+    "exercises_heading": "Bài tập Đọc hiểu & Viết",
+    "practice": [
+      {
+        "id": "anh4-u1-p4-read1",
+        "type": "reading",
+        "title": "My new classmate",
+        "text": "Today we have a new classmate. Her name is Kim and she is from Singapore. She is kind and funny. She likes reading books and playing badminton. At break time, we play together in the yard. I think Kim will be a good friend."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh4-u1-p4-ex1",
+        "type": "reading",
+        "question": "Read the text and answer the questions.",
+        "passage": "Today we have a new classmate. Her name is Kim and she is from Singapore. She is kind and funny. She likes reading books and playing badminton. At break time, we play together in the yard. I think Kim will be a good friend.",
+        "questions": [
+          {
+            "question": "Where is Kim from?",
+            "options": [
+              "Viet Nam",
+              "Singapore",
+              "Australia",
+              "Japan"
+            ],
+            "correct": 1,
+            "explanation": "Bài viết nói Kim đến từ Singapore."
+          },
+          {
+            "question": "What is Kim like?",
+            "options": [
+              "Shy and quiet",
+              "Tall and strong",
+              "Kind and funny",
+              "Old and angry"
+            ],
+            "correct": 2,
+            "explanation": "Kim tốt bụng và vui tính (kind and funny)."
+          },
+          {
+            "question": "What do they do at break time?",
+            "options": [
+              "Read books",
+              "Play together",
+              "Sleep",
+              "Cook"
+            ],
+            "correct": 1,
+            "explanation": "Giờ ra chơi các bạn chơi cùng nhau."
+          }
+        ]
+      },
+      {
+        "id": "anh4-u1-p4-ex2",
+        "type": "essay",
+        "question": "Write about your best friend. Say his or her name, nationality and what he or she is like. (25–50 words)",
+        "answer_guide": "Bài mẫu: My best friend is Linh. She is Vietnamese and she is ten years old. She is kind and funny. She is in my class. We like playing badminton together. I love my friend very much.",
+        "explanation": "Tự đánh giá: đúng chủ đề, câu đủ chủ ngữ – động từ, dùng từ vựng của Unit, viết hoa đầu câu và có dấu chấm."
+      }
+    ]
+  }
+}

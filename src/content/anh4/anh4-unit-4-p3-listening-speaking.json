@@ -1,0 +1,139 @@
+{
+  "id": "anh4-unit-4-p3",
+  "name": "Part 3: Listening & Speaking — My birthday party",
+  "content": {
+    "theory": {
+      "title": "Nghe & Nói — Unit 4: My birthday party",
+      "sections": [
+        {
+          "heading": "1. Dialogue — Hội thoại Unit 4",
+          "content": "<div class='bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl p-5 space-y-2'><p><strong class='text-sky-700 dark:text-sky-300'>Mai:</strong> When&#x27;s your birthday, Tom?</p><p><strong class='text-sky-700 dark:text-sky-300'>Tom:</strong> It&#x27;s on the tenth of October.</p><p><strong class='text-sky-700 dark:text-sky-300'>Mai:</strong> Mine is on the third of March.</p><p><strong class='text-sky-700 dark:text-sky-300'>Tom:</strong> Come to my party! I have a big cake.</p><p><strong class='text-sky-700 dark:text-sky-300'>Mai:</strong> Great! I have a present for you.</p><p><strong class='text-sky-700 dark:text-sky-300'>Tom:</strong> Thank you! Would you like some juice?</p><p><strong class='text-sky-700 dark:text-sky-300'>Mai:</strong> Yes, please.</p></div>"
+        },
+        {
+          "heading": "2. Model Sentences — Câu mẫu luyện nói",
+          "content": "<ul class='list-disc pl-6 space-y-2 font-medium'><li>When&#x27;s your birthday? – It&#x27;s on the fifth of March.</li><li>Would you like some cake? – Yes, please.</li><li>My birthday is in May.</li><li>It is cold in January.</li><li>Her birthday is in March.</li></ul>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 4, Unit 4</strong> (My birthday party). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Nghe hội thoại & Chọn câu",
+    "exercises_heading": "Bài tập Nghe & Nói",
+    "practice": [
+      {
+        "id": "anh4-u4-p3-read1",
+        "type": "reading",
+        "title": "Dialogue — My birthday party",
+        "text": "Mai: When's your birthday, Tom?\nTom: It's on the tenth of October.\nMai: Mine is on the third of March.\nTom: Come to my party! I have a big cake.\nMai: Great! I have a present for you.\nTom: Thank you! Would you like some juice?\nMai: Yes, please."
+      },
+      {
+        "id": "anh4-u4-p3-au1",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "It's on the tenth of October.",
+        "options": [
+          "Yes, I did. Look at this photo!",
+          "It's on the tenth of October.",
+          "Wow! It's beautiful.",
+          "Is this your house, Nam?"
+        ],
+        "correct": 1,
+        "explanation": "Câu vừa nghe: “It's on the tenth of October.”."
+      },
+      {
+        "id": "anh4-u4-p3-au3",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "Come to my party! I have a big cake.",
+        "options": [
+          "Is this your house, Nam?",
+          "Yes. It's small, but nice.",
+          "Where's your bedroom?",
+          "Come to my party! I have a big cake."
+        ],
+        "correct": 3,
+        "explanation": "Câu vừa nghe: “Come to my party! I have a big cake.”."
+      },
+      {
+        "id": "anh4-u4-p3-au5",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "Thank you! Would you like some juice?",
+        "options": [
+          "Where's your bedroom?",
+          "Thank you! Would you like some juice?",
+          "It's upstairs, next to the bathroom.",
+          "Where's your mum?"
+        ],
+        "correct": 1,
+        "explanation": "Câu vừa nghe: “Thank you! Would you like some juice?”."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh4-u4-p3-ex1",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "She's in the kitchen.",
+          "It's on the tenth of October.",
+          "Is there a garden?",
+          "Yes, there is. It's behind the house."
+        ],
+        "correct": 1,
+        "explanation": "Câu “It's on the tenth of October.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh4-u4-p3-ex2",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "Is there a garden?",
+          "Yes, there is. It's behind the house.",
+          "Come to my party! I have a big cake.",
+          "What does your father do, Mai?"
+        ],
+        "correct": 2,
+        "explanation": "Câu “Come to my party! I have a big cake.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh4-u4-p3-ex3",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "Yes, there is. It's behind the house.",
+          "What does your father do, Mai?",
+          "He is a driver.",
+          "Thank you! Would you like some juice?"
+        ],
+        "correct": 3,
+        "explanation": "Câu “Thank you! Would you like some juice?” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh4-u4-p3-ex4",
+        "type": "msq",
+        "question_text": "Chọn Đúng/Sai: câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "When's your birthday, Tom?",
+          "He looks friendly!",
+          "Mine is on the third of March.",
+          "What do you do after school, Hoa?"
+        ],
+        "correct": [
+          0,
+          2
+        ],
+        "explanation": "Đúng: “When's your birthday, Tom?”, “Mine is on the third of March.”. Hai câu còn lại thuộc Unit khác."
+      },
+      {
+        "id": "anh4-u4-p3-ex5",
+        "type": "sa",
+        "question_text": "Viết từ tiếng Anh có nghĩa là “sinh nhật” (chữ cái đầu: b...):",
+        "correct": "birthday",
+        "explanation": "Đáp án: “birthday”."
+      }
+    ]
+  }
+}

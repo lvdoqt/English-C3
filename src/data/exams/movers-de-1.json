@@ -1,0 +1,241 @@
+{
+  "id": "movers-de-1",
+  "title": "Đề luyện tập chuẩn Cambridge A1 Movers — Đề số 1",
+  "subtitle": "Tiểu học Lớp 3–4 (25 câu · 35 phút)",
+  "category": "primary",
+  "grade": 4,
+  "durationMinutes": 35,
+  "description": "Đề tự biên soạn theo định dạng A1 Movers dành cho học sinh lớp 3–4: Từ vựng chủ đề, Ngữ âm, Ngữ pháp (can, hiện tại đơn, vị trí, giờ giấc), Giao tiếp và Đọc hiểu.",
+  "questions": [
+    {
+      "id": "mv-q1",
+      "skill": "Từ vựng",
+      "question": "You go to this place at school to read books.",
+      "options": ["playground", "library", "gym", "kitchen"],
+      "correct": 1,
+      "explanation": "'library' (thư viện) là nơi đọc sách ở trường.",
+      "reviewHref": "lessons/tieng-anh-3/anh3-unit-6-our-school"
+    },
+    {
+      "id": "mv-q2",
+      "skill": "Từ vựng",
+      "question": "My uncle drives a big bus. He is a ___.",
+      "options": ["nurse", "doctor", "driver", "farmer"],
+      "correct": 2,
+      "explanation": "Người lái xe buýt là 'driver' (tài xế).",
+      "reviewHref": "lessons/tieng-anh-3/anh3-unit-12-jobs"
+    },
+    {
+      "id": "mv-q3",
+      "skill": "Từ vựng",
+      "question": "I wear a coat and a scarf when the weather is ___.",
+      "options": ["sunny", "hot", "warm", "cold"],
+      "correct": 3,
+      "explanation": "Ta mặc áo khoác và khăn quàng khi trời lạnh ('cold').",
+      "reviewHref": "lessons/tieng-anh-4/anh4-unit-16-weather"
+    },
+    {
+      "id": "mv-q4",
+      "skill": "Từ vựng",
+      "question": "Which day comes between Tuesday and Thursday?",
+      "options": ["Monday", "Wednesday", "Friday", "Sunday"],
+      "correct": 1,
+      "explanation": "Thứ Tư (Wednesday) nằm giữa thứ Ba (Tuesday) và thứ Năm (Thursday).",
+      "reviewHref": "lessons/tieng-anh-4/anh4-unit-3-my-week"
+    },
+    {
+      "id": "mv-q5",
+      "skill": "Từ vựng",
+      "question": "A ___ has a very long neck and eats leaves from tall trees.",
+      "options": ["giraffe", "lion", "penguin", "frog"],
+      "correct": 0,
+      "explanation": "'giraffe' (hươu cao cổ) có cổ rất dài.",
+      "reviewHref": "lessons/tieng-anh-4/anh4-unit-19-the-animal-world"
+    },
+    {
+      "id": "mv-q6",
+      "skill": "Từ vựng",
+      "question": "In the morning, I get up, brush my teeth, and ___ breakfast.",
+      "options": ["do", "play", "have", "listen"],
+      "correct": 2,
+      "explanation": "Cụm từ cố định: 'have breakfast' = ăn sáng.",
+      "reviewHref": "lessons/tieng-anh-4/anh4-unit-2-time-and-daily-routines"
+    },
+    {
+      "id": "mv-q7",
+      "skill": "Từ vựng",
+      "question": "People buy clothes, toys, and food at the ___.",
+      "options": ["shopping centre", "mountain", "river", "zoo"],
+      "correct": 0,
+      "explanation": "'shopping centre' (trung tâm mua sắm) là nơi bán quần áo, đồ chơi, thực phẩm.",
+      "reviewHref": "lessons/tieng-anh-4/anh4-unit-18-at-the-shopping-centre"
+    },
+    {
+      "id": "mv-q8",
+      "skill": "Ngữ âm",
+      "question": "Which word has the same starting sound as 'school'?",
+      "options": ["chair", "skirt", "shop", "fish"],
+      "correct": 1,
+      "explanation": "'school' /skuːl/ và 'skirt' /skɜːt/ đều bắt đầu bằng cụm âm /sk/.",
+      "reviewHref": "lessons/tieng-anh-3/anh3-unit-8-my-school-things"
+    },
+    {
+      "id": "mv-q9",
+      "skill": "Ngữ âm",
+      "question": "Choose the word whose underlined part is pronounced differently: [s]ea, [s]un, [s]hop, [s]ing.",
+      "options": ["sea", "sun", "shop", "sing"],
+      "correct": 2,
+      "explanation": "'shop' bắt đầu bằng âm /ʃ/, ba từ còn lại bắt đầu bằng âm /s/.",
+      "reviewHref": "lessons/tieng-anh-4/anh4-unit-18-at-the-shopping-centre"
+    },
+    {
+      "id": "mv-q10",
+      "skill": "Ngữ pháp",
+      "question": "What time is it? — It's ___ (7:30).",
+      "options": ["seven o'clock", "seven thirty", "half past eight", "thirty seven"],
+      "correct": 1,
+      "explanation": "7:30 đọc là 'seven thirty' (hoặc 'half past seven').",
+      "reviewHref": "lessons/tieng-anh-4/anh4-unit-2-time-and-daily-routines"
+    },
+    {
+      "id": "mv-q11",
+      "skill": "Ngữ pháp",
+      "question": "Can you ride a bike? — Yes, I ___.",
+      "options": ["can", "can't", "do", "am"],
+      "correct": 0,
+      "explanation": "Câu hỏi với 'Can you...?' trả lời khẳng định bằng 'Yes, I can.'",
+      "reviewHref": "lessons/tieng-anh-4/anh4-unit-5-things-we-can-do"
+    },
+    {
+      "id": "mv-q12",
+      "skill": "Ngữ pháp",
+      "question": "She ___ Maths on Mondays and Fridays.",
+      "options": ["have", "has", "having", "is have"],
+      "correct": 1,
+      "explanation": "Chủ ngữ ngôi thứ ba số ít 'She' dùng 'has' trong thì hiện tại đơn.",
+      "reviewHref": "lessons/tieng-anh-4/anh4-unit-7-our-timetables"
+    },
+    {
+      "id": "mv-q13",
+      "skill": "Ngữ pháp",
+      "question": "My birthday is ___ September.",
+      "options": ["in", "on", "at", "to"],
+      "correct": 0,
+      "explanation": "Trước tên tháng đứng một mình ta dùng giới từ 'in' (in September).",
+      "reviewHref": "lessons/tieng-anh-4/anh4-unit-4-my-birthday-party"
+    },
+    {
+      "id": "mv-q14",
+      "skill": "Ngữ pháp",
+      "question": "There ___ two lamps and a desk in my bedroom.",
+      "options": ["is", "am", "are", "be"],
+      "correct": 2,
+      "explanation": "Danh từ ngay sau chỗ trống là số nhiều ('two lamps') nên dùng 'There are'.",
+      "reviewHref": "lessons/tieng-anh-3/anh3-unit-14-my-bedroom"
+    },
+    {
+      "id": "mv-q15",
+      "skill": "Ngữ pháp",
+      "question": "Last summer, my family ___ to the beach.",
+      "options": ["go", "goes", "going", "went"],
+      "correct": 3,
+      "explanation": "'Last summer' là dấu hiệu thì quá khứ đơn → 'go' đổi thành 'went'.",
+      "reviewHref": "lessons/tieng-anh-4/anh4-unit-10-our-summer-holidays"
+    },
+    {
+      "id": "mv-q16",
+      "skill": "Ngữ pháp",
+      "question": "Look! The children ___ football in the yard.",
+      "options": ["play", "plays", "are playing", "played"],
+      "correct": 2,
+      "explanation": "'Look!' diễn tả hành động đang diễn ra lúc nói → thì hiện tại tiếp diễn 'are playing'.",
+      "reviewHref": "lessons/tieng-anh-3/anh3-unit-18-playing-and-doing"
+    },
+    {
+      "id": "mv-q17",
+      "skill": "Giao tiếp",
+      "question": "What's your favourite subject? — ___",
+      "options": ["I'm ten years old.", "It's sunny today.", "I like English.", "I live in Ha Noi."],
+      "correct": 2,
+      "explanation": "Câu hỏi về môn học yêu thích được trả lời bằng 'I like English.'",
+      "reviewHref": "lessons/tieng-anh-4/anh4-unit-8-my-favourite-subjects"
+    },
+    {
+      "id": "mv-q18",
+      "skill": "Giao tiếp",
+      "question": "How much is the blue T-shirt? — ___",
+      "options": ["It's fifty thousand dong.", "It's on the desk.", "It's Monday.", "It's my brother."],
+      "correct": 0,
+      "explanation": "'How much...?' hỏi giá tiền nên đáp bằng số tiền.",
+      "reviewHref": "lessons/tieng-anh-4/anh4-unit-18-at-the-shopping-centre"
+    },
+    {
+      "id": "mv-q19",
+      "skill": "Giao tiếp",
+      "question": "Where are you from? — ___",
+      "options": ["I'm reading a book.", "I'm from Viet Nam.", "Yes, I can.", "It's six o'clock."],
+      "correct": 1,
+      "explanation": "'Where are you from?' hỏi quê quán/đất nước.",
+      "reviewHref": "lessons/tieng-anh-4/anh4-unit-1-my-friends"
+    },
+    {
+      "id": "mv-q20",
+      "skill": "Giao tiếp",
+      "question": "What does your brother look like? — ___",
+      "options": ["He is a doctor.", "He likes pizza.", "He is tall and slim.", "He plays chess."],
+      "correct": 2,
+      "explanation": "'What does he look like?' hỏi ngoại hình nên trả lời 'He is tall and slim.'",
+      "reviewHref": "lessons/tieng-anh-4/anh4-unit-13-appearance"
+    },
+    {
+      "id": "mv-q21",
+      "skill": "Đọc hiểu",
+      "passage": "My name is Nam. On Saturdays, my family is always busy in the morning. My father washes the car, and my mother cooks lunch in the kitchen. My sister cleans her bedroom. In the afternoon, we go to the park. I ride my bike, and my sister plays badminton. We love our weekends!",
+      "question": "What does Nam's mother do on Saturday mornings?",
+      "options": ["Washes the car", "Cooks lunch", "Cleans the bedroom", "Rides a bike"],
+      "correct": 1,
+      "explanation": "Trong bài: 'my mother cooks lunch in the kitchen.'",
+      "reviewHref": "lessons/tieng-anh-4/anh4-unit-15-my-familys-weekends"
+    },
+    {
+      "id": "mv-q22",
+      "skill": "Đọc hiểu",
+      "passage": "My name is Nam. On Saturdays, my family is always busy in the morning. My father washes the car, and my mother cooks lunch in the kitchen. My sister cleans her bedroom. In the afternoon, we go to the park. I ride my bike, and my sister plays badminton. We love our weekends!",
+      "question": "Where does the family go in the afternoon?",
+      "options": ["To the park", "To the zoo", "To school", "To the shop"],
+      "correct": 0,
+      "explanation": "Trong bài: 'In the afternoon, we go to the park.'",
+      "reviewHref": "lessons/tieng-anh-4/anh4-unit-15-my-familys-weekends"
+    },
+    {
+      "id": "mv-q23",
+      "skill": "Đọc hiểu",
+      "passage": "My name is Nam. On Saturdays, my family is always busy in the morning. My father washes the car, and my mother cooks lunch in the kitchen. My sister cleans her bedroom. In the afternoon, we go to the park. I ride my bike, and my sister plays badminton. We love our weekends!",
+      "question": "What sport does Nam's sister play at the park?",
+      "options": ["Football", "Volleyball", "Swimming", "Badminton"],
+      "correct": 3,
+      "explanation": "Trong bài: 'my sister plays badminton.'",
+      "reviewHref": "lessons/tieng-anh-4/anh4-unit-15-my-familys-weekends"
+    },
+    {
+      "id": "mv-q24",
+      "skill": "Đọc hiểu",
+      "passage": "Last Sunday, Linh went to the zoo with her classmates. First, they saw two big elephants eating bananas. Then, they watched funny monkeys climbing trees. Linh liked the peacocks best because their feathers were very colourful. They took many photos and went back to school at four o'clock.",
+      "question": "Who did Linh go to the zoo with?",
+      "options": ["Her brothers", "Her classmates", "Her grandparents", "Her neighbours"],
+      "correct": 1,
+      "explanation": "Trong bài: 'Linh went to the zoo with her classmates.'",
+      "reviewHref": "lessons/tieng-anh-3/anh3-unit-20-at-the-zoo"
+    },
+    {
+      "id": "mv-q25",
+      "skill": "Đọc hiểu",
+      "passage": "Last Sunday, Linh went to the zoo with her classmates. First, they saw two big elephants eating bananas. Then, they watched funny monkeys climbing trees. Linh liked the peacocks best because their feathers were very colourful. They took many photos and went back to school at four o'clock.",
+      "question": "Why did Linh like the peacocks best?",
+      "options": ["They ate bananas", "They climbed trees", "Their feathers were colourful", "They were very big"],
+      "correct": 2,
+      "explanation": "Trong bài: 'because their feathers were very colourful.'",
+      "reviewHref": "lessons/tieng-anh-3/anh3-unit-20-at-the-zoo"
+    }
+  ]
+}

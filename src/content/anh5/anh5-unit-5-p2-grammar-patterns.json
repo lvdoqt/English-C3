@@ -1,0 +1,175 @@
+{
+  "id": "anh5-unit-5-p2",
+  "name": "Part 2: Grammar & Sentence Patterns — My future job",
+  "content": {
+    "theory": {
+      "title": "Mẫu câu & Ngữ pháp — Unit 5: My future job",
+      "sections": [
+        {
+          "heading": "1. Mẫu câu & Ngữ pháp trọng tâm — Unit 5",
+          "content": "<div class='grid grid-cols-1 md:grid-cols-2 gap-4'><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200'>Lesson 1: What do you want to be in the future? – I want to be [a job].</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Hỏi và nói về nghề mơ ước.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>I want to be a pilot.</em></p></div><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200'>Lesson 2: Why do you want to be [a job]? – Because I [reason].</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Hỏi và giải thích lý do chọn nghề.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>Because I like flying.</em></p></div></div>"
+        },
+        {
+          "heading": "2. Câu ví dụ theo từ vựng",
+          "content": "<ul class='list-disc pl-6 space-y-2'><li>My uncle is a pilot. <span class='text-xs text-gray-500'>(Chú tớ là phi công.)</span></li><li>She wants to be an architect. <span class='text-xs text-gray-500'>(Cô ấy muốn trở thành kiến trúc sư.)</span></li><li>A firefighter is brave. <span class='text-xs text-gray-500'>(Lính cứu hỏa rất dũng cảm.)</span></li><li>A journalist writes news stories. <span class='text-xs text-gray-500'>(Nhà báo viết các bản tin.)</span></li><li>I like animals because they are cute. <span class='text-xs text-gray-500'>(Tớ thích động vật vì chúng đáng yêu.)</span></li><li>What will you do in the future? <span class='text-xs text-gray-500'>(Trong tương lai bạn sẽ làm gì?)</span></li></ul>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 5, Unit 5</strong> (My future job). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Ghép câu & Điền từ",
+    "exercises_heading": "Bài tập Mẫu câu & Ngữ pháp",
+    "practice": [
+      {
+        "id": "anh5-u5-p2-m1",
+        "type": "matching",
+        "question": "Ghép câu tiếng Anh với tình huống sử dụng:",
+        "pairs": [
+          {
+            "left": "I want to be a pilot.",
+            "right": "Hỏi và nói về nghề mơ ước."
+          },
+          {
+            "left": "Because I like flying.",
+            "right": "Hỏi và giải thích lý do chọn nghề."
+          }
+        ],
+        "explanation": "Mỗi mẫu câu dùng trong một tình huống giao tiếp riêng."
+      },
+      {
+        "id": "anh5-u5-p2-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Chọn từ điền vào chỗ trống:",
+        "sentences": [
+          "A {0} flies airplanes to many countries.",
+          "The {0} put out the fire quickly.",
+          "I want to be an {0} because I like designing buildings.",
+          "I study hard {0} I want a good job."
+        ],
+        "blanks": [
+          "pilot",
+          "firefighter",
+          "architect",
+          "because"
+        ],
+        "explanation": "Đáp án: pilot, firefighter, architect, because."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh5-u5-p2-ex1",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “My uncle is a ______.” (Chú tớ là phi công.)",
+        "options": [
+          "take photos",
+          "exciting",
+          "pilot",
+          "tired"
+        ],
+        "correct": 2,
+        "explanation": "Câu hoàn chỉnh: My uncle is a pilot."
+      },
+      {
+        "id": "anh5-u5-p2-ex2",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “She wants to be an ______.” (Cô ấy muốn trở thành kiến trúc sư.)",
+        "options": [
+          "exciting",
+          "tired",
+          "grandparents",
+          "architect"
+        ],
+        "correct": 3,
+        "explanation": "Câu hoàn chỉnh: She wants to be an architect."
+      },
+      {
+        "id": "anh5-u5-p2-ex3",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “A ______ is brave.” (Lính cứu hỏa rất dũng cảm.)",
+        "options": [
+          "firefighter",
+          "tired",
+          "grandparents",
+          "picnic"
+        ],
+        "correct": 0,
+        "explanation": "Câu hoàn chỉnh: A firefighter is brave."
+      },
+      {
+        "id": "anh5-u5-p2-ex4",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “A ______ writes news stories.” (Nhà báo viết các bản tin.)",
+        "options": [
+          "grandparents",
+          "journalist",
+          "picnic",
+          "housework"
+        ],
+        "correct": 1,
+        "explanation": "Câu hoàn chỉnh: A journalist writes news stories."
+      },
+      {
+        "id": "anh5-u5-p2-ex5",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “I like animals ______ they are cute.” (Tớ thích động vật vì chúng đáng yêu.)",
+        "options": [
+          "picnic",
+          "housework",
+          "because",
+          "board game"
+        ],
+        "correct": 2,
+        "explanation": "Câu hoàn chỉnh: I like animals because they are cute."
+      },
+      {
+        "id": "anh5-u5-p2-ex6",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “What will you do in the ______?” (Trong tương lai bạn sẽ làm gì?)",
+        "options": [
+          "housework",
+          "board game",
+          "together",
+          "future"
+        ],
+        "correct": 3,
+        "explanation": "Câu hoàn chỉnh: What will you do in the future?"
+      },
+      {
+        "id": "anh5-u5-p2-ex7",
+        "type": "mcq",
+        "question": "Câu “I want to be a pilot.” dùng khi nào?",
+        "options": [
+          "Hỏi và nói về vấn đề sức khỏe.",
+          "Hỏi về sức khỏe người khác.",
+          "Hỏi và nói về nghề mơ ước.",
+          "Hỏi và nói về thời tiết theo mùa."
+        ],
+        "correct": 2,
+        "explanation": "“What do you want to be in the future? – I want to be [a job].”: Hỏi và nói về nghề mơ ước."
+      },
+      {
+        "id": "anh5-u5-p2-ex8",
+        "type": "mcq",
+        "question": "Câu “Because I like flying.” dùng khi nào?",
+        "options": [
+          "Hỏi về sức khỏe người khác.",
+          "Hỏi và nói về thời tiết theo mùa.",
+          "Hỏi và nói về trang phục theo mùa.",
+          "Hỏi và giải thích lý do chọn nghề."
+        ],
+        "correct": 3,
+        "explanation": "“Why do you want to be [a job]? – Because I [reason].”: Hỏi và giải thích lý do chọn nghề."
+      },
+      {
+        "id": "anh5-u5-p2-ex9",
+        "type": "sa",
+        "question_text": "Điền một từ còn thiếu: “A ______ flies airplanes to many countries.”",
+        "correct": "pilot",
+        "explanation": "Đáp án đúng là “pilot”."
+      }
+    ]
+  }
+}

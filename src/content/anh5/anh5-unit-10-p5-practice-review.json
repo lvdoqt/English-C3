@@ -1,0 +1,199 @@
+{
+  "id": "anh5-unit-10-p5",
+  "name": "Part 5: Practice & Review — Our school trip",
+  "content": {
+    "theory": {
+      "title": "Ôn tập & Tự kiểm tra — Unit 10: Our school trip",
+      "sections": [
+        {
+          "heading": "1. Tóm tắt Unit 10: Our school trip",
+          "content": "<p class='font-bold'>Từ vựng:</p><ul class='list-disc pl-6 space-y-1'><li><strong>museum</strong> /mjuˈziːəm/ — bảo tàng</li><li><strong>souvenir</strong> /ˌsuːvəˈnɪə/ — quà lưu niệm</li><li><strong>coach</strong> /kəʊtʃ/ — xe khách</li><li><strong>take photos</strong> /teɪk ˈfəʊtəʊz/ — chụp ảnh</li><li><strong>exciting</strong> /ɪkˈsaɪtɪŋ/ — thú vị, náo nhiệt</li><li><strong>tired</strong> /ˈtaɪəd/ — mệt</li></ul><p class='font-bold mt-3'>Mẫu câu:</p><ul class='list-disc pl-6 space-y-1'><li><strong>Where did you go on your school trip? – We went to [place].</strong> → <em>We went to the History Museum.</em> (Hỏi và nói nơi đã đi.)</li><li><strong>What did you do there? – We [past verb].</strong> → <em>We took photos and bought souvenirs.</em> (Hỏi và kể việc đã làm.)</li></ul>"
+        },
+        {
+          "heading": "2. Cách tự ôn tập hiệu quả",
+          "content": "<ol class='list-decimal pl-6 space-y-2'><li>Đọc to từ vựng và mẫu câu 2 lần, che nghĩa tiếng Việt để tự kiểm tra.</li><li>Lưu 3 từ khó vào Sổ từ SRS bằng nút ★ và ôn lại ngày hôm sau.</li><li>Nói 2–3 câu về chủ đề Unit với người thân.</li></ol>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 5, Unit 10</strong> (Our school trip). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Ghép từ & Điền từ",
+    "exercises_heading": "Kiểm tra cuối Unit",
+    "practice": [
+      {
+        "id": "anh5-u10-p5-m1",
+        "type": "matching",
+        "question": "Ghép nhanh từ với nghĩa:",
+        "pairs": [
+          {
+            "left": "museum",
+            "right": "bảo tàng"
+          },
+          {
+            "left": "souvenir",
+            "right": "quà lưu niệm"
+          },
+          {
+            "left": "coach",
+            "right": "xe khách"
+          },
+          {
+            "left": "take photos",
+            "right": "chụp ảnh"
+          },
+          {
+            "left": "exciting",
+            "right": "thú vị, náo nhiệt"
+          },
+          {
+            "left": "tired",
+            "right": "mệt"
+          }
+        ],
+        "explanation": "Ôn lại các cặp ghép sai ở Part 1."
+      },
+      {
+        "id": "anh5-u10-p5-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Điền từ thích hợp:",
+        "sentences": [
+          "We learned about old tools in the {0}.",
+          "I bought a {0} for my friend at the gift shop.",
+          "We were {0} after walking all day.",
+          "The whole class went to the farm by {0}."
+        ],
+        "blanks": [
+          "museum",
+          "souvenir",
+          "tired",
+          "coach"
+        ],
+        "explanation": "Đáp án: museum, souvenir, tired, coach."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh5-u10-p5-ex1",
+        "type": "mcq",
+        "question": "Từ tiếng Anh nào có nghĩa là “bảo tàng”?",
+        "options": [
+          "museum",
+          "housework",
+          "board game",
+          "together"
+        ],
+        "correct": 0,
+        "explanation": "“bảo tàng” là “museum”."
+      },
+      {
+        "id": "anh5-u10-p5-ex2",
+        "type": "mcq",
+        "question": "Từ “souvenir” có nghĩa là gì?",
+        "options": [
+          "mệt",
+          "quà lưu niệm",
+          "ông bà",
+          "buổi dã ngoại"
+        ],
+        "correct": 1,
+        "explanation": "souvenir: quà lưu niệm."
+      },
+      {
+        "id": "anh5-u10-p5-ex3",
+        "type": "mcq",
+        "question": "Từ tiếng Anh nào có nghĩa là “xe khách”?",
+        "options": [
+          "together",
+          "relax",
+          "coach",
+          "lucky money"
+        ],
+        "correct": 2,
+        "explanation": "“xe khách” là “coach”."
+      },
+      {
+        "id": "anh5-u10-p5-ex4",
+        "type": "mcq",
+        "question": "Từ “take photos” có nghĩa là gì?",
+        "options": [
+          "buổi dã ngoại",
+          "việc nhà",
+          "trò chơi bàn cờ",
+          "chụp ảnh"
+        ],
+        "correct": 3,
+        "explanation": "take photos: chụp ảnh."
+      },
+      {
+        "id": "anh5-u10-p5-ex5",
+        "type": "mcq",
+        "question": "Điền từ đúng: “The trip was ______.”",
+        "options": [
+          "exercise",
+          "sleep",
+          "exciting",
+          "fizzy drinks"
+        ],
+        "correct": 2,
+        "explanation": "Câu đầy đủ: The trip was exciting."
+      },
+      {
+        "id": "anh5-u10-p5-ex6",
+        "type": "matching",
+        "question": "Nối từ với nghĩa đúng:",
+        "pairs": [
+          {
+            "left": "museum",
+            "right": "bảo tàng"
+          },
+          {
+            "left": "souvenir",
+            "right": "quà lưu niệm"
+          },
+          {
+            "left": "coach",
+            "right": "xe khách"
+          },
+          {
+            "left": "take photos",
+            "right": "chụp ảnh"
+          },
+          {
+            "left": "exciting",
+            "right": "thú vị, náo nhiệt"
+          }
+        ],
+        "explanation": "Ôn lại bảng từ vựng ở Part 1."
+      },
+      {
+        "id": "anh5-u10-p5-ex7",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Điền từ vào câu:",
+        "sentences": [
+          "We learned about old tools in the {0}.",
+          "I bought a {0} for my friend at the gift shop.",
+          "We were {0} after walking all day.",
+          "The whole class went to the farm by {0}."
+        ],
+        "blanks": [
+          "museum",
+          "souvenir",
+          "tired",
+          "coach"
+        ],
+        "explanation": "Đáp án: museum, souvenir, tired, coach."
+      },
+      {
+        "id": "anh5-u10-p5-ex8",
+        "type": "sa",
+        "question_text": "Viết từ tiếng Anh có nghĩa là “mệt” (chữ cái đầu: t...):",
+        "correct": "tired",
+        "explanation": "Đáp án: “tired”."
+      }
+    ]
+  }
+}

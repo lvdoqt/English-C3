@@ -1,0 +1,87 @@
+{
+  "id": "anh5-unit-4-p4",
+  "name": "Part 4: Reading & Writing — Our free-time activities",
+  "content": {
+    "theory": {
+      "title": "Đọc & Viết — Unit 4: Our free-time activities",
+      "sections": [
+        {
+          "heading": "1. Reading — Weekend Fun",
+          "content": "<div class='bg-amber-50 dark:bg-amber-900/20 border-l-4 border-amber-500 p-5 rounded-xl whitespace-pre-line leading-relaxed'>At the weekend, my family always does something fun. On Saturday morning, I usually do puzzles with my sister. In the afternoon, we often go cycling in the park. Once a month, we go camping near a lake. On Sunday evening, my dad sometimes cooks noodles, and we watch a film together.</div>"
+        },
+        {
+          "heading": "2. Đề bài (Task) — Luyện viết",
+          "content": "<p>Write a short paragraph about what you do in your free time and how often you do it.</p><p class='mt-2 font-semibold'>Độ dài gợi ý: 35–60 words.</p>"
+        },
+        {
+          "heading": "3. Bài mẫu tham khảo (Model answer)",
+          "content": "<p class='italic'>In my free time, I usually read comic books. I also play badminton with my cousin twice a week. Sometimes I surf the Internet to learn about animals. Once a month, my family goes camping. I really enjoy my free time because it is relaxing and fun.</p>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 5, Unit 4</strong> (Our free-time activities). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Đọc bài và nghe đọc mẫu",
+    "exercises_heading": "Bài tập Đọc hiểu & Viết",
+    "practice": [
+      {
+        "id": "anh5-u4-p4-read1",
+        "type": "reading",
+        "title": "Weekend Fun",
+        "text": "At the weekend, my family always does something fun. On Saturday morning, I usually do puzzles with my sister. In the afternoon, we often go cycling in the park. Once a month, we go camping near a lake. On Sunday evening, my dad sometimes cooks noodles, and we watch a film together."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh5-u4-p4-ex1",
+        "type": "reading",
+        "question": "Read the text and answer the questions.",
+        "passage": "At the weekend, my family always does something fun. On Saturday morning, I usually do puzzles with my sister. In the afternoon, we often go cycling in the park. Once a month, we go camping near a lake. On Sunday evening, my dad sometimes cooks noodles, and we watch a film together.",
+        "questions": [
+          {
+            "question": "What does the writer do with her sister?",
+            "options": [
+              "Go camping",
+              "Do puzzles",
+              "Cook noodles",
+              "Play chess"
+            ],
+            "correct": 1,
+            "explanation": "Sáng thứ Bảy, bạn ấy giải đố cùng chị/em gái."
+          },
+          {
+            "question": "How often does the family go camping?",
+            "options": [
+              "Every day",
+              "Once a week",
+              "Once a month",
+              "Never"
+            ],
+            "correct": 2,
+            "explanation": "Gia đình đi cắm trại 'once a month'."
+          },
+          {
+            "question": "Who cooks noodles on Sunday?",
+            "options": [
+              "Mum",
+              "Dad",
+              "Sister",
+              "Grandma"
+            ],
+            "correct": 1,
+            "explanation": "Bố thỉnh thoảng nấu mì vào tối Chủ nhật."
+          }
+        ]
+      },
+      {
+        "id": "anh5-u4-p4-ex2",
+        "type": "essay",
+        "question": "Write a short paragraph about what you do in your free time and how often you do it. (35–60 words)",
+        "answer_guide": "Bài mẫu: In my free time, I usually read comic books. I also play badminton with my cousin twice a week. Sometimes I surf the Internet to learn about animals. Once a month, my family goes camping. I really enjoy my free time because it is relaxing and fun.",
+        "explanation": "Tự đánh giá: đúng chủ đề, câu đủ chủ ngữ – động từ, dùng từ vựng của Unit, viết hoa đầu câu và có dấu chấm."
+      }
+    ]
+  }
+}

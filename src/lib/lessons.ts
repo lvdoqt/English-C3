@@ -268,8 +268,8 @@ function getFilesRecursively(dir: string): string[] {
       results = results.concat(getFilesRecursively(filePath));
     } else if (
       file.endsWith('.json') &&
-      !file.includes('subjects.json') &&
-      !file.includes('grades.json') &&
+      file !== 'subjects.json' &&
+      file !== 'grades.json' &&
       !file.includes('index') &&
       !file.includes('TEMPLATE')
     ) {

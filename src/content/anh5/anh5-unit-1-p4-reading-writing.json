@@ -1,0 +1,87 @@
+{
+  "id": "anh5-unit-1-p4",
+  "name": "Part 4: Reading & Writing — All about me",
+  "content": {
+    "theory": {
+      "title": "Đọc & Viết — Unit 1: All about me",
+      "sections": [
+        {
+          "heading": "1. Reading — Meet Minh",
+          "content": "<div class='bg-amber-50 dark:bg-amber-900/20 border-l-4 border-amber-500 p-5 rounded-xl whitespace-pre-line leading-relaxed'>My name is Minh and I am ten years old. My nickname is Mushroom because I am small. My hometown is Can Tho, but now I live in Ha Noi. My address is 25 Green Street. My hobby is playing chess. I play with my neighbour, Mr Hung, every weekend. He is very good at it.</div>"
+        },
+        {
+          "heading": "2. Đề bài (Task) — Luyện viết",
+          "content": "<p>Write a short paragraph about yourself: your name, age, hometown, address and hobby.</p><p class='mt-2 font-semibold'>Độ dài gợi ý: 35–60 words.</p>"
+        },
+        {
+          "heading": "3. Bài mẫu tham khảo (Model answer)",
+          "content": "<p class='italic'>My name is Lan and I am ten years old. My hometown is Hai Phong, but I live in Ha Noi now. My address is 12 Lake Road. My nickname is Sun because I smile a lot. My favourite hobby is dancing. I dance with my friends every weekend.</p>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 5, Unit 1</strong> (All about me). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Đọc bài và nghe đọc mẫu",
+    "exercises_heading": "Bài tập Đọc hiểu & Viết",
+    "practice": [
+      {
+        "id": "anh5-u1-p4-read1",
+        "type": "reading",
+        "title": "Meet Minh",
+        "text": "My name is Minh and I am ten years old. My nickname is Mushroom because I am small. My hometown is Can Tho, but now I live in Ha Noi. My address is 25 Green Street. My hobby is playing chess. I play with my neighbour, Mr Hung, every weekend. He is very good at it."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh5-u1-p4-ex1",
+        "type": "reading",
+        "question": "Read the text and answer the questions.",
+        "passage": "My name is Minh and I am ten years old. My nickname is Mushroom because I am small. My hometown is Can Tho, but now I live in Ha Noi. My address is 25 Green Street. My hobby is playing chess. I play with my neighbour, Mr Hung, every weekend. He is very good at it.",
+        "questions": [
+          {
+            "question": "Why is Minh's nickname Mushroom?",
+            "options": [
+              "He likes mushrooms",
+              "He is small",
+              "He is tall",
+              "He lives in a forest"
+            ],
+            "correct": 1,
+            "explanation": "Bài viết nói 'because I am small' nên biệt danh vì cậu ấy nhỏ con."
+          },
+          {
+            "question": "Where does Minh live now?",
+            "options": [
+              "Can Tho",
+              "Hue",
+              "Ha Noi",
+              "Da Nang"
+            ],
+            "correct": 2,
+            "explanation": "Cậu ấy nói 'now I live in Ha Noi'."
+          },
+          {
+            "question": "Who does Minh play chess with?",
+            "options": [
+              "His brother",
+              "His neighbour",
+              "His teacher",
+              "His cousin"
+            ],
+            "correct": 1,
+            "explanation": "Minh chơi cờ với hàng xóm là Mr Hung."
+          }
+        ]
+      },
+      {
+        "id": "anh5-u1-p4-ex2",
+        "type": "essay",
+        "question": "Write a short paragraph about yourself: your name, age, hometown, address and hobby. (35–60 words)",
+        "answer_guide": "Bài mẫu: My name is Lan and I am ten years old. My hometown is Hai Phong, but I live in Ha Noi now. My address is 12 Lake Road. My nickname is Sun because I smile a lot. My favourite hobby is dancing. I dance with my friends every weekend.",
+        "explanation": "Tự đánh giá: đúng chủ đề, câu đủ chủ ngữ – động từ, dùng từ vựng của Unit, viết hoa đầu câu và có dấu chấm."
+      }
+    ]
+  }
+}

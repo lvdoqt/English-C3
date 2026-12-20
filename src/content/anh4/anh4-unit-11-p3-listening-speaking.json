@@ -1,0 +1,139 @@
+{
+  "id": "anh4-unit-11-p3",
+  "name": "Part 3: Listening & Speaking — My home",
+  "content": {
+    "theory": {
+      "title": "Nghe & Nói — Unit 11: My home",
+      "sections": [
+        {
+          "heading": "1. Dialogue — Hội thoại Unit 11",
+          "content": "<div class='bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl p-5 space-y-2'><p><strong class='text-sky-700 dark:text-sky-300'>Anna:</strong> Is this your house, Nam?</p><p><strong class='text-sky-700 dark:text-sky-300'>Nam:</strong> Yes. It&#x27;s small, but nice.</p><p><strong class='text-sky-700 dark:text-sky-300'>Anna:</strong> Where&#x27;s your bedroom?</p><p><strong class='text-sky-700 dark:text-sky-300'>Nam:</strong> It&#x27;s upstairs, next to the bathroom.</p><p><strong class='text-sky-700 dark:text-sky-300'>Anna:</strong> Where&#x27;s your mum?</p><p><strong class='text-sky-700 dark:text-sky-300'>Nam:</strong> She&#x27;s in the kitchen.</p><p><strong class='text-sky-700 dark:text-sky-300'>Anna:</strong> Is there a garden?</p><p><strong class='text-sky-700 dark:text-sky-300'>Nam:</strong> Yes, there is. It&#x27;s behind the house.</p></div>"
+        },
+        {
+          "heading": "2. Model Sentences — Câu mẫu luyện nói",
+          "content": "<ul class='list-disc pl-6 space-y-2 font-medium'><li>Where&#x27;s the cat? – It&#x27;s on the sofa.</li><li>There is a big garden in my house.</li><li>We watch TV in the living room.</li><li>My bedroom is small.</li><li>Mum cooks in the kitchen.</li></ul>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 4, Unit 11</strong> (My home). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Nghe hội thoại & Chọn câu",
+    "exercises_heading": "Bài tập Nghe & Nói",
+    "practice": [
+      {
+        "id": "anh4-u11-p3-read1",
+        "type": "reading",
+        "title": "Dialogue — My home",
+        "text": "Anna: Is this your house, Nam?\nNam: Yes. It's small, but nice.\nAnna: Where's your bedroom?\nNam: It's upstairs, next to the bathroom.\nAnna: Where's your mum?\nNam: She's in the kitchen.\nAnna: Is there a garden?\nNam: Yes, there is. It's behind the house."
+      },
+      {
+        "id": "anh4-u11-p3-au1",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "Yes. It's small, but nice.",
+        "options": [
+          "Yes. It's small, but nice.",
+          "What do we have today?",
+          "It's Tuesday. We have art and English.",
+          "Great! I love English."
+        ],
+        "correct": 0,
+        "explanation": "Câu vừa nghe: “Yes. It's small, but nice.”."
+      },
+      {
+        "id": "anh4-u11-p3-au3",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "It's upstairs, next to the bathroom.",
+        "options": [
+          "Great! I love English.",
+          "When do you have music?",
+          "It's upstairs, next to the bathroom.",
+          "I have it on Thursday."
+        ],
+        "correct": 2,
+        "explanation": "Câu vừa nghe: “It's upstairs, next to the bathroom.”."
+      },
+      {
+        "id": "anh4-u11-p3-au5",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "She's in the kitchen.",
+        "options": [
+          "She's in the kitchen.",
+          "I have it on Thursday.",
+          "Oh, me too! Let's check the timetable.",
+          "Yes, it's on the wall."
+        ],
+        "correct": 0,
+        "explanation": "Câu vừa nghe: “She's in the kitchen.”."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh4-u11-p3-ex1",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "Yes. It's small, but nice.",
+          "Where did you go on holiday, Nam?",
+          "I went to Nha Trang.",
+          "What did you do there?"
+        ],
+        "correct": 0,
+        "explanation": "Câu “Yes. It's small, but nice.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh4-u11-p3-ex2",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "I went to Nha Trang.",
+          "It's upstairs, next to the bathroom.",
+          "What did you do there?",
+          "I swam in the sea and played on the beach."
+        ],
+        "correct": 1,
+        "explanation": "Câu “It's upstairs, next to the bathroom.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh4-u11-p3-ex3",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "What did you do there?",
+          "I swam in the sea and played on the beach.",
+          "She's in the kitchen.",
+          "Did you take photos?"
+        ],
+        "correct": 2,
+        "explanation": "Câu “She's in the kitchen.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh4-u11-p3-ex4",
+        "type": "msq",
+        "question_text": "Chọn Đúng/Sai: câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "Is this your house, Nam?",
+          "It's rainy and cloudy.",
+          "Where's your bedroom?",
+          "Oh no! I don't have an umbrella."
+        ],
+        "correct": [
+          0,
+          2
+        ],
+        "explanation": "Đúng: “Is this your house, Nam?”, “Where's your bedroom?”. Hai câu còn lại thuộc Unit khác."
+      },
+      {
+        "id": "anh4-u11-p3-ex5",
+        "type": "sa",
+        "question_text": "Viết từ tiếng Anh có nghĩa là “phòng khách” (chữ cái đầu: l...):",
+        "correct": "living room",
+        "explanation": "Đáp án: “living room”."
+      }
+    ]
+  }
+}

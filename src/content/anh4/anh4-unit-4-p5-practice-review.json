@@ -1,0 +1,199 @@
+{
+  "id": "anh4-unit-4-p5",
+  "name": "Part 5: Practice & Review — My birthday party",
+  "content": {
+    "theory": {
+      "title": "Ôn tập & Tự kiểm tra — Unit 4: My birthday party",
+      "sections": [
+        {
+          "heading": "1. Tóm tắt Unit 4: My birthday party",
+          "content": "<p class='font-bold'>Từ vựng:</p><ul class='list-disc pl-6 space-y-1'><li><strong>birthday</strong> /ˈbɜːθdeɪ/ — sinh nhật</li><li><strong>January</strong> /ˈdʒænjuəri/ — tháng Một</li><li><strong>March</strong> /mɑːtʃ/ — tháng Ba</li><li><strong>October</strong> /ɒkˈtəʊbə/ — tháng Mười</li><li><strong>present</strong> /ˈpreznt/ — món quà</li><li><strong>candle</strong> /ˈkændl/ — ngọn nến</li></ul><p class='font-bold mt-3'>Mẫu câu:</p><ul class='list-disc pl-6 space-y-1'><li><strong>When&#x27;s your birthday? – It&#x27;s on the [date] of [month].</strong> → <em>When&#x27;s your birthday? – It&#x27;s on the fifth of March.</em> (Hỏi và trả lời ngày sinh nhật.)</li><li><strong>Would you like [food]? – Yes, please. / No, thanks.</strong> → <em>Would you like some cake? – Yes, please.</em> (Mời ai đó ăn hoặc uống.)</li></ul>"
+        },
+        {
+          "heading": "2. Cách tự ôn tập hiệu quả",
+          "content": "<ol class='list-decimal pl-6 space-y-2'><li>Đọc to từ vựng và mẫu câu 2 lần, che nghĩa tiếng Việt để tự kiểm tra.</li><li>Lưu 3 từ khó vào Sổ từ SRS bằng nút ★ và ôn lại ngày hôm sau.</li><li>Nói 2–3 câu về chủ đề Unit với người thân.</li></ol>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 4, Unit 4</strong> (My birthday party). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Ghép từ & Điền từ",
+    "exercises_heading": "Kiểm tra cuối Unit",
+    "practice": [
+      {
+        "id": "anh4-u4-p5-m1",
+        "type": "matching",
+        "question": "Ghép nhanh từ với nghĩa:",
+        "pairs": [
+          {
+            "left": "birthday",
+            "right": "sinh nhật"
+          },
+          {
+            "left": "January",
+            "right": "tháng Một"
+          },
+          {
+            "left": "March",
+            "right": "tháng Ba"
+          },
+          {
+            "left": "October",
+            "right": "tháng Mười"
+          },
+          {
+            "left": "present",
+            "right": "món quà"
+          },
+          {
+            "left": "candle",
+            "right": "ngọn nến"
+          }
+        ],
+        "explanation": "Ôn lại các cặp ghép sai ở Part 1."
+      },
+      {
+        "id": "anh4-u4-p5-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Điền từ thích hợp:",
+        "sentences": [
+          "My {0} is in May.",
+          "There are nine {0} on the cake.",
+          "I have a {0} for my friend.",
+          "The first month of the year is {0}."
+        ],
+        "blanks": [
+          "birthday",
+          "candles",
+          "present",
+          "January"
+        ],
+        "explanation": "Đáp án: birthday, candles, present, January."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh4-u4-p5-ex1",
+        "type": "mcq",
+        "question": "Từ tiếng Anh nào có nghĩa là “sinh nhật”?",
+        "options": [
+          "torch",
+          "friend",
+          "birthday",
+          "funny"
+        ],
+        "correct": 2,
+        "explanation": "“sinh nhật” là “birthday”."
+      },
+      {
+        "id": "anh4-u4-p5-ex2",
+        "type": "mcq",
+        "question": "Từ “January” có nghĩa là gì?",
+        "options": [
+          "đèn pin",
+          "bạn bè",
+          "vui tính",
+          "tháng Một"
+        ],
+        "correct": 3,
+        "explanation": "January: tháng Một."
+      },
+      {
+        "id": "anh4-u4-p5-ex3",
+        "type": "mcq",
+        "question": "Từ tiếng Anh nào có nghĩa là “tháng Ba”?",
+        "options": [
+          "March",
+          "funny",
+          "kind",
+          "classmate"
+        ],
+        "correct": 0,
+        "explanation": "“tháng Ba” là “March”."
+      },
+      {
+        "id": "anh4-u4-p5-ex4",
+        "type": "mcq",
+        "question": "Từ “October” có nghĩa là gì?",
+        "options": [
+          "vui tính",
+          "tháng Mười",
+          "tốt bụng",
+          "bạn cùng lớp"
+        ],
+        "correct": 1,
+        "explanation": "October: tháng Mười."
+      },
+      {
+        "id": "anh4-u4-p5-ex5",
+        "type": "mcq",
+        "question": "Điền từ đúng: “I have a ______ for you.”",
+        "options": [
+          "present",
+          "get up",
+          "have breakfast",
+          "go to school"
+        ],
+        "correct": 0,
+        "explanation": "Câu đầy đủ: I have a present for you."
+      },
+      {
+        "id": "anh4-u4-p5-ex6",
+        "type": "matching",
+        "question": "Nối từ với nghĩa đúng:",
+        "pairs": [
+          {
+            "left": "birthday",
+            "right": "sinh nhật"
+          },
+          {
+            "left": "January",
+            "right": "tháng Một"
+          },
+          {
+            "left": "March",
+            "right": "tháng Ba"
+          },
+          {
+            "left": "October",
+            "right": "tháng Mười"
+          },
+          {
+            "left": "present",
+            "right": "món quà"
+          }
+        ],
+        "explanation": "Ôn lại bảng từ vựng ở Part 1."
+      },
+      {
+        "id": "anh4-u4-p5-ex7",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Điền từ vào câu:",
+        "sentences": [
+          "My {0} is in May.",
+          "There are nine {0} on the cake.",
+          "I have a {0} for my friend.",
+          "The first month of the year is {0}."
+        ],
+        "blanks": [
+          "birthday",
+          "candles",
+          "present",
+          "January"
+        ],
+        "explanation": "Đáp án: birthday, candles, present, January."
+      },
+      {
+        "id": "anh4-u4-p5-ex8",
+        "type": "sa",
+        "question_text": "Viết từ tiếng Anh có nghĩa là “ngọn nến” (chữ cái đầu: c...):",
+        "correct": "candle",
+        "explanation": "Đáp án: “candle”."
+      }
+    ]
+  }
+}

@@ -1,0 +1,175 @@
+{
+  "id": "anh5-unit-13-p2",
+  "name": "Part 2: Grammar & Sentence Patterns — Our special days",
+  "content": {
+    "theory": {
+      "title": "Mẫu câu & Ngữ pháp — Unit 13: Our special days",
+      "sections": [
+        {
+          "heading": "1. Mẫu câu & Ngữ pháp trọng tâm — Unit 13",
+          "content": "<div class='grid grid-cols-1 md:grid-cols-2 gap-4'><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200'>Lesson 1: When is [event]? – It&#x27;s on the [ordinal] of [month].</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Hỏi và nói ngày diễn ra sự kiện.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>When is Teachers&#x27; Day? It&#x27;s on the twentieth of November.</em></p></div><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200'>Lesson 2: What did you do on [event]? – I [past verb].</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Hỏi và kể việc đã làm trong ngày đặc biệt.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>I gave my teacher a card.</em></p></div></div>"
+        },
+        {
+          "heading": "2. Câu ví dụ theo từ vựng",
+          "content": "<ul class='list-disc pl-6 space-y-2'><li>We celebrate Teachers&#x27; Day in November. <span class='text-xs text-gray-500'>(Chúng tớ kỷ niệm ngày Nhà giáo vào tháng Mười một.)</span></li><li>Children&#x27;s Day is on June the first. <span class='text-xs text-gray-500'>(Ngày Thiếu nhi là mùng một tháng Sáu.)</span></li><li>It was my parents&#x27; wedding anniversary. <span class='text-xs text-gray-500'>(Đó là kỷ niệm ngày cưới của bố mẹ tớ.)</span></li><li>I made a card for my teacher. <span class='text-xs text-gray-500'>(Tớ làm một tấm thiệp tặng cô giáo.)</span></li><li>She gave me a lovely gift. <span class='text-xs text-gray-500'>(Cô ấy tặng tớ một món quà đáng yêu.)</span></li><li>My birthday is a special day. <span class='text-xs text-gray-500'>(Sinh nhật tớ là một ngày đặc biệt.)</span></li></ul>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 5, Unit 13</strong> (Our special days). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Ghép câu & Điền từ",
+    "exercises_heading": "Bài tập Mẫu câu & Ngữ pháp",
+    "practice": [
+      {
+        "id": "anh5-u13-p2-m1",
+        "type": "matching",
+        "question": "Ghép câu tiếng Anh với tình huống sử dụng:",
+        "pairs": [
+          {
+            "left": "When is Teachers' Day? It's on the twentieth of November.",
+            "right": "Hỏi và nói ngày diễn ra sự kiện."
+          },
+          {
+            "left": "I gave my teacher a card.",
+            "right": "Hỏi và kể việc đã làm trong ngày đặc biệt."
+          }
+        ],
+        "explanation": "Mỗi mẫu câu dùng trong một tình huống giao tiếp riêng."
+      },
+      {
+        "id": "anh5-u13-p2-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Chọn từ điền vào chỗ trống:",
+        "sentences": [
+          "On Teachers' Day, we give our teachers a {0}.",
+          "He opened the {0} and smiled happily.",
+          "Today is a {0} day because it is my birthday.",
+          "Today is their twentieth wedding {0}."
+        ],
+        "blanks": [
+          "card",
+          "gift",
+          "special",
+          "anniversary"
+        ],
+        "explanation": "Đáp án: card, gift, special, anniversary."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh5-u13-p2-ex1",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “We celebrate ______ in November.” (Chúng tớ kỷ niệm ngày Nhà giáo vào tháng Mười một.)",
+        "options": [
+          "future",
+          "library",
+          "Teachers' Day",
+          "computer room"
+        ],
+        "correct": 2,
+        "explanation": "Câu hoàn chỉnh: We celebrate Teachers' Day in November."
+      },
+      {
+        "id": "anh5-u13-p2-ex2",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “______ is on June the first.” (Ngày Thiếu nhi là mùng một tháng Sáu.)",
+        "options": [
+          "library",
+          "computer room",
+          "music room",
+          "Children's Day"
+        ],
+        "correct": 3,
+        "explanation": "Câu hoàn chỉnh: Children's Day is on June the first."
+      },
+      {
+        "id": "anh5-u13-p2-ex3",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “It was my parents' wedding ______.” (Đó là kỷ niệm ngày cưới của bố mẹ tớ.)",
+        "options": [
+          "anniversary",
+          "computer room",
+          "music room",
+          "gym"
+        ],
+        "correct": 0,
+        "explanation": "Câu hoàn chỉnh: It was my parents' wedding anniversary."
+      },
+      {
+        "id": "anh5-u13-p2-ex4",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “I made a ______ for my teacher.” (Tớ làm một tấm thiệp tặng cô giáo.)",
+        "options": [
+          "music room",
+          "card",
+          "gym",
+          "floor"
+        ],
+        "correct": 1,
+        "explanation": "Câu hoàn chỉnh: I made a card for my teacher."
+      },
+      {
+        "id": "anh5-u13-p2-ex5",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “She gave me a lovely ______.” (Cô ấy tặng tớ một món quà đáng yêu.)",
+        "options": [
+          "gym",
+          "floor",
+          "gift",
+          "next to"
+        ],
+        "correct": 2,
+        "explanation": "Câu hoàn chỉnh: She gave me a lovely gift."
+      },
+      {
+        "id": "anh5-u13-p2-ex6",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “My birthday is a ______ day.” (Sinh nhật tớ là một ngày đặc biệt.)",
+        "options": [
+          "floor",
+          "next to",
+          "painting",
+          "special"
+        ],
+        "correct": 3,
+        "explanation": "Câu hoàn chỉnh: My birthday is a special day."
+      },
+      {
+        "id": "anh5-u13-p2-ex7",
+        "type": "mcq",
+        "question": "Câu “When is Teachers' Day? It's on the twentieth of November.” dùng khi nào?",
+        "options": [
+          "Hỏi và nói vị trí đồ vật trong lớp.",
+          "Hỏi vị trí của nhiều đồ vật.",
+          "Hỏi và nói ngày diễn ra sự kiện.",
+          "Hỏi và nói hành động đang diễn ra."
+        ],
+        "correct": 2,
+        "explanation": "“When is [event]? – It's on the [ordinal] of [month].”: Hỏi và nói ngày diễn ra sự kiện."
+      },
+      {
+        "id": "anh5-u13-p2-ex8",
+        "type": "mcq",
+        "question": "Câu “I gave my teacher a card.” dùng khi nào?",
+        "options": [
+          "Hỏi vị trí của nhiều đồ vật.",
+          "Hỏi và nói hành động đang diễn ra.",
+          "Hỏi hành động của nhiều người.",
+          "Hỏi và kể việc đã làm trong ngày đặc biệt."
+        ],
+        "correct": 3,
+        "explanation": "“What did you do on [event]? – I [past verb].”: Hỏi và kể việc đã làm trong ngày đặc biệt."
+      },
+      {
+        "id": "anh5-u13-p2-ex9",
+        "type": "sa",
+        "question_text": "Điền một từ còn thiếu: “On Teachers' Day, we give our teachers a ______.”",
+        "correct": "card",
+        "explanation": "Đáp án đúng là “card”."
+      }
+    ]
+  }
+}

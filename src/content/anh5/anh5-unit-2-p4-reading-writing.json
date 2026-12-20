@@ -1,0 +1,87 @@
+{
+  "id": "anh5-unit-2-p4",
+  "name": "Part 4: Reading & Writing — Our homes",
+  "content": {
+    "theory": {
+      "title": "Đọc & Viết — Unit 2: Our homes",
+      "sections": [
+        {
+          "heading": "1. Reading — Two Homes",
+          "content": "<div class='bg-amber-50 dark:bg-amber-900/20 border-l-4 border-amber-500 p-5 rounded-xl whitespace-pre-line leading-relaxed'>Nam lives in an apartment in a big city. His home is on the tenth floor and has a small balcony. It is noisy outside, but Nam likes watching the busy streets. His cousin Hoa lives in a village. Her house has a garden with many flowers. The village is peaceful, and Hoa loves it.</div>"
+        },
+        {
+          "heading": "2. Đề bài (Task) — Luyện viết",
+          "content": "<p>Write a short paragraph about your home. Where is it and what is it like?</p><p class='mt-2 font-semibold'>Độ dài gợi ý: 35–60 words.</p>"
+        },
+        {
+          "heading": "3. Bài mẫu tham khảo (Model answer)",
+          "content": "<p class='italic'>I live in a small apartment in the city. It is on the fifth floor. My home has two bedrooms, a kitchen and a balcony. I grow flowers on the balcony, so it is very beautiful. Sometimes the street is noisy, but I love my home very much.</p>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 5, Unit 2</strong> (Our homes). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Đọc bài và nghe đọc mẫu",
+    "exercises_heading": "Bài tập Đọc hiểu & Viết",
+    "practice": [
+      {
+        "id": "anh5-u2-p4-read1",
+        "type": "reading",
+        "title": "Two Homes",
+        "text": "Nam lives in an apartment in a big city. His home is on the tenth floor and has a small balcony. It is noisy outside, but Nam likes watching the busy streets. His cousin Hoa lives in a village. Her house has a garden with many flowers. The village is peaceful, and Hoa loves it."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh5-u2-p4-ex1",
+        "type": "reading",
+        "question": "Read the text and answer the questions.",
+        "passage": "Nam lives in an apartment in a big city. His home is on the tenth floor and has a small balcony. It is noisy outside, but Nam likes watching the busy streets. His cousin Hoa lives in a village. Her house has a garden with many flowers. The village is peaceful, and Hoa loves it.",
+        "questions": [
+          {
+            "question": "Where does Nam live?",
+            "options": [
+              "In a village",
+              "On a farm",
+              "In a city apartment",
+              "In a small hut"
+            ],
+            "correct": 2,
+            "explanation": "Nam sống trong căn hộ ở thành phố lớn."
+          },
+          {
+            "question": "What does Hoa's house have?",
+            "options": [
+              "A balcony",
+              "A garden",
+              "A pool",
+              "A tall tower"
+            ],
+            "correct": 1,
+            "explanation": "Nhà Hoa có một khu vườn với nhiều hoa."
+          },
+          {
+            "question": "How is Hoa's village?",
+            "options": [
+              "Noisy",
+              "Busy",
+              "Peaceful",
+              "Crowded"
+            ],
+            "correct": 2,
+            "explanation": "Bài viết nói 'The village is peaceful'."
+          }
+        ]
+      },
+      {
+        "id": "anh5-u2-p4-ex2",
+        "type": "essay",
+        "question": "Write a short paragraph about your home. Where is it and what is it like? (35–60 words)",
+        "answer_guide": "Bài mẫu: I live in a small apartment in the city. It is on the fifth floor. My home has two bedrooms, a kitchen and a balcony. I grow flowers on the balcony, so it is very beautiful. Sometimes the street is noisy, but I love my home very much.",
+        "explanation": "Tự đánh giá: đúng chủ đề, câu đủ chủ ngữ – động từ, dùng từ vựng của Unit, viết hoa đầu câu và có dấu chấm."
+      }
+    ]
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "id": "anh4-unit-16-p3",
+  "name": "Part 3: Listening & Speaking — Weather",
+  "content": {
+    "theory": {
+      "title": "Nghe & Nói — Unit 16: Weather",
+      "sections": [
+        {
+          "heading": "1. Dialogue — Hội thoại Unit 16",
+          "content": "<div class='bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl p-5 space-y-2'><p><strong class='text-sky-700 dark:text-sky-300'>Nam:</strong> What&#x27;s the weather like today?</p><p><strong class='text-sky-700 dark:text-sky-300'>Lan:</strong> It&#x27;s rainy and cloudy.</p><p><strong class='text-sky-700 dark:text-sky-300'>Nam:</strong> Oh no! I don&#x27;t have an umbrella.</p><p><strong class='text-sky-700 dark:text-sky-300'>Lan:</strong> You can take mine.</p><p><strong class='text-sky-700 dark:text-sky-300'>Nam:</strong> Thank you! What&#x27;s the weather like in Da Lat?</p><p><strong class='text-sky-700 dark:text-sky-300'>Lan:</strong> It&#x27;s cold, but it&#x27;s sunny in Ho Chi Minh City.</p><p><strong class='text-sky-700 dark:text-sky-300'>Nam:</strong> I like sunny days best.</p></div>"
+        },
+        {
+          "heading": "2. Model Sentences — Câu mẫu luyện nói",
+          "content": "<ul class='list-disc pl-6 space-y-2 font-medium'><li>What&#x27;s the weather like today? – It&#x27;s rainy.</li><li>What&#x27;s the weather like in Ha Noi? – It&#x27;s cold.</li><li>It is sunny today.</li><li>It is rainy in June.</li><li>It is windy, so we fly kites.</li></ul>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 4, Unit 16</strong> (Weather). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Nghe hội thoại & Chọn câu",
+    "exercises_heading": "Bài tập Nghe & Nói",
+    "practice": [
+      {
+        "id": "anh4-u16-p3-read1",
+        "type": "reading",
+        "title": "Dialogue — Weather",
+        "text": "Nam: What's the weather like today?\nLan: It's rainy and cloudy.\nNam: Oh no! I don't have an umbrella.\nLan: You can take mine.\nNam: Thank you! What's the weather like in Da Lat?\nLan: It's cold, but it's sunny in Ho Chi Minh City.\nNam: I like sunny days best."
+      },
+      {
+        "id": "anh4-u16-p3-au1",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "It's rainy and cloudy.",
+        "options": [
+          "Look! What animal is that?",
+          "It's rainy and cloudy.",
+          "It's an elephant.",
+          "It's so big! Can it swim?"
+        ],
+        "correct": 1,
+        "explanation": "Câu vừa nghe: “It's rainy and cloudy.”."
+      },
+      {
+        "id": "anh4-u16-p3-au3",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "You can take mine.",
+        "options": [
+          "It's so big! Can it swim?",
+          "Yes, it can. It likes water.",
+          "What animal do you like?",
+          "You can take mine."
+        ],
+        "correct": 3,
+        "explanation": "Câu vừa nghe: “You can take mine.”."
+      },
+      {
+        "id": "anh4-u16-p3-au5",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "It's cold, but it's sunny in Ho Chi Minh City.",
+        "options": [
+          "What animal do you like?",
+          "It's cold, but it's sunny in Ho Chi Minh City.",
+          "I like dolphins. They can jump very high.",
+          "I like monkeys. They're funny."
+        ],
+        "correct": 1,
+        "explanation": "Câu vừa nghe: “It's cold, but it's sunny in Ho Chi Minh City.”."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh4-u16-p3-ex1",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "It's Wednesday.",
+          "It's rainy and cloudy.",
+          "What do you do on Wednesday?",
+          "I play football after school."
+        ],
+        "correct": 1,
+        "explanation": "Câu “It's rainy and cloudy.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh4-u16-p3-ex2",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "What do you do on Wednesday?",
+          "I play football after school.",
+          "You can take mine.",
+          "What do you do at the weekend?"
+        ],
+        "correct": 2,
+        "explanation": "Câu “You can take mine.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh4-u16-p3-ex3",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "I play football after school.",
+          "What do you do at the weekend?",
+          "I stay at home on Saturday.",
+          "It's cold, but it's sunny in Ho Chi Minh City."
+        ],
+        "correct": 3,
+        "explanation": "Câu “It's cold, but it's sunny in Ho Chi Minh City.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh4-u16-p3-ex4",
+        "type": "msq",
+        "question_text": "Chọn Đúng/Sai: câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "What's the weather like today?",
+          "What does your father do, Mai?",
+          "Oh no! I don't have an umbrella.",
+          "He is a driver."
+        ],
+        "correct": [
+          0,
+          2
+        ],
+        "explanation": "Đúng: “What's the weather like today?”, “Oh no! I don't have an umbrella.”. Hai câu còn lại thuộc Unit khác."
+      },
+      {
+        "id": "anh4-u16-p3-ex5",
+        "type": "sa",
+        "question_text": "Viết từ tiếng Anh có nghĩa là “có nắng” (chữ cái đầu: s...):",
+        "correct": "sunny",
+        "explanation": "Đáp án: “sunny”."
+      }
+    ]
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "id": "anh5-unit-7-p3",
+  "name": "Part 3: Listening & Speaking — Our favourite school activities",
+  "content": {
+    "theory": {
+      "title": "Nghe & Nói — Unit 7: Our favourite school activities",
+      "sections": [
+        {
+          "heading": "1. Dialogue — Hội thoại Unit 7",
+          "content": "<div class='bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl p-5 space-y-2'><p><strong class='text-sky-700 dark:text-sky-300'>Ann:</strong> What do you like doing at school, Minh?</p><p><strong class='text-sky-700 dark:text-sky-300'>Minh:</strong> I like playing football.</p><p><strong class='text-sky-700 dark:text-sky-300'>Ann:</strong> Why do you like it?</p><p><strong class='text-sky-700 dark:text-sky-300'>Minh:</strong> Because it&#x27;s exciting and healthy.</p><p><strong class='text-sky-700 dark:text-sky-300'>Minh:</strong> What about you?</p><p><strong class='text-sky-700 dark:text-sky-300'>Ann:</strong> I enjoy painting. I join the art club on Wednesdays.</p><p><strong class='text-sky-700 dark:text-sky-300'>Minh:</strong> Your paintings are beautiful!</p></div>"
+        },
+        {
+          "heading": "2. Model Sentences — Câu mẫu luyện nói",
+          "content": "<ul class='list-disc pl-6 space-y-2 font-medium'><li>I like painting.</li><li>Because it&#x27;s creative.</li><li>Painting is her favourite activity.</li><li>I join the drama club on Mondays.</li><li>Our sports festival is in May.</li></ul>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 5, Unit 7</strong> (Our favourite school activities). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Nghe hội thoại & Chọn câu",
+    "exercises_heading": "Bài tập Nghe & Nói",
+    "practice": [
+      {
+        "id": "anh5-u7-p3-read1",
+        "type": "reading",
+        "title": "Dialogue — Our favourite school activities",
+        "text": "Ann: What do you like doing at school, Minh?\nMinh: I like playing football.\nAnn: Why do you like it?\nMinh: Because it's exciting and healthy.\nMinh: What about you?\nAnn: I enjoy painting. I join the art club on Wednesdays.\nMinh: Your paintings are beautiful!"
+      },
+      {
+        "id": "anh5-u7-p3-au1",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "I like playing football.",
+        "options": [
+          "I like playing football.",
+          "I want to visit the history museum.",
+          "How can you get there?",
+          "I can take a bus. It's cheap and safe."
+        ],
+        "correct": 0,
+        "explanation": "Câu vừa nghe: “I like playing football.”."
+      },
+      {
+        "id": "anh5-u7-p3-au3",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "Because it's exciting and healthy.",
+        "options": [
+          "I can take a bus. It's cheap and safe.",
+          "How about going to Da Nang in summer?",
+          "Because it's exciting and healthy.",
+          "We can go by plane or by train."
+        ],
+        "correct": 2,
+        "explanation": "Câu vừa nghe: “Because it's exciting and healthy.”."
+      },
+      {
+        "id": "anh5-u7-p3-au5",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "I enjoy painting. I join the art club on Wednesdays.",
+        "options": [
+          "I enjoy painting. I join the art club on Wednesdays.",
+          "We can go by plane or by train.",
+          "Going by train is fun because we see nice views!",
+          "What do you think of Hoi An, Linh?"
+        ],
+        "correct": 0,
+        "explanation": "Câu vừa nghe: “I enjoy painting. I join the art club on Wednesdays.”."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh5-u7-p3-ex1",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "I like playing football.",
+          "Where are you going to visit this summer, Nam?",
+          "I'm going to visit a beautiful island with my family.",
+          "What are you going to do there?"
+        ],
+        "correct": 0,
+        "explanation": "Câu “I like playing football.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh5-u7-p3-ex2",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "I'm going to visit a beautiful island with my family.",
+          "Because it's exciting and healthy.",
+          "What are you going to do there?",
+          "We are going to visit the aquarium and go swimming."
+        ],
+        "correct": 1,
+        "explanation": "Câu “Because it's exciting and healthy.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh5-u7-p3-ex3",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "What are you going to do there?",
+          "We are going to visit the aquarium and go swimming.",
+          "I enjoy painting. I join the art club on Wednesdays.",
+          "Sounds fun! Are you going to buy souvenirs?"
+        ],
+        "correct": 2,
+        "explanation": "Câu “I enjoy painting. I join the art club on Wednesdays.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh5-u7-p3-ex4",
+        "type": "msq",
+        "question_text": "Chọn Đúng/Sai: câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "What do you like doing at school, Minh?",
+          "What do you do in your free time, Sam?",
+          "Why do you like it?",
+          "I usually play football with my friends."
+        ],
+        "correct": [
+          0,
+          2
+        ],
+        "explanation": "Đúng: “What do you like doing at school, Minh?”, “Why do you like it?”. Hai câu còn lại thuộc Unit khác."
+      },
+      {
+        "id": "anh5-u7-p3-ex5",
+        "type": "sa",
+        "question_text": "Viết từ tiếng Anh có nghĩa là “vẽ tranh” (chữ cái đầu: p...):",
+        "correct": "painting",
+        "explanation": "Đáp án: “painting”."
+      }
+    ]
+  }
+}

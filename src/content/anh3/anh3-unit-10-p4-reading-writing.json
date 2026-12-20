@@ -1,0 +1,87 @@
+{
+  "id": "anh3-unit-10-p4",
+  "name": "Part 4: Reading & Writing — Break time activities",
+  "content": {
+    "theory": {
+      "title": "Đọc & Viết — Unit 10: Break time activities",
+      "sections": [
+        {
+          "heading": "1. Reading — Break time fun",
+          "content": "<div class='bg-amber-50 dark:bg-amber-900/20 border-l-4 border-amber-500 p-5 rounded-xl whitespace-pre-line leading-relaxed'>At break time, the playground is busy. Boys play football and basketball. Some girls play skipping. Nam and Mai play chess under a tree. I play hide-and-seek with my friends. Break time is great.</div>"
+        },
+        {
+          "heading": "2. Đề bài (Task) — Luyện viết",
+          "content": "<p>Write about your break time. Say what games you play. Say who you play with. Say how you feel.</p><p class='mt-2 font-semibold'>Độ dài gợi ý: 20–40 words.</p>"
+        },
+        {
+          "heading": "3. Bài mẫu tham khảo (Model answer)",
+          "content": "<p class='italic'>At break time, I go to the playground. I play badminton with my friend Linh. Sometimes we play skipping. We run and laugh a lot. I love break time.</p>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 3, Unit 10</strong> (Break time activities). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Đọc bài và nghe đọc mẫu",
+    "exercises_heading": "Bài tập Đọc hiểu & Viết",
+    "practice": [
+      {
+        "id": "anh3-u10-p4-read1",
+        "type": "reading",
+        "title": "Break time fun",
+        "text": "At break time, the playground is busy. Boys play football and basketball. Some girls play skipping. Nam and Mai play chess under a tree. I play hide-and-seek with my friends. Break time is great."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh3-u10-p4-ex1",
+        "type": "reading",
+        "question": "Read the text and answer the questions.",
+        "passage": "At break time, the playground is busy. Boys play football and basketball. Some girls play skipping. Nam and Mai play chess under a tree. I play hide-and-seek with my friends. Break time is great.",
+        "questions": [
+          {
+            "question": "Who play football?",
+            "options": [
+              "The girls",
+              "The teachers",
+              "The boys",
+              "The cats"
+            ],
+            "correct": 2,
+            "explanation": "Boys play football and basketball."
+          },
+          {
+            "question": "Where do Nam and Mai play chess?",
+            "options": [
+              "In the gym",
+              "Under a tree",
+              "In the library",
+              "At home"
+            ],
+            "correct": 1,
+            "explanation": "Họ chơi cờ dưới gốc cây."
+          },
+          {
+            "question": "What does the writer play?",
+            "options": [
+              "Skipping",
+              "Chess",
+              "Basketball",
+              "Hide-and-seek"
+            ],
+            "correct": 3,
+            "explanation": "I play hide-and-seek."
+          }
+        ]
+      },
+      {
+        "id": "anh3-u10-p4-ex2",
+        "type": "essay",
+        "question": "Write about your break time. Say what games you play. Say who you play with. Say how you feel. (20–40 words)",
+        "answer_guide": "Bài mẫu: At break time, I go to the playground. I play badminton with my friend Linh. Sometimes we play skipping. We run and laugh a lot. I love break time.",
+        "explanation": "Tự đánh giá: đúng chủ đề, câu đủ chủ ngữ – động từ, dùng từ vựng của Unit, viết hoa đầu câu và có dấu chấm."
+      }
+    ]
+  }
+}

@@ -1,0 +1,175 @@
+{
+  "id": "anh4-unit-8-p2",
+  "name": "Part 2: Grammar & Sentence Patterns — My favourite subjects",
+  "content": {
+    "theory": {
+      "title": "Mẫu câu & Ngữ pháp — Unit 8: My favourite subjects",
+      "sections": [
+        {
+          "heading": "1. Mẫu câu & Ngữ pháp trọng tâm — Unit 8",
+          "content": "<div class='grid grid-cols-1 md:grid-cols-2 gap-4'><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200'>Lesson 1: What&#x27;s your favourite subject? – It&#x27;s [subject].</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Hỏi môn học yêu thích.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>What&#x27;s your favourite subject? – It&#x27;s science.</em></p></div><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200'>Lesson 2: Why do you like [subject]? – Because I [reason].</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Hỏi và nói lý do thích một môn học.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>Why do you like PE? – Because I love running.</em></p></div></div>"
+        },
+        {
+          "heading": "2. Câu ví dụ theo từ vựng",
+          "content": "<ul class='list-disc pl-6 space-y-2'><li>I am good at maths. <span class='text-xs text-gray-500'>(Tớ giỏi môn Toán.)</span></li><li>Science is interesting. <span class='text-xs text-gray-500'>(Môn Khoa học rất thú vị.)</span></li><li>We paint in art class. <span class='text-xs text-gray-500'>(Chúng tớ vẽ trong giờ mỹ thuật.)</span></li><li>I like PE because I love running. <span class='text-xs text-gray-500'>(Tớ thích thể dục vì tớ thích chạy.)</span></li><li>Vietnamese is easy for me. <span class='text-xs text-gray-500'>(Môn Tiếng Việt dễ với tớ.)</span></li><li>We use computers in IT. <span class='text-xs text-gray-500'>(Chúng tớ dùng máy tính trong giờ Tin học.)</span></li></ul>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 4, Unit 8</strong> (My favourite subjects). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Ghép câu & Điền từ",
+    "exercises_heading": "Bài tập Mẫu câu & Ngữ pháp",
+    "practice": [
+      {
+        "id": "anh4-u8-p2-m1",
+        "type": "matching",
+        "question": "Ghép câu tiếng Anh với tình huống sử dụng:",
+        "pairs": [
+          {
+            "left": "What's your favourite subject? – It's science.",
+            "right": "Hỏi môn học yêu thích."
+          },
+          {
+            "left": "Why do you like PE? – Because I love running.",
+            "right": "Hỏi và nói lý do thích một môn học."
+          }
+        ],
+        "explanation": "Mỗi mẫu câu dùng trong một tình huống giao tiếp riêng."
+      },
+      {
+        "id": "anh4-u8-p2-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Chọn từ điền vào chỗ trống:",
+        "sentences": [
+          "I am good at {0}. I like numbers.",
+          "We do experiments in {0}.",
+          "We paint pictures in {0}.",
+          "We play games and run in {0}."
+        ],
+        "blanks": [
+          "maths",
+          "science",
+          "art",
+          "PE"
+        ],
+        "explanation": "Đáp án: maths, science, art, PE."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh4-u8-p2-ex1",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “I am good at ______.” (Tớ giỏi môn Toán.)",
+        "options": [
+          "rainy",
+          "maths",
+          "windy",
+          "cloudy"
+        ],
+        "correct": 1,
+        "explanation": "Câu hoàn chỉnh: I am good at maths."
+      },
+      {
+        "id": "anh4-u8-p2-ex2",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “______ is interesting.” (Môn Khoa học rất thú vị.)",
+        "options": [
+          "windy",
+          "cloudy",
+          "science",
+          "cold"
+        ],
+        "correct": 2,
+        "explanation": "Câu hoàn chỉnh: Science is interesting."
+      },
+      {
+        "id": "anh4-u8-p2-ex3",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “We paint in ______ class.” (Chúng tớ vẽ trong giờ mỹ thuật.)",
+        "options": [
+          "cloudy",
+          "cold",
+          "umbrella",
+          "art"
+        ],
+        "correct": 3,
+        "explanation": "Câu hoàn chỉnh: We paint in art class."
+      },
+      {
+        "id": "anh4-u8-p2-ex4",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “I like ______ because I love running.” (Tớ thích thể dục vì tớ thích chạy.)",
+        "options": [
+          "PE",
+          "cold",
+          "umbrella",
+          "bus stop"
+        ],
+        "correct": 0,
+        "explanation": "Câu hoàn chỉnh: I like PE because I love running."
+      },
+      {
+        "id": "anh4-u8-p2-ex5",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “______ is easy for me.” (Môn Tiếng Việt dễ với tớ.)",
+        "options": [
+          "umbrella",
+          "Vietnamese",
+          "bus stop",
+          "bridge"
+        ],
+        "correct": 1,
+        "explanation": "Câu hoàn chỉnh: Vietnamese is easy for me."
+      },
+      {
+        "id": "anh4-u8-p2-ex6",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “We use computers in ______.” (Chúng tớ dùng máy tính trong giờ Tin học.)",
+        "options": [
+          "bus stop",
+          "bridge",
+          "IT",
+          "market"
+        ],
+        "correct": 2,
+        "explanation": "Câu hoàn chỉnh: We use computers in IT."
+      },
+      {
+        "id": "anh4-u8-p2-ex7",
+        "type": "mcq",
+        "question": "Câu “What's your favourite subject? – It's science.” dùng khi nào?",
+        "options": [
+          "Hỏi và trả lời về hoạt động cuối tuần.",
+          "Hỏi môn học yêu thích.",
+          "Hỏi và kể lại việc đã làm cuối tuần trước.",
+          "Hỏi và trả lời về thời tiết."
+        ],
+        "correct": 1,
+        "explanation": "“What's your favourite subject? – It's [subject].”: Hỏi môn học yêu thích."
+      },
+      {
+        "id": "anh4-u8-p2-ex8",
+        "type": "mcq",
+        "question": "Câu “Why do you like PE? – Because I love running.” dùng khi nào?",
+        "options": [
+          "Hỏi và kể lại việc đã làm cuối tuần trước.",
+          "Hỏi và trả lời về thời tiết.",
+          "Hỏi và nói lý do thích một môn học.",
+          "Hỏi thời tiết ở một nơi nào đó."
+        ],
+        "correct": 2,
+        "explanation": "“Why do you like [subject]? – Because I [reason].”: Hỏi và nói lý do thích một môn học."
+      },
+      {
+        "id": "anh4-u8-p2-ex9",
+        "type": "sa",
+        "question_text": "Điền một từ còn thiếu: “I am good at ______. I like numbers.”",
+        "correct": "maths",
+        "explanation": "Đáp án đúng là “maths”."
+      }
+    ]
+  }
+}

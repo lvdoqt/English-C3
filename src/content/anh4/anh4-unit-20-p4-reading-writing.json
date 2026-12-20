@@ -1,0 +1,87 @@
+{
+  "id": "anh4-unit-20-p4",
+  "name": "Part 4: Reading & Writing — At summer camp",
+  "content": {
+    "theory": {
+      "title": "Đọc & Viết — Unit 20: At summer camp",
+      "sections": [
+        {
+          "heading": "1. Reading — My first camp",
+          "content": "<div class='bg-amber-50 dark:bg-amber-900/20 border-l-4 border-amber-500 p-5 rounded-xl whitespace-pre-line leading-relaxed'>This week I am at summer camp near a lake. I sleep in a small tent with two friends. In the morning, we go hiking and carry our backpacks. In the evening, we sit around the campfire and sing songs. I use my torch at night. I love camp.</div>"
+        },
+        {
+          "heading": "2. Đề bài (Task) — Luyện viết",
+          "content": "<p>Write about summer camp. Say where you sleep and what you do there.</p><p class='mt-2 font-semibold'>Độ dài gợi ý: 25–50 words.</p>"
+        },
+        {
+          "heading": "3. Bài mẫu tham khảo (Model answer)",
+          "content": "<p class='italic'>I am at summer camp this week. I sleep in a tent with my friends. In the morning we go hiking with our backpacks. In the evening we sing around the campfire. I use a torch at night. Camp is great fun.</p>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 4, Unit 20</strong> (At summer camp). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Đọc bài và nghe đọc mẫu",
+    "exercises_heading": "Bài tập Đọc hiểu & Viết",
+    "practice": [
+      {
+        "id": "anh4-u20-p4-read1",
+        "type": "reading",
+        "title": "My first camp",
+        "text": "This week I am at summer camp near a lake. I sleep in a small tent with two friends. In the morning, we go hiking and carry our backpacks. In the evening, we sit around the campfire and sing songs. I use my torch at night. I love camp."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh4-u20-p4-ex1",
+        "type": "reading",
+        "question": "Read the text and answer the questions.",
+        "passage": "This week I am at summer camp near a lake. I sleep in a small tent with two friends. In the morning, we go hiking and carry our backpacks. In the evening, we sit around the campfire and sing songs. I use my torch at night. I love camp.",
+        "questions": [
+          {
+            "question": "Where is the camp?",
+            "options": [
+              "Near a lake",
+              "In a city",
+              "At school",
+              "On a beach"
+            ],
+            "correct": 0,
+            "explanation": "Trại ở gần một cái hồ."
+          },
+          {
+            "question": "Who does the writer share the tent with?",
+            "options": [
+              "His teacher",
+              "His brother",
+              "Two friends",
+              "His parents"
+            ],
+            "correct": 2,
+            "explanation": "Bạn ấy ở chung lều với hai người bạn."
+          },
+          {
+            "question": "What do they do around the campfire?",
+            "options": [
+              "Cook rice",
+              "Play football",
+              "Do homework",
+              "Sing songs"
+            ],
+            "correct": 3,
+            "explanation": "Họ hát quanh đống lửa trại."
+          }
+        ]
+      },
+      {
+        "id": "anh4-u20-p4-ex2",
+        "type": "essay",
+        "question": "Write about summer camp. Say where you sleep and what you do there. (25–50 words)",
+        "answer_guide": "Bài mẫu: I am at summer camp this week. I sleep in a tent with my friends. In the morning we go hiking with our backpacks. In the evening we sing around the campfire. I use a torch at night. Camp is great fun.",
+        "explanation": "Tự đánh giá: đúng chủ đề, câu đủ chủ ngữ – động từ, dùng từ vựng của Unit, viết hoa đầu câu và có dấu chấm."
+      }
+    ]
+  }
+}

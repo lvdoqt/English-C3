@@ -1,0 +1,87 @@
+{
+  "id": "anh4-unit-3-p4",
+  "name": "Part 4: Reading & Writing — My week",
+  "content": {
+    "theory": {
+      "title": "Đọc & Viết — Unit 3: My week",
+      "sections": [
+        {
+          "heading": "1. Reading — Lucy's week",
+          "content": "<div class='bg-amber-50 dark:bg-amber-900/20 border-l-4 border-amber-500 p-5 rounded-xl whitespace-pre-line leading-relaxed'>Lucy goes to school from Monday to Friday. On Monday she has music. On Wednesday she plays football with her friends. On Saturday she helps her mum at home. On Sunday she visits her grandma and they cook together. Sunday is her favourite day.</div>"
+        },
+        {
+          "heading": "2. Đề bài (Task) — Luyện viết",
+          "content": "<p>Write about your week. Say what you do on three different days.</p><p class='mt-2 font-semibold'>Độ dài gợi ý: 25–50 words.</p>"
+        },
+        {
+          "heading": "3. Bài mẫu tham khảo (Model answer)",
+          "content": "<p class='italic'>I go to school from Monday to Friday. On Monday I have English. On Wednesday I play football with my friends. On Saturday I help my mum at home. On Sunday I visit my grandma. I love the weekend.</p>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 4, Unit 3</strong> (My week). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Đọc bài và nghe đọc mẫu",
+    "exercises_heading": "Bài tập Đọc hiểu & Viết",
+    "practice": [
+      {
+        "id": "anh4-u3-p4-read1",
+        "type": "reading",
+        "title": "Lucy's week",
+        "text": "Lucy goes to school from Monday to Friday. On Monday she has music. On Wednesday she plays football with her friends. On Saturday she helps her mum at home. On Sunday she visits her grandma and they cook together. Sunday is her favourite day."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh4-u3-p4-ex1",
+        "type": "reading",
+        "question": "Read the text and answer the questions.",
+        "passage": "Lucy goes to school from Monday to Friday. On Monday she has music. On Wednesday she plays football with her friends. On Saturday she helps her mum at home. On Sunday she visits her grandma and they cook together. Sunday is her favourite day.",
+        "questions": [
+          {
+            "question": "What does Lucy have on Monday?",
+            "options": [
+              "Music",
+              "Art",
+              "English",
+              "Maths"
+            ],
+            "correct": 0,
+            "explanation": "Thứ Hai Lucy học nhạc (music)."
+          },
+          {
+            "question": "What does Lucy do on Saturday?",
+            "options": [
+              "Plays football",
+              "Visits her grandma",
+              "Goes to school",
+              "Helps her mum"
+            ],
+            "correct": 3,
+            "explanation": "Thứ Bảy Lucy giúp mẹ ở nhà."
+          },
+          {
+            "question": "What is Lucy's favourite day?",
+            "options": [
+              "Monday",
+              "Friday",
+              "Saturday",
+              "Sunday"
+            ],
+            "correct": 3,
+            "explanation": "Bài viết nói Sunday là ngày cô bé thích nhất."
+          }
+        ]
+      },
+      {
+        "id": "anh4-u3-p4-ex2",
+        "type": "essay",
+        "question": "Write about your week. Say what you do on three different days. (25–50 words)",
+        "answer_guide": "Bài mẫu: I go to school from Monday to Friday. On Monday I have English. On Wednesday I play football with my friends. On Saturday I help my mum at home. On Sunday I visit my grandma. I love the weekend.",
+        "explanation": "Tự đánh giá: đúng chủ đề, câu đủ chủ ngữ – động từ, dùng từ vựng của Unit, viết hoa đầu câu và có dấu chấm."
+      }
+    ]
+  }
+}

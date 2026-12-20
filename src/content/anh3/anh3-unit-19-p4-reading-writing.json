@@ -1,0 +1,87 @@
+{
+  "id": "anh3-unit-19-p4",
+  "name": "Part 4: Reading & Writing — Outdoor activities",
+  "content": {
+    "theory": {
+      "title": "Đọc & Viết — Unit 19: Outdoor activities",
+      "sections": [
+        {
+          "heading": "1. Reading — A day at the beach",
+          "content": "<div class='bg-amber-50 dark:bg-amber-900/20 border-l-4 border-amber-500 p-5 rounded-xl whitespace-pre-line leading-relaxed'>On Saturday, my family goes to the beach. The sun is hot and the sea is blue. My brother and I build a sandcastle. My parents walk by the sea. We have a picnic under a big umbrella.</div>"
+        },
+        {
+          "heading": "2. Đề bài (Task) — Luyện viết",
+          "content": "<p>Write about an outdoor day. Say where you go. Say what you do there. Say who goes with you.</p><p class='mt-2 font-semibold'>Độ dài gợi ý: 20–40 words.</p>"
+        },
+        {
+          "heading": "3. Bài mẫu tham khảo (Model answer)",
+          "content": "<p class='italic'>On Sunday, I go to the park with my family. We have a picnic under a tree. I cycle with my brother. My mother and father walk. We love outdoor days.</p>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 3, Unit 19</strong> (Outdoor activities). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Đọc bài và nghe đọc mẫu",
+    "exercises_heading": "Bài tập Đọc hiểu & Viết",
+    "practice": [
+      {
+        "id": "anh3-u19-p4-read1",
+        "type": "reading",
+        "title": "A day at the beach",
+        "text": "On Saturday, my family goes to the beach. The sun is hot and the sea is blue. My brother and I build a sandcastle. My parents walk by the sea. We have a picnic under a big umbrella."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh3-u19-p4-ex1",
+        "type": "reading",
+        "question": "Read the text and answer the questions.",
+        "passage": "On Saturday, my family goes to the beach. The sun is hot and the sea is blue. My brother and I build a sandcastle. My parents walk by the sea. We have a picnic under a big umbrella.",
+        "questions": [
+          {
+            "question": "When does the family go to the beach?",
+            "options": [
+              "On Saturday",
+              "On Monday",
+              "On Friday",
+              "On Sunday"
+            ],
+            "correct": 0,
+            "explanation": "On Saturday."
+          },
+          {
+            "question": "What do the children build?",
+            "options": [
+              "A house",
+              "A boat",
+              "A sandcastle",
+              "A kite"
+            ],
+            "correct": 2,
+            "explanation": "We build a sandcastle."
+          },
+          {
+            "question": "Where do they have a picnic?",
+            "options": [
+              "In the sea",
+              "Under a big umbrella",
+              "In a car",
+              "At home"
+            ],
+            "correct": 1,
+            "explanation": "Dã ngoại dưới chiếc ô lớn."
+          }
+        ]
+      },
+      {
+        "id": "anh3-u19-p4-ex2",
+        "type": "essay",
+        "question": "Write about an outdoor day. Say where you go. Say what you do there. Say who goes with you. (20–40 words)",
+        "answer_guide": "Bài mẫu: On Sunday, I go to the park with my family. We have a picnic under a tree. I cycle with my brother. My mother and father walk. We love outdoor days.",
+        "explanation": "Tự đánh giá: đúng chủ đề, câu đủ chủ ngữ – động từ, dùng từ vựng của Unit, viết hoa đầu câu và có dấu chấm."
+      }
+    ]
+  }
+}

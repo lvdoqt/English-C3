@@ -1,0 +1,175 @@
+{
+  "id": "anh4-unit-13-p2",
+  "name": "Part 2: Grammar & Sentence Patterns — Appearance",
+  "content": {
+    "theory": {
+      "title": "Mẫu câu & Ngữ pháp — Unit 13: Appearance",
+      "sections": [
+        {
+          "heading": "1. Mẫu câu & Ngữ pháp trọng tâm — Unit 13",
+          "content": "<div class='grid grid-cols-1 md:grid-cols-2 gap-4'><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200'>Lesson 1: What does he/she look like? – He/She is [adjective].</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Hỏi và trả lời về ngoại hình.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>What does she look like? – She is tall and slim.</em></p></div><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200'>Lesson 2: He/She has [hair/eyes]. / He/She wears [glasses].</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Miêu tả tóc, mắt và đồ đeo.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>He has curly hair and wears glasses.</em></p></div></div>"
+        },
+        {
+          "heading": "2. Câu ví dụ theo từ vựng",
+          "content": "<ul class='list-disc pl-6 space-y-2'><li>My brother is tall. <span class='text-xs text-gray-500'>(Anh trai tớ cao.)</span></li><li>She is short and thin. <span class='text-xs text-gray-500'>(Cô ấy thấp và gầy.)</span></li><li>Her dad is slim. <span class='text-xs text-gray-500'>(Bố cô ấy mảnh khảnh.)</span></li><li>He has curly hair. <span class='text-xs text-gray-500'>(Cậu ấy có tóc xoăn.)</span></li><li>My teacher wears glasses. <span class='text-xs text-gray-500'>(Cô giáo tớ đeo kính.)</span></li><li>The farmer is strong. <span class='text-xs text-gray-500'>(Người nông dân rất khỏe.)</span></li></ul>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 4, Unit 13</strong> (Appearance). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Ghép câu & Điền từ",
+    "exercises_heading": "Bài tập Mẫu câu & Ngữ pháp",
+    "practice": [
+      {
+        "id": "anh4-u13-p2-m1",
+        "type": "matching",
+        "question": "Ghép câu tiếng Anh với tình huống sử dụng:",
+        "pairs": [
+          {
+            "left": "What does she look like? – She is tall and slim.",
+            "right": "Hỏi và trả lời về ngoại hình."
+          },
+          {
+            "left": "He has curly hair and wears glasses.",
+            "right": "Miêu tả tóc, mắt và đồ đeo."
+          }
+        ],
+        "explanation": "Mỗi mẫu câu dùng trong một tình huống giao tiếp riêng."
+      },
+      {
+        "id": "anh4-u13-p2-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Chọn từ điền vào chỗ trống:",
+        "sentences": [
+          "The basketball player is very {0}.",
+          "My sister is not tall. She is {0}.",
+          "The boy has {0} hair.",
+          "She wears {0} to read books."
+        ],
+        "blanks": [
+          "tall",
+          "short",
+          "curly",
+          "glasses"
+        ],
+        "explanation": "Đáp án: tall, short, curly, glasses."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh4-u13-p2-ex1",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “My brother is ______.” (Anh trai tớ cao.)",
+        "options": [
+          "draw",
+          "cook",
+          "tall",
+          "ride a bike"
+        ],
+        "correct": 2,
+        "explanation": "Câu hoàn chỉnh: My brother is tall."
+      },
+      {
+        "id": "anh4-u13-p2-ex2",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “She is ______ and thin.” (Cô ấy thấp và gầy.)",
+        "options": [
+          "cook",
+          "ride a bike",
+          "sing",
+          "short"
+        ],
+        "correct": 3,
+        "explanation": "Câu hoàn chỉnh: She is short and thin."
+      },
+      {
+        "id": "anh4-u13-p2-ex3",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “Her dad is ______.” (Bố cô ấy mảnh khảnh.)",
+        "options": [
+          "slim",
+          "ride a bike",
+          "sing",
+          "library"
+        ],
+        "correct": 0,
+        "explanation": "Câu hoàn chỉnh: Her dad is slim."
+      },
+      {
+        "id": "anh4-u13-p2-ex4",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “He has ______ hair.” (Cậu ấy có tóc xoăn.)",
+        "options": [
+          "sing",
+          "curly",
+          "library",
+          "computer room"
+        ],
+        "correct": 1,
+        "explanation": "Câu hoàn chỉnh: He has curly hair."
+      },
+      {
+        "id": "anh4-u13-p2-ex5",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “My teacher wears ______.” (Cô giáo tớ đeo kính.)",
+        "options": [
+          "library",
+          "computer room",
+          "glasses",
+          "gym"
+        ],
+        "correct": 2,
+        "explanation": "Câu hoàn chỉnh: My teacher wears glasses."
+      },
+      {
+        "id": "anh4-u13-p2-ex6",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “The farmer is ______.” (Người nông dân rất khỏe.)",
+        "options": [
+          "computer room",
+          "gym",
+          "playground",
+          "strong"
+        ],
+        "correct": 3,
+        "explanation": "Câu hoàn chỉnh: The farmer is strong."
+      },
+      {
+        "id": "anh4-u13-p2-ex7",
+        "type": "mcq",
+        "question": "Câu “What does she look like? – She is tall and slim.” dùng khi nào?",
+        "options": [
+          "Hỏi môn học yêu thích.",
+          "Hỏi và nói lý do thích một môn học.",
+          "Hỏi và trả lời về ngoại hình.",
+          "Hỏi và trả lời về môn thể thao yêu thích."
+        ],
+        "correct": 2,
+        "explanation": "“What does he/she look like? – He/She is [adjective].”: Hỏi và trả lời về ngoại hình."
+      },
+      {
+        "id": "anh4-u13-p2-ex8",
+        "type": "mcq",
+        "question": "Câu “He has curly hair and wears glasses.” dùng khi nào?",
+        "options": [
+          "Hỏi và nói lý do thích một môn học.",
+          "Hỏi và trả lời về môn thể thao yêu thích.",
+          "Hỏi bạn có thích một môn thể thao không.",
+          "Miêu tả tóc, mắt và đồ đeo."
+        ],
+        "correct": 3,
+        "explanation": "“He/She has [hair/eyes]. / He/She wears [glasses].”: Miêu tả tóc, mắt và đồ đeo."
+      },
+      {
+        "id": "anh4-u13-p2-ex9",
+        "type": "sa",
+        "question_text": "Điền một từ còn thiếu: “The basketball player is very ______.”",
+        "correct": "tall",
+        "explanation": "Đáp án đúng là “tall”."
+      }
+    ]
+  }
+}

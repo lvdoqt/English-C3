@@ -1,0 +1,199 @@
+{
+  "id": "anh3-unit-11-p5",
+  "name": "Part 5: Practice & Review — My family",
+  "content": {
+    "theory": {
+      "title": "Ôn tập & Tự kiểm tra — Unit 11: My family",
+      "sections": [
+        {
+          "heading": "1. Tóm tắt Unit 11: My family",
+          "content": "<p class='font-bold'>Từ vựng:</p><ul class='list-disc pl-6 space-y-1'><li><strong>father</strong> /ˈfɑːðə/ — bố</li><li><strong>mother</strong> /ˈmʌðə/ — mẹ</li><li><strong>brother</strong> /ˈbrʌðə/ — anh/em trai</li><li><strong>sister</strong> /ˈsɪstə/ — chị/em gái</li><li><strong>grandmother</strong> /ˈɡrænmʌðə/ — bà</li><li><strong>grandfather</strong> /ˈɡrænfɑːðə/ — ông</li></ul><p class='font-bold mt-3'>Mẫu câu:</p><ul class='list-disc pl-6 space-y-1'><li><strong>Who&#x27;s that? - He&#x27;s / She&#x27;s my [family member].</strong> → <em>Who&#x27;s that? - She&#x27;s my sister.</em> (Hỏi và nói người đó là ai trong gia đình.)</li><li><strong>How old is your [family member]? - He&#x27;s / She&#x27;s [number].</strong> → <em>How old is your brother? - He&#x27;s ten.</em> (Hỏi tuổi người thân.)</li></ul>"
+        },
+        {
+          "heading": "2. Cách tự ôn tập hiệu quả",
+          "content": "<ol class='list-decimal pl-6 space-y-2'><li>Đọc to từ vựng và mẫu câu 2 lần, che nghĩa tiếng Việt để tự kiểm tra.</li><li>Lưu 3 từ khó vào Sổ từ SRS bằng nút ★ và ôn lại ngày hôm sau.</li><li>Nói 2–3 câu về chủ đề Unit với người thân.</li></ol>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 3, Unit 11</strong> (My family). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Ghép từ & Điền từ",
+    "exercises_heading": "Kiểm tra cuối Unit",
+    "practice": [
+      {
+        "id": "anh3-u11-p5-m1",
+        "type": "matching",
+        "question": "Ghép nhanh từ với nghĩa:",
+        "pairs": [
+          {
+            "left": "father",
+            "right": "bố"
+          },
+          {
+            "left": "mother",
+            "right": "mẹ"
+          },
+          {
+            "left": "brother",
+            "right": "anh/em trai"
+          },
+          {
+            "left": "sister",
+            "right": "chị/em gái"
+          },
+          {
+            "left": "grandmother",
+            "right": "bà"
+          },
+          {
+            "left": "grandfather",
+            "right": "ông"
+          }
+        ],
+        "explanation": "Ôn lại các cặp ghép sai ở Part 1."
+      },
+      {
+        "id": "anh3-u11-p5-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Điền từ thích hợp:",
+        "sentences": [
+          "My {0} is a doctor. He is tall.",
+          "My {0} cooks dinner.",
+          "My {0} is my mother's mother.",
+          "My little {0} is five years old."
+        ],
+        "blanks": [
+          "father",
+          "mother",
+          "grandmother",
+          "sister"
+        ],
+        "explanation": "Đáp án: father, mother, grandmother, sister."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh3-u11-p5-ex1",
+        "type": "mcq",
+        "question": "Từ tiếng Anh nào có nghĩa là “bố”?",
+        "options": [
+          "fish",
+          "father",
+          "chicken",
+          "vegetables"
+        ],
+        "correct": 1,
+        "explanation": "“bố” là “father”."
+      },
+      {
+        "id": "anh3-u11-p5-ex2",
+        "type": "mcq",
+        "question": "Từ “mother” có nghĩa là gì?",
+        "options": [
+          "cơm, gạo",
+          "cá",
+          "mẹ",
+          "thịt gà"
+        ],
+        "correct": 2,
+        "explanation": "mother: mẹ."
+      },
+      {
+        "id": "anh3-u11-p5-ex3",
+        "type": "mcq",
+        "question": "Từ tiếng Anh nào có nghĩa là “anh/em trai”?",
+        "options": [
+          "vegetables",
+          "milk",
+          "water",
+          "brother"
+        ],
+        "correct": 3,
+        "explanation": "“anh/em trai” là “brother”."
+      },
+      {
+        "id": "anh3-u11-p5-ex4",
+        "type": "mcq",
+        "question": "Từ “sister” có nghĩa là gì?",
+        "options": [
+          "chị/em gái",
+          "thịt gà",
+          "rau củ",
+          "sữa"
+        ],
+        "correct": 0,
+        "explanation": "sister: chị/em gái."
+      },
+      {
+        "id": "anh3-u11-p5-ex5",
+        "type": "mcq",
+        "question": "Điền từ đúng: “My ______ is old.”",
+        "options": [
+          "watch TV",
+          "park",
+          "beach",
+          "grandmother"
+        ],
+        "correct": 3,
+        "explanation": "Câu đầy đủ: My grandmother is old."
+      },
+      {
+        "id": "anh3-u11-p5-ex6",
+        "type": "matching",
+        "question": "Nối từ với nghĩa đúng:",
+        "pairs": [
+          {
+            "left": "father",
+            "right": "bố"
+          },
+          {
+            "left": "mother",
+            "right": "mẹ"
+          },
+          {
+            "left": "brother",
+            "right": "anh/em trai"
+          },
+          {
+            "left": "sister",
+            "right": "chị/em gái"
+          },
+          {
+            "left": "grandmother",
+            "right": "bà"
+          }
+        ],
+        "explanation": "Ôn lại bảng từ vựng ở Part 1."
+      },
+      {
+        "id": "anh3-u11-p5-ex7",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Điền từ vào câu:",
+        "sentences": [
+          "My {0} is a doctor. He is tall.",
+          "My {0} cooks dinner.",
+          "My {0} is my mother's mother.",
+          "My little {0} is five years old."
+        ],
+        "blanks": [
+          "father",
+          "mother",
+          "grandmother",
+          "sister"
+        ],
+        "explanation": "Đáp án: father, mother, grandmother, sister."
+      },
+      {
+        "id": "anh3-u11-p5-ex8",
+        "type": "sa",
+        "question_text": "Viết từ tiếng Anh có nghĩa là “ông” (chữ cái đầu: g...):",
+        "correct": "grandfather",
+        "explanation": "Đáp án: “grandfather”."
+      }
+    ]
+  }
+}

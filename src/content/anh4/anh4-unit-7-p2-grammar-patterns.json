@@ -1,0 +1,175 @@
+{
+  "id": "anh4-unit-7-p2",
+  "name": "Part 2: Grammar & Sentence Patterns — Our timetables",
+  "content": {
+    "theory": {
+      "title": "Mẫu câu & Ngữ pháp — Unit 7: Our timetables",
+      "sections": [
+        {
+          "heading": "1. Mẫu câu & Ngữ pháp trọng tâm — Unit 7",
+          "content": "<div class='grid grid-cols-1 md:grid-cols-2 gap-4'><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200'>Lesson 1: What do you have on [day]? – I have [subject].</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Hỏi và trả lời về môn học trong ngày.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>What do you have on Tuesday? – I have art.</em></p></div><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200'>Lesson 2: When do you have [subject]? – I have it on [day].</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Hỏi bạn học môn nào vào ngày nào.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>When do you have music? – I have it on Thursday.</em></p></div></div>"
+        },
+        {
+          "heading": "2. Câu ví dụ theo từ vựng",
+          "content": "<ul class='list-disc pl-6 space-y-2'><li>Our timetable is on the wall. <span class='text-xs text-gray-500'>(Thời khóa biểu của chúng tớ ở trên tường.)</span></li><li>Maths is my favourite subject. <span class='text-xs text-gray-500'>(Toán là môn học yêu thích của tớ.)</span></li><li>The first lesson starts at seven. <span class='text-xs text-gray-500'>(Tiết học đầu tiên bắt đầu lúc bảy giờ.)</span></li><li>We have art on Tuesday. <span class='text-xs text-gray-500'>(Chúng tớ học mỹ thuật vào thứ Ba.)</span></li><li>I have music on Thursday. <span class='text-xs text-gray-500'>(Tớ học nhạc vào thứ Năm.)</span></li><li>What do we have today? <span class='text-xs text-gray-500'>(Hôm nay chúng ta học môn gì?)</span></li></ul>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 4, Unit 7</strong> (Our timetables). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Ghép câu & Điền từ",
+    "exercises_heading": "Bài tập Mẫu câu & Ngữ pháp",
+    "practice": [
+      {
+        "id": "anh4-u7-p2-m1",
+        "type": "matching",
+        "question": "Ghép câu tiếng Anh với tình huống sử dụng:",
+        "pairs": [
+          {
+            "left": "What do you have on Tuesday? – I have art.",
+            "right": "Hỏi và trả lời về môn học trong ngày."
+          },
+          {
+            "left": "When do you have music? – I have it on Thursday.",
+            "right": "Hỏi bạn học môn nào vào ngày nào."
+          }
+        ],
+        "explanation": "Mỗi mẫu câu dùng trong một tình huống giao tiếp riêng."
+      },
+      {
+        "id": "anh4-u7-p2-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Chọn từ điền vào chỗ trống:",
+        "sentences": [
+          "Look at the {0}. We have maths now.",
+          "English is my favourite {0}.",
+          "The first {0} starts at seven.",
+          "The day after Monday is {0}."
+        ],
+        "blanks": [
+          "timetable",
+          "subject",
+          "lesson",
+          "Tuesday"
+        ],
+        "explanation": "Đáp án: timetable, subject, lesson, Tuesday."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh4-u7-p2-ex1",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “Our ______ is on the wall.” (Thời khóa biểu của chúng tớ ở trên tường.)",
+        "options": [
+          "timetable",
+          "wash",
+          "tidy",
+          "watch TV"
+        ],
+        "correct": 0,
+        "explanation": "Câu hoàn chỉnh: Our timetable is on the wall."
+      },
+      {
+        "id": "anh4-u7-p2-ex2",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “Maths is my favourite ______.” (Toán là môn học yêu thích của tớ.)",
+        "options": [
+          "tidy",
+          "subject",
+          "watch TV",
+          "often"
+        ],
+        "correct": 1,
+        "explanation": "Câu hoàn chỉnh: Maths is my favourite subject."
+      },
+      {
+        "id": "anh4-u7-p2-ex3",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “The first ______ starts at seven.” (Tiết học đầu tiên bắt đầu lúc bảy giờ.)",
+        "options": [
+          "watch TV",
+          "often",
+          "lesson",
+          "zoo"
+        ],
+        "correct": 2,
+        "explanation": "Câu hoàn chỉnh: The first lesson starts at seven."
+      },
+      {
+        "id": "anh4-u7-p2-ex4",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “We have art on ______.” (Chúng tớ học mỹ thuật vào thứ Ba.)",
+        "options": [
+          "often",
+          "zoo",
+          "park",
+          "Tuesday"
+        ],
+        "correct": 3,
+        "explanation": "Câu hoàn chỉnh: We have art on Tuesday."
+      },
+      {
+        "id": "anh4-u7-p2-ex5",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “I have music on ______.” (Tớ học nhạc vào thứ Năm.)",
+        "options": [
+          "Thursday",
+          "zoo",
+          "park",
+          "cinema"
+        ],
+        "correct": 0,
+        "explanation": "Câu hoàn chỉnh: I have music on Thursday."
+      },
+      {
+        "id": "anh4-u7-p2-ex6",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “What do we have ______?” (Hôm nay chúng ta học môn gì?)",
+        "options": [
+          "park",
+          "today",
+          "cinema",
+          "picnic"
+        ],
+        "correct": 1,
+        "explanation": "Câu hoàn chỉnh: What do we have today?"
+      },
+      {
+        "id": "anh4-u7-p2-ex7",
+        "type": "mcq",
+        "question": "Câu “What do you have on Tuesday? – I have art.” dùng khi nào?",
+        "options": [
+          "Hỏi và trả lời về môn học trong ngày.",
+          "Hỏi và nói lý do thích một môn học.",
+          "Hỏi và trả lời về môn thể thao yêu thích.",
+          "Hỏi bạn có thích một môn thể thao không."
+        ],
+        "correct": 0,
+        "explanation": "“What do you have on [day]? – I have [subject].”: Hỏi và trả lời về môn học trong ngày."
+      },
+      {
+        "id": "anh4-u7-p2-ex8",
+        "type": "mcq",
+        "question": "Câu “When do you have music? – I have it on Thursday.” dùng khi nào?",
+        "options": [
+          "Hỏi và trả lời về môn thể thao yêu thích.",
+          "Hỏi bạn học môn nào vào ngày nào.",
+          "Hỏi bạn có thích một môn thể thao không.",
+          "Hỏi và trả lời về nơi đã đi nghỉ."
+        ],
+        "correct": 1,
+        "explanation": "“When do you have [subject]? – I have it on [day].”: Hỏi bạn học môn nào vào ngày nào."
+      },
+      {
+        "id": "anh4-u7-p2-ex9",
+        "type": "sa",
+        "question_text": "Điền một từ còn thiếu: “Look at the ______. We have maths now.”",
+        "correct": "timetable",
+        "explanation": "Đáp án đúng là “timetable”."
+      }
+    ]
+  }
+}

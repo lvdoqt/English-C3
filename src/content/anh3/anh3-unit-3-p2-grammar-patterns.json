@@ -1,0 +1,175 @@
+{
+  "id": "anh3-unit-3-p2",
+  "name": "Part 2: Grammar & Sentence Patterns — Our friends",
+  "content": {
+    "theory": {
+      "title": "Mẫu câu & Ngữ pháp — Unit 3: Our friends",
+      "sections": [
+        {
+          "heading": "1. Mẫu câu & Ngữ pháp trọng tâm — Unit 3",
+          "content": "<div class='grid grid-cols-1 md:grid-cols-2 gap-4'><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200'>Lesson 1: This is [name].</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Giới thiệu người ở gần.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>This is my friend Nam.</em></p></div><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200'>Lesson 2: Is that [name]? - Yes, it is. / No, it isn&#x27;t.</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Hỏi người ở xa là ai.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>Is that Mai? - Yes, it is.</em></p></div></div>"
+        },
+        {
+          "heading": "2. Câu ví dụ theo từ vựng",
+          "content": "<ul class='list-disc pl-6 space-y-2'><li>This is my friend. <span class='text-xs text-gray-500'>(Đây là bạn của mình.)</span></li><li>That is my bag. <span class='text-xs text-gray-500'>(Kia là cặp của mình.)</span></li><li>He is a nice boy. <span class='text-xs text-gray-500'>(Cậu ấy là một cậu bé tốt.)</span></li><li>She is a happy girl. <span class='text-xs text-gray-500'>(Cô ấy là một cô bé vui vẻ.)</span></li><li>I&#x27;m eight years old. <span class='text-xs text-gray-500'>(Mình tám tuổi.)</span></li><li>Yes, he is my friend. <span class='text-xs text-gray-500'>(Vâng, cậu ấy là bạn mình.)</span></li></ul>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 3, Unit 3</strong> (Our friends). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Ghép câu & Điền từ",
+    "exercises_heading": "Bài tập Mẫu câu & Ngữ pháp",
+    "practice": [
+      {
+        "id": "anh3-u3-p2-m1",
+        "type": "matching",
+        "question": "Ghép câu tiếng Anh với tình huống sử dụng:",
+        "pairs": [
+          {
+            "left": "This is my friend Nam.",
+            "right": "Giới thiệu người ở gần."
+          },
+          {
+            "left": "Is that Mai? - Yes, it is.",
+            "right": "Hỏi người ở xa là ai."
+          }
+        ],
+        "explanation": "Mỗi mẫu câu dùng trong một tình huống giao tiếp riêng."
+      },
+      {
+        "id": "anh3-u3-p2-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Chọn từ điền vào chỗ trống:",
+        "sentences": [
+          "{0} is my friend Lan.",
+          "He is a {0}. His name is Nam.",
+          "She is a {0}. Her name is Mai.",
+          "I'm nine years {0}."
+        ],
+        "blanks": [
+          "this",
+          "boy",
+          "girl",
+          "old"
+        ],
+        "explanation": "Đáp án: this, boy, girl, old."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh3-u3-p2-ex1",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “______ is my friend.” (Đây là bạn của mình.)",
+        "options": [
+          "this",
+          "computer room",
+          "stand up",
+          "sit down"
+        ],
+        "correct": 0,
+        "explanation": "Câu hoàn chỉnh: This is my friend."
+      },
+      {
+        "id": "anh3-u3-p2-ex2",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “______ is my bag.” (Kia là cặp của mình.)",
+        "options": [
+          "stand up",
+          "that",
+          "sit down",
+          "open"
+        ],
+        "correct": 1,
+        "explanation": "Câu hoàn chỉnh: That is my bag."
+      },
+      {
+        "id": "anh3-u3-p2-ex3",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “He is a nice ______.” (Cậu ấy là một cậu bé tốt.)",
+        "options": [
+          "sit down",
+          "open",
+          "boy",
+          "close"
+        ],
+        "correct": 2,
+        "explanation": "Câu hoàn chỉnh: He is a nice boy."
+      },
+      {
+        "id": "anh3-u3-p2-ex4",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “She is a happy ______.” (Cô ấy là một cô bé vui vẻ.)",
+        "options": [
+          "open",
+          "close",
+          "come in",
+          "girl"
+        ],
+        "correct": 3,
+        "explanation": "Câu hoàn chỉnh: She is a happy girl."
+      },
+      {
+        "id": "anh3-u3-p2-ex5",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “I'm eight years ______.” (Mình tám tuổi.)",
+        "options": [
+          "old",
+          "close",
+          "come in",
+          "be quiet"
+        ],
+        "correct": 0,
+        "explanation": "Câu hoàn chỉnh: I'm eight years old."
+      },
+      {
+        "id": "anh3-u3-p2-ex6",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “______, he is my friend.” (Vâng, cậu ấy là bạn mình.)",
+        "options": [
+          "come in",
+          "yes",
+          "be quiet",
+          "pencil"
+        ],
+        "correct": 1,
+        "explanation": "Câu hoàn chỉnh: Yes, he is my friend."
+      },
+      {
+        "id": "anh3-u3-p2-ex7",
+        "type": "mcq",
+        "question": "Câu “This is my friend Nam.” dùng khi nào?",
+        "options": [
+          "Giới thiệu người ở gần.",
+          "Hỏi thăm sức khỏe và trả lời.",
+          "Hỏi và nói tên.",
+          "Hỏi cách đánh vần tên."
+        ],
+        "correct": 0,
+        "explanation": "“This is [name].”: Giới thiệu người ở gần."
+      },
+      {
+        "id": "anh3-u3-p2-ex8",
+        "type": "mcq",
+        "question": "Câu “Is that Mai? - Yes, it is.” dùng khi nào?",
+        "options": [
+          "Hỏi và nói tên.",
+          "Hỏi người ở xa là ai.",
+          "Hỏi cách đánh vần tên.",
+          "Giới thiệu người ở gần."
+        ],
+        "correct": 1,
+        "explanation": "“Is that [name]? - Yes, it is. / No, it isn't.”: Hỏi người ở xa là ai."
+      },
+      {
+        "id": "anh3-u3-p2-ex9",
+        "type": "sa",
+        "question_text": "Điền một từ còn thiếu: “______ is my friend Lan.”",
+        "correct": "this",
+        "explanation": "Đáp án đúng là “this”."
+      }
+    ]
+  }
+}

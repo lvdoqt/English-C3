@@ -1,0 +1,139 @@
+{
+  "id": "anh5-unit-20-p3",
+  "name": "Part 3: Listening & Speaking — Our summer holiday",
+  "content": {
+    "theory": {
+      "title": "Nghe & Nói — Unit 20: Our summer holiday",
+      "sections": [
+        {
+          "heading": "1. Dialogue — Hội thoại Unit 20",
+          "content": "<div class='bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl p-5 space-y-2'><p><strong class='text-sky-700 dark:text-sky-300'>Mai:</strong> Where are you going to visit this summer, Nam?</p><p><strong class='text-sky-700 dark:text-sky-300'>Nam:</strong> I&#x27;m going to visit a beautiful island with my family.</p><p><strong class='text-sky-700 dark:text-sky-300'>Mai:</strong> What are you going to do there?</p><p><strong class='text-sky-700 dark:text-sky-300'>Nam:</strong> We are going to visit the aquarium and go swimming.</p><p><strong class='text-sky-700 dark:text-sky-300'>Mai:</strong> Sounds fun! Are you going to buy souvenirs?</p><p><strong class='text-sky-700 dark:text-sky-300'>Nam:</strong> Yes, I will buy postcards for our class.</p><p><strong class='text-sky-700 dark:text-sky-300'>Mai:</strong> Have a wonderful summer holiday!</p></div>"
+        },
+        {
+          "heading": "2. Model Sentences — Câu mẫu luyện nói",
+          "content": "<ul class='list-disc pl-6 space-y-2 font-medium'><li>Where are you going to visit this summer? I&#x27;m going to visit Phu Quoc Island.</li><li>What are you going to do there? I&#x27;m going to go camping.</li><li>We have a long summer holiday.</li><li>They are going camping near the lake.</li><li>We will visit a small island.</li></ul>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 5, Unit 20</strong> (Our summer holiday). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Nghe hội thoại & Chọn câu",
+    "exercises_heading": "Bài tập Nghe & Nói",
+    "practice": [
+      {
+        "id": "anh5-u20-p3-read1",
+        "type": "reading",
+        "title": "Dialogue — Our summer holiday",
+        "text": "Mai: Where are you going to visit this summer, Nam?\nNam: I'm going to visit a beautiful island with my family.\nMai: What are you going to do there?\nNam: We are going to visit the aquarium and go swimming.\nMai: Sounds fun! Are you going to buy souvenirs?\nNam: Yes, I will buy postcards for our class.\nMai: Have a wonderful summer holiday!"
+      },
+      {
+        "id": "anh5-u20-p3-au1",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "I'm going to visit a beautiful island with my family.",
+        "options": [
+          "They are skating on the path.",
+          "I'm going to visit a beautiful island with my family.",
+          "Let's join them after that.",
+          "Where did you go on your school trip, Bill?"
+        ],
+        "correct": 1,
+        "explanation": "Câu vừa nghe: “I'm going to visit a beautiful island with my family.”."
+      },
+      {
+        "id": "anh5-u20-p3-au3",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "We are going to visit the aquarium and go swimming.",
+        "options": [
+          "Where did you go on your school trip, Bill?",
+          "We went to the science museum.",
+          "How did you get there?",
+          "We are going to visit the aquarium and go swimming."
+        ],
+        "correct": 3,
+        "explanation": "Câu vừa nghe: “We are going to visit the aquarium and go swimming.”."
+      },
+      {
+        "id": "anh5-u20-p3-au5",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "Yes, I will buy postcards for our class.",
+        "options": [
+          "How did you get there?",
+          "Yes, I will buy postcards for our class.",
+          "We went by coach.",
+          "What did you do there?"
+        ],
+        "correct": 1,
+        "explanation": "Câu vừa nghe: “Yes, I will buy postcards for our class.”."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh5-u20-p3-ex1",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "I have a headache and a sore throat.",
+          "I'm going to visit a beautiful island with my family.",
+          "Do you have a fever?",
+          "Yes, I think so."
+        ],
+        "correct": 1,
+        "explanation": "Câu “I'm going to visit a beautiful island with my family.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh5-u20-p3-ex2",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "Do you have a fever?",
+          "Yes, I think so.",
+          "We are going to visit the aquarium and go swimming.",
+          "You should go home and see a doctor."
+        ],
+        "correct": 2,
+        "explanation": "Câu “We are going to visit the aquarium and go swimming.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh5-u20-p3-ex3",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "Yes, I think so.",
+          "You should go home and see a doctor.",
+          "Okay. Should I take medicine?",
+          "Yes, I will buy postcards for our class."
+        ],
+        "correct": 3,
+        "explanation": "Câu “Yes, I will buy postcards for our class.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh5-u20-p3-ex4",
+        "type": "msq",
+        "question_text": "Chọn Đúng/Sai: câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "Where are you going to visit this summer, Nam?",
+          "We sing songs and play the piano.",
+          "What are you going to do there?",
+          "That sounds fun!"
+        ],
+        "correct": [
+          0,
+          2
+        ],
+        "explanation": "Đúng: “Where are you going to visit this summer, Nam?”, “What are you going to do there?”. Hai câu còn lại thuộc Unit khác."
+      },
+      {
+        "id": "anh5-u20-p3-ex5",
+        "type": "sa",
+        "question_text": "Viết từ tiếng Anh có nghĩa là “kỳ nghỉ” (chữ cái đầu: h...):",
+        "correct": "holiday",
+        "explanation": "Đáp án: “holiday”."
+      }
+    ]
+  }
+}

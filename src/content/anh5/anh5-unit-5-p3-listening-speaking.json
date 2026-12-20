@@ -1,0 +1,139 @@
+{
+  "id": "anh5-unit-5-p3",
+  "name": "Part 3: Listening & Speaking — My future job",
+  "content": {
+    "theory": {
+      "title": "Nghe & Nói — Unit 5: My future job",
+      "sections": [
+        {
+          "heading": "1. Dialogue — Hội thoại Unit 5",
+          "content": "<div class='bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl p-5 space-y-2'><p><strong class='text-sky-700 dark:text-sky-300'>Teacher:</strong> What do you want to be, Quan?</p><p><strong class='text-sky-700 dark:text-sky-300'>Quan:</strong> I want to be a firefighter.</p><p><strong class='text-sky-700 dark:text-sky-300'>Teacher:</strong> Why do you want to be a firefighter?</p><p><strong class='text-sky-700 dark:text-sky-300'>Quan:</strong> Because I want to help people.</p><p><strong class='text-sky-700 dark:text-sky-300'>Teacher:</strong> That&#x27;s great! And you, Lisa?</p><p><strong class='text-sky-700 dark:text-sky-300'>Lisa:</strong> I want to be an architect because I like drawing houses.</p><p><strong class='text-sky-700 dark:text-sky-300'>Teacher:</strong> Good luck to both of you!</p></div>"
+        },
+        {
+          "heading": "2. Model Sentences — Câu mẫu luyện nói",
+          "content": "<ul class='list-disc pl-6 space-y-2 font-medium'><li>I want to be a pilot.</li><li>Because I like flying.</li><li>My uncle is a pilot.</li><li>She wants to be an architect.</li><li>A firefighter is brave.</li></ul>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 5, Unit 5</strong> (My future job). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Nghe hội thoại & Chọn câu",
+    "exercises_heading": "Bài tập Nghe & Nói",
+    "practice": [
+      {
+        "id": "anh5-u5-p3-read1",
+        "type": "reading",
+        "title": "Dialogue — My future job",
+        "text": "Teacher: What do you want to be, Quan?\nQuan: I want to be a firefighter.\nTeacher: Why do you want to be a firefighter?\nQuan: Because I want to help people.\nTeacher: That's great! And you, Lisa?\nLisa: I want to be an architect because I like drawing houses.\nTeacher: Good luck to both of you!"
+      },
+      {
+        "id": "anh5-u5-p3-au1",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "I want to be a firefighter.",
+        "options": [
+          "What did you do last year?",
+          "I made a card and gave it to my teacher.",
+          "I want to be a firefighter.",
+          "How lovely! What about you, Mai?"
+        ],
+        "correct": 2,
+        "explanation": "Câu vừa nghe: “I want to be a firefighter.”."
+      },
+      {
+        "id": "anh5-u5-p3-au3",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "Because I want to help people.",
+        "options": [
+          "Because I want to help people.",
+          "How lovely! What about you, Mai?",
+          "I sang a song with my classmates.",
+          "It was a special day for all of us."
+        ],
+        "correct": 0,
+        "explanation": "Câu vừa nghe: “Because I want to help people.”."
+      },
+      {
+        "id": "anh5-u5-p3-au5",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "I want to be an architect because I like drawing houses.",
+        "options": [
+          "It was a special day for all of us.",
+          "How can I stay healthy?",
+          "I want to be an architect because I like drawing houses.",
+          "You should eat lots of vegetables and fruit."
+        ],
+        "correct": 2,
+        "explanation": "Câu vừa nghe: “I want to be an architect because I like drawing houses.”."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh5-u5-p3-ex1",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "Should I drink fizzy drinks?",
+          "No, you shouldn't. Drink water instead.",
+          "I want to be a firefighter.",
+          "And I should exercise and sleep well."
+        ],
+        "correct": 2,
+        "explanation": "Câu “I want to be a firefighter.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh5-u5-p3-ex2",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "No, you shouldn't. Drink water instead.",
+          "And I should exercise and sleep well.",
+          "What's the matter, Lan?",
+          "Because I want to help people."
+        ],
+        "correct": 3,
+        "explanation": "Câu “Because I want to help people.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh5-u5-p3-ex3",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "I want to be an architect because I like drawing houses.",
+          "And I should exercise and sleep well.",
+          "What's the matter, Lan?",
+          "I have a headache and a sore throat."
+        ],
+        "correct": 0,
+        "explanation": "Câu “I want to be an architect because I like drawing houses.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh5-u5-p3-ex4",
+        "type": "msq",
+        "question_text": "Chọn Đúng/Sai: câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "What do you want to be, Quan?",
+          "The hard-working ant and the lazy grasshopper.",
+          "Why do you want to be a firefighter?",
+          "What happened in the end?"
+        ],
+        "correct": [
+          0,
+          2
+        ],
+        "explanation": "Đúng: “What do you want to be, Quan?”, “Why do you want to be a firefighter?”. Hai câu còn lại thuộc Unit khác."
+      },
+      {
+        "id": "anh5-u5-p3-ex5",
+        "type": "sa",
+        "question_text": "Viết từ tiếng Anh có nghĩa là “phi công” (chữ cái đầu: p...):",
+        "correct": "pilot",
+        "explanation": "Đáp án: “pilot”."
+      }
+    ]
+  }
+}

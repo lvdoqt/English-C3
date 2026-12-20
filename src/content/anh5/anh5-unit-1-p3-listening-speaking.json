@@ -1,0 +1,139 @@
+{
+  "id": "anh5-unit-1-p3",
+  "name": "Part 3: Listening & Speaking — All about me",
+  "content": {
+    "theory": {
+      "title": "Nghe & Nói — Unit 1: All about me",
+      "sections": [
+        {
+          "heading": "1. Dialogue — Hội thoại Unit 1",
+          "content": "<div class='bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl p-5 space-y-2'><p><strong class='text-sky-700 dark:text-sky-300'>Linh:</strong> Hi, I&#x27;m Linh. What&#x27;s your name?</p><p><strong class='text-sky-700 dark:text-sky-300'>Tom:</strong> I&#x27;m Tom. Nice to meet you.</p><p><strong class='text-sky-700 dark:text-sky-300'>Linh:</strong> Where are you from, Tom?</p><p><strong class='text-sky-700 dark:text-sky-300'>Tom:</strong> I&#x27;m from Sydney. What about you?</p><p><strong class='text-sky-700 dark:text-sky-300'>Linh:</strong> My hometown is Hue. What is your hobby?</p><p><strong class='text-sky-700 dark:text-sky-300'>Tom:</strong> I like swimming. What is your favourite hobby?</p><p><strong class='text-sky-700 dark:text-sky-300'>Linh:</strong> I love reading comic books.</p></div>"
+        },
+        {
+          "heading": "2. Model Sentences — Câu mẫu luyện nói",
+          "content": "<ul class='list-disc pl-6 space-y-2 font-medium'><li>What is your hobby?</li><li>I&#x27;m from Da Nang, a city in Viet Nam.</li><li>My hobby is drawing.</li><li>What is your address?</li><li>My hometown is by the sea.</li></ul>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 5, Unit 1</strong> (All about me). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Nghe hội thoại & Chọn câu",
+    "exercises_heading": "Bài tập Nghe & Nói",
+    "practice": [
+      {
+        "id": "anh5-u1-p3-read1",
+        "type": "reading",
+        "title": "Dialogue — All about me",
+        "text": "Linh: Hi, I'm Linh. What's your name?\nTom: I'm Tom. Nice to meet you.\nLinh: Where are you from, Tom?\nTom: I'm from Sydney. What about you?\nLinh: My hometown is Hue. What is your hobby?\nTom: I like swimming. What is your favourite hobby?\nLinh: I love reading comic books."
+      },
+      {
+        "id": "anh5-u1-p3-au1",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "I'm Tom. Nice to meet you.",
+        "options": [
+          "What language does she speak?",
+          "She speaks Japanese and a little English.",
+          "I'm Tom. Nice to meet you.",
+          "What do you do in your free time, Sam?"
+        ],
+        "correct": 2,
+        "explanation": "Câu vừa nghe: “I'm Tom. Nice to meet you.”."
+      },
+      {
+        "id": "anh5-u1-p3-au3",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "I'm from Sydney. What about you?",
+        "options": [
+          "I'm from Sydney. What about you?",
+          "What do you do in your free time, Sam?",
+          "I usually play football with my friends.",
+          "How often do you play?"
+        ],
+        "correct": 0,
+        "explanation": "Câu vừa nghe: “I'm from Sydney. What about you?”."
+      },
+      {
+        "id": "anh5-u1-p3-au5",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "I like swimming. What is your favourite hobby?",
+        "options": [
+          "How often do you play?",
+          "Three times a week. What about you?",
+          "I like swimming. What is your favourite hobby?",
+          "I like to surf the Internet."
+        ],
+        "correct": 2,
+        "explanation": "Câu vừa nghe: “I like swimming. What is your favourite hobby?”."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh5-u1-p3-ex1",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "She speaks Japanese and a little English.",
+          "What do you do in your free time, Sam?",
+          "I'm Tom. Nice to meet you.",
+          "I usually play football with my friends."
+        ],
+        "correct": 2,
+        "explanation": "Câu “I'm Tom. Nice to meet you.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh5-u1-p3-ex2",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "What do you do in your free time, Sam?",
+          "I usually play football with my friends.",
+          "How often do you play?",
+          "I'm from Sydney. What about you?"
+        ],
+        "correct": 3,
+        "explanation": "Câu “I'm from Sydney. What about you?” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh5-u1-p3-ex3",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "I like swimming. What is your favourite hobby?",
+          "I usually play football with my friends.",
+          "How often do you play?",
+          "Three times a week. What about you?"
+        ],
+        "correct": 0,
+        "explanation": "Câu “I like swimming. What is your favourite hobby?” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh5-u1-p3-ex4",
+        "type": "msq",
+        "question_text": "Chọn Đúng/Sai: câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "Hi, I'm Linh. What's your name?",
+          "Three times a week. What about you?",
+          "Where are you from, Tom?",
+          "I like to surf the Internet."
+        ],
+        "correct": [
+          0,
+          2
+        ],
+        "explanation": "Đúng: “Hi, I'm Linh. What's your name?”, “Where are you from, Tom?”. Hai câu còn lại thuộc Unit khác."
+      },
+      {
+        "id": "anh5-u1-p3-ex5",
+        "type": "sa",
+        "question_text": "Viết từ tiếng Anh có nghĩa là “sở thích” (chữ cái đầu: h...):",
+        "correct": "hobby",
+        "explanation": "Đáp án: “hobby”."
+      }
+    ]
+  }
+}

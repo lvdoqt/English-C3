@@ -1,0 +1,139 @@
+{
+  "id": "anh3-unit-20-p3",
+  "name": "Part 3: Listening & Speaking — At the zoo",
+  "content": {
+    "theory": {
+      "title": "Nghe & Nói — Unit 20: At the zoo",
+      "sections": [
+        {
+          "heading": "1. Dialogue — Hội thoại Unit 20",
+          "content": "<div class='bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl p-5 space-y-2'><p><strong class='text-sky-700 dark:text-sky-300'>Mai:</strong> We&#x27;re at the zoo! Look at that elephant.</p><p><strong class='text-sky-700 dark:text-sky-300'>Nam:</strong> It&#x27;s so big!</p><p><strong class='text-sky-700 dark:text-sky-300'>Mai:</strong> How many monkeys are there?</p><p><strong class='text-sky-700 dark:text-sky-300'>Nam:</strong> There are five.</p><p><strong class='text-sky-700 dark:text-sky-300'>Mai:</strong> Do you like tigers?</p><p><strong class='text-sky-700 dark:text-sky-300'>Nam:</strong> Yes, I do. They&#x27;re strong.</p></div>"
+        },
+        {
+          "heading": "2. Model Sentences — Câu mẫu luyện nói",
+          "content": "<ul class='list-disc pl-6 space-y-2 font-medium'><li>Look at the monkeys. They&#x27;re funny.</li><li>How many tigers are there? - There are two.</li><li>The elephant is big.</li><li>The monkey likes bananas.</li><li>The tiger is strong.</li></ul>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 3, Unit 20</strong> (At the zoo). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Nghe hội thoại & Chọn câu",
+    "exercises_heading": "Bài tập Nghe & Nói",
+    "practice": [
+      {
+        "id": "anh3-u20-p3-read1",
+        "type": "reading",
+        "title": "Dialogue — At the zoo",
+        "text": "Mai: We're at the zoo! Look at that elephant.\nNam: It's so big!\nMai: How many monkeys are there?\nNam: There are five.\nMai: Do you like tigers?\nNam: Yes, I do. They're strong."
+      },
+      {
+        "id": "anh3-u20-p3-au1",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "It's so big!",
+        "options": [
+          "Here you are.",
+          "It's so big!",
+          "Do you have a pet, Mai?",
+          "Yes, I do. I have a cat."
+        ],
+        "correct": 1,
+        "explanation": "Câu vừa nghe: “It's so big!”."
+      },
+      {
+        "id": "anh3-u20-p3-au3",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "There are five.",
+        "options": [
+          "Yes, I do. I have a cat.",
+          "What colour is it?",
+          "It's white. Do you have a pet?",
+          "There are five."
+        ],
+        "correct": 3,
+        "explanation": "Câu vừa nghe: “There are five.”."
+      },
+      {
+        "id": "anh3-u20-p3-au5",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "Yes, I do. They're strong.",
+        "options": [
+          "It's white. Do you have a pet?",
+          "Yes, I do. They're strong.",
+          "Yes. I have a dog.",
+          "Where's your dog now?"
+        ],
+        "correct": 1,
+        "explanation": "Câu vừa nghe: “Yes, I do. They're strong.”."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh3-u20-p3-ex1",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "My name's Ben.",
+          "It's so big!",
+          "How do you spell your name?",
+          "B-E-N."
+        ],
+        "correct": 1,
+        "explanation": "Câu “It's so big!” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh3-u20-p3-ex2",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "How do you spell your name?",
+          "B-E-N.",
+          "There are five.",
+          "Nice to meet you, Ben."
+        ],
+        "correct": 2,
+        "explanation": "Câu “There are five.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh3-u20-p3-ex3",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "B-E-N.",
+          "Nice to meet you, Ben.",
+          "Nice to meet you, too.",
+          "Yes, I do. They're strong."
+        ],
+        "correct": 3,
+        "explanation": "Câu “Yes, I do. They're strong.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh3-u20-p3-ex4",
+        "type": "msq",
+        "question_text": "Chọn Đúng/Sai: câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "We're at the zoo! Look at that elephant.",
+          "Wow! I'm hungry.",
+          "How many monkeys are there?",
+          "Would you like some chicken?"
+        ],
+        "correct": [
+          0,
+          2
+        ],
+        "explanation": "Đúng: “We're at the zoo! Look at that elephant.”, “How many monkeys are there?”. Hai câu còn lại thuộc Unit khác."
+      },
+      {
+        "id": "anh3-u20-p3-ex5",
+        "type": "sa",
+        "question_text": "Viết từ tiếng Anh có nghĩa là “con voi” (chữ cái đầu: e...):",
+        "correct": "elephant",
+        "explanation": "Đáp án: “elephant”."
+      }
+    ]
+  }
+}

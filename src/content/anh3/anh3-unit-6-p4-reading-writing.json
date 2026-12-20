@@ -1,0 +1,87 @@
+{
+  "id": "anh3-unit-6-p4",
+  "name": "Part 4: Reading & Writing — Our school",
+  "content": {
+    "theory": {
+      "title": "Đọc & Viết — Unit 6: Our school",
+      "sections": [
+        {
+          "heading": "1. Reading — My school",
+          "content": "<div class='bg-amber-50 dark:bg-amber-900/20 border-l-4 border-amber-500 p-5 rounded-xl whitespace-pre-line leading-relaxed'>My school is big and beautiful. It has a library, a gym and a computer room. The playground is behind the classroom. I read books in the library. I play football on the playground. I love my school.</div>"
+        },
+        {
+          "heading": "2. Đề bài (Task) — Luyện viết",
+          "content": "<p>Write about your school. Say what places it has. Say which place you like. Say what you do there.</p><p class='mt-2 font-semibold'>Độ dài gợi ý: 20–40 words.</p>"
+        },
+        {
+          "heading": "3. Bài mẫu tham khảo (Model answer)",
+          "content": "<p class='italic'>My school is big. It has a library, a gym and a playground. I like the playground. I play with my friends there. We are very happy at school.</p>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 3, Unit 6</strong> (Our school). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Đọc bài và nghe đọc mẫu",
+    "exercises_heading": "Bài tập Đọc hiểu & Viết",
+    "practice": [
+      {
+        "id": "anh3-u6-p4-read1",
+        "type": "reading",
+        "title": "My school",
+        "text": "My school is big and beautiful. It has a library, a gym and a computer room. The playground is behind the classroom. I read books in the library. I play football on the playground. I love my school."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh3-u6-p4-ex1",
+        "type": "reading",
+        "question": "Read the text and answer the questions.",
+        "passage": "My school is big and beautiful. It has a library, a gym and a computer room. The playground is behind the classroom. I read books in the library. I play football on the playground. I love my school.",
+        "questions": [
+          {
+            "question": "Where does the writer read books?",
+            "options": [
+              "In the gym",
+              "In the library",
+              "In the classroom",
+              "On the playground"
+            ],
+            "correct": 1,
+            "explanation": "I read books in the library."
+          },
+          {
+            "question": "What does the writer play on the playground?",
+            "options": [
+              "Chess",
+              "Tennis",
+              "Football",
+              "Badminton"
+            ],
+            "correct": 2,
+            "explanation": "I play football on the playground."
+          },
+          {
+            "question": "Where is the playground?",
+            "options": [
+              "Behind the classroom",
+              "In the gym",
+              "Next to the zoo",
+              "In the library"
+            ],
+            "correct": 0,
+            "explanation": "The playground is behind the classroom."
+          }
+        ]
+      },
+      {
+        "id": "anh3-u6-p4-ex2",
+        "type": "essay",
+        "question": "Write about your school. Say what places it has. Say which place you like. Say what you do there. (20–40 words)",
+        "answer_guide": "Bài mẫu: My school is big. It has a library, a gym and a playground. I like the playground. I play with my friends there. We are very happy at school.",
+        "explanation": "Tự đánh giá: đúng chủ đề, câu đủ chủ ngữ – động từ, dùng từ vựng của Unit, viết hoa đầu câu và có dấu chấm."
+      }
+    ]
+  }
+}

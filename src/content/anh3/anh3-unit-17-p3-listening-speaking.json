@@ -1,0 +1,139 @@
+{
+  "id": "anh3-unit-17-p3",
+  "name": "Part 3: Listening & Speaking — Our toys",
+  "content": {
+    "theory": {
+      "title": "Nghe & Nói — Unit 17: Our toys",
+      "sections": [
+        {
+          "heading": "1. Dialogue — Hội thoại Unit 17",
+          "content": "<div class='bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl p-5 space-y-2'><p><strong class='text-sky-700 dark:text-sky-300'>Nam:</strong> Look! I have a new robot.</p><p><strong class='text-sky-700 dark:text-sky-300'>Mai:</strong> Wow! It&#x27;s cool.</p><p><strong class='text-sky-700 dark:text-sky-300'>Nam:</strong> Do you have a robot?</p><p><strong class='text-sky-700 dark:text-sky-300'>Mai:</strong> No, I don&#x27;t. I have a doll.</p><p><strong class='text-sky-700 dark:text-sky-300'>Nam:</strong> Let&#x27;s play together.</p><p><strong class='text-sky-700 dark:text-sky-300'>Mai:</strong> Great idea!</p></div>"
+        },
+        {
+          "heading": "2. Model Sentences — Câu mẫu luyện nói",
+          "content": "<ul class='list-disc pl-6 space-y-2 font-medium'><li>I have a kite.</li><li>Do you have a robot? - Yes, I do.</li><li>She has a pretty doll.</li><li>My robot is red.</li><li>The kite is high.</li></ul>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 3, Unit 17</strong> (Our toys). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Nghe hội thoại & Chọn câu",
+    "exercises_heading": "Bài tập Nghe & Nói",
+    "practice": [
+      {
+        "id": "anh3-u17-p3-read1",
+        "type": "reading",
+        "title": "Dialogue — Our toys",
+        "text": "Nam: Look! I have a new robot.\nMai: Wow! It's cool.\nNam: Do you have a robot?\nMai: No, I don't. I have a doll.\nNam: Let's play together.\nMai: Great idea!"
+      },
+      {
+        "id": "anh3-u17-p3-au1",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "Wow! It's cool.",
+        "options": [
+          "OK, Miss Hoa.",
+          "Everyone, be quiet, please.",
+          "Wow! It's cool.",
+          "Yes, Miss Hoa."
+        ],
+        "correct": 2,
+        "explanation": "Câu vừa nghe: “Wow! It's cool.”."
+      },
+      {
+        "id": "anh3-u17-p3-au3",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "No, I don't. I have a doll.",
+        "options": [
+          "No, I don't. I have a doll.",
+          "Yes, Miss Hoa.",
+          "What's this, Nam?",
+          "It's a school bag."
+        ],
+        "correct": 0,
+        "explanation": "Câu vừa nghe: “No, I don't. I have a doll.”."
+      },
+      {
+        "id": "anh3-u17-p3-au5",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "Great idea!",
+        "options": [
+          "It's a school bag.",
+          "Do you have a pencil?",
+          "Great idea!",
+          "Yes, I do. Here you are."
+        ],
+        "correct": 2,
+        "explanation": "Câu vừa nghe: “Great idea!”."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh3-u17-p3-ex1",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "Is this your house, Nam?",
+          "Yes, it is. Come in.",
+          "Wow! It's cool.",
+          "Is there a garden?"
+        ],
+        "correct": 2,
+        "explanation": "Câu “Wow! It's cool.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh3-u17-p3-ex2",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "Yes, it is. Come in.",
+          "Is there a garden?",
+          "Yes, there is. It's behind the house.",
+          "No, I don't. I have a doll."
+        ],
+        "correct": 3,
+        "explanation": "Câu “No, I don't. I have a doll.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh3-u17-p3-ex3",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "Great idea!",
+          "Is there a garden?",
+          "Yes, there is. It's behind the house.",
+          "Is there a kitchen?"
+        ],
+        "correct": 0,
+        "explanation": "Câu “Great idea!” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh3-u17-p3-ex4",
+        "type": "msq",
+        "question_text": "Chọn Đúng/Sai: câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "Look! I have a new robot.",
+          "Touch your head.",
+          "Do you have a robot?",
+          "OK. This is my head."
+        ],
+        "correct": [
+          0,
+          2
+        ],
+        "explanation": "Đúng: “Look! I have a new robot.”, “Do you have a robot?”. Hai câu còn lại thuộc Unit khác."
+      },
+      {
+        "id": "anh3-u17-p3-ex5",
+        "type": "sa",
+        "question_text": "Viết từ tiếng Anh có nghĩa là “búp bê” (chữ cái đầu: d...):",
+        "correct": "doll",
+        "explanation": "Đáp án: “doll”."
+      }
+    ]
+  }
+}

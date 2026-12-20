@@ -1,0 +1,87 @@
+{
+  "id": "anh3-unit-17-p4",
+  "name": "Part 4: Reading & Writing — Our toys",
+  "content": {
+    "theory": {
+      "title": "Đọc & Viết — Unit 17: Our toys",
+      "sections": [
+        {
+          "heading": "1. Reading — The toy box",
+          "content": "<div class='bg-amber-50 dark:bg-amber-900/20 border-l-4 border-amber-500 p-5 rounded-xl whitespace-pre-line leading-relaxed'>This is my toy box. It is big and blue. I have a teddy bear, a robot and a red car in it. My sister has a doll. We keep our toys in the box and share them.</div>"
+        },
+        {
+          "heading": "2. Đề bài (Task) — Luyện viết",
+          "content": "<p>Write about your toys. Say what toys you have. Say what colour one toy is. Say what you do with it.</p><p class='mt-2 font-semibold'>Độ dài gợi ý: 20–40 words.</p>"
+        },
+        {
+          "heading": "3. Bài mẫu tham khảo (Model answer)",
+          "content": "<p class='italic'>I have many toys. I have a teddy bear, a red car and a ball. The teddy bear is brown and soft. I play with the ball in the yard with my friends.</p>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 3, Unit 17</strong> (Our toys). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Đọc bài và nghe đọc mẫu",
+    "exercises_heading": "Bài tập Đọc hiểu & Viết",
+    "practice": [
+      {
+        "id": "anh3-u17-p4-read1",
+        "type": "reading",
+        "title": "The toy box",
+        "text": "This is my toy box. It is big and blue. I have a teddy bear, a robot and a red car in it. My sister has a doll. We keep our toys in the box and share them."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh3-u17-p4-ex1",
+        "type": "reading",
+        "question": "Read the text and answer the questions.",
+        "passage": "This is my toy box. It is big and blue. I have a teddy bear, a robot and a red car in it. My sister has a doll. We keep our toys in the box and share them.",
+        "questions": [
+          {
+            "question": "What colour is the toy box?",
+            "options": [
+              "Red",
+              "Pink",
+              "Green",
+              "Blue"
+            ],
+            "correct": 3,
+            "explanation": "The toy box is big and blue."
+          },
+          {
+            "question": "What does the sister have?",
+            "options": [
+              "A doll",
+              "A kite",
+              "A ball",
+              "A car"
+            ],
+            "correct": 0,
+            "explanation": "My sister has a doll."
+          },
+          {
+            "question": "What do they do with the toys?",
+            "options": [
+              "Sell them",
+              "Share them",
+              "Break them",
+              "Hide them"
+            ],
+            "correct": 1,
+            "explanation": "We ... share them."
+          }
+        ]
+      },
+      {
+        "id": "anh3-u17-p4-ex2",
+        "type": "essay",
+        "question": "Write about your toys. Say what toys you have. Say what colour one toy is. Say what you do with it. (20–40 words)",
+        "answer_guide": "Bài mẫu: I have many toys. I have a teddy bear, a red car and a ball. The teddy bear is brown and soft. I play with the ball in the yard with my friends.",
+        "explanation": "Tự đánh giá: đúng chủ đề, câu đủ chủ ngữ – động từ, dùng từ vựng của Unit, viết hoa đầu câu và có dấu chấm."
+      }
+    ]
+  }
+}

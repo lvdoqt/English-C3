@@ -1,0 +1,87 @@
+{
+  "id": "anh4-unit-2-p4",
+  "name": "Part 4: Reading & Writing — Time and daily routines",
+  "content": {
+    "theory": {
+      "title": "Đọc & Viết — Unit 2: Time and daily routines",
+      "sections": [
+        {
+          "heading": "1. Reading — Ben's morning",
+          "content": "<div class='bg-amber-50 dark:bg-amber-900/20 border-l-4 border-amber-500 p-5 rounded-xl whitespace-pre-line leading-relaxed'>Ben gets up at six o&#x27;clock every day. He washes his face and has breakfast at six thirty. He likes eggs and milk. Then he goes to school at seven. School starts at seven thirty. Ben never comes late because he wants to see his friends.</div>"
+        },
+        {
+          "heading": "2. Đề bài (Task) — Luyện viết",
+          "content": "<p>Write about your morning. Say what time you get up, have breakfast and go to school.</p><p class='mt-2 font-semibold'>Độ dài gợi ý: 25–50 words.</p>"
+        },
+        {
+          "heading": "3. Bài mẫu tham khảo (Model answer)",
+          "content": "<p class='italic'>I get up at six o&#x27;clock every morning. I have breakfast at six thirty. I usually eat bread and drink milk. I go to school at seven. In the evening, I have dinner at six and I go to bed at nine.</p>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 4, Unit 2</strong> (Time and daily routines). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Đọc bài và nghe đọc mẫu",
+    "exercises_heading": "Bài tập Đọc hiểu & Viết",
+    "practice": [
+      {
+        "id": "anh4-u2-p4-read1",
+        "type": "reading",
+        "title": "Ben's morning",
+        "text": "Ben gets up at six o'clock every day. He washes his face and has breakfast at six thirty. He likes eggs and milk. Then he goes to school at seven. School starts at seven thirty. Ben never comes late because he wants to see his friends."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh4-u2-p4-ex1",
+        "type": "reading",
+        "question": "Read the text and answer the questions.",
+        "passage": "Ben gets up at six o'clock every day. He washes his face and has breakfast at six thirty. He likes eggs and milk. Then he goes to school at seven. School starts at seven thirty. Ben never comes late because he wants to see his friends.",
+        "questions": [
+          {
+            "question": "What time does Ben get up?",
+            "options": [
+              "At five",
+              "At six",
+              "At seven",
+              "At eight"
+            ],
+            "correct": 1,
+            "explanation": "Ben thức dậy lúc sáu giờ."
+          },
+          {
+            "question": "What does Ben have for breakfast?",
+            "options": [
+              "Rice and fish",
+              "Bread and tea",
+              "Eggs and milk",
+              "Noodles"
+            ],
+            "correct": 2,
+            "explanation": "Ben ăn trứng và uống sữa."
+          },
+          {
+            "question": "When does school start?",
+            "options": [
+              "At seven thirty",
+              "At six thirty",
+              "At seven",
+              "At eight"
+            ],
+            "correct": 0,
+            "explanation": "Giờ học bắt đầu lúc bảy giờ ba mươi."
+          }
+        ]
+      },
+      {
+        "id": "anh4-u2-p4-ex2",
+        "type": "essay",
+        "question": "Write about your morning. Say what time you get up, have breakfast and go to school. (25–50 words)",
+        "answer_guide": "Bài mẫu: I get up at six o'clock every morning. I have breakfast at six thirty. I usually eat bread and drink milk. I go to school at seven. In the evening, I have dinner at six and I go to bed at nine.",
+        "explanation": "Tự đánh giá: đúng chủ đề, câu đủ chủ ngữ – động từ, dùng từ vựng của Unit, viết hoa đầu câu và có dấu chấm."
+      }
+    ]
+  }
+}

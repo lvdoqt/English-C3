@@ -1,0 +1,175 @@
+{
+  "id": "anh5-unit-2-p2",
+  "name": "Part 2: Grammar & Sentence Patterns — Our homes",
+  "content": {
+    "theory": {
+      "title": "Mẫu câu & Ngữ pháp — Unit 2: Our homes",
+      "sections": [
+        {
+          "heading": "1. Mẫu câu & Ngữ pháp trọng tâm — Unit 2",
+          "content": "<div class='grid grid-cols-1 md:grid-cols-2 gap-4'><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200'>Lesson 1: Where do you live? – I live in [a place].</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Hỏi và trả lời nơi bạn sống.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>I live in a small apartment.</em></p></div><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200'>Lesson 2: What is your [place] like? – It&#x27;s [adjective].</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Hỏi và miêu tả nơi ở.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>It&#x27;s quiet and beautiful.</em></p></div></div>"
+        },
+        {
+          "heading": "2. Câu ví dụ theo từ vựng",
+          "content": "<ul class='list-disc pl-6 space-y-2'><li>We live in an apartment. <span class='text-xs text-gray-500'>(Chúng tớ sống trong một căn hộ.)</span></li><li>My grandma lives in a village. <span class='text-xs text-gray-500'>(Bà tớ sống ở một làng quê.)</span></li><li>The city is busy and noisy. <span class='text-xs text-gray-500'>(Thành phố đông đúc và ồn ào.)</span></li><li>There are flowers on the balcony. <span class='text-xs text-gray-500'>(Có hoa trên ban công.)</span></li><li>Her house is beautiful. <span class='text-xs text-gray-500'>(Ngôi nhà của bạn ấy rất đẹp.)</span></li><li>The village is peaceful. <span class='text-xs text-gray-500'>(Ngôi làng rất yên bình.)</span></li></ul>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 5, Unit 2</strong> (Our homes). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Ghép câu & Điền từ",
+    "exercises_heading": "Bài tập Mẫu câu & Ngữ pháp",
+    "practice": [
+      {
+        "id": "anh5-u2-p2-m1",
+        "type": "matching",
+        "question": "Ghép câu tiếng Anh với tình huống sử dụng:",
+        "pairs": [
+          {
+            "left": "I live in a small apartment.",
+            "right": "Hỏi và trả lời nơi bạn sống."
+          },
+          {
+            "left": "It's quiet and beautiful.",
+            "right": "Hỏi và miêu tả nơi ở."
+          }
+        ],
+        "explanation": "Mỗi mẫu câu dùng trong một tình huống giao tiếp riêng."
+      },
+      {
+        "id": "anh5-u2-p2-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Chọn từ điền vào chỗ trống:",
+        "sentences": [
+          "My uncle lives in a quiet {0} near the rice fields.",
+          "I water the plants on the {0} every morning.",
+          "They live in an {0} on the third floor.",
+          "The mountain is {0}, and no one makes noise."
+        ],
+        "blanks": [
+          "village",
+          "balcony",
+          "apartment",
+          "peaceful"
+        ],
+        "explanation": "Đáp án: village, balcony, apartment, peaceful."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh5-u2-p2-ex1",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “We live in an ______.” (Chúng tớ sống trong một căn hộ.)",
+        "options": [
+          "pilot",
+          "architect",
+          "firefighter",
+          "apartment"
+        ],
+        "correct": 3,
+        "explanation": "Câu hoàn chỉnh: We live in an apartment."
+      },
+      {
+        "id": "anh5-u2-p2-ex2",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “My grandma lives in a ______.” (Bà tớ sống ở một làng quê.)",
+        "options": [
+          "village",
+          "architect",
+          "firefighter",
+          "journalist"
+        ],
+        "correct": 0,
+        "explanation": "Câu hoàn chỉnh: My grandma lives in a village."
+      },
+      {
+        "id": "anh5-u2-p2-ex3",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “The ______ is busy and noisy.” (Thành phố đông đúc và ồn ào.)",
+        "options": [
+          "firefighter",
+          "city",
+          "journalist",
+          "because"
+        ],
+        "correct": 1,
+        "explanation": "Câu hoàn chỉnh: The city is busy and noisy."
+      },
+      {
+        "id": "anh5-u2-p2-ex4",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “There are flowers on the ______.” (Có hoa trên ban công.)",
+        "options": [
+          "journalist",
+          "because",
+          "balcony",
+          "future"
+        ],
+        "correct": 2,
+        "explanation": "Câu hoàn chỉnh: There are flowers on the balcony."
+      },
+      {
+        "id": "anh5-u2-p2-ex5",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “Her house is ______.” (Ngôi nhà của bạn ấy rất đẹp.)",
+        "options": [
+          "because",
+          "future",
+          "library",
+          "beautiful"
+        ],
+        "correct": 3,
+        "explanation": "Câu hoàn chỉnh: Her house is beautiful."
+      },
+      {
+        "id": "anh5-u2-p2-ex6",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “The village is ______.” (Ngôi làng rất yên bình.)",
+        "options": [
+          "peaceful",
+          "future",
+          "library",
+          "computer room"
+        ],
+        "correct": 0,
+        "explanation": "Câu hoàn chỉnh: The village is peaceful."
+      },
+      {
+        "id": "anh5-u2-p2-ex7",
+        "type": "mcq",
+        "question": "Câu “I live in a small apartment.” dùng khi nào?",
+        "options": [
+          "Hỏi và nói về vấn đề sức khỏe.",
+          "Hỏi về sức khỏe người khác.",
+          "Hỏi và nói về thời tiết theo mùa.",
+          "Hỏi và trả lời nơi bạn sống."
+        ],
+        "correct": 3,
+        "explanation": "“Where do you live? – I live in [a place].”: Hỏi và trả lời nơi bạn sống."
+      },
+      {
+        "id": "anh5-u2-p2-ex8",
+        "type": "mcq",
+        "question": "Câu “It's quiet and beautiful.” dùng khi nào?",
+        "options": [
+          "Hỏi và miêu tả nơi ở.",
+          "Hỏi về sức khỏe người khác.",
+          "Hỏi và nói về thời tiết theo mùa.",
+          "Hỏi và nói về trang phục theo mùa."
+        ],
+        "correct": 0,
+        "explanation": "“What is your [place] like? – It's [adjective].”: Hỏi và miêu tả nơi ở."
+      },
+      {
+        "id": "anh5-u2-p2-ex9",
+        "type": "sa",
+        "question_text": "Điền một từ còn thiếu: “My uncle lives in a quiet ______ near the rice fields.”",
+        "correct": "village",
+        "explanation": "Đáp án đúng là “village”."
+      }
+    ]
+  }
+}

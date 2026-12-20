@@ -1,0 +1,139 @@
+{
+  "id": "anh5-unit-12-p3",
+  "name": "Part 3: Listening & Speaking — Our Tet holiday",
+  "content": {
+    "theory": {
+      "title": "Nghe & Nói — Unit 12: Our Tet holiday",
+      "sections": [
+        {
+          "heading": "1. Dialogue — Hội thoại Unit 12",
+          "content": "<div class='bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl p-5 space-y-2'><p><strong class='text-sky-700 dark:text-sky-300'>Tom:</strong> Did you have a good Tet holiday, Hoa?</p><p><strong class='text-sky-700 dark:text-sky-300'>Hoa:</strong> Yes, I did. It was wonderful.</p><p><strong class='text-sky-700 dark:text-sky-300'>Tom:</strong> What did you do?</p><p><strong class='text-sky-700 dark:text-sky-300'>Hoa:</strong> I decorated the house and made sticky rice cakes.</p><p><strong class='text-sky-700 dark:text-sky-300'>Tom:</strong> Did you get lucky money?</p><p><strong class='text-sky-700 dark:text-sky-300'>Hoa:</strong> Yes, I did. I got some from my grandparents.</p><p><strong class='text-sky-700 dark:text-sky-300'>Tom:</strong> I want to celebrate Tet in Viet Nam one day!</p></div>"
+        },
+        {
+          "heading": "2. Model Sentences — Câu mẫu luyện nói",
+          "content": "<ul class='list-disc pl-6 space-y-2 font-medium'><li>I decorated the house.</li><li>Did you watch fireworks? Yes, I did.</li><li>I got lucky money from my aunt.</li><li>We decorated the house with flowers.</li><li>The firework show was amazing.</li></ul>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 5, Unit 12</strong> (Our Tet holiday). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Nghe hội thoại & Chọn câu",
+    "exercises_heading": "Bài tập Nghe & Nói",
+    "practice": [
+      {
+        "id": "anh5-u12-p3-read1",
+        "type": "reading",
+        "title": "Dialogue — Our Tet holiday",
+        "text": "Tom: Did you have a good Tet holiday, Hoa?\nHoa: Yes, I did. It was wonderful.\nTom: What did you do?\nHoa: I decorated the house and made sticky rice cakes.\nTom: Did you get lucky money?\nHoa: Yes, I did. I got some from my grandparents.\nTom: I want to celebrate Tet in Viet Nam one day!"
+      },
+      {
+        "id": "anh5-u12-p3-au1",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "Yes, I did. It was wonderful.",
+        "options": [
+          "How did you get there?",
+          "Yes, I did. It was wonderful.",
+          "We went by coach.",
+          "What did you do there?"
+        ],
+        "correct": 1,
+        "explanation": "Câu vừa nghe: “Yes, I did. It was wonderful.”."
+      },
+      {
+        "id": "anh5-u12-p3-au3",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "I decorated the house and made sticky rice cakes.",
+        "options": [
+          "What did you do there?",
+          "We saw robots and took lots of photos.",
+          "Was it fun?",
+          "I decorated the house and made sticky rice cakes."
+        ],
+        "correct": 3,
+        "explanation": "Câu vừa nghe: “I decorated the house and made sticky rice cakes.”."
+      },
+      {
+        "id": "anh5-u12-p3-au5",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "Yes, I did. I got some from my grandparents.",
+        "options": [
+          "Was it fun?",
+          "Yes, I did. I got some from my grandparents.",
+          "Yes, it was exciting, but I was tired.",
+          "What do you do with your family at the weekend?"
+        ],
+        "correct": 1,
+        "explanation": "Câu vừa nghe: “Yes, I did. I got some from my grandparents.”."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh5-u12-p3-ex1",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "How lovely! What about you, Mai?",
+          "Yes, I did. It was wonderful.",
+          "I sang a song with my classmates.",
+          "It was a special day for all of us."
+        ],
+        "correct": 1,
+        "explanation": "Câu “Yes, I did. It was wonderful.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh5-u12-p3-ex2",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "I sang a song with my classmates.",
+          "It was a special day for all of us.",
+          "I decorated the house and made sticky rice cakes.",
+          "How can I stay healthy?"
+        ],
+        "correct": 2,
+        "explanation": "Câu “I decorated the house and made sticky rice cakes.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh5-u12-p3-ex3",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "It was a special day for all of us.",
+          "How can I stay healthy?",
+          "You should eat lots of vegetables and fruit.",
+          "Yes, I did. I got some from my grandparents."
+        ],
+        "correct": 3,
+        "explanation": "Câu “Yes, I did. I got some from my grandparents.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh5-u12-p3-ex4",
+        "type": "msq",
+        "question_text": "Chọn Đúng/Sai: câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "Did you have a good Tet holiday, Hoa?",
+          "We are going to visit the aquarium and go swimming.",
+          "What did you do?",
+          "Sounds fun! Are you going to buy souvenirs?"
+        ],
+        "correct": [
+          0,
+          2
+        ],
+        "explanation": "Đúng: “Did you have a good Tet holiday, Hoa?”, “What did you do?”. Hai câu còn lại thuộc Unit khác."
+      },
+      {
+        "id": "anh5-u12-p3-ex5",
+        "type": "sa",
+        "question_text": "Viết từ tiếng Anh có nghĩa là “tiền lì xì” (chữ cái đầu: l...):",
+        "correct": "lucky money",
+        "explanation": "Đáp án: “lucky money”."
+      }
+    ]
+  }
+}

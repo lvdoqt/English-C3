@@ -1,0 +1,139 @@
+{
+  "id": "anh5-unit-8-p3",
+  "name": "Part 3: Listening & Speaking — In our classroom",
+  "content": {
+    "theory": {
+      "title": "Nghe & Nói — Unit 8: In our classroom",
+      "sections": [
+        {
+          "heading": "1. Dialogue — Hội thoại Unit 8",
+          "content": "<div class='bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl p-5 space-y-2'><p><strong class='text-sky-700 dark:text-sky-300'>Mai:</strong> Our classroom is new, Tom.</p><p><strong class='text-sky-700 dark:text-sky-300'>Tom:</strong> Yes! Where is the whiteboard?</p><p><strong class='text-sky-700 dark:text-sky-300'>Mai:</strong> It&#x27;s in front of the class.</p><p><strong class='text-sky-700 dark:text-sky-300'>Tom:</strong> Where is the projector?</p><p><strong class='text-sky-700 dark:text-sky-300'>Mai:</strong> It&#x27;s on the ceiling above the teacher&#x27;s desk.</p><p><strong class='text-sky-700 dark:text-sky-300'>Tom:</strong> And where are the books?</p><p><strong class='text-sky-700 dark:text-sky-300'>Mai:</strong> They&#x27;re in the bookcase behind the door.</p></div>"
+        },
+        {
+          "heading": "2. Model Sentences — Câu mẫu luyện nói",
+          "content": "<ul class='list-disc pl-6 space-y-2 font-medium'><li>It&#x27;s in front of the board.</li><li>They&#x27;re between the windows.</li><li>The teacher writes on the whiteboard.</li><li>The bookcase is behind the door.</li><li>The projector is on the ceiling.</li></ul>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 5, Unit 8</strong> (In our classroom). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Nghe hội thoại & Chọn câu",
+    "exercises_heading": "Bài tập Nghe & Nói",
+    "practice": [
+      {
+        "id": "anh5-u8-p3-read1",
+        "type": "reading",
+        "title": "Dialogue — In our classroom",
+        "text": "Mai: Our classroom is new, Tom.\nTom: Yes! Where is the whiteboard?\nMai: It's in front of the class.\nTom: Where is the projector?\nMai: It's on the ceiling above the teacher's desk.\nTom: And where are the books?\nMai: They're in the bookcase behind the door."
+      },
+      {
+        "id": "anh5-u8-p3-au1",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "Yes! Where is the whiteboard?",
+        "options": [
+          "Sounds fun! Are you going to buy souvenirs?",
+          "Yes! Where is the whiteboard?",
+          "Yes, I will buy postcards for our class.",
+          "Have a wonderful summer holiday!"
+        ],
+        "correct": 1,
+        "explanation": "Câu vừa nghe: “Yes! Where is the whiteboard?”."
+      },
+      {
+        "id": "anh5-u8-p3-au3",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "Where is the projector?",
+        "options": [
+          "Have a wonderful summer holiday!",
+          "Hi, I'm Linh. What's your name?",
+          "I'm Tom. Nice to meet you.",
+          "Where is the projector?"
+        ],
+        "correct": 3,
+        "explanation": "Câu vừa nghe: “Where is the projector?”."
+      },
+      {
+        "id": "anh5-u8-p3-au5",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "And where are the books?",
+        "options": [
+          "I'm Tom. Nice to meet you.",
+          "And where are the books?",
+          "Where are you from, Tom?",
+          "I'm from Sydney. What about you?"
+        ],
+        "correct": 1,
+        "explanation": "Câu vừa nghe: “And where are the books?”."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh5-u8-p3-ex1",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "I live in a village. It's quiet and peaceful.",
+          "Yes! Where is the whiteboard?",
+          "That sounds lovely!",
+          "Look at this photo. This is my new friend."
+        ],
+        "correct": 1,
+        "explanation": "Câu “Yes! Where is the whiteboard?” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh5-u8-p3-ex2",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "That sounds lovely!",
+          "Look at this photo. This is my new friend.",
+          "Where is the projector?",
+          "What's her name?"
+        ],
+        "correct": 2,
+        "explanation": "Câu “Where is the projector?” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh5-u8-p3-ex3",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "Look at this photo. This is my new friend.",
+          "What's her name?",
+          "Her name is Yuki.",
+          "And where are the books?"
+        ],
+        "correct": 3,
+        "explanation": "Câu “And where are the books?” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh5-u8-p3-ex4",
+        "type": "msq",
+        "question_text": "Chọn Đúng/Sai: câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "Our classroom is new, Tom.",
+          "Why do you like it?",
+          "It's in front of the class.",
+          "Because it's exciting and healthy."
+        ],
+        "correct": [
+          0,
+          2
+        ],
+        "explanation": "Đúng: “Our classroom is new, Tom.”, “It's in front of the class.”. Hai câu còn lại thuộc Unit khác."
+      },
+      {
+        "id": "anh5-u8-p3-ex5",
+        "type": "sa",
+        "question_text": "Viết từ tiếng Anh có nghĩa là “bảng trắng” (chữ cái đầu: w...):",
+        "correct": "whiteboard",
+        "explanation": "Đáp án: “whiteboard”."
+      }
+    ]
+  }
+}

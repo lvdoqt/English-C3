@@ -1,0 +1,175 @@
+{
+  "id": "anh5-unit-19-p2",
+  "name": "Part 2: Grammar & Sentence Patterns — Places of interest",
+  "content": {
+    "theory": {
+      "title": "Mẫu câu & Ngữ pháp — Unit 19: Places of interest",
+      "sections": [
+        {
+          "heading": "1. Mẫu câu & Ngữ pháp trọng tâm — Unit 19",
+          "content": "<div class='grid grid-cols-1 md:grid-cols-2 gap-4'><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200'>Lesson 1: What do you think of [place]? – I think it&#x27;s [adjective].</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Hỏi và nêu cảm nhận về địa danh.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>What do you think of Hoi An? I think it&#x27;s peaceful and beautiful.</em></p></div><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200'>Lesson 2: How far is it from [A] to [B]?</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Hỏi khoảng cách giữa hai địa điểm.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>How far is it from Ha Noi to Hai Phong?</em></p></div></div>"
+        },
+        {
+          "heading": "2. Câu ví dụ theo từ vựng",
+          "content": "<ul class='list-disc pl-6 space-y-2'><li>The countryside village is peaceful. <span class='text-xs text-gray-500'>(Ngôi làng ở miền quê thật yên bình.)</span></li><li>The theme park is very exciting. <span class='text-xs text-gray-500'>(Công viên giải trí rất thú vị.)</span></li><li>Ha Long Bay is a beautiful place. <span class='text-xs text-gray-500'>(Vịnh Hạ Long là một nơi xinh đẹp.)</span></li><li>We had a fantastic view from the top. <span class='text-xs text-gray-500'>(Chúng tớ có tầm nhìn tuyệt vời từ đỉnh núi.)</span></li><li>We visited an old pagoda in Hue. <span class='text-xs text-gray-500'>(Chúng tớ thăm một ngôi chùa cổ ở Huế.)</span></li><li>The Dragon Bridge shines at night. <span class='text-xs text-gray-500'>(Cầu Rồng tỏa sáng vào ban đêm.)</span></li></ul>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 5, Unit 19</strong> (Places of interest). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Ghép câu & Điền từ",
+    "exercises_heading": "Bài tập Mẫu câu & Ngữ pháp",
+    "practice": [
+      {
+        "id": "anh5-u19-p2-m1",
+        "type": "matching",
+        "question": "Ghép câu tiếng Anh với tình huống sử dụng:",
+        "pairs": [
+          {
+            "left": "What do you think of Hoi An? I think it's peaceful and beautiful.",
+            "right": "Hỏi và nêu cảm nhận về địa danh."
+          },
+          {
+            "left": "How far is it from Ha Noi to Hai Phong?",
+            "right": "Hỏi khoảng cách giữa hai địa điểm."
+          }
+        ],
+        "explanation": "Mỗi mẫu câu dùng trong một tình huống giao tiếp riêng."
+      },
+      {
+        "id": "anh5-u19-p2-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Chọn từ điền vào chỗ trống:",
+        "sentences": [
+          "The morning by the lake is {0}.",
+          "The Dragon {0} shines at night.",
+          "We saw an old {0} on the hill.",
+          "I think Ha Long Bay is {0}."
+        ],
+        "blanks": [
+          "peaceful",
+          "bridge",
+          "pagoda",
+          "fantastic"
+        ],
+        "explanation": "Đáp án: peaceful, bridge, pagoda, fantastic."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh5-u19-p2-ex1",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “The countryside village is ______.” (Ngôi làng ở miền quê thật yên bình.)",
+        "options": [
+          "peaceful",
+          "story",
+          "character",
+          "clever"
+        ],
+        "correct": 0,
+        "explanation": "Câu hoàn chỉnh: The countryside village is peaceful."
+      },
+      {
+        "id": "anh5-u19-p2-ex2",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “The theme park is very ______.” (Công viên giải trí rất thú vị.)",
+        "options": [
+          "character",
+          "exciting",
+          "clever",
+          "kind"
+        ],
+        "correct": 1,
+        "explanation": "Câu hoàn chỉnh: The theme park is very exciting."
+      },
+      {
+        "id": "anh5-u19-p2-ex3",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “Ha Long Bay is a ______ place.” (Vịnh Hạ Long là một nơi xinh đẹp.)",
+        "options": [
+          "clever",
+          "kind",
+          "beautiful",
+          "ant"
+        ],
+        "correct": 2,
+        "explanation": "Câu hoàn chỉnh: Ha Long Bay is a beautiful place."
+      },
+      {
+        "id": "anh5-u19-p2-ex4",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “We had a ______ view from the top.” (Chúng tớ có tầm nhìn tuyệt vời từ đỉnh núi.)",
+        "options": [
+          "clever",
+          "kind",
+          "ant",
+          "fantastic"
+        ],
+        "correct": 3,
+        "explanation": "Câu hoàn chỉnh: We had a fantastic view from the top."
+      },
+      {
+        "id": "anh5-u19-p2-ex5",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “We visited an old ______ in Hue.” (Chúng tớ thăm một ngôi chùa cổ ở Huế.)",
+        "options": [
+          "pagoda",
+          "kind",
+          "ant",
+          "tortoise"
+        ],
+        "correct": 0,
+        "explanation": "Câu hoàn chỉnh: We visited an old pagoda in Hue."
+      },
+      {
+        "id": "anh5-u19-p2-ex6",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “The Dragon ______ shines at night.” (Cầu Rồng tỏa sáng vào ban đêm.)",
+        "options": [
+          "ant",
+          "bridge",
+          "tortoise",
+          "bus"
+        ],
+        "correct": 1,
+        "explanation": "Câu hoàn chỉnh: The Dragon Bridge shines at night."
+      },
+      {
+        "id": "anh5-u19-p2-ex7",
+        "type": "mcq",
+        "question": "Câu “What do you think of Hoi An? I think it's peaceful and beautiful.” dùng khi nào?",
+        "options": [
+          "Hỏi và nêu cảm nhận về địa danh.",
+          "Hỏi và nói vị trí đồ vật trong lớp.",
+          "Hỏi vị trí của nhiều đồ vật.",
+          "Hỏi và nói hành động đang diễn ra."
+        ],
+        "correct": 0,
+        "explanation": "“What do you think of [place]? – I think it's [adjective].”: Hỏi và nêu cảm nhận về địa danh."
+      },
+      {
+        "id": "anh5-u19-p2-ex8",
+        "type": "mcq",
+        "question": "Câu “How far is it from Ha Noi to Hai Phong?” dùng khi nào?",
+        "options": [
+          "Hỏi vị trí của nhiều đồ vật.",
+          "Hỏi khoảng cách giữa hai địa điểm.",
+          "Hỏi và nói hành động đang diễn ra.",
+          "Hỏi hành động của nhiều người."
+        ],
+        "correct": 1,
+        "explanation": "“How far is it from [A] to [B]?”: Hỏi khoảng cách giữa hai địa điểm."
+      },
+      {
+        "id": "anh5-u19-p2-ex9",
+        "type": "sa",
+        "question_text": "Điền một từ còn thiếu: “The morning by the lake is ______.”",
+        "correct": "peaceful",
+        "explanation": "Đáp án đúng là “peaceful”."
+      }
+    ]
+  }
+}

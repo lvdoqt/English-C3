@@ -1,0 +1,175 @@
+{
+  "id": "anh5-unit-20-p2",
+  "name": "Part 2: Grammar & Sentence Patterns — Our summer holiday",
+  "content": {
+    "theory": {
+      "title": "Mẫu câu & Ngữ pháp — Unit 20: Our summer holiday",
+      "sections": [
+        {
+          "heading": "1. Mẫu câu & Ngữ pháp trọng tâm — Unit 20",
+          "content": "<div class='grid grid-cols-1 md:grid-cols-2 gap-4'><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200'>Lesson 1: Where are you going to visit this summer? – I&#x27;m going to visit [place].</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Hỏi và nói kế hoạch đi đâu dịp hè.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>Where are you going to visit this summer? I&#x27;m going to visit Phu Quoc Island.</em></p></div><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200'>Lesson 2: What are you going to do there? – I&#x27;m going to [activity].</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Hỏi và nói việc sẽ làm trong kỳ nghỉ.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>What are you going to do there? I&#x27;m going to go camping.</em></p></div></div>"
+        },
+        {
+          "heading": "2. Câu ví dụ theo từ vựng",
+          "content": "<ul class='list-disc pl-6 space-y-2'><li>We have a long summer holiday. <span class='text-xs text-gray-500'>(Chúng tớ có một kỳ nghỉ hè dài.)</span></li><li>They are going camping near the lake. <span class='text-xs text-gray-500'>(Họ sắp đi cắm trại gần hồ.)</span></li><li>We will visit a small island. <span class='text-xs text-gray-500'>(Chúng tớ sẽ thăm một hòn đảo nhỏ.)</span></li><li>The children saw sharks at the aquarium. <span class='text-xs text-gray-500'>(Các bạn nhỏ thấy cá mập ở thủy cung.)</span></li><li>I bought a key chain as a souvenir. <span class='text-xs text-gray-500'>(Tớ mua một móc khóa làm quà lưu niệm.)</span></li><li>She sent postcards to her friends. <span class='text-xs text-gray-500'>(Bạn ấy gửi bưu thiếp cho bạn bè.)</span></li></ul>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 5, Unit 20</strong> (Our summer holiday). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Ghép câu & Điền từ",
+    "exercises_heading": "Bài tập Mẫu câu & Ngữ pháp",
+    "practice": [
+      {
+        "id": "anh5-u20-p2-m1",
+        "type": "matching",
+        "question": "Ghép câu tiếng Anh với tình huống sử dụng:",
+        "pairs": [
+          {
+            "left": "Where are you going to visit this summer? I'm going to visit Phu Quoc Island.",
+            "right": "Hỏi và nói kế hoạch đi đâu dịp hè."
+          },
+          {
+            "left": "What are you going to do there? I'm going to go camping.",
+            "right": "Hỏi và nói việc sẽ làm trong kỳ nghỉ."
+          }
+        ],
+        "explanation": "Mỗi mẫu câu dùng trong một tình huống giao tiếp riêng."
+      },
+      {
+        "id": "anh5-u20-p2-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Chọn từ điền vào chỗ trống:",
+        "sentences": [
+          "We are excited about our summer {0}.",
+          "They plan to go {0} in the woods.",
+          "We saw colourful fish at the {0}.",
+          "She bought a shell as a {0}."
+        ],
+        "blanks": [
+          "holiday",
+          "camping",
+          "aquarium",
+          "souvenir"
+        ],
+        "explanation": "Đáp án: holiday, camping, aquarium, souvenir."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh5-u20-p2-ex1",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “We have a long summer ______.” (Chúng tớ có một kỳ nghỉ hè dài.)",
+        "options": [
+          "subway",
+          "holiday",
+          "ferry",
+          "fantastic"
+        ],
+        "correct": 1,
+        "explanation": "Câu hoàn chỉnh: We have a long summer holiday."
+      },
+      {
+        "id": "anh5-u20-p2-ex2",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “They are going ______ near the lake.” (Họ sắp đi cắm trại gần hồ.)",
+        "options": [
+          "ferry",
+          "fantastic",
+          "camping",
+          "pagoda"
+        ],
+        "correct": 2,
+        "explanation": "Câu hoàn chỉnh: They are going camping near the lake."
+      },
+      {
+        "id": "anh5-u20-p2-ex3",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “We will visit a small ______.” (Chúng tớ sẽ thăm một hòn đảo nhỏ.)",
+        "options": [
+          "fantastic",
+          "pagoda",
+          "bridge",
+          "island"
+        ],
+        "correct": 3,
+        "explanation": "Câu hoàn chỉnh: We will visit a small island."
+      },
+      {
+        "id": "anh5-u20-p2-ex4",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “The children saw sharks at the ______.” (Các bạn nhỏ thấy cá mập ở thủy cung.)",
+        "options": [
+          "aquarium",
+          "pagoda",
+          "bridge",
+          "holiday"
+        ],
+        "correct": 0,
+        "explanation": "Câu hoàn chỉnh: The children saw sharks at the aquarium."
+      },
+      {
+        "id": "anh5-u20-p2-ex5",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “I bought a key chain as a ______.” (Tớ mua một móc khóa làm quà lưu niệm.)",
+        "options": [
+          "holiday",
+          "souvenir",
+          "camping",
+          "island"
+        ],
+        "correct": 1,
+        "explanation": "Câu hoàn chỉnh: I bought a key chain as a souvenir."
+      },
+      {
+        "id": "anh5-u20-p2-ex6",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “She sent ______ to her friends.” (Bạn ấy gửi bưu thiếp cho bạn bè.)",
+        "options": [
+          "holiday",
+          "camping",
+          "postcards",
+          "island"
+        ],
+        "correct": 2,
+        "explanation": "Câu hoàn chỉnh: She sent postcards to her friends."
+      },
+      {
+        "id": "anh5-u20-p2-ex7",
+        "type": "mcq",
+        "question": "Câu “Where are you going to visit this summer? I'm going to visit Phu Quoc Island.” dùng khi nào?",
+        "options": [
+          "Đưa ra lời khuyên không nên làm gì.",
+          "Hỏi và nói kế hoạch đi đâu dịp hè.",
+          "Hỏi và nói về vấn đề sức khỏe.",
+          "Hỏi về sức khỏe người khác."
+        ],
+        "correct": 1,
+        "explanation": "“Where are you going to visit this summer? – I'm going to visit [place].”: Hỏi và nói kế hoạch đi đâu dịp hè."
+      },
+      {
+        "id": "anh5-u20-p2-ex8",
+        "type": "mcq",
+        "question": "Câu “What are you going to do there? I'm going to go camping.” dùng khi nào?",
+        "options": [
+          "Hỏi và nói về vấn đề sức khỏe.",
+          "Hỏi về sức khỏe người khác.",
+          "Hỏi và nói việc sẽ làm trong kỳ nghỉ.",
+          "Hỏi và nói về thời tiết theo mùa."
+        ],
+        "correct": 2,
+        "explanation": "“What are you going to do there? – I'm going to [activity].”: Hỏi và nói việc sẽ làm trong kỳ nghỉ."
+      },
+      {
+        "id": "anh5-u20-p2-ex9",
+        "type": "sa",
+        "question_text": "Điền một từ còn thiếu: “We are excited about our summer ______.”",
+        "correct": "holiday",
+        "explanation": "Đáp án đúng là “holiday”."
+      }
+    ]
+  }
+}

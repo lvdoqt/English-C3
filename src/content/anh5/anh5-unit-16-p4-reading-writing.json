@@ -1,0 +1,87 @@
+{
+  "id": "anh5-unit-16-p4",
+  "name": "Part 4: Reading & Writing — Seasons and the weather",
+  "content": {
+    "theory": {
+      "title": "Đọc & Viết — Unit 16: Seasons and the weather",
+      "sections": [
+        {
+          "heading": "1. Reading — Four Seasons in the North",
+          "content": "<div class='bg-amber-50 dark:bg-amber-900/20 border-l-4 border-amber-500 p-5 rounded-xl whitespace-pre-line leading-relaxed'>In the north of Viet Nam, there are four seasons in a year. Spring is warm, and many flowers bloom during Tet. Summer is hot and sunny, so children love swimming and eating ice cream. Autumn is cool with soft wind and yellow leaves. Winter is cold, and people wear coats, scarves, and gloves.</div>"
+        },
+        {
+          "heading": "2. Đề bài (Task) — Luyện viết",
+          "content": "<p>Write a short paragraph about your favourite season and the weather where you live.</p><p class='mt-2 font-semibold'>Độ dài gợi ý: 35–60 words.</p>"
+        },
+        {
+          "heading": "3. Bài mẫu tham khảo (Model answer)",
+          "content": "<p class='italic'>My favourite season is autumn. Where I live, the weather in autumn is cool and sunny. The sky is blue, and the wind feels nice. I usually wear a light shirt and jeans. At the weekend, I like riding my bike in the park with my friends.</p>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 5, Unit 16</strong> (Seasons and the weather). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Đọc bài và nghe đọc mẫu",
+    "exercises_heading": "Bài tập Đọc hiểu & Viết",
+    "practice": [
+      {
+        "id": "anh5-u16-p4-read1",
+        "type": "reading",
+        "title": "Four Seasons in the North",
+        "text": "In the north of Viet Nam, there are four seasons in a year. Spring is warm, and many flowers bloom during Tet. Summer is hot and sunny, so children love swimming and eating ice cream. Autumn is cool with soft wind and yellow leaves. Winter is cold, and people wear coats, scarves, and gloves."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh5-u16-p4-ex1",
+        "type": "reading",
+        "question": "Read the text and answer the questions.",
+        "passage": "In the north of Viet Nam, there are four seasons in a year. Spring is warm, and many flowers bloom during Tet. Summer is hot and sunny, so children love swimming and eating ice cream. Autumn is cool with soft wind and yellow leaves. Winter is cold, and people wear coats, scarves, and gloves.",
+        "questions": [
+          {
+            "question": "How many seasons are there in the north?",
+            "options": [
+              "Two",
+              "Three",
+              "Four",
+              "Five"
+            ],
+            "correct": 2,
+            "explanation": "Miền Bắc Việt Nam có bốn mùa."
+          },
+          {
+            "question": "What is the weather like in autumn?",
+            "options": [
+              "Cool with soft wind",
+              "Very hot",
+              "Snowy",
+              "Stormy"
+            ],
+            "correct": 0,
+            "explanation": "Mùa thu mát mẻ và có gió nhẹ."
+          },
+          {
+            "question": "What do people wear in winter?",
+            "options": [
+              "Shorts",
+              "Swimsuits",
+              "T-shirts",
+              "Coats, scarves, and gloves"
+            ],
+            "correct": 3,
+            "explanation": "Vào mùa đông, mọi người mặc áo khoác, khăn và găng tay."
+          }
+        ]
+      },
+      {
+        "id": "anh5-u16-p4-ex2",
+        "type": "essay",
+        "question": "Write a short paragraph about your favourite season and the weather where you live. (35–60 words)",
+        "answer_guide": "Bài mẫu: My favourite season is autumn. Where I live, the weather in autumn is cool and sunny. The sky is blue, and the wind feels nice. I usually wear a light shirt and jeans. At the weekend, I like riding my bike in the park with my friends.",
+        "explanation": "Tự đánh giá: đúng chủ đề, câu đủ chủ ngữ – động từ, dùng từ vựng của Unit, viết hoa đầu câu và có dấu chấm."
+      }
+    ]
+  }
+}

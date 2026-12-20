@@ -1,0 +1,175 @@
+{
+  "id": "anh3-unit-19-p2",
+  "name": "Part 2: Grammar & Sentence Patterns — Outdoor activities",
+  "content": {
+    "theory": {
+      "title": "Mẫu câu & Ngữ pháp — Unit 19: Outdoor activities",
+      "sections": [
+        {
+          "heading": "1. Mẫu câu & Ngữ pháp trọng tâm — Unit 19",
+          "content": "<div class='grid grid-cols-1 md:grid-cols-2 gap-4'><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200'>Lesson 1: Let&#x27;s [verb] at the [place]. - Great idea!</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Rủ bạn làm gì ngoài trời.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>Let&#x27;s have a picnic at the park. - Great idea!</em></p></div><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200'>Lesson 2: What do you do at the [place]? - I [verb].</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Hỏi và nói hoạt động ở một nơi.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>What do you do at the beach? - I build sandcastles.</em></p></div></div>"
+        },
+        {
+          "heading": "2. Câu ví dụ theo từ vựng",
+          "content": "<ul class='list-disc pl-6 space-y-2'><li>We go to the park. <span class='text-xs text-gray-500'>(Chúng mình đi công viên.)</span></li><li>I swim at the beach. <span class='text-xs text-gray-500'>(Mình bơi ở bãi biển.)</span></li><li>We have a picnic on Sunday. <span class='text-xs text-gray-500'>(Chúng mình đi dã ngoại vào Chủ nhật.)</span></li><li>Let&#x27;s walk to the lake. <span class='text-xs text-gray-500'>(Chúng mình đi bộ đến hồ nhé.)</span></li><li>We build a sandcastle. <span class='text-xs text-gray-500'>(Chúng mình xây một lâu đài cát.)</span></li><li>I cycle around the lake. <span class='text-xs text-gray-500'>(Mình đạp xe quanh hồ.)</span></li></ul>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 3, Unit 19</strong> (Outdoor activities). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Ghép câu & Điền từ",
+    "exercises_heading": "Bài tập Mẫu câu & Ngữ pháp",
+    "practice": [
+      {
+        "id": "anh3-u19-p2-m1",
+        "type": "matching",
+        "question": "Ghép câu tiếng Anh với tình huống sử dụng:",
+        "pairs": [
+          {
+            "left": "Let's have a picnic at the park. - Great idea!",
+            "right": "Rủ bạn làm gì ngoài trời."
+          },
+          {
+            "left": "What do you do at the beach? - I build sandcastles.",
+            "right": "Hỏi và nói hoạt động ở một nơi."
+          }
+        ],
+        "explanation": "Mỗi mẫu câu dùng trong một tình huống giao tiếp riêng."
+      },
+      {
+        "id": "anh3-u19-p2-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Chọn từ điền vào chỗ trống:",
+        "sentences": [
+          "We play on the grass in the {0}.",
+          "I swim in the sea at the {0}.",
+          "We eat sandwiches at the {0}.",
+          "I {0} to school with my friend."
+        ],
+        "blanks": [
+          "park",
+          "beach",
+          "picnic",
+          "walk"
+        ],
+        "explanation": "Đáp án: park, beach, picnic, walk."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh3-u19-p2-ex1",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “We go to the ______.” (Chúng mình đi công viên.)",
+        "options": [
+          "park",
+          "bird",
+          "rabbit",
+          "parrot"
+        ],
+        "correct": 0,
+        "explanation": "Câu hoàn chỉnh: We go to the park."
+      },
+      {
+        "id": "anh3-u19-p2-ex2",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “I swim at the ______.” (Mình bơi ở bãi biển.)",
+        "options": [
+          "rabbit",
+          "beach",
+          "parrot",
+          "doll"
+        ],
+        "correct": 1,
+        "explanation": "Câu hoàn chỉnh: I swim at the beach."
+      },
+      {
+        "id": "anh3-u19-p2-ex3",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “We have a ______ on Sunday.” (Chúng mình đi dã ngoại vào Chủ nhật.)",
+        "options": [
+          "parrot",
+          "doll",
+          "picnic",
+          "robot"
+        ],
+        "correct": 2,
+        "explanation": "Câu hoàn chỉnh: We have a picnic on Sunday."
+      },
+      {
+        "id": "anh3-u19-p2-ex4",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “Let's ______ to the lake.” (Chúng mình đi bộ đến hồ nhé.)",
+        "options": [
+          "doll",
+          "robot",
+          "kite",
+          "walk"
+        ],
+        "correct": 3,
+        "explanation": "Câu hoàn chỉnh: Let's walk to the lake."
+      },
+      {
+        "id": "anh3-u19-p2-ex5",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “We build a ______.” (Chúng mình xây một lâu đài cát.)",
+        "options": [
+          "sandcastle",
+          "robot",
+          "kite",
+          "teddy bear"
+        ],
+        "correct": 0,
+        "explanation": "Câu hoàn chỉnh: We build a sandcastle."
+      },
+      {
+        "id": "anh3-u19-p2-ex6",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “I ______ around the lake.” (Mình đạp xe quanh hồ.)",
+        "options": [
+          "kite",
+          "cycle",
+          "teddy bear",
+          "car"
+        ],
+        "correct": 1,
+        "explanation": "Câu hoàn chỉnh: I cycle around the lake."
+      },
+      {
+        "id": "anh3-u19-p2-ex7",
+        "type": "mcq",
+        "question": "Câu “Let's have a picnic at the park. - Great idea!” dùng khi nào?",
+        "options": [
+          "Rủ bạn làm gì ngoài trời.",
+          "Hỏi và trả lời đây là đồ vật gì.",
+          "Hỏi bạn có đồ vật nào không.",
+          "Hỏi và nói màu sắc của một vật."
+        ],
+        "correct": 0,
+        "explanation": "“Let's [verb] at the [place]. - Great idea!”: Rủ bạn làm gì ngoài trời."
+      },
+      {
+        "id": "anh3-u19-p2-ex8",
+        "type": "mcq",
+        "question": "Câu “What do you do at the beach? - I build sandcastles.” dùng khi nào?",
+        "options": [
+          "Hỏi bạn có đồ vật nào không.",
+          "Hỏi và nói hoạt động ở một nơi.",
+          "Hỏi và nói màu sắc của một vật.",
+          "Hỏi màu của đồ vật của bạn."
+        ],
+        "correct": 1,
+        "explanation": "“What do you do at the [place]? - I [verb].”: Hỏi và nói hoạt động ở một nơi."
+      },
+      {
+        "id": "anh3-u19-p2-ex9",
+        "type": "sa",
+        "question_text": "Điền một từ còn thiếu: “We play on the grass in the ______.”",
+        "correct": "park",
+        "explanation": "Đáp án đúng là “park”."
+      }
+    ]
+  }
+}

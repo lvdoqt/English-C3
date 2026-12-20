@@ -1,0 +1,199 @@
+{
+  "id": "anh5-unit-3-p5",
+  "name": "Part 5: Practice & Review — My foreign friends",
+  "content": {
+    "theory": {
+      "title": "Ôn tập & Tự kiểm tra — Unit 3: My foreign friends",
+      "sections": [
+        {
+          "heading": "1. Tóm tắt Unit 3: My foreign friends",
+          "content": "<p class='font-bold'>Từ vựng:</p><ul class='list-disc pl-6 space-y-1'><li><strong>nationality</strong> /ˌnæʃəˈnæləti/ — quốc tịch</li><li><strong>Japanese</strong> /ˌdʒæpəˈniːz/ — người/tiếng Nhật</li><li><strong>Australian</strong> /ɒˈstreɪliən/ — người Úc</li><li><strong>friendly</strong> /ˈfrendli/ — thân thiện</li><li><strong>language</strong> /ˈlæŋɡwɪdʒ/ — ngôn ngữ</li><li><strong>country</strong> /ˈkʌntri/ — đất nước</li></ul><p class='font-bold mt-3'>Mẫu câu:</p><ul class='list-disc pl-6 space-y-1'><li><strong>What nationality is [name]? – He/She is [nationality].</strong> → <em>What nationality is Yuki? She is Japanese.</em> (Hỏi và trả lời về quốc tịch.)</li><li><strong>What language does [name] speak? – He/She speaks [language].</strong> → <em>He speaks English and French.</em> (Hỏi về ngôn ngữ ai đó nói.)</li></ul>"
+        },
+        {
+          "heading": "2. Cách tự ôn tập hiệu quả",
+          "content": "<ol class='list-decimal pl-6 space-y-2'><li>Đọc to từ vựng và mẫu câu 2 lần, che nghĩa tiếng Việt để tự kiểm tra.</li><li>Lưu 3 từ khó vào Sổ từ SRS bằng nút ★ và ôn lại ngày hôm sau.</li><li>Nói 2–3 câu về chủ đề Unit với người thân.</li></ol>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 5, Unit 3</strong> (My foreign friends). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Ghép từ & Điền từ",
+    "exercises_heading": "Kiểm tra cuối Unit",
+    "practice": [
+      {
+        "id": "anh5-u3-p5-m1",
+        "type": "matching",
+        "question": "Ghép nhanh từ với nghĩa:",
+        "pairs": [
+          {
+            "left": "nationality",
+            "right": "quốc tịch"
+          },
+          {
+            "left": "Japanese",
+            "right": "người/tiếng Nhật"
+          },
+          {
+            "left": "Australian",
+            "right": "người Úc"
+          },
+          {
+            "left": "friendly",
+            "right": "thân thiện"
+          },
+          {
+            "left": "language",
+            "right": "ngôn ngữ"
+          },
+          {
+            "left": "country",
+            "right": "đất nước"
+          }
+        ],
+        "explanation": "Ôn lại các cặp ghép sai ở Part 1."
+      },
+      {
+        "id": "anh5-u3-p5-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Điền từ thích hợp:",
+        "sentences": [
+          "Which {0} does your teacher speak?",
+          "My new classmate is very {0} and always smiles.",
+          "Her {0} is Australian.",
+          "Viet Nam is a beautiful {0} in Asia."
+        ],
+        "blanks": [
+          "language",
+          "friendly",
+          "nationality",
+          "country"
+        ],
+        "explanation": "Đáp án: language, friendly, nationality, country."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh5-u3-p5-ex1",
+        "type": "mcq",
+        "question": "Từ tiếng Anh nào có nghĩa là “quốc tịch”?",
+        "options": [
+          "medicine",
+          "nationality",
+          "spring",
+          "summer"
+        ],
+        "correct": 1,
+        "explanation": "“quốc tịch” là “nationality”."
+      },
+      {
+        "id": "anh5-u3-p5-ex2",
+        "type": "mcq",
+        "question": "Từ “Japanese” có nghĩa là gì?",
+        "options": [
+          "mùa xuân",
+          "mùa hè",
+          "người/tiếng Nhật",
+          "mùa thu"
+        ],
+        "correct": 2,
+        "explanation": "Japanese: người/tiếng Nhật."
+      },
+      {
+        "id": "anh5-u3-p5-ex3",
+        "type": "mcq",
+        "question": "Từ tiếng Anh nào có nghĩa là “người Úc”?",
+        "options": [
+          "summer",
+          "autumn",
+          "winter",
+          "Australian"
+        ],
+        "correct": 3,
+        "explanation": "“người Úc” là “Australian”."
+      },
+      {
+        "id": "anh5-u3-p5-ex4",
+        "type": "mcq",
+        "question": "Từ “friendly” có nghĩa là gì?",
+        "options": [
+          "thân thiện",
+          "mùa thu",
+          "mùa đông",
+          "ấm áp"
+        ],
+        "correct": 0,
+        "explanation": "friendly: thân thiện."
+      },
+      {
+        "id": "anh5-u3-p5-ex5",
+        "type": "mcq",
+        "question": "Điền từ đúng: “Which ______ do you speak?”",
+        "options": [
+          "warm",
+          "cool",
+          "story",
+          "language"
+        ],
+        "correct": 3,
+        "explanation": "Câu đầy đủ: Which language do you speak?"
+      },
+      {
+        "id": "anh5-u3-p5-ex6",
+        "type": "matching",
+        "question": "Nối từ với nghĩa đúng:",
+        "pairs": [
+          {
+            "left": "nationality",
+            "right": "quốc tịch"
+          },
+          {
+            "left": "Japanese",
+            "right": "người/tiếng Nhật"
+          },
+          {
+            "left": "Australian",
+            "right": "người Úc"
+          },
+          {
+            "left": "friendly",
+            "right": "thân thiện"
+          },
+          {
+            "left": "language",
+            "right": "ngôn ngữ"
+          }
+        ],
+        "explanation": "Ôn lại bảng từ vựng ở Part 1."
+      },
+      {
+        "id": "anh5-u3-p5-ex7",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Điền từ vào câu:",
+        "sentences": [
+          "Which {0} does your teacher speak?",
+          "My new classmate is very {0} and always smiles.",
+          "Her {0} is Australian.",
+          "Viet Nam is a beautiful {0} in Asia."
+        ],
+        "blanks": [
+          "language",
+          "friendly",
+          "nationality",
+          "country"
+        ],
+        "explanation": "Đáp án: language, friendly, nationality, country."
+      },
+      {
+        "id": "anh5-u3-p5-ex8",
+        "type": "sa",
+        "question_text": "Viết từ tiếng Anh có nghĩa là “đất nước” (chữ cái đầu: c...):",
+        "correct": "country",
+        "explanation": "Đáp án: “country”."
+      }
+    ]
+  }
+}

@@ -1,0 +1,175 @@
+{
+  "id": "anh5-unit-15-p2",
+  "name": "Part 2: Grammar & Sentence Patterns — Our health",
+  "content": {
+    "theory": {
+      "title": "Mẫu câu & Ngữ pháp — Unit 15: Our health",
+      "sections": [
+        {
+          "heading": "1. Mẫu câu & Ngữ pháp trọng tâm — Unit 15",
+          "content": "<div class='grid grid-cols-1 md:grid-cols-2 gap-4'><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200'>Lesson 1: What&#x27;s the matter? – I have a [illness].</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Hỏi và nói về vấn đề sức khỏe.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>What&#x27;s the matter? I have a headache.</em></p></div><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200'>Lesson 2: What&#x27;s the matter with [name]? – He/She has a [illness].</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Hỏi về sức khỏe người khác.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>What&#x27;s the matter with Nam? He has a toothache.</em></p></div></div>"
+        },
+        {
+          "heading": "2. Câu ví dụ theo từ vựng",
+          "content": "<ul class='list-disc pl-6 space-y-2'><li>I have a headache. <span class='text-xs text-gray-500'>(Tớ bị đau đầu.)</span></li><li>He has a toothache. <span class='text-xs text-gray-500'>(Cậu ấy bị đau răng.)</span></li><li>I had a stomach ache last night. <span class='text-xs text-gray-500'>(Đêm qua tớ bị đau bụng.)</span></li><li>She has a sore throat. <span class='text-xs text-gray-500'>(Cô ấy bị đau họng.)</span></li><li>You have a fever, so stay in bed. <span class='text-xs text-gray-500'>(Bạn bị sốt nên hãy nằm nghỉ.)</span></li><li>Take the medicine after lunch. <span class='text-xs text-gray-500'>(Hãy uống thuốc sau bữa trưa.)</span></li></ul>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 5, Unit 15</strong> (Our health). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Ghép câu & Điền từ",
+    "exercises_heading": "Bài tập Mẫu câu & Ngữ pháp",
+    "practice": [
+      {
+        "id": "anh5-u15-p2-m1",
+        "type": "matching",
+        "question": "Ghép câu tiếng Anh với tình huống sử dụng:",
+        "pairs": [
+          {
+            "left": "What's the matter? I have a headache.",
+            "right": "Hỏi và nói về vấn đề sức khỏe."
+          },
+          {
+            "left": "What's the matter with Nam? He has a toothache.",
+            "right": "Hỏi về sức khỏe người khác."
+          }
+        ],
+        "explanation": "Mỗi mẫu câu dùng trong một tình huống giao tiếp riêng."
+      },
+      {
+        "id": "anh5-u15-p2-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Chọn từ điền vào chỗ trống:",
+        "sentences": [
+          "I have a {0}, so I need to see the dentist.",
+          "Don't go out. You have a {0}.",
+          "I have a {0}, so I can't sing today.",
+          "The doctor gave me some {0}."
+        ],
+        "blanks": [
+          "toothache",
+          "fever",
+          "sore throat",
+          "medicine"
+        ],
+        "explanation": "Đáp án: toothache, fever, sore throat, medicine."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh5-u15-p2-ex1",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “I have a ______.” (Tớ bị đau đầu.)",
+        "options": [
+          "headache",
+          "playground",
+          "weather",
+          "at the moment"
+        ],
+        "correct": 0,
+        "explanation": "Câu hoàn chỉnh: I have a headache."
+      },
+      {
+        "id": "anh5-u15-p2-ex2",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “He has a ______.” (Cậu ấy bị đau răng.)",
+        "options": [
+          "weather",
+          "toothache",
+          "at the moment",
+          "museum"
+        ],
+        "correct": 1,
+        "explanation": "Câu hoàn chỉnh: He has a toothache."
+      },
+      {
+        "id": "anh5-u15-p2-ex3",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “I had a ______ last night.” (Đêm qua tớ bị đau bụng.)",
+        "options": [
+          "at the moment",
+          "museum",
+          "stomach ache",
+          "souvenir"
+        ],
+        "correct": 2,
+        "explanation": "Câu hoàn chỉnh: I had a stomach ache last night."
+      },
+      {
+        "id": "anh5-u15-p2-ex4",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “She has a ______.” (Cô ấy bị đau họng.)",
+        "options": [
+          "museum",
+          "souvenir",
+          "coach",
+          "sore throat"
+        ],
+        "correct": 3,
+        "explanation": "Câu hoàn chỉnh: She has a sore throat."
+      },
+      {
+        "id": "anh5-u15-p2-ex5",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “You have a ______, so stay in bed.” (Bạn bị sốt nên hãy nằm nghỉ.)",
+        "options": [
+          "fever",
+          "souvenir",
+          "coach",
+          "take photos"
+        ],
+        "correct": 0,
+        "explanation": "Câu hoàn chỉnh: You have a fever, so stay in bed."
+      },
+      {
+        "id": "anh5-u15-p2-ex6",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “Take the ______ after lunch.” (Hãy uống thuốc sau bữa trưa.)",
+        "options": [
+          "coach",
+          "medicine",
+          "take photos",
+          "exciting"
+        ],
+        "correct": 1,
+        "explanation": "Câu hoàn chỉnh: Take the medicine after lunch."
+      },
+      {
+        "id": "anh5-u15-p2-ex7",
+        "type": "mcq",
+        "question": "Câu “What's the matter? I have a headache.” dùng khi nào?",
+        "options": [
+          "Hỏi và nói về vấn đề sức khỏe.",
+          "Hỏi bạn đến từ đâu.",
+          "Hỏi và trả lời nơi bạn sống.",
+          "Hỏi và miêu tả nơi ở."
+        ],
+        "correct": 0,
+        "explanation": "“What's the matter? – I have a [illness].”: Hỏi và nói về vấn đề sức khỏe."
+      },
+      {
+        "id": "anh5-u15-p2-ex8",
+        "type": "mcq",
+        "question": "Câu “What's the matter with Nam? He has a toothache.” dùng khi nào?",
+        "options": [
+          "Hỏi và trả lời nơi bạn sống.",
+          "Hỏi về sức khỏe người khác.",
+          "Hỏi và miêu tả nơi ở.",
+          "Hỏi và trả lời về quốc tịch."
+        ],
+        "correct": 1,
+        "explanation": "“What's the matter with [name]? – He/She has a [illness].”: Hỏi về sức khỏe người khác."
+      },
+      {
+        "id": "anh5-u15-p2-ex9",
+        "type": "sa",
+        "question_text": "Điền một từ còn thiếu: “I have a ______, so I need to see the dentist.”",
+        "correct": "toothache",
+        "explanation": "Đáp án đúng là “toothache”."
+      }
+    ]
+  }
+}

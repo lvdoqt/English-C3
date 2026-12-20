@@ -1,0 +1,87 @@
+{
+  "id": "anh5-unit-6-p4",
+  "name": "Part 4: Reading & Writing — Our school rooms",
+  "content": {
+    "theory": {
+      "title": "Đọc & Viết — Unit 6: Our school rooms",
+      "sections": [
+        {
+          "heading": "1. Reading — Our New School",
+          "content": "<div class='bg-amber-50 dark:bg-amber-900/20 border-l-4 border-amber-500 p-5 rounded-xl whitespace-pre-line leading-relaxed'>Our school is new and big. The library is on the first floor, next to the gym. The computer room and the music room are on the second floor. We have IT lessons on Tuesdays and music lessons on Fridays. My favourite place is the library because there are many interesting books.</div>"
+        },
+        {
+          "heading": "2. Đề bài (Task) — Luyện viết",
+          "content": "<p>Write a short paragraph about your school. Say which rooms it has, where they are and what you do there.</p><p class='mt-2 font-semibold'>Độ dài gợi ý: 35–60 words.</p>"
+        },
+        {
+          "heading": "3. Bài mẫu tham khảo (Model answer)",
+          "content": "<p class='italic'>My school has many rooms. The library is on the first floor, next to the gym. The computer room is on the second floor. I read stories in the library and play basketball in the gym. My favourite room is the music room because I love singing.</p>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 5, Unit 6</strong> (Our school rooms). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Đọc bài và nghe đọc mẫu",
+    "exercises_heading": "Bài tập Đọc hiểu & Viết",
+    "practice": [
+      {
+        "id": "anh5-u6-p4-read1",
+        "type": "reading",
+        "title": "Our New School",
+        "text": "Our school is new and big. The library is on the first floor, next to the gym. The computer room and the music room are on the second floor. We have IT lessons on Tuesdays and music lessons on Fridays. My favourite place is the library because there are many interesting books."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh5-u6-p4-ex1",
+        "type": "reading",
+        "question": "Read the text and answer the questions.",
+        "passage": "Our school is new and big. The library is on the first floor, next to the gym. The computer room and the music room are on the second floor. We have IT lessons on Tuesdays and music lessons on Fridays. My favourite place is the library because there are many interesting books.",
+        "questions": [
+          {
+            "question": "Where is the library?",
+            "options": [
+              "On the second floor",
+              "Next to the gym",
+              "Next to the music room",
+              "Behind the school"
+            ],
+            "correct": 1,
+            "explanation": "Thư viện ở tầng một, cạnh phòng thể dục."
+          },
+          {
+            "question": "Which rooms are on the second floor?",
+            "options": [
+              "Gym and library",
+              "Canteen and gym",
+              "Library and canteen",
+              "Computer and music rooms"
+            ],
+            "correct": 3,
+            "explanation": "Phòng máy tính và phòng âm nhạc ở tầng hai."
+          },
+          {
+            "question": "Why does the writer like the library?",
+            "options": [
+              "It has a piano",
+              "It has computers",
+              "It has many interesting books",
+              "It is big"
+            ],
+            "correct": 2,
+            "explanation": "Vì ở đó có nhiều sách hay."
+          }
+        ]
+      },
+      {
+        "id": "anh5-u6-p4-ex2",
+        "type": "essay",
+        "question": "Write a short paragraph about your school. Say which rooms it has, where they are and what you do there. (35–60 words)",
+        "answer_guide": "Bài mẫu: My school has many rooms. The library is on the first floor, next to the gym. The computer room is on the second floor. I read stories in the library and play basketball in the gym. My favourite room is the music room because I love singing.",
+        "explanation": "Tự đánh giá: đúng chủ đề, câu đủ chủ ngữ – động từ, dùng từ vựng của Unit, viết hoa đầu câu và có dấu chấm."
+      }
+    ]
+  }
+}

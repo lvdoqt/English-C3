@@ -1,0 +1,87 @@
+{
+  "id": "anh3-unit-14-p4",
+  "name": "Part 4: Reading & Writing — My bedroom",
+  "content": {
+    "theory": {
+      "title": "Đọc & Viết — Unit 14: My bedroom",
+      "sections": [
+        {
+          "heading": "1. Reading — Linh's bedroom",
+          "content": "<div class='bg-amber-50 dark:bg-amber-900/20 border-l-4 border-amber-500 p-5 rounded-xl whitespace-pre-line leading-relaxed'>This is Linh&#x27;s bedroom. It is small but nice. There is a pink bed next to the wall. There is a desk under the window. A lamp is on the desk. A poster is above the bed.</div>"
+        },
+        {
+          "heading": "2. Đề bài (Task) — Luyện viết",
+          "content": "<p>Write about your bedroom. Say what is in it. Say where one thing is. Say what you like.</p><p class='mt-2 font-semibold'>Độ dài gợi ý: 20–40 words.</p>"
+        },
+        {
+          "heading": "3. Bài mẫu tham khảo (Model answer)",
+          "content": "<p class='italic'>This is my bedroom. There is a bed, a desk and a wardrobe. The desk is next to the window. There is a lamp on the desk. I love my room.</p>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 3, Unit 14</strong> (My bedroom). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Đọc bài và nghe đọc mẫu",
+    "exercises_heading": "Bài tập Đọc hiểu & Viết",
+    "practice": [
+      {
+        "id": "anh3-u14-p4-read1",
+        "type": "reading",
+        "title": "Linh's bedroom",
+        "text": "This is Linh's bedroom. It is small but nice. There is a pink bed next to the wall. There is a desk under the window. A lamp is on the desk. A poster is above the bed."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh3-u14-p4-ex1",
+        "type": "reading",
+        "question": "Read the text and answer the questions.",
+        "passage": "This is Linh's bedroom. It is small but nice. There is a pink bed next to the wall. There is a desk under the window. A lamp is on the desk. A poster is above the bed.",
+        "questions": [
+          {
+            "question": "What colour is the bed?",
+            "options": [
+              "Blue",
+              "Pink",
+              "Green",
+              "Black"
+            ],
+            "correct": 1,
+            "explanation": "The bed is pink."
+          },
+          {
+            "question": "Where is the desk?",
+            "options": [
+              "Under the window",
+              "On the bed",
+              "In the garden",
+              "Next to the door"
+            ],
+            "correct": 0,
+            "explanation": "The desk is under the window."
+          },
+          {
+            "question": "Where is the lamp?",
+            "options": [
+              "On the wall",
+              "Under the bed",
+              "In the wardrobe",
+              "On the desk"
+            ],
+            "correct": 3,
+            "explanation": "A lamp is on the desk."
+          }
+        ]
+      },
+      {
+        "id": "anh3-u14-p4-ex2",
+        "type": "essay",
+        "question": "Write about your bedroom. Say what is in it. Say where one thing is. Say what you like. (20–40 words)",
+        "answer_guide": "Bài mẫu: This is my bedroom. There is a bed, a desk and a wardrobe. The desk is next to the window. There is a lamp on the desk. I love my room.",
+        "explanation": "Tự đánh giá: đúng chủ đề, câu đủ chủ ngữ – động từ, dùng từ vựng của Unit, viết hoa đầu câu và có dấu chấm."
+      }
+    ]
+  }
+}

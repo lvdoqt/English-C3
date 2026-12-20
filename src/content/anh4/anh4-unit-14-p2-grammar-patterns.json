@@ -1,0 +1,175 @@
+{
+  "id": "anh4-unit-14-p2",
+  "name": "Part 2: Grammar & Sentence Patterns — Daily activities",
+  "content": {
+    "theory": {
+      "title": "Mẫu câu & Ngữ pháp — Unit 14: Daily activities",
+      "sections": [
+        {
+          "heading": "1. Mẫu câu & Ngữ pháp trọng tâm — Unit 14",
+          "content": "<div class='grid grid-cols-1 md:grid-cols-2 gap-4'><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200'>Lesson 1: What do you do in the [morning/evening]? – I [activity].</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Hỏi và trả lời về hoạt động trong ngày.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>What do you do in the evening? – I watch TV.</em></p></div><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200'>Lesson 2: How often do you [activity]? – I [always/often/sometimes] [activity].</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Hỏi về mức độ thường xuyên.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>How often do you tidy your room? – I often tidy it.</em></p></div></div>"
+        },
+        {
+          "heading": "2. Câu ví dụ theo từ vựng",
+          "content": "<ul class='list-disc pl-6 space-y-2'><li>I brush my teeth every morning. <span class='text-xs text-gray-500'>(Tớ đánh răng mỗi sáng.)</span></li><li>I do my homework after school. <span class='text-xs text-gray-500'>(Tớ làm bài tập về nhà sau giờ học.)</span></li><li>She washes the dishes. <span class='text-xs text-gray-500'>(Cô ấy rửa bát đĩa.)</span></li><li>I tidy my room on Sunday. <span class='text-xs text-gray-500'>(Tớ dọn phòng vào Chủ nhật.)</span></li><li>We watch TV in the evening. <span class='text-xs text-gray-500'>(Chúng tớ xem ti vi vào buổi tối.)</span></li><li>I often read books at night. <span class='text-xs text-gray-500'>(Tớ thường đọc sách vào buổi tối.)</span></li></ul>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 4, Unit 14</strong> (Daily activities). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Ghép câu & Điền từ",
+    "exercises_heading": "Bài tập Mẫu câu & Ngữ pháp",
+    "practice": [
+      {
+        "id": "anh4-u14-p2-m1",
+        "type": "matching",
+        "question": "Ghép câu tiếng Anh với tình huống sử dụng:",
+        "pairs": [
+          {
+            "left": "What do you do in the evening? – I watch TV.",
+            "right": "Hỏi và trả lời về hoạt động trong ngày."
+          },
+          {
+            "left": "How often do you tidy your room? – I often tidy it.",
+            "right": "Hỏi về mức độ thường xuyên."
+          }
+        ],
+        "explanation": "Mỗi mẫu câu dùng trong một tình huống giao tiếp riêng."
+      },
+      {
+        "id": "anh4-u14-p2-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Chọn từ điền vào chỗ trống:",
+        "sentences": [
+          "I {0} my teeth twice a day.",
+          "I do my {0} after school.",
+          "I {0} my room every Sunday.",
+          "We {0} cartoons in the evening."
+        ],
+        "blanks": [
+          "brush",
+          "homework",
+          "tidy",
+          "watch TV"
+        ],
+        "explanation": "Đáp án: brush, homework, tidy, watch TV."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh4-u14-p2-ex1",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “I ______ my teeth every morning.” (Tớ đánh răng mỗi sáng.)",
+        "options": [
+          "subject",
+          "lesson",
+          "Tuesday",
+          "brush"
+        ],
+        "correct": 3,
+        "explanation": "Câu hoàn chỉnh: I brush my teeth every morning."
+      },
+      {
+        "id": "anh4-u14-p2-ex2",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “I do my ______ after school.” (Tớ làm bài tập về nhà sau giờ học.)",
+        "options": [
+          "homework",
+          "lesson",
+          "Tuesday",
+          "Thursday"
+        ],
+        "correct": 0,
+        "explanation": "Câu hoàn chỉnh: I do my homework after school."
+      },
+      {
+        "id": "anh4-u14-p2-ex3",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “She ______es the dishes.” (Cô ấy rửa bát đĩa.)",
+        "options": [
+          "Tuesday",
+          "wash",
+          "Thursday",
+          "today"
+        ],
+        "correct": 1,
+        "explanation": "Câu hoàn chỉnh: She washes the dishes."
+      },
+      {
+        "id": "anh4-u14-p2-ex4",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “I ______ my room on Sunday.” (Tớ dọn phòng vào Chủ nhật.)",
+        "options": [
+          "Thursday",
+          "today",
+          "tidy",
+          "maths"
+        ],
+        "correct": 2,
+        "explanation": "Câu hoàn chỉnh: I tidy my room on Sunday."
+      },
+      {
+        "id": "anh4-u14-p2-ex5",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “We ______ in the evening.” (Chúng tớ xem ti vi vào buổi tối.)",
+        "options": [
+          "today",
+          "maths",
+          "science",
+          "watch TV"
+        ],
+        "correct": 3,
+        "explanation": "Câu hoàn chỉnh: We watch TV in the evening."
+      },
+      {
+        "id": "anh4-u14-p2-ex6",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “I ______ read books at night.” (Tớ thường đọc sách vào buổi tối.)",
+        "options": [
+          "often",
+          "maths",
+          "science",
+          "art"
+        ],
+        "correct": 0,
+        "explanation": "Câu hoàn chỉnh: I often read books at night."
+      },
+      {
+        "id": "anh4-u14-p2-ex7",
+        "type": "mcq",
+        "question": "Câu “What do you do in the evening? – I watch TV.” dùng khi nào?",
+        "options": [
+          "Hỏi và trả lời về hoạt động cuối tuần.",
+          "Hỏi và kể lại việc đã làm cuối tuần trước.",
+          "Hỏi và trả lời về thời tiết.",
+          "Hỏi và trả lời về hoạt động trong ngày."
+        ],
+        "correct": 3,
+        "explanation": "“What do you do in the [morning/evening]? – I [activity].”: Hỏi và trả lời về hoạt động trong ngày."
+      },
+      {
+        "id": "anh4-u14-p2-ex8",
+        "type": "mcq",
+        "question": "Câu “How often do you tidy your room? – I often tidy it.” dùng khi nào?",
+        "options": [
+          "Hỏi về mức độ thường xuyên.",
+          "Hỏi và kể lại việc đã làm cuối tuần trước.",
+          "Hỏi và trả lời về thời tiết.",
+          "Hỏi thời tiết ở một nơi nào đó."
+        ],
+        "correct": 0,
+        "explanation": "“How often do you [activity]? – I [always/often/sometimes] [activity].”: Hỏi về mức độ thường xuyên."
+      },
+      {
+        "id": "anh4-u14-p2-ex9",
+        "type": "sa",
+        "question_text": "Điền một từ còn thiếu: “I ______ my teeth twice a day.”",
+        "correct": "brush",
+        "explanation": "Đáp án đúng là “brush”."
+      }
+    ]
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "id": "anh3-unit-8-p3",
+  "name": "Part 3: Listening & Speaking — My school things",
+  "content": {
+    "theory": {
+      "title": "Nghe & Nói — Unit 8: My school things",
+      "sections": [
+        {
+          "heading": "1. Dialogue — Hội thoại Unit 8",
+          "content": "<div class='bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl p-5 space-y-2'><p><strong class='text-sky-700 dark:text-sky-300'>Mai:</strong> What&#x27;s this, Nam?</p><p><strong class='text-sky-700 dark:text-sky-300'>Nam:</strong> It&#x27;s a school bag.</p><p><strong class='text-sky-700 dark:text-sky-300'>Mai:</strong> Do you have a pencil?</p><p><strong class='text-sky-700 dark:text-sky-300'>Nam:</strong> Yes, I do. Here you are.</p><p><strong class='text-sky-700 dark:text-sky-300'>Mai:</strong> Thank you. Do you have a rubber?</p><p><strong class='text-sky-700 dark:text-sky-300'>Nam:</strong> No, I don&#x27;t. Sorry.</p></div>"
+        },
+        {
+          "heading": "2. Model Sentences — Câu mẫu luyện nói",
+          "content": "<ul class='list-disc pl-6 space-y-2 font-medium'><li>What&#x27;s this? - It&#x27;s a ruler.</li><li>Do you have a pen? - Yes, I do.</li><li>I have a pencil.</li><li>This is a blue pen.</li><li>That is my ruler.</li></ul>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 3, Unit 8</strong> (My school things). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Nghe hội thoại & Chọn câu",
+    "exercises_heading": "Bài tập Nghe & Nói",
+    "practice": [
+      {
+        "id": "anh3-u8-p3-read1",
+        "type": "reading",
+        "title": "Dialogue — My school things",
+        "text": "Mai: What's this, Nam?\nNam: It's a school bag.\nMai: Do you have a pencil?\nNam: Yes, I do. Here you are.\nMai: Thank you. Do you have a rubber?\nNam: No, I don't. Sorry."
+      },
+      {
+        "id": "anh3-u8-p3-au1",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "It's a school bag.",
+        "options": [
+          "Hi, Tom. This is my friend Mai.",
+          "It's a school bag.",
+          "Hello, Mai. Nice to meet you.",
+          "Is that boy your friend?"
+        ],
+        "correct": 1,
+        "explanation": "Câu vừa nghe: “It's a school bag.”."
+      },
+      {
+        "id": "anh3-u8-p3-au3",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "Yes, I do. Here you are.",
+        "options": [
+          "Is that boy your friend?",
+          "Yes, he is. His name is Nam.",
+          "How old is he?",
+          "Yes, I do. Here you are."
+        ],
+        "correct": 3,
+        "explanation": "Câu vừa nghe: “Yes, I do. Here you are.”."
+      },
+      {
+        "id": "anh3-u8-p3-au5",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "No, I don't. Sorry.",
+        "options": [
+          "How old is he?",
+          "No, I don't. Sorry.",
+          "He is eight years old.",
+          "Touch your head."
+        ],
+        "correct": 1,
+        "explanation": "Câu vừa nghe: “No, I don't. Sorry.”."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh3-u8-p3-ex1",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "Do you like drawing, Mai?",
+          "It's a school bag.",
+          "No, I don't. I like dancing.",
+          "Do you like singing?"
+        ],
+        "correct": 1,
+        "explanation": "Câu “It's a school bag.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh3-u8-p3-ex2",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "No, I don't. I like dancing.",
+          "Do you like singing?",
+          "Yes, I do. Here you are.",
+          "Yes, I do!"
+        ],
+        "correct": 2,
+        "explanation": "Câu “Yes, I do. Here you are.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh3-u8-p3-ex3",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "Do you like singing?",
+          "Yes, I do!",
+          "Welcome to my school, Mai.",
+          "No, I don't. Sorry."
+        ],
+        "correct": 3,
+        "explanation": "Câu “No, I don't. Sorry.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh3-u8-p3-ex4",
+        "type": "msq",
+        "question_text": "Chọn Đúng/Sai: câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "What's this, Nam?",
+          "Good idea!",
+          "Do you have a pencil?",
+          "Come on, let's go."
+        ],
+        "correct": [
+          0,
+          2
+        ],
+        "explanation": "Đúng: “What's this, Nam?”, “Do you have a pencil?”. Hai câu còn lại thuộc Unit khác."
+      },
+      {
+        "id": "anh3-u8-p3-ex5",
+        "type": "sa",
+        "question_text": "Viết từ tiếng Anh có nghĩa là “bút chì” (chữ cái đầu: p...):",
+        "correct": "pencil",
+        "explanation": "Đáp án: “pencil”."
+      }
+    ]
+  }
+}

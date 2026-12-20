@@ -1,0 +1,175 @@
+{
+  "id": "anh3-unit-1-p2",
+  "name": "Part 2: Grammar & Sentence Patterns — Hello",
+  "content": {
+    "theory": {
+      "title": "Mẫu câu & Ngữ pháp — Unit 1: Hello",
+      "sections": [
+        {
+          "heading": "1. Mẫu câu & Ngữ pháp trọng tâm — Unit 1",
+          "content": "<div class='grid grid-cols-1 md:grid-cols-2 gap-4'><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200'>Lesson 1: Hello, I&#x27;m [name].</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Dùng để chào và giới thiệu tên mình.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>Hello, I&#x27;m Nam.</em></p></div><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200'>Lesson 2: How are you? - I&#x27;m [fine].</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Hỏi thăm sức khỏe và trả lời.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>How are you? - I&#x27;m fine, thanks.</em></p></div></div>"
+        },
+        {
+          "heading": "2. Câu ví dụ theo từ vựng",
+          "content": "<ul class='list-disc pl-6 space-y-2'><li>Hello, I&#x27;m Mai. <span class='text-xs text-gray-500'>(Xin chào, mình là Mai.)</span></li><li>Hi, Nam! <span class='text-xs text-gray-500'>(Chào Nam!)</span></li><li>Goodbye, Miss Hoa. <span class='text-xs text-gray-500'>(Tạm biệt cô Hoa.)</span></li><li>Bye, Tom! <span class='text-xs text-gray-500'>(Tạm biệt Tom!)</span></li><li>I&#x27;m fine, thank you. <span class='text-xs text-gray-500'>(Mình khỏe, cảm ơn bạn.)</span></li><li>Thanks, Linh. <span class='text-xs text-gray-500'>(Cảm ơn Linh.)</span></li></ul>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 3, Unit 1</strong> (Hello). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Ghép câu & Điền từ",
+    "exercises_heading": "Bài tập Mẫu câu & Ngữ pháp",
+    "practice": [
+      {
+        "id": "anh3-u1-p2-m1",
+        "type": "matching",
+        "question": "Ghép câu tiếng Anh với tình huống sử dụng:",
+        "pairs": [
+          {
+            "left": "Hello, I'm Nam.",
+            "right": "Dùng để chào và giới thiệu tên mình."
+          },
+          {
+            "left": "How are you? - I'm fine, thanks.",
+            "right": "Hỏi thăm sức khỏe và trả lời."
+          }
+        ],
+        "explanation": "Mỗi mẫu câu dùng trong một tình huống giao tiếp riêng."
+      },
+      {
+        "id": "anh3-u1-p2-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Chọn từ điền vào chỗ trống:",
+        "sentences": [
+          "{0}, I'm Lan. Nice to meet you.",
+          "I'm {0}, thank you.",
+          "{0}, Mr Binh! See you tomorrow.",
+          "{0} for the pencil, Mai."
+        ],
+        "blanks": [
+          "hello",
+          "fine",
+          "goodbye",
+          "thanks"
+        ],
+        "explanation": "Đáp án: hello, fine, goodbye, thanks."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh3-u1-p2-ex1",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “______, I'm Mai.” (Xin chào, mình là Mai.)",
+        "options": [
+          "that",
+          "boy",
+          "hello",
+          "girl"
+        ],
+        "correct": 2,
+        "explanation": "Câu hoàn chỉnh: Hello, I'm Mai."
+      },
+      {
+        "id": "anh3-u1-p2-ex2",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “______, Nam!” (Chào Nam!)",
+        "options": [
+          "boy",
+          "girl",
+          "old",
+          "hi"
+        ],
+        "correct": 3,
+        "explanation": "Câu hoàn chỉnh: Hi, Nam!"
+      },
+      {
+        "id": "anh3-u1-p2-ex3",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “______, Miss Hoa.” (Tạm biệt cô Hoa.)",
+        "options": [
+          "goodbye",
+          "girl",
+          "old",
+          "yes"
+        ],
+        "correct": 0,
+        "explanation": "Câu hoàn chỉnh: Goodbye, Miss Hoa."
+      },
+      {
+        "id": "anh3-u1-p2-ex4",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “______, Tom!” (Tạm biệt Tom!)",
+        "options": [
+          "old",
+          "bye",
+          "yes",
+          "head"
+        ],
+        "correct": 1,
+        "explanation": "Câu hoàn chỉnh: Bye, Tom!"
+      },
+      {
+        "id": "anh3-u1-p2-ex5",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “I'm ______, thank you.” (Mình khỏe, cảm ơn bạn.)",
+        "options": [
+          "yes",
+          "head",
+          "fine",
+          "hand"
+        ],
+        "correct": 2,
+        "explanation": "Câu hoàn chỉnh: I'm fine, thank you."
+      },
+      {
+        "id": "anh3-u1-p2-ex6",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “______, Linh.” (Cảm ơn Linh.)",
+        "options": [
+          "head",
+          "hand",
+          "eye",
+          "thanks"
+        ],
+        "correct": 3,
+        "explanation": "Câu hoàn chỉnh: Thanks, Linh."
+      },
+      {
+        "id": "anh3-u1-p2-ex7",
+        "type": "mcq",
+        "question": "Câu “Hello, I'm Nam.” dùng khi nào?",
+        "options": [
+          "Hỏi bạn có đồ vật nào không.",
+          "Hỏi và nói màu sắc của một vật.",
+          "Dùng để chào và giới thiệu tên mình.",
+          "Hỏi màu của đồ vật của bạn."
+        ],
+        "correct": 2,
+        "explanation": "“Hello, I'm [name].”: Dùng để chào và giới thiệu tên mình."
+      },
+      {
+        "id": "anh3-u1-p2-ex8",
+        "type": "mcq",
+        "question": "Câu “How are you? - I'm fine, thanks.” dùng khi nào?",
+        "options": [
+          "Hỏi và nói màu sắc của một vật.",
+          "Hỏi màu của đồ vật của bạn.",
+          "Hỏi và nói hoạt động giờ ra chơi.",
+          "Hỏi thăm sức khỏe và trả lời."
+        ],
+        "correct": 3,
+        "explanation": "“How are you? - I'm [fine].”: Hỏi thăm sức khỏe và trả lời."
+      },
+      {
+        "id": "anh3-u1-p2-ex9",
+        "type": "sa",
+        "question_text": "Điền một từ còn thiếu: “______, I'm Lan. Nice to meet you.”",
+        "correct": "hello",
+        "explanation": "Đáp án đúng là “hello”."
+      }
+    ]
+  }
+}

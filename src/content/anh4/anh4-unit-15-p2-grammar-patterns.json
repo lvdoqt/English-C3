@@ -1,0 +1,175 @@
+{
+  "id": "anh4-unit-15-p2",
+  "name": "Part 2: Grammar & Sentence Patterns — My family's weekends",
+  "content": {
+    "theory": {
+      "title": "Mẫu câu & Ngữ pháp — Unit 15: My family's weekends",
+      "sections": [
+        {
+          "heading": "1. Mẫu câu & Ngữ pháp trọng tâm — Unit 15",
+          "content": "<div class='grid grid-cols-1 md:grid-cols-2 gap-4'><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200'>Lesson 1: What do you do at the weekend? – We [activity].</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Hỏi và trả lời về hoạt động cuối tuần.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>What do you do at the weekend? – We go to the park.</em></p></div><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200'>Lesson 2: What did you do last weekend? – I [past verb].</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Hỏi và kể lại việc đã làm cuối tuần trước.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>What did you do last weekend? – I visited my relatives.</em></p></div></div>"
+        },
+        {
+          "heading": "2. Câu ví dụ theo từ vựng",
+          "content": "<ul class='list-disc pl-6 space-y-2'><li>We went to the zoo last Sunday. <span class='text-xs text-gray-500'>(Chủ nhật trước chúng tớ đã đi sở thú.)</span></li><li>We had a picnic in the park. <span class='text-xs text-gray-500'>(Chúng tớ đã đi dã ngoại trong công viên.)</span></li><li>We watched a film at the cinema. <span class='text-xs text-gray-500'>(Chúng tớ đã xem phim ở rạp.)</span></li><li>Let&#x27;s have a picnic tomorrow. <span class='text-xs text-gray-500'>(Ngày mai hãy cùng đi dã ngoại nhé.)</span></li><li>I visited my relatives last weekend. <span class='text-xs text-gray-500'>(Cuối tuần trước tớ đã thăm họ hàng.)</span></li><li>I was at home last weekend. <span class='text-xs text-gray-500'>(Cuối tuần trước tớ ở nhà.)</span></li></ul>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 4, Unit 15</strong> (My family&#x27;s weekends). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Ghép câu & Điền từ",
+    "exercises_heading": "Bài tập Mẫu câu & Ngữ pháp",
+    "practice": [
+      {
+        "id": "anh4-u15-p2-m1",
+        "type": "matching",
+        "question": "Ghép câu tiếng Anh với tình huống sử dụng:",
+        "pairs": [
+          {
+            "left": "What do you do at the weekend? – We go to the park.",
+            "right": "Hỏi và trả lời về hoạt động cuối tuần."
+          },
+          {
+            "left": "What did you do last weekend? – I visited my relatives.",
+            "right": "Hỏi và kể lại việc đã làm cuối tuần trước."
+          }
+        ],
+        "explanation": "Mỗi mẫu câu dùng trong một tình huống giao tiếp riêng."
+      },
+      {
+        "id": "anh4-u15-p2-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Chọn từ điền vào chỗ trống:",
+        "sentences": [
+          "We saw tigers at the {0}.",
+          "We watched a film at the {0}.",
+          "We had a {0} with sandwiches and fruit.",
+          "I visited my {0} on Sunday."
+        ],
+        "blanks": [
+          "zoo",
+          "cinema",
+          "picnic",
+          "relatives"
+        ],
+        "explanation": "Đáp án: zoo, cinema, picnic, relatives."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh4-u15-p2-ex1",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “We went to the ______ last Sunday.” (Chủ nhật trước chúng tớ đã đi sở thú.)",
+        "options": [
+          "zoo",
+          "badminton",
+          "basketball",
+          "table tennis"
+        ],
+        "correct": 0,
+        "explanation": "Câu hoàn chỉnh: We went to the zoo last Sunday."
+      },
+      {
+        "id": "anh4-u15-p2-ex2",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “We had a picnic in the ______.” (Chúng tớ đã đi dã ngoại trong công viên.)",
+        "options": [
+          "basketball",
+          "park",
+          "table tennis",
+          "race"
+        ],
+        "correct": 1,
+        "explanation": "Câu hoàn chỉnh: We had a picnic in the park."
+      },
+      {
+        "id": "anh4-u15-p2-ex3",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “We watched a film at the ______.” (Chúng tớ đã xem phim ở rạp.)",
+        "options": [
+          "table tennis",
+          "race",
+          "cinema",
+          "team"
+        ],
+        "correct": 2,
+        "explanation": "Câu hoàn chỉnh: We watched a film at the cinema."
+      },
+      {
+        "id": "anh4-u15-p2-ex4",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “Let's have a ______ tomorrow.” (Ngày mai hãy cùng đi dã ngoại nhé.)",
+        "options": [
+          "race",
+          "team",
+          "holiday",
+          "picnic"
+        ],
+        "correct": 3,
+        "explanation": "Câu hoàn chỉnh: Let's have a picnic tomorrow."
+      },
+      {
+        "id": "anh4-u15-p2-ex5",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “I visited my ______ last weekend.” (Cuối tuần trước tớ đã thăm họ hàng.)",
+        "options": [
+          "relatives",
+          "team",
+          "holiday",
+          "beach"
+        ],
+        "correct": 0,
+        "explanation": "Câu hoàn chỉnh: I visited my relatives last weekend."
+      },
+      {
+        "id": "anh4-u15-p2-ex6",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “I was at home ______.” (Cuối tuần trước tớ ở nhà.)",
+        "options": [
+          "holiday",
+          "last weekend",
+          "beach",
+          "island"
+        ],
+        "correct": 1,
+        "explanation": "Câu hoàn chỉnh: I was at home last weekend."
+      },
+      {
+        "id": "anh4-u15-p2-ex7",
+        "type": "mcq",
+        "question": "Câu “What do you do at the weekend? – We go to the park.” dùng khi nào?",
+        "options": [
+          "Hỏi và trả lời về hoạt động cuối tuần.",
+          "Hỏi về quốc tịch của một người.",
+          "Hỏi và trả lời về giờ.",
+          "Hỏi giờ làm một việc hằng ngày."
+        ],
+        "correct": 0,
+        "explanation": "“What do you do at the weekend? – We [activity].”: Hỏi và trả lời về hoạt động cuối tuần."
+      },
+      {
+        "id": "anh4-u15-p2-ex8",
+        "type": "mcq",
+        "question": "Câu “What did you do last weekend? – I visited my relatives.” dùng khi nào?",
+        "options": [
+          "Hỏi và trả lời về giờ.",
+          "Hỏi và kể lại việc đã làm cuối tuần trước.",
+          "Hỏi giờ làm một việc hằng ngày.",
+          "Hỏi và trả lời hôm nay là thứ mấy."
+        ],
+        "correct": 1,
+        "explanation": "“What did you do last weekend? – I [past verb].”: Hỏi và kể lại việc đã làm cuối tuần trước."
+      },
+      {
+        "id": "anh4-u15-p2-ex9",
+        "type": "sa",
+        "question_text": "Điền một từ còn thiếu: “We saw tigers at the ______.”",
+        "correct": "zoo",
+        "explanation": "Đáp án đúng là “zoo”."
+      }
+    ]
+  }
+}

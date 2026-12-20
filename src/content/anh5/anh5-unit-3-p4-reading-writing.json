@@ -1,0 +1,87 @@
+{
+  "id": "anh5-unit-3-p4",
+  "name": "Part 4: Reading & Writing — My foreign friends",
+  "content": {
+    "theory": {
+      "title": "Đọc & Viết — Unit 3: My foreign friends",
+      "sections": [
+        {
+          "heading": "1. Reading — My Pen Friend",
+          "content": "<div class='bg-amber-50 dark:bg-amber-900/20 border-l-4 border-amber-500 p-5 rounded-xl whitespace-pre-line leading-relaxed'>I have a pen friend named Emma. She is Australian and lives in Sydney. She is twelve years old and very friendly. Emma speaks English, and she is learning Vietnamese. She writes to me every month. In her last letter, she sent me a photo of a koala. I love getting letters from her.</div>"
+        },
+        {
+          "heading": "2. Đề bài (Task) — Luyện viết",
+          "content": "<p>Write a short paragraph about a foreign friend (real or imaginary). Say his/her nationality, language and personality.</p><p class='mt-2 font-semibold'>Độ dài gợi ý: 35–60 words.</p>"
+        },
+        {
+          "heading": "3. Bài mẫu tham khảo (Model answer)",
+          "content": "<p class='italic'>I have a friend named Jack. He is Canadian and he lives in Toronto. He is eleven years old. Jack speaks English and French. He is very friendly and funny. We talk online every Sunday. He wants to visit Viet Nam, my country, next year.</p>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 5, Unit 3</strong> (My foreign friends). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Đọc bài và nghe đọc mẫu",
+    "exercises_heading": "Bài tập Đọc hiểu & Viết",
+    "practice": [
+      {
+        "id": "anh5-u3-p4-read1",
+        "type": "reading",
+        "title": "My Pen Friend",
+        "text": "I have a pen friend named Emma. She is Australian and lives in Sydney. She is twelve years old and very friendly. Emma speaks English, and she is learning Vietnamese. She writes to me every month. In her last letter, she sent me a photo of a koala. I love getting letters from her."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh5-u3-p4-ex1",
+        "type": "reading",
+        "question": "Read the text and answer the questions.",
+        "passage": "I have a pen friend named Emma. She is Australian and lives in Sydney. She is twelve years old and very friendly. Emma speaks English, and she is learning Vietnamese. She writes to me every month. In her last letter, she sent me a photo of a koala. I love getting letters from her.",
+        "questions": [
+          {
+            "question": "What nationality is Emma?",
+            "options": [
+              "Japanese",
+              "American",
+              "Vietnamese",
+              "Australian"
+            ],
+            "correct": 3,
+            "explanation": "Emma là người Úc (Australian)."
+          },
+          {
+            "question": "Which language is Emma learning?",
+            "options": [
+              "Vietnamese",
+              "French",
+              "Chinese",
+              "Japanese"
+            ],
+            "correct": 0,
+            "explanation": "Bài viết nói 'she is learning Vietnamese'."
+          },
+          {
+            "question": "What was in her last letter?",
+            "options": [
+              "A map",
+              "A photo of a koala",
+              "A book",
+              "A postcard of Hue"
+            ],
+            "correct": 1,
+            "explanation": "Emma gửi một bức ảnh chú gấu koala."
+          }
+        ]
+      },
+      {
+        "id": "anh5-u3-p4-ex2",
+        "type": "essay",
+        "question": "Write a short paragraph about a foreign friend (real or imaginary). Say his/her nationality, language and personality. (35–60 words)",
+        "answer_guide": "Bài mẫu: I have a friend named Jack. He is Canadian and he lives in Toronto. He is eleven years old. Jack speaks English and French. He is very friendly and funny. We talk online every Sunday. He wants to visit Viet Nam, my country, next year.",
+        "explanation": "Tự đánh giá: đúng chủ đề, câu đủ chủ ngữ – động từ, dùng từ vựng của Unit, viết hoa đầu câu và có dấu chấm."
+      }
+    ]
+  }
+}

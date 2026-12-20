@@ -1,0 +1,87 @@
+{
+  "id": "anh3-unit-9-p4",
+  "name": "Part 4: Reading & Writing — Colours",
+  "content": {
+    "theory": {
+      "title": "Đọc & Viết — Unit 9: Colours",
+      "sections": [
+        {
+          "heading": "1. Reading — The colourful garden",
+          "content": "<div class='bg-amber-50 dark:bg-amber-900/20 border-l-4 border-amber-500 p-5 rounded-xl whitespace-pre-line leading-relaxed'>Look at my garden. The grass is green. The roses are red and the sunflowers are yellow. The butterflies are pink and blue. I love my colourful garden. It makes me happy.</div>"
+        },
+        {
+          "heading": "2. Đề bài (Task) — Luyện viết",
+          "content": "<p>Write about colours you like. Say your favourite colour. Say the colour of your bag and your hat.</p><p class='mt-2 font-semibold'>Độ dài gợi ý: 20–40 words.</p>"
+        },
+        {
+          "heading": "3. Bài mẫu tham khảo (Model answer)",
+          "content": "<p class='italic'>My favourite colour is blue. My school bag is blue. My hat is yellow. My pencil case is green. My friend likes pink. Colours make our world beautiful.</p>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 3, Unit 9</strong> (Colours). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Đọc bài và nghe đọc mẫu",
+    "exercises_heading": "Bài tập Đọc hiểu & Viết",
+    "practice": [
+      {
+        "id": "anh3-u9-p4-read1",
+        "type": "reading",
+        "title": "The colourful garden",
+        "text": "Look at my garden. The grass is green. The roses are red and the sunflowers are yellow. The butterflies are pink and blue. I love my colourful garden. It makes me happy."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh3-u9-p4-ex1",
+        "type": "reading",
+        "question": "Read the text and answer the questions.",
+        "passage": "Look at my garden. The grass is green. The roses are red and the sunflowers are yellow. The butterflies are pink and blue. I love my colourful garden. It makes me happy.",
+        "questions": [
+          {
+            "question": "What colour is the grass?",
+            "options": [
+              "Red",
+              "Green",
+              "Black",
+              "Pink"
+            ],
+            "correct": 1,
+            "explanation": "The grass is green."
+          },
+          {
+            "question": "What colour are the sunflowers?",
+            "options": [
+              "Blue",
+              "Pink",
+              "White",
+              "Yellow"
+            ],
+            "correct": 3,
+            "explanation": "Hoa hướng dương màu vàng (yellow)."
+          },
+          {
+            "question": "What colour are the roses?",
+            "options": [
+              "Red",
+              "Yellow",
+              "Green",
+              "Blue"
+            ],
+            "correct": 0,
+            "explanation": "The roses are red."
+          }
+        ]
+      },
+      {
+        "id": "anh3-u9-p4-ex2",
+        "type": "essay",
+        "question": "Write about colours you like. Say your favourite colour. Say the colour of your bag and your hat. (20–40 words)",
+        "answer_guide": "Bài mẫu: My favourite colour is blue. My school bag is blue. My hat is yellow. My pencil case is green. My friend likes pink. Colours make our world beautiful.",
+        "explanation": "Tự đánh giá: đúng chủ đề, câu đủ chủ ngữ – động từ, dùng từ vựng của Unit, viết hoa đầu câu và có dấu chấm."
+      }
+    ]
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "id": "anh3-unit-1-p4",
+  "name": "Part 4: Reading & Writing — Hello",
+  "content": {
+    "theory": {
+      "title": "Đọc & Viết — Unit 1: Hello",
+      "sections": [
+        {
+          "heading": "1. Reading — A new friend",
+          "content": "<div class='bg-amber-50 dark:bg-amber-900/20 border-l-4 border-amber-500 p-5 rounded-xl whitespace-pre-line leading-relaxed'>It is Monday morning. Linh goes to school. She sees a new girl. The girl says, &quot;Hello, I&#x27;m Anna.&quot; Linh says, &quot;Hi, Anna. I&#x27;m Linh.&quot; They are happy. After school, they say goodbye.</div>"
+        },
+        {
+          "heading": "2. Đề bài (Task) — Luyện viết",
+          "content": "<p>Write about meeting a new friend. Say hello. Say your name. Ask how your friend is. Say goodbye.</p><p class='mt-2 font-semibold'>Độ dài gợi ý: 20–40 words.</p>"
+        },
+        {
+          "heading": "3. Bài mẫu tham khảo (Model answer)",
+          "content": "<p class='italic'>Hello, I&#x27;m Nam. I&#x27;m eight years old. I meet a new friend at school. I say, &quot;Hi, how are you?&quot; She says, &quot;I&#x27;m fine, thanks.&quot; Then we say goodbye.</p>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 3, Unit 1</strong> (Hello). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Đọc bài và nghe đọc mẫu",
+    "exercises_heading": "Bài tập Đọc hiểu & Viết",
+    "practice": [
+      {
+        "id": "anh3-u1-p4-read1",
+        "type": "reading",
+        "title": "A new friend",
+        "text": "It is Monday morning. Linh goes to school. She sees a new girl. The girl says, \"Hello, I'm Anna.\" Linh says, \"Hi, Anna. I'm Linh.\" They are happy. After school, they say goodbye."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh3-u1-p4-ex1",
+        "type": "reading",
+        "question": "Read the text and answer the questions.",
+        "passage": "It is Monday morning. Linh goes to school. She sees a new girl. The girl says, \"Hello, I'm Anna.\" Linh says, \"Hi, Anna. I'm Linh.\" They are happy. After school, they say goodbye.",
+        "questions": [
+          {
+            "question": "Who is the new girl?",
+            "options": [
+              "Linh",
+              "Anna",
+              "Mai",
+              "Lan"
+            ],
+            "correct": 1,
+            "explanation": "Cô bé mới nói: \"Hello, I'm Anna.\""
+          },
+          {
+            "question": "What day is it?",
+            "options": [
+              "Sunday",
+              "Friday",
+              "Monday",
+              "Tuesday"
+            ],
+            "correct": 2,
+            "explanation": "Bài đọc nói: It is Monday morning."
+          },
+          {
+            "question": "What do they say after school?",
+            "options": [
+              "Hello",
+              "Goodbye",
+              "Thanks",
+              "Sorry"
+            ],
+            "correct": 1,
+            "explanation": "Sau giờ học họ nói tạm biệt (goodbye)."
+          }
+        ]
+      },
+      {
+        "id": "anh3-u1-p4-ex2",
+        "type": "essay",
+        "question": "Write about meeting a new friend. Say hello. Say your name. Ask how your friend is. Say goodbye. (20–40 words)",
+        "answer_guide": "Bài mẫu: Hello, I'm Nam. I'm eight years old. I meet a new friend at school. I say, \"Hi, how are you?\" She says, \"I'm fine, thanks.\" Then we say goodbye.",
+        "explanation": "Tự đánh giá: đúng chủ đề, câu đủ chủ ngữ – động từ, dùng từ vựng của Unit, viết hoa đầu câu và có dấu chấm."
+      }
+    ]
+  }
+}

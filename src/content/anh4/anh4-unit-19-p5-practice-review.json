@@ -1,0 +1,199 @@
+{
+  "id": "anh4-unit-19-p5",
+  "name": "Part 5: Practice & Review — The animal world",
+  "content": {
+    "theory": {
+      "title": "Ôn tập & Tự kiểm tra — Unit 19: The animal world",
+      "sections": [
+        {
+          "heading": "1. Tóm tắt Unit 19: The animal world",
+          "content": "<p class='font-bold'>Từ vựng:</p><ul class='list-disc pl-6 space-y-1'><li><strong>elephant</strong> /ˈelɪfənt/ — con voi</li><li><strong>monkey</strong> /ˈmʌŋki/ — con khỉ</li><li><strong>crocodile</strong> /ˈkrɒkədaɪl/ — cá sấu</li><li><strong>dolphin</strong> /ˈdɒlfɪn/ — cá heo</li><li><strong>tiger</strong> /ˈtaɪɡə/ — con hổ</li><li><strong>giraffe</strong> /dʒɪˈrɑːf/ — hươu cao cổ</li></ul><p class='font-bold mt-3'>Mẫu câu:</p><ul class='list-disc pl-6 space-y-1'><li><strong>What animal is it? – It&#x27;s a/an [animal].</strong> → <em>What animal is it? – It&#x27;s a giraffe.</em> (Hỏi và trả lời con vật nào.)</li><li><strong>It can [verb]. / It can&#x27;t [verb].</strong> → <em>A monkey can climb trees, but it can&#x27;t swim.</em> (Nói con vật làm được hoặc không làm được gì.)</li></ul>"
+        },
+        {
+          "heading": "2. Cách tự ôn tập hiệu quả",
+          "content": "<ol class='list-decimal pl-6 space-y-2'><li>Đọc to từ vựng và mẫu câu 2 lần, che nghĩa tiếng Việt để tự kiểm tra.</li><li>Lưu 3 từ khó vào Sổ từ SRS bằng nút ★ và ôn lại ngày hôm sau.</li><li>Nói 2–3 câu về chủ đề Unit với người thân.</li></ol>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 4, Unit 19</strong> (The animal world). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Ghép từ & Điền từ",
+    "exercises_heading": "Kiểm tra cuối Unit",
+    "practice": [
+      {
+        "id": "anh4-u19-p5-m1",
+        "type": "matching",
+        "question": "Ghép nhanh từ với nghĩa:",
+        "pairs": [
+          {
+            "left": "elephant",
+            "right": "con voi"
+          },
+          {
+            "left": "monkey",
+            "right": "con khỉ"
+          },
+          {
+            "left": "crocodile",
+            "right": "cá sấu"
+          },
+          {
+            "left": "dolphin",
+            "right": "cá heo"
+          },
+          {
+            "left": "tiger",
+            "right": "con hổ"
+          },
+          {
+            "left": "giraffe",
+            "right": "hươu cao cổ"
+          }
+        ],
+        "explanation": "Ôn lại các cặp ghép sai ở Part 1."
+      },
+      {
+        "id": "anh4-u19-p5-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Điền từ thích hợp:",
+        "sentences": [
+          "The {0} has a long trunk.",
+          "The {0} loves bananas and climbing trees.",
+          "The {0} has a very long neck.",
+          "A {0} swims in the sea and jumps high."
+        ],
+        "blanks": [
+          "elephant",
+          "monkey",
+          "giraffe",
+          "dolphin"
+        ],
+        "explanation": "Đáp án: elephant, monkey, giraffe, dolphin."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh4-u19-p5-ex1",
+        "type": "mcq",
+        "question": "Từ tiếng Anh nào có nghĩa là “con voi”?",
+        "options": [
+          "tidy",
+          "elephant",
+          "watch TV",
+          "often"
+        ],
+        "correct": 1,
+        "explanation": "“con voi” là “elephant”."
+      },
+      {
+        "id": "anh4-u19-p5-ex2",
+        "type": "mcq",
+        "question": "Từ “monkey” có nghĩa là gì?",
+        "options": [
+          "khỏe",
+          "đánh (răng)",
+          "con khỉ",
+          "bài tập về nhà"
+        ],
+        "correct": 2,
+        "explanation": "monkey: con khỉ."
+      },
+      {
+        "id": "anh4-u19-p5-ex3",
+        "type": "mcq",
+        "question": "Từ tiếng Anh nào có nghĩa là “cá sấu”?",
+        "options": [
+          "often",
+          "zoo",
+          "park",
+          "crocodile"
+        ],
+        "correct": 3,
+        "explanation": "“cá sấu” là “crocodile”."
+      },
+      {
+        "id": "anh4-u19-p5-ex4",
+        "type": "mcq",
+        "question": "Từ “dolphin” có nghĩa là gì?",
+        "options": [
+          "cá heo",
+          "bài tập về nhà",
+          "rửa",
+          "dọn dẹp"
+        ],
+        "correct": 0,
+        "explanation": "dolphin: cá heo."
+      },
+      {
+        "id": "anh4-u19-p5-ex5",
+        "type": "mcq",
+        "question": "Điền từ đúng: “The ______ is fast and strong.”",
+        "options": [
+          "torch",
+          "friend",
+          "funny",
+          "tiger"
+        ],
+        "correct": 3,
+        "explanation": "Câu đầy đủ: The tiger is fast and strong."
+      },
+      {
+        "id": "anh4-u19-p5-ex6",
+        "type": "matching",
+        "question": "Nối từ với nghĩa đúng:",
+        "pairs": [
+          {
+            "left": "elephant",
+            "right": "con voi"
+          },
+          {
+            "left": "monkey",
+            "right": "con khỉ"
+          },
+          {
+            "left": "crocodile",
+            "right": "cá sấu"
+          },
+          {
+            "left": "dolphin",
+            "right": "cá heo"
+          },
+          {
+            "left": "tiger",
+            "right": "con hổ"
+          }
+        ],
+        "explanation": "Ôn lại bảng từ vựng ở Part 1."
+      },
+      {
+        "id": "anh4-u19-p5-ex7",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Điền từ vào câu:",
+        "sentences": [
+          "The {0} has a long trunk.",
+          "The {0} loves bananas and climbing trees.",
+          "The {0} has a very long neck.",
+          "A {0} swims in the sea and jumps high."
+        ],
+        "blanks": [
+          "elephant",
+          "monkey",
+          "giraffe",
+          "dolphin"
+        ],
+        "explanation": "Đáp án: elephant, monkey, giraffe, dolphin."
+      },
+      {
+        "id": "anh4-u19-p5-ex8",
+        "type": "sa",
+        "question_text": "Viết từ tiếng Anh có nghĩa là “hươu cao cổ” (chữ cái đầu: g...):",
+        "correct": "giraffe",
+        "explanation": "Đáp án: “giraffe”."
+      }
+    ]
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "subject": "Tiếng Anh 4",
+  "subject_id": 50,
+  "lessons": [
+    {
+      "id": "anh4-unit-4-my-birthday-party",
+      "name": "Unit 4: My birthday party",
+      "slug": "unit-4-my-birthday-party",
+      "chapter": "Unit 4: My birthday party",
+      "chapter_id": "A4",
+      "lesson_id": 4,
+      "description": "Bữa tiệc sinh nhật của tớ — từ vựng, mẫu câu, nghe nói, đọc viết Tiếng Anh 4.",
+      "duration_minutes": 95,
+      "difficulty_level": "easy",
+      "is_published": true,
+      "has_sub_lessons": true,
+      "learning_objectives": [
+        "Ghi nhớ 6 từ vựng chủ đề Bữa tiệc sinh nhật của tớ.",
+        "Dùng được mẫu câu: “When's your birthday? – It's on the fifth of March.”",
+        "Nghe hiểu và nói theo hội thoại ngắn.",
+        "Đọc đoạn văn ngắn và viết vài câu về chủ đề của Unit."
+      ],
+      "sub_lessons": [
+        {
+          "id": "anh4-unit-4-p1",
+          "name": "Part 1: Vocabulary & Phonics",
+          "slug": "p1-vocabulary-phonics",
+          "description": "Từ vựng chủ đề kèm Flashcard có đọc mẫu và luyện ngữ âm.",
+          "duration_minutes": 20,
+          "difficulty_level": "easy",
+          "order": 1,
+          "file": "anh4-unit-4-p1-vocabulary-phonics.json"
+        },
+        {
+          "id": "anh4-unit-4-p2",
+          "name": "Part 2: Grammar & Sentence Patterns",
+          "slug": "p2-grammar-patterns",
+          "description": "Hai mẫu câu trọng tâm và luyện tập ngữ pháp cơ bản.",
+          "duration_minutes": 20,
+          "difficulty_level": "easy",
+          "order": 2,
+          "file": "anh4-unit-4-p2-grammar-patterns.json"
+        },
+        {
+          "id": "anh4-unit-4-p3",
+          "name": "Part 3: Listening & Speaking",
+          "slug": "p3-listening-speaking",
+          "description": "Nghe hội thoại ngắn và luyện nói theo câu mẫu.",
+          "duration_minutes": 20,
+          "difficulty_level": "medium",
+          "order": 3,
+          "file": "anh4-unit-4-p3-listening-speaking.json"
+        },
+        {
+          "id": "anh4-unit-4-p4",
+          "name": "Part 4: Reading & Writing",
+          "slug": "p4-reading-writing",
+          "description": "Đọc đoạn ngắn, trả lời câu hỏi và viết đoạn văn ngắn.",
+          "duration_minutes": 25,
+          "difficulty_level": "medium",
+          "order": 4,
+          "file": "anh4-unit-4-p4-reading-writing.json"
+        },
+        {
+          "id": "anh4-unit-4-p5",
+          "name": "Part 5: Practice & Review",
+          "slug": "p5-practice-review",
+          "description": "Tổng ôn Unit và kiểm tra nhanh.",
+          "duration_minutes": 15,
+          "difficulty_level": "medium",
+          "order": 5,
+          "file": "anh4-unit-4-p5-practice-review.json"
+        }
+      ]
+    }
+  ]
+}

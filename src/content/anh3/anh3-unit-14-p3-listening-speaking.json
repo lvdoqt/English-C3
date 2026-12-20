@@ -1,0 +1,139 @@
+{
+  "id": "anh3-unit-14-p3",
+  "name": "Part 3: Listening & Speaking — My bedroom",
+  "content": {
+    "theory": {
+      "title": "Nghe & Nói — Unit 14: My bedroom",
+      "sections": [
+        {
+          "heading": "1. Dialogue — Hội thoại Unit 14",
+          "content": "<div class='bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl p-5 space-y-2'><p><strong class='text-sky-700 dark:text-sky-300'>Ben:</strong> This is my bedroom.</p><p><strong class='text-sky-700 dark:text-sky-300'>Lan:</strong> It&#x27;s nice! Where&#x27;s your desk?</p><p><strong class='text-sky-700 dark:text-sky-300'>Ben:</strong> It&#x27;s next to the window.</p><p><strong class='text-sky-700 dark:text-sky-300'>Lan:</strong> Where&#x27;s the lamp?</p><p><strong class='text-sky-700 dark:text-sky-300'>Ben:</strong> It&#x27;s on the desk.</p><p><strong class='text-sky-700 dark:text-sky-300'>Lan:</strong> I like your poster.</p></div>"
+        },
+        {
+          "heading": "2. Model Sentences — Câu mẫu luyện nói",
+          "content": "<ul class='list-disc pl-6 space-y-2 font-medium'><li>Where&#x27;s the lamp? - It&#x27;s on the desk.</li><li>What&#x27;s in your room? - There is a bed.</li><li>My bed is soft.</li><li>I do homework at my desk.</li><li>The chair is brown.</li></ul>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 3, Unit 14</strong> (My bedroom). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Nghe hội thoại & Chọn câu",
+    "exercises_heading": "Bài tập Nghe & Nói",
+    "practice": [
+      {
+        "id": "anh3-u14-p3-read1",
+        "type": "reading",
+        "title": "Dialogue — My bedroom",
+        "text": "Ben: This is my bedroom.\nLan: It's nice! Where's your desk?\nBen: It's next to the window.\nLan: Where's the lamp?\nBen: It's on the desk.\nLan: I like your poster."
+      },
+      {
+        "id": "anh3-u14-p3-au1",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "It's nice! Where's your desk?",
+        "options": [
+          "OK. What do you do at the park?",
+          "I cycle and play badminton.",
+          "I like cycling, too. Let's go.",
+          "It's nice! Where's your desk?"
+        ],
+        "correct": 3,
+        "explanation": "Câu vừa nghe: “It's nice! Where's your desk?”."
+      },
+      {
+        "id": "anh3-u14-p3-au3",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "Where's the lamp?",
+        "options": [
+          "I like cycling, too. Let's go.",
+          "Where's the lamp?",
+          "We're at the zoo! Look at that elephant.",
+          "It's so big!"
+        ],
+        "correct": 1,
+        "explanation": "Câu vừa nghe: “Where's the lamp?”."
+      },
+      {
+        "id": "anh3-u14-p3-au5",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "I like your poster.",
+        "options": [
+          "It's so big!",
+          "How many monkeys are there?",
+          "There are five.",
+          "I like your poster."
+        ],
+        "correct": 3,
+        "explanation": "Câu vừa nghe: “I like your poster.”."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh3-u14-p3-ex1",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "He is eight years old.",
+          "Touch your head.",
+          "OK. This is my head.",
+          "It's nice! Where's your desk?"
+        ],
+        "correct": 3,
+        "explanation": "Câu “It's nice! Where's your desk?” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh3-u14-p3-ex2",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "Where's the lamp?",
+          "Touch your head.",
+          "OK. This is my head.",
+          "Touch your nose."
+        ],
+        "correct": 0,
+        "explanation": "Câu “Where's the lamp?” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh3-u14-p3-ex3",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "OK. This is my head.",
+          "I like your poster.",
+          "Touch your nose.",
+          "This is my nose."
+        ],
+        "correct": 1,
+        "explanation": "Câu “I like your poster.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh3-u14-p3-ex4",
+        "type": "msq",
+        "question_text": "Chọn Đúng/Sai: câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "This is my bedroom.",
+          "He's a driver.",
+          "It's next to the window.",
+          "Is this your house, Nam?"
+        ],
+        "correct": [
+          0,
+          2
+        ],
+        "explanation": "Đúng: “This is my bedroom.”, “It's next to the window.”. Hai câu còn lại thuộc Unit khác."
+      },
+      {
+        "id": "anh3-u14-p3-ex5",
+        "type": "sa",
+        "question_text": "Viết từ tiếng Anh có nghĩa là “giường” (chữ cái đầu: b...):",
+        "correct": "bed",
+        "explanation": "Đáp án: “bed”."
+      }
+    ]
+  }
+}

@@ -1,0 +1,175 @@
+{
+  "id": "anh3-unit-20-p2",
+  "name": "Part 2: Grammar & Sentence Patterns — At the zoo",
+  "content": {
+    "theory": {
+      "title": "Mẫu câu & Ngữ pháp — Unit 20: At the zoo",
+      "sections": [
+        {
+          "heading": "1. Mẫu câu & Ngữ pháp trọng tâm — Unit 20",
+          "content": "<div class='grid grid-cols-1 md:grid-cols-2 gap-4'><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200'>Lesson 1: Look at the [animals]. They&#x27;re [adjective].</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Chỉ vào động vật và miêu tả chúng.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>Look at the monkeys. They&#x27;re funny.</em></p></div><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200'>Lesson 2: How many [animals] are there? - There are [number].</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Hỏi và nói số lượng con vật.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>How many tigers are there? - There are two.</em></p></div></div>"
+        },
+        {
+          "heading": "2. Câu ví dụ theo từ vựng",
+          "content": "<ul class='list-disc pl-6 space-y-2'><li>The elephant is big. <span class='text-xs text-gray-500'>(Con voi rất to.)</span></li><li>The monkey likes bananas. <span class='text-xs text-gray-500'>(Con khỉ thích chuối.)</span></li><li>The tiger is strong. <span class='text-xs text-gray-500'>(Con hổ rất khỏe.)</span></li><li>The zebra has black and white stripes. <span class='text-xs text-gray-500'>(Ngựa vằn có sọc đen trắng.)</span></li><li>The giraffe has a long neck. <span class='text-xs text-gray-500'>(Hươu cao cổ có cái cổ dài.)</span></li><li>The crocodile is in the water. <span class='text-xs text-gray-500'>(Con cá sấu ở dưới nước.)</span></li></ul>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 3, Unit 20</strong> (At the zoo). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Ghép câu & Điền từ",
+    "exercises_heading": "Bài tập Mẫu câu & Ngữ pháp",
+    "practice": [
+      {
+        "id": "anh3-u20-p2-m1",
+        "type": "matching",
+        "question": "Ghép câu tiếng Anh với tình huống sử dụng:",
+        "pairs": [
+          {
+            "left": "Look at the monkeys. They're funny.",
+            "right": "Chỉ vào động vật và miêu tả chúng."
+          },
+          {
+            "left": "How many tigers are there? - There are two.",
+            "right": "Hỏi và nói số lượng con vật."
+          }
+        ],
+        "explanation": "Mỗi mẫu câu dùng trong một tình huống giao tiếp riêng."
+      },
+      {
+        "id": "anh3-u20-p2-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Chọn từ điền vào chỗ trống:",
+        "sentences": [
+          "The {0} has a long trunk.",
+          "The {0} climbs a tree and eats a banana.",
+          "The {0} has a very long neck.",
+          "The {0} has black and white stripes."
+        ],
+        "blanks": [
+          "elephant",
+          "monkey",
+          "giraffe",
+          "zebra"
+        ],
+        "explanation": "Đáp án: elephant, monkey, giraffe, zebra."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh3-u20-p2-ex1",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “The ______ is big.” (Con voi rất to.)",
+        "options": [
+          "jump",
+          "elephant",
+          "ride a bike",
+          "fly a kite"
+        ],
+        "correct": 1,
+        "explanation": "Câu hoàn chỉnh: The elephant is big."
+      },
+      {
+        "id": "anh3-u20-p2-ex2",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “The ______ likes bananas.” (Con khỉ thích chuối.)",
+        "options": [
+          "ride a bike",
+          "fly a kite",
+          "monkey",
+          "watch TV"
+        ],
+        "correct": 2,
+        "explanation": "Câu hoàn chỉnh: The monkey likes bananas."
+      },
+      {
+        "id": "anh3-u20-p2-ex3",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “The ______ is strong.” (Con hổ rất khỏe.)",
+        "options": [
+          "fly a kite",
+          "watch TV",
+          "park",
+          "tiger"
+        ],
+        "correct": 3,
+        "explanation": "Câu hoàn chỉnh: The tiger is strong."
+      },
+      {
+        "id": "anh3-u20-p2-ex4",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “The ______ has black and white stripes.” (Ngựa vằn có sọc đen trắng.)",
+        "options": [
+          "zebra",
+          "watch TV",
+          "park",
+          "beach"
+        ],
+        "correct": 0,
+        "explanation": "Câu hoàn chỉnh: The zebra has black and white stripes."
+      },
+      {
+        "id": "anh3-u20-p2-ex5",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “The ______ has a long neck.” (Hươu cao cổ có cái cổ dài.)",
+        "options": [
+          "park",
+          "giraffe",
+          "beach",
+          "picnic"
+        ],
+        "correct": 1,
+        "explanation": "Câu hoàn chỉnh: The giraffe has a long neck."
+      },
+      {
+        "id": "anh3-u20-p2-ex6",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “The ______ is in the water.” (Con cá sấu ở dưới nước.)",
+        "options": [
+          "beach",
+          "picnic",
+          "crocodile",
+          "walk"
+        ],
+        "correct": 2,
+        "explanation": "Câu hoàn chỉnh: The crocodile is in the water."
+      },
+      {
+        "id": "anh3-u20-p2-ex7",
+        "type": "mcq",
+        "question": "Câu “Look at the monkeys. They're funny.” dùng khi nào?",
+        "options": [
+          "Hỏi và nói trong phòng có gì.",
+          "Chỉ vào động vật và miêu tả chúng.",
+          "Đề nghị lịch sự khi muốn ăn hoặc uống gì.",
+          "Mời ai đó ăn hoặc uống."
+        ],
+        "correct": 1,
+        "explanation": "“Look at the [animals]. They're [adjective].”: Chỉ vào động vật và miêu tả chúng."
+      },
+      {
+        "id": "anh3-u20-p2-ex8",
+        "type": "mcq",
+        "question": "Câu “How many tigers are there? - There are two.” dùng khi nào?",
+        "options": [
+          "Đề nghị lịch sự khi muốn ăn hoặc uống gì.",
+          "Mời ai đó ăn hoặc uống.",
+          "Hỏi và nói số lượng con vật.",
+          "Hỏi và nói về thú cưng."
+        ],
+        "correct": 2,
+        "explanation": "“How many [animals] are there? - There are [number].”: Hỏi và nói số lượng con vật."
+      },
+      {
+        "id": "anh3-u20-p2-ex9",
+        "type": "sa",
+        "question_text": "Điền một từ còn thiếu: “The ______ has a long trunk.”",
+        "correct": "elephant",
+        "explanation": "Đáp án đúng là “elephant”."
+      }
+    ]
+  }
+}

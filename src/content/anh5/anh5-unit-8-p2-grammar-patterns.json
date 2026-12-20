@@ -1,0 +1,175 @@
+{
+  "id": "anh5-unit-8-p2",
+  "name": "Part 2: Grammar & Sentence Patterns — In our classroom",
+  "content": {
+    "theory": {
+      "title": "Mẫu câu & Ngữ pháp — Unit 8: In our classroom",
+      "sections": [
+        {
+          "heading": "1. Mẫu câu & Ngữ pháp trọng tâm — Unit 8",
+          "content": "<div class='grid grid-cols-1 md:grid-cols-2 gap-4'><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200'>Lesson 1: Where is the [thing]? – It&#x27;s [preposition] the [place].</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Hỏi và nói vị trí đồ vật trong lớp.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>It&#x27;s in front of the board.</em></p></div><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200'>Lesson 2: Where are the [things]? – They&#x27;re [preposition] the [place].</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Hỏi vị trí của nhiều đồ vật.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>They&#x27;re between the windows.</em></p></div></div>"
+        },
+        {
+          "heading": "2. Câu ví dụ theo từ vựng",
+          "content": "<ul class='list-disc pl-6 space-y-2'><li>The teacher writes on the whiteboard. <span class='text-xs text-gray-500'>(Cô giáo viết lên bảng trắng.)</span></li><li>The bookcase is behind the door. <span class='text-xs text-gray-500'>(Tủ sách ở sau cánh cửa.)</span></li><li>The projector is on the ceiling. <span class='text-xs text-gray-500'>(Máy chiếu được gắn trên trần nhà.)</span></li><li>I sit in front of Nam. <span class='text-xs text-gray-500'>(Tớ ngồi phía trước Nam.)</span></li><li>The bin is behind the door. <span class='text-xs text-gray-500'>(Thùng rác ở sau cánh cửa.)</span></li><li>The clock is between two windows. <span class='text-xs text-gray-500'>(Chiếc đồng hồ ở giữa hai cửa sổ.)</span></li></ul>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 5, Unit 8</strong> (In our classroom). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Ghép câu & Điền từ",
+    "exercises_heading": "Bài tập Mẫu câu & Ngữ pháp",
+    "practice": [
+      {
+        "id": "anh5-u8-p2-m1",
+        "type": "matching",
+        "question": "Ghép câu tiếng Anh với tình huống sử dụng:",
+        "pairs": [
+          {
+            "left": "It's in front of the board.",
+            "right": "Hỏi và nói vị trí đồ vật trong lớp."
+          },
+          {
+            "left": "They're between the windows.",
+            "right": "Hỏi vị trí của nhiều đồ vật."
+          }
+        ],
+        "explanation": "Mỗi mẫu câu dùng trong một tình huống giao tiếp riêng."
+      },
+      {
+        "id": "anh5-u8-p2-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Chọn từ điền vào chỗ trống:",
+        "sentences": [
+          "The teacher writes our homework on the {0}.",
+          "The picture is {0} the two windows.",
+          "The bin is {0} the door, so please look there.",
+          "Our teacher uses the {0} to show photos."
+        ],
+        "blanks": [
+          "whiteboard",
+          "between",
+          "behind",
+          "projector"
+        ],
+        "explanation": "Đáp án: whiteboard, between, behind, projector."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh5-u8-p2-ex1",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “The teacher writes on the ______.” (Cô giáo viết lên bảng trắng.)",
+        "options": [
+          "spring",
+          "whiteboard",
+          "summer",
+          "autumn"
+        ],
+        "correct": 1,
+        "explanation": "Câu hoàn chỉnh: The teacher writes on the whiteboard."
+      },
+      {
+        "id": "anh5-u8-p2-ex2",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “The ______ is behind the door.” (Tủ sách ở sau cánh cửa.)",
+        "options": [
+          "summer",
+          "autumn",
+          "bookcase",
+          "winter"
+        ],
+        "correct": 2,
+        "explanation": "Câu hoàn chỉnh: The bookcase is behind the door."
+      },
+      {
+        "id": "anh5-u8-p2-ex3",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “The ______ is on the ceiling.” (Máy chiếu được gắn trên trần nhà.)",
+        "options": [
+          "autumn",
+          "winter",
+          "warm",
+          "projector"
+        ],
+        "correct": 3,
+        "explanation": "Câu hoàn chỉnh: The projector is on the ceiling."
+      },
+      {
+        "id": "anh5-u8-p2-ex4",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “I sit ______ Nam.” (Tớ ngồi phía trước Nam.)",
+        "options": [
+          "in front of",
+          "winter",
+          "warm",
+          "cool"
+        ],
+        "correct": 0,
+        "explanation": "Câu hoàn chỉnh: I sit in front of Nam."
+      },
+      {
+        "id": "anh5-u8-p2-ex5",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “The bin is ______ the door.” (Thùng rác ở sau cánh cửa.)",
+        "options": [
+          "warm",
+          "behind",
+          "cool",
+          "story"
+        ],
+        "correct": 1,
+        "explanation": "Câu hoàn chỉnh: The bin is behind the door."
+      },
+      {
+        "id": "anh5-u8-p2-ex6",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “The clock is ______ two windows.” (Chiếc đồng hồ ở giữa hai cửa sổ.)",
+        "options": [
+          "cool",
+          "story",
+          "between",
+          "character"
+        ],
+        "correct": 2,
+        "explanation": "Câu hoàn chỉnh: The clock is between two windows."
+      },
+      {
+        "id": "anh5-u8-p2-ex7",
+        "type": "mcq",
+        "question": "Câu “It's in front of the board.” dùng khi nào?",
+        "options": [
+          "Hỏi và nói về vấn đề sức khỏe.",
+          "Hỏi và nói vị trí đồ vật trong lớp.",
+          "Hỏi về sức khỏe người khác.",
+          "Hỏi và nói về thời tiết theo mùa."
+        ],
+        "correct": 1,
+        "explanation": "“Where is the [thing]? – It's [preposition] the [place].”: Hỏi và nói vị trí đồ vật trong lớp."
+      },
+      {
+        "id": "anh5-u8-p2-ex8",
+        "type": "mcq",
+        "question": "Câu “They're between the windows.” dùng khi nào?",
+        "options": [
+          "Hỏi về sức khỏe người khác.",
+          "Hỏi và nói về thời tiết theo mùa.",
+          "Hỏi vị trí của nhiều đồ vật.",
+          "Hỏi và nói về trang phục theo mùa."
+        ],
+        "correct": 2,
+        "explanation": "“Where are the [things]? – They're [preposition] the [place].”: Hỏi vị trí của nhiều đồ vật."
+      },
+      {
+        "id": "anh5-u8-p2-ex9",
+        "type": "sa",
+        "question_text": "Điền một từ còn thiếu: “The teacher writes our homework on the ______.”",
+        "correct": "whiteboard",
+        "explanation": "Đáp án đúng là “whiteboard”."
+      }
+    ]
+  }
+}

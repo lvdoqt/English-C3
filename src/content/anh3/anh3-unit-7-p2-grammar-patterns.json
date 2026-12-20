@@ -1,0 +1,175 @@
+{
+  "id": "anh3-unit-7-p2",
+  "name": "Part 2: Grammar & Sentence Patterns — Classroom instructions",
+  "content": {
+    "theory": {
+      "title": "Mẫu câu & Ngữ pháp — Unit 7: Classroom instructions",
+      "sections": [
+        {
+          "heading": "1. Mẫu câu & Ngữ pháp trọng tâm — Unit 7",
+          "content": "<div class='grid grid-cols-1 md:grid-cols-2 gap-4'><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200'>Lesson 1: [Verb] your [thing], please.</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Đưa ra mệnh lệnh lịch sự.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>Open your book, please.</em></p></div><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200'>Lesson 2: May I [verb]? - Yes, you can. / Sorry, you can&#x27;t.</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Xin phép làm việc gì.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>May I come in? - Yes, you can.</em></p></div></div>"
+        },
+        {
+          "heading": "2. Câu ví dụ theo từ vựng",
+          "content": "<ul class='list-disc pl-6 space-y-2'><li>Please stand up. <span class='text-xs text-gray-500'>(Làm ơn đứng lên.)</span></li><li>Please sit down. <span class='text-xs text-gray-500'>(Làm ơn ngồi xuống.)</span></li><li>Open your book. <span class='text-xs text-gray-500'>(Hãy mở sách ra.)</span></li><li>Close your book. <span class='text-xs text-gray-500'>(Hãy đóng sách lại.)</span></li><li>Come in, Linh. <span class='text-xs text-gray-500'>(Vào đi Linh.)</span></li><li>Be quiet, please. <span class='text-xs text-gray-500'>(Làm ơn giữ trật tự.)</span></li></ul>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 3, Unit 7</strong> (Classroom instructions). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Ghép câu & Điền từ",
+    "exercises_heading": "Bài tập Mẫu câu & Ngữ pháp",
+    "practice": [
+      {
+        "id": "anh3-u7-p2-m1",
+        "type": "matching",
+        "question": "Ghép câu tiếng Anh với tình huống sử dụng:",
+        "pairs": [
+          {
+            "left": "Open your book, please.",
+            "right": "Đưa ra mệnh lệnh lịch sự."
+          },
+          {
+            "left": "May I come in? - Yes, you can.",
+            "right": "Xin phép làm việc gì."
+          }
+        ],
+        "explanation": "Mỗi mẫu câu dùng trong một tình huống giao tiếp riêng."
+      },
+      {
+        "id": "anh3-u7-p2-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Chọn từ điền vào chỗ trống:",
+        "sentences": [
+          "Please {0} your book.",
+          "{0} your bag, please.",
+          "Please {0}. The class starts now.",
+          "Everyone, {0} when the teacher comes in."
+        ],
+        "blanks": [
+          "open",
+          "close",
+          "sit down",
+          "stand up"
+        ],
+        "explanation": "Đáp án: open, close, sit down, stand up."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh3-u7-p2-ex1",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “Please ______.” (Làm ơn đứng lên.)",
+        "options": [
+          "stand up",
+          "desk",
+          "chair",
+          "lamp"
+        ],
+        "correct": 0,
+        "explanation": "Câu hoàn chỉnh: Please stand up."
+      },
+      {
+        "id": "anh3-u7-p2-ex2",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “Please ______.” (Làm ơn ngồi xuống.)",
+        "options": [
+          "chair",
+          "sit down",
+          "lamp",
+          "wardrobe"
+        ],
+        "correct": 1,
+        "explanation": "Câu hoàn chỉnh: Please sit down."
+      },
+      {
+        "id": "anh3-u7-p2-ex3",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “______ your book.” (Hãy mở sách ra.)",
+        "options": [
+          "lamp",
+          "wardrobe",
+          "open",
+          "poster"
+        ],
+        "correct": 2,
+        "explanation": "Câu hoàn chỉnh: Open your book."
+      },
+      {
+        "id": "anh3-u7-p2-ex4",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “______ your book.” (Hãy đóng sách lại.)",
+        "options": [
+          "wardrobe",
+          "poster",
+          "rice",
+          "close"
+        ],
+        "correct": 3,
+        "explanation": "Câu hoàn chỉnh: Close your book."
+      },
+      {
+        "id": "anh3-u7-p2-ex5",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “______, Linh.” (Vào đi Linh.)",
+        "options": [
+          "come in",
+          "poster",
+          "rice",
+          "fish"
+        ],
+        "correct": 0,
+        "explanation": "Câu hoàn chỉnh: Come in, Linh."
+      },
+      {
+        "id": "anh3-u7-p2-ex6",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “______, please.” (Làm ơn giữ trật tự.)",
+        "options": [
+          "rice",
+          "be quiet",
+          "fish",
+          "chicken"
+        ],
+        "correct": 1,
+        "explanation": "Câu hoàn chỉnh: Be quiet, please."
+      },
+      {
+        "id": "anh3-u7-p2-ex7",
+        "type": "mcq",
+        "question": "Câu “Open your book, please.” dùng khi nào?",
+        "options": [
+          "Đưa ra mệnh lệnh lịch sự.",
+          "Hỏi bạn có đồ vật nào không.",
+          "Hỏi và nói màu sắc của một vật.",
+          "Hỏi màu của đồ vật của bạn."
+        ],
+        "correct": 0,
+        "explanation": "“[Verb] your [thing], please.”: Đưa ra mệnh lệnh lịch sự."
+      },
+      {
+        "id": "anh3-u7-p2-ex8",
+        "type": "mcq",
+        "question": "Câu “May I come in? - Yes, you can.” dùng khi nào?",
+        "options": [
+          "Hỏi và nói màu sắc của một vật.",
+          "Xin phép làm việc gì.",
+          "Hỏi màu của đồ vật của bạn.",
+          "Hỏi và nói hoạt động giờ ra chơi."
+        ],
+        "correct": 1,
+        "explanation": "“May I [verb]? - Yes, you can. / Sorry, you can't.”: Xin phép làm việc gì."
+      },
+      {
+        "id": "anh3-u7-p2-ex9",
+        "type": "sa",
+        "question_text": "Điền một từ còn thiếu: “Please ______ your book.”",
+        "correct": "open",
+        "explanation": "Đáp án đúng là “open”."
+      }
+    ]
+  }
+}

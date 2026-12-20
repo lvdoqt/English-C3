@@ -1,0 +1,87 @@
+{
+  "id": "anh4-unit-4-p4",
+  "name": "Part 4: Reading & Writing — My birthday party",
+  "content": {
+    "theory": {
+      "title": "Đọc & Viết — Unit 4: My birthday party",
+      "sections": [
+        {
+          "heading": "1. Reading — A party for Nam",
+          "content": "<div class='bg-amber-50 dark:bg-amber-900/20 border-l-4 border-amber-500 p-5 rounded-xl whitespace-pre-line leading-relaxed'>Nam&#x27;s birthday is on the twelfth of January. His mum makes a big cake with nine candles. His friends bring presents and sing a song. They eat cake and play games in the garden. Nam is very happy. It is a wonderful party.</div>"
+        },
+        {
+          "heading": "2. Đề bài (Task) — Luyện viết",
+          "content": "<p>Write about your birthday. Say when it is and what you do at your party.</p><p class='mt-2 font-semibold'>Độ dài gợi ý: 25–50 words.</p>"
+        },
+        {
+          "heading": "3. Bài mẫu tham khảo (Model answer)",
+          "content": "<p class='italic'>My birthday is on the eighth of May. I have a party at home with my friends. My mum makes a big cake with candles. My friends give me presents. We eat, sing and play games. I am very happy.</p>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 4, Unit 4</strong> (My birthday party). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Đọc bài và nghe đọc mẫu",
+    "exercises_heading": "Bài tập Đọc hiểu & Viết",
+    "practice": [
+      {
+        "id": "anh4-u4-p4-read1",
+        "type": "reading",
+        "title": "A party for Nam",
+        "text": "Nam's birthday is on the twelfth of January. His mum makes a big cake with nine candles. His friends bring presents and sing a song. They eat cake and play games in the garden. Nam is very happy. It is a wonderful party."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh4-u4-p4-ex1",
+        "type": "reading",
+        "question": "Read the text and answer the questions.",
+        "passage": "Nam's birthday is on the twelfth of January. His mum makes a big cake with nine candles. His friends bring presents and sing a song. They eat cake and play games in the garden. Nam is very happy. It is a wonderful party.",
+        "questions": [
+          {
+            "question": "When is Nam's birthday?",
+            "options": [
+              "The second of March",
+              "The twelfth of January",
+              "The ninth of May",
+              "The tenth of October"
+            ],
+            "correct": 1,
+            "explanation": "Sinh nhật Nam vào ngày 12 tháng Một."
+          },
+          {
+            "question": "How many candles are on the cake?",
+            "options": [
+              "Six",
+              "Seven",
+              "Eight",
+              "Nine"
+            ],
+            "correct": 3,
+            "explanation": "Trên bánh có chín ngọn nến."
+          },
+          {
+            "question": "Where do they play games?",
+            "options": [
+              "In the garden",
+              "At school",
+              "In the kitchen",
+              "In the park"
+            ],
+            "correct": 0,
+            "explanation": "Họ chơi trò chơi trong vườn."
+          }
+        ]
+      },
+      {
+        "id": "anh4-u4-p4-ex2",
+        "type": "essay",
+        "question": "Write about your birthday. Say when it is and what you do at your party. (25–50 words)",
+        "answer_guide": "Bài mẫu: My birthday is on the eighth of May. I have a party at home with my friends. My mum makes a big cake with candles. My friends give me presents. We eat, sing and play games. I am very happy.",
+        "explanation": "Tự đánh giá: đúng chủ đề, câu đủ chủ ngữ – động từ, dùng từ vựng của Unit, viết hoa đầu câu và có dấu chấm."
+      }
+    ]
+  }
+}

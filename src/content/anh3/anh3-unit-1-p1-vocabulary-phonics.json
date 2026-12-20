@@ -1,0 +1,244 @@
+{
+  "id": "anh3-unit-1-p1",
+  "name": "Part 1: Vocabulary & Phonics — Hello",
+  "content": {
+    "theory": {
+      "title": "Từ vựng & Ngữ âm — Unit 1: Hello",
+      "sections": [
+        {
+          "heading": "1. Phonics / Ngữ âm: Hh /h/",
+          "content": "<div class='bg-sky-50 dark:bg-sky-900/20 border-l-4 border-sky-500 p-5 rounded-xl space-y-3'><p class='text-sm text-gray-700 dark:text-gray-300'>Mở miệng, thở hơi nhẹ từ cổ họng ra, không rung dây thanh. Âm /h/ giống như khi bạn hà hơi vào tay.</p><div class='flex flex-wrap gap-2'><span class='inline-block px-3 py-1 rounded-full bg-white dark:bg-gray-800 border border-sky-200 dark:border-sky-700 font-bold text-sky-700 dark:text-sky-300 text-sm'>hello</span> <span class='inline-block px-3 py-1 rounded-full bg-white dark:bg-gray-800 border border-sky-200 dark:border-sky-700 font-bold text-sky-700 dark:text-sky-300 text-sm'>hi</span> <span class='inline-block px-3 py-1 rounded-full bg-white dark:bg-gray-800 border border-sky-200 dark:border-sky-700 font-bold text-sky-700 dark:text-sky-300 text-sm'>hand</span> <span class='inline-block px-3 py-1 rounded-full bg-white dark:bg-gray-800 border border-sky-200 dark:border-sky-700 font-bold text-sky-700 dark:text-sky-300 text-sm'>hat</span></div></div>"
+        },
+        {
+          "heading": "2. Từ vựng: Hello (Xin chào)",
+          "content": "<div class='overflow-x-auto'><table class='min-w-full border-collapse border border-gray-300 dark:border-gray-600'><thead class='bg-sky-100 dark:bg-sky-900/30'><tr><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Word</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>IPA</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Meaning</th><th class='border border-gray-300 dark:border-gray-600 px-4 py-3 text-left font-bold'>Example</th></tr></thead><tbody><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>hello</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 text-sm text-gray-600 dark:text-gray-300'>/həˈləʊ/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>xin chào</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 text-sm'>Hello, I&#x27;m Mai.<br/><span class='text-xs text-gray-500 dark:text-gray-400'>Xin chào, mình là Mai.</span></td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>hi</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 text-sm text-gray-600 dark:text-gray-300'>/haɪ/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>chào (thân mật)</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 text-sm'>Hi, Nam!<br/><span class='text-xs text-gray-500 dark:text-gray-400'>Chào Nam!</span></td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>goodbye</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 text-sm text-gray-600 dark:text-gray-300'>/ˌɡʊdˈbaɪ/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>tạm biệt</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 text-sm'>Goodbye, Miss Hoa.<br/><span class='text-xs text-gray-500 dark:text-gray-400'>Tạm biệt cô Hoa.</span></td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>bye</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 text-sm text-gray-600 dark:text-gray-300'>/baɪ/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>tạm biệt (thân mật)</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 text-sm'>Bye, Tom!<br/><span class='text-xs text-gray-500 dark:text-gray-400'>Tạm biệt Tom!</span></td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>fine</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 text-sm text-gray-600 dark:text-gray-300'>/faɪn/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>khỏe</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 text-sm'>I&#x27;m fine, thank you.<br/><span class='text-xs text-gray-500 dark:text-gray-400'>Mình khỏe, cảm ơn bạn.</span></td></tr><tr><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold'>thanks</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 text-sm text-gray-600 dark:text-gray-300'>/θæŋks/</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2'>cảm ơn</td><td class='border border-gray-300 dark:border-gray-600 px-4 py-2 text-sm'>Thanks, Linh.<br/><span class='text-xs text-gray-500 dark:text-gray-400'>Cảm ơn Linh.</span></td></tr></tbody></table></div>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 3, Unit 1</strong> (Hello). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Flashcard & Nghe chọn nghĩa",
+    "exercises_heading": "Bài tập Từ vựng & Ngữ âm",
+    "practice": [
+      {
+        "id": "anh3-u1-p1-fc1",
+        "type": "flashcard",
+        "term": "hello",
+        "ipa": "/həˈləʊ/",
+        "meaning": "xin chào",
+        "example": "Hello, I'm Mai.",
+        "example_vi": "Xin chào, mình là Mai."
+      },
+      {
+        "id": "anh3-u1-p1-fc2",
+        "type": "flashcard",
+        "term": "hi",
+        "ipa": "/haɪ/",
+        "meaning": "chào (thân mật)",
+        "example": "Hi, Nam!",
+        "example_vi": "Chào Nam!"
+      },
+      {
+        "id": "anh3-u1-p1-fc3",
+        "type": "flashcard",
+        "term": "goodbye",
+        "ipa": "/ˌɡʊdˈbaɪ/",
+        "meaning": "tạm biệt",
+        "example": "Goodbye, Miss Hoa.",
+        "example_vi": "Tạm biệt cô Hoa."
+      },
+      {
+        "id": "anh3-u1-p1-fc4",
+        "type": "flashcard",
+        "term": "bye",
+        "ipa": "/baɪ/",
+        "meaning": "tạm biệt (thân mật)",
+        "example": "Bye, Tom!",
+        "example_vi": "Tạm biệt Tom!"
+      },
+      {
+        "id": "anh3-u1-p1-fc5",
+        "type": "flashcard",
+        "term": "fine",
+        "ipa": "/faɪn/",
+        "meaning": "khỏe",
+        "example": "I'm fine, thank you.",
+        "example_vi": "Mình khỏe, cảm ơn bạn."
+      },
+      {
+        "id": "anh3-u1-p1-fc6",
+        "type": "flashcard",
+        "term": "thanks",
+        "ipa": "/θæŋks/",
+        "meaning": "cảm ơn",
+        "example": "Thanks, Linh.",
+        "example_vi": "Cảm ơn Linh."
+      },
+      {
+        "id": "anh3-u1-p1-au1",
+        "type": "audio",
+        "question": "Nghe từ tiếng Anh và chọn nghĩa đúng:",
+        "term": "hello",
+        "options": [
+          "khỏe",
+          "xin chào",
+          "cảm ơn",
+          "tên"
+        ],
+        "correct": 1,
+        "explanation": "“hello” nghĩa là xin chào."
+      },
+      {
+        "id": "anh3-u1-p1-au2",
+        "type": "audio",
+        "question": "Nghe từ tiếng Anh và chọn nghĩa đúng:",
+        "term": "hi",
+        "options": [
+          "cảm ơn",
+          "tên",
+          "chào (thân mật)",
+          "đánh vần"
+        ],
+        "correct": 2,
+        "explanation": "“hi” nghĩa là chào (thân mật)."
+      },
+      {
+        "id": "anh3-u1-p1-au3",
+        "type": "audio",
+        "question": "Nghe từ tiếng Anh và chọn nghĩa đúng:",
+        "term": "goodbye",
+        "options": [
+          "tên",
+          "đánh vần",
+          "vui, tốt",
+          "tạm biệt"
+        ],
+        "correct": 3,
+        "explanation": "“goodbye” nghĩa là tạm biệt."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh3-u1-p1-ex1",
+        "type": "mcq",
+        "question": "Từ “hello” có nghĩa là gì?",
+        "options": [
+          "đánh vần",
+          "vui, tốt",
+          "gặp",
+          "xin chào"
+        ],
+        "correct": 3,
+        "explanation": "hello: xin chào."
+      },
+      {
+        "id": "anh3-u1-p1-ex2",
+        "type": "mcq",
+        "question": "Từ tiếng Anh nào có nghĩa là “chào (thân mật)”?",
+        "options": [
+          "hi",
+          "nice",
+          "meet",
+          "friend"
+        ],
+        "correct": 0,
+        "explanation": "“chào (thân mật)” là “hi”."
+      },
+      {
+        "id": "anh3-u1-p1-ex3",
+        "type": "mcq",
+        "question": "Từ “goodbye” có nghĩa là gì?",
+        "options": [
+          "gặp",
+          "tạm biệt",
+          "bạn bè",
+          "giáo viên"
+        ],
+        "correct": 1,
+        "explanation": "goodbye: tạm biệt."
+      },
+      {
+        "id": "anh3-u1-p1-ex4",
+        "type": "mcq",
+        "question": "Từ tiếng Anh nào có nghĩa là “tạm biệt (thân mật)”?",
+        "options": [
+          "friend",
+          "teacher",
+          "bye",
+          "this"
+        ],
+        "correct": 2,
+        "explanation": "“tạm biệt (thân mật)” là “bye”."
+      },
+      {
+        "id": "anh3-u1-p1-ex5",
+        "type": "mcq",
+        "question": "Từ “fine” có nghĩa là gì?",
+        "options": [
+          "giáo viên",
+          "đây, này (gần)",
+          "kia, đó (xa)",
+          "khỏe"
+        ],
+        "correct": 3,
+        "explanation": "fine: khỏe."
+      },
+      {
+        "id": "anh3-u1-p1-ex6",
+        "type": "mcq",
+        "question": "Từ tiếng Anh nào có nghĩa là “cảm ơn”?",
+        "options": [
+          "thanks",
+          "this",
+          "that",
+          "boy"
+        ],
+        "correct": 0,
+        "explanation": "“cảm ơn” là “thanks”."
+      },
+      {
+        "id": "anh3-u1-p1-ex7",
+        "type": "matching",
+        "question": "Nối từ tiếng Anh với nghĩa tiếng Việt:",
+        "pairs": [
+          {
+            "left": "hello",
+            "right": "xin chào"
+          },
+          {
+            "left": "hi",
+            "right": "chào (thân mật)"
+          },
+          {
+            "left": "goodbye",
+            "right": "tạm biệt"
+          },
+          {
+            "left": "bye",
+            "right": "tạm biệt (thân mật)"
+          },
+          {
+            "left": "fine",
+            "right": "khỏe"
+          }
+        ],
+        "explanation": "Đọc to từng từ sau khi ghép xong để nhớ lâu hơn."
+      },
+      {
+        "id": "anh3-u1-p1-ex8",
+        "type": "mcq",
+        "question": "Từ nào luyện cùng âm/trọng tâm “Hh /h/” của Unit 1?",
+        "options": [
+          "meet",
+          "hello",
+          "friend",
+          "teacher"
+        ],
+        "correct": 1,
+        "explanation": "“hello” thuộc nhóm luyện âm Hh /h/."
+      }
+    ]
+  }
+}

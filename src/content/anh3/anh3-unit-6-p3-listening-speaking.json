@@ -1,0 +1,139 @@
+{
+  "id": "anh3-unit-6-p3",
+  "name": "Part 3: Listening & Speaking — Our school",
+  "content": {
+    "theory": {
+      "title": "Nghe & Nói — Unit 6: Our school",
+      "sections": [
+        {
+          "heading": "1. Dialogue — Hội thoại Unit 6",
+          "content": "<div class='bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl p-5 space-y-2'><p><strong class='text-sky-700 dark:text-sky-300'>Tom:</strong> Welcome to my school, Mai.</p><p><strong class='text-sky-700 dark:text-sky-300'>Mai:</strong> Thank you. It&#x27;s very nice.</p><p><strong class='text-sky-700 dark:text-sky-300'>Tom:</strong> This is the library.</p><p><strong class='text-sky-700 dark:text-sky-300'>Mai:</strong> Is it big?</p><p><strong class='text-sky-700 dark:text-sky-300'>Tom:</strong> Yes, it is. That is the playground.</p><p><strong class='text-sky-700 dark:text-sky-300'>Mai:</strong> Wow! It&#x27;s very big.</p></div>"
+        },
+        {
+          "heading": "2. Model Sentences — Câu mẫu luyện nói",
+          "content": "<ul class='list-disc pl-6 space-y-2 font-medium'><li>This is the library.</li><li>Is the gym big? - Yes, it is.</li><li>This is my school.</li><li>I read books in the library.</li><li>We play games in the gym.</li></ul>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 3, Unit 6</strong> (Our school). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Nghe hội thoại & Chọn câu",
+    "exercises_heading": "Bài tập Nghe & Nói",
+    "practice": [
+      {
+        "id": "anh3-u6-p3-read1",
+        "type": "reading",
+        "title": "Dialogue — Our school",
+        "text": "Tom: Welcome to my school, Mai.\nMai: Thank you. It's very nice.\nTom: This is the library.\nMai: Is it big?\nTom: Yes, it is. That is the playground.\nMai: Wow! It's very big."
+      },
+      {
+        "id": "anh3-u6-p3-au1",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "Thank you. It's very nice.",
+        "options": [
+          "No, I don't. I have a doll.",
+          "Let's play together.",
+          "Great idea!",
+          "Thank you. It's very nice."
+        ],
+        "correct": 3,
+        "explanation": "Câu vừa nghe: “Thank you. It's very nice.”."
+      },
+      {
+        "id": "anh3-u6-p3-au3",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "Is it big?",
+        "options": [
+          "Great idea!",
+          "Is it big?",
+          "What are you doing, Nam?",
+          "I'm watching TV."
+        ],
+        "correct": 1,
+        "explanation": "Câu vừa nghe: “Is it big?”."
+      },
+      {
+        "id": "anh3-u6-p3-au5",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "Wow! It's very big.",
+        "options": [
+          "I'm watching TV.",
+          "What's your sister doing?",
+          "She's playing in the yard.",
+          "Wow! It's very big."
+        ],
+        "correct": 3,
+        "explanation": "Câu vừa nghe: “Wow! It's very big.”."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh3-u6-p3-ex1",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "Let's go to the park.",
+          "OK. What do you do at the park?",
+          "I cycle and play badminton.",
+          "Thank you. It's very nice."
+        ],
+        "correct": 3,
+        "explanation": "Câu “Thank you. It's very nice.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh3-u6-p3-ex2",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "Is it big?",
+          "OK. What do you do at the park?",
+          "I cycle and play badminton.",
+          "I like cycling, too. Let's go."
+        ],
+        "correct": 0,
+        "explanation": "Câu “Is it big?” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh3-u6-p3-ex3",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "I cycle and play badminton.",
+          "Wow! It's very big.",
+          "I like cycling, too. Let's go.",
+          "We're at the zoo! Look at that elephant."
+        ],
+        "correct": 1,
+        "explanation": "Câu “Wow! It's very big.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh3-u6-p3-ex4",
+        "type": "msq",
+        "question_text": "Chọn Đúng/Sai: câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "Welcome to my school, Mai.",
+          "Hello, Mai. Nice to meet you.",
+          "This is the library.",
+          "Is that boy your friend?"
+        ],
+        "correct": [
+          0,
+          2
+        ],
+        "explanation": "Đúng: “Welcome to my school, Mai.”, “This is the library.”. Hai câu còn lại thuộc Unit khác."
+      },
+      {
+        "id": "anh3-u6-p3-ex5",
+        "type": "sa",
+        "question_text": "Viết từ tiếng Anh có nghĩa là “trường học” (chữ cái đầu: s...):",
+        "correct": "school",
+        "explanation": "Đáp án: “school”."
+      }
+    ]
+  }
+}

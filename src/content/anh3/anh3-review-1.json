@@ -1,0 +1,324 @@
+{
+  "subject": "Tiếng Anh 3",
+  "subject_id": 49,
+  "lessons": [
+    {
+      "id": "anh3-review-1",
+      "name": "Review 1 (Units 1 - 5)",
+      "slug": "review-1-units-1-5",
+      "chapter": "Review 1",
+      "chapter_id": "A3",
+      "lesson_id": 6,
+      "description": "Ôn tập từ vựng, mẫu câu và đọc hiểu từ Unit 1 đến Unit 5 — Tiếng Anh 3 Global Success.",
+      "duration_minutes": 35,
+      "difficulty_level": "easy",
+      "is_published": true,
+      "content": {
+        "theory": {
+          "title": "Review 1: Units 1–5 (Tiếng Anh 3)",
+          "sections": [
+            {
+              "heading": "1. Tổng hợp Từ vựng",
+              "content": "<p class='font-bold mt-3'>Unit 1: Hello (Xin chào)</p><ul class='list-disc pl-6 space-y-1'><li><strong>hello</strong> /həˈləʊ/ — xin chào</li><li><strong>hi</strong> /haɪ/ — chào (thân mật)</li><li><strong>goodbye</strong> /ˌɡʊdˈbaɪ/ — tạm biệt</li><li><strong>bye</strong> /baɪ/ — tạm biệt (thân mật)</li><li><strong>fine</strong> /faɪn/ — khỏe</li><li><strong>thanks</strong> /θæŋks/ — cảm ơn</li></ul><p class='font-bold mt-3'>Unit 2: Our names (Tên của chúng ta)</p><ul class='list-disc pl-6 space-y-1'><li><strong>name</strong> /neɪm/ — tên</li><li><strong>spell</strong> /spel/ — đánh vần</li><li><strong>nice</strong> /naɪs/ — vui, tốt</li><li><strong>meet</strong> /miːt/ — gặp</li><li><strong>friend</strong> /frend/ — bạn bè</li><li><strong>teacher</strong> /ˈtiːtʃə/ — giáo viên</li></ul><p class='font-bold mt-3'>Unit 3: Our friends (Những người bạn của chúng ta)</p><ul class='list-disc pl-6 space-y-1'><li><strong>this</strong> /ðɪs/ — đây, này (gần)</li><li><strong>that</strong> /ðæt/ — kia, đó (xa)</li><li><strong>boy</strong> /bɔɪ/ — bạn nam</li><li><strong>girl</strong> /ɡɜːl/ — bạn nữ</li><li><strong>old</strong> /əʊld/ — già; tuổi</li><li><strong>yes</strong> /jes/ — vâng, đúng</li></ul><p class='font-bold mt-3'>Unit 4: Our bodies (Cơ thể của chúng ta)</p><ul class='list-disc pl-6 space-y-1'><li><strong>head</strong> /hed/ — cái đầu</li><li><strong>hand</strong> /hænd/ — bàn tay</li><li><strong>eye</strong> /aɪ/ — con mắt</li><li><strong>ear</strong> /ɪə/ — cái tai</li><li><strong>nose</strong> /nəʊz/ — cái mũi</li><li><strong>mouth</strong> /maʊθ/ — cái miệng</li></ul><p class='font-bold mt-3'>Unit 5: My hobbies (Sở thích của tớ)</p><ul class='list-disc pl-6 space-y-1'><li><strong>hobby</strong> /ˈhɒbi/ — sở thích</li><li><strong>swim</strong> /swɪm/ — bơi</li><li><strong>draw</strong> /drɔː/ — vẽ</li><li><strong>sing</strong> /sɪŋ/ — hát</li><li><strong>dance</strong> /dɑːns/ — nhảy, múa</li><li><strong>cook</strong> /kʊk/ — nấu ăn</li></ul>"
+            },
+            {
+              "heading": "2. Tổng hợp Mẫu câu",
+              "content": "<ul class='list-disc pl-6 space-y-2'><li><strong>Unit 1:</strong> Hello, I&#x27;m Nam. — Dùng để chào và giới thiệu tên mình.</li><li><strong>Unit 1:</strong> How are you? - I&#x27;m fine, thanks. — Hỏi thăm sức khỏe và trả lời.</li><li><strong>Unit 2:</strong> What&#x27;s your name? - My name&#x27;s Quan. — Hỏi và nói tên.</li><li><strong>Unit 2:</strong> How do you spell your name? - L-A-N. — Hỏi cách đánh vần tên.</li><li><strong>Unit 3:</strong> This is my friend Nam. — Giới thiệu người ở gần.</li><li><strong>Unit 3:</strong> Is that Mai? - Yes, it is. — Hỏi người ở xa là ai.</li><li><strong>Unit 4:</strong> This is my nose. — Giới thiệu bộ phận cơ thể của mình.</li><li><strong>Unit 4:</strong> I have two ears. — Nói mình có mấy bộ phận cơ thể.</li><li><strong>Unit 5:</strong> What&#x27;s your hobby? - I like swimming. — Hỏi và nói sở thích.</li><li><strong>Unit 5:</strong> Do you like singing? - Yes, I do. — Hỏi bạn có thích hoạt động nào không.</li></ul>"
+            },
+            {
+              "heading": "Nguồn và cách sử dụng",
+              "content": "<p>Đề ôn bổ trợ tự biên soạn cho <strong>Global Success 3, Units 1–5</strong>. Có thể làm trực tiếp hoặc vào Phòng Luyện Thi (35 phút bấm giờ).</p>"
+            }
+          ]
+        },
+        "exercises": [
+          {
+            "id": "anh3-r1-ex1",
+            "type": "mcq",
+            "question": "Từ tiếng Anh nào có nghĩa là “xin chào”?",
+            "options": [
+              "pencil",
+              "pen",
+              "hello",
+              "ruler"
+            ],
+            "correct": 2,
+            "explanation": "“xin chào” là “hello”."
+          },
+          {
+            "id": "anh3-r1-ex2",
+            "type": "mcq",
+            "question": "[Unit 1] Điền từ đúng: “______, Miss Hoa.” (Tạm biệt cô Hoa.)",
+            "options": [
+              "ruler",
+              "goodbye",
+              "rubber",
+              "notebook"
+            ],
+            "correct": 1,
+            "explanation": "Câu đầy đủ: Goodbye, Miss Hoa."
+          },
+          {
+            "id": "anh3-r1-ex3",
+            "type": "mcq",
+            "question": "[Unit 1] Câu “Hello, I'm Nam.” dùng khi nào?",
+            "options": [
+              "Hỏi bạn có đồ vật nào không.",
+              "Hỏi và nói màu sắc của một vật.",
+              "Dùng để chào và giới thiệu tên mình.",
+              "Hỏi màu của đồ vật của bạn."
+            ],
+            "correct": 2,
+            "explanation": "“Hello, I'm [name].”: Dùng để chào và giới thiệu tên mình."
+          },
+          {
+            "id": "anh3-r1-ex4",
+            "type": "mcq",
+            "question": "Từ “spell” có nghĩa là gì?",
+            "options": [
+              "bút mực",
+              "thước kẻ",
+              "cục tẩy",
+              "đánh vần"
+            ],
+            "correct": 3,
+            "explanation": "spell: đánh vần."
+          },
+          {
+            "id": "anh3-r1-ex5",
+            "type": "mcq",
+            "question": "[Unit 2] Điền từ đúng: “I ______ my teacher at school.” (Mình gặp cô giáo ở trường.)",
+            "options": [
+              "rubber",
+              "notebook",
+              "meet",
+              "school bag"
+            ],
+            "correct": 2,
+            "explanation": "Câu đầy đủ: I meet my teacher at school."
+          },
+          {
+            "id": "anh3-r1-ex6",
+            "type": "mcq",
+            "question": "[Unit 2] Câu “How do you spell your name? - L-A-N.” dùng khi nào?",
+            "options": [
+              "Hỏi và nói màu sắc của một vật.",
+              "Hỏi màu của đồ vật của bạn.",
+              "Hỏi và nói hoạt động giờ ra chơi.",
+              "Hỏi cách đánh vần tên."
+            ],
+            "correct": 3,
+            "explanation": "“How do you spell your name? - [letters].”: Hỏi cách đánh vần tên."
+          },
+          {
+            "id": "anh3-r1-ex7",
+            "type": "mcq",
+            "question": "Từ tiếng Anh nào có nghĩa là “bạn nam”?",
+            "options": [
+              "boy",
+              "ruler",
+              "rubber",
+              "notebook"
+            ],
+            "correct": 0,
+            "explanation": "“bạn nam” là “boy”."
+          },
+          {
+            "id": "anh3-r1-ex8",
+            "type": "mcq",
+            "question": "[Unit 3] Điền từ đúng: “I'm eight years ______.” (Mình tám tuổi.)",
+            "options": [
+              "notebook",
+              "school bag",
+              "red",
+              "old"
+            ],
+            "correct": 3,
+            "explanation": "Câu đầy đủ: I'm eight years old."
+          },
+          {
+            "id": "anh3-r1-ex9",
+            "type": "mcq",
+            "question": "[Unit 3] Câu “This is my friend Nam.” dùng khi nào?",
+            "options": [
+              "Giới thiệu người ở gần.",
+              "Hỏi màu của đồ vật của bạn.",
+              "Hỏi và nói hoạt động giờ ra chơi.",
+              "Rủ bạn cùng chơi."
+            ],
+            "correct": 0,
+            "explanation": "“This is [name].”: Giới thiệu người ở gần."
+          },
+          {
+            "id": "anh3-r1-ex10",
+            "type": "mcq",
+            "question": "Từ “ear” có nghĩa là gì?",
+            "options": [
+              "cục tẩy",
+              "cái tai",
+              "vở",
+              "cặp sách"
+            ],
+            "correct": 1,
+            "explanation": "ear: cái tai."
+          },
+          {
+            "id": "anh3-r1-ex11",
+            "type": "mcq",
+            "question": "[Unit 4] Điền từ đúng: “Open your ______.” (Hãy mở miệng ra.)",
+            "options": [
+              "mouth",
+              "school bag",
+              "red",
+              "blue"
+            ],
+            "correct": 0,
+            "explanation": "Câu đầy đủ: Open your mouth."
+          },
+          {
+            "id": "anh3-r1-ex12",
+            "type": "mcq",
+            "question": "[Unit 4] Câu “I have two ears.” dùng khi nào?",
+            "options": [
+              "Hỏi và nói hoạt động giờ ra chơi.",
+              "Nói mình có mấy bộ phận cơ thể.",
+              "Rủ bạn cùng chơi.",
+              "Hỏi và nói người đó là ai trong gia đình."
+            ],
+            "correct": 1,
+            "explanation": "“I have [two] [body parts].”: Nói mình có mấy bộ phận cơ thể."
+          },
+          {
+            "id": "anh3-r1-ex13",
+            "type": "mcq",
+            "question": "Từ tiếng Anh nào có nghĩa là “nhảy, múa”?",
+            "options": [
+              "notebook",
+              "school bag",
+              "dance",
+              "red"
+            ],
+            "correct": 2,
+            "explanation": "“nhảy, múa” là “dance”."
+          },
+          {
+            "id": "anh3-r1-ex14",
+            "type": "mcq",
+            "question": "[Unit 5] Điền từ đúng: “Reading is my ______.” (Đọc sách là sở thích của mình.)",
+            "options": [
+              "red",
+              "hobby",
+              "blue",
+              "green"
+            ],
+            "correct": 1,
+            "explanation": "Câu đầy đủ: Reading is my hobby."
+          },
+          {
+            "id": "anh3-r1-ex15",
+            "type": "mcq",
+            "question": "[Unit 5] Câu “What's your hobby? - I like swimming.” dùng khi nào?",
+            "options": [
+              "Rủ bạn cùng chơi.",
+              "Hỏi và nói người đó là ai trong gia đình.",
+              "Hỏi và nói sở thích.",
+              "Hỏi tuổi người thân."
+            ],
+            "correct": 2,
+            "explanation": "“What's your hobby? - I like [verb-ing].”: Hỏi và nói sở thích."
+          },
+          {
+            "id": "anh3-r1-reading1",
+            "type": "reading",
+            "question": "Read and answer.",
+            "passage": "It is Monday morning. Linh goes to school. She sees a new girl. The girl says, \"Hello, I'm Anna.\" Linh says, \"Hi, Anna. I'm Linh.\" They are happy. After school, they say goodbye.",
+            "questions": [
+              {
+                "question": "Who is the new girl?",
+                "options": [
+                  "Linh",
+                  "Anna",
+                  "Mai",
+                  "Lan"
+                ],
+                "correct": 1,
+                "explanation": "Cô bé mới nói: \"Hello, I'm Anna.\""
+              },
+              {
+                "question": "What day is it?",
+                "options": [
+                  "Sunday",
+                  "Friday",
+                  "Monday",
+                  "Tuesday"
+                ],
+                "correct": 2,
+                "explanation": "Bài đọc nói: It is Monday morning."
+              },
+              {
+                "question": "What do they say after school?",
+                "options": [
+                  "Hello",
+                  "Goodbye",
+                  "Thanks",
+                  "Sorry"
+                ],
+                "correct": 1,
+                "explanation": "Sau giờ học họ nói tạm biệt (goodbye)."
+              }
+            ]
+          },
+          {
+            "id": "anh3-r1-m1",
+            "type": "matching",
+            "question": "Ghép từ tiêu biểu của Units 1–5 với nghĩa tiếng Việt:",
+            "pairs": [
+              {
+                "left": "hello",
+                "right": "xin chào"
+              },
+              {
+                "left": "name",
+                "right": "tên"
+              },
+              {
+                "left": "this",
+                "right": "đây, này (gần)"
+              },
+              {
+                "left": "head",
+                "right": "cái đầu"
+              },
+              {
+                "left": "hobby",
+                "right": "sở thích"
+              }
+            ],
+            "explanation": "Mỗi từ đại diện cho một Unit."
+          },
+          {
+            "id": "anh3-r1-fib1",
+            "type": "fib",
+            "mode": "easy",
+            "question_text": "Điền từ còn thiếu:",
+            "sentences": [
+              "{0}, I'm Lan. Nice to meet you.",
+              "My {0} is Lucy.",
+              "{0} is my friend Lan.",
+              "Touch your {0}.",
+              "Singing is my {0}."
+            ],
+            "blanks": [
+              "hello",
+              "name",
+              "this",
+              "head",
+              "hobby"
+            ],
+            "explanation": "Đáp án: hello, name, this, head, hobby."
+          }
+        ]
+      }
+    }
+  ]
+}

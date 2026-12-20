@@ -1,0 +1,139 @@
+{
+  "id": "anh3-unit-9-p3",
+  "name": "Part 3: Listening & Speaking — Colours",
+  "content": {
+    "theory": {
+      "title": "Nghe & Nói — Unit 9: Colours",
+      "sections": [
+        {
+          "heading": "1. Dialogue — Hội thoại Unit 9",
+          "content": "<div class='bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl p-5 space-y-2'><p><strong class='text-sky-700 dark:text-sky-300'>Lan:</strong> Look at my new bag.</p><p><strong class='text-sky-700 dark:text-sky-300'>Tom:</strong> It&#x27;s nice! What colour is it?</p><p><strong class='text-sky-700 dark:text-sky-300'>Lan:</strong> It&#x27;s pink. What colour is your bag?</p><p><strong class='text-sky-700 dark:text-sky-300'>Tom:</strong> It&#x27;s blue.</p><p><strong class='text-sky-700 dark:text-sky-300'>Lan:</strong> I like blue.</p><p><strong class='text-sky-700 dark:text-sky-300'>Tom:</strong> I like pink, too!</p></div>"
+        },
+        {
+          "heading": "2. Model Sentences — Câu mẫu luyện nói",
+          "content": "<ul class='list-disc pl-6 space-y-2 font-medium'><li>What colour is it? - It&#x27;s red.</li><li>What colour is your bag? - It&#x27;s blue.</li><li>The apple is red.</li><li>The sky is blue.</li><li>The grass is green.</li></ul>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 3, Unit 9</strong> (Colours). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Nghe hội thoại & Chọn câu",
+    "exercises_heading": "Bài tập Nghe & Nói",
+    "practice": [
+      {
+        "id": "anh3-u9-p3-read1",
+        "type": "reading",
+        "title": "Dialogue — Colours",
+        "text": "Lan: Look at my new bag.\nTom: It's nice! What colour is it?\nLan: It's pink. What colour is your bag?\nTom: It's blue.\nLan: I like blue.\nTom: I like pink, too!"
+      },
+      {
+        "id": "anh3-u9-p3-au1",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "It's nice! What colour is it?",
+        "options": [
+          "Do you like singing?",
+          "Yes, I do!",
+          "It's nice! What colour is it?",
+          "Welcome to my school, Mai."
+        ],
+        "correct": 2,
+        "explanation": "Câu vừa nghe: “It's nice! What colour is it?”."
+      },
+      {
+        "id": "anh3-u9-p3-au3",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "It's blue.",
+        "options": [
+          "It's blue.",
+          "Welcome to my school, Mai.",
+          "Thank you. It's very nice.",
+          "This is the library."
+        ],
+        "correct": 0,
+        "explanation": "Câu vừa nghe: “It's blue.”."
+      },
+      {
+        "id": "anh3-u9-p3-au5",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "I like pink, too!",
+        "options": [
+          "This is the library.",
+          "Is it big?",
+          "I like pink, too!",
+          "Yes, it is. That is the playground."
+        ],
+        "correct": 2,
+        "explanation": "Câu vừa nghe: “I like pink, too!”."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh3-u9-p3-ex1",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "Do you have a pencil?",
+          "Yes, I do. Here you are.",
+          "It's nice! What colour is it?",
+          "Thank you. Do you have a rubber?"
+        ],
+        "correct": 2,
+        "explanation": "Câu “It's nice! What colour is it?” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh3-u9-p3-ex2",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "Yes, I do. Here you are.",
+          "Thank you. Do you have a rubber?",
+          "No, I don't. Sorry.",
+          "It's blue."
+        ],
+        "correct": 3,
+        "explanation": "Câu “It's blue.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh3-u9-p3-ex3",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "I like pink, too!",
+          "Thank you. Do you have a rubber?",
+          "No, I don't. Sorry.",
+          "Look at my new bag."
+        ],
+        "correct": 0,
+        "explanation": "Câu “I like pink, too!” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh3-u9-p3-ex4",
+        "type": "msq",
+        "question_text": "Chọn Đúng/Sai: câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "Look at my new bag.",
+          "Where's the lamp?",
+          "It's pink. What colour is your bag?",
+          "It's on the desk."
+        ],
+        "correct": [
+          0,
+          2
+        ],
+        "explanation": "Đúng: “Look at my new bag.”, “It's pink. What colour is your bag?”. Hai câu còn lại thuộc Unit khác."
+      },
+      {
+        "id": "anh3-u9-p3-ex5",
+        "type": "sa",
+        "question_text": "Viết từ tiếng Anh có nghĩa là “màu đỏ” (chữ cái đầu: r...):",
+        "correct": "red",
+        "explanation": "Đáp án: “red”."
+      }
+    ]
+  }
+}

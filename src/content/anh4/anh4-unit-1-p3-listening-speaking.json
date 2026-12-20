@@ -1,0 +1,139 @@
+{
+  "id": "anh4-unit-1-p3",
+  "name": "Part 3: Listening & Speaking — My friends",
+  "content": {
+    "theory": {
+      "title": "Nghe & Nói — Unit 1: My friends",
+      "sections": [
+        {
+          "heading": "1. Dialogue — Hội thoại Unit 1",
+          "content": "<div class='bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl p-5 space-y-2'><p><strong class='text-sky-700 dark:text-sky-300'>Mai:</strong> Hi! I&#x27;m Mai. What&#x27;s your name?</p><p><strong class='text-sky-700 dark:text-sky-300'>Tom:</strong> I&#x27;m Tom. Nice to meet you.</p><p><strong class='text-sky-700 dark:text-sky-300'>Mai:</strong> Where are you from, Tom?</p><p><strong class='text-sky-700 dark:text-sky-300'>Tom:</strong> I&#x27;m from Australia. I&#x27;m Australian.</p><p><strong class='text-sky-700 dark:text-sky-300'>Mai:</strong> I&#x27;m Vietnamese. This is my classmate, Nam.</p><p><strong class='text-sky-700 dark:text-sky-300'>Tom:</strong> Hello, Nam! Are you funny?</p><p><strong class='text-sky-700 dark:text-sky-300'>Nam:</strong> Yes, I am! I like jokes.</p></div>"
+        },
+        {
+          "heading": "2. Model Sentences — Câu mẫu luyện nói",
+          "content": "<ul class='list-disc pl-6 space-y-2 font-medium'><li>Where are you from? – I&#x27;m from Viet Nam.</li><li>What nationality is Tom? – He is Australian.</li><li>Lan is my best friend.</li><li>My friend is very funny.</li><li>Tom is kind to everyone.</li></ul>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 4, Unit 1</strong> (My friends). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Nghe hội thoại & Chọn câu",
+    "exercises_heading": "Bài tập Nghe & Nói",
+    "practice": [
+      {
+        "id": "anh4-u1-p3-read1",
+        "type": "reading",
+        "title": "Dialogue — My friends",
+        "text": "Mai: Hi! I'm Mai. What's your name?\nTom: I'm Tom. Nice to meet you.\nMai: Where are you from, Tom?\nTom: I'm from Australia. I'm Australian.\nMai: I'm Vietnamese. This is my classmate, Nam.\nTom: Hello, Nam! Are you funny?\nNam: Yes, I am! I like jokes."
+      },
+      {
+        "id": "anh4-u1-p3-au1",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "I'm Tom. Nice to meet you.",
+        "options": [
+          "What do you do at the weekend?",
+          "I stay at home on Saturday.",
+          "I'm Tom. Nice to meet you.",
+          "And on Sunday?"
+        ],
+        "correct": 2,
+        "explanation": "Câu vừa nghe: “I'm Tom. Nice to meet you.”."
+      },
+      {
+        "id": "anh4-u1-p3-au3",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "I'm from Australia. I'm Australian.",
+        "options": [
+          "I'm from Australia. I'm Australian.",
+          "And on Sunday?",
+          "I visit my grandma. She cooks nice food.",
+          "When's your birthday, Tom?"
+        ],
+        "correct": 0,
+        "explanation": "Câu vừa nghe: “I'm from Australia. I'm Australian.”."
+      },
+      {
+        "id": "anh4-u1-p3-au5",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "Hello, Nam! Are you funny?",
+        "options": [
+          "When's your birthday, Tom?",
+          "It's on the tenth of October.",
+          "Hello, Nam! Are you funny?",
+          "Mine is on the third of March."
+        ],
+        "correct": 2,
+        "explanation": "Câu vừa nghe: “Hello, Nam! Are you funny?”."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh4-u1-p3-ex1",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "I stay at home on Saturday.",
+          "And on Sunday?",
+          "I'm Tom. Nice to meet you.",
+          "I visit my grandma. She cooks nice food."
+        ],
+        "correct": 2,
+        "explanation": "Câu “I'm Tom. Nice to meet you.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh4-u1-p3-ex2",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "And on Sunday?",
+          "I visit my grandma. She cooks nice food.",
+          "When's your birthday, Tom?",
+          "I'm from Australia. I'm Australian."
+        ],
+        "correct": 3,
+        "explanation": "Câu “I'm from Australia. I'm Australian.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh4-u1-p3-ex3",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "Hello, Nam! Are you funny?",
+          "I visit my grandma. She cooks nice food.",
+          "When's your birthday, Tom?",
+          "It's on the tenth of October."
+        ],
+        "correct": 0,
+        "explanation": "Câu “Hello, Nam! Are you funny?” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh4-u1-p3-ex4",
+        "type": "msq",
+        "question_text": "Chọn Đúng/Sai: câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "Hi! I'm Mai. What's your name?",
+          "It's on the tenth of October.",
+          "Where are you from, Tom?",
+          "Mine is on the third of March."
+        ],
+        "correct": [
+          0,
+          2
+        ],
+        "explanation": "Đúng: “Hi! I'm Mai. What's your name?”, “Where are you from, Tom?”. Hai câu còn lại thuộc Unit khác."
+      },
+      {
+        "id": "anh4-u1-p3-ex5",
+        "type": "sa",
+        "question_text": "Viết từ tiếng Anh có nghĩa là “bạn bè” (chữ cái đầu: f...):",
+        "correct": "friend",
+        "explanation": "Đáp án: “friend”."
+      }
+    ]
+  }
+}

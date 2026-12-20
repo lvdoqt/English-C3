@@ -1,0 +1,175 @@
+{
+  "id": "anh3-unit-13-p2",
+  "name": "Part 2: Grammar & Sentence Patterns — My house",
+  "content": {
+    "theory": {
+      "title": "Mẫu câu & Ngữ pháp — Unit 13: My house",
+      "sections": [
+        {
+          "heading": "1. Mẫu câu & Ngữ pháp trọng tâm — Unit 13",
+          "content": "<div class='grid grid-cols-1 md:grid-cols-2 gap-4'><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200'>Lesson 1: There is a [thing] in the [place].</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Nói có một vật ở đâu đó.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>There is a table in the kitchen.</em></p></div><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200'>Lesson 2: Is there a [thing]? - Yes, there is. / No, there isn&#x27;t.</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Hỏi có vật nào đó ở nhà không.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>Is there a garden? - Yes, there is.</em></p></div></div>"
+        },
+        {
+          "heading": "2. Câu ví dụ theo từ vựng",
+          "content": "<ul class='list-disc pl-6 space-y-2'><li>My house is small. <span class='text-xs text-gray-500'>(Nhà của mình nhỏ.)</span></li><li>We watch TV in the living room. <span class='text-xs text-gray-500'>(Chúng mình xem TV ở phòng khách.)</span></li><li>Mum is in the kitchen. <span class='text-xs text-gray-500'>(Mẹ đang ở trong bếp.)</span></li><li>The bathroom is clean. <span class='text-xs text-gray-500'>(Phòng tắm sạch sẽ.)</span></li><li>There are flowers in the garden. <span class='text-xs text-gray-500'>(Có hoa trong vườn.)</span></li><li>The dog plays in the yard. <span class='text-xs text-gray-500'>(Con chó chơi ở ngoài sân.)</span></li></ul>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 3, Unit 13</strong> (My house). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Ghép câu & Điền từ",
+    "exercises_heading": "Bài tập Mẫu câu & Ngữ pháp",
+    "practice": [
+      {
+        "id": "anh3-u13-p2-m1",
+        "type": "matching",
+        "question": "Ghép câu tiếng Anh với tình huống sử dụng:",
+        "pairs": [
+          {
+            "left": "There is a table in the kitchen.",
+            "right": "Nói có một vật ở đâu đó."
+          },
+          {
+            "left": "Is there a garden? - Yes, there is.",
+            "right": "Hỏi có vật nào đó ở nhà không."
+          }
+        ],
+        "explanation": "Mỗi mẫu câu dùng trong một tình huống giao tiếp riêng."
+      },
+      {
+        "id": "anh3-u13-p2-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Chọn từ điền vào chỗ trống:",
+        "sentences": [
+          "We cook in the {0}.",
+          "There are roses in the {0}.",
+          "We watch TV in the {0}.",
+          "I brush my teeth in the {0}."
+        ],
+        "blanks": [
+          "kitchen",
+          "garden",
+          "living room",
+          "bathroom"
+        ],
+        "explanation": "Đáp án: kitchen, garden, living room, bathroom."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh3-u13-p2-ex1",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “My ______ is small.” (Nhà của mình nhỏ.)",
+        "options": [
+          "draw",
+          "sing",
+          "house",
+          "dance"
+        ],
+        "correct": 2,
+        "explanation": "Câu hoàn chỉnh: My house is small."
+      },
+      {
+        "id": "anh3-u13-p2-ex2",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “We watch TV in the ______.” (Chúng mình xem TV ở phòng khách.)",
+        "options": [
+          "sing",
+          "dance",
+          "cook",
+          "living room"
+        ],
+        "correct": 3,
+        "explanation": "Câu hoàn chỉnh: We watch TV in the living room."
+      },
+      {
+        "id": "anh3-u13-p2-ex3",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “Mum is in the ______.” (Mẹ đang ở trong bếp.)",
+        "options": [
+          "kitchen",
+          "dance",
+          "cook",
+          "school"
+        ],
+        "correct": 0,
+        "explanation": "Câu hoàn chỉnh: Mum is in the kitchen."
+      },
+      {
+        "id": "anh3-u13-p2-ex4",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “The ______ is clean.” (Phòng tắm sạch sẽ.)",
+        "options": [
+          "cook",
+          "bathroom",
+          "school",
+          "library"
+        ],
+        "correct": 1,
+        "explanation": "Câu hoàn chỉnh: The bathroom is clean."
+      },
+      {
+        "id": "anh3-u13-p2-ex5",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “There are flowers in the ______.” (Có hoa trong vườn.)",
+        "options": [
+          "school",
+          "library",
+          "garden",
+          "gym"
+        ],
+        "correct": 2,
+        "explanation": "Câu hoàn chỉnh: There are flowers in the garden."
+      },
+      {
+        "id": "anh3-u13-p2-ex6",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “The dog plays in the ______.” (Con chó chơi ở ngoài sân.)",
+        "options": [
+          "library",
+          "gym",
+          "playground",
+          "yard"
+        ],
+        "correct": 3,
+        "explanation": "Câu hoàn chỉnh: The dog plays in the yard."
+      },
+      {
+        "id": "anh3-u13-p2-ex7",
+        "type": "mcq",
+        "question": "Câu “There is a table in the kitchen.” dùng khi nào?",
+        "options": [
+          "Hỏi và trả lời đây là đồ vật gì.",
+          "Hỏi bạn có đồ vật nào không.",
+          "Nói có một vật ở đâu đó.",
+          "Hỏi và nói màu sắc của một vật."
+        ],
+        "correct": 2,
+        "explanation": "“There is a [thing] in the [place].”: Nói có một vật ở đâu đó."
+      },
+      {
+        "id": "anh3-u13-p2-ex8",
+        "type": "mcq",
+        "question": "Câu “Is there a garden? - Yes, there is.” dùng khi nào?",
+        "options": [
+          "Hỏi bạn có đồ vật nào không.",
+          "Hỏi và nói màu sắc của một vật.",
+          "Hỏi màu của đồ vật của bạn.",
+          "Hỏi có vật nào đó ở nhà không."
+        ],
+        "correct": 3,
+        "explanation": "“Is there a [thing]? - Yes, there is. / No, there isn't.”: Hỏi có vật nào đó ở nhà không."
+      },
+      {
+        "id": "anh3-u13-p2-ex9",
+        "type": "sa",
+        "question_text": "Điền một từ còn thiếu: “We cook in the ______.”",
+        "correct": "kitchen",
+        "explanation": "Đáp án đúng là “kitchen”."
+      }
+    ]
+  }
+}

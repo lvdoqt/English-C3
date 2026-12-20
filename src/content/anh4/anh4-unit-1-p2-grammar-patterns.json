@@ -1,0 +1,175 @@
+{
+  "id": "anh4-unit-1-p2",
+  "name": "Part 2: Grammar & Sentence Patterns — My friends",
+  "content": {
+    "theory": {
+      "title": "Mẫu câu & Ngữ pháp — Unit 1: My friends",
+      "sections": [
+        {
+          "heading": "1. Mẫu câu & Ngữ pháp trọng tâm — Unit 1",
+          "content": "<div class='grid grid-cols-1 md:grid-cols-2 gap-4'><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200'>Lesson 1: Where are you from? – I&#x27;m from [country].</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Hỏi và trả lời bạn đến từ nước nào.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>Where are you from? – I&#x27;m from Viet Nam.</em></p></div><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200'>Lesson 2: What nationality is [he/she]? – [He/She] is [nationality].</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Hỏi về quốc tịch của một người.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>What nationality is Tom? – He is Australian.</em></p></div></div>"
+        },
+        {
+          "heading": "2. Câu ví dụ theo từ vựng",
+          "content": "<ul class='list-disc pl-6 space-y-2'><li>Lan is my best friend. <span class='text-xs text-gray-500'>(Lan là bạn thân nhất của tớ.)</span></li><li>My friend is very funny. <span class='text-xs text-gray-500'>(Bạn tớ rất vui tính.)</span></li><li>Tom is kind to everyone. <span class='text-xs text-gray-500'>(Tom tốt bụng với mọi người.)</span></li><li>My classmate sits next to me. <span class='text-xs text-gray-500'>(Bạn cùng lớp ngồi cạnh tớ.)</span></li><li>What is your nationality? <span class='text-xs text-gray-500'>(Quốc tịch của bạn là gì?)</span></li><li>I am Vietnamese. <span class='text-xs text-gray-500'>(Tớ là người Việt Nam.)</span></li></ul>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 4, Unit 1</strong> (My friends). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Ghép câu & Điền từ",
+    "exercises_heading": "Bài tập Mẫu câu & Ngữ pháp",
+    "practice": [
+      {
+        "id": "anh4-u1-p2-m1",
+        "type": "matching",
+        "question": "Ghép câu tiếng Anh với tình huống sử dụng:",
+        "pairs": [
+          {
+            "left": "Where are you from? – I'm from Viet Nam.",
+            "right": "Hỏi và trả lời bạn đến từ nước nào."
+          },
+          {
+            "left": "What nationality is Tom? – He is Australian.",
+            "right": "Hỏi về quốc tịch của một người."
+          }
+        ],
+        "explanation": "Mỗi mẫu câu dùng trong một tình huống giao tiếp riêng."
+      },
+      {
+        "id": "anh4-u1-p2-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Chọn từ điền vào chỗ trống:",
+        "sentences": [
+          "My {0} is from Japan.",
+          "Nam is very {0}. He tells jokes.",
+          "She shares her lunch. She is {0}.",
+          "I am {0}. I am from Ha Noi."
+        ],
+        "blanks": [
+          "friend",
+          "funny",
+          "kind",
+          "Vietnamese"
+        ],
+        "explanation": "Đáp án: friend, funny, kind, Vietnamese."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh4-u1-p2-ex1",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “Lan is my best ______.” (Lan là bạn thân nhất của tớ.)",
+        "options": [
+          "Wednesday",
+          "Friday",
+          "friend",
+          "Saturday"
+        ],
+        "correct": 2,
+        "explanation": "Câu hoàn chỉnh: Lan is my best friend."
+      },
+      {
+        "id": "anh4-u1-p2-ex2",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “My friend is very ______.” (Bạn tớ rất vui tính.)",
+        "options": [
+          "Friday",
+          "Saturday",
+          "Sunday",
+          "funny"
+        ],
+        "correct": 3,
+        "explanation": "Câu hoàn chỉnh: My friend is very funny."
+      },
+      {
+        "id": "anh4-u1-p2-ex3",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “Tom is ______ to everyone.” (Tom tốt bụng với mọi người.)",
+        "options": [
+          "kind",
+          "Saturday",
+          "Sunday",
+          "weekend"
+        ],
+        "correct": 0,
+        "explanation": "Câu hoàn chỉnh: Tom is kind to everyone."
+      },
+      {
+        "id": "anh4-u1-p2-ex4",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “My ______ sits next to me.” (Bạn cùng lớp ngồi cạnh tớ.)",
+        "options": [
+          "Sunday",
+          "classmate",
+          "weekend",
+          "birthday"
+        ],
+        "correct": 1,
+        "explanation": "Câu hoàn chỉnh: My classmate sits next to me."
+      },
+      {
+        "id": "anh4-u1-p2-ex5",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “What is your ______?” (Quốc tịch của bạn là gì?)",
+        "options": [
+          "weekend",
+          "birthday",
+          "nationality",
+          "January"
+        ],
+        "correct": 2,
+        "explanation": "Câu hoàn chỉnh: What is your nationality?"
+      },
+      {
+        "id": "anh4-u1-p2-ex6",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “I am ______.” (Tớ là người Việt Nam.)",
+        "options": [
+          "birthday",
+          "January",
+          "March",
+          "Vietnamese"
+        ],
+        "correct": 3,
+        "explanation": "Câu hoàn chỉnh: I am Vietnamese."
+      },
+      {
+        "id": "anh4-u1-p2-ex7",
+        "type": "mcq",
+        "question": "Câu “Where are you from? – I'm from Viet Nam.” dùng khi nào?",
+        "options": [
+          "Hỏi và nói lý do thích một môn học.",
+          "Hỏi và trả lời về môn thể thao yêu thích.",
+          "Hỏi và trả lời bạn đến từ nước nào.",
+          "Hỏi bạn có thích một môn thể thao không."
+        ],
+        "correct": 2,
+        "explanation": "“Where are you from? – I'm from [country].”: Hỏi và trả lời bạn đến từ nước nào."
+      },
+      {
+        "id": "anh4-u1-p2-ex8",
+        "type": "mcq",
+        "question": "Câu “What nationality is Tom? – He is Australian.” dùng khi nào?",
+        "options": [
+          "Hỏi và trả lời về môn thể thao yêu thích.",
+          "Hỏi bạn có thích một môn thể thao không.",
+          "Hỏi và trả lời về nơi đã đi nghỉ.",
+          "Hỏi về quốc tịch của một người."
+        ],
+        "correct": 3,
+        "explanation": "“What nationality is [he/she]? – [He/She] is [nationality].”: Hỏi về quốc tịch của một người."
+      },
+      {
+        "id": "anh4-u1-p2-ex9",
+        "type": "sa",
+        "question_text": "Điền một từ còn thiếu: “My ______ is from Japan.”",
+        "correct": "friend",
+        "explanation": "Đáp án đúng là “friend”."
+      }
+    ]
+  }
+}

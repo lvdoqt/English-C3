@@ -7,8 +7,8 @@ import sys
 
 ROOT = Path(__file__).resolve().parents[1]
 CONTENT = ROOT / 'src' / 'content'
-REQUIRED_GRADES = [1, 2, 6, 7, 8, 9, 10, 11, 12]
-OPTIONAL_GRADES = [3, 4, 5]
+REQUIRED_GRADES = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+OPTIONAL_GRADES: list[int] = []
 
 SUPPORTED_PRACTICE_TYPES = {'mcq', 'msq', 'audio', 'flashcard', 'reading', 'fib', 'matching', 'sa'}
 SUPPORTED_EXERCISE_TYPES = {'mcq', 'msq', 'sa', 'fib', 'matching', 'reading', 'essay', 'tl'}

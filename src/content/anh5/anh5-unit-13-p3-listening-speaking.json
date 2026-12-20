@@ -1,0 +1,139 @@
+{
+  "id": "anh5-unit-13-p3",
+  "name": "Part 3: Listening & Speaking — Our special days",
+  "content": {
+    "theory": {
+      "title": "Nghe & Nói — Unit 13: Our special days",
+      "sections": [
+        {
+          "heading": "1. Dialogue — Hội thoại Unit 13",
+          "content": "<div class='bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl p-5 space-y-2'><p><strong class='text-sky-700 dark:text-sky-300'>Ms Lan:</strong> Do you know when Teachers&#x27; Day is?</p><p><strong class='text-sky-700 dark:text-sky-300'>Nam:</strong> Yes. It&#x27;s on the twentieth of November.</p><p><strong class='text-sky-700 dark:text-sky-300'>Ms Lan:</strong> What did you do last year?</p><p><strong class='text-sky-700 dark:text-sky-300'>Nam:</strong> I made a card and gave it to my teacher.</p><p><strong class='text-sky-700 dark:text-sky-300'>Ms Lan:</strong> How lovely! What about you, Mai?</p><p><strong class='text-sky-700 dark:text-sky-300'>Mai:</strong> I sang a song with my classmates.</p><p><strong class='text-sky-700 dark:text-sky-300'>Ms Lan:</strong> It was a special day for all of us.</p></div>"
+        },
+        {
+          "heading": "2. Model Sentences — Câu mẫu luyện nói",
+          "content": "<ul class='list-disc pl-6 space-y-2 font-medium'><li>When is Teachers&#x27; Day? It&#x27;s on the twentieth of November.</li><li>I gave my teacher a card.</li><li>We celebrate Teachers&#x27; Day in November.</li><li>Children&#x27;s Day is on June the first.</li><li>It was my parents&#x27; wedding anniversary.</li></ul>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 5, Unit 13</strong> (Our special days). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Nghe hội thoại & Chọn câu",
+    "exercises_heading": "Bài tập Nghe & Nói",
+    "practice": [
+      {
+        "id": "anh5-u13-p3-read1",
+        "type": "reading",
+        "title": "Dialogue — Our special days",
+        "text": "Ms Lan: Do you know when Teachers' Day is?\nNam: Yes. It's on the twentieth of November.\nMs Lan: What did you do last year?\nNam: I made a card and gave it to my teacher.\nMs Lan: How lovely! What about you, Mai?\nMai: I sang a song with my classmates.\nMs Lan: It was a special day for all of us."
+      },
+      {
+        "id": "anh5-u13-p3-au1",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "Yes. It's on the twentieth of November.",
+        "options": [
+          "Did you get lucky money?",
+          "Yes, I did. I got some from my grandparents.",
+          "Yes. It's on the twentieth of November.",
+          "I want to celebrate Tet in Viet Nam one day!"
+        ],
+        "correct": 2,
+        "explanation": "Câu vừa nghe: “Yes. It's on the twentieth of November.”."
+      },
+      {
+        "id": "anh5-u13-p3-au3",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "I made a card and gave it to my teacher.",
+        "options": [
+          "I made a card and gave it to my teacher.",
+          "I want to celebrate Tet in Viet Nam one day!",
+          "Do you know when Teachers' Day is?",
+          "Yes. It's on the twentieth of November."
+        ],
+        "correct": 0,
+        "explanation": "Câu vừa nghe: “I made a card and gave it to my teacher.”."
+      },
+      {
+        "id": "anh5-u13-p3-au5",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "I sang a song with my classmates.",
+        "options": [
+          "Yes. It's on the twentieth of November.",
+          "What did you do last year?",
+          "I sang a song with my classmates.",
+          "I made a card and gave it to my teacher."
+        ],
+        "correct": 2,
+        "explanation": "Câu vừa nghe: “I sang a song with my classmates.”."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh5-u13-p3-ex1",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "How's the weather in winter in your town?",
+          "It's very cold. What about Ha Noi?",
+          "Yes. It's on the twentieth of November.",
+          "In spring, it's warm and rainy. Summer is hot."
+        ],
+        "correct": 2,
+        "explanation": "Câu “Yes. It's on the twentieth of November.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh5-u13-p3-ex2",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "It's very cold. What about Ha Noi?",
+          "In spring, it's warm and rainy. Summer is hot.",
+          "What do you wear in winter?",
+          "I made a card and gave it to my teacher."
+        ],
+        "correct": 3,
+        "explanation": "Câu “I made a card and gave it to my teacher.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh5-u13-p3-ex3",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "I sang a song with my classmates.",
+          "In spring, it's warm and rainy. Summer is hot.",
+          "What do you wear in winter?",
+          "I wear a warm coat and a scarf."
+        ],
+        "correct": 0,
+        "explanation": "Câu “I sang a song with my classmates.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh5-u13-p3-ex4",
+        "type": "msq",
+        "question_text": "Chọn Đúng/Sai: câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "Do you know when Teachers' Day is?",
+          "What language does she speak?",
+          "What did you do last year?",
+          "She speaks Japanese and a little English."
+        ],
+        "correct": [
+          0,
+          2
+        ],
+        "explanation": "Đúng: “Do you know when Teachers' Day is?”, “What did you do last year?”. Hai câu còn lại thuộc Unit khác."
+      },
+      {
+        "id": "anh5-u13-p3-ex5",
+        "type": "sa",
+        "question_text": "Viết từ tiếng Anh có nghĩa là “ngày Nhà giáo” (chữ cái đầu: T...):",
+        "correct": "Teachers' Day",
+        "explanation": "Đáp án: “Teachers' Day”."
+      }
+    ]
+  }
+}

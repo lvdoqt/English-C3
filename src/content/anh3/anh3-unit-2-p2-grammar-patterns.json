@@ -1,0 +1,175 @@
+{
+  "id": "anh3-unit-2-p2",
+  "name": "Part 2: Grammar & Sentence Patterns — Our names",
+  "content": {
+    "theory": {
+      "title": "Mẫu câu & Ngữ pháp — Unit 2: Our names",
+      "sections": [
+        {
+          "heading": "1. Mẫu câu & Ngữ pháp trọng tâm — Unit 2",
+          "content": "<div class='grid grid-cols-1 md:grid-cols-2 gap-4'><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200'>Lesson 1: What&#x27;s your name? - My name&#x27;s [name].</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Hỏi và nói tên.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>What&#x27;s your name? - My name&#x27;s Quan.</em></p></div><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200'>Lesson 2: How do you spell your name? - [letters].</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Hỏi cách đánh vần tên.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>How do you spell your name? - L-A-N.</em></p></div></div>"
+        },
+        {
+          "heading": "2. Câu ví dụ theo từ vựng",
+          "content": "<ul class='list-disc pl-6 space-y-2'><li>My name is Peter. <span class='text-xs text-gray-500'>(Tên mình là Peter.)</span></li><li>Can you spell your name? <span class='text-xs text-gray-500'>(Bạn đánh vần được tên mình không?)</span></li><li>Nice to meet you. <span class='text-xs text-gray-500'>(Rất vui được gặp bạn.)</span></li><li>I meet my teacher at school. <span class='text-xs text-gray-500'>(Mình gặp cô giáo ở trường.)</span></li><li>Linh is my friend. <span class='text-xs text-gray-500'>(Linh là bạn của mình.)</span></li><li>My teacher is kind. <span class='text-xs text-gray-500'>(Cô giáo của mình rất tốt bụng.)</span></li></ul>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 3, Unit 2</strong> (Our names). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Ghép câu & Điền từ",
+    "exercises_heading": "Bài tập Mẫu câu & Ngữ pháp",
+    "practice": [
+      {
+        "id": "anh3-u2-p2-m1",
+        "type": "matching",
+        "question": "Ghép câu tiếng Anh với tình huống sử dụng:",
+        "pairs": [
+          {
+            "left": "What's your name? - My name's Quan.",
+            "right": "Hỏi và nói tên."
+          },
+          {
+            "left": "How do you spell your name? - L-A-N.",
+            "right": "Hỏi cách đánh vần tên."
+          }
+        ],
+        "explanation": "Mỗi mẫu câu dùng trong một tình huống giao tiếp riêng."
+      },
+      {
+        "id": "anh3-u2-p2-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Chọn từ điền vào chỗ trống:",
+        "sentences": [
+          "My {0} is Lucy.",
+          "Can you {0} your name?",
+          "{0} to meet you!",
+          "Miss Hoa is my {0}."
+        ],
+        "blanks": [
+          "name",
+          "spell",
+          "nice",
+          "teacher"
+        ],
+        "explanation": "Đáp án: name, spell, nice, teacher."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh3-u2-p2-ex1",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “My ______ is Peter.” (Tên mình là Peter.)",
+        "options": [
+          "hobby",
+          "swim",
+          "draw",
+          "name"
+        ],
+        "correct": 3,
+        "explanation": "Câu hoàn chỉnh: My name is Peter."
+      },
+      {
+        "id": "anh3-u2-p2-ex2",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “Can you ______ your name?” (Bạn đánh vần được tên mình không?)",
+        "options": [
+          "spell",
+          "swim",
+          "draw",
+          "sing"
+        ],
+        "correct": 0,
+        "explanation": "Câu hoàn chỉnh: Can you spell your name?"
+      },
+      {
+        "id": "anh3-u2-p2-ex3",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “______ to meet you.” (Rất vui được gặp bạn.)",
+        "options": [
+          "draw",
+          "nice",
+          "sing",
+          "dance"
+        ],
+        "correct": 1,
+        "explanation": "Câu hoàn chỉnh: Nice to meet you."
+      },
+      {
+        "id": "anh3-u2-p2-ex4",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “I ______ my teacher at school.” (Mình gặp cô giáo ở trường.)",
+        "options": [
+          "sing",
+          "dance",
+          "meet",
+          "cook"
+        ],
+        "correct": 2,
+        "explanation": "Câu hoàn chỉnh: I meet my teacher at school."
+      },
+      {
+        "id": "anh3-u2-p2-ex5",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “Linh is my ______.” (Linh là bạn của mình.)",
+        "options": [
+          "dance",
+          "cook",
+          "school",
+          "friend"
+        ],
+        "correct": 3,
+        "explanation": "Câu hoàn chỉnh: Linh is my friend."
+      },
+      {
+        "id": "anh3-u2-p2-ex6",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “My ______ is kind.” (Cô giáo của mình rất tốt bụng.)",
+        "options": [
+          "teacher",
+          "cook",
+          "school",
+          "library"
+        ],
+        "correct": 0,
+        "explanation": "Câu hoàn chỉnh: My teacher is kind."
+      },
+      {
+        "id": "anh3-u2-p2-ex7",
+        "type": "mcq",
+        "question": "Câu “What's your name? - My name's Quan.” dùng khi nào?",
+        "options": [
+          "Đề nghị lịch sự khi muốn ăn hoặc uống gì.",
+          "Mời ai đó ăn hoặc uống.",
+          "Hỏi và nói về thú cưng.",
+          "Hỏi và nói tên."
+        ],
+        "correct": 3,
+        "explanation": "“What's your name? - My name's [name].”: Hỏi và nói tên."
+      },
+      {
+        "id": "anh3-u2-p2-ex8",
+        "type": "mcq",
+        "question": "Câu “How do you spell your name? - L-A-N.” dùng khi nào?",
+        "options": [
+          "Hỏi cách đánh vần tên.",
+          "Mời ai đó ăn hoặc uống.",
+          "Hỏi và nói về thú cưng.",
+          "Hỏi và nói vị trí thú cưng."
+        ],
+        "correct": 0,
+        "explanation": "“How do you spell your name? - [letters].”: Hỏi cách đánh vần tên."
+      },
+      {
+        "id": "anh3-u2-p2-ex9",
+        "type": "sa",
+        "question_text": "Điền một từ còn thiếu: “My ______ is Lucy.”",
+        "correct": "name",
+        "explanation": "Đáp án đúng là “name”."
+      }
+    ]
+  }
+}

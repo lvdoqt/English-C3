@@ -1,0 +1,324 @@
+{
+  "subject": "Tiếng Anh 4",
+  "subject_id": 50,
+  "lessons": [
+    {
+      "id": "anh4-review-2",
+      "name": "Review 2 (Units 6 - 10)",
+      "slug": "review-2-units-6-10",
+      "chapter": "Review 2",
+      "chapter_id": "A4",
+      "lesson_id": 12,
+      "description": "Ôn tập từ vựng, mẫu câu và đọc hiểu từ Unit 6 đến Unit 10 — Tiếng Anh 4 Global Success.",
+      "duration_minutes": 35,
+      "difficulty_level": "easy",
+      "is_published": true,
+      "content": {
+        "theory": {
+          "title": "Review 2: Units 6–10 (Tiếng Anh 4)",
+          "sections": [
+            {
+              "heading": "1. Tổng hợp Từ vựng",
+              "content": "<p class='font-bold mt-3'>Unit 6: Our school facilities (Cơ sở vật chất trường chúng tớ)</p><ul class='list-disc pl-6 space-y-1'><li><strong>library</strong> /ˈlaɪbrəri/ — thư viện</li><li><strong>computer room</strong> /kəmˈpjuːtə ruːm/ — phòng máy tính</li><li><strong>gym</strong> /dʒɪm/ — phòng thể dục</li><li><strong>playground</strong> /ˈpleɪɡraʊnd/ — sân chơi</li><li><strong>music room</strong> /ˈmjuːzɪk ruːm/ — phòng âm nhạc</li><li><strong>canteen</strong> /kænˈtiːn/ — căng tin</li></ul><p class='font-bold mt-3'>Unit 7: Our timetables (Thời khóa biểu của chúng tớ)</p><ul class='list-disc pl-6 space-y-1'><li><strong>timetable</strong> /ˈtaɪmteɪbl/ — thời khóa biểu</li><li><strong>subject</strong> /ˈsʌbdʒɪkt/ — môn học</li><li><strong>lesson</strong> /ˈlesn/ — tiết học</li><li><strong>Tuesday</strong> /ˈtjuːzdeɪ/ — thứ Ba</li><li><strong>Thursday</strong> /ˈθɜːzdeɪ/ — thứ Năm</li><li><strong>today</strong> /təˈdeɪ/ — hôm nay</li></ul><p class='font-bold mt-3'>Unit 8: My favourite subjects (Môn học yêu thích của tớ)</p><ul class='list-disc pl-6 space-y-1'><li><strong>maths</strong> /mæθs/ — môn Toán</li><li><strong>science</strong> /ˈsaɪəns/ — môn Khoa học</li><li><strong>art</strong> /ɑːt/ — môn Mỹ thuật</li><li><strong>PE</strong> /ˌpiː ˈiː/ — môn Thể dục</li><li><strong>Vietnamese</strong> /ˌvjetnəˈmiːz/ — môn Tiếng Việt</li><li><strong>IT</strong> /ˌaɪ ˈtiː/ — môn Tin học</li></ul><p class='font-bold mt-3'>Unit 9: Our sports day (Ngày hội thể thao của chúng tớ)</p><ul class='list-disc pl-6 space-y-1'><li><strong>football</strong> /ˈfʊtbɔːl/ — bóng đá</li><li><strong>badminton</strong> /ˈbædmɪntən/ — cầu lông</li><li><strong>basketball</strong> /ˈbɑːskɪtbɔːl/ — bóng rổ</li><li><strong>table tennis</strong> /ˈteɪbl ˌtenɪs/ — bóng bàn</li><li><strong>race</strong> /reɪs/ — cuộc đua</li><li><strong>team</strong> /tiːm/ — đội</li></ul><p class='font-bold mt-3'>Unit 10: Our summer holidays (Kỳ nghỉ hè của chúng tớ)</p><ul class='list-disc pl-6 space-y-1'><li><strong>holiday</strong> /ˈhɒlədeɪ/ — kỳ nghỉ</li><li><strong>beach</strong> /biːtʃ/ — bãi biển</li><li><strong>island</strong> /ˈaɪlənd/ — hòn đảo</li><li><strong>visit</strong> /ˈvɪzɪt/ — thăm</li><li><strong>photo</strong> /ˈfəʊtəʊ/ — bức ảnh</li><li><strong>trip</strong> /trɪp/ — chuyến đi</li></ul>"
+            },
+            {
+              "heading": "2. Tổng hợp Mẫu câu",
+              "content": "<ul class='list-disc pl-6 space-y-2'><li><strong>Unit 6:</strong> There is a library in my school. — Nói trường có một địa điểm nào đó (số ít).</li><li><strong>Unit 6:</strong> Are there any computer rooms? – Yes, there are. — Hỏi trường có những nơi nào đó không (số nhiều).</li><li><strong>Unit 7:</strong> What do you have on Tuesday? – I have art. — Hỏi và trả lời về môn học trong ngày.</li><li><strong>Unit 7:</strong> When do you have music? – I have it on Thursday. — Hỏi bạn học môn nào vào ngày nào.</li><li><strong>Unit 8:</strong> What&#x27;s your favourite subject? – It&#x27;s science. — Hỏi môn học yêu thích.</li><li><strong>Unit 8:</strong> Why do you like PE? – Because I love running. — Hỏi và nói lý do thích một môn học.</li><li><strong>Unit 9:</strong> What sports do you like? – I like badminton. — Hỏi và trả lời về môn thể thao yêu thích.</li><li><strong>Unit 9:</strong> Do you like football? – Yes, I do. — Hỏi bạn có thích một môn thể thao không.</li><li><strong>Unit 10:</strong> Where did you go on holiday? – I went to Da Nang. — Hỏi và trả lời về nơi đã đi nghỉ.</li><li><strong>Unit 10:</strong> What did you do? – I played on the beach. — Hỏi và kể lại việc đã làm.</li></ul>"
+            },
+            {
+              "heading": "Nguồn và cách sử dụng",
+              "content": "<p>Đề ôn bổ trợ tự biên soạn cho <strong>Global Success 4, Units 6–10</strong>. Có thể làm trực tiếp hoặc vào Phòng Luyện Thi (35 phút bấm giờ).</p>"
+            }
+          ]
+        },
+        "exercises": [
+          {
+            "id": "anh4-r2-ex1",
+            "type": "mcq",
+            "question": "Từ tiếng Anh nào có nghĩa là “thư viện”?",
+            "options": [
+              "zoo",
+              "park",
+              "cinema",
+              "library"
+            ],
+            "correct": 3,
+            "explanation": "“thư viện” là “library”."
+          },
+          {
+            "id": "anh4-r2-ex2",
+            "type": "mcq",
+            "question": "[Unit 6] Điền từ đúng: “We play basketball in the ______.” (Chúng tớ chơi bóng rổ trong phòng thể dục.)",
+            "options": [
+              "relatives",
+              "last weekend",
+              "gym",
+              "sunny"
+            ],
+            "correct": 2,
+            "explanation": "Câu đầy đủ: We play basketball in the gym."
+          },
+          {
+            "id": "anh4-r2-ex3",
+            "type": "mcq",
+            "question": "[Unit 6] Câu “There is a library in my school.” dùng khi nào?",
+            "options": [
+              "Hỏi và kể lại việc đã làm cuối tuần trước.",
+              "Hỏi và trả lời về thời tiết.",
+              "Hỏi thời tiết ở một nơi nào đó.",
+              "Nói trường có một địa điểm nào đó (số ít)."
+            ],
+            "correct": 3,
+            "explanation": "“There is a [place] in my school.”: Nói trường có một địa điểm nào đó (số ít)."
+          },
+          {
+            "id": "anh4-r2-ex4",
+            "type": "mcq",
+            "question": "Từ “subject” có nghĩa là gì?",
+            "options": [
+              "môn học",
+              "sở thú",
+              "công viên",
+              "rạp chiếu phim"
+            ],
+            "correct": 0,
+            "explanation": "subject: môn học."
+          },
+          {
+            "id": "anh4-r2-ex5",
+            "type": "mcq",
+            "question": "[Unit 7] Điền từ đúng: “We have art on ______.” (Chúng tớ học mỹ thuật vào thứ Ba.)",
+            "options": [
+              "last weekend",
+              "sunny",
+              "rainy",
+              "Tuesday"
+            ],
+            "correct": 3,
+            "explanation": "Câu đầy đủ: We have art on Tuesday."
+          },
+          {
+            "id": "anh4-r2-ex6",
+            "type": "mcq",
+            "question": "[Unit 7] Câu “When do you have music? – I have it on Thursday.” dùng khi nào?",
+            "options": [
+              "Hỏi bạn học môn nào vào ngày nào.",
+              "Hỏi và trả lời về thời tiết.",
+              "Hỏi thời tiết ở một nơi nào đó.",
+              "Hỏi và chỉ đường đến một nơi."
+            ],
+            "correct": 0,
+            "explanation": "“When do you have [subject]? – I have it on [day].”: Hỏi bạn học môn nào vào ngày nào."
+          },
+          {
+            "id": "anh4-r2-ex7",
+            "type": "mcq",
+            "question": "Từ tiếng Anh nào có nghĩa là “môn Mỹ thuật”?",
+            "options": [
+              "cinema",
+              "art",
+              "picnic",
+              "relatives"
+            ],
+            "correct": 1,
+            "explanation": "“môn Mỹ thuật” là “art”."
+          },
+          {
+            "id": "anh4-r2-ex8",
+            "type": "mcq",
+            "question": "[Unit 8] Điền từ đúng: “______ is easy for me.” (Môn Tiếng Việt dễ với tớ.)",
+            "options": [
+              "Vietnamese",
+              "sunny",
+              "rainy",
+              "windy"
+            ],
+            "correct": 0,
+            "explanation": "Câu đầy đủ: Vietnamese is easy for me."
+          },
+          {
+            "id": "anh4-r2-ex9",
+            "type": "mcq",
+            "question": "[Unit 8] Câu “What's your favourite subject? – It's science.” dùng khi nào?",
+            "options": [
+              "Hỏi thời tiết ở một nơi nào đó.",
+              "Hỏi môn học yêu thích.",
+              "Hỏi và chỉ đường đến một nơi.",
+              "Hỏi cách đi đến một nơi."
+            ],
+            "correct": 1,
+            "explanation": "“What's your favourite subject? – It's [subject].”: Hỏi môn học yêu thích."
+          },
+          {
+            "id": "anh4-r2-ex10",
+            "type": "mcq",
+            "question": "Từ “table tennis” có nghĩa là gì?",
+            "options": [
+              "rạp chiếu phim",
+              "chuyến dã ngoại",
+              "bóng bàn",
+              "họ hàng"
+            ],
+            "correct": 2,
+            "explanation": "table tennis: bóng bàn."
+          },
+          {
+            "id": "anh4-r2-ex11",
+            "type": "mcq",
+            "question": "[Unit 9] Điền từ đúng: “Our ______ is the best.” (Đội của chúng tớ là giỏi nhất.)",
+            "options": [
+              "rainy",
+              "team",
+              "windy",
+              "cloudy"
+            ],
+            "correct": 1,
+            "explanation": "Câu đầy đủ: Our team is the best."
+          },
+          {
+            "id": "anh4-r2-ex12",
+            "type": "mcq",
+            "question": "[Unit 9] Câu “Do you like football? – Yes, I do.” dùng khi nào?",
+            "options": [
+              "Hỏi và chỉ đường đến một nơi.",
+              "Hỏi cách đi đến một nơi.",
+              "Hỏi bạn có thích một môn thể thao không.",
+              "Hỏi và trả lời giá của một món đồ (số ít)."
+            ],
+            "correct": 2,
+            "explanation": "“Do you like [sport]? – Yes, I do. / No, I don't.”: Hỏi bạn có thích một môn thể thao không."
+          },
+          {
+            "id": "anh4-r2-ex13",
+            "type": "mcq",
+            "question": "Từ tiếng Anh nào có nghĩa là “bức ảnh”?",
+            "options": [
+              "relatives",
+              "last weekend",
+              "sunny",
+              "photo"
+            ],
+            "correct": 3,
+            "explanation": "“bức ảnh” là “photo”."
+          },
+          {
+            "id": "anh4-r2-ex14",
+            "type": "mcq",
+            "question": "[Unit 10] Điền từ đúng: “We have a long ______ in summer.” (Chúng tớ có kỳ nghỉ dài vào mùa hè.)",
+            "options": [
+              "windy",
+              "cloudy",
+              "holiday",
+              "cold"
+            ],
+            "correct": 2,
+            "explanation": "Câu đầy đủ: We have a long holiday in summer."
+          },
+          {
+            "id": "anh4-r2-ex15",
+            "type": "mcq",
+            "question": "[Unit 10] Câu “Where did you go on holiday? – I went to Da Nang.” dùng khi nào?",
+            "options": [
+              "Hỏi cách đi đến một nơi.",
+              "Hỏi và trả lời giá của một món đồ (số ít).",
+              "Hỏi giá của các món đồ (số nhiều).",
+              "Hỏi và trả lời về nơi đã đi nghỉ."
+            ],
+            "correct": 3,
+            "explanation": "“Where did you go on holiday? – I went to [place].”: Hỏi và trả lời về nơi đã đi nghỉ."
+          },
+          {
+            "id": "anh4-r2-reading1",
+            "type": "reading",
+            "question": "Read and answer.",
+            "passage": "My school is new and big. There is a library with many story books. There are two computer rooms and one music room. There is also a large playground with green trees. I love the music room because we sing there every Thursday.",
+            "questions": [
+              {
+                "question": "What is in the library?",
+                "options": [
+                  "Computers",
+                  "Story books",
+                  "Trees",
+                  "Pianos"
+                ],
+                "correct": 1,
+                "explanation": "Thư viện có nhiều sách truyện."
+              },
+              {
+                "question": "How many computer rooms are there?",
+                "options": [
+                  "One",
+                  "Two",
+                  "Three",
+                  "Four"
+                ],
+                "correct": 1,
+                "explanation": "Có hai phòng máy tính."
+              },
+              {
+                "question": "Why does the writer love the music room?",
+                "options": [
+                  "It is new",
+                  "It is big",
+                  "They eat there",
+                  "They sing there"
+                ],
+                "correct": 3,
+                "explanation": "Vì các bạn hát ở đó vào mỗi thứ Năm."
+              }
+            ]
+          },
+          {
+            "id": "anh4-r2-m1",
+            "type": "matching",
+            "question": "Ghép từ tiêu biểu của Units 6–10 với nghĩa tiếng Việt:",
+            "pairs": [
+              {
+                "left": "library",
+                "right": "thư viện"
+              },
+              {
+                "left": "timetable",
+                "right": "thời khóa biểu"
+              },
+              {
+                "left": "maths",
+                "right": "môn Toán"
+              },
+              {
+                "left": "football",
+                "right": "bóng đá"
+              },
+              {
+                "left": "holiday",
+                "right": "kỳ nghỉ"
+              }
+            ],
+            "explanation": "Mỗi từ đại diện cho một Unit."
+          },
+          {
+            "id": "anh4-r2-fib1",
+            "type": "fib",
+            "mode": "easy",
+            "question_text": "Điền từ còn thiếu:",
+            "sentences": [
+              "I borrow books from the {0}.",
+              "Look at the {0}. We have maths now.",
+              "I am good at {0}. I like numbers.",
+              "Boys kick the ball in {0}.",
+              "We played on the {0} last summer."
+            ],
+            "blanks": [
+              "library",
+              "timetable",
+              "maths",
+              "football",
+              "beach"
+            ],
+            "explanation": "Đáp án: library, timetable, maths, football, beach."
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "id": "anh5-unit-13-p4",
+  "name": "Part 4: Reading & Writing — Our special days",
+  "content": {
+    "theory": {
+      "title": "Đọc & Viết — Unit 13: Our special days",
+      "sections": [
+        {
+          "heading": "1. Reading — A Special Day for My Mum",
+          "content": "<div class='bg-amber-50 dark:bg-amber-900/20 border-l-4 border-amber-500 p-5 rounded-xl whitespace-pre-line leading-relaxed'>Last Saturday was my parents&#x27; wedding anniversary. My sister and I wanted to make it special. In the morning, we made a big card with flowers. Then we cooked a simple lunch with Grandma&#x27;s help. At dinner, we gave our parents the card and a small gift. They smiled and hugged us. It was a lovely day.</div>"
+        },
+        {
+          "heading": "2. Đề bài (Task) — Luyện viết",
+          "content": "<p>Write a short paragraph about a special day in your life. What was it and what did you do?</p><p class='mt-2 font-semibold'>Độ dài gợi ý: 35–60 words.</p>"
+        },
+        {
+          "heading": "3. Bài mẫu tham khảo (Model answer)",
+          "content": "<p class='italic'>My birthday is my most special day. Last year, I turned ten on the fifth of May. My friends came to my house and gave me gifts. I received a beautiful card from my best friend. We ate cake and played games together. It was a wonderful day.</p>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 5, Unit 13</strong> (Our special days). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Đọc bài và nghe đọc mẫu",
+    "exercises_heading": "Bài tập Đọc hiểu & Viết",
+    "practice": [
+      {
+        "id": "anh5-u13-p4-read1",
+        "type": "reading",
+        "title": "A Special Day for My Mum",
+        "text": "Last Saturday was my parents' wedding anniversary. My sister and I wanted to make it special. In the morning, we made a big card with flowers. Then we cooked a simple lunch with Grandma's help. At dinner, we gave our parents the card and a small gift. They smiled and hugged us. It was a lovely day."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh5-u13-p4-ex1",
+        "type": "reading",
+        "question": "Read the text and answer the questions.",
+        "passage": "Last Saturday was my parents' wedding anniversary. My sister and I wanted to make it special. In the morning, we made a big card with flowers. Then we cooked a simple lunch with Grandma's help. At dinner, we gave our parents the card and a small gift. They smiled and hugged us. It was a lovely day.",
+        "questions": [
+          {
+            "question": "What was the special day?",
+            "options": [
+              "A birthday",
+              "Teachers' Day",
+              "A wedding anniversary",
+              "Children's Day"
+            ],
+            "correct": 2,
+            "explanation": "Đó là kỷ niệm ngày cưới của bố mẹ."
+          },
+          {
+            "question": "Who helped them cook lunch?",
+            "options": [
+              "Dad",
+              "Grandma",
+              "A neighbour",
+              "Grandpa"
+            ],
+            "correct": 1,
+            "explanation": "Bà đã giúp nấu bữa trưa."
+          },
+          {
+            "question": "What did the children give their parents?",
+            "options": [
+              "A card and a gift",
+              "Flowers only",
+              "A cake",
+              "A song"
+            ],
+            "correct": 0,
+            "explanation": "Các con tặng tấm thiệp và một món quà nhỏ."
+          }
+        ]
+      },
+      {
+        "id": "anh5-u13-p4-ex2",
+        "type": "essay",
+        "question": "Write a short paragraph about a special day in your life. What was it and what did you do? (35–60 words)",
+        "answer_guide": "Bài mẫu: My birthday is my most special day. Last year, I turned ten on the fifth of May. My friends came to my house and gave me gifts. I received a beautiful card from my best friend. We ate cake and played games together. It was a wonderful day.",
+        "explanation": "Tự đánh giá: đúng chủ đề, câu đủ chủ ngữ – động từ, dùng từ vựng của Unit, viết hoa đầu câu và có dấu chấm."
+      }
+    ]
+  }
+}

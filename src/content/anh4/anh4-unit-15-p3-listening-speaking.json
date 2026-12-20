@@ -1,0 +1,139 @@
+{
+  "id": "anh4-unit-15-p3",
+  "name": "Part 3: Listening & Speaking — My family's weekends",
+  "content": {
+    "theory": {
+      "title": "Nghe & Nói — Unit 15: My family's weekends",
+      "sections": [
+        {
+          "heading": "1. Dialogue — Hội thoại Unit 15",
+          "content": "<div class='bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl p-5 space-y-2'><p><strong class='text-sky-700 dark:text-sky-300'>Mai:</strong> What do you do at the weekend, Ben?</p><p><strong class='text-sky-700 dark:text-sky-300'>Ben:</strong> We often go to the park.</p><p><strong class='text-sky-700 dark:text-sky-300'>Mai:</strong> What did you do last weekend?</p><p><strong class='text-sky-700 dark:text-sky-300'>Ben:</strong> We went to the zoo.</p><p><strong class='text-sky-700 dark:text-sky-300'>Mai:</strong> Did you see any elephants?</p><p><strong class='text-sky-700 dark:text-sky-300'>Ben:</strong> Yes, we did. They were huge!</p><p><strong class='text-sky-700 dark:text-sky-300'>Mai:</strong> I visited my relatives last weekend.</p></div>"
+        },
+        {
+          "heading": "2. Model Sentences — Câu mẫu luyện nói",
+          "content": "<ul class='list-disc pl-6 space-y-2 font-medium'><li>What do you do at the weekend? – We go to the park.</li><li>What did you do last weekend? – I visited my relatives.</li><li>We went to the zoo last Sunday.</li><li>We had a picnic in the park.</li><li>We watched a film at the cinema.</li></ul>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 4, Unit 15</strong> (My family&#x27;s weekends). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Nghe hội thoại & Chọn câu",
+    "exercises_heading": "Bài tập Nghe & Nói",
+    "practice": [
+      {
+        "id": "anh4-u15-p3-read1",
+        "type": "reading",
+        "title": "Dialogue — My family's weekends",
+        "text": "Mai: What do you do at the weekend, Ben?\nBen: We often go to the park.\nMai: What did you do last weekend?\nBen: We went to the zoo.\nMai: Did you see any elephants?\nBen: Yes, we did. They were huge!\nMai: I visited my relatives last weekend."
+      },
+      {
+        "id": "anh4-u15-p3-au1",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "We often go to the park.",
+        "options": [
+          "We often go to the park.",
+          "Thank you! What's the weather like in Da Lat?",
+          "It's cold, but it's sunny in Ho Chi Minh City.",
+          "I like sunny days best."
+        ],
+        "correct": 0,
+        "explanation": "Câu vừa nghe: “We often go to the park.”."
+      },
+      {
+        "id": "anh4-u15-p3-au3",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "We went to the zoo.",
+        "options": [
+          "I like sunny days best.",
+          "Excuse me. Where's the market?",
+          "We went to the zoo.",
+          "It's next to the bridge."
+        ],
+        "correct": 2,
+        "explanation": "Câu vừa nghe: “We went to the zoo.”."
+      },
+      {
+        "id": "anh4-u15-p3-au5",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "Yes, we did. They were huge!",
+        "options": [
+          "Yes, we did. They were huge!",
+          "It's next to the bridge.",
+          "Is it far from here?",
+          "No, it isn't. It's near the bus stop."
+        ],
+        "correct": 0,
+        "explanation": "Câu vừa nghe: “Yes, we did. They were huge!”."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh4-u15-p3-ex1",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "We often go to the park.",
+          "Great! And in the evening?",
+          "We sing around the campfire.",
+          "Let's pack our backpacks!"
+        ],
+        "correct": 0,
+        "explanation": "Câu “We often go to the park.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh4-u15-p3-ex2",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "We sing around the campfire.",
+          "We went to the zoo.",
+          "Let's pack our backpacks!",
+          "Hi! I'm Mai. What's your name?"
+        ],
+        "correct": 1,
+        "explanation": "Câu “We went to the zoo.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh4-u15-p3-ex3",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "Let's pack our backpacks!",
+          "Hi! I'm Mai. What's your name?",
+          "Yes, we did. They were huge!",
+          "I'm Tom. Nice to meet you."
+        ],
+        "correct": 2,
+        "explanation": "Câu “Yes, we did. They were huge!” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh4-u15-p3-ex4",
+        "type": "msq",
+        "question_text": "Chọn Đúng/Sai: câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "What do you do at the weekend, Ben?",
+          "You draw very well!",
+          "What did you do last weekend?",
+          "Our sports day is on Friday."
+        ],
+        "correct": [
+          0,
+          2
+        ],
+        "explanation": "Đúng: “What do you do at the weekend, Ben?”, “What did you do last weekend?”. Hai câu còn lại thuộc Unit khác."
+      },
+      {
+        "id": "anh4-u15-p3-ex5",
+        "type": "sa",
+        "question_text": "Viết từ tiếng Anh có nghĩa là “sở thú” (chữ cái đầu: z...):",
+        "correct": "zoo",
+        "explanation": "Đáp án: “zoo”."
+      }
+    ]
+  }
+}

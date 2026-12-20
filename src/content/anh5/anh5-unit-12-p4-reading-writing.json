@@ -1,0 +1,87 @@
+{
+  "id": "anh5-unit-12-p4",
+  "name": "Part 4: Reading & Writing — Our Tet holiday",
+  "content": {
+    "theory": {
+      "title": "Đọc & Viết — Unit 12: Our Tet holiday",
+      "sections": [
+        {
+          "heading": "1. Reading — Tet at My Grandparents' House",
+          "content": "<div class='bg-amber-50 dark:bg-amber-900/20 border-l-4 border-amber-500 p-5 rounded-xl whitespace-pre-line leading-relaxed'>This year, we celebrated Tet in the countryside. Before Tet, I helped Grandma decorate the house with peach blossoms. On New Year&#x27;s Eve, we cooked sticky rice cakes and watched the fireworks on TV. The next morning, I wore a new dress and wished everyone good health. Grandpa gave me lucky money, and I was very happy.</div>"
+        },
+        {
+          "heading": "2. Đề bài (Task) — Luyện viết",
+          "content": "<p>Write a short paragraph about what you did last Tet holiday.</p><p class='mt-2 font-semibold'>Độ dài gợi ý: 35–60 words.</p>"
+        },
+        {
+          "heading": "3. Bài mẫu tham khảo (Model answer)",
+          "content": "<p class='italic'>Last Tet, I stayed at home with my family. I helped my mum decorate the house with flowers. We made sticky rice cakes and watched fireworks. I wore a new dress and visited my grandparents. They gave me lucky money. It was a warm and happy holiday.</p>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 5, Unit 12</strong> (Our Tet holiday). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Đọc bài và nghe đọc mẫu",
+    "exercises_heading": "Bài tập Đọc hiểu & Viết",
+    "practice": [
+      {
+        "id": "anh5-u12-p4-read1",
+        "type": "reading",
+        "title": "Tet at My Grandparents' House",
+        "text": "This year, we celebrated Tet in the countryside. Before Tet, I helped Grandma decorate the house with peach blossoms. On New Year's Eve, we cooked sticky rice cakes and watched the fireworks on TV. The next morning, I wore a new dress and wished everyone good health. Grandpa gave me lucky money, and I was very happy."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh5-u12-p4-ex1",
+        "type": "reading",
+        "question": "Read the text and answer the questions.",
+        "passage": "This year, we celebrated Tet in the countryside. Before Tet, I helped Grandma decorate the house with peach blossoms. On New Year's Eve, we cooked sticky rice cakes and watched the fireworks on TV. The next morning, I wore a new dress and wished everyone good health. Grandpa gave me lucky money, and I was very happy.",
+        "questions": [
+          {
+            "question": "Where did the writer celebrate Tet?",
+            "options": [
+              "In the city",
+              "In the countryside",
+              "At school",
+              "At the beach"
+            ],
+            "correct": 1,
+            "explanation": "Gia đình ăn Tết ở nông thôn."
+          },
+          {
+            "question": "What did they do on New Year's Eve?",
+            "options": [
+              "Visited friends",
+              "Went shopping",
+              "Cooked cakes and watched fireworks",
+              "Played board games"
+            ],
+            "correct": 2,
+            "explanation": "Họ nấu bánh và xem pháo hoa trên TV."
+          },
+          {
+            "question": "Who gave the writer lucky money?",
+            "options": [
+              "Grandpa",
+              "Grandma",
+              "Dad",
+              "An aunt"
+            ],
+            "correct": 0,
+            "explanation": "Ông đã lì xì cho tác giả."
+          }
+        ]
+      },
+      {
+        "id": "anh5-u12-p4-ex2",
+        "type": "essay",
+        "question": "Write a short paragraph about what you did last Tet holiday. (35–60 words)",
+        "answer_guide": "Bài mẫu: Last Tet, I stayed at home with my family. I helped my mum decorate the house with flowers. We made sticky rice cakes and watched fireworks. I wore a new dress and visited my grandparents. They gave me lucky money. It was a warm and happy holiday.",
+        "explanation": "Tự đánh giá: đúng chủ đề, câu đủ chủ ngữ – động từ, dùng từ vựng của Unit, viết hoa đầu câu và có dấu chấm."
+      }
+    ]
+  }
+}

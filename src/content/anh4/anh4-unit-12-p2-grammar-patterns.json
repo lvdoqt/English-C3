@@ -1,0 +1,175 @@
+{
+  "id": "anh4-unit-12-p2",
+  "name": "Part 2: Grammar & Sentence Patterns — Jobs",
+  "content": {
+    "theory": {
+      "title": "Mẫu câu & Ngữ pháp — Unit 12: Jobs",
+      "sections": [
+        {
+          "heading": "1. Mẫu câu & Ngữ pháp trọng tâm — Unit 12",
+          "content": "<div class='grid grid-cols-1 md:grid-cols-2 gap-4'><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200'>Lesson 1: What does your [father/mother] do? – He/She is a [job].</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Hỏi và trả lời về nghề nghiệp của người thân.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>What does your mother do? – She is a nurse.</em></p></div><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200'>Lesson 2: Where does he/she work? – He/She works in/at [place].</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Hỏi và trả lời nơi làm việc.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>Where does he work? – He works in an office.</em></p></div></div>"
+        },
+        {
+          "heading": "2. Câu ví dụ theo từ vựng",
+          "content": "<ul class='list-disc pl-6 space-y-2'><li>A doctor helps sick people. <span class='text-xs text-gray-500'>(Bác sĩ giúp người bệnh.)</span></li><li>My aunt is a nurse. <span class='text-xs text-gray-500'>(Dì tớ là y tá.)</span></li><li>The farmer works in the field. <span class='text-xs text-gray-500'>(Người nông dân làm việc trên đồng.)</span></li><li>My uncle is a bus driver. <span class='text-xs text-gray-500'>(Chú tớ là tài xế xe buýt.)</span></li><li>He is a factory worker. <span class='text-xs text-gray-500'>(Ông ấy là công nhân nhà máy.)</span></li><li>My dad works in an office. <span class='text-xs text-gray-500'>(Bố tớ làm việc trong văn phòng.)</span></li></ul>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 4, Unit 12</strong> (Jobs). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Ghép câu & Điền từ",
+    "exercises_heading": "Bài tập Mẫu câu & Ngữ pháp",
+    "practice": [
+      {
+        "id": "anh4-u12-p2-m1",
+        "type": "matching",
+        "question": "Ghép câu tiếng Anh với tình huống sử dụng:",
+        "pairs": [
+          {
+            "left": "What does your mother do? – She is a nurse.",
+            "right": "Hỏi và trả lời về nghề nghiệp của người thân."
+          },
+          {
+            "left": "Where does he work? – He works in an office.",
+            "right": "Hỏi và trả lời nơi làm việc."
+          }
+        ],
+        "explanation": "Mỗi mẫu câu dùng trong một tình huống giao tiếp riêng."
+      },
+      {
+        "id": "anh4-u12-p2-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Chọn từ điền vào chỗ trống:",
+        "sentences": [
+          "The {0} works in a hospital and helps sick people.",
+          "A {0} grows rice in the field.",
+          "The bus {0} is very careful.",
+          "My dad works in an {0}."
+        ],
+        "blanks": [
+          "doctor",
+          "farmer",
+          "driver",
+          "office"
+        ],
+        "explanation": "Đáp án: doctor, farmer, driver, office."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh4-u12-p2-ex1",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “A ______ helps sick people.” (Bác sĩ giúp người bệnh.)",
+        "options": [
+          "Saturday",
+          "doctor",
+          "Sunday",
+          "weekend"
+        ],
+        "correct": 1,
+        "explanation": "Câu hoàn chỉnh: A doctor helps sick people."
+      },
+      {
+        "id": "anh4-u12-p2-ex2",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “My aunt is a ______.” (Dì tớ là y tá.)",
+        "options": [
+          "Sunday",
+          "weekend",
+          "nurse",
+          "birthday"
+        ],
+        "correct": 2,
+        "explanation": "Câu hoàn chỉnh: My aunt is a nurse."
+      },
+      {
+        "id": "anh4-u12-p2-ex3",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “The ______ works in the field.” (Người nông dân làm việc trên đồng.)",
+        "options": [
+          "weekend",
+          "birthday",
+          "January",
+          "farmer"
+        ],
+        "correct": 3,
+        "explanation": "Câu hoàn chỉnh: The farmer works in the field."
+      },
+      {
+        "id": "anh4-u12-p2-ex4",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “My uncle is a bus ______.” (Chú tớ là tài xế xe buýt.)",
+        "options": [
+          "driver",
+          "birthday",
+          "January",
+          "March"
+        ],
+        "correct": 0,
+        "explanation": "Câu hoàn chỉnh: My uncle is a bus driver."
+      },
+      {
+        "id": "anh4-u12-p2-ex5",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “He is a factory ______.” (Ông ấy là công nhân nhà máy.)",
+        "options": [
+          "January",
+          "worker",
+          "March",
+          "October"
+        ],
+        "correct": 1,
+        "explanation": "Câu hoàn chỉnh: He is a factory worker."
+      },
+      {
+        "id": "anh4-u12-p2-ex6",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “My dad works in an ______.” (Bố tớ làm việc trong văn phòng.)",
+        "options": [
+          "March",
+          "October",
+          "office",
+          "present"
+        ],
+        "correct": 2,
+        "explanation": "Câu hoàn chỉnh: My dad works in an office."
+      },
+      {
+        "id": "anh4-u12-p2-ex7",
+        "type": "mcq",
+        "question": "Câu “What does your mother do? – She is a nurse.” dùng khi nào?",
+        "options": [
+          "Hỏi về quốc tịch của một người.",
+          "Hỏi và trả lời về nghề nghiệp của người thân.",
+          "Hỏi và trả lời về giờ.",
+          "Hỏi giờ làm một việc hằng ngày."
+        ],
+        "correct": 1,
+        "explanation": "“What does your [father/mother] do? – He/She is a [job].”: Hỏi và trả lời về nghề nghiệp của người thân."
+      },
+      {
+        "id": "anh4-u12-p2-ex8",
+        "type": "mcq",
+        "question": "Câu “Where does he work? – He works in an office.” dùng khi nào?",
+        "options": [
+          "Hỏi và trả lời về giờ.",
+          "Hỏi giờ làm một việc hằng ngày.",
+          "Hỏi và trả lời nơi làm việc.",
+          "Hỏi và trả lời hôm nay là thứ mấy."
+        ],
+        "correct": 2,
+        "explanation": "“Where does he/she work? – He/She works in/at [place].”: Hỏi và trả lời nơi làm việc."
+      },
+      {
+        "id": "anh4-u12-p2-ex9",
+        "type": "sa",
+        "question_text": "Điền một từ còn thiếu: “The ______ works in a hospital and helps sick people.”",
+        "correct": "doctor",
+        "explanation": "Đáp án đúng là “doctor”."
+      }
+    ]
+  }
+}

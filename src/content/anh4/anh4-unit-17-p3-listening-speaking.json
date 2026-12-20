@@ -1,0 +1,139 @@
+{
+  "id": "anh4-unit-17-p3",
+  "name": "Part 3: Listening & Speaking — In the city",
+  "content": {
+    "theory": {
+      "title": "Nghe & Nói — Unit 17: In the city",
+      "sections": [
+        {
+          "heading": "1. Dialogue — Hội thoại Unit 17",
+          "content": "<div class='bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl p-5 space-y-2'><p><strong class='text-sky-700 dark:text-sky-300'>Tourist:</strong> Excuse me. Where&#x27;s the market?</p><p><strong class='text-sky-700 dark:text-sky-300'>Linh:</strong> It&#x27;s next to the bridge.</p><p><strong class='text-sky-700 dark:text-sky-300'>Tourist:</strong> Is it far from here?</p><p><strong class='text-sky-700 dark:text-sky-300'>Linh:</strong> No, it isn&#x27;t. It&#x27;s near the bus stop.</p><p><strong class='text-sky-700 dark:text-sky-300'>Tourist:</strong> Thank you. Is this street always busy?</p><p><strong class='text-sky-700 dark:text-sky-300'>Linh:</strong> Yes, there is a lot of traffic.</p><p><strong class='text-sky-700 dark:text-sky-300'>Tourist:</strong> Thanks for your help!</p></div>"
+        },
+        {
+          "heading": "2. Model Sentences — Câu mẫu luyện nói",
+          "content": "<ul class='list-disc pl-6 space-y-2 font-medium'><li>Where&#x27;s the hospital? – It&#x27;s opposite the market.</li><li>How do you get to school? – I go by bus.</li><li>The bus stop is near my school.</li><li>We cross the bridge to the park.</li><li>My mum goes to the market.</li></ul>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 4, Unit 17</strong> (In the city). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Nghe hội thoại & Chọn câu",
+    "exercises_heading": "Bài tập Nghe & Nói",
+    "practice": [
+      {
+        "id": "anh4-u17-p3-read1",
+        "type": "reading",
+        "title": "Dialogue — In the city",
+        "text": "Tourist: Excuse me. Where's the market?\nLinh: It's next to the bridge.\nTourist: Is it far from here?\nLinh: No, it isn't. It's near the bus stop.\nTourist: Thank you. Is this street always busy?\nLinh: Yes, there is a lot of traffic.\nTourist: Thanks for your help!"
+      },
+      {
+        "id": "anh4-u17-p3-au1",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "It's next to the bridge.",
+        "options": [
+          "Where are you from, Tom?",
+          "I'm from Australia. I'm Australian.",
+          "It's next to the bridge.",
+          "I'm Vietnamese. This is my classmate, Nam."
+        ],
+        "correct": 2,
+        "explanation": "Câu vừa nghe: “It's next to the bridge.”."
+      },
+      {
+        "id": "anh4-u17-p3-au3",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "No, it isn't. It's near the bus stop.",
+        "options": [
+          "No, it isn't. It's near the bus stop.",
+          "I'm Vietnamese. This is my classmate, Nam.",
+          "Hello, Nam! Are you funny?",
+          "Yes, I am! I like jokes."
+        ],
+        "correct": 0,
+        "explanation": "Câu vừa nghe: “No, it isn't. It's near the bus stop.”."
+      },
+      {
+        "id": "anh4-u17-p3-au5",
+        "type": "audio",
+        "question": "Nghe và chọn câu em nghe được:",
+        "term": "Yes, there is a lot of traffic.",
+        "options": [
+          "Yes, I am! I like jokes.",
+          "What time is it, Mai?",
+          "Yes, there is a lot of traffic.",
+          "It's seven o'clock."
+        ],
+        "correct": 2,
+        "explanation": "Câu vừa nghe: “Yes, there is a lot of traffic.”."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh4-u17-p3-ex1",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "Wow! Can you draw me a cat?",
+          "Sure. Here you are!",
+          "It's next to the bridge.",
+          "Is there a library in your school?"
+        ],
+        "correct": 2,
+        "explanation": "Câu “It's next to the bridge.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh4-u17-p3-ex2",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "Sure. Here you are!",
+          "Is there a library in your school?",
+          "Yes, there is. It's big and bright.",
+          "No, it isn't. It's near the bus stop."
+        ],
+        "correct": 3,
+        "explanation": "Câu “No, it isn't. It's near the bus stop.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh4-u17-p3-ex3",
+        "type": "mcq",
+        "question": "Câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "Yes, there is a lot of traffic.",
+          "Is there a library in your school?",
+          "Yes, there is. It's big and bright.",
+          "Is there a gym?"
+        ],
+        "correct": 0,
+        "explanation": "Câu “Yes, there is a lot of traffic.” xuất hiện trong hội thoại."
+      },
+      {
+        "id": "anh4-u17-p3-ex4",
+        "type": "msq",
+        "question_text": "Chọn Đúng/Sai: câu nào có trong hội thoại của Unit này?",
+        "options": [
+          "Excuse me. Where's the market?",
+          "We often go to the park.",
+          "Is it far from here?",
+          "What did you do last weekend?"
+        ],
+        "correct": [
+          0,
+          2
+        ],
+        "explanation": "Đúng: “Excuse me. Where's the market?”, “Is it far from here?”. Hai câu còn lại thuộc Unit khác."
+      },
+      {
+        "id": "anh4-u17-p3-ex5",
+        "type": "sa",
+        "question_text": "Viết từ tiếng Anh có nghĩa là “trạm xe buýt” (chữ cái đầu: b...):",
+        "correct": "bus stop",
+        "explanation": "Đáp án: “bus stop”."
+      }
+    ]
+  }
+}

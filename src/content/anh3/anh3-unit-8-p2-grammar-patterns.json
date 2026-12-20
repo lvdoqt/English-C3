@@ -1,0 +1,175 @@
+{
+  "id": "anh3-unit-8-p2",
+  "name": "Part 2: Grammar & Sentence Patterns — My school things",
+  "content": {
+    "theory": {
+      "title": "Mẫu câu & Ngữ pháp — Unit 8: My school things",
+      "sections": [
+        {
+          "heading": "1. Mẫu câu & Ngữ pháp trọng tâm — Unit 8",
+          "content": "<div class='grid grid-cols-1 md:grid-cols-2 gap-4'><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200'>Lesson 1: What&#x27;s this? - It&#x27;s a [thing].</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Hỏi và trả lời đây là đồ vật gì.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>What&#x27;s this? - It&#x27;s a ruler.</em></p></div><div class='p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-700'><p class='font-bold text-emerald-900 dark:text-emerald-200'>Lesson 2: Do you have a [thing]? - Yes, I do. / No, I don&#x27;t.</p><p class='text-xs text-gray-600 dark:text-gray-400 mt-1'>Hỏi bạn có đồ vật nào không.</p><p class='text-sm font-medium text-gray-800 dark:text-gray-200 mt-2'>Ví dụ: <em>Do you have a pen? - Yes, I do.</em></p></div></div>"
+        },
+        {
+          "heading": "2. Câu ví dụ theo từ vựng",
+          "content": "<ul class='list-disc pl-6 space-y-2'><li>I have a pencil. <span class='text-xs text-gray-500'>(Mình có một cây bút chì.)</span></li><li>This is a blue pen. <span class='text-xs text-gray-500'>(Đây là một cây bút mực xanh.)</span></li><li>That is my ruler. <span class='text-xs text-gray-500'>(Kia là thước kẻ của mình.)</span></li><li>The rubber is small. <span class='text-xs text-gray-500'>(Cục tẩy rất nhỏ.)</span></li><li>My notebook is new. <span class='text-xs text-gray-500'>(Vở của mình còn mới.)</span></li><li>My school bag is heavy. <span class='text-xs text-gray-500'>(Cặp sách của mình nặng.)</span></li></ul>"
+        },
+        {
+          "heading": "Nguồn và cách sử dụng",
+          "content": "<p>Bài học bổ trợ tự biên soạn bám sát chủ đề của <strong>Global Success 3, Unit 8</strong> (My school things). Hội thoại, bài đọc, bài tập và bài mẫu được biên soạn độc lập, không phải bản chép nguyên văn hay đáp án chính thức của SGK.</p><p>Gợi ý: bấm loa 🔊 để nghe và đọc theo, lưu từ khó vào Sổ từ SRS bằng nút ★ rồi ôn lại mỗi ngày.</p><p><a href=\"https://gs.hoclieu.vn/\">Học liệu Global Success của nhà xuất bản</a>.</p>"
+        }
+      ]
+    },
+    "practice_heading": "Ghép câu & Điền từ",
+    "exercises_heading": "Bài tập Mẫu câu & Ngữ pháp",
+    "practice": [
+      {
+        "id": "anh3-u8-p2-m1",
+        "type": "matching",
+        "question": "Ghép câu tiếng Anh với tình huống sử dụng:",
+        "pairs": [
+          {
+            "left": "What's this? - It's a ruler.",
+            "right": "Hỏi và trả lời đây là đồ vật gì."
+          },
+          {
+            "left": "Do you have a pen? - Yes, I do.",
+            "right": "Hỏi bạn có đồ vật nào không."
+          }
+        ],
+        "explanation": "Mỗi mẫu câu dùng trong một tình huống giao tiếp riêng."
+      },
+      {
+        "id": "anh3-u8-p2-fib1",
+        "type": "fib",
+        "mode": "easy",
+        "question_text": "Chọn từ điền vào chỗ trống:",
+        "sentences": [
+          "I write with a {0}.",
+          "Use the {0} to draw a line.",
+          "Use a {0} to clean the mistake.",
+          "My books are in my {0}."
+        ],
+        "blanks": [
+          "pencil",
+          "ruler",
+          "rubber",
+          "school bag"
+        ],
+        "explanation": "Đáp án: pencil, ruler, rubber, school bag."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "anh3-u8-p2-ex1",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “I have a ______.” (Mình có một cây bút chì.)",
+        "options": [
+          "dog",
+          "pencil",
+          "cat",
+          "bird"
+        ],
+        "correct": 1,
+        "explanation": "Câu hoàn chỉnh: I have a pencil."
+      },
+      {
+        "id": "anh3-u8-p2-ex2",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “This is a blue ______.” (Đây là một cây bút mực xanh.)",
+        "options": [
+          "cat",
+          "bird",
+          "pen",
+          "rabbit"
+        ],
+        "correct": 2,
+        "explanation": "Câu hoàn chỉnh: This is a blue pen."
+      },
+      {
+        "id": "anh3-u8-p2-ex3",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “That is my ______.” (Kia là thước kẻ của mình.)",
+        "options": [
+          "bird",
+          "rabbit",
+          "parrot",
+          "ruler"
+        ],
+        "correct": 3,
+        "explanation": "Câu hoàn chỉnh: That is my ruler."
+      },
+      {
+        "id": "anh3-u8-p2-ex4",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “The ______ is small.” (Cục tẩy rất nhỏ.)",
+        "options": [
+          "rubber",
+          "rabbit",
+          "parrot",
+          "doll"
+        ],
+        "correct": 0,
+        "explanation": "Câu hoàn chỉnh: The rubber is small."
+      },
+      {
+        "id": "anh3-u8-p2-ex5",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “My ______ is new.” (Vở của mình còn mới.)",
+        "options": [
+          "parrot",
+          "notebook",
+          "doll",
+          "robot"
+        ],
+        "correct": 1,
+        "explanation": "Câu hoàn chỉnh: My notebook is new."
+      },
+      {
+        "id": "anh3-u8-p2-ex6",
+        "type": "mcq",
+        "question": "Chọn từ đúng điền vào chỗ trống: “My ______ is heavy.” (Cặp sách của mình nặng.)",
+        "options": [
+          "doll",
+          "robot",
+          "school bag",
+          "kite"
+        ],
+        "correct": 2,
+        "explanation": "Câu hoàn chỉnh: My school bag is heavy."
+      },
+      {
+        "id": "anh3-u8-p2-ex7",
+        "type": "mcq",
+        "question": "Câu “What's this? - It's a ruler.” dùng khi nào?",
+        "options": [
+          "Đề nghị lịch sự khi muốn ăn hoặc uống gì.",
+          "Hỏi và trả lời đây là đồ vật gì.",
+          "Mời ai đó ăn hoặc uống.",
+          "Hỏi và nói về thú cưng."
+        ],
+        "correct": 1,
+        "explanation": "“What's this? - It's a [thing].”: Hỏi và trả lời đây là đồ vật gì."
+      },
+      {
+        "id": "anh3-u8-p2-ex8",
+        "type": "mcq",
+        "question": "Câu “Do you have a pen? - Yes, I do.” dùng khi nào?",
+        "options": [
+          "Mời ai đó ăn hoặc uống.",
+          "Hỏi và nói về thú cưng.",
+          "Hỏi bạn có đồ vật nào không.",
+          "Hỏi và nói vị trí thú cưng."
+        ],
+        "correct": 2,
+        "explanation": "“Do you have a [thing]? - Yes, I do. / No, I don't.”: Hỏi bạn có đồ vật nào không."
+      },
+      {
+        "id": "anh3-u8-p2-ex9",
+        "type": "sa",
+        "question_text": "Điền một từ còn thiếu: “I write with a ______.”",
+        "correct": "pencil",
+        "explanation": "Đáp án đúng là “pencil”."
+      }
+    ]
+  }
+}
